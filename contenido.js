@@ -1,6 +1,573 @@
-window.MU_EXTRA={"areas": {"ninez": {"img": "https://images.unsplash.com/photo-1604823981611-de758faeee43?w=1200&q=75&auto=format&fit=crop", "frase": "Que cada niño crezca con un adulto que esté ahí.", "acc": [{"t": "hoy", "x": "Averigua cómo se postula para ser familia de acogida y compártelo con alguien que podría."}, {"t": "mes", "x": "Junta ropa, útiles o un regalo de Navidad para una residencia, a través de una fundación."}, {"t": "semana", "x": "Acompaña como voluntario, siempre al mismo niño, en un programa serio de mentoría."}, {"t": "oficio", "x": "Postula para ser familia de acogida."}]}, "mayores": {"img": "https://images.unsplash.com/photo-1764173039543-f9f197744e1b?w=1200&q=75&auto=format&fit=crop", "frase": "Contra la soledad, más encuentros.", "acc": [{"t": "hoy", "x": "Llama a una persona mayor que vive sola. Una conversación cambia el día."}, {"t": "mes", "x": "Visita un club de adulto mayor o una residencia de tu comuna con una actividad."}, {"t": "semana", "x": "Hazte voluntario de acompañamiento telefónico o presencial."}, {"t": "oficio", "x": "Enseña a usar el celular o internet a un grupo de personas mayores."}]}, "discapacidad": {"img": "https://images.unsplash.com/photo-1569937703691-0f9b8cf21a25?w=1200&q=75&auto=format&fit=crop", "frase": "Un país donde todos caben.", "acc": [{"t": "hoy", "x": "Revisa si tu negocio, tu edificio o tu evento es accesible para alguien en silla de ruedas."}, {"t": "mes", "x": "Participa en una actividad deportiva o cultural inclusiva como voluntario."}, {"t": "semana", "x": "Acompaña a una familia que cuida a una persona con discapacidad."}, {"t": "oficio", "x": "Abre una práctica o un puesto de trabajo a una persona con discapacidad."}]}, "salud": {"img": "https://images.unsplash.com/photo-1573497620053-ea5300f94f21?w=1200&q=75&auto=format&fit=crop", "frase": "Acompañar a quien lo está pasando mal.", "acc": [{"t": "hoy", "x": "Escríbele a alguien que sabes que lo está pasando mal. Solo pregunta cómo está."}, {"t": "mes", "x": "Dona sangre en el banco de sangre más cercano."}, {"t": "semana", "x": "Fórmate en primeros auxilios psicológicos y súmate a una línea de acompañamiento."}, {"t": "oficio", "x": "Ofrece horas profesionales a una fundación de salud mental o de rehabilitación."}]}, "educacion": {"img": "https://images.unsplash.com/photo-1758525861586-1c8c8e424dc8?w=1200&q=75&auto=format&fit=crop", "frase": "Leer, aprender y no dejar la escuela.", "acc": [{"t": "hoy", "x": "Lee un cuento en voz alta con un niño cercano."}, {"t": "mes", "x": "Dona libros en buen estado a una biblioteca comunitaria o escolar."}, {"t": "semana", "x": "Hazte tutor voluntario de lectura o matemáticas."}, {"t": "oficio", "x": "Comparte tu profesión en una charla de orientación vocacional en un liceo."}]}, "mujeres": {"img": "https://images.unsplash.com/photo-1765307639918-a99f7f3d9f75?w=1200&q=75&auto=format&fit=crop", "frase": "Autonomía, liderazgo y vidas libres de violencia.", "acc": [{"t": "hoy", "x": "Guarda y comparte el Fono 1455, de orientación en violencia contra la mujer."}, {"t": "mes", "x": "Apoya a una emprendedora de tu barrio comprando y recomendando."}, {"t": "semana", "x": "Hazte mentora de una mujer que vuelve a trabajar."}, {"t": "oficio", "x": "Ofrece orientación legal o psicológica a través de una fundación."}]}, "pobreza": {"img": "https://images.unsplash.com/photo-1781785273371-a959f34bfab0?w=1200&q=75&auto=format&fit=crop", "frase": "Barrios, campamentos, agua y comunidades rurales.", "acc": [{"t": "hoy", "x": "Compra directo a un productor o emprendedor de tu barrio o de una zona rural de tu región."}, {"t": "mes", "x": "Súmate a una construcción, una colecta o una jornada de trabajo con una organización de vivienda."}, {"t": "semana", "x": "Hazte voluntario estable en un comedor, un campamento o un programa de barrio."}, {"t": "oficio", "x": "Ofrece tu profesión: asesoría legal, arquitectura, contabilidad o salud para comités y juntas de vecinos."}]}, "trabajo": {"img": "https://images.unsplash.com/photo-1687422810663-c316494f725a?w=1200&q=75&auto=format&fit=crop", "frase": "Oficios, emprendimiento e inclusión laboral.", "acc": [{"t": "hoy", "x": "Comparte una oferta de trabajo con alguien que lo está buscando."}, {"t": "mes", "x": "Compra a un microemprendedor de tu barrio y recomiéndalo."}, {"t": "semana", "x": "Hazte mentor de un emprendedor con un programa de voluntariado profesional."}, {"t": "oficio", "x": "Enseña tu oficio en un taller de capacitación."}]}, "migrantes": {"img": "https://images.unsplash.com/photo-1770982699171-4422e81f4f02?w=1200&q=75&auto=format&fit=crop", "frase": "Acoger, integrar, convivir.", "acc": [{"t": "hoy", "x": "Saluda por su nombre a un vecino migrante y pregúntale de dónde viene."}, {"t": "mes", "x": "Dona ropa de abrigo o útiles a una organización que recibe migrantes."}, {"t": "semana", "x": "Hazte voluntario en clases de español o en orientación de trámites."}, {"t": "oficio", "x": "Ofrece asesoría legal, laboral o de salud a familias migrantes."}]}, "adicciones": {"img": "https://images.unsplash.com/photo-1565340419825-cd1ac212cbce?w=1200&q=75&auto=format&fit=crop", "frase": "Acompañar la recuperación, sin juicio.", "acc": [{"t": "hoy", "x": "Escríbele a alguien que sabes que lo está pasando mal. Solo pregunta cómo está."}, {"t": "mes", "x": "Dona sangre en el banco de sangre más cercano."}, {"t": "semana", "x": "Fórmate en primeros auxilios psicológicos y súmate a una línea de acompañamiento."}, {"t": "oficio", "x": "Ofrece horas profesionales a una fundación de salud mental o de rehabilitación."}]}, "ambiente": {"img": "https://images.unsplash.com/photo-1772171838855-96e0e49438fc?w=1200&q=75&auto=format&fit=crop", "frase": "Agua, naturaleza y emergencias.", "acc": [{"t": "hoy", "x": "Despeja 2 metros alrededor de tu casa: hojas secas, leña y bidones lejos de las paredes."}, {"t": "mes", "x": "Súmate a una limpieza de playa, cerro o río."}, {"t": "semana", "x": "Participa en una huerta comunitaria o un punto limpio de tu comuna."}, {"t": "oficio", "x": "Ayuda a organizar a tu junta de vecinos para prevenir incendios."}]}, "reinsercion": {"img": "https://images.unsplash.com/photo-1586726370832-3440a511e479?w=1200&q=75&auto=format&fit=crop", "frase": "Segundas oportunidades y apoyo a víctimas.", "acc": [{"t": "hoy", "x": "Infórmate de cómo funciona la reinserción en Chile. Los prejuicios también cierran puertas."}, {"t": "mes", "x": "Dona libros a una biblioteca penitenciaria a través de una fundación."}, {"t": "semana", "x": "Hazte voluntario en un programa de acompañamiento a personas que salen de la cárcel."}, {"t": "oficio", "x": "Contrata o capacita a una persona en proceso de reinserción."}]}}, "tiempos": [{"k": "hoy", "t": "Hoy, en 5 minutos"}, {"k": "mes", "t": "Una vez al mes"}, {"k": "semana", "t": "Todas las semanas"}, {"k": "oficio", "t": "Con mi profesión"}], "hoy": {"residencias": "Averigua cómo se postula para ser familia de acogida. Aunque no sea para ti, compártelo con alguien que podría.", "sala-cuna": "Pregunta en tu trabajo, tu curso o tu edificio quién tiene hijos chicos y con quién los deja. Puede que alguien necesite una mano.", "pobreza-territorial": "Compra algo hecho por un productor o artesano de una zona rural de tu región, directo y sin intermediarios. Y pregúntale cómo se vive allá.", "redes-sociales": "Esta noche, pregúntale a un niño o adolescente cercano qué es lo que más le gusta y lo que menos le gusta de las redes. Y escucha, sin retar."}, "foco": {"1789441011641-62a633902cea": "50% 85%", "1695556746253-ab635cedac50": "50% 15%", "1670251684279-67cc41b1758c": "60% 25%", "1778098678756-e761c9df9938": "62% 40%", "1616286608358-0e1b143f7d2f": "55% 30%", "1761839257647-df30867afd54": "50% 35%", "1758270704763-22072a90d3b6": "50% 45%", "1573496546038-82f9c39f6365": "50% 45%", "1765648684555-de2d0f6af467": "60% 40%", "1603129473525-4cd6f36fe057": "50% 25%", "1505685679686-2490cab6217d": "75% 30%", "1592381499682-33cee994fedd": "50% 55%", "1759852692971-a2abc6799cbd": "35% 15%", "1581726707445-75cbe4efc586": "55% 40%", "1486887396153-fa416526c108": "50% 55%", "1791318554903-cc1ef4931528": "50% 35%", "1577896850561-dc005e5b5689": "50% 35%", "1600104197373-c07cc35e4f61": "90% 55%", "1753164597612-5e71b83fda91": "40% 40%", "1687293233471-187c8df1beef": "55% 35%", "1491841550275-ad7854e35ca6": "30% 55%", "1758691031958-29541f3207a5": "55% 30%", "1532789339108-2ebc484efbf1": "50% 40%", "1638776156474-9b989930d62d": "50% 70%", "1759272548449-7b689a81c8fb": "45% 35%", "1507537362848-9c7e70b7b5c1": "50% 40%", "1597056161974-458b172dac56": "72% 85%", "1520127877998-122c33e8eb38": "50% 35%", "1761839262867-af53d08b0eb5": "50% 45%", "1770564512417-2b903f44ab93": "50% 40%", "1578645096265-51bee68d32c1": "50% 50%", "1648221350871-e3ae3c8d0f58": "50% 45%", "1756982477661-107a1c72c8fd": "50% 40%", "1763478868195-1c61e84a6949": "60% 22%", "1667318993180-edfa9748fe42": "45% 22%", "1641867943064-51eb03c560b8": "50% 40%", "1604823981611-de758faeee43": "50% 30%", "1764173039543-f9f197744e1b": "50% 35%", "1569937703691-0f9b8cf21a25": "50% 35%", "1573497620053-ea5300f94f21": "50% 35%", "1758525861586-1c8c8e424dc8": "50% 30%", "1765307639918-a99f7f3d9f75": "50% 35%", "1687422810663-c316494f725a": "55% 40%", "1758599668429-121d54188b9c": "70% 30%", "1790008882005-6ea2c9b7e75a": "60% 45%", "1758274252296-a63b1d7d4bb8": "50% 40%", "1607748862156-7c548e7e98f4": "50% 30%", "1758599668178-d9716bbda9d5": "50% 30%", "1761839256545-4268b03606c0": "65% 35%", "1544928938-6852c1925194": "50% 22%", "1770096679916-2cd9c720d400": "40% 40%", "1772249541673-237a516d5c5e": "50% 65%", "1776267034802-0f5c5a0b1807": "50% 75%", "1626073738443-f69ddf7cf8fb": "50% 50%", "1614338577197-5812cb856df7": "50% 60%", "1660796334912-8ce8e9c2cff0": "45% 50%", "1758525226653-490405551ce9": "60% 50%", "1556488450-afb93ae98ac6": "50% 25%", "1758685733897-80154016629f": "15% 95%", "1600101829065-d91f0d9c200b": "50% 85%", "1769353086138-19ee65291a04": "40% 40%", "1758525747620-00284612bffc": "50% 20%", "1759354848721-e23a7f51305d": "50% 30%", "1777846880906-7fed39eef24f": "40% 5%", "1563062067-7700e1d9ae1d": "75% 40%", "1730127730383-ace76bc55d16": "60% 45%", "1559061542-7f9ef5f51b62": "30% 40%", "1787281587844-4a4d5f03d4de": "40% 40%", "1745265797426-8db5c22cf9e3": "50% 30%", "19894924": "50% 55%", "19894926": "50% 55%", "37276554": "45% 40%", "1778098682395-72ef2bcd0f50": "50% 55%", "1778098684640-4d5d959acbe2": "50% 60%", "13465573": "40% 75%", "18075662": "50% 50%", "41001189": "50% 45%", "8342278": "60% 40%", "20459084": "50% 40%", "1778098684034-67f3437781d4": "50% 60%", "1778098681471-ec432e0cf4db": "60% 60%", "6957113": "50% 30%", "7659543": "50% 35%", "7176137": "50% 40%", "10029828": "50% 35%", "7516571": "60% 30%", "10029310": "50% 35%", "34185205": "40% 35%", "34185235": "35% 30%", "11839979": "50% 35%", "6334769": "40% 30%", "6334779": "55% 40%", "5889956": "50% 45%"}};
+window.MU_EXTRA={"areas": {"ninez": {"img": "https://images.unsplash.com/photo-1604823981611-de758faeee43?w=1200&q=75&auto=format&fit=crop", "frase": "Que cada niño crezca con un adulto que esté ahí.", "acc": [{"t": "hoy", "x": "Averigua cómo se postula para ser familia de acogida y compártelo con alguien que podría."}, {"t": "mes", "x": "Junta ropa, útiles o un regalo de Navidad para una residencia, a través de una fundación."}, {"t": "semana", "x": "Acompaña como voluntario, siempre al mismo niño, en un programa serio de mentoría."}, {"t": "oficio", "x": "Postula para ser familia de acogida."}]}, "mayores": {"img": "https://images.unsplash.com/photo-1764173039543-f9f197744e1b?w=1200&q=75&auto=format&fit=crop", "frase": "Contra la soledad, más encuentros.", "acc": [{"t": "hoy", "x": "Llama a una persona mayor que vive sola. Una conversación cambia el día."}, {"t": "mes", "x": "Visita un club de adulto mayor o una residencia de tu comuna con una actividad."}, {"t": "semana", "x": "Hazte voluntario de acompañamiento telefónico o presencial."}, {"t": "oficio", "x": "Enseña a usar el celular o internet a un grupo de personas mayores."}]}, "discapacidad": {"img": "https://images.unsplash.com/photo-1569937703691-0f9b8cf21a25?w=1200&q=75&auto=format&fit=crop", "frase": "Un país donde todos caben.", "acc": [{"t": "hoy", "x": "Revisa si tu negocio, tu edificio o tu evento es accesible para alguien en silla de ruedas."}, {"t": "mes", "x": "Participa en una actividad deportiva o cultural inclusiva como voluntario."}, {"t": "semana", "x": "Acompaña a una familia que cuida a una persona con discapacidad."}, {"t": "oficio", "x": "Abre una práctica o un puesto de trabajo a una persona con discapacidad."}]}, "salud": {"img": "https://images.unsplash.com/photo-1573497620053-ea5300f94f21?w=1200&q=75&auto=format&fit=crop", "frase": "Acompañar a quien lo está pasando mal.", "acc": [{"t": "hoy", "x": "Escríbele a alguien que sabes que lo está pasando mal. Solo pregunta cómo está."}, {"t": "mes", "x": "Dona sangre en el banco de sangre más cercano."}, {"t": "semana", "x": "Fórmate en primeros auxilios psicológicos y súmate a una línea de acompañamiento."}, {"t": "oficio", "x": "Ofrece horas profesionales a una fundación de salud mental o de rehabilitación."}]}, "educacion": {"img": "https://images.unsplash.com/photo-1758525861586-1c8c8e424dc8?w=1200&q=75&auto=format&fit=crop", "frase": "Leer, aprender y no dejar la escuela.", "acc": [{"t": "hoy", "x": "Lee un cuento en voz alta con un niño cercano."}, {"t": "mes", "x": "Dona libros en buen estado a una biblioteca comunitaria o escolar."}, {"t": "semana", "x": "Hazte tutor voluntario de lectura o matemáticas."}, {"t": "oficio", "x": "Comparte tu profesión en una charla de orientación vocacional en un liceo."}]}, "mujeres": {"img": "https://images.unsplash.com/photo-1765307639918-a99f7f3d9f75?w=1200&q=75&auto=format&fit=crop", "frase": "Autonomía, liderazgo y vidas libres de violencia.", "acc": [{"t": "hoy", "x": "Guarda y comparte el Fono 1455, de orientación en violencia contra la mujer."}, {"t": "mes", "x": "Apoya a una emprendedora de tu barrio comprando y recomendando."}, {"t": "semana", "x": "Hazte mentora de una mujer que vuelve a trabajar."}, {"t": "oficio", "x": "Ofrece orientación legal o psicológica a través de una fundación."}]}, "pobreza": {"img": "https://images.unsplash.com/photo-1781785273371-a959f34bfab0?w=1200&q=75&auto=format&fit=crop", "frase": "Barrios, campamentos, agua y comunidades rurales.", "acc": [{"t": "hoy", "x": "Compra directo a un productor o emprendedor de tu barrio o de una zona rural de tu región."}, {"t": "mes", "x": "Súmate a una construcción, una colecta o una jornada de trabajo con una organización de vivienda."}, {"t": "semana", "x": "Hazte voluntario estable en un comedor, un campamento o un programa de barrio."}, {"t": "oficio", "x": "Ofrece tu profesión: asesoría legal, arquitectura, contabilidad o salud para comités y juntas de vecinos."}]}, "trabajo": {"img": "https://images.unsplash.com/photo-1687422810663-c316494f725a?w=1200&q=75&auto=format&fit=crop", "frase": "Oficios, emprendimiento e inclusión laboral.", "acc": [{"t": "hoy", "x": "Comparte una oferta de trabajo con alguien que lo está buscando."}, {"t": "mes", "x": "Compra a un microemprendedor de tu barrio y recomiéndalo."}, {"t": "semana", "x": "Hazte mentor de un emprendedor con un programa de voluntariado profesional."}, {"t": "oficio", "x": "Enseña tu oficio en un taller de capacitación."}]}, "migrantes": {"img": "https://images.unsplash.com/photo-1770982699171-4422e81f4f02?w=1200&q=75&auto=format&fit=crop", "frase": "Acoger, integrar, convivir.", "acc": [{"t": "hoy", "x": "Saluda por su nombre a un vecino migrante y pregúntale de dónde viene."}, {"t": "mes", "x": "Dona ropa de abrigo o útiles a una organización que recibe migrantes."}, {"t": "semana", "x": "Hazte voluntario en clases de español o en orientación de trámites."}, {"t": "oficio", "x": "Ofrece asesoría legal, laboral o de salud a familias migrantes."}]}, "adicciones": {"img": "https://images.unsplash.com/photo-1565340419825-cd1ac212cbce?w=1200&q=75&auto=format&fit=crop", "frase": "Acompañar la recuperación, sin juicio.", "acc": [{"t": "hoy", "x": "Escríbele a alguien que sabes que lo está pasando mal. Solo pregunta cómo está."}, {"t": "mes", "x": "Dona sangre en el banco de sangre más cercano."}, {"t": "semana", "x": "Fórmate en primeros auxilios psicológicos y súmate a una línea de acompañamiento."}, {"t": "oficio", "x": "Ofrece horas profesionales a una fundación de salud mental o de rehabilitación."}]}, "ambiente": {"img": "https://images.unsplash.com/photo-1772171838855-96e0e49438fc?w=1200&q=75&auto=format&fit=crop", "frase": "Agua, naturaleza y emergencias.", "acc": [{"t": "hoy", "x": "Despeja 2 metros alrededor de tu casa: hojas secas, leña y bidones lejos de las paredes."}, {"t": "mes", "x": "Súmate a una limpieza de playa, cerro o río."}, {"t": "semana", "x": "Participa en una huerta comunitaria o un punto limpio de tu comuna."}, {"t": "oficio", "x": "Ayuda a organizar a tu junta de vecinos para prevenir incendios."}]}, "reinsercion": {"img": "https://images.unsplash.com/photo-1586726370832-3440a511e479?w=1200&q=75&auto=format&fit=crop", "frase": "Segundas oportunidades y apoyo a víctimas.", "acc": [{"t": "hoy", "x": "Infórmate de cómo funciona la reinserción en Chile. Los prejuicios también cierran puertas."}, {"t": "mes", "x": "Dona libros a una biblioteca penitenciaria a través de una fundación."}, {"t": "semana", "x": "Hazte voluntario en un programa de acompañamiento a personas que salen de la cárcel."}, {"t": "oficio", "x": "Contrata o capacita a una persona en proceso de reinserción."}]}}, "tiempos": [{"k": "hoy", "t": "Hoy, en 5 minutos"}, {"k": "mes", "t": "Una vez al mes"}, {"k": "semana", "t": "Todas las semanas"}, {"k": "oficio", "t": "Con mi profesión"}], "hoy": {"residencias": "Averigua cómo se postula para ser familia de acogida. Aunque no sea para ti, compártelo con alguien que podría.", "sala-cuna": "Pregunta en tu trabajo, tu curso o tu edificio quién tiene hijos chicos y con quién los deja. Puede que alguien necesite una mano.", "pobreza-territorial": "Compra algo hecho por un productor o artesano de una zona rural de tu región, directo y sin intermediarios. Y pregúntale cómo se vive allá.", "redes-sociales": "Esta noche, pregúntale a un niño o adolescente cercano qué es lo que más le gusta y lo que menos le gusta de las redes. Y escucha, sin retar."}, "foco": {"1789441011641-62a633902cea": "50% 85%", "1695556746253-ab635cedac50": "50% 15%", "1670251684279-67cc41b1758c": "60% 25%", "1778098678756-e761c9df9938": "62% 40%", "1616286608358-0e1b143f7d2f": "55% 30%", "1761839257647-df30867afd54": "50% 35%", "1758270704763-22072a90d3b6": "50% 45%", "1573496546038-82f9c39f6365": "50% 45%", "1765648684555-de2d0f6af467": "60% 40%", "1603129473525-4cd6f36fe057": "50% 25%", "1505685679686-2490cab6217d": "75% 30%", "1592381499682-33cee994fedd": "50% 55%", "1759852692971-a2abc6799cbd": "35% 15%", "1581726707445-75cbe4efc586": "55% 40%", "1486887396153-fa416526c108": "50% 55%", "1791318554903-cc1ef4931528": "50% 35%", "1577896850561-dc005e5b5689": "50% 35%", "1600104197373-c07cc35e4f61": "90% 55%", "1753164597612-5e71b83fda91": "40% 40%", "1687293233471-187c8df1beef": "55% 35%", "1491841550275-ad7854e35ca6": "30% 55%", "1758691031958-29541f3207a5": "55% 30%", "1532789339108-2ebc484efbf1": "50% 40%", "1638776156474-9b989930d62d": "50% 70%", "1759272548449-7b689a81c8fb": "45% 35%", "1507537362848-9c7e70b7b5c1": "50% 40%", "1597056161974-458b172dac56": "72% 85%", "1520127877998-122c33e8eb38": "50% 35%", "1761839262867-af53d08b0eb5": "50% 45%", "1770564512417-2b903f44ab93": "50% 40%", "1578645096265-51bee68d32c1": "50% 50%", "1648221350871-e3ae3c8d0f58": "50% 45%", "1756982477661-107a1c72c8fd": "50% 40%", "1763478868195-1c61e84a6949": "60% 22%", "1667318993180-edfa9748fe42": "45% 22%", "1641867943064-51eb03c560b8": "50% 40%", "1604823981611-de758faeee43": "50% 30%", "1764173039543-f9f197744e1b": "50% 35%", "1569937703691-0f9b8cf21a25": "50% 35%", "1573497620053-ea5300f94f21": "50% 35%", "1758525861586-1c8c8e424dc8": "50% 30%", "1765307639918-a99f7f3d9f75": "50% 35%", "1687422810663-c316494f725a": "55% 40%", "1758599668429-121d54188b9c": "70% 30%", "1790008882005-6ea2c9b7e75a": "60% 45%", "1758274252296-a63b1d7d4bb8": "50% 40%", "1607748862156-7c548e7e98f4": "50% 30%", "1758599668178-d9716bbda9d5": "50% 30%", "1761839256545-4268b03606c0": "65% 35%", "1544928938-6852c1925194": "50% 22%", "1770096679916-2cd9c720d400": "40% 40%", "1772249541673-237a516d5c5e": "50% 65%", "1776267034802-0f5c5a0b1807": "50% 75%", "1626073738443-f69ddf7cf8fb": "50% 50%", "1614338577197-5812cb856df7": "50% 60%", "1660796334912-8ce8e9c2cff0": "45% 50%", "1758525226653-490405551ce9": "60% 50%", "1556488450-afb93ae98ac6": "50% 25%", "1758685733897-80154016629f": "15% 95%", "1600101829065-d91f0d9c200b": "50% 85%", "1769353086138-19ee65291a04": "40% 40%", "1758525747620-00284612bffc": "50% 20%", "1759354848721-e23a7f51305d": "50% 30%", "1777846880906-7fed39eef24f": "40% 5%", "1563062067-7700e1d9ae1d": "75% 40%", "1730127730383-ace76bc55d16": "60% 45%", "1559061542-7f9ef5f51b62": "30% 40%", "1787281587844-4a4d5f03d4de": "40% 40%", "1745265797426-8db5c22cf9e3": "50% 30%", "19894924": "50% 55%", "19894926": "50% 55%", "37276554": "45% 40%", "1778098682395-72ef2bcd0f50": "50% 55%", "1778098684640-4d5d959acbe2": "50% 60%", "13465573": "40% 75%", "18075662": "50% 50%", "41001189": "50% 45%", "8342278": "60% 40%", "20459084": "50% 40%", "1778098684034-67f3437781d4": "50% 60%", "1778098681471-ec432e0cf4db": "60% 60%", "6957113": "50% 30%", "7659543": "50% 35%", "7176137": "50% 40%", "10029828": "50% 35%", "7516571": "60% 30%", "10029310": "50% 35%", "34185205": "40% 35%", "34185235": "35% 30%", "11839979": "50% 35%", "6334769": "40% 30%", "6334779": "55% 40%", "5889956": "50% 45%", "7282773": "50% 30%", "38240025": "50% 40%", "37827733": "40% 30%", "37829293": "50% 25%", "37810243": "50% 40%", "40490251": "45% 35%"}};
 /* Noticias de la semana (18 y 19 nov 2026): informes, desarrollos web y posts. Generado por build_content.py. */
 window.MU_NEWS=[
+{
+"id": "ninas-legua",
+"post": "ninas-legua-2026-11-29",
+"fecha": "Domingo 29 de noviembre",
+"doc": "261129 Ninas de La Legua",
+"area": "ninez",
+"areas": [
+"ninez",
+"educacion",
+"pobreza"
+],
+"kw": [
+"niñ",
+"barrio",
+"violencia",
+"cultura",
+"arte",
+"folclor",
+"comunitari",
+"prevención"
+],
+"titulo": "Ir al colegio sin miedo a una bala",
+"img": "https://images.pexels.com/photos/7282773/pexels-photo-7282773.jpeg?auto=compress&cs=tinysrgb&w=1600",
+"img2": "https://images.pexels.com/photos/38240025/pexels-photo-38240025.jpeg?auto=compress&cs=tinysrgb&w=1600",
+"img3": "https://images.pexels.com/photos/37827733/pexels-photo-37827733.jpeg?auto=compress&cs=tinysrgb&w=1600",
+"orgs": [
+{
+"n": "Fundación Raipillan",
+"d": "Escuela de danza y música folclórica en la población La Legua desde 2004, fundada por la profesora Fabiola Salinas; programa psicosocial Bollén para niños y familias, y taller «Mujeres Violeta» para jefas de hogar. Más de 2.000 personas han pasado por sus programas. Se puede apadrinar una beca, donar o hacerse socio. San Joaquín, Región Metropolitana.",
+"w": "https://raipillan.cl/web/",
+"ig": "https://www.instagram.com/raipillan_oficial/"
+},
+{
+"n": "Fundación Don Bosco",
+"d": "Acompaña desde 1998 a niños, niñas, jóvenes y adultos en alta vulnerabilidad y exclusión social, con programas de calle, residencias y apoyo educativo. Recibe voluntarios, socios y donaciones. Región Metropolitana y otras regiones.",
+"w": "https://fundaciondonbosco.cl/voluntariado.html",
+"e": "comunicaciones@fundaciondonbosco.cl"
+},
+{
+"n": "Fundación Abrázame",
+"d": "Voluntariado de acompañamiento semanal a niños, niñas y adolescentes en residencias de protección, con preparación previa y compromiso de un año. Región Metropolitana, Valparaíso, O'Higgins y Biobío.",
+"w": "https://abrazame.cl/voluntariados",
+"ig": "https://www.instagram.com/fundacionabrazame/",
+"e": "hola@abrazame.cl"
+}
+],
+"bajada": "Hay niños en Chile que aprenden a reconocer el sonido de un balazo antes que el de un timbre de recreo. Qué le hace ese miedo a un niño que no participa en nada, cómo se descubrió y qué es lo que de verdad lo protege.",
+"noticia": "Ir al colegio sin miedo a una bala: la carta de un rector de La Legua",
+"blocks": [
+{
+"k": "p",
+"h": "En noviembre de 2026, el rector de un colegio de niñas en La Legua escribió a El Mercurio después de una tarde de disparos cerca de la escuela: las apoderadas sacaron a sus hijas a mitad de la jornada y otras no se atrevieron a salir a buscarlas. Ninguna niña resultó herida. Y sin embargo la pregunta de su carta es otra: qué les pasa a niñas que crecen pensando que encerrarse y suspender sus actividades por miedo es normal. Esa es la pregunta de fondo: el daño de la violencia armada no se mide solo en heridos, sino también en los niños que viven en alerta.",
+"src": "El Mercurio, Cuerpo A, pág. 2, carta «Estas niñas merecen un entorno seguro», Cristian Saldías Vejares, 29 de noviembre de 2026"
+},
+{
+"k": "q",
+"h": "¿Cómo podemos permitir que niñas y niños crezcan pensando que escuchar disparos, encerrarse o suspender sus actividades por miedo a perder la vida es parte de la normalidad?",
+"who": "Cristian Saldías, rector de la Escuela Laura Vicuña de San Joaquín"
+},
+{
+"k": "h",
+"h": "De dónde viene lo que sabemos"
+},
+{
+"k": "p",
+"h": "Durante mucho tiempo se pensó que lo que no se ve no daña: si un niño no fue herido ni presenció el crimen, estaba a salvo. Esa idea empezó a caer a fines de los años noventa, cuando un médico de una aseguradora de salud de California, Vincent Felitti, y un epidemiólogo de los Centros para el Control de Enfermedades de Estados Unidos, Robert Anda, preguntaron a miles de adultos por las experiencias difíciles de su infancia y cruzaron las respuestas con su salud.",
+"src": "Felitti, Anda y otros, «Relationship of Childhood Abuse and Household Dysfunction to Many of the Leading Causes of Death in Adults», American Journal of Preventive Medicine, 1998: https://doi.org/10.1016/S0749-3797(98)00017-8"
+},
+{
+"k": "p",
+"h": "El estudio, conocido como ACE (por sus siglas en inglés, «experiencias adversas en la infancia»), encuestó a más de 9.500 adultos. Quienes habían vivido cuatro o más de esas experiencias tenían entre cuatro y doce veces más riesgo de alcoholismo, consumo de drogas, depresión e intentos de suicidio que quienes no habían vivido ninguna. La adversidad de la infancia, concluyeron, no se queda en la infancia.",
+"src": "Felitti y otros, 1998"
+},
+{
+"k": "p",
+"h": "En los años siguientes, pediatras y neurocientíficos, entre ellos el equipo de Jack Shonkoff en la Universidad de Harvard, empezaron a explicar el mecanismo: por qué una experiencia de miedo repetida puede cambiar el cuerpo de un niño.",
+"src": "Shonkoff, Garner y otros, «The Lifelong Effects of Early Childhood Adversity and Toxic Stress», Pediatrics, 2012: https://doi.org/10.1542/peds.2011-2663"
+},
+{
+"k": "h",
+"h": "Qué es el estrés tóxico"
+},
+{
+"k": "p",
+"h": "Ante una amenaza, el cuerpo se prepara para defenderse: sube el pulso, se libera cortisol y adrenalina, la atención se estrecha. Eso es sano cuando dura poco y cuando un adulto cercano ayuda al niño a volver a la calma. Los especialistas distinguen tres tipos de estrés. El positivo es breve y se supera, como el primer día de clases. El tolerable es fuerte, pero se amortigua con apoyo, como la muerte de un abuelo. El tóxico es intenso, frecuente o prolongado, y ocurre sin un adulto que lo contenga.",
+"src": "Center on the Developing Child, Universidad de Harvard; Shonkoff y otros, Pediatrics, 2012"
+},
+{
+"k": "p",
+"h": "Un barrio donde las balaceras se repiten puede producir justamente ese tercer tipo: una alarma que se enciende una y otra vez y no termina de apagarse. El niño no necesita ver el disparo; basta con oírlo, con ver a su madre asustada, con que lo encierren en una sala o le prohíban salir a jugar.",
+"src": "Shonkoff y otros, Pediatrics, 2012"
+},
+{
+"k": "h",
+"h": "Qué le hace a un niño vivir cerca de la violencia"
+},
+{
+"k": "p",
+"h": "El estrés tóxico se nota primero en lo cotidiano: niños que duermen mal, que se sobresaltan con cualquier ruido, que no logran concentrarse, que reaccionan con rabia o se retraen. Con el tiempo, la alarma constante afecta las zonas del cerebro que sirven para aprender, recordar y controlar los impulsos, y deja huella en el sistema inmune y en el corazón.",
+"src": "Shonkoff y otros, Pediatrics, 2012"
+},
+{
+"k": "p",
+"h": "Eso tiene un costo directo en la escuela. Un niño en alerta no puede poner atención a una fracción ni a un dictado: su cuerpo está ocupado en sobrevivir. Por eso lo que describe la carta de La Legua no es solo un mal rato. Cada tarde de disparos, cada taller suspendido y cada jornada cortada a la mitad se suma a una carga que esas niñas llevan a la sala de clases.",
+"src": "El Mercurio, 29 de noviembre de 2026; Sharkey, PNAS, 2010"
+},
+{
+"k": "h",
+"h": "La evidencia más fuerte"
+},
+{
+"k": "p",
+"h": "El sociólogo Patrick Sharkey quiso medir ese efecto sin depender de lo que los niños contaran. Usó los datos de un gran estudio de familias de Chicago que tomaba pruebas de vocabulario y lectura a niños de distintos barrios en fechas que no dependían de lo que pasara en la calle. Así pudo comparar a niños del mismo barrio: unos dieron la prueba pocos días después de un homicidio ocurrido cerca de su casa, y otros, antes de que ocurriera.",
+"src": "Patrick Sharkey, «The acute effect of local homicides on children's cognitive performance», Proceedings of the National Academy of Sciences, 2010: https://doi.org/10.1073/pnas.1000690107"
+},
+{
+"k": "p",
+"h": "El resultado fue claro: los niños que rindieron la prueba en los días siguientes a un homicidio en su entorno obtuvieron puntajes notablemente más bajos, aunque no hubieran visto el crimen ni conocieran a la víctima. El efecto era mayor cuanto más cerca y más reciente era el hecho. La violencia del barrio, concluyó, se mete en la sala de clases aunque nadie la nombre.",
+"src": "Sharkey, PNAS, 2010"
+},
+{
+"k": "q",
+"h": "No podemos acostumbrarnos a esta realidad",
+"who": "Cristian Saldías, rector de la Escuela Laura Vicuña de San Joaquín"
+},
+{
+"k": "h",
+"h": "Qué se ha comprobado a largo plazo"
+},
+{
+"k": "p",
+"h": "El estudio ACE mostró que la huella de la adversidad temprana aparece décadas después, en la salud mental y física de los adultos. Investigaciones posteriores sobre violencia en los barrios encontraron algo parecido en la vida escolar y laboral: más ausentismo, más repitencia y menos años de estudio en los niños que crecen en los sectores más expuestos.",
+"src": "Felitti y otros, 1998; Patrick Sharkey, «Uneasy Peace», 2018"
+},
+{
+"k": "p",
+"h": "Sharkey sostiene que, en las ciudades de Estados Unidos, la caída de la violencia desde los años noventa explica parte de la mejora de los resultados escolares de los niños más pobres. Cuando un barrio se vuelve más seguro, no solo baja la cifra de víctimas: los niños vuelven a jugar en la calle, a ir a talleres por la tarde y a concentrarse en clases.",
+"src": "Patrick Sharkey, «Uneasy Peace», W. W. Norton, 2018"
+},
+{
+"k": "h",
+"h": "Qué marca la diferencia"
+},
+{
+"k": "p",
+"h": "El estrés tóxico no es un destino. Lo que más lo amortigua es una relación estable con un adulto que contiene: una madre, un profesor, un monitor, alguien que vuelve cada semana. Por eso los especialistas insisten en proteger a los adultos que cuidan, porque un adulto agotado o aterrado contiene menos.",
+"src": "Center on the Developing Child, Universidad de Harvard; Shonkoff y otros, Pediatrics, 2012"
+},
+{
+"k": "p",
+"h": "La comunidad también cuenta. En otro estudio, Sharkey y sus colegas analizaron más de 260 ciudades de Estados Unidos y encontraron que la llegada de organizaciones comunitarias que trabajan con jóvenes, en barrios y en la calle, explica una parte de la caída de los homicidios: donde se abrieron más de esas organizaciones, la violencia bajó más.",
+"src": "Sharkey, Torrats-Espinosa y Takyar, «Community and the Crime Decline: The Causal Effect of Local Nonprofits on Violent Crime», American Sociological Review, 2017: https://doi.org/10.1177/0003122417736289"
+},
+{
+"k": "p",
+"h": "Esa es la idea detrás del trabajo de grupos como la Fundación Raipillan en La Legua, que desde 2004 usa la danza y la música folclórica para dar a niños y jóvenes un lugar al que pertenecer. Un taller que se repite cada semana es, para un niño en alerta, un espacio donde el cuerpo puede bajar la guardia.",
+"src": "El Mostrador, 15 de julio de 2026"
+},
+{
+"k": "q",
+"h": "Nosotros llevamos años trabajando antes de que ese problema aparezca",
+"who": "Fabiola Salinas, fundadora de la Fundación Raipillan"
+},
+{
+"k": "h",
+"h": "Qué significa para Chile hoy"
+},
+{
+"k": "p",
+"h": "En 2024 murieron 51 niños, niñas y adolescentes por armas de fuego en Chile, y en 2025, al menos 31. Entre 2024 y agosto de 2026 fueron 98, casi todos adolescentes, y la Defensoría de la Niñez advierte que la violencia se concentra en pocos territorios. Detrás de cada una de esas muertes hay cientos de niños que no fueron heridos, pero que crecen en los mismos pasajes y oyen los mismos disparos.",
+"src": "Defensoría de la Niñez, citada por La Tercera (marzo de 2026) y CNN Chile (9 de septiembre de 2026)"
+},
+{
+"k": "dato",
+"d": "51",
+"h": "niños, niñas y adolescentes murieron por armas de fuego en Chile en 2024.",
+"src": "Defensoría de la Niñez, 2026"
+},
+{
+"k": "p",
+"h": "La respuesta de seguridad le corresponde al Estado, como pide el rector en su carta. Pero la evidencia muestra que hay otra parte que no depende de un ministerio: que esos niños tengan adultos estables, escuelas que no queden solas y espacios donde ser algo más que vecinos de una noticia policial. Ahí puede llegar cualquiera.",
+"src": "Defensoría de la Niñez; Sharkey y otros, 2017"
+}
+],
+"mas": [
+{
+"tipo": "Video",
+"t": "Niños viviendo bajo las balas en La Legua",
+"a": "24 Horas, TVN",
+"y": "2017, 5 min, en español",
+"d": "Nota que muestra la vida diaria de los niños de La Legua entre balaceras; es el mismo miedo que describe la carta del rector, casi diez años antes, y muestra que no es un episodio aislado.",
+"u": "https://www.youtube.com/watch?v=zwiCdGEnRxU"
+},
+{
+"tipo": "Video",
+"t": "RADAR LT: Raipillán busca la integración social de niños y niñas de La Legua a través del arte",
+"a": "La Tercera",
+"y": "2026, 14 min, en español",
+"d": "Conversación con Fabiola Salinas, fundadora de Raipillan, sobre cómo el folclor ayuda a prevenir e integrar a niños de la población; es la otra cara del barrio.",
+"u": "https://www.youtube.com/watch?v=7enDeLci41A"
+},
+{
+"tipo": "Video",
+"t": "El estrés tóxico perjudica el desarrollo saludable",
+"a": "Center on the Developing Child, Universidad de Harvard",
+"y": "2016, 2 min, en español",
+"d": "Animación que explica qué le pasa al cuerpo de un niño expuesto a una amenaza constante y por qué un adulto que lo contenga hace la diferencia.",
+"u": "https://www.youtube.com/watch?v=k_8m7AVgGKo"
+},
+{
+"tipo": "Video",
+"t": "How childhood trauma affects health across a lifetime",
+"a": "Nadine Burke Harris, TED",
+"y": "2014, 16 min, en inglés con subtítulos en español",
+"d": "La pediatra explica cómo la adversidad en la infancia, incluida la violencia del entorno, se mete en el cuerpo; ayuda a entender por qué el miedo de estas niñas importa a largo plazo.",
+"u": "https://www.ted.com/talks/nadine_burke_harris_how_childhood_trauma_affects_health_across_a_lifetime"
+},
+{
+"tipo": "Libro",
+"t": "The Deepest Well",
+"a": "Nadine Burke Harris",
+"y": "2018, en inglés",
+"d": "Cuenta cómo la adversidad temprana daña la salud y qué ayuda a revertirlo; da el marco médico de esta historia.",
+"u": "https://openlibrary.org/works/OL19354438W"
+},
+{
+"tipo": "Libro",
+"t": "Uneasy Peace",
+"a": "Patrick Sharkey",
+"y": "2018, en inglés",
+"d": "Muestra cómo la violencia en un barrio cambia la vida de los niños que crecen ahí y qué hicieron las comunidades que lograron bajarla.",
+"u": "https://openlibrary.org/works/OL19729668W"
+},
+{
+"tipo": "Estudio",
+"t": "The acute effect of local homicides on children's cognitive performance",
+"a": "Patrick Sharkey",
+"y": "2010, PNAS, en inglés",
+"d": "El estudio que mostró que un homicidio cerca de la casa baja los resultados de los niños en pruebas de lectura y vocabulario, aunque no lo hayan visto.",
+"u": "https://doi.org/10.1073/pnas.1000690107"
+},
+{
+"tipo": "Estudio",
+"t": "Community and the Crime Decline",
+"a": "Patrick Sharkey, Gerard Torrats-Espinosa y Delaram Takyar",
+"y": "2017, American Sociological Review, en inglés",
+"d": "Muestra que las organizaciones comunitarias ayudaron a bajar la violencia en las ciudades de Estados Unidos.",
+"u": "https://doi.org/10.1177/0003122417736289"
+}
+],
+"tags": [
+"#infancia",
+"#barrios",
+"#violencia",
+"#saludmentalinfantil",
+"#voluntariado",
+"#comunidad",
+"#cultura",
+"#folclor",
+"#historias",
+"#estrestoxico",
+"#LaLegua",
+"#barriosseguros"
+],
+"historia": {
+"p": [
+"Fabiola Salinas es profesora de educación básica y vecina de La Legua. En 2004 fundó la Agrupación Folclórica Raipillan, al alero de la parroquia San Cayetano, para los niños, jóvenes y adultos de la población que no encontraban espacio en las instituciones tradicionales, en especial los que habían dejado el colegio o no estudiaban ni trabajaban. Hoy la Fundación Raipillan usa la danza y la música folclórica como «herramienta de prevención, movilidad social y desarrollo humano»: más de 2.000 personas han pasado por sus programas, tiene más de 300 integrantes activos de 19 comunas, desde niños de tres años hasta personas mayores, más de 70 familias con hijos en la educación superior y un programa psicosocial, Bollén, que acompaña a niños y familias. En agosto de 2026 celebró 21 años con una gala en el Teatro Municipal de Santiago. «Muchas veces se habla de La Legua desde la violencia o el narcotráfico. Nosotros queremos mostrar otra realidad», dice.",
+"Avisar a Fabiola Salinas (vía raipillan.cl o @raipillan_oficial) antes de publicar."
+],
+"src": "El Mostrador, «De La Legua al Municipal: la cultura como herramienta de movilidad social para más de 2.000 personas», 15 de julio de 2026: https://www.elmostrador.cl/cultura/2026/07/15/de-la-legua-al-municipal-la-cultura-como-herramienta-de-movilidad-social-para-mas-de-2-000-personas/ · Radio Agricultura, Andrés Cortés, 8 de julio de 2026: https://www.radioagricultura.cl/entretencion/hoy-se-sale/de-la-legua-al-teatro-municipal-la-inspiradora-historia-de-fundacion-raipillan-que-transforma-vidas_20260708/ · Historia de la fundación en https://raipillan.cl/web/",
+"extra": ""
+},
+"ideas": [
+"Compartir una historia de lo que se construye en La Legua y otros barrios golpeados, no solo de las balas.",
+"Apadrinar una beca o un taller con un aporte mensual.",
+"Prestar un oficio o una habilidad a una organización del barrio (clases, reparaciones, transporte).",
+"Hacer un voluntariado semanal con niños, durante al menos un año."
+],
+"quePaso": [
+"Cristian Saldías Vejares, rector de la Escuela Laura Vicuña de San Joaquín, un colegio de niñas en la población La Legua, publicó una carta en El Mercurio tras un homicidio ocurrido en la población un viernes de noviembre de 2026. Cuenta que la comunidad escolar vivió «momentos de profunda angustia» por intensas ráfagas de disparos cerca del colegio: los apoderados empezaron a retirar a sus hijas durante la jornada, el colegio cerró sus talleres pastorales y resguardó a las niñas dentro de su salón, y muchas madres no se atrevieron a salir de sus casas a buscarlas por temor a una bala perdida.",
+"El rector pide «medidas concretas y sostenidas» a las autoridades y advierte que «las comunidades educativas no pueden quedar solas enfrentando una realidad que supera sus posibilidades de acción». Se pregunta cómo aceptar que niñas y niños crezcan pensando que escuchar disparos, encerrarse o suspender sus actividades es parte de la normalidad. La carta no da cifras de heridos ni de días de clases perdidos."
+],
+"origen": "El Mercurio, Cuerpo A, pág. 2, Cartas y Opinión, «Estas niñas merecen un entorno seguro», Cristian Saldías Vejares, rector de la Escuela Laura Vicuña de San Joaquín, domingo 29 de noviembre de 2026.",
+"iso": "2026-11-29"
+},
+{
+"id": "paes-primera-generacion",
+"post": "paes-primera-generacion-2026-11-29",
+"fecha": "Domingo 29 de noviembre",
+"doc": "261129 PAES primera generacion",
+"area": "educacion",
+"areas": [
+"educacion",
+"discapacidad",
+"pobreza"
+],
+"kw": [
+"educación",
+"escolar",
+"preuniversitario",
+"universi",
+"mentor",
+"tutor",
+"jóvenes",
+"reforzamiento"
+],
+"titulo": "El primero de su familia",
+"img": "https://images.pexels.com/photos/37829293/pexels-photo-37829293.jpeg?auto=compress&cs=tinysrgb&w=1600",
+"img2": "https://images.pexels.com/photos/37810243/pexels-photo-37810243.jpeg?auto=compress&cs=tinysrgb&w=1600",
+"img3": "https://images.pexels.com/photos/40490251/pexels-photo-40490251.jpeg?auto=compress&cs=tinysrgb&w=1600",
+"orgs": [
+{
+"n": "Corporación Formando Chile",
+"d": "Preuniversitario gratuito EFIES para estudiantes de liceos vulnerables (175 estudiantes en 2026), mentorías con voluntarios para niños de 3° básico a II° medio en grupos de tres, y tutorías para estudiantes de primer y segundo año de educación superior. Postulaciones de voluntarios abiertas. Recoleta, Región Metropolitana, y Valparaíso.",
+"w": "https://formandochile.cl/voluntariado1/",
+"e": "contacto@formandochile.cl"
+},
+{
+"n": "Enseña Chile",
+"d": "Forma a profesionales para hacer clases durante dos años en escuelas vulnerables; se puede postular como profesor, hacerse socio o donar. Varias regiones.",
+"w": "https://ensenachile.cl/postula/"
+},
+{
+"n": "Fundación Mis Talentos",
+"d": "Educación y trabajo inclusivos para jóvenes con discapacidad, con un programa de transición que los conecta con estudios y empleo. Recibe donaciones. Santiago, alcance nacional.",
+"w": "https://mistalentos.cl"
+},
+{
+"n": "Fundación Luz",
+"d": "Rehabilitación e inclusión de personas con discapacidad visual; en 2026 hizo un ensayo PAES para estudiantes ciegos o con baja visión. Recibe donaciones. Santiago.",
+"w": "https://fundacionluz.cl"
+}
+],
+"bajada": "Para muchos jóvenes de liceos vulnerables, la PAES no es la única prueba: también lo es entender un sistema de admisión que nadie en su casa recorrió antes. Por qué la información y el acompañamiento deciden tanto como el puntaje, y qué ha demostrado la investigación.",
+"noticia": "El primero de su familia: lo que no saben quienes rinden la PAES desde un liceo vulnerable",
+"blocks": [
+{
+"k": "p",
+"h": "A días de la PAES de noviembre de 2026, una encuesta de Formando Chile a 2.562 estudiantes de liceos con alta vulnerabilidad mostró que solo uno de cada tres sabe cuál es el puntaje mínimo para postular a la universidad y que casi la mitad cree, sin razón, que la gratuidad exige un puntaje. Ninguno de esos datos habla de capacidad: hablan de información. La pregunta de fondo es por qué un joven que estudia un año entero puede quedarse fuera por no saber cómo usar su puntaje, y qué cambia cuando alguien se lo explica.",
+"src": "El Mercurio, Cuerpo A, pág. 24, 29 de noviembre de 2026; El Mostrador, 15 de junio de 2026"
+},
+{
+"k": "q",
+"h": "Un estudiante puede prepararse un año entero para la PAES y aun así quedar fuera por no saber cómo usar su puntaje",
+"who": "Pablo Hormazábal, director ejecutivo de Formando Chile"
+},
+{
+"k": "h",
+"h": "De dónde viene el tema"
+},
+{
+"k": "p",
+"h": "Durante décadas se pensó que la desigualdad en el acceso a la universidad se explicaba casi solo por los puntajes y la plata. A fines de los años 2000, tres investigadores estadounidenses, William Bowen, Matthew Chingos y Michael McPherson, revisaron las trayectorias de cientos de miles de estudiantes de universidades públicas y encontraron otra cosa: muchos alumnos de familias de bajos ingresos con buenas notas postulaban a instituciones menos exigentes que las que podían alcanzar, o no postulaban. Lo llamaron «undermatching»: quedar por debajo de lo que el propio mérito permitía.",
+"src": "Bowen, Chingos y McPherson, «Crossing the Finish Line», Princeton University Press, 2009: https://openlibrary.org/works/OL21444764W"
+},
+{
+"k": "p",
+"h": "Unos años después, Caroline Hoxby, de Stanford, y Christopher Avery, de Harvard, buscaron a los estudiantes de bajos ingresos con puntajes de excelencia en todo Estados Unidos. Descubrieron que eran muchos más de lo que las universidades creían y que la mayoría no postulaba a ninguna institución selectiva, aunque habrían tenido becas que las hacían más baratas que la opción local. No les faltaba talento: vivían lejos de quienes sabían cómo funcionaba el sistema.",
+"src": "Hoxby y Avery, «The Missing \"One-Offs\": The Hidden Supply of High-Achieving, Low-Income Students», Brookings Papers on Economic Activity, 2013: https://doi.org/10.1353/eca.2013.0000"
+},
+{
+"k": "h",
+"h": "Qué significa ser primera generación"
+},
+{
+"k": "p",
+"h": "Un estudiante de primera generación es el primero de su familia en llegar a la educación superior. En la encuesta de Formando Chile, el 43% podría serlo. Para ellos, postular no es solo rendir una prueba: es descifrar puntajes ponderados, plazos, becas, créditos, sedes y carreras sin tener en la casa a nadie que ya lo haya hecho.",
+"src": "Formando Chile, 2026, en El Mercurio, 29 de noviembre de 2026"
+},
+{
+"k": "p",
+"h": "Los sociólogos llaman «capital cultural» a ese saber que no se enseña en clases y que se hereda: cómo se habla con un profesor, qué significa una sigla, a quién se le pregunta. Quien lo trae de su casa avanza sin notarlo. Quien no lo tiene puede creer que la falla es suya.",
+"src": "Anthony Abraham Jack, «The Privileged Poor», Harvard University Press, 2019"
+},
+{
+"k": "dato",
+"d": "43%",
+"h": "de los estudiantes de liceos vulnerables encuestados podría ser la primera generación de su familia en la educación superior.",
+"src": "Formando Chile, 4ª Encuesta de Estudiantes y Acceso a la Educación Superior, 2026"
+},
+{
+"k": "h",
+"h": "Por qué pasa"
+},
+{
+"k": "p",
+"h": "La información existe: está en las páginas del Demre, del Mineduc y de cada institución. El problema es que está dispersa, cambia de un año a otro y supone que el estudiante sabe qué buscar. En Chile, además, muchos jóvenes de sectores vulnerables estudian en liceos técnico-profesionales, más orientados al trabajo que a seguir estudiando, y la orientación vocacional suele recaer en una sola persona por colegio.",
+"src": "Mario Sobarzo y Pablo Hormazábal, en El Mercurio, 29 de noviembre de 2026"
+},
+{
+"k": "p",
+"h": "Las universidades tampoco van a buscarlos. El académico Cristóbal Villalobos, de la Universidad Católica, lo resume así: muchos jóvenes pisan una universidad por primera vez el día que entran. Para los estudiantes con discapacidad se suma otra capa: los ajustes para rendir la prueba existen, pero el trámite es engorroso, y la accesibilidad que promete una institución no siempre existe en la sede de la carrera.",
+"src": "El Mercurio, Cuerpo A, pág. 24, 29 de noviembre de 2026"
+},
+{
+"k": "q",
+"h": "Todavía hay mucha gente que la primera vez que pone un pie en la universidad es cuando entra",
+"who": "Cristóbal Villalobos, Universidad Católica"
+},
+{
+"k": "h",
+"h": "La evidencia más fuerte"
+},
+{
+"k": "p",
+"h": "El experimento más citado se hizo en 2008 en Ohio y Carolina del Norte. Un equipo de economistas, entre ellos Eric Bettinger y Philip Oreopoulos, se asoció con H&R Block, una cadena de oficinas que ayuda a las familias a declarar impuestos. A familias de ingresos bajos elegidas al azar, los funcionarios les ofrecieron llenar en ese momento el formulario de ayuda estudiantil para sus hijos, en unos diez minutos. A otro grupo solo le entregaron información sobre cuánta ayuda podían recibir.",
+"src": "Bettinger, Long, Oreopoulos y Sanbonmatsu, «The Role of Application Assistance and Information in College Decisions», Quarterly Journal of Economics, 2012: https://doi.org/10.1093/qje/qjs017"
+},
+{
+"k": "p",
+"h": "Los resultados fueron muy distintos. Los hijos de las familias que recibieron ayuda para hacer el trámite se matricularon más en la educación superior y siguieron estudiando en los años siguientes. Los del grupo que solo recibió información no cambiaron. La lección es incómoda y útil a la vez: no basta con publicar los datos; lo que cambia la decisión es que alguien se siente al lado y ayude a hacerlo.",
+"src": "Bettinger y otros, 2012"
+},
+{
+"k": "h",
+"h": "Qué se ha comprobado a largo plazo"
+},
+{
+"k": "p",
+"h": "Entrar no es lo mismo que terminar. Bowen, Chingos y McPherson mostraron que los estudiantes que quedan por debajo de sus posibilidades tienen menos probabilidades de titularse que compañeros con el mismo rendimiento que llegan a instituciones más exigentes. La decisión de dónde postular, tomada a los 17 años y muchas veces a ciegas, pesa años después.",
+"src": "Bowen, Chingos y McPherson, 2009"
+},
+{
+"k": "p",
+"h": "Anthony Abraham Jack, sociólogo de Harvard, siguió a estudiantes de primera generación ya dentro de la universidad y encontró que sus dificultades rara vez eran académicas: no saber que se puede ir a ver a un profesor, no pedir ayuda a tiempo, sentirse fuera de lugar. Lo mismo que describen los expertos chilenos como la «rendija» de la transición.",
+"src": "Anthony Abraham Jack, «The Privileged Poor», 2019; Viviana Cortés, en El Mercurio, 29 de noviembre de 2026"
+},
+{
+"k": "h",
+"h": "Qué marca la diferencia"
+},
+{
+"k": "p",
+"h": "La investigación coincide en que lo que más ayuda es una persona: un mentor o tutor que conoce al estudiante y lo acompaña en el proceso. Scott Carrell y Bruce Sacerdote evaluaron un programa de mentorías en colegios de New Hampshire, en Estados Unidos, que asignaba al azar a estudiantes que dudaban de seguir estudiando un mentor universitario que los ayudaba con la postulación. Entre las mujeres, el programa aumentó de forma importante la matrícula en la educación superior; los autores concluyeron que funcionaba porque reemplazaba el apoyo que esos jóvenes no tenían en su casa.",
+"src": "Carrell y Sacerdote, «Why Do College-Going Interventions Work?», American Economic Journal: Applied Economics, 2017: https://doi.org/10.1257/app.20150530"
+},
+{
+"k": "p",
+"h": "En Chile hay programas que hacen eso. Formando Chile tiene un preuniversitario gratuito, EFIES, con 175 estudiantes en 2026, mentorías con voluntarios para niños de 3° básico a II° medio en grupos de tres y tutorías para estudiantes de primer y segundo año. La Subsecretaría de Educación Superior y la Teletón firmaron en noviembre de 2026 un convenio para orientar a jóvenes con discapacidad en la admisión.",
+"src": "formandochile.cl, noviembre de 2026; El Mercurio, 29 de noviembre de 2026"
+},
+{
+"k": "q",
+"h": "Necesitamos que alguien nos guíe y nos ayude a elegir la carrera y durante el proceso de ingreso a la universidad",
+"who": "Ángel Flores, estudiante y paciente de la Teletón"
+},
+{
+"k": "h",
+"h": "Qué significa para Chile hoy"
+},
+{
+"k": "p",
+"h": "Más de 300 mil personas rinden la PAES de noviembre de 2026, una cifra récord, y 16.674 lo hacen con ajustes por discapacidad. Las brechas de información de los liceos vulnerables llevan cuatro años midiéndose casi iguales. Cada estudiante que no postula por no entender el sistema es talento que el país pierde.",
+"src": "El Mercurio, 29 de noviembre de 2026; Formando Chile, 2026"
+},
+{
+"k": "dato",
+"d": "1",
+"h": "de cada 3 estudiantes de liceos con alta vulnerabilidad sabe cuál es el puntaje mínimo para postular a la universidad.",
+"src": "Formando Chile, 2026"
+},
+{
+"k": "p",
+"h": "Parte de la solución le toca al Estado, a los colegios y a las universidades: información más simple, orientadores y puertas abiertas. Pero la evidencia muestra que la ayuda que más mueve la aguja es la de una persona que ya pasó por ahí y se sienta al lado a explicar. Esa persona puede ser cualquiera que haya postulado alguna vez.",
+"src": "Bettinger y otros, 2012; Carrell y Sacerdote, 2017"
+}
+],
+"mas": [
+{
+"tipo": "Video",
+"t": "EFIES 2026: 175 estudiantes culminan su preparación junto a Itaú y Formando Chile",
+"a": "Corporación Formando Chile",
+"y": "2026, 3 min, en español",
+"d": "Muestra el cierre del preuniversitario gratuito de Formando Chile con estudiantes de tercero y cuarto medio; son los jóvenes a los que se aplicó la encuesta de esta historia.",
+"u": "https://www.youtube.com/watch?v=dvA1CgWFr80"
+},
+{
+"tipo": "Video",
+"t": "Esfuerzo y perseverancia: las historias que marcaron los resultados de la PAES 2025",
+"a": "CHV Noticias",
+"y": "2026, 9 min, en español",
+"d": "Tres estudiantes con puntajes nacionales cuentan el esfuerzo que hay detrás; muestra lo que está en juego en esta prueba.",
+"u": "https://www.youtube.com/watch?v=Iz2fNcGQwbw"
+},
+{
+"tipo": "Video",
+"t": "Ser la primera generación universitaria en su familia",
+"a": "Universidad de los Andes",
+"y": "2019, 1 min, en español",
+"d": "Miguel Rojas, el primero de su familia en la educación superior, cuenta cómo una beca le cambió la vida; pone rostro al 43% de la encuesta.",
+"u": "https://www.youtube.com/watch?v=bHWt0oeUeM0"
+},
+{
+"tipo": "Libro",
+"t": "The Privileged Poor",
+"a": "Anthony Abraham Jack",
+"y": "2019, en inglés",
+"d": "Cuenta qué viven los estudiantes de primera generación al llegar a la universidad y por qué la información y las redes pesan tanto como el puntaje.",
+"u": "https://openlibrary.org/works/OL20157332W"
+},
+{
+"tipo": "Libro",
+"t": "Crossing the Finish Line",
+"a": "William Bowen, Matthew Chingos y Michael McPherson",
+"y": "2009, en inglés",
+"d": "El estudio que mostró que muchos estudiantes de bajos ingresos con buen rendimiento postulan por debajo de sus posibilidades.",
+"u": "https://openlibrary.org/works/OL21444764W"
+},
+{
+"tipo": "Estudio",
+"t": "The Role of Application Assistance and Information in College Decisions",
+"a": "Eric Bettinger y otros",
+"y": "2012, Quarterly Journal of Economics, en inglés",
+"d": "El experimento de H&R Block: ayudar a hacer el trámite aumentó la matrícula; dar solo información, no.",
+"u": "https://doi.org/10.1093/qje/qjs017"
+},
+{
+"tipo": "Estudio",
+"t": "Why Do College-Going Interventions Work?",
+"a": "Scott Carrell y Bruce Sacerdote",
+"y": "2017, American Economic Journal: Applied Economics, en inglés",
+"d": "Evalúa un programa de mentorías que aumentó la matrícula en la educación superior al reemplazar el apoyo que faltaba en casa.",
+"u": "https://doi.org/10.1257/app.20150530"
+},
+{
+"tipo": "Reportaje",
+"t": "2 de cada 3 estudiantes vulnerables desconocen puntaje mínimo para postular a universidades",
+"a": "El Mostrador",
+"y": "2026",
+"d": "Resume la encuesta de Formando Chile, incluido el dato de que el 45% cree que la gratuidad exige puntaje.",
+"u": "https://www.elmostrador.cl/noticias/pais/2026/06/15/2-de-cada-3-estudiantes-vulnerables-desconocen-puntaje-minimo-para-postular-a-universidades/"
+}
+],
+"tags": [
+"#educacion",
+"#PAES",
+"#primerageneracion",
+"#mentorias",
+"#voluntariado",
+"#fundaciones",
+"#inclusion",
+"#historias",
+"#accesoeducacionsuperior",
+"#orientacionvocacional",
+"#gratuidad"
+],
+"historia": {
+"p": [
+"Ángel Flores tiene 22 años, estudia Química y Farmacia en la Universidad Bernardo O'Higgins y es paciente de la Teletón desde los seis años. Unas mutaciones genéticas le provocan dolores intensos y le dificultan moverse. Rindió la PAES dos veces; la segunda, con tiempo adicional y la posibilidad de hacer una pausa, gracias a los ajustes para personas con discapacidad. Dice que en la prueba «se ha hecho un muy buen trabajo», pero que el desafío viene de antes: faltaba días enteros al colegio para ir a terapias y controles, y sin un preuniversitario habría llegado «con mucha deficiencia de materias». Al postular descubrió que algunas universidades que se dicen accesibles no lo son en la sede de su carrera. «A uno le dicen \"estudia lo que quieras, que nada te detenga\", y eso está súper bien, pero también necesitamos que alguien nos guíe y nos ayude a elegir la carrera y durante el proceso de ingreso a la universidad».",
+"Avisar a Ángel Flores (vía Fundación Teletón) antes de publicar."
+],
+"src": "El Mercurio, Cuerpo A, pág. 24, «Expertos destacan avances sobre inclusión en la PAES, pero advierten desafíos pendientes», Janina Marcano, domingo 29 de noviembre de 2026.",
+"extra": ""
+},
+"ideas": [
+"Preguntarle a alguien que rinde la PAES cómo va a postular y revisarlo juntos.",
+"Compartir información confiable sobre gratuidad y postulación con alguien que la necesita.",
+"Hacer una charla sobre tu carrera o tu oficio en un liceo.",
+"Ser mentor o tutor voluntario de un estudiante durante un año."
+],
+"quePaso": [
+"Más de 300 mil personas rinden la PAES Regular entre el 30 de noviembre y el 2 de diciembre de 2026, con récord de inscritos. El Mercurio publicó los resultados de la 4ª Encuesta de Estudiantes y Acceso a la Educación Superior de Formando Chile, aplicada a 2.562 alumnos de tercero y cuarto medio de colegios con un Índice de Vulnerabilidad Escolar superior al 80% en las regiones Metropolitana, de Valparaíso, O'Higgins, Biobío y La Araucanía: solo el 33% conoce el puntaje mínimo para postular a las universidades del Sistema de Acceso (30% entre quienes rinden este año), solo el 36% sabe que la gratuidad no se pierde automáticamente al reprobar ramos y apenas el 26% sabe que los CFT e IP tienen sus propios procesos y calendarios. El 73% cree conocer las carreras e instituciones, pero solo el 40% responde bien sobre ellas, y el 43% podría ser la primera generación de su familia en llegar a la educación superior. «Un estudiante puede prepararse un año entero para la PAES y aun así quedar fuera por no saber cómo usar su puntaje», dice Pablo Hormazábal, director ejecutivo de Formando Chile.",
+"En la misma página, el diario cuenta los avances en inclusión de la prueba: 16.674 personas con discapacidad o necesidades educativas especiales tienen ajustes aprobados para rendir la PAES de admisión 2027 (10.658 rindieron con ajustes en 2024 y más de 16 mil en 2025), y en 2026 hay 22.905 estudiantes con discapacidad matriculados en la educación superior, 30,5% más que el año anterior. La Subsecretaría de Educación Superior y la Teletón firmaron un convenio de orientación y acompañamiento. Los expertos coinciden en que el problema ya no es rendir la prueba, sino la preparación previa y el paso a la universidad."
+],
+"origen": "El Mercurio, Cuerpo A, pág. 24, Educación, «Las brechas de información pueden dejar fuera de la educación superior a jóvenes de colegios vulnerables», C. González, y «Expertos destacan avances sobre inclusión en la PAES, pero advierten desafíos pendientes», Janina Marcano, domingo 29 de noviembre de 2026 (anunciado en la portada, A1). El Mostrador, «2 de cada 3 estudiantes vulnerables desconocen puntaje mínimo para postular a universidades», 15 de junio de 2026: https://www.elmostrador.cl/noticias/pais/2026/06/15/2-de-cada-3-estudiantes-vulnerables-desconocen-puntaje-minimo-para-postular-a-universidades/",
+"iso": "2026-11-29"
+},
 {
 "id": "ninos-hospital",
 "post": "ninos-hospital-2026-11-28",

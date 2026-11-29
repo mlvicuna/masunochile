@@ -2474,6 +2474,264 @@ Cada vez que le compras a alguien como Elizabeth, ese sueño queda más cerca. �
    "note": "<b>Sticker de enlace</b> a Seguridad y justicia → Reinserción social."
   }
  ]
+},
+
+/* ===== Domingo 29 de noviembre de 2026 ===== */
+{
+ "id": "ninas-legua-2026-11-29",
+ "fecha": "2026-11-29",
+ "dia": "Dom 29 nov",
+ "hl": "Barrios",
+ "titulo": "Ir al colegio sin miedo a una bala",
+ "sub": "El Mercurio, Cuerpo A, pág. 2, carta «Estas niñas merecen un entorno seguro», Cristian Saldías, rector de la Escuela Laura Vicuña de San Joaquín, domingo 29 · Historia: Fabiola Salinas, fundadora de Raipillan en La Legua",
+ "tema": "seguridad-y-justicia",
+ "subtema": "barrios-seguros-y-prevencion",
+ "publicar": true,
+ "posts": [
+  {
+   "tipo": "La noticia",
+   "slides": [
+    {
+     "c": "photo",
+     "img": "https://cdn.stocksnap.io/img-thumbs/960w/street-alley_I5NUBCSVEP.jpg",
+     "pos": "center 50%",
+     "h": "<div class=\"qt\">«¿Cómo podemos aceptar que una madre tenga miedo de salir a buscar a su hija al colegio?»</div><div class=\"gap\"></div><div class=\"s\">Cristian Saldías, rector de una escuela de niñas en San Joaquín, en una carta a El Mercurio.</div><div class=\"swipe\">→</div>"
+    },
+    {
+     "c": "cream",
+     "h": "<div class=\"k\">Pasó en La Legua, un viernes de noviembre.</div><div class=\"gap\"></div><div class=\"m\">Hubo ráfagas de disparos cerca del colegio. Las apoderadas retiraron a sus hijas a mitad de la jornada. Otras no se atrevieron a salir de la casa para ir a buscarlas.</div>"
+    },
+    {
+     "c": "ink",
+     "h": "<div class=\"num\">51</div><div class=\"gap\"></div><div class=\"m\">niños, niñas y adolescentes murieron por armas de fuego en Chile en 2024.</div><div class=\"gap\"></div><div class=\"s\">Defensoría de la Niñez, 2026.</div>"
+    },
+    {
+     "c": "white",
+     "h": "<div class=\"k\">El miedo también se aprende.</div><div class=\"gap\"></div><div class=\"m\">Un niño que crece oyendo balazos vive en alerta: le cuesta dormir, concentrarse y confiar. No es falta de ganas. Es su cuerpo intentando protegerlo.</div>"
+    },
+    {
+     "c": "orange",
+     "h": "<div class=\"eb\">Haz esto hoy</div><div class=\"m\">Escríbele a una organización que trabaja con niños en un barrio golpeado y pregúntale qué necesita.</div>"
+    },
+    {
+     "c": "blue",
+     "h": "<div class=\"k\">En La Legua hay quienes llevan veinte años abriendo otra puerta.</div><div class=\"gap\"></div><div class=\"m o\">Quiénes son y cómo apoyarlos: link en la bio.</div>"
+    }
+   ],
+   "cap": "«¿Cómo podemos aceptar que una madre tenga miedo de salir a buscar a su hija al colegio?». Lo escribió Cristian Saldías, rector de la Escuela Laura Vicuña de San Joaquín, en una carta a El Mercurio.\n\nPasó en La Legua: hubo ráfagas de disparos cerca del colegio y las apoderadas retiraron a sus hijas a mitad de la jornada. Otras no se atrevieron a salir de la casa para ir a buscarlas.\n\nEn 2024, 51 niños, niñas y adolescentes murieron por armas de fuego en Chile (Defensoría de la Niñez). Y muchos más crecen oyendo balazos. El miedo también se aprende: vivir en alerta cuesta sueño, concentración y confianza.\n\nHaz esto hoy: escríbele a una organización que trabaja con niños en un barrio golpeado y pregúntale qué necesita.\n\nEn La Legua hay quienes llevan veinte años abriendo otra puerta. Quiénes son y cómo apoyarlos, en el link de la bio.\n\n#infancia #barrios #violencia #saludmentalinfantil #MásUno"
+  },
+  {
+   "tipo": "Ideas",
+   "slides": [
+    {
+     "c": "photo",
+     "img": "https://cdn.stocksnap.io/img-thumbs/960w/rain-window_UL48EW7VNB.jpg",
+     "pos": "center 50%",
+     "tint": 1,
+     "h": "<div class=\"eb\">Ideas</div><div class=\"k\">No vives en La Legua. Igual puedes hacer algo.</div><div class=\"gap\"></div><div class=\"m\">Cuatro formas, de la más chica a la más grande.</div><div class=\"swipe\">→</div>"
+    },
+    {
+     "c": "cream",
+     "h": "<div class=\"num\" style=\"font-size:12cqw\">1</div><div class=\"k\">Cuenta la otra historia.</div><div class=\"gap\"></div><div class=\"m\">Comparte algo de lo que se construye en esos barrios, no solo las balas. El estigma también cierra puertas.</div>"
+    },
+    {
+     "c": "ink",
+     "h": "<div class=\"num\" style=\"font-size:12cqw\">2</div><div class=\"k\">Apadrina un taller.</div><div class=\"gap\"></div><div class=\"m\">Un aporte mensual paga clases de música o danza para un niño del barrio.</div>"
+    },
+    {
+     "c": "white",
+     "h": "<div class=\"num\" style=\"font-size:12cqw\">3</div><div class=\"k\">Presta tu oficio.</div><div class=\"gap\"></div><div class=\"m\">Clases, reparaciones, transporte a una presentación: las organizaciones de barrio siempre necesitan manos.</div>"
+    },
+    {
+     "c": "orange",
+     "h": "<div class=\"num\" style=\"font-size:12cqw\">4</div><div class=\"k\">Sé un adulto que vuelve.</div><div class=\"gap\"></div><div class=\"m\">Un voluntariado semanal con niños, durante un año. Pocas cosas protegen tanto como alguien que no se va.</div>"
+    },
+    {
+     "c": "blue",
+     "h": "<div class=\"k\">Organizaciones que reciben ayuda en barrios como La Legua.</div><div class=\"gap\"></div><div class=\"m o\">Están en la web: link en la bio.</div>"
+    }
+   ],
+   "cap": "No vives en La Legua. Igual puedes hacer algo. Cuatro ideas, de la más chica a la más grande:\n\n1. Cuenta la otra historia: comparte lo que se construye en esos barrios, no solo las balas. El estigma también cierra puertas.\n2. Apadrina un taller: un aporte mensual paga clases de música o danza para un niño del barrio.\n3. Presta tu oficio: clases, reparaciones, transporte a una presentación.\n4. Sé un adulto que vuelve: un voluntariado semanal con niños, durante un año.\n\nOrganizaciones que reciben ayuda en barrios como La Legua, en el link de la bio.\n\n#infancia #barrios #voluntariado #comunidad #MásUno"
+  },
+  {
+   "tipo": "Una historia",
+   "slides": [
+    {
+     "c": "photo",
+     "img": "https://cdn.stocksnap.io/img-thumbs/960w/playing-guitar_YIKOABFGJF.jpg",
+     "pos": "center 45%",
+     "h": "<div class=\"eb\">Una historia</div><div class=\"k\">Una profesora de La Legua abrió otra sala de clases.</div><div class=\"gap\"></div><div class=\"m\">Sin pupitres. Con guitarras y bailes folclóricos.</div><div class=\"swipe\">→</div>"
+    },
+    {
+     "c": "cream",
+     "h": "<div class=\"m\">Fabiola Salinas es profesora básica y vecina de La Legua.</div><div class=\"gap\"></div><div class=\"k\">En 2004 fundó Raipillan, al alero de la parroquia San Cayetano.</div>"
+    },
+    {
+     "c": "ink",
+     "h": "<div class=\"k\">Buscó a los que nadie estaba buscando.</div><div class=\"gap\"></div><div class=\"m\">Niños y jóvenes que habían dejado el colegio, que no estudiaban ni trabajaban. Les ofreció un lugar: ensayar, bailar, subirse a un escenario.</div>"
+    },
+    {
+     "c": "white",
+     "h": "<div class=\"num\">+2.000</div><div class=\"gap\"></div><div class=\"m\">personas han pasado por sus talleres. Más de 70 familias tienen hoy un hijo en la educación superior.</div><div class=\"gap\"></div><div class=\"s\">El Mostrador, julio de 2026.</div>"
+    },
+    {
+     "c": "ink",
+     "h": "<div class=\"qt\">«Muchas veces se habla de La Legua desde la violencia o el narcotráfico. Nosotros queremos mostrar otra realidad».</div><div class=\"gap\"></div><div class=\"s\">Fabiola Salinas, en El Mostrador, 2026.</div>"
+    },
+    {
+     "c": "orange",
+     "h": "<div class=\"k\">Un niño que ensaya cada semana tiene un lugar al que pertenecer.</div><div class=\"gap\"></div><div class=\"m o\">¿Qué taller de tu infancia te sostuvo? Apadrina uno: link en la bio.</div>"
+    }
+   ],
+   "cap": "Una profesora de La Legua abrió otra sala de clases: sin pupitres, con guitarras y bailes folclóricos.\n\nFabiola Salinas es profesora básica y vecina de la población. En 2004 fundó Raipillan, al alero de la parroquia San Cayetano, para los niños y jóvenes que habían dejado el colegio y que nadie estaba buscando. Les ofreció un lugar: ensayar, bailar, subirse a un escenario. Más de 2.000 personas han pasado por sus talleres y más de 70 familias tienen hoy un hijo en la educación superior (El Mostrador, 2026).\n\n«Muchas veces se habla de La Legua desde la violencia o el narcotráfico. Nosotros queremos mostrar otra realidad», dice.\n\nUn niño que ensaya cada semana tiene un lugar al que pertenecer. ¿Qué taller de tu infancia te sostuvo? Apadrina uno: link en la bio.\n\n#barrios #cultura #folclor #historias #MásUno"
+  }
+ ],
+ "stories": [
+  {
+   "c": "ink",
+   "h": "<div class=\"k\">¿Alguna vez te dio miedo ir a buscar a alguien al colegio?</div><div class=\"poll\"><div>Sí</div><div>Nunca</div></div>",
+   "note": "<b>Encuesta.</b> Abre la conversación antes del post."
+  },
+  {
+   "c": "cream",
+   "light": 1,
+   "h": "<div class=\"ask\"><b>¿Qué taller o actividad de tu infancia te dio un lugar al que pertenecer?</b><span>Escribe algo…</span></div>",
+   "note": "<b>Caja de preguntas.</b> Las respuestas sirven para un post sobre talleres en los barrios."
+  },
+  {
+   "c": "ink",
+   "h": "<div class=\"k\">Apadrina un taller para un niño de La Legua</div><div class=\"link\">🔗 Barrios seguros y prevención</div>",
+   "note": "<b>Sticker de enlace</b> a Seguridad y justicia → Barrios seguros y prevención."
+  }
+ ]
+},
+{
+ "id": "paes-primera-generacion-2026-11-29",
+ "fecha": "2026-11-29",
+ "dia": "Dom 29 nov",
+ "hl": "Educación",
+ "titulo": "El primero de su familia",
+ "sub": "El Mercurio, Cuerpo A, pág. 24, «Las brechas de información pueden dejar fuera de la educación superior a jóvenes de colegios vulnerables» y «Expertos destacan avances sobre inclusión en la PAES…», domingo 29 · Historia: Ángel Flores, estudiante y paciente de la Teletón",
+ "tema": "jovenes-y-adolescencia",
+ "subtema": "mentorias-y-proyecto-de-vida",
+ "publicar": true,
+ "posts": [
+  {
+   "tipo": "La noticia",
+   "slides": [
+    {
+     "c": "photo",
+     "img": "https://cdn.stocksnap.io/img-thumbs/960w/student-school_1KOT8HDPAX.jpg",
+     "pos": "center 50%",
+     "h": "<div class=\"k\">Verdadero o falso:</div><div class=\"gap\"></div><div class=\"m\">«Para tener gratuidad necesitas un puntaje mínimo en la PAES».</div><div class=\"swipe\">→</div>"
+    },
+    {
+     "c": "ink",
+     "h": "<div class=\"num\" style=\"font-size:14cqw\">Falso</div><div class=\"gap\"></div><div class=\"m\">La gratuidad depende de la situación socioeconómica de la familia. Pero el 45% de los estudiantes de liceos vulnerables cree que sí.</div><div class=\"gap\"></div><div class=\"s\">Formando Chile, encuesta a 2.562 estudiantes, 2026.</div>"
+    },
+    {
+     "c": "cream",
+     "h": "<div class=\"num\">1 de 3</div><div class=\"gap\"></div><div class=\"m\">estudiantes de esos liceos sabe cuál es el puntaje mínimo para postular a la universidad.</div><div class=\"gap\"></div><div class=\"s\">Formando Chile, 2026.</div>"
+    },
+    {
+     "c": "white",
+     "h": "<div class=\"k\">Casi la mitad podría ser el primero de su familia en llegar a la educación superior.</div><div class=\"gap\"></div><div class=\"m\">En su casa nadie pasó por esto. No hay a quién preguntarle cómo se postula, qué carrera calza ni cómo se paga.</div>"
+    },
+    {
+     "c": "orange",
+     "h": "<div class=\"eb\">Haz esto hoy</div><div class=\"m\">¿Conoces a alguien que rinde la PAES? Pregúntale cómo va a postular y ofrécete a revisarlo juntos.</div>"
+    },
+    {
+     "c": "blue",
+     "h": "<div class=\"k\">Hay voluntarios que acompañan a estos estudiantes todo el año.</div><div class=\"gap\"></div><div class=\"m o\">Cómo sumarte: link en la bio.</div>"
+    }
+   ],
+   "cap": "Verdadero o falso: «Para tener gratuidad necesitas un puntaje mínimo en la PAES».\n\nFalso: la gratuidad depende de la situación socioeconómica de la familia. Pero el 45% de los estudiantes de liceos vulnerables cree que sí, y solo uno de cada tres sabe cuál es el puntaje mínimo para postular a la universidad (Formando Chile, encuesta a 2.562 estudiantes, 2026).\n\nCasi la mitad podría ser el primero de su familia en llegar a la educación superior. En su casa nadie pasó por esto: no hay a quién preguntarle cómo se postula, qué carrera calza ni cómo se paga.\n\nHaz esto hoy: si conoces a alguien que rinde la PAES, pregúntale cómo va a postular y ofrécete a revisarlo juntos.\n\nHay voluntarios que acompañan a estos estudiantes todo el año. Cómo sumarte, en el link de la bio.\n\n#educacion #PAES #primerageneracion #mentorias #MásUno"
+  },
+  {
+   "tipo": "Quién lo está haciendo",
+   "slides": [
+    {
+     "c": "photo",
+     "img": "https://cdn.stocksnap.io/img-thumbs/960w/open-books_HECYA5SP1L.jpg",
+     "pos": "center 50%",
+     "tint": 1,
+     "h": "<div class=\"eb\">Quién lo está haciendo</div><div class=\"k\">Un preuniversitario gratis para que el origen no decida el futuro.</div><div class=\"swipe\">→</div>"
+    },
+    {
+     "c": "ink",
+     "h": "<div class=\"num\">175</div><div class=\"gap\"></div><div class=\"m\">estudiantes de liceos de la Región Metropolitana y de Valparaíso se prepararon gratis para la PAES en 2026 con Formando Chile.</div><div class=\"gap\"></div><div class=\"s\">Formando Chile, noviembre de 2026.</div>"
+    },
+    {
+     "c": "cream",
+     "h": "<div class=\"k\">Cómo funciona</div><div class=\"gap\"></div><div class=\"m\">Clases para la PAES, orientación vocacional y apoyo socioemocional para estudiantes de tercero y cuarto medio.</div>"
+    },
+    {
+     "c": "white",
+     "h": "<div class=\"k\">Y mucho antes, mentorías.</div><div class=\"gap\"></div><div class=\"m\">Voluntarios que hacen clases de lenguaje y matemática a grupos de tres estudiantes, de 3° básico a II° medio. Pocos niños por adulto, para que se forme un vínculo.</div>"
+    },
+    {
+     "c": "orange",
+     "h": "<div class=\"k\">¿Vas en tercer año de tu carrera o ya te titulaste?</div><div class=\"gap\"></div><div class=\"m\">También puedes ser tutor de estudiantes de primer y segundo año que necesitan apoyo para no abandonar.</div>"
+    },
+    {
+     "c": "blue",
+     "h": "<div class=\"k\">Postulaciones de voluntarios y donaciones, en su web.</div><div class=\"gap\"></div><div class=\"m o\">Link en la bio.</div>"
+    }
+   ],
+   "cap": "Formando Chile nació para que el origen no decida el futuro. En 2026, 175 estudiantes de liceos de la Región Metropolitana y de Valparaíso se prepararon gratis para la PAES en su preuniversitario EFIES, con clases, orientación vocacional y apoyo socioemocional.\n\nMucho antes de la prueba están sus mentorías: voluntarios que hacen clases de lenguaje y matemática a grupos de tres estudiantes, de 3° básico a II° medio. Pocos niños por adulto, para que se forme un vínculo.\n\n¿Vas en tercer año de tu carrera o ya te titulaste? También puedes ser tutor de estudiantes de primer y segundo año que necesitan apoyo para no abandonar.\n\nPostulaciones de voluntarios y donaciones, en el link de la bio.\n\n#educacion #voluntariado #mentorias #fundaciones #MásUno"
+  },
+  {
+   "tipo": "Una historia",
+   "slides": [
+    {
+     "c": "photo",
+     "img": "https://cdn.stocksnap.io/img-thumbs/960w/feet-shoe_ADDEVONMCP.jpg",
+     "pos": "center 55%",
+     "h": "<div class=\"eb\">Una historia</div><div class=\"k\">Ángel tenía seis años cuando empezó a ir a la Teletón.</div><div class=\"gap\"></div><div class=\"m\">Hoy estudia Química y Farmacia.</div><div class=\"swipe\">→</div>"
+    },
+    {
+     "c": "cream",
+     "h": "<div class=\"m\">Unas mutaciones genéticas le provocan dolores intensos y le dificultan moverse.</div><div class=\"gap\"></div><div class=\"k\">Faltaba días enteros al colegio para ir a terapias y controles.</div>"
+    },
+    {
+     "c": "ink",
+     "h": "<div class=\"k\">Rindió la PAES dos veces.</div><div class=\"gap\"></div><div class=\"m\">La segunda, con tiempo adicional y una pausa durante el examen: un ajuste que en este proceso tienen aprobado 16.674 postulantes.</div>"
+    },
+    {
+     "c": "white",
+     "h": "<div class=\"k\">Lo más difícil vino antes y después de la prueba.</div><div class=\"gap\"></div><div class=\"m\">Sin un preuniversitario habría llegado con vacíos. Y al postular descubrió que una universidad «accesible» no siempre lo era en la sede de su carrera.</div>"
+    },
+    {
+     "c": "ink",
+     "h": "<div class=\"qt\">«Necesitamos que alguien nos guíe y nos ayude a elegir la carrera».</div><div class=\"gap\"></div><div class=\"s\">Ángel Flores, a El Mercurio, noviembre de 2026.</div>"
+    },
+    {
+     "c": "orange",
+     "h": "<div class=\"k\">Ese alguien puede ser cualquiera que ya pasó por ahí.</div><div class=\"gap\"></div><div class=\"m o\">¿Quién te explicó a ti cómo se postulaba? Devuelve la mano: link en la bio.</div>"
+    }
+   ],
+   "cap": "Ángel Flores tenía seis años cuando empezó a ir a la Teletón. Hoy, a los 22, estudia Química y Farmacia.\n\nUnas mutaciones genéticas le provocan dolores intensos y le dificultan moverse, y faltaba días enteros al colegio para ir a terapias y controles. Rindió la PAES dos veces; la segunda, con tiempo adicional y una pausa durante el examen, un ajuste que en este proceso tienen aprobado 16.674 postulantes.\n\nLo más difícil vino antes y después: sin un preuniversitario habría llegado con vacíos, y al postular descubrió que una universidad «accesible» no siempre lo era en la sede de su carrera. «Necesitamos que alguien nos guíe y nos ayude a elegir la carrera», le dijo a El Mercurio.\n\nEse alguien puede ser cualquiera que ya pasó por ahí. ¿Quién te explicó a ti cómo se postulaba? Devuelve la mano: link en la bio.\n\n#educacion #inclusion #primerageneracion #historias #MásUno"
+  }
+ ],
+ "stories": [
+  {
+   "c": "ink",
+   "h": "<div class=\"k\">¿Alguien de tu familia fue a la universidad antes que tú?</div><div class=\"poll\"><div>Sí</div><div>Fui el primero</div></div>",
+   "note": "<b>Encuesta.</b> Abre la conversación antes del post."
+  },
+  {
+   "c": "cream",
+   "light": 1,
+   "h": "<div class=\"ask\"><b>¿Qué te habría gustado que alguien te explicara antes de postular?</b><span>Escribe algo…</span></div>",
+   "note": "<b>Caja de preguntas.</b> Las respuestas sirven para una guía corta de postulación."
+  },
+  {
+   "c": "ink",
+   "h": "<div class=\"k\">Hazte mentor de un estudiante</div><div class=\"link\">🔗 Mentorías y proyecto de vida</div>",
+   "note": "<b>Sticker de enlace</b> a Jóvenes y adolescencia → Mentorías y proyecto de vida."
+  }
+ ]
 }
 ];
 const ICONS = `<svg viewBox="0 0 24 24"><path d="M12 21s-7.5-4.6-9.3-9.2C1.4 8.3 3.6 5 7 5c2 0 3.4 1.1 5 3 1.6-1.9 3-3 5-3 3.4 0 5.6 3.3 4.3 6.8C19.5 16.4 12 21 12 21z"/></svg><svg viewBox="0 0 24 24"><path d="M20.5 12a8.5 8.5 0 1 1-3.6-7l3.6-1-1 3.6A8.4 8.4 0 0 1 20.5 12z"/></svg><svg viewBox="0 0 24 24"><path d="M21 3 10 14M21 3l-7 18-4-7-7-4 18-7z"/></svg><svg class="save" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-5-6 5z"/></svg>`;

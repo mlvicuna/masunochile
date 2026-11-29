@@ -5,6 +5,31 @@
    de y por = la reseña, que se muestra como un solo párrafo, sin etiquetas: de = qué muestra (1-2 frases); por = por qué está en esta historia (1 frase).
    Todos llevan reseña, también los de TED. Comprueba cada id antes de agregarlo (ver INSTRUCCIONES.md). */
 window.MU_VIDEOS={
+'ninas-legua':[
+ {p:'youtube',id:'zwiCdGEnRxU',t:'Niños viviendo bajo las balas en La Legua',a:'24 Horas · TVN',y:'2017',dur:'5 min',lang:'En español',
+  de:'Nota de 24 Horas que muestra cómo es la vida diaria de los niños de La Legua entre balaceras.',
+  por:'Es el mismo miedo que describe la carta del rector, casi diez años antes: muestra que no es un episodio aislado.'},
+ {p:'youtube',id:'7enDeLci41A',t:'Raipillán busca la integración social de niños y niñas de La Legua a través del arte',a:'La Tercera · RADAR LT',y:'2026',dur:'14 min',lang:'En español',
+  de:'Conversación con Fabiola Salinas, directora y fundadora de Raipillan, sobre cómo el folclor y el arte sirven para prevenir e integrar a niños de la población.',
+  por:'Es la otra cara de La Legua y la historia humana de esta noticia.'},
+ {p:'youtube',id:'k_8m7AVgGKo',t:'El estrés tóxico perjudica el desarrollo saludable',a:'Center on the Developing Child · Universidad de Harvard',y:'2016',dur:'2 min',lang:'En español',
+  de:'Animación breve que explica qué le pasa al cuerpo y al cerebro de un niño expuesto a una amenaza constante, y por qué un adulto que lo contenga hace la diferencia.',
+  por:'Ayuda a entender por qué el miedo de las niñas de la carta no es solo un mal rato.'},
+ {p:'ted',id:'nadine_burke_harris_how_childhood_trauma_affects_health_across_a_lifetime',t:'Cómo el trauma infantil afecta la salud a lo largo de la vida',a:'Nadine Burke Harris',y:'2014',dur:'16 min',lang:'En inglés, con subtítulos en español',
+  de:'La pediatra explica cómo la adversidad en la infancia, incluida la violencia del entorno, se mete en el cuerpo y aumenta el riesgo de enfermar décadas después.',
+  por:'Muestra por qué crecer con miedo en un barrio importa mucho más allá del día de la balacera.'}
+],
+'paes-primera-generacion':[
+ {p:'youtube',id:'dvA1CgWFr80',t:'EFIES 2026: 175 estudiantes culminan su preparación',a:'Corporación Formando Chile',y:'2026',dur:'3 min',lang:'En español',
+  de:'Ceremonia de cierre del preuniversitario gratuito de Formando Chile, con estudiantes de tercero y cuarto medio de la Región Metropolitana y de Valparaíso.',
+  por:'Son los mismos jóvenes a los que se aplicó la encuesta de esta historia.'},
+ {p:'youtube',id:'Iz2fNcGQwbw',t:'Esfuerzo y perseverancia: las historias que marcaron los resultados de la PAES 2025',a:'CHV Noticias',y:'2026',dur:'9 min',lang:'En español',
+  de:'Conversación con tres estudiantes que obtuvieron puntajes nacionales, sobre el esfuerzo y las dificultades que hay detrás.',
+  por:'Muestra lo que está en juego en una prueba que, para muchos, es la primera puerta de su familia.'},
+ {p:'youtube',id:'bHWt0oeUeM0',t:'Ser la primera generación universitaria en su familia',a:'Universidad de los Andes',y:'2019',dur:'1 min',lang:'En español',
+  de:'Miguel Rojas, estudiante de Ingeniería Civil y el primero de su familia en la educación superior, cuenta cómo una beca le cambió la vida a él y a los suyos.',
+  por:'Pone rostro al 43% de estudiantes que podrían ser los primeros de su familia.'}
+],
 'ninos-hospital':[
  {p:'youtube',id:'WcuuJMW_ImA',t:'Abrázame+ Primera Infancia en Hospitales',a:'Fundación Abrázame · Canal 13',y:'2026',dur:'5 min',lang:'En español',
   de:'Reportaje de Canal 13, compartido por la Fundación Abrázame, sobre las voluntarias que acompañan cada día a bebés sin visitas en el Hospital San Juan de Dios, junto al psiquiatra Eduardo Jaar.',

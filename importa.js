@@ -7,6 +7,18 @@
    compromiso = el paso grande, para quien quiere comprometerse en serio: t título, x qué implica, o organización (nombre igual que en orgs).
    Pedido de la usuaria, 28 nov 2026: menos «entenderlo», más relevancia, más interpelación, frases cortas. La mantiene la tarea diaria. */
 window.MU_IMPORTA={
+'ninas-legua':{gancho:'Hay niñas en Chile que aprenden a distinguir un balazo antes que el timbre del recreo.',
+ cifras:[['51','niños, niñas y adolescentes murieron por armas de fuego en Chile en 2024.','Defensoría de la Niñez'],['98','muertes de menores por armas de fuego entre 2024 y agosto de 2026.','Defensoría de la Niñez, 2026'],['+2.000','personas han pasado por los talleres de Raipillan en La Legua desde 2004.','El Mostrador, 2026']],
+ chile:'Un niño que vive en alerta aprende menos, y un país que deja barrios enteros con miedo pierde a sus niños antes de tiempo.',
+ golpe:'A niñas y niños de poblaciones donde la violencia se concentra, que no participan en nada y la sufren igual.',
+ tu:'No puedes parar una balacera. Sí puedes sostener a quienes les abren otra puerta a esos niños.',
+ compromiso:{t:'Apadrina a un niño de La Legua',x:'Un aporte mensual que paga su beca en una escuela de danza y música del barrio.',o:'Fundación Raipillan'}},
+'paes-primera-generacion':{gancho:'El talento está en todos los liceos. La información, no.',
+ cifras:[['1 de 3','estudiantes de liceos vulnerables sabe el puntaje mínimo para postular.','Formando Chile, 2026'],['45%','cree que la gratuidad exige puntaje. No es así.','Formando Chile, 2026'],['43%','podría ser el primero de su familia en la educación superior.','Formando Chile, 2026']],
+ chile:'Cada joven que no postula por no entender el sistema es talento que el país pierde.',
+ golpe:'A los que serían los primeros de su familia, y a los jóvenes con discapacidad, para quienes cada trámite pesa el doble.',
+ tu:'Alguna vez alguien te explicó cómo se postulaba. Ahora puedes ser tú.',
+ compromiso:{t:'Sé mentor de un estudiante',x:'Un año de clases y compañía a un grupo de tres estudiantes, con capacitación previa.',o:'Corporación Formando Chile'}},
 'ninos-hospital':{gancho:'Hay guaguas sanas que viven en un hospital porque nadie puede llevárselas.',
  cifras:[['407','recién nacidos quedaron sin familia en hospitales públicos entre 2018 y 2024. Es un piso.','The Clinic, 68 hospitales, 2025'],['17 mil','niños y niñas viven en residencias o familias de acogida.','Servicio de Protección Especializada, 2026'],['7 años','vivió un niño en un hospital de Iquique.','The Clinic, 2025']],
  chile:'Un país que deja a sus guaguas esperando en una cama de hospital pierde lo más valioso de sus primeros meses.',
