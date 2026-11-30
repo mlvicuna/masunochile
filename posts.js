@@ -2732,6 +2732,264 @@ Cada vez que le compras a alguien como Elizabeth, ese sueño queda más cerca. �
    "note": "<b>Sticker de enlace</b> a Jóvenes y adolescencia → Mentorías y proyecto de vida."
   }
  ]
+},
+
+/* ===== Lunes 30 de noviembre de 2026 ===== */
+{
+ "id": "ciudad-mayores-2026-11-30",
+ "fecha": "2026-11-30",
+ "dia": "Lun 30 nov",
+ "hl": "Personas mayores",
+ "titulo": "Una vereda para todas las edades",
+ "sub": "El Mercurio, suplemento Mundo Mayor, pág. 4, «Ciudades para todas las edades: los cambios que Chile necesita para enfrentar el envejecimiento», Teresa Leiva, lunes 30 · Historia: Helia Molina, págs. 2 y 3",
+ "tema": "personas-mayores",
+ "subtema": "buen-trato-y-edadismo",
+ "publicar": true,
+ "posts": [
+  {
+   "tipo": "La noticia",
+   "slides": [
+    {
+     "c": "photo",
+     "img": "https://cdn.stocksnap.io/img-thumbs/960w/people-old_OLTKE2XKX5.jpg",
+     "pos": "center 55%",
+     "h": "<div class=\"k\">Haz la prueba.</div><div class=\"gap\"></div><div class=\"m\">Recorre tu cuadra como si tuvieras 80 años. ¿Dónde te sentarías a descansar? ¿En qué baldosa tropezarías?</div><div class=\"swipe\">→</div>"
+    },
+    {
+     "c": "cream",
+     "h": "<div class=\"k\">Una vereda rota no es solo una vereda rota.</div><div class=\"gap\"></div><div class=\"m\">Provoca caídas. Y después de una caída, algunas personas mayores dejan de salir de su casa.</div><div class=\"gap\"></div><div class=\"s\">Antonia Díaz-Valdés, Universidad Mayor, en El Mercurio, noviembre de 2026.</div>"
+    },
+    {
+     "c": "ink",
+     "h": "<div class=\"num\">71%</div><div class=\"gap\"></div><div class=\"m\">de las muertes por caídas en el mundo son de personas de 60 años o más.</div><div class=\"gap\"></div><div class=\"s\">OMS, estimaciones 2023.</div>"
+    },
+    {
+     "c": "white",
+     "h": "<div class=\"k\">Quien deja de salir pierde mucho más que un paseo.</div><div class=\"gap\"></div><div class=\"m\">El saludo en el almacén, la conversación con el vecino, la plaza. Una ciudad incómoda también es una ciudad que aísla.</div>"
+    },
+    {
+     "c": "orange",
+     "h": "<div class=\"eb\">Haz esto hoy</div><div class=\"m\">Fotografía una vereda rota o un cruce peligroso de tu barrio y repórtalo a tu municipalidad.</div>"
+    },
+    {
+     "c": "blue",
+     "h": "<div class=\"k\">Una ciudad buena para alguien de 80 es buena para todos.</div><div class=\"gap\"></div><div class=\"m o\">Quiénes trabajan para que así sea: link en la bio.</div>"
+    }
+   ],
+   "cap": "Haz la prueba: recorre tu cuadra como si tuvieras 80 años. ¿Dónde te sentarías a descansar? ¿En qué baldosa tropezarías?\n\nUna vereda rota no es solo una vereda rota. Provoca caídas, y después de una caída algunas personas mayores dejan de salir de su casa, advierte Antonia Díaz-Valdés, académica de la Universidad Mayor. En el mundo, el 71% de las muertes por caídas son de personas de 60 años o más (OMS).\n\nQuien deja de salir pierde mucho más que un paseo: el saludo en el almacén, la conversación con el vecino, la plaza. Una ciudad incómoda también es una ciudad que aísla.\n\nHaz esto hoy: fotografía una vereda rota o un cruce peligroso de tu barrio y repórtalo a tu municipalidad.\n\nUna ciudad buena para alguien de 80 es buena para todos. Quiénes trabajan para que así sea, en el link de la bio.\n\n#personasmayores #ciudad #edadismo #barrio #MásUno"
+  },
+  {
+   "tipo": "Ideas",
+   "slides": [
+    {
+     "c": "photo",
+     "img": "https://cdn.stocksnap.io/img-thumbs/960w/old-man_JZVFMSHT0Y.jpg",
+     "pos": "center 60%",
+     "tint": 1,
+     "h": "<div class=\"eb\">Ideas</div><div class=\"k\">Una cuadra puede ser una muralla.</div><div class=\"gap\"></div><div class=\"m\">Lo que ves y lo que puedes hacer, de lo más chico a lo más grande.</div><div class=\"swipe\">→</div>"
+    },
+    {
+     "c": "cream",
+     "h": "<div class=\"s\">Ves</div><div class=\"k\">Una vereda levantada.</div><div class=\"gap\"></div><div class=\"s\">Haces</div><div class=\"m\">La reportas en la web o el teléfono de tu municipalidad, con foto y dirección. Dos minutos.</div>"
+    },
+    {
+     "c": "ink",
+     "h": "<div class=\"s\">Ves</div><div class=\"k\">A una vecina que ya casi no sale.</div><div class=\"gap\"></div><div class=\"s\">Haces</div><div class=\"m\">La invitas a ir contigo a la feria o al almacén, una vez a la semana.</div>"
+    },
+    {
+     "c": "white",
+     "h": "<div class=\"s\">Ves</div><div class=\"k\">A alguien mayor que sabe un oficio.</div><div class=\"gap\"></div><div class=\"s\">Haces</div><div class=\"m\">Le pides que te enseñe, lo contratas, lo invitas a contar su historia. La experiencia no vence.</div>"
+    },
+    {
+     "c": "orange",
+     "h": "<div class=\"s\">Ves</div><div class=\"k\">Un barrio sin bancas ni sombra.</div><div class=\"gap\"></div><div class=\"s\">Haces</div><div class=\"m\">Llevas la idea a tu junta de vecinos: una banca, un árbol, un cruce con más tiempo.</div>"
+    },
+    {
+     "c": "blue",
+     "h": "<div class=\"k\">Hay organizaciones que trabajan por una vejez con más calle y menos encierro.</div><div class=\"gap\"></div><div class=\"m o\">Están en la web: link en la bio.</div>"
+    }
+   ],
+   "cap": "Una cuadra puede ser una muralla. Lo que ves y lo que puedes hacer, de lo más chico a lo más grande:\n\nVes una vereda levantada: la reportas a tu municipalidad, con foto y dirección. Dos minutos.\nVes a una vecina que ya casi no sale: la invitas a ir contigo a la feria o al almacén, una vez a la semana.\nVes a alguien mayor que sabe un oficio: le pides que te enseñe, lo contratas, lo invitas a contar su historia.\nVes un barrio sin bancas ni sombra: llevas la idea a tu junta de vecinos. Una banca, un árbol, un cruce con más tiempo.\n\nHay organizaciones que trabajan por una vejez con más calle y menos encierro. Están en el link de la bio.\n\n#personasmayores #barrio #comunidad #juntadevecinos #MásUno"
+  },
+  {
+   "tipo": "Una historia",
+   "slides": [
+    {
+     "c": "photo",
+     "img": "https://cdn.stocksnap.io/img-thumbs/960w/chalkboard-chalk_FQCCUDQ3N0.jpg",
+     "pos": "center 50%",
+     "h": "<div class=\"eb\">Una historia</div><div class=\"k\">Tiene 79 años y sigue haciendo clases.</div><div class=\"gap\"></div><div class=\"m\">Helia Molina no se jubiló de lo que le apasiona.</div><div class=\"swipe\">→</div>"
+    },
+    {
+     "c": "cream",
+     "h": "<div class=\"m\">Es pediatra y salubrista. A los 13 años se fue de la casa de su padre y buscó a su mamá, que era profesora de matemáticas.</div><div class=\"gap\"></div><div class=\"k\">«Mi mirada social viene de ella».</div>"
+    },
+    {
+     "c": "ink",
+     "h": "<div class=\"k\">Ayudó a crear Chile Crece Contigo.</div><div class=\"gap\"></div><div class=\"m\">Fue la primera mujer en presidir la Sociedad Chilena de Pediatría y la primera decana de Medicina de la Usach.</div>"
+    },
+    {
+     "c": "white",
+     "h": "<div class=\"k\">Hoy trabaja en dos universidades y asesora a un municipio.</div><div class=\"gap\"></div><div class=\"m\">Este año fue reconocida entre los 100 Líderes Mayores: personas de 75 años o más que siguen aportando al país.</div>"
+    },
+    {
+     "c": "ink",
+     "h": "<div class=\"qt\">«Nos ven como inservibles, como abuelitos a los que hay que sacar a pasear».</div><div class=\"gap\"></div><div class=\"s\">Helia Molina, a El Mercurio, noviembre de 2026.</div>"
+    },
+    {
+     "c": "orange",
+     "h": "<div class=\"k\">¿Qué sabe la persona mayor más cercana a ti que nadie le ha preguntado?</div><div class=\"gap\"></div><div class=\"m o\">Pregúntale esta semana. Y si quieres hacer más: link en la bio.</div>"
+    }
+   ],
+   "cap": "Tiene 79 años y sigue haciendo clases. Helia Molina no se jubiló de lo que le apasiona.\n\nEs pediatra y salubrista. A los 13 años se fue de la casa de su padre y buscó a su mamá, profesora de matemáticas: «Mi mirada social viene de ella». Ayudó a crear Chile Crece Contigo, fue la primera mujer en presidir la Sociedad Chilena de Pediatría y la primera decana de Medicina de la Usach. Hoy trabaja en dos universidades, asesora a un municipio y fue reconocida entre los 100 Líderes Mayores, personas de 75 años o más que siguen aportando al país.\n\n«Nos ven como inservibles, como abuelitos a los que hay que sacar a pasear», le dijo a El Mercurio.\n\n¿Qué sabe la persona mayor más cercana a ti que nadie le ha preguntado? Pregúntale esta semana. Y si quieres hacer más, en el link de la bio.\n\n#personasmayores #edadismo #vejezactiva #historias #MásUno"
+  }
+ ],
+ "stories": [
+  {
+   "c": "ink",
+   "h": "<div class=\"k\">¿Hay una vereda en tu barrio que evitarías si tuvieras 80 años?</div><div class=\"poll\"><div>Sí, varias</div><div>No</div></div>",
+   "note": "<b>Encuesta.</b> Abre la conversación antes del post."
+  },
+  {
+   "c": "cream",
+   "light": 1,
+   "h": "<div class=\"ask\"><b>¿Qué te gustaría aprender de una persona mayor que conoces?</b><span>Escribe algo…</span></div>",
+   "note": "<b>Caja de preguntas.</b> Las respuestas sirven para un post sobre oficios y saberes de personas mayores."
+  },
+  {
+   "c": "ink",
+   "h": "<div class=\"k\">Una ciudad para todas las edades</div><div class=\"link\">🔗 Buen trato y edadismo</div>",
+   "note": "<b>Sticker de enlace</b> a Personas mayores → Buen trato y edadismo."
+  }
+ ]
+},
+{
+ "id": "epilepsia-infantil-2026-11-30",
+ "fecha": "2026-11-30",
+ "dia": "Lun 30 nov",
+ "hl": "Salud",
+ "titulo": "Saber qué hacer en una crisis",
+ "sub": "La Tercera, Paula, «“Tuvimos que partir de cero con él”: así es enfrentar un diagnóstico de epilepsia en la infancia», domingo 29 · Historia: Vicente y su familia",
+ "tema": "diversidad-e-inclusion",
+ "subtema": "discapacidad-y-accesibilidad",
+ "publicar": true,
+ "posts": [
+  {
+   "tipo": "La noticia",
+   "slides": [
+    {
+     "c": "photo",
+     "img": "https://cdn.stocksnap.io/img-thumbs/960w/stopwatch-time_BS8YSPFEGT.jpg",
+     "pos": "center 50%",
+     "h": "<div class=\"num\" style=\"font-size:15cqw\">5 minutos</div><div class=\"gap\"></div><div class=\"m\">Es lo que tienes que mirar en el reloj si alguien convulsiona frente a ti.</div><div class=\"swipe\">→</div>"
+    },
+    {
+     "c": "ink",
+     "h": "<div class=\"num\">300 mil</div><div class=\"gap\"></div><div class=\"m\">personas viven con epilepsia en Chile. Puede empezar a cualquier edad, también en una guagua.</div><div class=\"gap\"></div><div class=\"s\">Liga Chilena contra la Epilepsia, 2026.</div>"
+    },
+    {
+     "c": "cream",
+     "h": "<div class=\"k\">Ver una crisis asusta.</div><div class=\"gap\"></div><div class=\"m\">Pero la mayoría pasa sola en pocos minutos. Lo que más ayuda no es ser médico: es mantener la calma y saber qué hacer.</div>"
+    },
+    {
+     "c": "white",
+     "h": "<div class=\"k\">Sí:</div><div class=\"m\">Despeja el espacio, protege su cabeza, ponlo de lado cuando paren las sacudidas y quédate a su lado.</div><div class=\"gap\"></div><div class=\"k\">No:</div><div class=\"m\">No lo sujetes ni le pongas nada en la boca.</div>"
+    },
+    {
+     "c": "orange",
+     "h": "<div class=\"eb\">Haz esto hoy</div><div class=\"m\">Mira un video de cuatro minutos y aprende los pasos ante una crisis convulsiva. Está en la web.</div>"
+    },
+    {
+     "c": "blue",
+     "h": "<div class=\"k\">Si dura más de 5 minutos, o se repite sin que despierte, llama al 131.</div><div class=\"gap\"></div><div class=\"m o\">Los pasos completos y quién enseña gratis: link en la bio.</div>"
+    }
+   ],
+   "cap": "Cinco minutos. Es lo que tienes que mirar en el reloj si alguien convulsiona frente a ti.\n\nEn Chile, más de 300 mil personas viven con epilepsia (Liga Chilena contra la Epilepsia). Puede empezar a cualquier edad, también en una guagua.\n\nVer una crisis asusta, pero la mayoría pasa sola en pocos minutos. Lo que más ayuda no es ser médico: es mantener la calma y saber qué hacer. Despeja el espacio, protege su cabeza, ponlo de lado cuando paren las sacudidas y quédate a su lado. No lo sujetes ni le pongas nada en la boca.\n\nHaz esto hoy: mira un video de cuatro minutos y aprende los pasos ante una crisis convulsiva. Está en la web.\n\nSi dura más de 5 minutos, o se repite sin que la persona despierte, llama al 131. Los pasos completos y quién enseña gratis, en el link de la bio.\n\n#epilepsia #primerosauxilios #saludinfantil #inclusion #MásUno"
+  },
+  {
+   "tipo": "Quién lo está haciendo",
+   "slides": [
+    {
+     "c": "photo",
+     "img": "https://cdn.stocksnap.io/img-thumbs/960w/bicycle-park_UKOOBY4VJ1.jpg",
+     "pos": "center 60%",
+     "tint": 1,
+     "h": "<div class=\"eb\">Quién lo está haciendo</div><div class=\"k\">Empezó en los pasillos de un hospital, en 1953.</div><div class=\"gap\"></div><div class=\"m\">Dos mujeres se pusieron a acompañar a pacientes con epilepsia.</div><div class=\"swipe\">→</div>"
+    },
+    {
+     "c": "cream",
+     "h": "<div class=\"k\">Las «Damas de Amarillo».</div><div class=\"gap\"></div><div class=\"m\">Entregaban medicamentos y ayudaban a enfrentar el estigma. Llegaron a ser más de 100 voluntarias en todo Chile. Así nació la Liga Chilena contra la Epilepsia.</div>"
+    },
+    {
+     "c": "ink",
+     "h": "<div class=\"k\">Hoy enseña gratis.</div><div class=\"gap\"></div><div class=\"m\">Cursos y charlas sobre epilepsia para colegios, jardines infantiles, empresas y la comunidad, presenciales o en línea, en todo Chile.</div>"
+    },
+    {
+     "c": "white",
+     "h": "<div class=\"num\">+2.000</div><div class=\"gap\"></div><div class=\"m\">personas pedalearon en su décima Cicletada Familiar por la Epilepsia, en noviembre de 2026.</div><div class=\"gap\"></div><div class=\"s\">Liga Chilena contra la Epilepsia.</div>"
+    },
+    {
+     "c": "orange",
+     "h": "<div class=\"k\">Pide una charla para tu curso, tu lugar de trabajo o tu junta de vecinos.</div><div class=\"gap\"></div><div class=\"m\">También tiene voluntariado, y uno para quienes quieren aportar con su profesión.</div>"
+    },
+    {
+     "c": "blue",
+     "h": "<div class=\"k\">Cómo pedir una capacitación gratuita o sumarte.</div><div class=\"gap\"></div><div class=\"m o\">Link en la bio.</div>"
+    }
+   ],
+   "cap": "Empezó en los pasillos de un hospital, en 1953: dos mujeres se pusieron a acompañar a pacientes con epilepsia. Las «Damas de Amarillo» entregaban medicamentos y ayudaban a enfrentar el estigma, y llegaron a ser más de 100 voluntarias en todo Chile. Así nació la Liga Chilena contra la Epilepsia.\n\nHoy enseña gratis: cursos y charlas sobre epilepsia para colegios, jardines infantiles, empresas y la comunidad, presenciales o en línea, en todo Chile. En noviembre de 2026, más de 2.000 personas pedalearon en su décima Cicletada Familiar por la Epilepsia.\n\nPide una charla para tu curso, tu lugar de trabajo o tu junta de vecinos. También tiene voluntariado, y uno para quienes quieren aportar con su profesión. Cómo hacerlo, en el link de la bio.\n\n#epilepsia #voluntariado #fundaciones #inclusion #MásUno"
+  },
+  {
+   "tipo": "Una historia",
+   "slides": [
+    {
+     "c": "photo",
+     "img": "https://cdn.stocksnap.io/img-thumbs/960w/hands-feet_CX86NMD6C1.jpg",
+     "pos": "center 50%",
+     "h": "<div class=\"eb\">Una historia</div><div class=\"k\">Vicente tenía un año y tres meses.</div><div class=\"gap\"></div><div class=\"m\">Esa noche estaba inquieto. A las cuatro de la mañana, su mamá lo escuchó jadear.</div><div class=\"swipe\">→</div>"
+    },
+    {
+     "c": "cream",
+     "h": "<div class=\"k\">Era su primera crisis epiléptica.</div><div class=\"gap\"></div><div class=\"m\">Pasó una semana y media en la UCI. Después dejó de decir palabras que ya sabía y de caminar solo.</div>"
+    },
+    {
+     "c": "ink",
+     "h": "<div class=\"qt\">«Tuvimos que partir de cero con él».</div><div class=\"gap\"></div><div class=\"s\">Macarena, su mamá, a revista Paula, noviembre de 2026.</div>"
+    },
+    {
+     "c": "white",
+     "h": "<div class=\"k\">Ocho neurólogos. Un examen genético que tardó dos años.</div><div class=\"gap\"></div><div class=\"m\">Por fin, una explicación: una alteración en un gen. Entender el origen cambió la forma de acompañarlo.</div>"
+    },
+    {
+     "c": "ink",
+     "h": "<div class=\"num\">3 años</div><div class=\"gap\"></div><div class=\"m\">sin crisis. Hoy Vicente tiene nueve, va al colegio, nada y hace equinoterapia los sábados.</div>"
+    },
+    {
+     "c": "orange",
+     "h": "<div class=\"k\">Su mamá cuenta que mucha gente creía que era un niño malcriado.</div><div class=\"gap\"></div><div class=\"m o\">La próxima vez que un niño «se porte mal» cerca tuyo, mira dos veces. Más en el link de la bio.</div>"
+    }
+   ],
+   "cap": "Vicente tenía un año y tres meses. Esa noche estaba inquieto y, a las cuatro de la mañana, su mamá lo escuchó jadear. Era su primera crisis epiléptica.\n\nPasó una semana y media en la UCI. Después dejó de decir palabras que ya sabía y de caminar solo. «Tuvimos que partir de cero con él», le contó Macarena, su mamá, a revista Paula.\n\nVinieron ocho neurólogos y un examen genético que tardó dos años. Por fin, una explicación: una alteración en un gen. Hoy Vicente tiene nueve años, lleva tres sin crisis, va al colegio, nada y hace equinoterapia los sábados.\n\nSu mamá cuenta que mucha gente creía que era un niño malcriado. La próxima vez que un niño «se porte mal» cerca tuyo, mira dos veces. Más en el link de la bio.\n\n#epilepsia #infancia #familias #historias #MásUno"
+  }
+ ],
+ "stories": [
+  {
+   "c": "ink",
+   "h": "<div class=\"k\">¿Sabrías qué hacer si alguien convulsiona a tu lado?</div><div class=\"poll\"><div>Sí</div><div>No sé</div></div>",
+   "note": "<b>Encuesta.</b> Abre la conversación antes del post."
+  },
+  {
+   "c": "cream",
+   "light": 1,
+   "h": "<div class=\"ask\"><b>¿Qué te da más miedo de presenciar una crisis epiléptica?</b><span>Escribe algo…</span></div>",
+   "note": "<b>Caja de preguntas.</b> Las respuestas sirven para un post de mitos y verdades sobre la epilepsia."
+  },
+  {
+   "c": "ink",
+   "h": "<div class=\"k\">Aprende los pasos ante una crisis</div><div class=\"link\">🔗 Discapacidad y accesibilidad</div>",
+   "note": "<b>Sticker de enlace</b> a Diversidad e inclusión → Discapacidad y accesibilidad."
+  }
+ ]
 }
 ];
 const ICONS = `<svg viewBox="0 0 24 24"><path d="M12 21s-7.5-4.6-9.3-9.2C1.4 8.3 3.6 5 7 5c2 0 3.4 1.1 5 3 1.6-1.9 3-3 5-3 3.4 0 5.6 3.3 4.3 6.8C19.5 16.4 12 21 12 21z"/></svg><svg viewBox="0 0 24 24"><path d="M20.5 12a8.5 8.5 0 1 1-3.6-7l3.6-1-1 3.6A8.4 8.4 0 0 1 20.5 12z"/></svg><svg viewBox="0 0 24 24"><path d="M21 3 10 14M21 3l-7 18-4-7-7-4 18-7z"/></svg><svg class="save" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-5-6 5z"/></svg>`;

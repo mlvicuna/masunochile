@@ -7,6 +7,18 @@
    compromiso = el paso grande, para quien quiere comprometerse en serio: t título, x qué implica, o organización (nombre igual que en orgs).
    Pedido de la usuaria, 28 nov 2026: menos «entenderlo», más relevancia, más interpelación, frases cortas. La mantiene la tarea diaria. */
 window.MU_IMPORTA={
+'ciudad-mayores':{gancho:'Una baldosa suelta puede dejar a alguien encerrado en su casa.',
+ cifras:[['3,7 millones','de personas de 60 años o más viven en Chile: casi 1 de cada 5.','INE y Senama, Censo 2024'],['63%','cree que las personas mayores no pueden valerse solas. Más del 85% sí puede.','U. de Chile y Senama, 2021'],['217','comunas chilenas están en la red de ciudades amigables de la OMS.','OPS, 2026']],
+ chile:'Chile envejece rápido: en 2035, una de cada cuatro personas tendrá 60 años o más.',
+ golpe:'A quienes tienen menos plata para moverse en auto o taxi, y a los que viven solos.',
+ tu:'Todos vamos a tener 80 años. La ciudad que arreglas hoy es la tuya de mañana.',
+ compromiso:{t:'Acompaña a una persona mayor',x:'Una llamada semanal a alguien que vive solo, con capacitación previa, desde tu casa.',o:'Fundación Amanoz'}},
+'epilepsia-infantil':{gancho:'Cinco minutos y saber qué hacer: eso es lo que pide una crisis.',
+ cifras:[['300 mil','personas viven con epilepsia en Chile.','Liga Chilena contra la Epilepsia, 2026'],['70%','puede llevar una vida normal con el tratamiento adecuado.','Liga Chilena contra la Epilepsia'],['5 min','es el límite: si la crisis dura más, se llama al 131.','Liga Internacional contra la Epilepsia, 2015']],
+ chile:'Un país que sabe qué hacer ante una crisis tiene colegios, trabajos y calles más seguros para 300 mil personas.',
+ golpe:'A los niños con epilepsias difíciles y a sus familias, que esperan años por un diagnóstico y cargan con el prejuicio.',
+ tu:'Una crisis puede pasar al lado tuyo en la micro, la oficina o el colegio. Ahí, el que sabe eres tú.',
+ compromiso:{t:'Lleva una charla a tu comunidad',x:'Pide una capacitación gratuita sobre epilepsia para tu colegio, trabajo o junta de vecinos.',o:'Liga Chilena contra la Epilepsia'}},
 'ninas-legua':{gancho:'Hay niñas en Chile que aprenden a distinguir un balazo antes que el timbre del recreo.',
  cifras:[['51','niños, niñas y adolescentes murieron por armas de fuego en Chile en 2024.','Defensoría de la Niñez'],['98','muertes de menores por armas de fuego entre 2024 y agosto de 2026.','Defensoría de la Niñez, 2026'],['+2.000','personas han pasado por los talleres de Raipillan en La Legua desde 2004.','El Mostrador, 2026']],
  chile:'Un niño que vive en alerta aprende menos, y un país que deja barrios enteros con miedo pierde a sus niños antes de tiempo.',

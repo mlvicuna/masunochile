@@ -1,6 +1,525 @@
-window.MU_EXTRA={"areas": {"ninez": {"img": "https://images.unsplash.com/photo-1604823981611-de758faeee43?w=1200&q=75&auto=format&fit=crop", "frase": "Que cada niño crezca con un adulto que esté ahí.", "acc": [{"t": "hoy", "x": "Averigua cómo se postula para ser familia de acogida y compártelo con alguien que podría."}, {"t": "mes", "x": "Junta ropa, útiles o un regalo de Navidad para una residencia, a través de una fundación."}, {"t": "semana", "x": "Acompaña como voluntario, siempre al mismo niño, en un programa serio de mentoría."}, {"t": "oficio", "x": "Postula para ser familia de acogida."}]}, "mayores": {"img": "https://images.unsplash.com/photo-1764173039543-f9f197744e1b?w=1200&q=75&auto=format&fit=crop", "frase": "Contra la soledad, más encuentros.", "acc": [{"t": "hoy", "x": "Llama a una persona mayor que vive sola. Una conversación cambia el día."}, {"t": "mes", "x": "Visita un club de adulto mayor o una residencia de tu comuna con una actividad."}, {"t": "semana", "x": "Hazte voluntario de acompañamiento telefónico o presencial."}, {"t": "oficio", "x": "Enseña a usar el celular o internet a un grupo de personas mayores."}]}, "discapacidad": {"img": "https://images.unsplash.com/photo-1569937703691-0f9b8cf21a25?w=1200&q=75&auto=format&fit=crop", "frase": "Un país donde todos caben.", "acc": [{"t": "hoy", "x": "Revisa si tu negocio, tu edificio o tu evento es accesible para alguien en silla de ruedas."}, {"t": "mes", "x": "Participa en una actividad deportiva o cultural inclusiva como voluntario."}, {"t": "semana", "x": "Acompaña a una familia que cuida a una persona con discapacidad."}, {"t": "oficio", "x": "Abre una práctica o un puesto de trabajo a una persona con discapacidad."}]}, "salud": {"img": "https://images.unsplash.com/photo-1573497620053-ea5300f94f21?w=1200&q=75&auto=format&fit=crop", "frase": "Acompañar a quien lo está pasando mal.", "acc": [{"t": "hoy", "x": "Escríbele a alguien que sabes que lo está pasando mal. Solo pregunta cómo está."}, {"t": "mes", "x": "Dona sangre en el banco de sangre más cercano."}, {"t": "semana", "x": "Fórmate en primeros auxilios psicológicos y súmate a una línea de acompañamiento."}, {"t": "oficio", "x": "Ofrece horas profesionales a una fundación de salud mental o de rehabilitación."}]}, "educacion": {"img": "https://images.unsplash.com/photo-1758525861586-1c8c8e424dc8?w=1200&q=75&auto=format&fit=crop", "frase": "Leer, aprender y no dejar la escuela.", "acc": [{"t": "hoy", "x": "Lee un cuento en voz alta con un niño cercano."}, {"t": "mes", "x": "Dona libros en buen estado a una biblioteca comunitaria o escolar."}, {"t": "semana", "x": "Hazte tutor voluntario de lectura o matemáticas."}, {"t": "oficio", "x": "Comparte tu profesión en una charla de orientación vocacional en un liceo."}]}, "mujeres": {"img": "https://images.unsplash.com/photo-1765307639918-a99f7f3d9f75?w=1200&q=75&auto=format&fit=crop", "frase": "Autonomía, liderazgo y vidas libres de violencia.", "acc": [{"t": "hoy", "x": "Guarda y comparte el Fono 1455, de orientación en violencia contra la mujer."}, {"t": "mes", "x": "Apoya a una emprendedora de tu barrio comprando y recomendando."}, {"t": "semana", "x": "Hazte mentora de una mujer que vuelve a trabajar."}, {"t": "oficio", "x": "Ofrece orientación legal o psicológica a través de una fundación."}]}, "pobreza": {"img": "https://images.unsplash.com/photo-1781785273371-a959f34bfab0?w=1200&q=75&auto=format&fit=crop", "frase": "Barrios, campamentos, agua y comunidades rurales.", "acc": [{"t": "hoy", "x": "Compra directo a un productor o emprendedor de tu barrio o de una zona rural de tu región."}, {"t": "mes", "x": "Súmate a una construcción, una colecta o una jornada de trabajo con una organización de vivienda."}, {"t": "semana", "x": "Hazte voluntario estable en un comedor, un campamento o un programa de barrio."}, {"t": "oficio", "x": "Ofrece tu profesión: asesoría legal, arquitectura, contabilidad o salud para comités y juntas de vecinos."}]}, "trabajo": {"img": "https://images.unsplash.com/photo-1687422810663-c316494f725a?w=1200&q=75&auto=format&fit=crop", "frase": "Oficios, emprendimiento e inclusión laboral.", "acc": [{"t": "hoy", "x": "Comparte una oferta de trabajo con alguien que lo está buscando."}, {"t": "mes", "x": "Compra a un microemprendedor de tu barrio y recomiéndalo."}, {"t": "semana", "x": "Hazte mentor de un emprendedor con un programa de voluntariado profesional."}, {"t": "oficio", "x": "Enseña tu oficio en un taller de capacitación."}]}, "migrantes": {"img": "https://images.unsplash.com/photo-1770982699171-4422e81f4f02?w=1200&q=75&auto=format&fit=crop", "frase": "Acoger, integrar, convivir.", "acc": [{"t": "hoy", "x": "Saluda por su nombre a un vecino migrante y pregúntale de dónde viene."}, {"t": "mes", "x": "Dona ropa de abrigo o útiles a una organización que recibe migrantes."}, {"t": "semana", "x": "Hazte voluntario en clases de español o en orientación de trámites."}, {"t": "oficio", "x": "Ofrece asesoría legal, laboral o de salud a familias migrantes."}]}, "adicciones": {"img": "https://images.unsplash.com/photo-1565340419825-cd1ac212cbce?w=1200&q=75&auto=format&fit=crop", "frase": "Acompañar la recuperación, sin juicio.", "acc": [{"t": "hoy", "x": "Escríbele a alguien que sabes que lo está pasando mal. Solo pregunta cómo está."}, {"t": "mes", "x": "Dona sangre en el banco de sangre más cercano."}, {"t": "semana", "x": "Fórmate en primeros auxilios psicológicos y súmate a una línea de acompañamiento."}, {"t": "oficio", "x": "Ofrece horas profesionales a una fundación de salud mental o de rehabilitación."}]}, "ambiente": {"img": "https://images.unsplash.com/photo-1772171838855-96e0e49438fc?w=1200&q=75&auto=format&fit=crop", "frase": "Agua, naturaleza y emergencias.", "acc": [{"t": "hoy", "x": "Despeja 2 metros alrededor de tu casa: hojas secas, leña y bidones lejos de las paredes."}, {"t": "mes", "x": "Súmate a una limpieza de playa, cerro o río."}, {"t": "semana", "x": "Participa en una huerta comunitaria o un punto limpio de tu comuna."}, {"t": "oficio", "x": "Ayuda a organizar a tu junta de vecinos para prevenir incendios."}]}, "reinsercion": {"img": "https://images.unsplash.com/photo-1586726370832-3440a511e479?w=1200&q=75&auto=format&fit=crop", "frase": "Segundas oportunidades y apoyo a víctimas.", "acc": [{"t": "hoy", "x": "Infórmate de cómo funciona la reinserción en Chile. Los prejuicios también cierran puertas."}, {"t": "mes", "x": "Dona libros a una biblioteca penitenciaria a través de una fundación."}, {"t": "semana", "x": "Hazte voluntario en un programa de acompañamiento a personas que salen de la cárcel."}, {"t": "oficio", "x": "Contrata o capacita a una persona en proceso de reinserción."}]}}, "tiempos": [{"k": "hoy", "t": "Hoy, en 5 minutos"}, {"k": "mes", "t": "Una vez al mes"}, {"k": "semana", "t": "Todas las semanas"}, {"k": "oficio", "t": "Con mi profesión"}], "hoy": {"residencias": "Averigua cómo se postula para ser familia de acogida. Aunque no sea para ti, compártelo con alguien que podría.", "sala-cuna": "Pregunta en tu trabajo, tu curso o tu edificio quién tiene hijos chicos y con quién los deja. Puede que alguien necesite una mano.", "pobreza-territorial": "Compra algo hecho por un productor o artesano de una zona rural de tu región, directo y sin intermediarios. Y pregúntale cómo se vive allá.", "redes-sociales": "Esta noche, pregúntale a un niño o adolescente cercano qué es lo que más le gusta y lo que menos le gusta de las redes. Y escucha, sin retar."}, "foco": {"1789441011641-62a633902cea": "50% 85%", "1695556746253-ab635cedac50": "50% 15%", "1670251684279-67cc41b1758c": "60% 25%", "1778098678756-e761c9df9938": "62% 40%", "1616286608358-0e1b143f7d2f": "55% 30%", "1761839257647-df30867afd54": "50% 35%", "1758270704763-22072a90d3b6": "50% 45%", "1573496546038-82f9c39f6365": "50% 45%", "1765648684555-de2d0f6af467": "60% 40%", "1603129473525-4cd6f36fe057": "50% 25%", "1505685679686-2490cab6217d": "75% 30%", "1592381499682-33cee994fedd": "50% 55%", "1759852692971-a2abc6799cbd": "35% 15%", "1581726707445-75cbe4efc586": "55% 40%", "1486887396153-fa416526c108": "50% 55%", "1791318554903-cc1ef4931528": "50% 35%", "1577896850561-dc005e5b5689": "50% 35%", "1600104197373-c07cc35e4f61": "90% 55%", "1753164597612-5e71b83fda91": "40% 40%", "1687293233471-187c8df1beef": "55% 35%", "1491841550275-ad7854e35ca6": "30% 55%", "1758691031958-29541f3207a5": "55% 30%", "1532789339108-2ebc484efbf1": "50% 40%", "1638776156474-9b989930d62d": "50% 70%", "1759272548449-7b689a81c8fb": "45% 35%", "1507537362848-9c7e70b7b5c1": "50% 40%", "1597056161974-458b172dac56": "72% 85%", "1520127877998-122c33e8eb38": "50% 35%", "1761839262867-af53d08b0eb5": "50% 45%", "1770564512417-2b903f44ab93": "50% 40%", "1578645096265-51bee68d32c1": "50% 50%", "1648221350871-e3ae3c8d0f58": "50% 45%", "1756982477661-107a1c72c8fd": "50% 40%", "1763478868195-1c61e84a6949": "60% 22%", "1667318993180-edfa9748fe42": "45% 22%", "1641867943064-51eb03c560b8": "50% 40%", "1604823981611-de758faeee43": "50% 30%", "1764173039543-f9f197744e1b": "50% 35%", "1569937703691-0f9b8cf21a25": "50% 35%", "1573497620053-ea5300f94f21": "50% 35%", "1758525861586-1c8c8e424dc8": "50% 30%", "1765307639918-a99f7f3d9f75": "50% 35%", "1687422810663-c316494f725a": "55% 40%", "1758599668429-121d54188b9c": "70% 30%", "1790008882005-6ea2c9b7e75a": "60% 45%", "1758274252296-a63b1d7d4bb8": "50% 40%", "1607748862156-7c548e7e98f4": "50% 30%", "1758599668178-d9716bbda9d5": "50% 30%", "1761839256545-4268b03606c0": "65% 35%", "1544928938-6852c1925194": "50% 22%", "1770096679916-2cd9c720d400": "40% 40%", "1772249541673-237a516d5c5e": "50% 65%", "1776267034802-0f5c5a0b1807": "50% 75%", "1626073738443-f69ddf7cf8fb": "50% 50%", "1614338577197-5812cb856df7": "50% 60%", "1660796334912-8ce8e9c2cff0": "45% 50%", "1758525226653-490405551ce9": "60% 50%", "1556488450-afb93ae98ac6": "50% 25%", "1758685733897-80154016629f": "15% 95%", "1600101829065-d91f0d9c200b": "50% 85%", "1769353086138-19ee65291a04": "40% 40%", "1758525747620-00284612bffc": "50% 20%", "1759354848721-e23a7f51305d": "50% 30%", "1777846880906-7fed39eef24f": "40% 5%", "1563062067-7700e1d9ae1d": "75% 40%", "1730127730383-ace76bc55d16": "60% 45%", "1559061542-7f9ef5f51b62": "30% 40%", "1787281587844-4a4d5f03d4de": "40% 40%", "1745265797426-8db5c22cf9e3": "50% 30%", "19894924": "50% 55%", "19894926": "50% 55%", "37276554": "45% 40%", "1778098682395-72ef2bcd0f50": "50% 55%", "1778098684640-4d5d959acbe2": "50% 60%", "13465573": "40% 75%", "18075662": "50% 50%", "41001189": "50% 45%", "8342278": "60% 40%", "20459084": "50% 40%", "1778098684034-67f3437781d4": "50% 60%", "1778098681471-ec432e0cf4db": "60% 60%", "6957113": "50% 30%", "7659543": "50% 35%", "7176137": "50% 40%", "10029828": "50% 35%", "7516571": "60% 30%", "10029310": "50% 35%", "34185205": "40% 35%", "34185235": "35% 30%", "11839979": "50% 35%", "6334769": "40% 30%", "6334779": "55% 40%", "5889956": "50% 45%", "7282773": "50% 30%", "38240025": "50% 40%", "37827733": "40% 30%", "37829293": "50% 25%", "37810243": "50% 40%", "40490251": "45% 35%"}};
+window.MU_EXTRA={"areas": {"ninez": {"img": "https://images.unsplash.com/photo-1604823981611-de758faeee43?w=1200&q=75&auto=format&fit=crop", "frase": "Que cada niño crezca con un adulto que esté ahí.", "acc": [{"t": "hoy", "x": "Averigua cómo se postula para ser familia de acogida y compártelo con alguien que podría."}, {"t": "mes", "x": "Junta ropa, útiles o un regalo de Navidad para una residencia, a través de una fundación."}, {"t": "semana", "x": "Acompaña como voluntario, siempre al mismo niño, en un programa serio de mentoría."}, {"t": "oficio", "x": "Postula para ser familia de acogida."}]}, "mayores": {"img": "https://images.unsplash.com/photo-1764173039543-f9f197744e1b?w=1200&q=75&auto=format&fit=crop", "frase": "Contra la soledad, más encuentros.", "acc": [{"t": "hoy", "x": "Llama a una persona mayor que vive sola. Una conversación cambia el día."}, {"t": "mes", "x": "Visita un club de adulto mayor o una residencia de tu comuna con una actividad."}, {"t": "semana", "x": "Hazte voluntario de acompañamiento telefónico o presencial."}, {"t": "oficio", "x": "Enseña a usar el celular o internet a un grupo de personas mayores."}]}, "discapacidad": {"img": "https://images.unsplash.com/photo-1569937703691-0f9b8cf21a25?w=1200&q=75&auto=format&fit=crop", "frase": "Un país donde todos caben.", "acc": [{"t": "hoy", "x": "Revisa si tu negocio, tu edificio o tu evento es accesible para alguien en silla de ruedas."}, {"t": "mes", "x": "Participa en una actividad deportiva o cultural inclusiva como voluntario."}, {"t": "semana", "x": "Acompaña a una familia que cuida a una persona con discapacidad."}, {"t": "oficio", "x": "Abre una práctica o un puesto de trabajo a una persona con discapacidad."}]}, "salud": {"img": "https://images.unsplash.com/photo-1573497620053-ea5300f94f21?w=1200&q=75&auto=format&fit=crop", "frase": "Acompañar a quien lo está pasando mal.", "acc": [{"t": "hoy", "x": "Escríbele a alguien que sabes que lo está pasando mal. Solo pregunta cómo está."}, {"t": "mes", "x": "Dona sangre en el banco de sangre más cercano."}, {"t": "semana", "x": "Fórmate en primeros auxilios psicológicos y súmate a una línea de acompañamiento."}, {"t": "oficio", "x": "Ofrece horas profesionales a una fundación de salud mental o de rehabilitación."}]}, "educacion": {"img": "https://images.unsplash.com/photo-1758525861586-1c8c8e424dc8?w=1200&q=75&auto=format&fit=crop", "frase": "Leer, aprender y no dejar la escuela.", "acc": [{"t": "hoy", "x": "Lee un cuento en voz alta con un niño cercano."}, {"t": "mes", "x": "Dona libros en buen estado a una biblioteca comunitaria o escolar."}, {"t": "semana", "x": "Hazte tutor voluntario de lectura o matemáticas."}, {"t": "oficio", "x": "Comparte tu profesión en una charla de orientación vocacional en un liceo."}]}, "mujeres": {"img": "https://images.unsplash.com/photo-1765307639918-a99f7f3d9f75?w=1200&q=75&auto=format&fit=crop", "frase": "Autonomía, liderazgo y vidas libres de violencia.", "acc": [{"t": "hoy", "x": "Guarda y comparte el Fono 1455, de orientación en violencia contra la mujer."}, {"t": "mes", "x": "Apoya a una emprendedora de tu barrio comprando y recomendando."}, {"t": "semana", "x": "Hazte mentora de una mujer que vuelve a trabajar."}, {"t": "oficio", "x": "Ofrece orientación legal o psicológica a través de una fundación."}]}, "pobreza": {"img": "https://images.unsplash.com/photo-1781785273371-a959f34bfab0?w=1200&q=75&auto=format&fit=crop", "frase": "Barrios, campamentos, agua y comunidades rurales.", "acc": [{"t": "hoy", "x": "Compra directo a un productor o emprendedor de tu barrio o de una zona rural de tu región."}, {"t": "mes", "x": "Súmate a una construcción, una colecta o una jornada de trabajo con una organización de vivienda."}, {"t": "semana", "x": "Hazte voluntario estable en un comedor, un campamento o un programa de barrio."}, {"t": "oficio", "x": "Ofrece tu profesión: asesoría legal, arquitectura, contabilidad o salud para comités y juntas de vecinos."}]}, "trabajo": {"img": "https://images.unsplash.com/photo-1687422810663-c316494f725a?w=1200&q=75&auto=format&fit=crop", "frase": "Oficios, emprendimiento e inclusión laboral.", "acc": [{"t": "hoy", "x": "Comparte una oferta de trabajo con alguien que lo está buscando."}, {"t": "mes", "x": "Compra a un microemprendedor de tu barrio y recomiéndalo."}, {"t": "semana", "x": "Hazte mentor de un emprendedor con un programa de voluntariado profesional."}, {"t": "oficio", "x": "Enseña tu oficio en un taller de capacitación."}]}, "migrantes": {"img": "https://images.unsplash.com/photo-1770982699171-4422e81f4f02?w=1200&q=75&auto=format&fit=crop", "frase": "Acoger, integrar, convivir.", "acc": [{"t": "hoy", "x": "Saluda por su nombre a un vecino migrante y pregúntale de dónde viene."}, {"t": "mes", "x": "Dona ropa de abrigo o útiles a una organización que recibe migrantes."}, {"t": "semana", "x": "Hazte voluntario en clases de español o en orientación de trámites."}, {"t": "oficio", "x": "Ofrece asesoría legal, laboral o de salud a familias migrantes."}]}, "adicciones": {"img": "https://images.unsplash.com/photo-1565340419825-cd1ac212cbce?w=1200&q=75&auto=format&fit=crop", "frase": "Acompañar la recuperación, sin juicio.", "acc": [{"t": "hoy", "x": "Escríbele a alguien que sabes que lo está pasando mal. Solo pregunta cómo está."}, {"t": "mes", "x": "Dona sangre en el banco de sangre más cercano."}, {"t": "semana", "x": "Fórmate en primeros auxilios psicológicos y súmate a una línea de acompañamiento."}, {"t": "oficio", "x": "Ofrece horas profesionales a una fundación de salud mental o de rehabilitación."}]}, "ambiente": {"img": "https://images.unsplash.com/photo-1772171838855-96e0e49438fc?w=1200&q=75&auto=format&fit=crop", "frase": "Agua, naturaleza y emergencias.", "acc": [{"t": "hoy", "x": "Despeja 2 metros alrededor de tu casa: hojas secas, leña y bidones lejos de las paredes."}, {"t": "mes", "x": "Súmate a una limpieza de playa, cerro o río."}, {"t": "semana", "x": "Participa en una huerta comunitaria o un punto limpio de tu comuna."}, {"t": "oficio", "x": "Ayuda a organizar a tu junta de vecinos para prevenir incendios."}]}, "reinsercion": {"img": "https://images.unsplash.com/photo-1586726370832-3440a511e479?w=1200&q=75&auto=format&fit=crop", "frase": "Segundas oportunidades y apoyo a víctimas.", "acc": [{"t": "hoy", "x": "Infórmate de cómo funciona la reinserción en Chile. Los prejuicios también cierran puertas."}, {"t": "mes", "x": "Dona libros a una biblioteca penitenciaria a través de una fundación."}, {"t": "semana", "x": "Hazte voluntario en un programa de acompañamiento a personas que salen de la cárcel."}, {"t": "oficio", "x": "Contrata o capacita a una persona en proceso de reinserción."}]}}, "tiempos": [{"k": "hoy", "t": "Hoy, en 5 minutos"}, {"k": "mes", "t": "Una vez al mes"}, {"k": "semana", "t": "Todas las semanas"}, {"k": "oficio", "t": "Con mi profesión"}], "hoy": {"residencias": "Averigua cómo se postula para ser familia de acogida. Aunque no sea para ti, compártelo con alguien que podría.", "sala-cuna": "Pregunta en tu trabajo, tu curso o tu edificio quién tiene hijos chicos y con quién los deja. Puede que alguien necesite una mano.", "pobreza-territorial": "Compra algo hecho por un productor o artesano de una zona rural de tu región, directo y sin intermediarios. Y pregúntale cómo se vive allá.", "redes-sociales": "Esta noche, pregúntale a un niño o adolescente cercano qué es lo que más le gusta y lo que menos le gusta de las redes. Y escucha, sin retar."}, "foco": {"1789441011641-62a633902cea": "50% 85%", "1695556746253-ab635cedac50": "50% 15%", "1670251684279-67cc41b1758c": "60% 25%", "1778098678756-e761c9df9938": "62% 40%", "1616286608358-0e1b143f7d2f": "55% 30%", "1761839257647-df30867afd54": "50% 35%", "1758270704763-22072a90d3b6": "50% 45%", "1573496546038-82f9c39f6365": "50% 45%", "1765648684555-de2d0f6af467": "60% 40%", "1603129473525-4cd6f36fe057": "50% 25%", "1505685679686-2490cab6217d": "75% 30%", "1592381499682-33cee994fedd": "50% 55%", "1759852692971-a2abc6799cbd": "35% 15%", "1581726707445-75cbe4efc586": "55% 40%", "1486887396153-fa416526c108": "50% 55%", "1791318554903-cc1ef4931528": "50% 35%", "1577896850561-dc005e5b5689": "50% 35%", "1600104197373-c07cc35e4f61": "90% 55%", "1753164597612-5e71b83fda91": "40% 40%", "1687293233471-187c8df1beef": "55% 35%", "1491841550275-ad7854e35ca6": "30% 55%", "1758691031958-29541f3207a5": "55% 30%", "1532789339108-2ebc484efbf1": "50% 40%", "1638776156474-9b989930d62d": "50% 70%", "1759272548449-7b689a81c8fb": "45% 35%", "1507537362848-9c7e70b7b5c1": "50% 40%", "1597056161974-458b172dac56": "72% 85%", "1520127877998-122c33e8eb38": "50% 35%", "1761839262867-af53d08b0eb5": "50% 45%", "1770564512417-2b903f44ab93": "50% 40%", "1578645096265-51bee68d32c1": "50% 50%", "1648221350871-e3ae3c8d0f58": "50% 45%", "1756982477661-107a1c72c8fd": "50% 40%", "1763478868195-1c61e84a6949": "60% 22%", "1667318993180-edfa9748fe42": "45% 22%", "1641867943064-51eb03c560b8": "50% 40%", "1604823981611-de758faeee43": "50% 30%", "1764173039543-f9f197744e1b": "50% 35%", "1569937703691-0f9b8cf21a25": "50% 35%", "1573497620053-ea5300f94f21": "50% 35%", "1758525861586-1c8c8e424dc8": "50% 30%", "1765307639918-a99f7f3d9f75": "50% 35%", "1687422810663-c316494f725a": "55% 40%", "1758599668429-121d54188b9c": "70% 30%", "1790008882005-6ea2c9b7e75a": "60% 45%", "1758274252296-a63b1d7d4bb8": "50% 40%", "1607748862156-7c548e7e98f4": "50% 30%", "1758599668178-d9716bbda9d5": "50% 30%", "1761839256545-4268b03606c0": "65% 35%", "1544928938-6852c1925194": "50% 22%", "1770096679916-2cd9c720d400": "40% 40%", "1772249541673-237a516d5c5e": "50% 65%", "1776267034802-0f5c5a0b1807": "50% 75%", "1626073738443-f69ddf7cf8fb": "50% 50%", "1614338577197-5812cb856df7": "50% 60%", "1660796334912-8ce8e9c2cff0": "45% 50%", "1758525226653-490405551ce9": "60% 50%", "1556488450-afb93ae98ac6": "50% 25%", "1758685733897-80154016629f": "15% 95%", "1600101829065-d91f0d9c200b": "50% 85%", "1769353086138-19ee65291a04": "40% 40%", "1758525747620-00284612bffc": "50% 20%", "1759354848721-e23a7f51305d": "50% 30%", "1777846880906-7fed39eef24f": "40% 5%", "1563062067-7700e1d9ae1d": "75% 40%", "1730127730383-ace76bc55d16": "60% 45%", "1559061542-7f9ef5f51b62": "30% 40%", "1787281587844-4a4d5f03d4de": "40% 40%", "1745265797426-8db5c22cf9e3": "50% 30%", "19894924": "50% 55%", "19894926": "50% 55%", "37276554": "45% 40%", "1778098682395-72ef2bcd0f50": "50% 55%", "1778098684640-4d5d959acbe2": "50% 60%", "13465573": "40% 75%", "18075662": "50% 50%", "41001189": "50% 45%", "8342278": "60% 40%", "20459084": "50% 40%", "1778098684034-67f3437781d4": "50% 60%", "1778098681471-ec432e0cf4db": "60% 60%", "6957113": "50% 30%", "7659543": "50% 35%", "7176137": "50% 40%", "10029828": "50% 35%", "7516571": "60% 30%", "10029310": "50% 35%", "34185205": "40% 35%", "34185235": "35% 30%", "11839979": "50% 35%", "6334769": "40% 30%", "6334779": "55% 40%", "5889956": "50% 45%", "7282773": "50% 30%", "38240025": "50% 40%", "37827733": "40% 30%", "37829293": "50% 25%", "37810243": "50% 40%", "40490251": "45% 35%", "3428295": "35% 40%", "19610879": "45% 25%", "2179721": "50% 40%", "33317471": "60% 25%", "6129113": "35% 35%", "19034027": "40% 30%"}};
 /* Noticias de la semana (18 y 19 nov 2026): informes, desarrollos web y posts. Generado por build_content.py. */
 window.MU_NEWS=[
+{
+"id": "ciudad-mayores",
+"post": "ciudad-mayores-2026-11-30",
+"fecha": "Lunes 30 de noviembre",
+"doc": "261130 Ciudad y personas mayores",
+"area": "mayores",
+"areas": [
+"mayores",
+"salud",
+"discapacidad"
+],
+"kw": [
+"mayor",
+"vejez",
+"envejec",
+"adulto mayor",
+"acompañ",
+"soledad",
+"barrio",
+"comunitari"
+],
+"titulo": "Una vereda para todas las edades",
+"img": "https://images.pexels.com/photos/3428295/pexels-photo-3428295.jpeg?auto=compress&cs=tinysrgb&w=1600",
+"img2": "https://images.pexels.com/photos/19610879/pexels-photo-19610879.jpeg?auto=compress&cs=tinysrgb&w=1600",
+"img3": "https://images.pexels.com/photos/2179721/pexels-photo-2179721.jpeg?auto=compress&cs=tinysrgb&w=1600",
+"orgs": [
+{
+"n": "Fundación Conecta Mayor UC",
+"d": "Organización de la Pontificia Universidad Católica que promueve la inclusión digital y un cambio cultural sobre la vejez: app gratuita Espacio Mayor y el reconocimiento 100 Líderes Mayores. Trabaja con 336 municipios. Nacional.",
+"w": "https://conectamayor.cl"
+},
+{
+"n": "Fundación Amanoz",
+"d": "Acompañamiento telefónico y presencial contra la soledad no deseada de las personas mayores, desde el año 2000. Se puede ser voluntario telefónico desde la casa o donar. Santiago, voluntariado a distancia.",
+"w": "https://www.amanoz.cl/voluntariado/",
+"e": "oficina@amanoz.cl"
+},
+{
+"n": "Red Voces Mayores",
+"d": "Red de más de 100 organizaciones que impulsa iniciativas intergeneracionales y no edadistas, con seminarios mensuales abiertos. Nacional.",
+"w": "https://www.vocesmayores.cl",
+"e": "contacto@vocesmayores.cl"
+},
+{
+"n": "Fundación Las Rosas",
+"d": "Hogares para las personas mayores más pobres; recibe voluntarios y donaciones. Santiago y regiones.",
+"w": "https://www.fundacionlasrosas.cl"
+}
+],
+"bajada": "Una baldosa suelta, un semáforo que cambia muy rápido o la falta de una banca parecen detalles. Para una persona mayor pueden ser la diferencia entre salir a la calle o quedarse en la casa. Qué dice la evidencia sobre la ciudad, el edadismo y la autonomía, y por qué todos ganamos con una ciudad pensada para los 80 años.",
+"noticia": "Una vereda para todas las edades: la ciudad que deja a las personas mayores en su casa",
+"blocks": [
+{
+"k": "p",
+"h": "Chile envejece rápido: una de cada cinco personas tiene 60 años o más, y en 2035 será una de cada cuatro. El suplemento Mundo Mayor de El Mercurio mostró, el 30 de noviembre de 2026, que las ciudades no están preparadas para ese cambio: veredas rotas que provocan caídas, cruces demasiado cortos, trámites que solo se hacen por internet. La pregunta de fondo es por qué un entorno incómodo no solo molesta, sino que puede sacar a una persona de la vida de su barrio, y qué tiene que ver eso con la forma en que miramos la vejez.",
+"src": "El Mercurio, suplemento Mundo Mayor, pág. 4, 30 de noviembre de 2026; INE y Senama, Censo 2024, 29 de septiembre de 2026"
+},
+{
+"k": "dato",
+"d": "3.665.028",
+"h": "personas de 60 años o más viven en Chile: el 19,8% de la población.",
+"src": "INE y Senama, «Envejecimiento y situación de las personas mayores en Chile según el Censo 2024», 2026: https://www.ine.gob.cl/sala-de-prensa/prensa/general/noticia/2026/09/29/en-el-pa%C3%ADs-residen-3.665.028-personas-de-60-a%C3%B1os-o-m%C3%A1s-equivalentes-al-19-8-de-la-poblaci%C3%B3n-residente"
+},
+{
+"k": "h",
+"h": "De dónde viene la idea de una ciudad amigable"
+},
+{
+"k": "p",
+"h": "En 2006 la Organización Mundial de la Salud, con el médico brasileño Alexandre Kalache a cargo de su programa de envejecimiento, hizo algo poco común: en vez de preguntar a expertos, preguntó a las propias personas mayores. En 33 ciudades de distintos países se organizaron grupos de conversación con ellas, con sus cuidadores y con quienes les prestan servicios, para saber qué les facilitaba y qué les impedía vivir bien en su ciudad."
+},
+{
+"k": "p",
+"h": "De esas conversaciones salió la guía «Ciudades globales amigables con los mayores» (2007), con ocho áreas: espacios al aire libre, transporte, vivienda, participación social, respeto e inclusión, participación cívica y empleo, comunicación e información, y servicios de salud y comunitarios. Lo interesante es que las quejas más repetidas no eran sobre hospitales, sino sobre veredas, bancas, baños públicos, transporte y trato.",
+"src": "OMS, «Global age-friendly cities: a guide», 2007: https://www.who.int/publications/i/item/9789241547307"
+},
+{
+"k": "h",
+"h": "Qué es el edadismo"
+},
+{
+"k": "p",
+"h": "El edadismo son los estereotipos, los prejuicios y la discriminación por la edad. No siempre es un insulto: muchas veces es una ciudad diseñada solo para quienes caminan rápido, un trámite que asume que todos tienen correo electrónico o la idea de que después de los 60 ya no se puede aprender ni trabajar. Según la OMS, una de cada dos personas en el mundo tiene actitudes edadistas.",
+"src": "OMS, «Informe mundial sobre el edadismo», 2021: https://www.who.int/es/news/item/18-03-2021-ageism-is-a-global-challenge-un"
+},
+{
+"k": "p",
+"h": "En Chile, la Sexta Encuesta Nacional de Inclusión y Exclusión Social de las Personas Mayores encontró que el 63% de la población cree que las personas mayores no pueden valerse por sí mismas, cuando más del 85% de ellas es autovalente. Esa distancia entre lo que se cree y lo que es tiene consecuencias: si se las imagina frágiles, no se diseñan ciudades para que salgan, sino servicios para que se queden.",
+"src": "U. de Chile y Senama, 2021, en La Tercera: https://www.latercera.com/que-pasa/noticia/menosprecio-de-la-vejez-estudio-dice-que-63-de-los-chilenos-cree-que-personas-mayores-no-son-capaces-de-valerse-por-si-mismas/SHOQOHHOLFAKZPXECLUOV4DO6Y/"
+},
+{
+"k": "q",
+"h": "Nos ven como inservibles, como abuelitos a los que hay que sacar a pasear",
+"who": "Helia Molina, pediatra y salubrista, 79 años"
+},
+{
+"k": "h",
+"h": "Por qué pasa: la caída y el miedo a caer"
+},
+{
+"k": "p",
+"h": "Con los años cambian el equilibrio, la fuerza y la vista, y un desnivel que a los 30 se salta sin pensar a los 80 puede terminar en una fractura. Las caídas son la segunda causa de muerte por traumatismos involuntarios en el mundo, y cerca del 71% de esas muertes son de personas de 60 años o más. Pero el daño no termina en el golpe.",
+"src": "OMS, nota descriptiva «Caídas»: https://www.who.int/es/news-room/fact-sheets/detail/falls"
+},
+{
+"k": "p",
+"h": "Después de una caída aparece muchas veces el miedo a volver a caer. La persona sale menos, camina menos, pierde fuerza y, con eso, tiene más riesgo de caer de nuevo: un círculo que se cierra en la casa. La académica Antonia Díaz-Valdés, de la Universidad Mayor, lo describe así en el reportaje: las veredas deterioradas provocan caídas e incluso llevan a algunas personas mayores a dejar de salir de su casa.",
+"src": "El Mercurio, suplemento Mundo Mayor, pág. 4, 30 de noviembre de 2026"
+},
+{
+"k": "dato",
+"d": "71%",
+"h": "de las muertes por caídas en el mundo son de personas de 60 años o más.",
+"src": "OMS, estimaciones mundiales de salud 2023"
+},
+{
+"k": "h",
+"h": "Qué produce: menos calle, menos vínculos, menos años"
+},
+{
+"k": "p",
+"h": "Salir no es solo moverse. Es el saludo en el almacén, la conversación en la feria, la sensación de pertenecer a un lugar. Giovanni Vecchio, del Instituto de Estudios Urbanos de la UC, lo dice simple: hasta una salida al almacén permite mantener vínculos con el entorno. Cuando la ciudad pone obstáculos, la vida social se achica, y la soledad no deseada, que ya sabemos que daña el cuerpo y la mente, encuentra terreno.",
+"src": "El Mercurio, suplemento Mundo Mayor, pág. 4, 30 de noviembre de 2026"
+},
+{
+"k": "p",
+"h": "La mirada de los demás también pesa. En 2002, la epidemióloga Becca Levy, de la Universidad de Yale, publicó un estudio que siguió durante 23 años a 660 personas de un pueblo de Ohio, en Estados Unidos. Al comienzo les preguntó qué pensaban de su propio envejecimiento. Quienes tenían una visión positiva vivieron, en promedio, 7,5 años más que quienes la tenían negativa, una diferencia mayor que la asociada a la presión arterial o al colesterol en otros estudios. Los prejuicios sobre la vejez, que se absorben desde niño, terminan volviéndose contra uno mismo.",
+"src": "Levy, Slade, Kunkel y Kasl, «Longevity increased by positive self-perceptions of aging», Journal of Personality and Social Psychology, 2002: https://doi.org/10.1037/0022-3514.83.2.261"
+},
+{
+"k": "dato",
+"d": "7,5 años",
+"h": "más vivieron, en promedio, las personas con una visión positiva de su propio envejecimiento.",
+"src": "Levy y otros, 2002"
+},
+{
+"k": "h",
+"h": "Qué marca la diferencia"
+},
+{
+"k": "p",
+"h": "La buena noticia es que mucho de lo que ayuda es chico. Vecchio cita el ejemplo de Hong Kong, donde pequeños ensanchamientos de vereda incorporan un asiento y algo de vegetación para hacer una pausa en el camino. Sebastián Yurjevic, de la Universidad del Desarrollo, propone recuperar el comercio de barrio y pensar las plazas como lugares compartidos por niños, jóvenes y mayores, no separados por edad.",
+"src": "El Mercurio, suplemento Mundo Mayor, pág. 4, 30 de noviembre de 2026"
+},
+{
+"k": "p",
+"h": "Contra el edadismo, la OMS identificó tres estrategias con evidencia: leyes y políticas, educación y, sobre todo, el contacto entre generaciones. Cuando personas de distintas edades hacen cosas juntas, los prejuicios bajan en ambos lados. Por eso importa tanto lo que pasa en el barrio: la junta de vecinos que pide una banca, el vecino que acompaña a la feria, la persona mayor que enseña su oficio.",
+"src": "OMS, «Informe mundial sobre el edadismo», 2021: https://www.who.int/es/publications/i/item/9789240020504"
+},
+{
+"k": "q",
+"h": "La ciudad no es solo espacio, no es solo infraestructura física, sino también y sobre todo las relaciones sociales que se dan en ella",
+"who": "Giovanni Vecchio, Instituto de Estudios Urbanos y Territoriales UC"
+},
+{
+"k": "h",
+"h": "Qué significa para Chile hoy"
+},
+{
+"k": "p",
+"h": "Chile tiene 217 comunas adheridas a la red de ciudades amigables de la OMS, la mayor cantidad de América Latina, y los municipios han formado funcionarios en entornos amigables con las personas mayores. Pero adherir no es lo mismo que cambiar la vereda. Con 593.010 personas de 80 años o más y un envejecimiento que se acelera, la calle es un tema de salud pública y de convivencia, no solo de urbanismo.",
+"src": "OPS, octubre de 2026, en El Mercurio, 30 de noviembre de 2026; INE y Senama, 2026"
+},
+{
+"k": "p",
+"h": "Parte de la solución depende de los municipios y del Estado. Otra parte está en manos de cualquiera: reportar una vereda rota, acompañar a un vecino, contratar o escuchar a una persona mayor. Una ciudad buena para alguien de 80 años también lo es para un niño, una embarazada o alguien con una pierna enyesada.",
+"src": "OMS, «Global age-friendly cities: a guide», 2007"
+}
+],
+"mas": [
+{
+"tipo": "Video",
+"t": "Let's end ageism",
+"a": "Ashton Applewhite",
+"y": "TED, 2017, 12 min, en inglés con subtítulos en español",
+"d": "La escritora explica que lo que hace difícil envejecer no es el paso del tiempo sino el edadismo, un prejuicio que nos enfrenta con nuestro propio futuro; es la misma idea que plantea Helia Molina.",
+"u": "https://www.ted.com/talks/ashton_applewhite_let_s_end_ageism"
+},
+{
+"tipo": "Video",
+"t": "Chile impulsa ciudades más amigables con las personas mayores",
+"a": "Fundación Enlace Social",
+"y": "2026, 5 min, en español",
+"d": "Muestra la certificación de funcionarios municipales formados en entornos amigables por la OPS, Senama y Fundación Más, el programa detrás de las 217 comunas de la red.",
+"u": "https://www.youtube.com/watch?v=gq5Fji2yoUQ"
+},
+{
+"tipo": "Video",
+"t": "El edadismo opera contra nosotros mismos",
+"a": ": los desafíos de una población que envejece — CNN Chile",
+"y": "2026, 23 min, en español",
+"d": "Entrevista a Paula Forttes, de FLACSO Chile, sobre lo que significa para Chile envejecer rápido y cómo los prejuicios terminan afectándonos a todos.",
+"u": "https://www.youtube.com/watch?v=ITqOLYEPIGw"
+},
+{
+"tipo": "Libro",
+"t": "Breaking the Age Code",
+"a": "Becca Levy",
+"y": "2022, en inglés",
+"d": "La investigadora de Yale reúne décadas de estudios sobre cómo las creencias sobre la vejez afectan la salud y los años de vida.",
+"u": "https://openlibrary.org/works/OL26597277W"
+},
+{
+"tipo": "Libro",
+"t": "This Chair Rocks: A Manifesto Against Ageism",
+"a": "Ashton Applewhite",
+"y": "2016, en inglés",
+"d": "Un manifiesto contra el edadismo, con datos y casos.",
+"u": "https://openlibrary.org/works/OL20042595W"
+},
+{
+"tipo": "Informe",
+"t": "Global age-friendly cities: a guide",
+"a": "OMS",
+"y": "2007, en inglés",
+"d": "La guía que nació de escuchar a personas mayores de 33 ciudades y que dio origen a la red de ciudades amigables.",
+"u": "https://www.who.int/publications/i/item/9789241547307"
+},
+{
+"tipo": "Estudio",
+"t": "Longevity increased by positive self-perceptions of aging",
+"a": "Becca Levy y otros",
+"y": "2002, Journal of Personality and Social Psychology, en inglés",
+"d": "El seguimiento de 23 años que asoció una visión positiva de la propia vejez con 7,5 años más de vida.",
+"u": "https://doi.org/10.1037/0022-3514.83.2.261"
+}
+],
+"tags": [
+"#personasmayores",
+"#ciudad",
+"#edadismo",
+"#barrio",
+"#comunidad",
+"#juntadevecinos",
+"#vejezactiva",
+"#historias",
+"#ciudadesamigables",
+"#caidas",
+"#envejecimiento"
+],
+"historia": {
+"p": [
+"Helia Molina Milman tiene 79 años y no se ha jubilado de lo que le apasiona. Pediatra y salubrista, tuvo una infancia dura: sus padres se separaron cuando tenía seis años y a los 13 se fue de la casa de su padre y buscó a su madre, profesora de matemáticas, en la ferretería de la familia materna. «Lo que soy, se lo debo a ella. Mi mirada social viene de ella». Fue la primera mujer en presidir la Sociedad Chilena de Pediatría (1983), asesora de salud infantil de la OPS, participó en la creación de Chile Crece Contigo, fue ministra de Salud, la primera decana de Ciencias Médicas de la Usach y diputada hasta marzo de 2026. En 2004, recién llegada de Washington, enviudó con cinco hijos. Hoy trabaja en la Usach y en la Universidad de O'Higgins y asesora al alcalde de La Granja. Fue reconocida entre los 100 Líderes Mayores, un premio anual a personas de 75 años o más que aportan a la sociedad. «Creo que vivimos en un país edadista, con mucha discriminación hacia los mayores. Nos ven como inservibles, como abuelitos a los que hay que sacar a pasear».",
+"Avisar a Helia Molina (vía Conecta Mayor UC) antes de publicar."
+],
+"src": "El Mercurio, suplemento Mundo Mayor, págs. 2 y 3, «Helia Molina: “Este premio muestra que los de 75 y más podemos seguir sirviendo a la sociedad”», Carmen Rodríguez Frías, lunes 30 de noviembre de 2026.",
+"extra": ""
+},
+"ideas": [
+"Reportar a la municipalidad una vereda rota o un cruce peligroso del barrio.",
+"Acompañar a una vecina o vecino mayor a la feria o al almacén una vez a la semana.",
+"Pedirle a una persona mayor que te enseñe su oficio, o contratarla.",
+"Proponer en la junta de vecinos una banca, un árbol o más tiempo en un semáforo."
+],
+"quePaso": [
+"El suplemento Mundo Mayor de El Mercurio publicó el 30 de noviembre de 2026 un reportaje sobre lo que falta para que las ciudades chilenas sirvan a una población que envejece. Chile tiene 217 comunas adheridas a la Red Mundial de Ciudades y Comunidades Amigables con las Personas Mayores de la OMS, la mayor cantidad de América Latina, según informó la OPS en octubre de 2026. Pero los especialistas advierten barreras cotidianas: veredas deterioradas que provocan caídas y llevan a algunas personas mayores a dejar de salir de su casa, semáforos con tiempos de cruce insuficientes, transporte público difícil de usar, falta de bancas, sombra y servicios cercanos, y trámites que solo se pueden hacer por internet. «Las ciudades en Chile, si bien están cada vez más conscientes de que la población está envejeciendo, no están preparadas para un cambio que está siendo muy rápido», dice Giovanni Vecchio, académico del Instituto de Estudios Urbanos de la UC. Las propuestas van desde pequeños ensanchamientos de vereda con asientos y vegetación hasta plazas compartidas entre generaciones y redes vecinales para quienes viven solos.",
+"En el mismo suplemento, Helia Molina, pediatra, salubrista, exministra de Salud y exdiputada de 79 años, reconocida entre los 100 Líderes Mayores (Conecta Mayor UC, El Mercurio y la UC), dice que Chile es un país edadista: «Nos ven como inservibles, como abuelitos a los que hay que sacar a pasear. Hoy es casi imposible encontrar un empleo después de los 60 años». Propone que los medios muestren los logros de las personas mayores, que el Estado y las empresas las contraten (con contratos parciales o asesorías) y que haya más actividades intergeneracionales."
+],
+"origen": "El Mercurio, suplemento Mundo Mayor (Edición Especial n° 95), pág. 4, «Ciudades para todas las edades: los cambios que Chile necesita para enfrentar el envejecimiento», Teresa Leiva, lunes 30 de noviembre de 2026; y págs. 2 y 3, «Helia Molina: “Este premio muestra que los de 75 y más podemos seguir sirviendo a la sociedad”», Carmen Rodríguez Frías, lunes 30 de noviembre de 2026 (anunciado en la portada, A1). https://digital.elmercurio.com/2026/11/30/EE-TAB-J",
+"iso": "2026-11-30"
+},
+{
+"id": "epilepsia-infantil",
+"post": "epilepsia-infantil-2026-11-30",
+"fecha": "Lunes 30 de noviembre",
+"doc": "261130 Epilepsia infantil",
+"area": "salud",
+"areas": [
+"salud",
+"discapacidad",
+"ninez"
+],
+"kw": [
+"epileps",
+"neurol",
+"crónic",
+"discapacidad",
+"familias",
+"niñ",
+"primeros auxilios"
+],
+"titulo": "Saber qué hacer en una crisis",
+"img": "https://images.pexels.com/photos/33317471/pexels-photo-33317471.jpeg?auto=compress&cs=tinysrgb&w=1600",
+"img2": "https://images.pexels.com/photos/6129113/pexels-photo-6129113.jpeg?auto=compress&cs=tinysrgb&w=1600",
+"img3": "https://images.pexels.com/photos/19034027/pexels-photo-19034027.jpeg?auto=compress&cs=tinysrgb&w=1600",
+"orgs": [
+{
+"n": "Liga Chilena contra la Epilepsia",
+"d": "Desde 1953: atención médica para pacientes de Fonasa, farmacias, y cursos y charlas gratuitas sobre epilepsia para colegios, jardines, empresas y la comunidad en todo Chile. Tiene voluntariado tradicional, con presencia en varias regiones, y voluntariado profesional. Santiago y regiones.",
+"w": "https://www.ligaepilepsia.cl/cursos-y-charlas/",
+"ig": "https://www.instagram.com/ligaepilepsia/"
+},
+{
+"n": "Fundación Epilepsia y Juventud",
+"d": "Comunidad de jóvenes con epilepsia que acompaña a pacientes y familias con educación y orientación, y busca romper el estigma. Recibe socios, donaciones y voluntarios. Región Metropolitana.",
+"w": "https://epilepsiayjuventud.cl",
+"e": "epilepsiayjuventud@gmail.com"
+},
+{
+"n": "Cruz Roja Chilena",
+"d": "Cursos de primeros auxilios abiertos a la comunidad y voluntariado, con filiales en todo el país.",
+"w": "https://www.cruzroja.cl"
+},
+{
+"n": "Desafío Levantemos Chile",
+"d": "Fundación de emergencias y desarrollo social; con Fundación Alegría y Clínica Alemana financió cirugías gratuitas para niños con epilepsia refractaria. Recibe donaciones y voluntarios. Nacional.",
+"w": "https://www.desafiolevantemoschile.cl"
+}
+],
+"bajada": "La epilepsia es una de las enfermedades neurológicas más comunes y una de las más rodeadas de mitos. Qué ocurre en el cerebro durante una crisis, por qué en los niños puede afectar el desarrollo, qué ha demostrado la medicina y por qué saber qué hacer en esos minutos cambia tanto para quien la vive.",
+"noticia": "Saber qué hacer en una crisis: la epilepsia en la infancia y lo que puede hacer quien está al lado",
+"blocks": [
+{
+"k": "p",
+"h": "Vicente tuvo su primera crisis a los 15 meses y, durante años, sus padres pasaron por ocho neurólogos hasta encontrar una explicación genética. Hoy lleva tres años sin crisis. Su historia, publicada por la revista Paula el 29 de noviembre de 2026, deja dos preguntas: qué le pasa a un cerebro durante una crisis epiléptica, y por qué, además de la enfermedad, las familias tienen que cargar con la mirada de los demás.",
+"src": "La Tercera, revista Paula, 29 de noviembre de 2026: https://www.latercera.com/paula/noticia/tuvimos-que-partir-de-cero-con-el-asi-es-enfrentar-un-diagnostico-de-epilepsia-en-la-infancia/"
+},
+{
+"k": "dato",
+"d": "300",
+"h": "mil personas, aproximadamente, viven con epilepsia en Chile.",
+"src": "Liga Chilena contra la Epilepsia, noviembre de 2026: https://www.ligaepilepsia.cl/mas-dos-mil-personas-pedalearon-para-visibilizar-la-epilepsia/"
+},
+{
+"k": "h",
+"h": "De dónde viene lo que sabemos"
+},
+{
+"k": "p",
+"h": "La epilepsia es una de las enfermedades descritas desde más antiguo: hay registros escritos de alrededor del año 4000 antes de Cristo. Durante siglos se la atribuyó a dioses o demonios, y por eso se la llamó «la enfermedad sagrada». Ya en la Grecia antigua, los textos hipocráticos discutieron esa idea y la ubicaron en el cerebro, pero el miedo y el estigma duraron mucho más que la explicación.",
+"src": "OMS, nota descriptiva «Epilepsia», 2024: https://www.who.int/es/news-room/fact-sheets/detail/epilepsy"
+},
+{
+"k": "p",
+"h": "En el siglo XIX, el neurólogo inglés John Hughlings Jackson propuso que las crisis eran descargas eléctricas bruscas y excesivas de grupos de neuronas, y que su forma dependía del lugar del cerebro donde empezaban. En 1929, el psiquiatra alemán Hans Berger registró por primera vez la actividad eléctrica del cerebro humano: el electroencefalograma, el mismo examen que siguió la evolución de Vicente. Desde entonces se pudo ver la tormenta que antes solo se intuía.",
+"src": "Hans Berger, «Über das Elektrenkephalogramm des Menschen», Archiv für Psychiatrie und Nervenkrankheiten, 1929: https://doi.org/10.1007/BF01797193; sobre Hughlings Jackson"
+},
+{
+"k": "h",
+"h": "Qué es una crisis y qué es la epilepsia"
+},
+{
+"k": "p",
+"h": "Una crisis epiléptica es un episodio breve causado por una descarga eléctrica excesiva en un grupo de neuronas. Puede ser una convulsión con pérdida de conciencia y sacudidas de todo el cuerpo, o algo casi invisible: una mirada perdida unos segundos, un movimiento de una mano. Una crisis aislada no es epilepsia: hasta el 10% de las personas tendrá una en su vida. Se habla de epilepsia cuando hay dos o más crisis no provocadas.",
+"src": "OMS, nota descriptiva «Epilepsia», 2024"
+},
+{
+"k": "p",
+"h": "Sus causas son muchas: golpes en la cabeza, infecciones del sistema nervioso, problemas en el parto, accidentes cerebrovasculares y causas genéticas. En muchos casos no se encuentra una causa. Puede aparecer a cualquier edad, desde un recién nacido hasta una persona mayor.",
+"src": "Liga Chilena contra la Epilepsia, «¿Qué son las epilepsias?»"
+},
+{
+"k": "h",
+"h": "Por qué en los niños puede afectar el desarrollo"
+},
+{
+"k": "p",
+"h": "En la mayoría de los niños, la epilepsia se controla con medicamentos y no deja huella en su aprendizaje. Pero hay cuadros, llamados encefalopatías epilépticas del desarrollo, en que la actividad eléctrica anormal es tan constante que interfiere con la forma en que el cerebro aprende, aun cuando no se vean convulsiones. Es lo que vivió Vicente: dejó de decir palabras y de caminar porque su cerebro no lograba fijar lo aprendido.",
+"src": "Loreto Ríos, neuróloga infantil, CIEN, en La Tercera, revista Paula, 29 de noviembre de 2026"
+},
+{
+"k": "p",
+"h": "Por eso los especialistas insisten en buscar la causa. Un examen genético puede explicar en un solo diagnóstico problemas que parecían separados, como el tono muscular bajo, las dificultades del lenguaje y las crisis, y orientar el tratamiento y la rehabilitación."
+},
+{
+"k": "q",
+"h": "No basta con decir epilepsia, hay que ponerle nombre y apellido, y saber por qué viene",
+"who": "Loreto Ríos, neuróloga infantil"
+},
+{
+"k": "h",
+"h": "La evidencia más fuerte"
+},
+{
+"k": "p",
+"h": "La OMS estima que el 70% de las personas con epilepsia podría vivir sin convulsiones con un diagnóstico y tratamiento adecuados. Para el resto, la epilepsia refractaria, que no responde a dos o más medicamentos bien indicados, la medicina tiene otras herramientas.",
+"src": "OMS, nota descriptiva «Epilepsia», 2024"
+},
+{
+"k": "dato",
+"d": "70%",
+"h": "de las personas con epilepsia podría vivir sin crisis con el diagnóstico y el tratamiento adecuados.",
+"src": "OMS, 2024"
+},
+{
+"k": "p",
+"h": "El estudio que cambió la discusión se publicó en 2001. Samuel Wiebe y su equipo, en Canadá, asignaron al azar a 80 personas con epilepsia del lóbulo temporal que no respondía a los fármacos: la mitad fue operada de inmediato y la otra siguió con medicamentos durante un año. Al año, el 58% de los operados no tenía crisis que les quitaran la conciencia, frente al 8% de los que siguieron solo con fármacos. Fue la primera prueba rigurosa de que la cirugía podía devolver una vida sin crisis a quienes los medicamentos no ayudaban.",
+"src": "Wiebe, Blume, Girvin y Eliasziw, «A randomized, controlled trial of surgery for temporal-lobe epilepsy», New England Journal of Medicine, 2001: https://doi.org/10.1056/NEJM200108023450501"
+},
+{
+"k": "h",
+"h": "Qué marca la diferencia en esos minutos"
+},
+{
+"k": "p",
+"h": "La mayoría de las crisis terminan solas en uno o dos minutos. El riesgo aparece cuando se prolongan: la Liga Internacional contra la Epilepsia definió en 2015 que una crisis convulsiva que dura cinco minutos o más debe tratarse como una emergencia, porque desde ese punto es menos probable que se detenga sola. Por eso el consejo más importante para quien está al lado es mirar la hora.",
+"src": "Trinka y otros, «A definition and classification of status epilepticus», Epilepsia, 2015: https://doi.org/10.1111/epi.13121"
+},
+{
+"k": "p",
+"h": "Lo demás es simple y no requiere ser médico: mantener la calma, despejar el espacio, proteger la cabeza, no sujetar a la persona ni ponerle nada en la boca, ponerla de lado cuando terminan las sacudidas y quedarse con ella hasta que se recupere. Si la crisis dura más de cinco minutos, se repite sin que la persona despierte, ocurre en el agua o la persona se lesiona, hay que llamar al SAMU, 131.",
+"src": "Liga Chilena contra la Epilepsia, kit digital «Paso a paso»: https://www.youtube.com/watch?v=7yrLeaUifi4; Clínica Alemana: https://www.youtube.com/watch?v=fdwIpxJDfqs"
+},
+{
+"k": "p",
+"h": "El otro factor que marca la diferencia es el entorno. La OMS describe el estigma como una carga que afecta la educación, el trabajo y las relaciones de las personas con epilepsia y de sus familias. Un curso que sabe qué hacer ante una crisis, un profesor que no se asusta y un adulto que no juzga a un niño por «portarse mal» cambian el día a día tanto como un fármaco.",
+"src": "OMS, «Epilepsy: a public health imperative», 2019: https://www.who.int/publications/i/item/epilepsy-a-public-health-imperative"
+},
+{
+"k": "h",
+"h": "Qué significa para Chile hoy"
+},
+{
+"k": "p",
+"h": "En Chile la epilepsia no refractaria está en el GES desde 2005, lo que asegura fármacos básicos y controles. Cerca de un tercio de los pacientes, los de cuadros más complejos, quedaba fuera, hasta que se aprobó incorporar la epilepsia refractaria al GES. Aun así, exámenes como los electroencefalogramas prolongados, las neuroimágenes especializadas y los estudios genéticos siguen siendo difíciles de conseguir, como mostró la espera de dos años de la familia de Vicente.",
+"src": "Gálvez y Solari, editorial, Revista Médica Clínica Las Condes, 2026: https://www.elsevier.es/es-revista-revista-medica-clinica-las-condes-202-articulo-editorial-S0716864026000143"
+},
+{
+"k": "p",
+"h": "La parte que nos toca a todos es la más barata: saber qué hacer en una crisis y mirar sin prejuicios. La Liga Chilena contra la Epilepsia, que nació en 1953 del trabajo de voluntarias, ofrece cursos y charlas gratuitas para colegios, empresas y comunidades en todo el país.",
+"src": "Liga Chilena contra la Epilepsia: https://www.ligaepilepsia.cl/cursos-y-charlas/"
+},
+{
+"k": "q",
+"h": "Un diagnóstico no es un destino",
+"who": "Loreto Ríos, neuróloga infantil"
+}
+],
+"mas": [
+{
+"tipo": "Video",
+"t": "Kit digital sobre epilepsia: Paso a paso, ¿qué debemos hacer si ocurre una crisis convulsiva?",
+"a": "Liga Chilena contra la Epilepsia",
+"y": "2024, 4 min, en español",
+"d": "Una enfermera de la Liga enseña cómo ayudar de forma segura durante una crisis y cuándo llamar una ambulancia; es lo que pide «Haz esto hoy».",
+"u": "https://www.youtube.com/watch?v=7yrLeaUifi4"
+},
+{
+"tipo": "Video",
+"t": "Liga Chilena contra la Epilepsia: «Es una enfermedad que no discrimina",
+"a": "24 Horas, TVN",
+"y": "2023, 14 min, en español",
+"d": "La neuróloga Keryma Acevedo explica qué es la epilepsia, por qué aparece a cualquier edad y cómo pesan los prejuicios, los mismos que vivió la familia de Vicente.",
+"u": "https://www.youtube.com/watch?v=N2TfuOFGdUI"
+},
+{
+"tipo": "Video",
+"t": "¿Qué hacer en caso de crisis epiléptica?",
+"a": "Clínica Alemana",
+"y": "2021, 2 min, en español",
+"d": "Qué hacer durante y después de una crisis y cuándo ir a urgencia; sirve para repasar los pasos en dos minutos.",
+"u": "https://www.youtube.com/watch?v=fdwIpxJDfqs"
+},
+{
+"tipo": "Libro",
+"t": "A Mind Unraveled",
+"a": "Kurt Eichenwald",
+"y": "2018, en inglés",
+"d": "El periodista cuenta su vida con epilepsia desde la adolescencia y, sobre todo, el estigma y la incomprensión que enfrentó.",
+"u": "https://openlibrary.org/works/OL19761427W"
+},
+{
+"tipo": "Informe",
+"t": "Epilepsy: a public health imperative",
+"a": "OMS, Liga Internacional contra la Epilepsia y Buró Internacional para la Epilepsia",
+"y": "2019, en inglés",
+"d": "El informe mundial sobre la carga de la epilepsia, el estigma y lo que funciona para enfrentarlos.",
+"u": "https://www.who.int/publications/i/item/epilepsy-a-public-health-imperative"
+},
+{
+"tipo": "Estudio",
+"t": "A randomized, controlled trial of surgery for temporal-lobe epilepsy",
+"a": "Samuel Wiebe y otros",
+"y": "2001, New England Journal of Medicine, en inglés",
+"d": "El ensayo que demostró que la cirugía libera de crisis a muchas personas a las que los fármacos no ayudaban.",
+"u": "https://doi.org/10.1056/NEJM200108023450501"
+},
+{
+"tipo": "Guía",
+"t": "Kit digital para docentes",
+"a": "Liga Chilena contra la Epilepsia",
+"y": "en español",
+"d": "Videos y fichas gratuitas para manejar una crisis en la sala de clases y acompañar a un estudiante con epilepsia.",
+"u": "https://www.ligaepilepsia.cl/kit-docentes/"
+}
+],
+"tags": [
+"#epilepsia",
+"#primerosauxilios",
+"#saludinfantil",
+"#inclusion",
+"#voluntariado",
+"#fundaciones",
+"#infancia",
+"#familias",
+"#historias",
+"#neurodesarrollo",
+"#estigma"
+],
+"historia": {
+"p": [
+"Vicente tenía un año y tres meses cuando tuvo su primera crisis epiléptica. «Esa noche estaba súper inquieto», recuerda su mamá, Macarena. Cerca de las cuatro de la mañana lo escuchó jadear; camino a la clínica empezó a convulsionar. Estuvo una semana y media en la UCI. Durante los primeros meses de tratamiento dejó de decir palabras que ya pronunciaba y de caminar de forma autónoma: «Su cerebro como que se reseteó y tuve que enseñarle a caminar. Tuvimos que partir de cero con él». Sus padres, Macarena y Rodrigo, pasaron por ocho neurólogos; un examen genético que costaba cerca de tres millones de pesos lo pudieron hacer gracias a un estudio de investigación, y tardó dos años: Vicente tiene una alteración en el gen KCND3. Hoy tiene nueve años, lleva tres sin crisis, va al colegio, tiene terapia ocupacional y fonoaudiología, hace equinoterapia y empezó natación. «Mucha gente que lo ve de afuera no lo entiende, piensan que es un niño malcriado y la verdad es que hay un trasfondo detrás de eso»."
+],
+"src": "La Tercera, revista Paula, «“Tuvimos que partir de cero con él”: así es enfrentar un diagnóstico de epilepsia en la infancia», domingo 29 de noviembre de 2026: https://www.latercera.com/paula/noticia/tuvimos-que-partir-de-cero-con-el-asi-es-enfrentar-un-diagnostico-de-epilepsia-en-la-infancia/",
+"extra": ""
+},
+"ideas": [
+"Aprender los pasos ante una crisis convulsiva y enseñárselos a tu familia.",
+"Guardar en el celular el 131 y la regla de los 5 minutos.",
+"Pedir una charla gratuita de la Liga para tu curso, trabajo o barrio.",
+"Ser voluntario de la Liga o de Epilepsia y Juventud."
+],
+"quePaso": [
+"La revista Paula de La Tercera publicó el 29 de noviembre de 2026 la historia de Vicente, que tuvo su primera crisis epiléptica a los 15 meses. Estuvo una semana y media en la UCI; después dejó de decir palabras que ya conocía y de caminar solo. Pasó por ocho neurólogos y distintos tratamientos, y un examen genético (exoma trío), que costaba cerca de tres millones de pesos y al que pudo acceder por un estudio de investigación, tardó dos años en dar una respuesta: una alteración en el gen KCND3. Hoy, a los nueve años, lleva tres años sin crisis, va al colegio, tiene terapias dos veces por semana, hace equinoterapia y natación. Su neuróloga, Loreto Ríos, directora médica de la Clínica Integral de Epilepsia y Neurodesarrollo (CIEN), explica que entre los menores de 15 años se estima que un 2 a 3% tiene epilepsia (cifra que el reportaje atribuye a la OMS; verificar) y que «un niño bien tratado, en la gran mayoría de los casos, va a poder llevar una vida absolutamente normal».",
+"El reportaje muestra también lo que viven las familias fuera de la consulta: «Mucha gente que lo ve de afuera no lo entiende, piensan que es un niño malcriado», dice Macarena, la mamá. La Liga Chilena contra la Epilepsia estima que más de 300 mil personas viven con epilepsia en Chile y que hasta el 70% puede llevar una vida normal con el tratamiento adecuado; el 30% restante tiene una epilepsia refractaria, que no responde a los fármacos."
+],
+"origen": "La Tercera, revista Paula, «“Tuvimos que partir de cero con él”: así es enfrentar un diagnóstico de epilepsia en la infancia», domingo 29 de noviembre de 2026: https://www.latercera.com/paula/noticia/tuvimos-que-partir-de-cero-con-el-asi-es-enfrentar-un-diagnostico-de-epilepsia-en-la-infancia/ · Liga Chilena contra la Epilepsia, «Más dos mil personas pedalearon para visibilizar la epilepsia», 19 de noviembre de 2026: https://www.ligaepilepsia.cl/mas-dos-mil-personas-pedalearon-para-visibilizar-la-epilepsia/",
+"iso": "2026-11-30"
+},
 {
 "id": "ninas-legua",
 "post": "ninas-legua-2026-11-29",

@@ -5,6 +5,28 @@
    de y por = la reseña, que se muestra como un solo párrafo, sin etiquetas: de = qué muestra (1-2 frases); por = por qué está en esta historia (1 frase).
    Todos llevan reseña, también los de TED. Comprueba cada id antes de agregarlo (ver INSTRUCCIONES.md). */
 window.MU_VIDEOS={
+'ciudad-mayores':[
+ {p:'ted',id:'ashton_applewhite_let_s_end_ageism',t:'Acabemos con el edadismo',a:'Ashton Applewhite',y:'2017',dur:'12 min',lang:'En inglés, con subtítulos en español',
+  de:'La escritora explica que lo que hace difícil envejecer no es el paso del tiempo sino el edadismo, un prejuicio que nos enfrenta con nuestro propio futuro, y llama a movilizarse contra él.',
+  por:'Es la misma idea que plantea Helia Molina cuando dice que a los mayores se los mira como inservibles.'},
+ {p:'youtube',id:'gq5Fji2yoUQ',t:'Chile impulsa ciudades más amigables con las personas mayores',a:'Fundación Enlace Social',y:'2026',dur:'5 min',lang:'En español',
+  de:'Muestra la ceremonia de la OPS, Senama y Fundación Más que certificó a funcionarios municipales formados en entornos amigables con las personas mayores.',
+  por:'Es el programa detrás de las 217 comunas chilenas de la red que menciona el reportaje.'},
+ {p:'youtube',id:'ITqOLYEPIGw',t:'«El edadismo opera contra nosotros mismos»: los desafíos de una población que envejece',a:'CNN Chile',y:'2026',dur:'23 min',lang:'En español',
+  de:'Entrevista a Paula Forttes, directora del área de Envejecimiento y Cuidados de FLACSO Chile, sobre lo que significa para Chile envejecer rápido.',
+  por:'Explica por qué los prejuicios sobre la vejez terminan afectándonos a todos, también a quienes hoy son jóvenes.'}
+],
+'epilepsia-infantil':[
+ {p:'youtube',id:'7yrLeaUifi4',t:'Paso a paso: ¿qué debemos hacer si ocurre una crisis convulsiva?',a:'Liga Chilena contra la Epilepsia',y:'2024',dur:'4 min',lang:'En español',
+  de:'Una enfermera de la Liga enseña cómo ayudar de forma segura durante una crisis convulsiva y cuándo es necesario pedir una ambulancia o ir a urgencia.',
+  por:'Es justo lo que pide «Haz esto hoy»: aprender qué hacer antes de que pase.'},
+ {p:'youtube',id:'fdwIpxJDfqs',t:'¿Qué hacer en caso de crisis epiléptica?',a:'Clínica Alemana',y:'2021',dur:'2 min',lang:'En español',
+  de:'Explica qué hacer durante y después de una crisis, en qué casos ir a urgencia y qué factores pueden agravarlas.',
+  por:'Sirve para repasar los pasos en dos minutos y compartirlos con la familia.'},
+ {p:'youtube',id:'N2TfuOFGdUI',t:'Liga Chilena contra la Epilepsia: «Es una enfermedad que no discrimina»',a:'24 Horas · TVN',y:'2023',dur:'14 min',lang:'En español',
+  de:'La neuróloga Keryma Acevedo, entonces presidenta de la Liga, explica qué es la epilepsia, por qué puede aparecer desde un recién nacido hasta una persona mayor y cómo pesan los prejuicios.',
+  por:'Son los mismos prejuicios que vivió la familia de Vicente, a quien muchos creían un niño malcriado.'}
+],
 'ninas-legua':[
  {p:'youtube',id:'zwiCdGEnRxU',t:'Niños viviendo bajo las balas en La Legua',a:'24 Horas · TVN',y:'2017',dur:'5 min',lang:'En español',
   de:'Nota de 24 Horas que muestra cómo es la vida diaria de los niños de La Legua entre balaceras.',

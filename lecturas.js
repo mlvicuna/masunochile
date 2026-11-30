@@ -3,6 +3,18 @@
    k = el título tal como sale del .docx (contenido.js), para encontrarla; t y a corrigen título y autor si el .docx los trae cambiados.
    La mantiene la tarea diaria (paso 9). Ver INSTRUCCIONES.md. */
 window.MU_LECTURAS={
+'ciudad-mayores':[
+ {k:'Breaking the Age Code',u:'https://openlibrary.org/works/OL26597277W',r:'La epidemióloga Becca Levy, de Yale, reúne décadas de estudios que muestran cómo las creencias sobre la vejez afectan la memoria, la salud y los años de vida, y cómo cambiarlas. Da la base científica de por qué el edadismo no es solo un mal trato.'},
+ {k:'This Chair Rocks: A Manifesto Against Ageism',u:'https://openlibrary.org/works/OL20042595W',r:'Manifiesto de Ashton Applewhite contra el edadismo, con datos y casos. Ayuda a reconocer los prejuicios sobre la vejez que tenemos sin darnos cuenta, como los que denuncia Helia Molina.'},
+ {k:'Global age-friendly cities: a guide',u:'https://www.who.int/publications/i/item/9789241547307',r:'La guía de la OMS (2007) que nació de preguntar a personas mayores de 33 ciudades qué les facilitaba o les impedía vivir bien. Es el origen de la red de ciudades amigables a la que adhieren 217 comunas chilenas.'},
+ {k:'Longevity increased by positive self-perceptions of aging',u:'https://doi.org/10.1037/0022-3514.83.2.261',r:'Becca Levy y su equipo (Journal of Personality and Social Psychology, 2002) siguieron durante 23 años a 660 personas: quienes veían su envejecimiento de forma positiva vivieron 7,5 años más. Muestra que los prejuicios sobre la vejez también enferman.'}
+],
+'epilepsia-infantil':[
+ {k:'A Mind Unraveled',u:'https://openlibrary.org/works/OL19761427W',r:'El periodista Kurt Eichenwald cuenta su vida con epilepsia desde la adolescencia: las crisis, los tratamientos y el estigma que enfrentó. Pone en primera persona lo que la familia de Vicente vive desde afuera.'},
+ {k:'Epilepsy: a public health imperative',u:'https://www.who.int/publications/i/item/epilepsy-a-public-health-imperative',r:'Informe de la OMS con la Liga Internacional y el Buró Internacional para la Epilepsia (2019) sobre la carga de la enfermedad, el estigma y lo que funciona para enfrentarlos. Explica por qué educar a la comunidad es parte del tratamiento.'},
+ {k:'A randomized, controlled trial of surgery for temporal-lobe epilepsy',u:'https://doi.org/10.1056/NEJM200108023450501',r:'El ensayo de Samuel Wiebe y su equipo (New England Journal of Medicine, 2001): al año, el 58% de los operados no tenía crisis que les quitaran la conciencia, frente al 8% de quienes siguieron solo con fármacos. Es la evidencia de que la epilepsia refractaria tiene salida.'},
+ {k:'Kit digital para docentes',u:'https://www.ligaepilepsia.cl/kit-docentes/',r:'Material gratuito de la Liga Chilena contra la Epilepsia, con videos y fichas para manejar una crisis en la sala de clases y acompañar a un estudiante con epilepsia. Sirve a cualquier profesor, apoderado o compañero.'}
+],
 'ninas-legua':[
  {k:'The Deepest Well',u:'https://openlibrary.org/works/OL19354438W',r:'La pediatra Nadine Burke Harris cuenta cómo la adversidad en la infancia, incluida la violencia del barrio, daña la salud, y qué ayuda a revertirlo. Da el marco médico de esta historia.'},
  {k:'Uneasy Peace',u:'https://openlibrary.org/works/OL19729668W',r:'El sociólogo Patrick Sharkey muestra cómo la violencia en un barrio cambia la vida de los niños que crecen ahí y qué hicieron las comunidades que lograron bajarla.'},
