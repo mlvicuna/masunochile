@@ -1,6 +1,562 @@
-window.MU_EXTRA={"areas": {"ninez": {"img": "https://images.unsplash.com/photo-1604823981611-de758faeee43?w=1200&q=75&auto=format&fit=crop", "frase": "Que cada niño crezca con un adulto que esté ahí.", "acc": [{"t": "hoy", "x": "Averigua cómo se postula para ser familia de acogida y compártelo con alguien que podría."}, {"t": "mes", "x": "Junta ropa, útiles o un regalo de Navidad para una residencia, a través de una fundación."}, {"t": "semana", "x": "Acompaña como voluntario, siempre al mismo niño, en un programa serio de mentoría."}, {"t": "oficio", "x": "Postula para ser familia de acogida."}]}, "mayores": {"img": "https://images.unsplash.com/photo-1764173039543-f9f197744e1b?w=1200&q=75&auto=format&fit=crop", "frase": "Contra la soledad, más encuentros.", "acc": [{"t": "hoy", "x": "Llama a una persona mayor que vive sola. Una conversación cambia el día."}, {"t": "mes", "x": "Visita un club de adulto mayor o una residencia de tu comuna con una actividad."}, {"t": "semana", "x": "Hazte voluntario de acompañamiento telefónico o presencial."}, {"t": "oficio", "x": "Enseña a usar el celular o internet a un grupo de personas mayores."}]}, "discapacidad": {"img": "https://images.unsplash.com/photo-1569937703691-0f9b8cf21a25?w=1200&q=75&auto=format&fit=crop", "frase": "Un país donde todos caben.", "acc": [{"t": "hoy", "x": "Revisa si tu negocio, tu edificio o tu evento es accesible para alguien en silla de ruedas."}, {"t": "mes", "x": "Participa en una actividad deportiva o cultural inclusiva como voluntario."}, {"t": "semana", "x": "Acompaña a una familia que cuida a una persona con discapacidad."}, {"t": "oficio", "x": "Abre una práctica o un puesto de trabajo a una persona con discapacidad."}]}, "salud": {"img": "https://images.unsplash.com/photo-1573497620053-ea5300f94f21?w=1200&q=75&auto=format&fit=crop", "frase": "Acompañar a quien lo está pasando mal.", "acc": [{"t": "hoy", "x": "Escríbele a alguien que sabes que lo está pasando mal. Solo pregunta cómo está."}, {"t": "mes", "x": "Dona sangre en el banco de sangre más cercano."}, {"t": "semana", "x": "Fórmate en primeros auxilios psicológicos y súmate a una línea de acompañamiento."}, {"t": "oficio", "x": "Ofrece horas profesionales a una fundación de salud mental o de rehabilitación."}]}, "educacion": {"img": "https://images.unsplash.com/photo-1758525861586-1c8c8e424dc8?w=1200&q=75&auto=format&fit=crop", "frase": "Leer, aprender y no dejar la escuela.", "acc": [{"t": "hoy", "x": "Lee un cuento en voz alta con un niño cercano."}, {"t": "mes", "x": "Dona libros en buen estado a una biblioteca comunitaria o escolar."}, {"t": "semana", "x": "Hazte tutor voluntario de lectura o matemáticas."}, {"t": "oficio", "x": "Comparte tu profesión en una charla de orientación vocacional en un liceo."}]}, "mujeres": {"img": "https://images.unsplash.com/photo-1765307639918-a99f7f3d9f75?w=1200&q=75&auto=format&fit=crop", "frase": "Autonomía, liderazgo y vidas libres de violencia.", "acc": [{"t": "hoy", "x": "Guarda y comparte el Fono 1455, de orientación en violencia contra la mujer."}, {"t": "mes", "x": "Apoya a una emprendedora de tu barrio comprando y recomendando."}, {"t": "semana", "x": "Hazte mentora de una mujer que vuelve a trabajar."}, {"t": "oficio", "x": "Ofrece orientación legal o psicológica a través de una fundación."}]}, "pobreza": {"img": "https://images.unsplash.com/photo-1781785273371-a959f34bfab0?w=1200&q=75&auto=format&fit=crop", "frase": "Barrios, campamentos, agua y comunidades rurales.", "acc": [{"t": "hoy", "x": "Compra directo a un productor o emprendedor de tu barrio o de una zona rural de tu región."}, {"t": "mes", "x": "Súmate a una construcción, una colecta o una jornada de trabajo con una organización de vivienda."}, {"t": "semana", "x": "Hazte voluntario estable en un comedor, un campamento o un programa de barrio."}, {"t": "oficio", "x": "Ofrece tu profesión: asesoría legal, arquitectura, contabilidad o salud para comités y juntas de vecinos."}]}, "trabajo": {"img": "https://images.unsplash.com/photo-1687422810663-c316494f725a?w=1200&q=75&auto=format&fit=crop", "frase": "Oficios, emprendimiento e inclusión laboral.", "acc": [{"t": "hoy", "x": "Comparte una oferta de trabajo con alguien que lo está buscando."}, {"t": "mes", "x": "Compra a un microemprendedor de tu barrio y recomiéndalo."}, {"t": "semana", "x": "Hazte mentor de un emprendedor con un programa de voluntariado profesional."}, {"t": "oficio", "x": "Enseña tu oficio en un taller de capacitación."}]}, "migrantes": {"img": "https://images.unsplash.com/photo-1770982699171-4422e81f4f02?w=1200&q=75&auto=format&fit=crop", "frase": "Acoger, integrar, convivir.", "acc": [{"t": "hoy", "x": "Saluda por su nombre a un vecino migrante y pregúntale de dónde viene."}, {"t": "mes", "x": "Dona ropa de abrigo o útiles a una organización que recibe migrantes."}, {"t": "semana", "x": "Hazte voluntario en clases de español o en orientación de trámites."}, {"t": "oficio", "x": "Ofrece asesoría legal, laboral o de salud a familias migrantes."}]}, "adicciones": {"img": "https://images.unsplash.com/photo-1565340419825-cd1ac212cbce?w=1200&q=75&auto=format&fit=crop", "frase": "Acompañar la recuperación, sin juicio.", "acc": [{"t": "hoy", "x": "Escríbele a alguien que sabes que lo está pasando mal. Solo pregunta cómo está."}, {"t": "mes", "x": "Dona sangre en el banco de sangre más cercano."}, {"t": "semana", "x": "Fórmate en primeros auxilios psicológicos y súmate a una línea de acompañamiento."}, {"t": "oficio", "x": "Ofrece horas profesionales a una fundación de salud mental o de rehabilitación."}]}, "ambiente": {"img": "https://images.unsplash.com/photo-1772171838855-96e0e49438fc?w=1200&q=75&auto=format&fit=crop", "frase": "Agua, naturaleza y emergencias.", "acc": [{"t": "hoy", "x": "Despeja 2 metros alrededor de tu casa: hojas secas, leña y bidones lejos de las paredes."}, {"t": "mes", "x": "Súmate a una limpieza de playa, cerro o río."}, {"t": "semana", "x": "Participa en una huerta comunitaria o un punto limpio de tu comuna."}, {"t": "oficio", "x": "Ayuda a organizar a tu junta de vecinos para prevenir incendios."}]}, "reinsercion": {"img": "https://images.unsplash.com/photo-1586726370832-3440a511e479?w=1200&q=75&auto=format&fit=crop", "frase": "Segundas oportunidades y apoyo a víctimas.", "acc": [{"t": "hoy", "x": "Infórmate de cómo funciona la reinserción en Chile. Los prejuicios también cierran puertas."}, {"t": "mes", "x": "Dona libros a una biblioteca penitenciaria a través de una fundación."}, {"t": "semana", "x": "Hazte voluntario en un programa de acompañamiento a personas que salen de la cárcel."}, {"t": "oficio", "x": "Contrata o capacita a una persona en proceso de reinserción."}]}}, "tiempos": [{"k": "hoy", "t": "Hoy, en 5 minutos"}, {"k": "mes", "t": "Una vez al mes"}, {"k": "semana", "t": "Todas las semanas"}, {"k": "oficio", "t": "Con mi profesión"}], "hoy": {"residencias": "Averigua cómo se postula para ser familia de acogida. Aunque no sea para ti, compártelo con alguien que podría.", "sala-cuna": "Pregunta en tu trabajo, tu curso o tu edificio quién tiene hijos chicos y con quién los deja. Puede que alguien necesite una mano.", "pobreza-territorial": "Compra algo hecho por un productor o artesano de una zona rural de tu región, directo y sin intermediarios. Y pregúntale cómo se vive allá.", "redes-sociales": "Esta noche, pregúntale a un niño o adolescente cercano qué es lo que más le gusta y lo que menos le gusta de las redes. Y escucha, sin retar."}, "foco": {"1789441011641-62a633902cea": "50% 85%", "1695556746253-ab635cedac50": "50% 15%", "1670251684279-67cc41b1758c": "60% 25%", "1778098678756-e761c9df9938": "62% 40%", "1616286608358-0e1b143f7d2f": "55% 30%", "1761839257647-df30867afd54": "50% 35%", "1758270704763-22072a90d3b6": "50% 45%", "1573496546038-82f9c39f6365": "50% 45%", "1765648684555-de2d0f6af467": "60% 40%", "1603129473525-4cd6f36fe057": "50% 25%", "1505685679686-2490cab6217d": "75% 30%", "1592381499682-33cee994fedd": "50% 55%", "1759852692971-a2abc6799cbd": "35% 15%", "1581726707445-75cbe4efc586": "55% 40%", "1486887396153-fa416526c108": "50% 55%", "1791318554903-cc1ef4931528": "50% 35%", "1577896850561-dc005e5b5689": "50% 35%", "1600104197373-c07cc35e4f61": "90% 55%", "1753164597612-5e71b83fda91": "40% 40%", "1687293233471-187c8df1beef": "55% 35%", "1491841550275-ad7854e35ca6": "30% 55%", "1758691031958-29541f3207a5": "55% 30%", "1532789339108-2ebc484efbf1": "50% 40%", "1638776156474-9b989930d62d": "50% 70%", "1759272548449-7b689a81c8fb": "45% 35%", "1507537362848-9c7e70b7b5c1": "50% 40%", "1597056161974-458b172dac56": "72% 85%", "1520127877998-122c33e8eb38": "50% 35%", "1761839262867-af53d08b0eb5": "50% 45%", "1770564512417-2b903f44ab93": "50% 40%", "1578645096265-51bee68d32c1": "50% 50%", "1648221350871-e3ae3c8d0f58": "50% 45%", "1756982477661-107a1c72c8fd": "50% 40%", "1763478868195-1c61e84a6949": "60% 22%", "1667318993180-edfa9748fe42": "45% 22%", "1641867943064-51eb03c560b8": "50% 40%", "1604823981611-de758faeee43": "50% 30%", "1764173039543-f9f197744e1b": "50% 35%", "1569937703691-0f9b8cf21a25": "50% 35%", "1573497620053-ea5300f94f21": "50% 35%", "1758525861586-1c8c8e424dc8": "50% 30%", "1765307639918-a99f7f3d9f75": "50% 35%", "1687422810663-c316494f725a": "55% 40%", "1758599668429-121d54188b9c": "70% 30%", "1790008882005-6ea2c9b7e75a": "60% 45%", "1758274252296-a63b1d7d4bb8": "50% 40%", "1607748862156-7c548e7e98f4": "50% 30%", "1758599668178-d9716bbda9d5": "50% 30%", "1761839256545-4268b03606c0": "65% 35%", "1544928938-6852c1925194": "50% 22%", "1770096679916-2cd9c720d400": "40% 40%", "1772249541673-237a516d5c5e": "50% 65%", "1776267034802-0f5c5a0b1807": "50% 75%", "1626073738443-f69ddf7cf8fb": "50% 50%", "1614338577197-5812cb856df7": "50% 60%", "1660796334912-8ce8e9c2cff0": "45% 50%", "1758525226653-490405551ce9": "60% 50%", "1556488450-afb93ae98ac6": "50% 25%", "1758685733897-80154016629f": "15% 95%", "1600101829065-d91f0d9c200b": "50% 85%", "1769353086138-19ee65291a04": "40% 40%", "1758525747620-00284612bffc": "50% 20%", "1759354848721-e23a7f51305d": "50% 30%", "1777846880906-7fed39eef24f": "40% 5%", "1563062067-7700e1d9ae1d": "75% 40%", "1730127730383-ace76bc55d16": "60% 45%", "1559061542-7f9ef5f51b62": "30% 40%", "1787281587844-4a4d5f03d4de": "40% 40%", "1745265797426-8db5c22cf9e3": "50% 30%", "19894924": "50% 55%", "19894926": "50% 55%", "37276554": "45% 40%", "1778098682395-72ef2bcd0f50": "50% 55%", "1778098684640-4d5d959acbe2": "50% 60%", "13465573": "40% 75%", "18075662": "50% 50%", "41001189": "50% 45%", "8342278": "60% 40%", "20459084": "50% 40%", "1778098684034-67f3437781d4": "50% 60%", "1778098681471-ec432e0cf4db": "60% 60%", "6957113": "50% 30%", "7659543": "50% 35%", "7176137": "50% 40%", "10029828": "50% 35%", "7516571": "60% 30%", "10029310": "50% 35%", "34185205": "40% 35%", "34185235": "35% 30%", "11839979": "50% 35%", "6334769": "40% 30%", "6334779": "55% 40%", "5889956": "50% 45%", "7282773": "50% 30%", "38240025": "50% 40%", "37827733": "40% 30%", "37829293": "50% 25%", "37810243": "50% 40%", "40490251": "45% 35%", "3428295": "35% 40%", "19610879": "45% 25%", "2179721": "50% 40%", "33317471": "60% 25%", "6129113": "35% 35%", "19034027": "40% 30%"}};
+window.MU_EXTRA={"areas": {"ninez": {"img": "https://images.unsplash.com/photo-1604823981611-de758faeee43?w=1200&q=75&auto=format&fit=crop", "frase": "Que cada niño crezca con un adulto que esté ahí.", "acc": [{"t": "hoy", "x": "Averigua cómo se postula para ser familia de acogida y compártelo con alguien que podría."}, {"t": "mes", "x": "Junta ropa, útiles o un regalo de Navidad para una residencia, a través de una fundación."}, {"t": "semana", "x": "Acompaña como voluntario, siempre al mismo niño, en un programa serio de mentoría."}, {"t": "oficio", "x": "Postula para ser familia de acogida."}]}, "mayores": {"img": "https://images.unsplash.com/photo-1764173039543-f9f197744e1b?w=1200&q=75&auto=format&fit=crop", "frase": "Contra la soledad, más encuentros.", "acc": [{"t": "hoy", "x": "Llama a una persona mayor que vive sola. Una conversación cambia el día."}, {"t": "mes", "x": "Visita un club de adulto mayor o una residencia de tu comuna con una actividad."}, {"t": "semana", "x": "Hazte voluntario de acompañamiento telefónico o presencial."}, {"t": "oficio", "x": "Enseña a usar el celular o internet a un grupo de personas mayores."}]}, "discapacidad": {"img": "https://images.unsplash.com/photo-1569937703691-0f9b8cf21a25?w=1200&q=75&auto=format&fit=crop", "frase": "Un país donde todos caben.", "acc": [{"t": "hoy", "x": "Revisa si tu negocio, tu edificio o tu evento es accesible para alguien en silla de ruedas."}, {"t": "mes", "x": "Participa en una actividad deportiva o cultural inclusiva como voluntario."}, {"t": "semana", "x": "Acompaña a una familia que cuida a una persona con discapacidad."}, {"t": "oficio", "x": "Abre una práctica o un puesto de trabajo a una persona con discapacidad."}]}, "salud": {"img": "https://images.unsplash.com/photo-1573497620053-ea5300f94f21?w=1200&q=75&auto=format&fit=crop", "frase": "Acompañar a quien lo está pasando mal.", "acc": [{"t": "hoy", "x": "Escríbele a alguien que sabes que lo está pasando mal. Solo pregunta cómo está."}, {"t": "mes", "x": "Dona sangre en el banco de sangre más cercano."}, {"t": "semana", "x": "Fórmate en primeros auxilios psicológicos y súmate a una línea de acompañamiento."}, {"t": "oficio", "x": "Ofrece horas profesionales a una fundación de salud mental o de rehabilitación."}]}, "educacion": {"img": "https://images.unsplash.com/photo-1758525861586-1c8c8e424dc8?w=1200&q=75&auto=format&fit=crop", "frase": "Leer, aprender y no dejar la escuela.", "acc": [{"t": "hoy", "x": "Lee un cuento en voz alta con un niño cercano."}, {"t": "mes", "x": "Dona libros en buen estado a una biblioteca comunitaria o escolar."}, {"t": "semana", "x": "Hazte tutor voluntario de lectura o matemáticas."}, {"t": "oficio", "x": "Comparte tu profesión en una charla de orientación vocacional en un liceo."}]}, "mujeres": {"img": "https://images.unsplash.com/photo-1765307639918-a99f7f3d9f75?w=1200&q=75&auto=format&fit=crop", "frase": "Autonomía, liderazgo y vidas libres de violencia.", "acc": [{"t": "hoy", "x": "Guarda y comparte el Fono 1455, de orientación en violencia contra la mujer."}, {"t": "mes", "x": "Apoya a una emprendedora de tu barrio comprando y recomendando."}, {"t": "semana", "x": "Hazte mentora de una mujer que vuelve a trabajar."}, {"t": "oficio", "x": "Ofrece orientación legal o psicológica a través de una fundación."}]}, "pobreza": {"img": "https://images.unsplash.com/photo-1781785273371-a959f34bfab0?w=1200&q=75&auto=format&fit=crop", "frase": "Barrios, campamentos, agua y comunidades rurales.", "acc": [{"t": "hoy", "x": "Compra directo a un productor o emprendedor de tu barrio o de una zona rural de tu región."}, {"t": "mes", "x": "Súmate a una construcción, una colecta o una jornada de trabajo con una organización de vivienda."}, {"t": "semana", "x": "Hazte voluntario estable en un comedor, un campamento o un programa de barrio."}, {"t": "oficio", "x": "Ofrece tu profesión: asesoría legal, arquitectura, contabilidad o salud para comités y juntas de vecinos."}]}, "trabajo": {"img": "https://images.unsplash.com/photo-1687422810663-c316494f725a?w=1200&q=75&auto=format&fit=crop", "frase": "Oficios, emprendimiento e inclusión laboral.", "acc": [{"t": "hoy", "x": "Comparte una oferta de trabajo con alguien que lo está buscando."}, {"t": "mes", "x": "Compra a un microemprendedor de tu barrio y recomiéndalo."}, {"t": "semana", "x": "Hazte mentor de un emprendedor con un programa de voluntariado profesional."}, {"t": "oficio", "x": "Enseña tu oficio en un taller de capacitación."}]}, "migrantes": {"img": "https://images.unsplash.com/photo-1770982699171-4422e81f4f02?w=1200&q=75&auto=format&fit=crop", "frase": "Acoger, integrar, convivir.", "acc": [{"t": "hoy", "x": "Saluda por su nombre a un vecino migrante y pregúntale de dónde viene."}, {"t": "mes", "x": "Dona ropa de abrigo o útiles a una organización que recibe migrantes."}, {"t": "semana", "x": "Hazte voluntario en clases de español o en orientación de trámites."}, {"t": "oficio", "x": "Ofrece asesoría legal, laboral o de salud a familias migrantes."}]}, "adicciones": {"img": "https://images.unsplash.com/photo-1565340419825-cd1ac212cbce?w=1200&q=75&auto=format&fit=crop", "frase": "Acompañar la recuperación, sin juicio.", "acc": [{"t": "hoy", "x": "Escríbele a alguien que sabes que lo está pasando mal. Solo pregunta cómo está."}, {"t": "mes", "x": "Dona sangre en el banco de sangre más cercano."}, {"t": "semana", "x": "Fórmate en primeros auxilios psicológicos y súmate a una línea de acompañamiento."}, {"t": "oficio", "x": "Ofrece horas profesionales a una fundación de salud mental o de rehabilitación."}]}, "ambiente": {"img": "https://images.unsplash.com/photo-1772171838855-96e0e49438fc?w=1200&q=75&auto=format&fit=crop", "frase": "Agua, naturaleza y emergencias.", "acc": [{"t": "hoy", "x": "Despeja 2 metros alrededor de tu casa: hojas secas, leña y bidones lejos de las paredes."}, {"t": "mes", "x": "Súmate a una limpieza de playa, cerro o río."}, {"t": "semana", "x": "Participa en una huerta comunitaria o un punto limpio de tu comuna."}, {"t": "oficio", "x": "Ayuda a organizar a tu junta de vecinos para prevenir incendios."}]}, "reinsercion": {"img": "https://images.unsplash.com/photo-1586726370832-3440a511e479?w=1200&q=75&auto=format&fit=crop", "frase": "Segundas oportunidades y apoyo a víctimas.", "acc": [{"t": "hoy", "x": "Infórmate de cómo funciona la reinserción en Chile. Los prejuicios también cierran puertas."}, {"t": "mes", "x": "Dona libros a una biblioteca penitenciaria a través de una fundación."}, {"t": "semana", "x": "Hazte voluntario en un programa de acompañamiento a personas que salen de la cárcel."}, {"t": "oficio", "x": "Contrata o capacita a una persona en proceso de reinserción."}]}}, "tiempos": [{"k": "hoy", "t": "Hoy, en 5 minutos"}, {"k": "mes", "t": "Una vez al mes"}, {"k": "semana", "t": "Todas las semanas"}, {"k": "oficio", "t": "Con mi profesión"}], "hoy": {"residencias": "Averigua cómo se postula para ser familia de acogida. Aunque no sea para ti, compártelo con alguien que podría.", "sala-cuna": "Pregunta en tu trabajo, tu curso o tu edificio quién tiene hijos chicos y con quién los deja. Puede que alguien necesite una mano.", "pobreza-territorial": "Compra algo hecho por un productor o artesano de una zona rural de tu región, directo y sin intermediarios. Y pregúntale cómo se vive allá.", "redes-sociales": "Esta noche, pregúntale a un niño o adolescente cercano qué es lo que más le gusta y lo que menos le gusta de las redes. Y escucha, sin retar."}, "foco": {"1789441011641-62a633902cea": "50% 85%", "1695556746253-ab635cedac50": "50% 15%", "1670251684279-67cc41b1758c": "60% 25%", "1778098678756-e761c9df9938": "62% 40%", "1616286608358-0e1b143f7d2f": "55% 30%", "1761839257647-df30867afd54": "50% 35%", "1758270704763-22072a90d3b6": "50% 45%", "1573496546038-82f9c39f6365": "50% 45%", "1765648684555-de2d0f6af467": "60% 40%", "1603129473525-4cd6f36fe057": "50% 25%", "1505685679686-2490cab6217d": "75% 30%", "1592381499682-33cee994fedd": "50% 55%", "1759852692971-a2abc6799cbd": "35% 15%", "1581726707445-75cbe4efc586": "55% 40%", "1486887396153-fa416526c108": "50% 55%", "1791318554903-cc1ef4931528": "50% 35%", "1577896850561-dc005e5b5689": "50% 35%", "1600104197373-c07cc35e4f61": "90% 55%", "1753164597612-5e71b83fda91": "40% 40%", "1687293233471-187c8df1beef": "55% 35%", "1491841550275-ad7854e35ca6": "30% 55%", "1758691031958-29541f3207a5": "55% 30%", "1532789339108-2ebc484efbf1": "50% 40%", "1638776156474-9b989930d62d": "50% 70%", "1759272548449-7b689a81c8fb": "45% 35%", "1507537362848-9c7e70b7b5c1": "50% 40%", "1597056161974-458b172dac56": "72% 85%", "1520127877998-122c33e8eb38": "50% 35%", "1761839262867-af53d08b0eb5": "50% 45%", "1770564512417-2b903f44ab93": "50% 40%", "1578645096265-51bee68d32c1": "50% 50%", "1648221350871-e3ae3c8d0f58": "50% 45%", "1756982477661-107a1c72c8fd": "50% 40%", "1763478868195-1c61e84a6949": "60% 22%", "1667318993180-edfa9748fe42": "45% 22%", "1641867943064-51eb03c560b8": "50% 40%", "1604823981611-de758faeee43": "50% 30%", "1764173039543-f9f197744e1b": "50% 35%", "1569937703691-0f9b8cf21a25": "50% 35%", "1573497620053-ea5300f94f21": "50% 35%", "1758525861586-1c8c8e424dc8": "50% 30%", "1765307639918-a99f7f3d9f75": "50% 35%", "1687422810663-c316494f725a": "55% 40%", "1758599668429-121d54188b9c": "70% 30%", "1790008882005-6ea2c9b7e75a": "60% 45%", "1758274252296-a63b1d7d4bb8": "50% 40%", "1607748862156-7c548e7e98f4": "50% 30%", "1758599668178-d9716bbda9d5": "50% 30%", "1761839256545-4268b03606c0": "65% 35%", "1544928938-6852c1925194": "50% 22%", "1770096679916-2cd9c720d400": "40% 40%", "1772249541673-237a516d5c5e": "50% 65%", "1776267034802-0f5c5a0b1807": "50% 75%", "1626073738443-f69ddf7cf8fb": "50% 50%", "1614338577197-5812cb856df7": "50% 60%", "1660796334912-8ce8e9c2cff0": "45% 50%", "1758525226653-490405551ce9": "60% 50%", "1556488450-afb93ae98ac6": "50% 25%", "1758685733897-80154016629f": "15% 95%", "1600101829065-d91f0d9c200b": "50% 85%", "1769353086138-19ee65291a04": "40% 40%", "1758525747620-00284612bffc": "50% 20%", "1759354848721-e23a7f51305d": "50% 30%", "1777846880906-7fed39eef24f": "40% 5%", "1563062067-7700e1d9ae1d": "75% 40%", "1730127730383-ace76bc55d16": "60% 45%", "1559061542-7f9ef5f51b62": "30% 40%", "1787281587844-4a4d5f03d4de": "40% 40%", "1745265797426-8db5c22cf9e3": "50% 30%", "19894924": "50% 55%", "19894926": "50% 55%", "37276554": "45% 40%", "1778098682395-72ef2bcd0f50": "50% 55%", "1778098684640-4d5d959acbe2": "50% 60%", "13465573": "40% 75%", "18075662": "50% 50%", "41001189": "50% 45%", "8342278": "60% 40%", "20459084": "50% 40%", "1778098684034-67f3437781d4": "50% 60%", "1778098681471-ec432e0cf4db": "60% 60%", "6957113": "50% 30%", "7659543": "50% 35%", "7176137": "50% 40%", "10029828": "50% 35%", "7516571": "60% 30%", "10029310": "50% 35%", "34185205": "40% 35%", "34185235": "35% 30%", "11839979": "50% 35%", "6334769": "40% 30%", "6334779": "55% 40%", "5889956": "50% 45%", "7282773": "50% 30%", "38240025": "50% 40%", "37827733": "40% 30%", "37829293": "50% 25%", "37810243": "50% 40%", "40490251": "45% 35%", "3428295": "35% 40%", "19610879": "45% 25%", "2179721": "50% 40%", "33317471": "60% 25%", "6129113": "35% 35%", "19034027": "40% 30%", "29765590": "50% 45%", "8535594": "50% 35%", "8617629": "50% 50%", "33940741": "45% 40%", "35703821": "55% 35%", "37852096": "50% 45%"}};
 /* Noticias de la semana (18 y 19 nov 2026): informes, desarrollos web y posts. Generado por build_content.py. */
 window.MU_NEWS=[
+{
+"id": "soledad-infantil",
+"post": "soledad-infantil-2026-12-01",
+"fecha": "Martes 1 de diciembre",
+"doc": "261201 Soledad infantil",
+"area": "ninez",
+"areas": [
+"ninez",
+"salud",
+"educacion"
+],
+"kw": [
+"niñ",
+"socioemocional",
+"salud mental",
+"escuela",
+"deporte",
+"convivencia",
+"pertenencia",
+"taller"
+],
+"titulo": "«No tengo amigos»",
+"img": "https://images.pexels.com/photos/29765590/pexels-photo-29765590.jpeg?auto=compress&cs=tinysrgb&w=1600",
+"img2": "https://images.pexels.com/photos/8535594/pexels-photo-8535594.jpeg?auto=compress&cs=tinysrgb&w=1600",
+"img3": "https://images.pexels.com/photos/8617629/pexels-photo-8617629.jpeg?auto=compress&cs=tinysrgb&w=1600",
+"orgs": [
+{
+"n": "Fundación Kiri",
+"d": "Talleres de deporte, cultura y ciencia en colegios, formación de profesores y festivales para que niños y niñas desarrollen habilidades socioemocionales y sentido de pertenencia, desde 2021. Recibe donaciones mensuales o únicas. Región Metropolitana y La Araucanía.",
+"w": "https://fundacionkiri.cl/dona/",
+"ig": "https://www.instagram.com/fundacionkirichile/",
+"e": "contacto@fundacionkiri.cl"
+},
+{
+"n": "Fútbol Más",
+"d": "ONG nacida en Chile en 2008 que usa sesiones sociodeportivas en escuelas y barrios vulnerables para promover el bienestar de niños y comunidades. Recibe donaciones y tiene formulario para voluntariados. Varias regiones.",
+"w": "https://futbolmas.org"
+},
+{
+"n": "Fundación Todo Mejora",
+"d": "Línea de ayuda en línea «Hora Segura» para niños, adolescentes y jóvenes LGBTIQA+, consejerías para familias y un programa para prevenir discriminación y acoso en colegios. Nacional.",
+"w": "https://todomejora.org"
+}
+],
+"bajada": "La soledad de un niño casi no se ve, pero el cerebro la registra como una amenaza. Qué es la necesidad de pertenecer, cómo se descubrió que el rechazo duele de verdad, qué deja la soledad cuando dura años y por qué un grupo y un adulto que mira pueden cambiarlo todo.",
+"noticia": "«No tengo amigos»: los niños que están solos en el colegio y el adulto que puede cambiarles el año",
+"blocks": [
+{
+"k": "p",
+"h": "La neurocientífica Florencia Álamos lo ha escuchado en colegios de distintas comunas y regiones: niños que dicen, literalmente, «no tengo amigos». Uno de ellos le escribió a su fundación: «Gracias por existir, Kiri. Si fueras una persona, serías mi mejor amigo». La pregunta de fondo es por qué sentirse solo pesa tanto en un niño, y qué es lo que de verdad lo saca de ahí.",
+"src": "El Mercurio, Revista Ya, págs. 4 a 6, «El camino de Florencia Álamos hacia una ciencia con propósito», 1 de diciembre de 2026"
+},
+{
+"k": "dato",
+"d": "1",
+"h": "de cada 8 estudiantes de 5° básico a 4° medio en Chile dice que siempre se siente solo (12,2% en 2024; 10,6% en 2019).",
+"src": "Defensoría de la Niñez, Diagnóstico 2026, Derecho a un desarrollo integral: https://observatorio.defensorianinez.cl/wp-content/uploads/2026/05/Diagnostico-2026-Derecho-a-una-Desarrollo-Integral.pdf"
+},
+{
+"k": "p",
+"h": "No es un dato aislado. En la Encuesta de Juventud y Bienestar 2024 de Senda, el 16% de los estudiantes de segundo medio dijo haberse sentido solo casi todos los días durante la última semana, y un tercio siente que es «un fracaso» o que «no es bueno en nada».",
+"src": "Senda, Encuesta de Juventud y Bienestar 2024, citada en Defensoría de la Niñez, Diagnóstico 2026"
+},
+{
+"k": "h",
+"h": "De dónde viene lo que sabemos"
+},
+{
+"k": "p",
+"h": "En 1995, los psicólogos Roy Baumeister y Mark Leary revisaron décadas de investigación y propusieron una idea que hoy es base de la psicología: pertenecer no es un lujo, es una necesidad humana fundamental, como comer o dormir. Las personas buscan unos pocos vínculos estables y cercanos, y cuando les faltan, aparecen efectos en la salud, el ánimo y la conducta.",
+"src": "Baumeister y Leary, «The need to belong», Psychological Bulletin, 1995: https://doi.org/10.1037/0033-2909.117.3.497"
+},
+{
+"k": "p",
+"h": "El neurocientífico John Cacioppo, de la Universidad de Chicago, dedicó su carrera a la soledad y la explicó como una señal biológica, parecida al hambre o la sed: un aviso de que algo falta y hay que buscar compañía. El problema es cuando la señal no se apaga. Una soledad que dura pone al cerebro en alerta: la persona se vuelve más sensible al rechazo, interpreta peor las señales de los demás y tiende a encerrarse más.",
+"src": "Cacioppo y Hawkley, «Perceived social isolation and cognition», Trends in Cognitive Sciences, 2009: https://doi.org/10.1016/j.tics.2009.06.005"
+},
+{
+"k": "h",
+"h": "Qué es la soledad en un niño"
+},
+{
+"k": "p",
+"h": "La soledad no es lo mismo que estar solo. Un niño puede pasar el recreo leyendo y estar tranquilo, y otro puede estar rodeado de compañeros y sentir que no le importa a nadie. La soledad es la distancia dolorosa entre los vínculos que uno tiene y los que necesita. En la infancia suele tomar formas concretas: no tener con quién jugar, ser el último que eligen, comer aparte, no ser invitado.",
+"src": "Qualter y otros, «Loneliness Across the Life Span», Perspectives on Psychological Science, 2015: https://doi.org/10.1177/1745691615568999"
+},
+{
+"k": "p",
+"h": "Pertenecer, en cambio, es sentirse parte de un grupo que te reconoce: un curso, un equipo, un taller. Por eso Álamos insiste en que no basta con explicarle a un niño qué es la empatía o la colaboración: tiene que vivirlas con otros, en algo que hacen juntos."
+},
+{
+"k": "q",
+"h": "Lo que de verdad termina determinando esta ecuación es que existan vínculos entre pares, con ese adulto significativo que facilita este espacio",
+"who": "Florencia Álamos, neurocientífica, Fundación Kiri"
+},
+{
+"k": "h",
+"h": "Por qué duele: lo que pasa en el cerebro"
+},
+{
+"k": "p",
+"h": "En 2003, Naomi Eisenberger y su equipo, en la Universidad de California en Los Ángeles, hicieron un experimento simple. Pusieron a personas en un escáner a jugar un juego de computador en que se tiraban una pelota con otros dos jugadores. De pronto, los otros dejaban de pasársela. Al quedar excluidos, se activaba en el cerebro una zona, la corteza cingulada anterior, que también participa en el dolor físico, y mientras más excluidos se sentían, más se activaba.",
+"src": "Eisenberger, Lieberman y Williams, «Does Rejection Hurt? An fMRI Study of Social Exclusion», Science, 2003: https://doi.org/10.1126/science.1089134"
+},
+{
+"k": "p",
+"h": "El hallazgo explica algo que cualquiera que fue excluido en el colegio recuerda: el rechazo no es solo una idea triste, se siente en el cuerpo. Y en un niño, que todavía está aprendiendo quién es, esa experiencia repetida puede convertirse en una conclusión sobre sí mismo."
+},
+{
+"k": "h",
+"h": "Qué deja la soledad cuando dura"
+},
+{
+"k": "p",
+"h": "En 2020, un equipo de la Universidad de Bath dirigido por Maria Loades revisó 63 estudios con más de 51 mil niños y adolescentes. Encontró que la soledad y el aislamiento social se asocian con más depresión y ansiedad, y que ese efecto puede aparecer hasta nueve años después. Mientras más tiempo dura la soledad, mayor es el riesgo.",
+"src": "Loades y otros, Journal of the American Academy of Child and Adolescent Psychiatry, 2020: https://doi.org/10.1016/j.jaac.2020.05.009"
+},
+{
+"k": "p",
+"h": "La huella también llega al cuerpo. En el estudio de Dunedin, en Nueva Zelanda, que sigue a unas mil personas desde que nacieron a comienzos de los años setenta, los niños que fueron más aislados socialmente tenían, veinte años después, más factores de riesgo cardiovascular, como sobrepeso, presión alta y colesterol alto, incluso considerando otras causas posibles.",
+"src": "Caspi, Harrington, Moffitt y otros, «Socially Isolated Children 20 Years Later», Archives of Pediatrics and Adolescent Medicine, 2006: https://doi.org/10.1001/archpedi.160.8.805"
+},
+{
+"k": "h",
+"h": "Por qué la situación actual no alcanza"
+},
+{
+"k": "p",
+"h": "La soledad infantil casi no hace ruido. Un niño que pelea o que se porta mal llama la atención; uno que está solo, muchas veces, no. Por eso es fácil que pase de largo en un colegio con cursos grandes y adultos sobrepasados. Álamos advierte que los adultos que crían o enseñan no siempre tienen las herramientas para ayudar a construir vínculos, y que el país tiene «un problema no resuelto con los vínculos» también entre adultos.",
+"src": "El Mercurio, Revista Ya, 1 de diciembre de 2026"
+},
+{
+"k": "p",
+"h": "Las cifras muestran que no es un problema de una sola edad: entre los jóvenes de 15 a 19 años, la escala de soledad de la Encuesta Nacional de Calidad de Vida y Salud del Minsal mostró que el puntaje de falta de compañía subió de 3,2 en 2016 a 7,8 en 2024, y el de exclusión, de 1,9 a 4.",
+"src": "Minsal, ENCAVI 2023-2024, citada en Defensoría de la Niñez, Diagnóstico 2026"
+},
+{
+"k": "h",
+"h": "La evidencia más fuerte: se puede enseñar a convivir"
+},
+{
+"k": "p",
+"h": "La pregunta práctica es si la escuela puede hacer algo. En 2011, Joseph Durlak y Roger Weissberg reunieron 213 programas escolares de aprendizaje socioemocional, con más de 270 mil estudiantes desde el jardín hasta la enseñanza media. Los programas, que enseñan a reconocer emociones, ponerse en el lugar del otro y resolver conflictos, mejoraron esas habilidades, la conducta y la relación con los demás, y además subieron el rendimiento académico en 11 puntos percentiles en promedio.",
+"src": "Durlak, Weissberg, Dymnicki, Taylor y Schellinger, «The Impact of Enhancing Students' Social and Emotional Learning», Child Development, 2011: https://doi.org/10.1111/j.1467-8624.2010.01564.x"
+},
+{
+"k": "dato",
+"d": "270",
+"h": "mil estudiantes en 213 programas: aprender a convivir mejoró también sus notas.",
+"src": "Durlak y otros, Child Development, 2011"
+},
+{
+"k": "p",
+"h": "En Chile, Fundación Kiri mide sus propios talleres: los niños de 3° y 4° básico que participaron un año subieron 7 puntos en un test de aprendizaje socioemocional. Es un dato de la propia fundación, pero va en la misma dirección que la evidencia internacional.",
+"src": "Fundación Kiri, Observatorio Kiri: https://fundacionkiri.cl/evidencia/"
+},
+{
+"k": "h",
+"h": "Qué marca la diferencia"
+},
+{
+"k": "p",
+"h": "La soledad no es un destino. Lo que más protege a un niño no es una charla, sino un lugar donde ser parte: un equipo, un coro, un taller de ciencia, un grupo que lo espera la semana siguiente. Hacer algo juntos le da a los niños una excusa para encontrarse y un motivo para volver. Por eso fundaciones como Kiri o Fútbol Más usan el deporte, el arte y la ciencia como puerta de entrada.",
+"src": "Fundación Kiri, «Qué hacemos»: https://fundacionkiri.cl/que-hacemos-fundacion-kiri/"
+},
+{
+"k": "p",
+"h": "El otro factor es un adulto que mira. Álamos lo cuenta desde su propia infancia: la sacaban de la sala por interrumpir, pero un par de profesores la quiso «en su naturaleza». Un adulto que nota que un niño está solo, se lo nombra sin juzgarlo y le abre una puerta puede cambiar el rumbo de un año escolar."
+},
+{
+"k": "q",
+"h": "Tuve la suerte de tener un par de profesores que me comprendieron, que me quisieron en mi naturaleza",
+"who": "Florencia Álamos, a Revista Ya"
+},
+{
+"k": "h",
+"h": "Qué significa para Chile hoy"
+},
+{
+"k": "p",
+"h": "Chile discute cómo cuidar la salud mental de niños y adolescentes, el uso de redes sociales y la convivencia escolar. La soledad cruza las tres discusiones: muchos niños buscan en una pantalla la pertenencia que no encuentran en el recreo. Uno de cada ocho estudiantes dice sentirse siempre solo, y la cifra subió entre 2019 y 2024.",
+"src": "Defensoría de la Niñez, Diagnóstico 2026; La Tercera, columna de Álvaro Pezoa, «La prudencia ante el vértigo tecnológico», 1 de diciembre de 2026: https://www.latercera.com/opinion/noticia/la-prudencia-ante-el-vertigo-tecnologico/"
+},
+{
+"k": "p",
+"h": "La evidencia dice que la respuesta no está solo en especialistas, que siempre serán pocos, sino en construir más lugares de pertenencia y más adultos atentos. Ahí cabe casi cualquiera: una profesora, un entrenador, una tía, un vecino."
+}
+],
+"mas": [
+{
+"tipo": "Video",
+"t": "Florencia Álamos explica el valor del juego y los vínculos frente a la crisis de salud mental",
+"a": "CNN Chile, programa Sanamente",
+"y": "2026, 22 min, en español",
+"d": "Paloma Ávila conversa con Álamos sobre el juego como protección frente a la crisis de salud mental infantil, las pantallas y el peso de los vínculos; es la mirada que ella desarrolla en Revista Ya.",
+"u": "https://www.youtube.com/watch?v=yEo2ZlD9Xcw"
+},
+{
+"tipo": "Video",
+"t": "Audaces: Florencia Álamos de Fundación Kiri",
+"a": "Fundación Mustakis",
+"y": "2025, 10 min, en español",
+"d": "Muestra cómo trabaja Kiri con cultura, deporte y ciencia para que cada niño se sienta querido y único; sirve para conocer por dentro la fundación de esta historia.",
+"u": "https://www.youtube.com/watch?v=nok87eptcdM"
+},
+{
+"tipo": "Video",
+"t": "Building a Belonging Classroom",
+"a": "Edutopia",
+"y": "2019, 4 min, en inglés",
+"d": "Prácticas concretas de profesores para que cada estudiante se sienta seguro y conectado con los demás; aterriza la idea de que aprender depende de los vínculos.",
+"u": "https://www.youtube.com/watch?v=Q6niuYToam4"
+},
+{
+"tipo": "Libro",
+"t": "Together: The Healing Power of Human Connection in a Sometimes Lonely World",
+"a": "Vivek H. Murthy",
+"y": "2020, en inglés",
+"d": "El ex Cirujano General de Estados Unidos explica por qué la soledad daña la salud y cómo se construyen vínculos desde la infancia.",
+"u": "https://openlibrary.org/works/OL21666608W"
+},
+{
+"tipo": "Estudio",
+"t": "Does Rejection Hurt? An fMRI Study of Social Exclusion",
+"a": "Naomi Eisenberger y otros",
+"y": "2003, Science, en inglés",
+"d": "El experimento que mostró que la exclusión activa en el cerebro una zona ligada al dolor físico.",
+"u": "https://doi.org/10.1126/science.1089134"
+},
+{
+"tipo": "Estudio",
+"t": "The Impact of Enhancing Students' Social and Emotional Learning",
+"a": "Joseph Durlak y otros",
+"y": "2011, Child Development, en inglés",
+"d": "La revisión de 213 programas escolares que mostró que enseñar a convivir mejora la conducta y también el rendimiento.",
+"u": "https://doi.org/10.1111/j.1467-8624.2010.01564.x"
+},
+{
+"tipo": "Informe",
+"t": "Diagnóstico 2026. Derecho a un desarrollo integral",
+"a": "Defensoría de la Niñez",
+"y": "2026, en español",
+"d": "Reúne las cifras chilenas de bienestar, autoestima y soledad de niños y adolescentes.",
+"u": "https://observatorio.defensorianinez.cl/wp-content/uploads/2026/05/Diagnostico-2026-Derecho-a-una-Desarrollo-Integral.pdf"
+}
+],
+"tags": [
+"#soledadinfantil",
+"#saludmentalinfantil",
+"#niñez",
+"#pertenencia",
+"#convivenciaescolar",
+"#saludmental",
+"#educación",
+"#historias",
+"#habilidadessocioemocionales",
+"#vínculos",
+"#adultossignificativos"
+],
+"historia": {
+"p": [
+"Florencia Álamos, 39 años, creció en el sur, en una familia ligada al campo; era la menor de su curso, se aburría fácil y a veces la sacaban de la sala por interrumpir. «Tuve la suerte de tener un par de profesores que me comprendieron, que me quisieron en mi naturaleza. Creo que eso fue súper decisivo. No sentirte como que eras un problema o algo que corregir». Estudió Medicina, investigó en dos laboratorios de neurociencia en Estados Unidos, hizo un voluntariado en un hospital de Mozambique y turnos de urgencia en un sector vulnerable mientras hacía su doctorado en Chile. Cuando tenía la opción de un posdoctorado en Canadá, decidió crear una fundación: «Era un poco salirme de ese camino por una apuesta que era nada». Así nació Fundación Kiri. Lo que más la conmueve es el mensaje de un niño: «Gracias por existir, Kiri. Si fueras una persona, serías mi mejor amigo».",
+"Es una persona pública que dio la entrevista; igual conviene avisarle a Fundación Kiri antes de publicar el post 3."
+],
+"src": "El Mercurio, Revista Ya, págs. 4 a 6, «El camino de Florencia Álamos hacia una ciencia con propósito», Valentina Cuello Trigo, 1 de diciembre de 2026.",
+"extra": ""
+},
+"ideas": [
+"Preguntarle a un niño cercano con quién estuvo en el recreo y escuchar la respuesta.",
+"Invitar a un niño que está solo a una actividad con otros: un taller, un equipo, un club.",
+"Hacerse socio de una fundación que arma talleres de pertenencia en colegios.",
+"Proponer en el colegio de tu barrio un taller de deporte, arte o ciencia, con apoyo de una fundación."
+],
+"quePaso": [
+"La Revista Ya de El Mercurio publicó el 1 de diciembre de 2026 un perfil de la neurocientífica Florencia Álamos, de 39 años, directora ejecutiva y cofundadora de Fundación Kiri, que usa talleres de deporte, ciencia y cultura en colegios para desarrollar habilidades socioemocionales en niños y adolescentes. En 2026 la fundación recibió el Premio Avonni Educación Fundación Chile, y ella, el Premio Avonni Mujer Innovadora Banco de Chile. En la entrevista, Álamos pone el foco en un problema que, dice, ha recibido poca atención: la soledad infantil. «Hay muchos niños que no se sienten parte del sistema, que les cuesta, que viven la experiencia educativa de una forma distinta y que te dicen, literalmente, no tengo amigos». Lo ha visto en colegios de distintas comunas y regiones. Cuenta que un niño le escribió a la fundación: «Gracias por existir, Kiri. Si fueras una persona, serías mi mejor amigo».",
+"Para Álamos, el aprendizaje no depende solo de los contenidos: «Lo que de verdad termina determinando esta ecuación es que existan vínculos entre pares, con ese adulto significativo que facilita este espacio». Y advierte que los adultos que crían o enseñan no siempre tienen las herramientas para generar esos aprendizajes, y que «Chile tiene un problema no resuelto con los vínculos». Los datos acompañan su diagnóstico: según el Estudio de Opinión de Niños, Niñas y Adolescentes de la Defensoría de la Niñez, el porcentaje de estudiantes de quinto básico a cuarto medio que dice que siempre se siente solo subió de 10,6% en 2019 a 12,2% en 2024."
+],
+"origen": "El Mercurio, Revista Ya, págs. 4 a 6, «El camino de Florencia Álamos hacia una ciencia con propósito», Valentina Cuello Trigo, martes 1 de diciembre de 2026 (anunciado en la portada, A1, «Ciencia con propósito»). Defensoría de la Niñez, «Diagnóstico sobre la situación de derechos de la niñez y adolescencia 2026. Derecho a un desarrollo integral», mayo de 2026: https://observatorio.defensorianinez.cl/wp-content/uploads/2026/05/Diagnostico-2026-Derecho-a-una-Desarrollo-Integral.pdf",
+"iso": "2026-12-01"
+},
+{
+"id": "educacion-adultos",
+"post": "terminar-el-colegio-2026-12-01",
+"fecha": "Martes 1 de diciembre",
+"doc": "261201 Educacion de adultos",
+"area": "educacion",
+"areas": [
+"educacion",
+"trabajo",
+"pobreza"
+],
+"kw": [
+"adulto",
+"nivelación",
+"nivelacion",
+"alfabetiz",
+"escolaridad",
+"educación",
+"capacitación",
+"oficio"
+],
+"titulo": "Nunca es tarde para cuarto medio",
+"img": "https://images.pexels.com/photos/33940741/pexels-photo-33940741.jpeg?auto=compress&cs=tinysrgb&w=1600",
+"img2": "https://images.pexels.com/photos/35703821/pexels-photo-35703821.jpeg?auto=compress&cs=tinysrgb&w=1600",
+"img3": "https://images.pexels.com/photos/37852096/pexels-photo-37852096.jpeg?auto=compress&cs=tinysrgb&w=1600",
+"orgs": [
+{
+"n": "CreceChile",
+"d": "Desde 2005 prepara gratis a personas de 18 años o más para los exámenes de nivelación del Mineduc, de 7° básico a 4° medio, con apoyo psicosocial; cerca de 6 mil personas han pasado por su programa. Voluntariado docente para profesionales y universitarios, socios desde $3.000 al mes. Quilicura, La Florida y en línea.",
+"w": "https://crecechile.cl/sumate-v2/",
+"ig": "https://www.instagram.com/crecechile/"
+},
+{
+"n": "Infocap",
+"d": "Fundación de capacitación en oficios con un colegio de educación de adultos para nivelar y continuar estudios. Recibe socios y donaciones con beneficio tributario. San Joaquín, Región Metropolitana.",
+"w": "https://www.infocap.cl/hazte-socio"
+},
+{
+"n": "Plan de Alfabetización Contigo Aprendo",
+"d": "Programa del Mineduc con clases en grupos pequeños para personas de 15 años o más con menos de cuatro años de escolaridad; abre cada año la postulación para monitores de alfabetización. Nacional.",
+"w": "https://epja.mineduc.cl"
+},
+{
+"n": "Plataforma Gradúate",
+"d": "Plataforma gratuita del Sence para preparar en línea, a cualquier hora, los exámenes de nivelación de estudios de trabajadores mayores de 18 años. Nacional.",
+"w": "https://www.chileatiende.gob.cl/fichas/118424-plataforma-graduate"
+}
+],
+"bajada": "Casi un tercio de los adultos en Chile no terminó la enseñanza media. Por qué tantos quedaron a medio camino, qué se sabe de lo que cambia cuando vuelven a estudiar, en su trabajo, su salud y la vida de sus hijos, y por qué nunca es tarde.",
+"noticia": "Nunca es tarde para cuarto medio: los adultos que vuelven al colegio",
+"blocks": [
+{
+"k": "p",
+"h": "Juan Galleguillos tiene 43 años. Estudió en la nocturna, salió con promedio 6,9 y dio la PAES de admisión 2027, la del récord de 300.810 inscritos. Quiere ser ingeniero. Su historia deja una pregunta: si casi un tercio de los adultos chilenos no terminó el colegio, ¿qué cambia en una vida, y en la de quienes la rodean, cuando uno de ellos vuelve a la sala?",
+"src": "El Mercurio, Cuerpo C, pág. 7, «“Acceso inmediato”: la mitad de los egresados de 4º medio se matricula al año siguiente en la educación superior», 1 de diciembre de 2026"
+},
+{
+"k": "dato",
+"d": "29,6%",
+"h": "de las personas de 18 años o más que no están estudiando no terminó la enseñanza media.",
+"src": "Ministerio de Desarrollo Social y Familia, Informe de resultados Casen 2024: Educación: https://bid-ckan.ministeriodesarrollosocial.gob.cl/dataset/f3a35d5e-ea19-4bc3-bf65-644b86d84d98/resource/767315ba-9486-43e5-964c-80ca0a6861d1/download/informe-educacion-casen-2024.pdf"
+},
+{
+"k": "h",
+"h": "De dónde viene la educación de adultos"
+},
+{
+"k": "p",
+"h": "Buena parte de lo que hoy se hace en América Latina para enseñar a adultos nació, en parte, en Chile. El educador brasileño Paulo Freire, exiliado tras el golpe de 1964 en su país, vivió en Chile hasta 1969 y trabajó en programas de alfabetización de campesinos durante la reforma agraria. Su idea central era que un adulto no aprende como un niño: aprende a leer el mundo al mismo tiempo que la palabra, partiendo de su trabajo y de su vida. En Chile terminó de escribir «Pedagogía del oprimido».",
+"src": "Paulo Freire, «Pedagogía del oprimido», 1970: https://openlibrary.org/works/OL1870551W"
+},
+{
+"k": "p",
+"h": "Desde entonces el país construyó un sistema propio: liceos nocturnos y tercera jornada, centros integrados de educación de adultos, exámenes libres y una modalidad flexible para quienes trabajan. Hoy cerca de 160 mil personas estudian en la Educación de Personas Jóvenes y Adultas, y el plan de alfabetización Contigo Aprendo ha recibido a más de 160 mil personas en 23 años.",
+"src": "Mineduc, 26 de marzo de 2024: https://www.mineduc.cl/ministro-cataldo-dio-inicio-al-ano-escolar-para-personas-jovenes-y-adultas-en-centro-educativo-de-penalolen/ · Mineduc, 8 de septiembre de 2025: https://www.mineduc.cl/?p=41262"
+},
+{
+"k": "h",
+"h": "Qué significa no haber terminado el colegio"
+},
+{
+"k": "p",
+"h": "La Casen 2024 muestra el tamaño del grupo: entre los adultos que no están estudiando, 10,6% tiene la media incompleta, 8,2% solo la básica completa, 9,3% la básica incompleta y 1,5% no tiene educación formal. En 2006, ese grupo sumaba más de la mitad (51,3%). La escolaridad sube, pero lo hace sobre todo porque los jóvenes estudian más; los adultos que quedaron atrás siguen ahí.",
+"src": "Casen 2024, Informe de Educación"
+},
+{
+"k": "p",
+"h": "Detrás de cada uno hay una razón: un trabajo que no podía esperar, un embarazo, un familiar que cuidar, un colegio que no supo retenerlos. La subsecretaria de Educación Superior, Fernanda Valdés, lo dice con los datos: «hay más facilidades y menos presión por trabajar en los sectores más acomodados».",
+"src": "El Mercurio, C 7, 1 de diciembre de 2026"
+},
+{
+"k": "h",
+"h": "Por qué importa: lo que pasa con las competencias"
+},
+{
+"k": "p",
+"h": "El diploma es la parte visible. La invisible son las herramientas para leer un contrato, entender una receta médica o ayudar a un hijo con una tarea. En la Evaluación de Competencias de la Población Adulta de la OCDE, aplicada en 2022 y 2023, el 53% de los adultos chilenos quedó en el nivel 1 o inferior en comprensión lectora: como mucho, entiende oraciones simples. El promedio de la OCDE es 26%. En razonamiento matemático, el 56% de los chilenos quedó en ese nivel.",
+"src": "OCDE, Evaluación de Competencias de la Población Adulta 2023, nota de país Chile, diciembre de 2024: https://www.oecd.org/es/publications/2024/12/survey-of-adults-skills-2023-country-notes_df7b4a60/chile_043083fb.html"
+},
+{
+"k": "dato",
+"d": "53%",
+"h": "de los adultos chilenos tiene un nivel bajo de comprensión lectora; el promedio de la OCDE es 26%.",
+"src": "OCDE, 2024"
+},
+{
+"k": "p",
+"h": "Los resultados de Chile en esa medición fueron parecidos a los de 2014-2015. Es decir, el problema no se arregla solo con el paso de las generaciones: hay que volver a enseñarle a quienes ya son adultos."
+},
+{
+"k": "h",
+"h": "Por qué la situación actual no alcanza"
+},
+{
+"k": "p",
+"h": "Cerca de 160 mil personas estudian en la educación de adultos, frente a millones que no terminaron. Además, el 37% de los que estudian tiene menos de 21 años: son, sobre todo, jóvenes que acaban de dejar el colegio. Para un adulto de 40 que trabaja todo el día, volver es difícil: hay que encontrar horario, pagar la locomoción y vencer la vergüenza de sentarse de nuevo en una sala.",
+"src": "Mineduc, 26 de marzo de 2024"
+},
+{
+"k": "p",
+"h": "Álvaro Rojas Marín, director ejecutivo del Centro Interuniversitario de Desarrollo (CINDA), advierte que las generaciones jóvenes serán cada vez más chicas y que la frontera de la educación «se desplaza hacia el estudiante adulto»: una fuerza laboral de más de 45 o 50 años que tendrá que actualizarse o volver a formarse.",
+"src": "El Mercurio, A 2, columna «¿Quién llenará las aulas el 2035?», 1 de diciembre de 2026"
+},
+{
+"k": "q",
+"h": "Quienes ingresarán a la universidad en la próxima década ya nacieron",
+"who": "Álvaro Rojas Marín, CINDA"
+},
+{
+"k": "h",
+"h": "La evidencia más fuerte: el efecto llega a los hijos"
+},
+{
+"k": "p",
+"h": "Uno de los hallazgos más claros sobre la educación de adultos no tiene que ver con el adulto, sino con sus hijos. En 2007, Katherine Magnuson, de la Universidad de Wisconsin, siguió a madres jóvenes en Estados Unidos que volvieron a estudiar cuando sus hijos ya estaban en el colegio. Los hijos de las madres que aumentaron su educación mejoraron en lectura y lenguaje, sobre todo cuando ellas partían de niveles bajos.",
+"src": "Magnuson, «Maternal education and children's academic achievement during middle childhood», Developmental Psychology, 2007: https://doi.org/10.1037/0012-1649.43.6.1497"
+},
+{
+"k": "p",
+"h": "Un estudio aún más largo, en el condado de Columbia, en Nueva York, siguió a cientos de familias durante 40 años. La educación de los padres cuando el hijo tenía 8 años predecía cuánto estudiaría ese hijo y qué trabajo tendría a los 48 años, en parte por las expectativas y el ambiente de lectura en la casa.",
+"src": "Dubow, Boxer y Huesmann, «Long-term Effects of Parents' Education on Children's Educational and Occupational Success», Merrill-Palmer Quarterly, 2009: https://doi.org/10.1353/mpq.0.0030"
+},
+{
+"k": "h",
+"h": "Qué se ha comprobado a largo plazo"
+},
+{
+"k": "p",
+"h": "Los economistas David Cutler y Adriana Lleras-Muney revisaron la evidencia sobre educación y salud y concluyeron que las personas con más educación viven más y con mejor salud, y que esa relación no se explica solo por tener más ingresos: la educación cambia cómo se entiende la información de salud y cómo se toman decisiones.",
+"src": "Cutler y Lleras-Muney, «Education and Health: Evaluating Theories and Evidence», NBER, 2006: https://doi.org/10.3386/w12352"
+},
+{
+"k": "p",
+"h": "Terminar el colegio, además, abre la puerta a todo lo demás: un curso técnico, una mejor postulación laboral o, como en el caso de Juan, la universidad. En Chile, la mitad de quienes entran a la educación superior no viene directo del colegio: llega después, por otros caminos.",
+"src": "El Mercurio, C 7, 1 de diciembre de 2026 (análisis del Mineduc: 50,4% de los matriculados de 2026 egresó de la media el año anterior)"
+},
+{
+"k": "h",
+"h": "Qué marca la diferencia"
+},
+{
+"k": "p",
+"h": "Volver a estudiar de adulto no se logra solo con un horario. Lo que más ayuda es que alguien acompañe: un profesor paciente, un grupo que se espera, un voluntario que explica de nuevo, alguien que diga «todavía puedes». Por eso organizaciones como CreceChile, que nació en 2005 en una capilla de Maipú, combinan clases para los exámenes de nivelación con apoyo psicosocial y ponen el foco en que el estudiante no abandone.",
+"src": "CreceChile, «Quiénes somos»: https://crecechile.cl/quienes-somos-2/"
+},
+{
+"k": "p",
+"h": "Luisa Huenuman es un ejemplo: entró a CreceChile en 2019 a nivelar la básica, siguió con la media y terminó en 2023. Cerca de 6 mil personas habían pasado por ese programa a comienzos de 2024.",
+"src": "CreceChile, 6 de marzo de 2024: https://crecechile.cl/con-tu-aporte-podemos-seguir-contando-historias-como-la-de-luisa-huenuman/"
+},
+{
+"k": "h",
+"h": "Qué significa para Chile hoy"
+},
+{
+"k": "p",
+"h": "Chile tiene menos niños cada año y una población que envejece. La pregunta ya no es solo cómo educar a los que vienen, sino cómo no dejar atrás a los adultos que ya están: casi un tercio de los que no estudian no terminó el colegio, y más de la mitad tiene dificultades para comprender textos. Cada adulto que termina la media mejora sus oportunidades de trabajo y, como muestra la evidencia, también las de sus hijos.",
+"src": "Casen 2024; OCDE, 2024; La Tercera, carta «Más allá de la matrícula», Verónica Cabezas, Elige Educar, 1 de diciembre de 2026: https://www.latercera.com/cartas-al-director/noticia/mas-alla-de-la-matricula/"
+},
+{
+"k": "p",
+"h": "Juan lo resumió sin grandes palabras: estudió de noche, sacó un 6,9 y ahora espera su puntaje. «Vamos a ver qué sale»."
+}
+],
+"mas": [
+{
+"tipo": "Video",
+"t": "¡Nunca es tarde! Mujer de 58 años sacó cuarto medio y se hizo viral",
+"a": "CHV Noticias",
+"y": "2026, 11 min, en español",
+"d": "La historia de una mujer que terminó cuarto medio a los 58 años y de quienes la acompañaron; el mismo camino que recorrió Juan.",
+"u": "https://www.youtube.com/watch?v=u9qqYICU_WI"
+},
+{
+"tipo": "Video",
+"t": "Luisa Huenuman, estudiante de CreceChile",
+"a": "CreceChile",
+"y": "2024, 6 min, en español",
+"d": "Luisa cuenta cómo volvió a estudiar de adulta, desde la básica hasta terminar la media en 2023, con apoyo de voluntarios.",
+"u": "https://www.youtube.com/watch?v=tKop8DYFeCU"
+},
+{
+"tipo": "Video",
+"t": "La labor de CreceChile y la educación para adultos",
+"a": "CNN Chile",
+"y": "2016, 10 min, en español",
+"d": "Reportaje sobre las clases gratuitas para adultos de CreceChile; es antiguo, pero explica bien su modelo.",
+"u": "https://www.youtube.com/watch?v=30Oo3QD6UbU"
+},
+{
+"tipo": "Libro",
+"t": "Pedagogía del oprimido",
+"a": "Paulo Freire",
+"y": "1970, en español",
+"d": "El libro que Freire terminó de escribir en Chile, sobre cómo enseñar a adultos partiendo de su propia vida.",
+"u": "https://openlibrary.org/works/OL1870551W"
+},
+{
+"tipo": "Informe",
+"t": "Evaluación de Competencias de la Población Adulta 2023: Chile",
+"a": "OCDE",
+"y": "2024, en español",
+"d": "Los resultados de los adultos chilenos en lectura y matemáticas comparados con otros países.",
+"u": "https://www.oecd.org/es/publications/2024/12/survey-of-adults-skills-2023-country-notes_df7b4a60/chile_043083fb.html"
+},
+{
+"tipo": "Estudio",
+"t": "Maternal education and children's academic achievement during middle childhood",
+"a": "Katherine Magnuson",
+"y": "2007, Developmental Psychology, en inglés",
+"d": "Muestra que cuando una madre vuelve a estudiar, sus hijos mejoran en lectura y lenguaje.",
+"u": "https://doi.org/10.1037/0012-1649.43.6.1497"
+},
+{
+"tipo": "Informe",
+"t": "Informe de resultados Casen 2024: Educación",
+"a": "Ministerio de Desarrollo Social y Familia",
+"y": "en español",
+"d": "Las cifras de escolaridad de la población adulta chilena.",
+"u": "https://bid-ckan.ministeriodesarrollosocial.gob.cl/dataset/f3a35d5e-ea19-4bc3-bf65-644b86d84d98/resource/767315ba-9486-43e5-964c-80ca0a6861d1/download/informe-educacion-casen-2024.pdf"
+}
+],
+"tags": [
+"#educacióndeadultos",
+"#nuncaestarde",
+"#cuartomedio",
+"#educación",
+"#voluntariado",
+"#nivelacióndeestudios",
+"#fundaciones",
+"#PAES",
+"#historias",
+"#alfabetización",
+"#educaciónalolargodelavida"
+],
+"historia": {
+"p": [
+"Juan Galleguillos tiene 43 años y rindió la PAES por primera vez en diciembre de 2026. Un día antes llegó al Centro Educacional Bicentenario de Excelencia de Huechuraba a reconocer su sala, como los demás postulantes. «Estudié en la nocturna, salí (este año) con promedio 6,9, excelente alumno», contó. Se preparó todo el año con preuniversitario y trabajos extra. Quiere estudiar Ingeniería en Construcción o cualquier otra ingeniería: «Tenía planeado ser docente en Matemática, pero vamos a ver qué sale».",
+"Otra historia, para el post 2: Luisa Huenuman empezó en CreceChile en 2019 nivelando la básica, siguió con la media y terminó en 2023; recibió su reconocimiento el 6 de enero de 2024 (CreceChile, 6 de marzo de 2024: https://crecechile.cl/con-tu-aporte-podemos-seguir-contando-historias-como-la-de-luisa-huenuman/)."
+],
+"src": "El Mercurio, Cuerpo C, pág. 7, «“Acceso inmediato”: la mitad de los egresados de 4º medio se matricula al año siguiente en la educación superior», Javiera Herrera, 1 de diciembre de 2026.",
+"extra": ""
+},
+"ideas": [
+"Preguntarle a alguien cercano si terminó el colegio y contarle que hay clases gratis para adultos.",
+"Ayudar a alguien a inscribirse en la nivelación de estudios o en la plataforma Gradúate.",
+"Hacerse socio de una organización que prepara a adultos para sus exámenes.",
+"Ser voluntario docente o monitor de alfabetización."
+],
+"quePaso": [
+"El Mercurio informó el 1 de diciembre de 2026 que la PAES de admisión 2027 comenzó con un récord de 300.810 inscritos, 74% de ellos egresados de 2026, y que los resultados se conocerán el 4 de enero. Entre quienes fueron a reconocer su sala estaba Juan Galleguillos, de 43 años, que la rindió por primera vez: «Estudié en la nocturna, salí (este año) con promedio 6,9, excelente alumno». Se preparó todo el año, con preuniversitario y «trabajos extras», y quiere estudiar Ingeniería en Construcción o cualquier ingeniería; también pensó en ser profesor de matemáticas. Según un análisis del Mineduc citado en la nota, el 50,4% de quienes se matricularon en la educación superior en 2026 egresó de la media el año anterior (139.272 personas): el resto llega después, por otros caminos.",
+"En la página de opinión del mismo diario, Álvaro Rojas Marín, director ejecutivo del Centro Interuniversitario de Desarrollo (CINDA), advierte que las generaciones que entrarán a la educación superior desde 2035 serán entre 9% y 40% más chicas que la de 2025 y que la frontera del sistema «se desplaza hacia el estudiante adulto»: una fuerza laboral de más de 45 o 50 años que necesitará actualizarse o volver a formarse. Según la Casen 2024, 29,6% de las personas de 18 años o más que no están estudiando no terminó la enseñanza media."
+],
+"origen": "El Mercurio, Cuerpo C, pág. 7, «“Acceso inmediato”: la mitad de los egresados de 4º medio se matricula al año siguiente en la educación superior», Javiera Herrera, martes 1 de diciembre de 2026 (anunciado en la portada, A1). El Mercurio, Cuerpo A, pág. 2, columna «¿Quién llenará las aulas el 2035?», Álvaro Rojas Marín, martes 1 de diciembre de 2026. Ministerio de Desarrollo Social y Familia, «Informe de resultados Casen 2024: Educación»: https://bid-ckan.ministeriodesarrollosocial.gob.cl/dataset/f3a35d5e-ea19-4bc3-bf65-644b86d84d98/resource/767315ba-9486-43e5-964c-80ca0a6861d1/download/informe-educacion-casen-2024.pdf",
+"iso": "2026-12-01"
+},
 {
 "id": "ciudad-mayores",
 "post": "ciudad-mayores-2026-11-30",

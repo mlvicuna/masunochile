@@ -7,6 +7,18 @@
    compromiso = el paso grande, para quien quiere comprometerse en serio: t título, x qué implica, o organización (nombre igual que en orgs).
    Pedido de la usuaria, 28 nov 2026: menos «entenderlo», más relevancia, más interpelación, frases cortas. La mantiene la tarea diaria. */
 window.MU_IMPORTA={
+'soledad-infantil':{gancho:'Un niño solo en el recreo no hace ruido. Por eso nadie lo ve.',
+ cifras:[['1 de 8','estudiantes de 5° básico a 4° medio dice que siempre se siente solo.','Defensoría de la Niñez, 2024'],['16%','de los estudiantes de 2° medio se sintió solo casi todos los días de la última semana.','Senda, 2024'],['1 de 3','adolescentes siente que es «un fracaso» o que «no es bueno en nada».','Senda, 2024']],
+ chile:'Un niño que no pertenece aprende menos y sufre más, y un país con niños solos se prepara una generación con menos vínculos.',
+ golpe:'A los niños que viven la escuela distinto, los que nadie elige y los que no tienen un adulto que se dé cuenta.',
+ tu:'No necesitas ser psicólogo. Necesitas mirar, preguntar y abrir una puerta.',
+ compromiso:{t:'Sostén un taller que cambia recreos',x:'Un aporte mensual a talleres de deporte, arte y ciencia donde los niños encuentran su grupo.',o:'Fundación Kiri'}},
+'educacion-adultos':{gancho:'Nadie dejó el colegio porque quiso quedarse con menos.',
+ cifras:[['3 de 10','adultos que no estudian no terminaron la enseñanza media.','Casen 2024'],['53%','de los adultos tiene un nivel bajo de comprensión lectora; en la OCDE es 26%.','OCDE, 2024'],['160 mil','personas estudian en la educación de adultos.','Mineduc, 2024']],
+ chile:'Un país que envejece necesita que sus adultos sigan aprendiendo: cada uno que termina el colegio trabaja mejor y ayuda mejor a sus hijos.',
+ golpe:'A quienes tuvieron que trabajar o cuidar desde jóvenes, casi siempre en los hogares con menos recursos.',
+ tu:'Lo que tú sabes, y que alguien te enseñó, le sirve a un adulto que quiere su cuarto medio.',
+ compromiso:{t:'Enseña a un adulto a terminar el colegio',x:'Voluntariado docente para preparar a personas de 18 años o más para sus exámenes de nivelación.',o:'CreceChile'}},
 'ciudad-mayores':{gancho:'Una baldosa suelta puede dejar a alguien encerrado en su casa.',
  cifras:[['3,7 millones','de personas de 60 años o más viven en Chile: casi 1 de cada 5.','INE y Senama, Censo 2024'],['63%','cree que las personas mayores no pueden valerse solas. Más del 85% sí puede.','U. de Chile y Senama, 2021'],['217','comunas chilenas están en la red de ciudades amigables de la OMS.','OPS, 2026']],
  chile:'Chile envejece rápido: en 2035, una de cada cuatro personas tendrá 60 años o más.',

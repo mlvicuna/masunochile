@@ -2990,7 +2990,261 @@ Cada vez que le compras a alguien como Elizabeth, ese sueño queda más cerca. �
    "note": "<b>Sticker de enlace</b> a Diversidad e inclusión → Discapacidad y accesibilidad."
   }
  ]
-}
+},
+
+/* ===== Martes 1 de diciembre de 2026 ===== */
+{
+  "id": "soledad-infantil-2026-12-01",
+  "fecha": "2026-12-01",
+  "dia": "Mar 1 dic",
+  "hl": "Niñez",
+  "titulo": "«No tengo amigos»",
+  "sub": "El Mercurio, Revista Ya, págs. 4 a 6, «El camino de Florencia Álamos hacia una ciencia con propósito», Valentina Cuello Trigo, martes 1 de diciembre de 2026 (anunciado en la portada, A1)",
+  "tema": "educacion",
+  "subtema": "convivencia-e-inclusion-en-la-escuela",
+  "publicar": true,
+  "posts": [
+   {
+    "tipo": "La noticia",
+    "slides": [
+     {
+      "c": "photo",
+      "img": "https://cdn.stocksnap.io/img-thumbs/960w/hallway-stairs_RDIPSA8ESR.jpg",
+      "pos": "center 45%",
+      "h": "<div class=\"qt\">«Gracias por existir. Si fueras una persona, serías mi mejor amigo».</div><div class=\"gap\"></div><div class=\"m\">Se lo escribió un niño a un taller de su colegio.</div><div class=\"swipe\">→</div>"
+     },
+     {
+      "c": "cream",
+      "h": "<div class=\"k\">No se lo dijo a un compañero.</div><div class=\"gap\"></div><div class=\"m\">Se lo dijo a un taller. Porque ahí, por primera vez, sintió que era parte de algo.</div>"
+     },
+     {
+      "c": "ink",
+      "h": "<div class=\"num\">1 de 8</div><div class=\"gap\"></div><div class=\"m\">estudiantes de 5° básico a 4° medio dice que siempre se siente solo.</div><div class=\"gap\"></div><div class=\"s\">Defensoría de la Niñez, Estudio de Opinión 2024: 12,2%.</div>"
+     },
+     {
+      "c": "white",
+      "h": "<div class=\"k\">La soledad de un niño casi no se ve.</div><div class=\"gap\"></div><div class=\"m\">No hace ruido. Es el que almuerza aparte, el que nadie elige, el que en el recreo mira el celular. Y pesa en cómo aprende y en cómo se ve a sí mismo.</div>"
+     },
+     {
+      "c": "orange",
+      "h": "<div class=\"eb\">Haz esto hoy</div><div class=\"m\">Pregúntale a un niño cercano con quién estuvo en el recreo. Y escucha la respuesta entera.</div>"
+     },
+     {
+      "c": "blue",
+      "h": "<div class=\"k\">Un adulto que se da cuenta puede cambiarle el año.</div><div class=\"gap\"></div><div class=\"m o\">Quiénes crean espacios para que ningún niño quede afuera: link en la bio.</div>"
+     }
+    ],
+    "cap": "«Gracias por existir. Si fueras una persona, serías mi mejor amigo». Se lo escribió un niño a un taller de su colegio, cuenta la neurocientífica Florencia Álamos en Revista Ya.\n\nNo se lo dijo a un compañero. Se lo dijo a un taller, porque ahí sintió que era parte de algo.\n\nEn Chile, el 12,2% de los estudiantes de 5° básico a 4° medio dice que siempre se siente solo: uno de cada ocho (Defensoría de la Niñez, Estudio de Opinión 2024).\n\nLa soledad de un niño casi no se ve. Es el que almuerza aparte, el que nadie elige, el que en el recreo mira el celular. Y pesa en cómo aprende y en cómo se ve a sí mismo.\n\nHaz esto hoy: pregúntale a un niño cercano con quién estuvo en el recreo. Y escucha la respuesta entera.\n\nUn adulto que se da cuenta puede cambiarle el año. Quiénes crean espacios para que ningún niño quede afuera, en el link de la bio.\n\n#soledadinfantil #saludmentalinfantil #niñez #pertenencia #MásUno"
+   },
+   {
+    "tipo": "Ideas",
+    "slides": [
+     {
+      "c": "photo",
+      "img": "https://cdn.stocksnap.io/img-thumbs/960w/empty-chair_FA9DQJTALM.jpg",
+      "pos": "center 60%",
+      "tint": 1,
+      "h": "<div class=\"eb\">Ideas</div><div class=\"k\">3 cosas que un adulto puede hacer por un niño que está solo.</div><div class=\"gap\"></div><div class=\"m\">Ninguna requiere ser psicólogo.</div><div class=\"swipe\">→</div>"
+     },
+     {
+      "c": "ink",
+      "h": "<div class=\"num\">1</div><div class=\"gap\"></div><div class=\"k\">Nombrarlo.</div><div class=\"gap\"></div><div class=\"m\">«Te vi solo en el recreo. ¿Cómo estás?». Decirlo en voz alta le muestra que alguien lo ve.</div>"
+     },
+     {
+      "c": "cream",
+      "h": "<div class=\"num\">2</div><div class=\"gap\"></div><div class=\"k\">Abrir una puerta.</div><div class=\"gap\"></div><div class=\"m\">Un taller, un equipo, un coro, un club de ciencia. Los amigos llegan más fácil cuando hay algo que hacer juntos.</div>"
+     },
+     {
+      "c": "white",
+      "h": "<div class=\"num\">3</div><div class=\"gap\"></div><div class=\"k\">Sumarte a quien ya lo hace.</div><div class=\"gap\"></div><div class=\"m\">Hay fundaciones que arman talleres de deporte, arte y ciencia en colegios para que cada niño encuentre su grupo. Puedes apoyarlas.</div>"
+     },
+     {
+      "c": "orange",
+      "h": "<div class=\"k\">Y si notas algo más que soledad,</div><div class=\"gap\"></div><div class=\"m\">tristeza que no se va o ganas de no estar, pide ayuda: en Chile, la línea *4141 atiende gratis todo el día.</div>"
+     },
+     {
+      "c": "blue",
+      "h": "<div class=\"k\">Los talleres que le cambian el recreo a un niño existen y necesitan apoyo.</div><div class=\"gap\"></div><div class=\"m o\">Cuáles y cómo sumarte: link en la bio.</div>"
+     }
+    ],
+    "cap": "3 cosas que un adulto puede hacer por un niño que está solo. Ninguna requiere ser psicólogo.\n\n1. Nombrarlo. «Te vi solo en el recreo. ¿Cómo estás?». Decirlo en voz alta le muestra que alguien lo ve.\n2. Abrir una puerta. Un taller, un equipo, un coro, un club de ciencia: los amigos llegan más fácil cuando hay algo que hacer juntos.\n3. Sumarte a quien ya lo hace. Hay fundaciones que arman talleres de deporte, arte y ciencia en colegios para que cada niño encuentre su grupo.\n\nY si notas algo más que soledad, tristeza que no se va o ganas de no estar, pide ayuda: en Chile, la línea *4141 atiende gratis todo el día.\n\nLos talleres que le cambian el recreo a un niño existen y necesitan apoyo. Cuáles y cómo sumarte, en el link de la bio.\n\n#soledadinfantil #niñez #convivenciaescolar #saludmental #MásUno"
+   },
+   {
+    "tipo": "Una historia",
+    "slides": [
+     {
+      "c": "photo",
+      "img": "https://cdn.stocksnap.io/img-thumbs/960w/idea-brain_5NLKT00MVB.jpg",
+      "pos": "center 45%",
+      "h": "<div class=\"eb\">Una historia</div><div class=\"k\">De niña la sacaban de la sala por interrumpir.</div><div class=\"gap\"></div><div class=\"m\">Hoy estudia el cerebro de los niños.</div><div class=\"swipe\">→</div>"
+     },
+     {
+      "c": "cream",
+      "h": "<div class=\"m\">Florencia Álamos creció en el sur, entre campo y murtas. Era la menor de su curso y se aburría fácil. Un par de profesores vio en eso algo distinto a un problema.</div><div class=\"gap\"></div><div class=\"k\">Eso, dice, fue decisivo.</div>"
+     },
+     {
+      "c": "ink",
+      "h": "<div class=\"k\">Estudió Medicina y se hizo neurocientífica.</div><div class=\"gap\"></div><div class=\"m\">Investigó en laboratorios de Estados Unidos. Pero le faltaba responder una pregunta: ¿para qué sirve todo eso si no le cambia la vida a nadie?</div>"
+     },
+     {
+      "c": "white",
+      "h": "<div class=\"k\">Dejó un posdoctorado en Canadá y creó una fundación.</div><div class=\"gap\"></div><div class=\"m\">Kiri arma talleres de deporte, arte y ciencia en colegios para que los niños encuentren un lugar donde pertenecer.</div>"
+     },
+     {
+      "c": "ink",
+      "h": "<div class=\"qt\">«Hay muchos niños que te dicen, literalmente, no tengo amigos».</div><div class=\"gap\"></div><div class=\"s\">Florencia Álamos, a Revista Ya, diciembre de 2026.</div>"
+     },
+     {
+      "c": "orange",
+      "h": "<div class=\"k\">Ella tuvo dos profesores que la miraron distinto.</div><div class=\"gap\"></div><div class=\"m o\">¿Qué niño está esperando que alguien lo mire así? Cómo ayudar: link en la bio.</div>"
+     }
+    ],
+    "cap": "De niña la sacaban de la sala por interrumpir. Hoy estudia el cerebro de los niños.\n\nFlorencia Álamos creció en el sur, entre campo y murtas. Era la menor de su curso y se aburría fácil, pero un par de profesores vio en eso algo distinto a un problema. Eso, dice, fue decisivo.\n\nEstudió Medicina, se hizo neurocientífica e investigó en Estados Unidos. Pero le faltaba responder una pregunta: ¿para qué sirve todo eso si no le cambia la vida a nadie? Dejó un posdoctorado en Canadá y creó Fundación Kiri, que arma talleres de deporte, arte y ciencia en colegios para que los niños encuentren un lugar donde pertenecer.\n\n«Hay muchos niños que te dicen, literalmente, no tengo amigos», le contó a Revista Ya.\n\nElla tuvo dos profesores que la miraron distinto. ¿Qué niño está esperando que alguien lo mire así? Cómo ayudar, en el link de la bio.\n\n#saludmentalinfantil #niñez #educación #historias #MásUno"
+   }
+  ],
+  "stories": [
+   {
+    "c": "ink",
+    "h": "<div class=\"k\">Cuando eras niño, ¿alguna vez te sentiste solo en el colegio?</div><div class=\"poll\"><div>Sí</div><div>No</div></div>",
+    "note": "<b>Encuesta.</b> Abre la conversación antes del post."
+   },
+   {
+    "c": "cream",
+    "light": 1,
+    "h": "<div class=\"ask\"><b>¿Qué adulto te hizo sentir parte de algo cuando eras chico?</b><span>Escribe algo…</span></div>",
+    "note": "<b>Caja de preguntas.</b> Las respuestas sirven para un post sobre adultos significativos."
+   },
+   {
+    "c": "ink",
+    "h": "<div class=\"k\">Que ningún niño quede afuera</div><div class=\"link\">🔗 Convivencia e inclusión en la escuela</div>",
+    "note": "<b>Sticker de enlace</b> a Educación → Convivencia e inclusión en la escuela."
+   }
+  ]
+ },
+ {
+  "id": "terminar-el-colegio-2026-12-01",
+  "fecha": "2026-12-01",
+  "dia": "Mar 1 dic",
+  "hl": "Educación",
+  "titulo": "Nunca es tarde para cuarto medio",
+  "sub": "El Mercurio, Cuerpo C, pág. 7, «“Acceso inmediato”: la mitad de los egresados de 4º medio se matricula al año siguiente en la educación superior», Javiera Herrera, martes 1 de diciembre de 2026 · Columna de Álvaro Rojas Marín (CINDA), A 2",
+  "tema": "educacion",
+  "subtema": "apoyo-escolar-y-lectura",
+  "publicar": true,
+  "posts": [
+   {
+    "tipo": "La noticia",
+    "slides": [
+     {
+      "c": "photo",
+      "img": "https://cdn.stocksnap.io/img-thumbs/960w/notebook-desk_GRGCZJ7CNE.jpg",
+      "pos": "center 50%",
+      "h": "<div class=\"k\">Verdadero o falso:</div><div class=\"gap\"></div><div class=\"m\">«A los 40 ya es tarde para terminar el colegio».</div><div class=\"swipe\">→</div>"
+     },
+     {
+      "c": "ink",
+      "h": "<div class=\"num\">Falso.</div><div class=\"gap\"></div><div class=\"m\">Juan tiene 43 años. Salió de la nocturna con un 6,9 y dio la PAES de admisión 2027. Quiere ser ingeniero.</div>"
+     },
+     {
+      "c": "cream",
+      "h": "<div class=\"num\">3 de 10</div><div class=\"gap\"></div><div class=\"m\">adultos en Chile no terminó la enseñanza media.</div><div class=\"gap\"></div><div class=\"s\">Casen 2024, personas de 18 años o más que no están estudiando: 29,6%.</div>"
+     },
+     {
+      "c": "white",
+      "h": "<div class=\"k\">Detrás de cada uno hay una razón.</div><div class=\"gap\"></div><div class=\"m\">Tuvo que trabajar. Llegó un hijo. Había que cuidar a alguien. Nadie dejó el colegio porque quiso quedarse con menos.</div>"
+     },
+     {
+      "c": "orange",
+      "h": "<div class=\"eb\">Haz esto hoy</div><div class=\"m\">Pregúntale a alguien cercano si terminó el colegio. Si no, cuéntale que hay clases gratis para adultos, también en línea.</div>"
+     },
+     {
+      "c": "blue",
+      "h": "<div class=\"k\">Para muchos, lo único que faltaba era que alguien les dijera «todavía puedes».</div><div class=\"gap\"></div><div class=\"m o\">Dónde estudiar y dónde ayudar: link en la bio.</div>"
+     }
+    ],
+    "cap": "Verdadero o falso: «A los 40 ya es tarde para terminar el colegio».\n\nFalso. Juan tiene 43 años, salió de la nocturna con un 6,9 y dio la PAES de admisión 2027. Quiere ser ingeniero (El Mercurio).\n\nEn Chile, 3 de cada 10 adultos que no están estudiando no terminó la enseñanza media (Casen 2024).\n\nDetrás de cada uno hay una razón: tuvo que trabajar, llegó un hijo, había que cuidar a alguien. Nadie dejó el colegio porque quiso quedarse con menos.\n\nHaz esto hoy: pregúntale a alguien cercano si terminó el colegio. Si no, cuéntale que hay clases gratis para adultos, también en línea.\n\nPara muchos, lo único que faltaba era que alguien les dijera «todavía puedes». Dónde estudiar y dónde ayudar, en el link de la bio.\n\n#educacióndeadultos #nuncaestarde #cuartomedio #educación #MásUno"
+   },
+   {
+    "tipo": "Quién lo está haciendo",
+    "slides": [
+     {
+      "c": "photo",
+      "img": "https://cdn.stocksnap.io/img-thumbs/960w/man-reading_M69PU1MIFU.jpg",
+      "pos": "center 40%",
+      "tint": 1,
+      "h": "<div class=\"eb\">Quién lo está haciendo</div><div class=\"k\">Empezó en una capilla de Maipú, en 2005.</div><div class=\"gap\"></div><div class=\"m\">Un grupo de jóvenes se puso a hacerle clases a adultos que no habían terminado el colegio.</div><div class=\"swipe\">→</div>"
+     },
+     {
+      "c": "cream",
+      "h": "<div class=\"k\">Así nació CreceChile.</div><div class=\"gap\"></div><div class=\"m\">Prepara a personas de 18 años o más para dar los exámenes de nivelación del Ministerio de Educación, de 7° básico a 4° medio, cada una a su ritmo.</div>"
+     },
+     {
+      "c": "ink",
+      "h": "<div class=\"num\">6 mil</div><div class=\"gap\"></div><div class=\"m\">personas habían pasado por su programa a comienzos de 2024.</div><div class=\"gap\"></div><div class=\"s\">CreceChile, marzo de 2024.</div>"
+     },
+     {
+      "c": "white",
+      "h": "<div class=\"k\">Una de ellas es Luisa.</div><div class=\"gap\"></div><div class=\"m\">Llegó en 2019 a nivelar la básica. Siguió con la media. En 2023 terminó el colegio.</div>"
+     },
+     {
+      "c": "orange",
+      "h": "<div class=\"k\">Sus clases las sostienen voluntarios.</div><div class=\"gap\"></div><div class=\"m\">Profesionales y estudiantes universitarios que enseñan. También se puede ser socio desde $3.000 al mes.</div>"
+     },
+     {
+      "c": "blue",
+      "h": "<div class=\"k\">Lo que tú sabes le sirve a alguien que quiere su cuarto medio.</div><div class=\"gap\"></div><div class=\"m o\">Cómo postular como voluntario: link en la bio.</div>"
+     }
+    ],
+    "cap": "Empezó en una capilla de Maipú, en 2005: un grupo de jóvenes se puso a hacerle clases a adultos que no habían terminado el colegio. Así nació CreceChile.\n\nPrepara a personas de 18 años o más para dar los exámenes de nivelación del Ministerio de Educación, de 7° básico a 4° medio, cada una a su ritmo. A comienzos de 2024 ya habían pasado cerca de 6 mil personas por su programa.\n\nUna de ellas es Luisa Huenuman. Llegó en 2019 a nivelar la básica, siguió con la media y en 2023 terminó el colegio.\n\nSus clases las sostienen voluntarios: profesionales y estudiantes universitarios que enseñan. También se puede ser socio desde $3.000 al mes.\n\nLo que tú sabes le sirve a alguien que quiere su cuarto medio. Cómo postular como voluntario, en el link de la bio.\n\n#educacióndeadultos #voluntariado #nivelacióndeestudios #fundaciones #MásUno"
+   },
+   {
+    "tipo": "Una historia",
+    "slides": [
+     {
+      "c": "photo",
+      "img": "https://cdn.stocksnap.io/img-thumbs/960w/person-bench_E8VLFB9ODV.jpg",
+      "pos": "center 55%",
+      "h": "<div class=\"eb\">Una historia</div><div class=\"k\">43 años. Primera vez que da la PAES.</div><div class=\"gap\"></div><div class=\"m\">Juan fue a reconocer su sala un día antes, como todos.</div><div class=\"swipe\">→</div>"
+     },
+     {
+      "c": "ink",
+      "h": "<div class=\"qt\">«Estudié en la nocturna, salí con promedio 6,9. Excelente alumno».</div><div class=\"gap\"></div><div class=\"s\">Juan Galleguillos, a El Mercurio, diciembre de 2026.</div>"
+     },
+     {
+      "c": "cream",
+      "h": "<div class=\"k\">Se preparó todo el año.</div><div class=\"gap\"></div><div class=\"m\">Preuniversitario y trabajos extra para pagarlo. De día, a trabajar. De noche, a estudiar.</div>"
+     },
+     {
+      "c": "white",
+      "h": "<div class=\"k\">Quiere estudiar ingeniería.</div><div class=\"gap\"></div><div class=\"m\">Pensó en ser profesor de matemáticas. «Vamos a ver qué sale», dice.</div>"
+     },
+     {
+      "c": "orange",
+      "h": "<div class=\"k\">Alguien en tu vida dejó el colegio a medias.</div><div class=\"gap\"></div><div class=\"m o\">¿Y si es el momento de decirle que todavía puede? Cómo: link en la bio.</div>"
+     }
+    ],
+    "cap": "43 años. Primera vez que da la PAES. Juan Galleguillos fue a reconocer su sala un día antes, como todos.\n\n«Estudié en la nocturna, salí con promedio 6,9. Excelente alumno», le contó a El Mercurio.\n\nSe preparó todo el año: preuniversitario y trabajos extra para pagarlo. Quiere estudiar ingeniería; pensó en ser profesor de matemáticas. «Vamos a ver qué sale», dice.\n\nAlguien en tu vida dejó el colegio a medias. ¿Y si es el momento de decirle que todavía puede? Cómo, en el link de la bio.\n\n#educacióndeadultos #PAES #nuncaestarde #historias #MásUno"
+   }
+  ],
+  "stories": [
+   {
+    "c": "ink",
+    "h": "<div class=\"k\">¿Conoces a alguien que no terminó el colegio?</div><div class=\"poll\"><div>Sí</div><div>No</div></div>",
+    "note": "<b>Encuesta.</b> Abre la conversación antes del post."
+   },
+   {
+    "c": "cream",
+    "light": 1,
+    "h": "<div class=\"ask\"><b>¿Qué te gustaría enseñarle a un adulto que vuelve a estudiar?</b><span>Escribe algo…</span></div>",
+    "note": "<b>Caja de preguntas.</b> Las respuestas sirven para invitar a voluntarios de nivelación."
+   },
+   {
+    "c": "ink",
+    "h": "<div class=\"k\">Terminar el colegio de adulto</div><div class=\"link\">🔗 Apoyo escolar y lectura</div>",
+    "note": "<b>Sticker de enlace</b> a Educación → Apoyo escolar y lectura."
+   }
+  ]
+ }
 ];
 const ICONS = `<svg viewBox="0 0 24 24"><path d="M12 21s-7.5-4.6-9.3-9.2C1.4 8.3 3.6 5 7 5c2 0 3.4 1.1 5 3 1.6-1.9 3-3 5-3 3.4 0 5.6 3.3 4.3 6.8C19.5 16.4 12 21 12 21z"/></svg><svg viewBox="0 0 24 24"><path d="M20.5 12a8.5 8.5 0 1 1-3.6-7l3.6-1-1 3.6A8.4 8.4 0 0 1 20.5 12z"/></svg><svg viewBox="0 0 24 24"><path d="M21 3 10 14M21 3l-7 18-4-7-7-4 18-7z"/></svg><svg class="save" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-5-6 5z"/></svg>`;
 function grad(s){

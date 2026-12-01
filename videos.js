@@ -5,6 +5,28 @@
    de y por = la reseña, que se muestra como un solo párrafo, sin etiquetas: de = qué muestra (1-2 frases); por = por qué está en esta historia (1 frase).
    Todos llevan reseña, también los de TED. Comprueba cada id antes de agregarlo (ver INSTRUCCIONES.md). */
 window.MU_VIDEOS={
+'soledad-infantil':[
+ {p:'youtube',id:'yEo2ZlD9Xcw',t:'Florencia Álamos explica el valor del juego y los vínculos frente a la crisis de salud mental',a:'CNN Chile · Sanamente',y:'2026',dur:'22 min',lang:'En español',
+  de:'Paloma Ávila conversa con la neurocientífica Florencia Álamos sobre el juego como protección frente a la crisis de salud mental infantil, la sobreexposición a pantallas y el peso de los vínculos.',
+  por:'Es la misma mirada que Álamos desarrolla en la entrevista que dio origen a esta historia.'},
+ {p:'youtube',id:'nok87eptcdM',t:'Audaces: Florencia Álamos de Fundación Kiri',a:'Fundación Mustakis',y:'2025',dur:'10 min',lang:'En español',
+  de:'Entrevista breve que muestra cómo trabaja Fundación Kiri con cultura, deporte y ciencia para que cada niño se sienta querido y único.',
+  por:'Sirve para conocer por dentro la fundación que se recomienda en esta historia.'},
+ {p:'youtube',id:'Q6niuYToam4',t:'Building a Belonging Classroom',a:'Edutopia',y:'2019',dur:'4 min',lang:'En inglés',
+  de:'Profesores de una escuela de Estados Unidos muestran prácticas concretas para que cada estudiante se sienta seguro, querido y conectado con los demás.',
+  por:'Aterriza la idea de que un niño aprende mejor cuando pertenece, y muestra que un adulto puede construir eso cada día.'}
+],
+'educacion-adultos':[
+ {p:'youtube',id:'u9qqYICU_WI',t:'¡Nunca es tarde! Mujer de 58 años sacó cuarto medio y se hizo viral',a:'CHV Noticias',y:'2026',dur:'11 min',lang:'En español',
+  de:'La historia de una mujer que terminó cuarto medio a los 58 años, cuya celebración familiar se hizo viral, y de quienes la acompañaron a lograrlo.',
+  por:'Es el mismo camino que recorrió Juan antes de dar la PAES a los 43.'},
+ {p:'youtube',id:'tKop8DYFeCU',t:'Luisa Huenuman, estudiante de CreceChile',a:'CreceChile',y:'2024',dur:'6 min',lang:'En español',
+  de:'Luisa cuenta cómo volvió a estudiar de adulta: entró en 2019 a nivelar la básica y en 2023 terminó la enseñanza media.',
+  por:'Muestra cómo es por dentro la organización que se recomienda en esta historia y qué significa el apoyo de sus voluntarios.'},
+ {p:'youtube',id:'30Oo3QD6UbU',t:'La labor de CreceChile y la educación para adultos',a:'CNN Chile',y:'2016',dur:'10 min',lang:'En español',
+  de:'Reportaje sobre las clases gratuitas que CreceChile dicta a adultos que no terminaron el colegio.',
+  por:'Es antiguo, pero explica bien el modelo de voluntarios que hoy sigue funcionando.'}
+],
 'ciudad-mayores':[
  {p:'ted',id:'ashton_applewhite_let_s_end_ageism',t:'Acabemos con el edadismo',a:'Ashton Applewhite',y:'2017',dur:'12 min',lang:'En inglés, con subtítulos en español',
   de:'La escritora explica que lo que hace difícil envejecer no es el paso del tiempo sino el edadismo, un prejuicio que nos enfrenta con nuestro propio futuro, y llama a movilizarse contra él.',
