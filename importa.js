@@ -19,7 +19,7 @@ window.MU_IMPORTA={
  golpe:'A adolescentes con celular propio y sin un adulto que pregunte, y a familias que ya viven con poca plata.',
  tu:'Lo que más protege a un joven es un adulto que pregunta a tiempo. Puedes ser tú.',
  compromiso:{t:'Acompaña a alguien a pedir ayuda',x:'Las reuniones son gratis y el teléfono atiende las 24 horas: ir con alguien cuesta menos.',o:'Jugadores Anónimos Chile'}},
-'empleo-50':{gancho:'La experiencia no caduca. El currículum, a veces, sí.',
+'empleo-50':{gancho:'Saben hacer el trabajo. El currículum se queda afuera por la fecha de nacimiento.',
  cifras:[['10,5 meses','tarda en promedio en encontrar trabajo alguien mayor de 50.','OCEC-UDP, 2026'],['28,8%','ve que se contrate a personas de 50 o más.','Chile No Sabe 2026'],['10%','fue el desempleo en agosto-octubre de 2026.','INE, 2026']],
  chile:'Un país que envejece no puede darse el lujo de dejar fuera a quienes saben hacer el trabajo.',
  golpe:'A quienes tienen hijos que todavía dependen de ellos, a mujeres y a quienes no tienen ahorros para esperar un año.',
