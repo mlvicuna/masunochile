@@ -5,6 +5,39 @@
    de y por = la reseña, que se muestra como un solo párrafo, sin etiquetas: de = qué muestra (1-2 frases); por = por qué está en esta historia (1 frase).
    Todos llevan reseña, también los de TED. Comprueba cada id antes de agregarlo (ver INSTRUCCIONES.md). */
 window.MU_VIDEOS={
+'vih':[
+ {p:'youtube',id:'BmbZYoSJtgA',t:'María Pía Heimpell: «No fue el final, fue el comienzo»',a:'El Desconcierto y Fundación Savia · Una Voz Savia',y:'2025',dur:'24 min',lang:'En español',
+  de:'La fotógrafa Kena Lorenzini conversa con María Pía Heimpell sobre su diagnóstico de VIH en medio de la violencia intrafamiliar, el apoyo de otras mujeres que viven con VIH y cómo volvió a trabajar y a confiar.',
+  por:'Es la historia humana de esta noticia, contada por ella misma.'},
+ {p:'youtube',id:'FqSICC2URh8',t:'¿Qué cambia en tu vida después de recibir un diagnóstico de VIH?',a:'El Desconcierto y Fundación Savia · Una Voz Savia',y:'2026',dur:'29 min',lang:'En español',
+  de:'Un capítulo de la serie Una Voz Savia sobre lo que viene después del diagnóstico, más allá de lo médico.',
+  por:'Ayuda a entender por qué miles de personas diagnosticadas se alejan del tratamiento.'},
+ {p:'youtube',id:'b3BoWN_d7q4',t:'Vivir con VIH y no transmitir el virus | Indetectable = Intransmisible',a:'Fundación Huésped',y:'2023',dur:'2 min',lang:'En español',
+  de:'Una médica infectóloga y un activista explican en dos minutos qué significa tener el virus indetectable.',
+  por:'Es el dato que pone en el centro la cifra del Minsal: el 95% de quienes se tratan está indetectable y no transmite el VIH.'}
+],
+'apuestas-en-linea':[
+ {p:'youtube',id:'s5Mz1-uVquw',t:'Atrapados por las apuestas: preocupantes cifras de jóvenes que apuestan en línea',a:'Reportajes 24 Horas · TVN',y:'2026',dur:'11 min',lang:'En español',
+  de:'Jóvenes diagnosticados con ludopatía cuentan cómo empezaron a apostar y especialistas explican el alza de esta adicción.',
+  por:'Muestra en primera persona lo que la Encuesta CEP mide en porcentajes.'},
+ {p:'youtube',id:'2vJdbSlyHzc',t:'Ludopatía: adicción al juego, avanza entre jóvenes y se potencia con la publicidad',a:'CNN Chile · Sana Mente',y:'2025',dur:'8 min',lang:'En español',
+  de:'Un programa de salud mental sobre cómo el acceso digital y la publicidad empujan a los jóvenes hacia el juego.',
+  por:'Conecta con el 68% que, en la Encuesta CEP, pide prohibir la publicidad de las apuestas.'},
+ {p:'youtube',id:'J_7kk-6neUk',t:'Jóvenes ludópatas: el duro efecto de los casinos online',a:'24 Horas · TVN',y:'2025',dur:'6 min',lang:'En español',
+  de:'Reportaje sobre la ludopatía juvenil como efecto del auge de los casinos en línea.',
+  por:'Sirve para reconocer las señales de alerta dentro de una familia.'}
+],
+'empleo-50':[
+ {p:'youtube',id:'L5lX0Nvfqvk',t:'Mayores de 50 años pueden demorar hasta 15 meses en encontrar trabajo',a:'Teletrece',y:'2026',dur:'16 min',lang:'En español',
+  de:'Reportaje con cifras y testimonios de personas de más de 50 años que buscan trabajo en Chile.',
+  por:'Pone caras a la demora que miden los estudios, como la de Pablo, el chef de esta historia.'},
+ {p:'youtube',id:'1IXTmxDJgnM',t:'El alarmante sesgo que sufren los mayores de 50 para encontrar trabajo',a:'ADN Chile · Ciudadano ADN',y:'2026',dur:'10 min',lang:'En español',
+  de:'Sandra Zeballos conversa con Graciela Ramírez, de Adecco Chile, sobre cómo el edadismo se cuela en los procesos de selección.',
+  por:'Explica desde dentro cómo un currículum queda fuera por la edad antes de la entrevista.'},
+ {p:'youtube',id:'-Zlcn6IlSp8',t:'El edadismo',a:'Josep Vilajoana · TEDxBarcelonaSalon',y:'2018',dur:'16 min',lang:'En español',
+  de:'Una charla sobre la discriminación por edad como una de las grandes formas de discriminación de nuestra sociedad.',
+  por:'Da el marco para entender por qué tantos reclutadores reciben la instrucción de descartar por edad.'}
+],
 'soledad-infantil':[
  {p:'youtube',id:'yEo2ZlD9Xcw',t:'Florencia Álamos explica el valor del juego y los vínculos frente a la crisis de salud mental',a:'CNN Chile · Sanamente',y:'2026',dur:'22 min',lang:'En español',
   de:'Paloma Ávila conversa con la neurocientífica Florencia Álamos sobre el juego como protección frente a la crisis de salud mental infantil, la sobreexposición a pantallas y el peso de los vínculos.',

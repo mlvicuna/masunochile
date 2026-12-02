@@ -1,6 +1,771 @@
-window.MU_EXTRA={"areas": {"ninez": {"img": "https://images.unsplash.com/photo-1604823981611-de758faeee43?w=1200&q=75&auto=format&fit=crop", "frase": "Que cada niño crezca con un adulto que esté ahí.", "acc": [{"t": "hoy", "x": "Averigua cómo se postula para ser familia de acogida y compártelo con alguien que podría."}, {"t": "mes", "x": "Junta ropa, útiles o un regalo de Navidad para una residencia, a través de una fundación."}, {"t": "semana", "x": "Acompaña como voluntario, siempre al mismo niño, en un programa serio de mentoría."}, {"t": "oficio", "x": "Postula para ser familia de acogida."}]}, "mayores": {"img": "https://images.unsplash.com/photo-1764173039543-f9f197744e1b?w=1200&q=75&auto=format&fit=crop", "frase": "Contra la soledad, más encuentros.", "acc": [{"t": "hoy", "x": "Llama a una persona mayor que vive sola. Una conversación cambia el día."}, {"t": "mes", "x": "Visita un club de adulto mayor o una residencia de tu comuna con una actividad."}, {"t": "semana", "x": "Hazte voluntario de acompañamiento telefónico o presencial."}, {"t": "oficio", "x": "Enseña a usar el celular o internet a un grupo de personas mayores."}]}, "discapacidad": {"img": "https://images.unsplash.com/photo-1569937703691-0f9b8cf21a25?w=1200&q=75&auto=format&fit=crop", "frase": "Un país donde todos caben.", "acc": [{"t": "hoy", "x": "Revisa si tu negocio, tu edificio o tu evento es accesible para alguien en silla de ruedas."}, {"t": "mes", "x": "Participa en una actividad deportiva o cultural inclusiva como voluntario."}, {"t": "semana", "x": "Acompaña a una familia que cuida a una persona con discapacidad."}, {"t": "oficio", "x": "Abre una práctica o un puesto de trabajo a una persona con discapacidad."}]}, "salud": {"img": "https://images.unsplash.com/photo-1573497620053-ea5300f94f21?w=1200&q=75&auto=format&fit=crop", "frase": "Acompañar a quien lo está pasando mal.", "acc": [{"t": "hoy", "x": "Escríbele a alguien que sabes que lo está pasando mal. Solo pregunta cómo está."}, {"t": "mes", "x": "Dona sangre en el banco de sangre más cercano."}, {"t": "semana", "x": "Fórmate en primeros auxilios psicológicos y súmate a una línea de acompañamiento."}, {"t": "oficio", "x": "Ofrece horas profesionales a una fundación de salud mental o de rehabilitación."}]}, "educacion": {"img": "https://images.unsplash.com/photo-1758525861586-1c8c8e424dc8?w=1200&q=75&auto=format&fit=crop", "frase": "Leer, aprender y no dejar la escuela.", "acc": [{"t": "hoy", "x": "Lee un cuento en voz alta con un niño cercano."}, {"t": "mes", "x": "Dona libros en buen estado a una biblioteca comunitaria o escolar."}, {"t": "semana", "x": "Hazte tutor voluntario de lectura o matemáticas."}, {"t": "oficio", "x": "Comparte tu profesión en una charla de orientación vocacional en un liceo."}]}, "mujeres": {"img": "https://images.unsplash.com/photo-1765307639918-a99f7f3d9f75?w=1200&q=75&auto=format&fit=crop", "frase": "Autonomía, liderazgo y vidas libres de violencia.", "acc": [{"t": "hoy", "x": "Guarda y comparte el Fono 1455, de orientación en violencia contra la mujer."}, {"t": "mes", "x": "Apoya a una emprendedora de tu barrio comprando y recomendando."}, {"t": "semana", "x": "Hazte mentora de una mujer que vuelve a trabajar."}, {"t": "oficio", "x": "Ofrece orientación legal o psicológica a través de una fundación."}]}, "pobreza": {"img": "https://images.unsplash.com/photo-1781785273371-a959f34bfab0?w=1200&q=75&auto=format&fit=crop", "frase": "Barrios, campamentos, agua y comunidades rurales.", "acc": [{"t": "hoy", "x": "Compra directo a un productor o emprendedor de tu barrio o de una zona rural de tu región."}, {"t": "mes", "x": "Súmate a una construcción, una colecta o una jornada de trabajo con una organización de vivienda."}, {"t": "semana", "x": "Hazte voluntario estable en un comedor, un campamento o un programa de barrio."}, {"t": "oficio", "x": "Ofrece tu profesión: asesoría legal, arquitectura, contabilidad o salud para comités y juntas de vecinos."}]}, "trabajo": {"img": "https://images.unsplash.com/photo-1687422810663-c316494f725a?w=1200&q=75&auto=format&fit=crop", "frase": "Oficios, emprendimiento e inclusión laboral.", "acc": [{"t": "hoy", "x": "Comparte una oferta de trabajo con alguien que lo está buscando."}, {"t": "mes", "x": "Compra a un microemprendedor de tu barrio y recomiéndalo."}, {"t": "semana", "x": "Hazte mentor de un emprendedor con un programa de voluntariado profesional."}, {"t": "oficio", "x": "Enseña tu oficio en un taller de capacitación."}]}, "migrantes": {"img": "https://images.unsplash.com/photo-1770982699171-4422e81f4f02?w=1200&q=75&auto=format&fit=crop", "frase": "Acoger, integrar, convivir.", "acc": [{"t": "hoy", "x": "Saluda por su nombre a un vecino migrante y pregúntale de dónde viene."}, {"t": "mes", "x": "Dona ropa de abrigo o útiles a una organización que recibe migrantes."}, {"t": "semana", "x": "Hazte voluntario en clases de español o en orientación de trámites."}, {"t": "oficio", "x": "Ofrece asesoría legal, laboral o de salud a familias migrantes."}]}, "adicciones": {"img": "https://images.unsplash.com/photo-1565340419825-cd1ac212cbce?w=1200&q=75&auto=format&fit=crop", "frase": "Acompañar la recuperación, sin juicio.", "acc": [{"t": "hoy", "x": "Escríbele a alguien que sabes que lo está pasando mal. Solo pregunta cómo está."}, {"t": "mes", "x": "Dona sangre en el banco de sangre más cercano."}, {"t": "semana", "x": "Fórmate en primeros auxilios psicológicos y súmate a una línea de acompañamiento."}, {"t": "oficio", "x": "Ofrece horas profesionales a una fundación de salud mental o de rehabilitación."}]}, "ambiente": {"img": "https://images.unsplash.com/photo-1772171838855-96e0e49438fc?w=1200&q=75&auto=format&fit=crop", "frase": "Agua, naturaleza y emergencias.", "acc": [{"t": "hoy", "x": "Despeja 2 metros alrededor de tu casa: hojas secas, leña y bidones lejos de las paredes."}, {"t": "mes", "x": "Súmate a una limpieza de playa, cerro o río."}, {"t": "semana", "x": "Participa en una huerta comunitaria o un punto limpio de tu comuna."}, {"t": "oficio", "x": "Ayuda a organizar a tu junta de vecinos para prevenir incendios."}]}, "reinsercion": {"img": "https://images.unsplash.com/photo-1586726370832-3440a511e479?w=1200&q=75&auto=format&fit=crop", "frase": "Segundas oportunidades y apoyo a víctimas.", "acc": [{"t": "hoy", "x": "Infórmate de cómo funciona la reinserción en Chile. Los prejuicios también cierran puertas."}, {"t": "mes", "x": "Dona libros a una biblioteca penitenciaria a través de una fundación."}, {"t": "semana", "x": "Hazte voluntario en un programa de acompañamiento a personas que salen de la cárcel."}, {"t": "oficio", "x": "Contrata o capacita a una persona en proceso de reinserción."}]}}, "tiempos": [{"k": "hoy", "t": "Hoy, en 5 minutos"}, {"k": "mes", "t": "Una vez al mes"}, {"k": "semana", "t": "Todas las semanas"}, {"k": "oficio", "t": "Con mi profesión"}], "hoy": {"residencias": "Averigua cómo se postula para ser familia de acogida. Aunque no sea para ti, compártelo con alguien que podría.", "sala-cuna": "Pregunta en tu trabajo, tu curso o tu edificio quién tiene hijos chicos y con quién los deja. Puede que alguien necesite una mano.", "pobreza-territorial": "Compra algo hecho por un productor o artesano de una zona rural de tu región, directo y sin intermediarios. Y pregúntale cómo se vive allá.", "redes-sociales": "Esta noche, pregúntale a un niño o adolescente cercano qué es lo que más le gusta y lo que menos le gusta de las redes. Y escucha, sin retar."}, "foco": {"1789441011641-62a633902cea": "50% 85%", "1695556746253-ab635cedac50": "50% 15%", "1670251684279-67cc41b1758c": "60% 25%", "1778098678756-e761c9df9938": "62% 40%", "1616286608358-0e1b143f7d2f": "55% 30%", "1761839257647-df30867afd54": "50% 35%", "1758270704763-22072a90d3b6": "50% 45%", "1573496546038-82f9c39f6365": "50% 45%", "1765648684555-de2d0f6af467": "60% 40%", "1603129473525-4cd6f36fe057": "50% 25%", "1505685679686-2490cab6217d": "75% 30%", "1592381499682-33cee994fedd": "50% 55%", "1759852692971-a2abc6799cbd": "35% 15%", "1581726707445-75cbe4efc586": "55% 40%", "1486887396153-fa416526c108": "50% 55%", "1791318554903-cc1ef4931528": "50% 35%", "1577896850561-dc005e5b5689": "50% 35%", "1600104197373-c07cc35e4f61": "90% 55%", "1753164597612-5e71b83fda91": "40% 40%", "1687293233471-187c8df1beef": "55% 35%", "1491841550275-ad7854e35ca6": "30% 55%", "1758691031958-29541f3207a5": "55% 30%", "1532789339108-2ebc484efbf1": "50% 40%", "1638776156474-9b989930d62d": "50% 70%", "1759272548449-7b689a81c8fb": "45% 35%", "1507537362848-9c7e70b7b5c1": "50% 40%", "1597056161974-458b172dac56": "72% 85%", "1520127877998-122c33e8eb38": "50% 35%", "1761839262867-af53d08b0eb5": "50% 45%", "1770564512417-2b903f44ab93": "50% 40%", "1578645096265-51bee68d32c1": "50% 50%", "1648221350871-e3ae3c8d0f58": "50% 45%", "1756982477661-107a1c72c8fd": "50% 40%", "1763478868195-1c61e84a6949": "60% 22%", "1667318993180-edfa9748fe42": "45% 22%", "1641867943064-51eb03c560b8": "50% 40%", "1604823981611-de758faeee43": "50% 30%", "1764173039543-f9f197744e1b": "50% 35%", "1569937703691-0f9b8cf21a25": "50% 35%", "1573497620053-ea5300f94f21": "50% 35%", "1758525861586-1c8c8e424dc8": "50% 30%", "1765307639918-a99f7f3d9f75": "50% 35%", "1687422810663-c316494f725a": "55% 40%", "1758599668429-121d54188b9c": "70% 30%", "1790008882005-6ea2c9b7e75a": "60% 45%", "1758274252296-a63b1d7d4bb8": "50% 40%", "1607748862156-7c548e7e98f4": "50% 30%", "1758599668178-d9716bbda9d5": "50% 30%", "1761839256545-4268b03606c0": "65% 35%", "1544928938-6852c1925194": "50% 22%", "1770096679916-2cd9c720d400": "40% 40%", "1772249541673-237a516d5c5e": "50% 65%", "1776267034802-0f5c5a0b1807": "50% 75%", "1626073738443-f69ddf7cf8fb": "50% 50%", "1614338577197-5812cb856df7": "50% 60%", "1660796334912-8ce8e9c2cff0": "45% 50%", "1758525226653-490405551ce9": "60% 50%", "1556488450-afb93ae98ac6": "50% 25%", "1758685733897-80154016629f": "15% 95%", "1600101829065-d91f0d9c200b": "50% 85%", "1769353086138-19ee65291a04": "40% 40%", "1758525747620-00284612bffc": "50% 20%", "1759354848721-e23a7f51305d": "50% 30%", "1777846880906-7fed39eef24f": "40% 5%", "1563062067-7700e1d9ae1d": "75% 40%", "1730127730383-ace76bc55d16": "60% 45%", "1559061542-7f9ef5f51b62": "30% 40%", "1787281587844-4a4d5f03d4de": "40% 40%", "1745265797426-8db5c22cf9e3": "50% 30%", "19894924": "50% 55%", "19894926": "50% 55%", "37276554": "45% 40%", "1778098682395-72ef2bcd0f50": "50% 55%", "1778098684640-4d5d959acbe2": "50% 60%", "13465573": "40% 75%", "18075662": "50% 50%", "41001189": "50% 45%", "8342278": "60% 40%", "20459084": "50% 40%", "1778098684034-67f3437781d4": "50% 60%", "1778098681471-ec432e0cf4db": "60% 60%", "6957113": "50% 30%", "7659543": "50% 35%", "7176137": "50% 40%", "10029828": "50% 35%", "7516571": "60% 30%", "10029310": "50% 35%", "34185205": "40% 35%", "34185235": "35% 30%", "11839979": "50% 35%", "6334769": "40% 30%", "6334779": "55% 40%", "5889956": "50% 45%", "7282773": "50% 30%", "38240025": "50% 40%", "37827733": "40% 30%", "37829293": "50% 25%", "37810243": "50% 40%", "40490251": "45% 35%", "3428295": "35% 40%", "19610879": "45% 25%", "2179721": "50% 40%", "33317471": "60% 25%", "6129113": "35% 35%", "19034027": "40% 30%", "29765590": "50% 45%", "33940741": "45% 40%", "35703821": "55% 35%", "37852096": "50% 45%", "4226216": "55% 30%", "7705912": "50% 50%"}};
+window.MU_EXTRA={"areas": {"ninez": {"img": "https://images.unsplash.com/photo-1604823981611-de758faeee43?w=1200&q=75&auto=format&fit=crop", "frase": "Que cada niño crezca con un adulto que esté ahí.", "acc": [{"t": "hoy", "x": "Averigua cómo se postula para ser familia de acogida y compártelo con alguien que podría."}, {"t": "mes", "x": "Junta ropa, útiles o un regalo de Navidad para una residencia, a través de una fundación."}, {"t": "semana", "x": "Acompaña como voluntario, siempre al mismo niño, en un programa serio de mentoría."}, {"t": "oficio", "x": "Postula para ser familia de acogida."}]}, "mayores": {"img": "https://images.unsplash.com/photo-1764173039543-f9f197744e1b?w=1200&q=75&auto=format&fit=crop", "frase": "Contra la soledad, más encuentros.", "acc": [{"t": "hoy", "x": "Llama a una persona mayor que vive sola. Una conversación cambia el día."}, {"t": "mes", "x": "Visita un club de adulto mayor o una residencia de tu comuna con una actividad."}, {"t": "semana", "x": "Hazte voluntario de acompañamiento telefónico o presencial."}, {"t": "oficio", "x": "Enseña a usar el celular o internet a un grupo de personas mayores."}]}, "discapacidad": {"img": "https://images.unsplash.com/photo-1569937703691-0f9b8cf21a25?w=1200&q=75&auto=format&fit=crop", "frase": "Un país donde todos caben.", "acc": [{"t": "hoy", "x": "Revisa si tu negocio, tu edificio o tu evento es accesible para alguien en silla de ruedas."}, {"t": "mes", "x": "Participa en una actividad deportiva o cultural inclusiva como voluntario."}, {"t": "semana", "x": "Acompaña a una familia que cuida a una persona con discapacidad."}, {"t": "oficio", "x": "Abre una práctica o un puesto de trabajo a una persona con discapacidad."}]}, "salud": {"img": "https://images.unsplash.com/photo-1573497620053-ea5300f94f21?w=1200&q=75&auto=format&fit=crop", "frase": "Acompañar a quien lo está pasando mal.", "acc": [{"t": "hoy", "x": "Escríbele a alguien que sabes que lo está pasando mal. Solo pregunta cómo está."}, {"t": "mes", "x": "Dona sangre en el banco de sangre más cercano."}, {"t": "semana", "x": "Fórmate en primeros auxilios psicológicos y súmate a una línea de acompañamiento."}, {"t": "oficio", "x": "Ofrece horas profesionales a una fundación de salud mental o de rehabilitación."}]}, "educacion": {"img": "https://images.unsplash.com/photo-1758525861586-1c8c8e424dc8?w=1200&q=75&auto=format&fit=crop", "frase": "Leer, aprender y no dejar la escuela.", "acc": [{"t": "hoy", "x": "Lee un cuento en voz alta con un niño cercano."}, {"t": "mes", "x": "Dona libros en buen estado a una biblioteca comunitaria o escolar."}, {"t": "semana", "x": "Hazte tutor voluntario de lectura o matemáticas."}, {"t": "oficio", "x": "Comparte tu profesión en una charla de orientación vocacional en un liceo."}]}, "mujeres": {"img": "https://images.unsplash.com/photo-1765307639918-a99f7f3d9f75?w=1200&q=75&auto=format&fit=crop", "frase": "Autonomía, liderazgo y vidas libres de violencia.", "acc": [{"t": "hoy", "x": "Guarda y comparte el Fono 1455, de orientación en violencia contra la mujer."}, {"t": "mes", "x": "Apoya a una emprendedora de tu barrio comprando y recomendando."}, {"t": "semana", "x": "Hazte mentora de una mujer que vuelve a trabajar."}, {"t": "oficio", "x": "Ofrece orientación legal o psicológica a través de una fundación."}]}, "pobreza": {"img": "https://images.unsplash.com/photo-1781785273371-a959f34bfab0?w=1200&q=75&auto=format&fit=crop", "frase": "Barrios, campamentos, agua y comunidades rurales.", "acc": [{"t": "hoy", "x": "Compra directo a un productor o emprendedor de tu barrio o de una zona rural de tu región."}, {"t": "mes", "x": "Súmate a una construcción, una colecta o una jornada de trabajo con una organización de vivienda."}, {"t": "semana", "x": "Hazte voluntario estable en un comedor, un campamento o un programa de barrio."}, {"t": "oficio", "x": "Ofrece tu profesión: asesoría legal, arquitectura, contabilidad o salud para comités y juntas de vecinos."}]}, "trabajo": {"img": "https://images.unsplash.com/photo-1687422810663-c316494f725a?w=1200&q=75&auto=format&fit=crop", "frase": "Oficios, emprendimiento e inclusión laboral.", "acc": [{"t": "hoy", "x": "Comparte una oferta de trabajo con alguien que lo está buscando."}, {"t": "mes", "x": "Compra a un microemprendedor de tu barrio y recomiéndalo."}, {"t": "semana", "x": "Hazte mentor de un emprendedor con un programa de voluntariado profesional."}, {"t": "oficio", "x": "Enseña tu oficio en un taller de capacitación."}]}, "migrantes": {"img": "https://images.unsplash.com/photo-1770982699171-4422e81f4f02?w=1200&q=75&auto=format&fit=crop", "frase": "Acoger, integrar, convivir.", "acc": [{"t": "hoy", "x": "Saluda por su nombre a un vecino migrante y pregúntale de dónde viene."}, {"t": "mes", "x": "Dona ropa de abrigo o útiles a una organización que recibe migrantes."}, {"t": "semana", "x": "Hazte voluntario en clases de español o en orientación de trámites."}, {"t": "oficio", "x": "Ofrece asesoría legal, laboral o de salud a familias migrantes."}]}, "adicciones": {"img": "https://images.unsplash.com/photo-1565340419825-cd1ac212cbce?w=1200&q=75&auto=format&fit=crop", "frase": "Acompañar la recuperación, sin juicio.", "acc": [{"t": "hoy", "x": "Escríbele a alguien que sabes que lo está pasando mal. Solo pregunta cómo está."}, {"t": "mes", "x": "Dona sangre en el banco de sangre más cercano."}, {"t": "semana", "x": "Fórmate en primeros auxilios psicológicos y súmate a una línea de acompañamiento."}, {"t": "oficio", "x": "Ofrece horas profesionales a una fundación de salud mental o de rehabilitación."}]}, "ambiente": {"img": "https://images.unsplash.com/photo-1772171838855-96e0e49438fc?w=1200&q=75&auto=format&fit=crop", "frase": "Agua, naturaleza y emergencias.", "acc": [{"t": "hoy", "x": "Despeja 2 metros alrededor de tu casa: hojas secas, leña y bidones lejos de las paredes."}, {"t": "mes", "x": "Súmate a una limpieza de playa, cerro o río."}, {"t": "semana", "x": "Participa en una huerta comunitaria o un punto limpio de tu comuna."}, {"t": "oficio", "x": "Ayuda a organizar a tu junta de vecinos para prevenir incendios."}]}, "reinsercion": {"img": "https://images.unsplash.com/photo-1586726370832-3440a511e479?w=1200&q=75&auto=format&fit=crop", "frase": "Segundas oportunidades y apoyo a víctimas.", "acc": [{"t": "hoy", "x": "Infórmate de cómo funciona la reinserción en Chile. Los prejuicios también cierran puertas."}, {"t": "mes", "x": "Dona libros a una biblioteca penitenciaria a través de una fundación."}, {"t": "semana", "x": "Hazte voluntario en un programa de acompañamiento a personas que salen de la cárcel."}, {"t": "oficio", "x": "Contrata o capacita a una persona en proceso de reinserción."}]}}, "tiempos": [{"k": "hoy", "t": "Hoy, en 5 minutos"}, {"k": "mes", "t": "Una vez al mes"}, {"k": "semana", "t": "Todas las semanas"}, {"k": "oficio", "t": "Con mi profesión"}], "hoy": {"residencias": "Averigua cómo se postula para ser familia de acogida. Aunque no sea para ti, compártelo con alguien que podría.", "sala-cuna": "Pregunta en tu trabajo, tu curso o tu edificio quién tiene hijos chicos y con quién los deja. Puede que alguien necesite una mano.", "pobreza-territorial": "Compra algo hecho por un productor o artesano de una zona rural de tu región, directo y sin intermediarios. Y pregúntale cómo se vive allá.", "redes-sociales": "Esta noche, pregúntale a un niño o adolescente cercano qué es lo que más le gusta y lo que menos le gusta de las redes. Y escucha, sin retar."}, "foco": {"1789441011641-62a633902cea": "50% 85%", "1695556746253-ab635cedac50": "50% 15%", "1670251684279-67cc41b1758c": "60% 25%", "1778098678756-e761c9df9938": "62% 40%", "1616286608358-0e1b143f7d2f": "55% 30%", "1761839257647-df30867afd54": "50% 35%", "1758270704763-22072a90d3b6": "50% 45%", "1573496546038-82f9c39f6365": "50% 45%", "1765648684555-de2d0f6af467": "60% 40%", "1603129473525-4cd6f36fe057": "50% 25%", "1505685679686-2490cab6217d": "75% 30%", "1592381499682-33cee994fedd": "50% 55%", "1759852692971-a2abc6799cbd": "35% 15%", "1581726707445-75cbe4efc586": "55% 40%", "1486887396153-fa416526c108": "50% 55%", "1791318554903-cc1ef4931528": "50% 35%", "1577896850561-dc005e5b5689": "50% 35%", "1600104197373-c07cc35e4f61": "90% 55%", "1753164597612-5e71b83fda91": "40% 40%", "1687293233471-187c8df1beef": "55% 35%", "1491841550275-ad7854e35ca6": "30% 55%", "1758691031958-29541f3207a5": "55% 30%", "1532789339108-2ebc484efbf1": "50% 40%", "1638776156474-9b989930d62d": "50% 70%", "1759272548449-7b689a81c8fb": "45% 35%", "1507537362848-9c7e70b7b5c1": "50% 40%", "1597056161974-458b172dac56": "72% 85%", "1520127877998-122c33e8eb38": "50% 35%", "1761839262867-af53d08b0eb5": "50% 45%", "1770564512417-2b903f44ab93": "50% 40%", "1578645096265-51bee68d32c1": "50% 50%", "1648221350871-e3ae3c8d0f58": "50% 45%", "1756982477661-107a1c72c8fd": "50% 40%", "1763478868195-1c61e84a6949": "60% 22%", "1667318993180-edfa9748fe42": "45% 22%", "1641867943064-51eb03c560b8": "50% 40%", "1604823981611-de758faeee43": "50% 30%", "1764173039543-f9f197744e1b": "50% 35%", "1569937703691-0f9b8cf21a25": "50% 35%", "1573497620053-ea5300f94f21": "50% 35%", "1758525861586-1c8c8e424dc8": "50% 30%", "1765307639918-a99f7f3d9f75": "50% 35%", "1687422810663-c316494f725a": "55% 40%", "1758599668429-121d54188b9c": "70% 30%", "1790008882005-6ea2c9b7e75a": "60% 45%", "1758274252296-a63b1d7d4bb8": "50% 40%", "1607748862156-7c548e7e98f4": "50% 30%", "1758599668178-d9716bbda9d5": "50% 30%", "1761839256545-4268b03606c0": "65% 35%", "1544928938-6852c1925194": "50% 22%", "1770096679916-2cd9c720d400": "40% 40%", "1772249541673-237a516d5c5e": "50% 65%", "1776267034802-0f5c5a0b1807": "50% 75%", "1626073738443-f69ddf7cf8fb": "50% 50%", "1614338577197-5812cb856df7": "50% 60%", "1660796334912-8ce8e9c2cff0": "45% 50%", "1758525226653-490405551ce9": "60% 50%", "1556488450-afb93ae98ac6": "50% 25%", "1758685733897-80154016629f": "15% 95%", "1600101829065-d91f0d9c200b": "50% 85%", "1769353086138-19ee65291a04": "40% 40%", "1758525747620-00284612bffc": "50% 20%", "1759354848721-e23a7f51305d": "50% 30%", "1777846880906-7fed39eef24f": "40% 5%", "1563062067-7700e1d9ae1d": "75% 40%", "1730127730383-ace76bc55d16": "60% 45%", "1559061542-7f9ef5f51b62": "30% 40%", "1787281587844-4a4d5f03d4de": "40% 40%", "1745265797426-8db5c22cf9e3": "50% 30%", "19894924": "50% 55%", "19894926": "50% 55%", "37276554": "45% 40%", "1778098682395-72ef2bcd0f50": "50% 55%", "1778098684640-4d5d959acbe2": "50% 60%", "13465573": "40% 75%", "18075662": "50% 50%", "41001189": "50% 45%", "8342278": "60% 40%", "20459084": "50% 40%", "1778098684034-67f3437781d4": "50% 60%", "1778098681471-ec432e0cf4db": "60% 60%", "6957113": "50% 30%", "7659543": "50% 35%", "7176137": "50% 40%", "10029828": "50% 35%", "7516571": "60% 30%", "10029310": "50% 35%", "34185205": "40% 35%", "34185235": "35% 30%", "11839979": "50% 35%", "6334769": "40% 30%", "6334779": "55% 40%", "5889956": "50% 45%", "7282773": "50% 30%", "38240025": "50% 40%", "37827733": "40% 30%", "37829293": "50% 25%", "37810243": "50% 40%", "40490251": "45% 35%", "3428295": "35% 40%", "19610879": "45% 25%", "2179721": "50% 40%", "33317471": "60% 25%", "6129113": "35% 35%", "19034027": "40% 30%", "29765590": "50% 45%", "33940741": "45% 40%", "35703821": "55% 35%", "37852096": "50% 45%", "4226216": "55% 30%", "7705912": "50% 50%", "40316548": "45% 35%", "6382654": "50% 30%", "8430307": "50% 35%", "3760284": "55% 30%", "3775160": "55% 30%", "7803785": "45% 55%", "5710527": "55% 35%", "7983578": "50% 35%", "8441791": "55% 40%"}};
 /* Noticias de la semana (18 y 19 nov 2026): informes, desarrollos web y posts. Generado por build_content.py. */
 window.MU_NEWS=[
+{
+"id": "vih",
+"post": "vih-2026-12-02",
+"fecha": "Miércoles 2 de diciembre",
+"doc": "261202 VIH",
+"area": "salud",
+"areas": [
+"salud",
+"mujeres"
+],
+"kw": [
+"vih",
+"sida",
+"sexual",
+"salud",
+"diversidad",
+"consejería",
+"acompañ",
+"prevención"
+],
+"titulo": "Una prueba de 15 minutos",
+"img": "https://images.pexels.com/photos/40316548/pexels-photo-40316548.jpeg?auto=compress&cs=tinysrgb&w=1600",
+"img2": "https://images.pexels.com/photos/6382654/pexels-photo-6382654.jpeg?auto=compress&cs=tinysrgb&w=1600",
+"img3": "https://images.pexels.com/photos/8430307/pexels-photo-8430307.jpeg?auto=compress&cs=tinysrgb&w=1600",
+"orgs": [
+{
+"n": "Fundación Savia",
+"d": "Desde 2001 apoya y acompaña a personas con VIH durante el diagnóstico y el tratamiento, con consejería, extensión a la comunidad con enfoque de género y monitoreo social; produce la serie Una Voz Savia. Recibe donaciones. Ñuñoa, Región Metropolitana.",
+"w": "https://fundacionsavia.cl",
+"e": "consultas@fundacionsavia.cl"
+},
+{
+"n": "Autotest para VIH (Minsal)",
+"d": "Autotest de VIH gratuito, sin orden médica e independiente de la previsión, en consultorios, centros de VIH e ITS, centros comunitarios y ONG. Un resultado reactivo se confirma en un centro de salud. Nacional.",
+"w": "https://www.minsal.cl/autotest-para-vih/"
+}
+],
+"bajada": "Hace cuarenta años, un diagnóstico de VIH era una sentencia. Hoy una pastilla diaria puede dejar el virus tan bajo que no se transmite. Cómo se descubrió, qué significa estar indetectable, por qué 25 mil personas en Chile siguen fuera del tratamiento y qué marca la diferencia para que vuelvan.",
+"noticia": "VIH en Chile: 25 mil personas fuera del tratamiento y un examen gratis que casi nadie pide",
+"blocks": [
+{
+"k": "p",
+"h": "El Ministerio de Salud informó el 1 de diciembre de 2026 que 68.188 personas reciben tratamiento para el VIH en Chile, la cifra más alta en cinco años, y que el 95% de ellas tiene el virus indetectable. Pero en el país viven con VIH unas 93 mil personas. La pregunta de fondo es por qué, si el tratamiento existe, es gratuito y funciona, cerca de 25 mil personas siguen fuera de él.",
+"src": "El Mercurio, Cuerpo C, pág. 5, «Suman 68 mil casos VIH: Confirman peak de personas en tratamiento de últimos cinco años», 2 de diciembre de 2026"
+},
+{
+"k": "dato",
+"d": "25",
+"h": "mil personas con VIH en Chile no están en tratamiento: unas 93 mil viven con el virus y 68.188 lo tratan.",
+"src": "Minsal, 1 de diciembre de 2026, citado por El Mercurio, C 5"
+},
+{
+"k": "h",
+"h": "De dónde viene lo que sabemos"
+},
+{
+"k": "p",
+"h": "Durante los años ochenta y comienzos de los noventa, el VIH avanzaba hasta el sida y la muerte en pocos años. El cambio llegó en 1996, con la terapia antirretroviral combinada: tres medicamentos que, juntos, impiden que el virus se multiplique. La enfermedad pasó a ser crónica, como la diabetes. Pero quedaba otra pregunta: si el virus en la sangre baja a niveles mínimos, ¿la persona puede seguir transmitiéndolo?"
+},
+{
+"k": "p",
+"h": "En 2011, el ensayo HPTN 052, dirigido por Myron Cohen, de la Universidad de Carolina del Norte, siguió a 1.763 parejas en que una persona vivía con VIH y la otra no. A la mitad se le ofreció tratamiento de inmediato y a la otra mitad más tarde. El resultado fue tan claro que se adelantó la publicación: tratarse temprano redujo la transmisión en 96%. En el seguimiento final, publicado en 2016, la reducción fue de 93%, y las pocas transmisiones ocurrieron antes de que el tratamiento lograra suprimir el virus o cuando dejó de hacerlo.",
+"src": "Cohen y otros, «Prevention of HIV-1 Infection with Early Antiretroviral Therapy», New England Journal of Medicine, 2011: https://doi.org/10.1056/NEJMoa1105243 · Cohen y otros, «Antiretroviral Therapy for the Prevention of HIV-1 Transmission», NEJM, 2016: https://doi.org/10.1056/NEJMoa1600693"
+},
+{
+"k": "p",
+"h": "Después vinieron los estudios PARTNER, en Europa, dirigidos por Alison Rodger, del University College de Londres. Siguieron a parejas que tenían relaciones sin condón y en las que la persona con VIH estaba en tratamiento con carga viral suprimida. En PARTNER2, con 782 parejas de hombres y unos 76 mil actos sexuales sin condón, no hubo ni una sola transmisión dentro de la pareja.",
+"src": "Rodger y otros, JAMA, 2016: https://doi.org/10.1001/jama.2016.5148 · Rodger y otros, «Risk of HIV transmission through condomless sex in serodifferent gay couples…», The Lancet, 2019: https://doi.org/10.1016/S0140-6736(19)30418-0"
+},
+{
+"k": "dato",
+"d": "0",
+"h": "transmisiones en 782 parejas, cuando la persona con VIH tenía el virus suprimido por el tratamiento.",
+"src": "estudio PARTNER2, The Lancet, 2019"
+},
+{
+"k": "h",
+"h": "Qué es estar indetectable"
+},
+{
+"k": "p",
+"h": "La carga viral es la cantidad de virus en la sangre. Cuando el tratamiento la baja tanto que los exámenes habituales no la detectan, se dice que la persona está indetectable. No significa que esté curada: el virus sigue escondido en algunas células y vuelve si se deja el tratamiento. Pero mientras se mantenga, la persona tiene una expectativa de vida cercana a la de cualquiera y no transmite el VIH por vía sexual.",
+"src": "ONUSIDA, «Indetectable = intransmisible», 2018: https://www.unaids.org/es"
+},
+{
+"k": "p",
+"h": "Por eso ONUSIDA y las organizaciones de personas con VIH difunden la fórmula «indetectable = intransmisible». Es, quizás, la noticia más importante sobre el VIH de las últimas décadas, y una de las menos conocidas."
+},
+{
+"k": "q",
+"h": "Estoy indetectable, estoy bien",
+"who": "María Pía Heimpell, Mujeres con Energía Positiva, en Una Voz Savia"
+},
+{
+"k": "h",
+"h": "Por qué tantas personas quedan fuera"
+},
+{
+"k": "p",
+"h": "La cadena tiene tres eslabones: saber que se tiene el virus, empezar el tratamiento y mantenerlo. En Chile se corta en los tres. Según cifras del Minsal de 2024, de 91 mil personas con VIH, 86.419 conocían su diagnóstico pero solo 64.504 estaban en tratamiento: casi 22 mil personas sabían que tenían el virus y no se estaban tratando.",
+"src": "BioBioChile, «Alerta por VIH en Chile: más de 21 mil diagnosticados no reciben tratamiento», 3 de septiembre de 2026: https://www.biobiochile.cl/noticias/nacional/chile/2026/09/03/alerta-por-vih-en-chile-mas-de-21-mil-diagnosticados-no-reciben-tratamiento.shtml"
+},
+{
+"k": "p",
+"h": "Las razones que dan los especialistas y las organizaciones se repiten: el miedo a que otros se enteren, la vergüenza, el estigma en la familia y en el trabajo, la distancia de los centros de atención y la sensación, cuando uno se siente bien, de que no hace falta. A eso se suma el diagnóstico tardío: muchas personas llegan al examen cuando ya tienen síntomas.",
+"src": "AHF Chile, citado por BioBioChile, 2026; CIPER, agosto de 2025: https://www.ciperchile.cl/2025/08/19/hospitales-fueron-afectados-por-retrasos-en-entrega-de-resultados-vih-y-hepatitis-tras-el-ciberataque-al-instituto-de-salud-publica/"
+},
+{
+"k": "h",
+"h": "Qué produce el estigma"
+},
+{
+"k": "p",
+"h": "El estigma no es solo un mal momento: es una barrera de salud. Quien teme ser juzgado no se hace el examen, posterga el control o deja de retirar sus medicamentos. Y cada persona que no se trata puede enfermar y, sin saberlo, transmitir el virus. Por eso las organizaciones de personas con VIH insisten en que el problema no es solo médico, sino social.",
+"src": "Fundación Savia, Una Voz Savia, El Desconcierto, 2025: https://eldesconcierto.cl/2025/11/25/no-fue-el-final-fue-el-comienzo-maria-pia-heimpell-y-la-fuerza-de-reconstruirse-despues-del-diagnostico-una-voz-savia/amp"
+},
+{
+"k": "p",
+"h": "El peso cae de forma distinta. Para muchas mujeres, el diagnóstico llega junto con la violencia o el engaño de una pareja, y la culpa social recae sobre ellas. María Pía Heimpell lo cuenta así: se estaba separando por violencia intrafamiliar cuando recibió el diagnóstico, «como un balde de agua fría». Lo que la sacó adelante fue una red de mujeres que vivían lo mismo."
+},
+{
+"k": "q",
+"h": "Los cuidados no son solo médicos; son emocionales, familiares y comunitarios",
+"who": "María Pía Heimpell, en Una Voz Savia"
+},
+{
+"k": "h",
+"h": "Quiénes se infectan hoy"
+},
+{
+"k": "p",
+"h": "Chile registra entre 4.000 y 5.000 nuevos casos al año, y en la última década aumentaron 35%. El grupo más afectado es el de 25 a 29 años, y la vía sexual es la principal forma de transmisión. Leandro Carreño, investigador del Instituto Milenio de Inmunología e Inmunoterapia, apunta a la baja percepción de riesgo: solo el 49% de los hombres jóvenes usa preservativo.",
+"src": "El Dínamo, «Baja percepción de riesgo del VIH en jóvenes en Chile impulsa tasa a cinco mil contagios anuales», julio de 2026: https://www.eldinamo.cl/sociedad/2026/06/05/baja-percepcion-de-riesgo-del-vih-en-jovenes-en-chile-impulsa-tasa-a-cinco-mil-contagios-anuales/"
+},
+{
+"k": "h",
+"h": "Qué marca la diferencia"
+},
+{
+"k": "p",
+"h": "La evidencia apunta a tres cosas. La primera, testearse más, y más temprano: el autotest de VIH es gratuito en Chile, no requiere orden médica y se entrega en consultorios, centros de VIH e ITS, centros comunitarios y ONG. Un resultado reactivo se confirma después en un centro de salud.",
+"src": "Minsal, «Autotest para VIH»: https://www.minsal.cl/autotest-para-vih/"
+},
+{
+"k": "p",
+"h": "La segunda, empezar el tratamiento cuanto antes y no dejarlo. Ahí el acompañamiento entre pares, de otras personas que viven con VIH, ayuda a sostener los controles, sobre todo en los primeros meses. La tercera, bajar el estigma: que una familia, un grupo de amigos o un lugar de trabajo sepan que el VIH hoy se trata y que con tratamiento no se transmite cambia lo que una persona se atreve a hacer.",
+"src": "Fundación Savia, programas de apoyo y consejería: https://fundacionsavia.cl"
+},
+{
+"k": "h",
+"h": "Qué significa para Chile hoy"
+},
+{
+"k": "p",
+"h": "Chile tiene una ventaja que muchos países no tienen: el tratamiento está garantizado y es gratuito. El desafío no es de medicamentos, sino de personas que no llegan o no se quedan. Cerrar la brecha de 25 mil sería, al mismo tiempo, cuidar la salud de esas personas y cortar la transmisión. Y depende en buena parte de algo que no se compra: que hacerse el examen y vivir con VIH dejen de ser motivo de vergüenza.",
+"src": "Minsal, 1 de diciembre de 2026; ONUSIDA, Día Mundial del Sida 2026: https://www.unaids.org/es/2026-world-aids-day_es"
+}
+],
+"mas": [
+{
+"tipo": "Video",
+"t": "María Pía Heimpell: \"No fue el final, fue el comienzo",
+"a": "— El Desconcierto y Fundación Savia, Una Voz Savia",
+"y": "2025, 24 min, en español",
+"d": "María Pía cuenta su diagnóstico en medio de la violencia, el apoyo de otras mujeres y cómo rehízo su vida; es la historia de esta noticia.",
+"u": "https://www.youtube.com/watch?v=BmbZYoSJtgA"
+},
+{
+"tipo": "Video",
+"t": "¿Qué cambia en tu vida después de recibir un diagnóstico de VIH?",
+"a": "— El Desconcierto y Fundación Savia",
+"y": "2026, 29 min, en español",
+"d": "Un capítulo sobre lo que viene después del diagnóstico, más allá de lo médico; ayuda a entender por qué algunas personas se alejan del tratamiento.",
+"u": "https://www.youtube.com/watch?v=FqSICC2URh8"
+},
+{
+"tipo": "Video",
+"t": "Vivir con VIH y no transmitir el virus | Indetectable = Intransmisible",
+"a": "— Fundación Huésped",
+"y": "2023, 2 min, en español",
+"d": "Una infectóloga y un activista explican qué significa estar indetectable.",
+"u": "https://www.youtube.com/watch?v=b3BoWN_d7q4"
+},
+{
+"tipo": "Libro",
+"t": "Loco afán. Crónicas de sidario",
+"a": "— Pedro Lemebel",
+"y": "1996, en español",
+"d": "Crónicas del sida en el Chile de los ochenta y noventa, cuando el diagnóstico era una condena; sirve para medir cuánto cambió el tratamiento y cuánto falta en lo social.",
+"u": "https://openlibrary.org/works/OL2582286W"
+},
+{
+"tipo": "Estudio",
+"t": "Risk of HIV transmission through condomless sex in serodifferent gay couples with the HIV-positive partner taking suppressive antiretroviral therapy (PARTNER)",
+"a": "— Alison Rodger y otros",
+"y": "2019, The Lancet, en inglés",
+"d": "El estudio que mostró cero transmisiones cuando el virus está suprimido.",
+"u": "https://doi.org/10.1016/S0140-6736(19)30418-0"
+},
+{
+"tipo": "Estudio",
+"t": "Antiretroviral Therapy for the Prevention of HIV-1 Transmission",
+"a": "— Myron Cohen y otros",
+"y": "2016, New England Journal of Medicine, en inglés",
+"d": "El ensayo HPTN 052, que probó que tratarse temprano protege también a la pareja.",
+"u": "https://doi.org/10.1056/NEJMoa1600693"
+},
+{
+"tipo": "Guía",
+"t": "Autotest para VIH",
+"a": "— Ministerio de Salud",
+"y": "en español",
+"d": "Quién puede hacerse el autotest, dónde se entrega gratis y qué hacer con el resultado.",
+"u": "https://www.minsal.cl/autotest-para-vih/"
+}
+],
+"tags": [
+"#VIH",
+"#testeo",
+"#indetectable",
+"#saludsexual",
+"#estigma",
+"#acompañar",
+"#mujeres",
+"#historias",
+"#indetectableesintransmisible",
+"#autotest",
+"#tratamiento"
+],
+"historia": {
+"p": [
+"María Pía Heimpell, integrante de Mujeres con Energía Positiva, recibió su diagnóstico de VIH mientras se separaba de una pareja que la violentaba. «Yo me estaba separando porque recibía violencia intrafamiliar. Me empecé a sentir mal… recibir el diagnóstico fue como un balde de agua fría». La sostuvo una red de mujeres que viven con VIH; contó su diagnóstico a personas de confianza y luego a sus hijas, volvió a trabajar, reconstruyó vínculos y se abrió de nuevo al amor. «Estoy indetectable, estoy bien», dice. Hoy acompaña a otras mujeres.",
+"Es un testimonio público y de 2025. Igual conviene avisarle a Fundación Savia (consultas@fundacionsavia.cl) antes de publicar el post 3."
+],
+"src": "El Desconcierto, «\"No fue el final, fue el comienzo\": María Pía Heimpell y la fuerza de reconstruirse después del diagnóstico — Una Voz Savia», Paula Flores, 25 de noviembre de 2025: https://eldesconcierto.cl/2025/11/25/no-fue-el-final-fue-el-comienzo-maria-pia-heimpell-y-la-fuerza-de-reconstruirse-despues-del-diagnostico-una-voz-savia/amp (video: https://www.youtube.com/watch?v=BmbZYoSJtgA).",
+"extra": ""
+},
+"ideas": [
+"Hacerse el examen de VIH, o el autotest, y proponérselo a alguien cercano.",
+"Corregir con calma cuando alguien repite un mito o hace un chiste sobre el sida.",
+"Acompañar a una persona recién diagnosticada a su control, si lo pide.",
+"Donar o hacerse socio de una fundación que orienta y acompaña a personas con VIH."
+],
+"quePaso": [
+"Con motivo del Día Mundial contra el Sida, el 1 de diciembre de 2026, el Ministerio de Salud informó que 68.188 personas reciben tratamiento antirretroviral para el VIH en Chile, en el sistema público y privado, la cifra más alta de los últimos cinco años. De ellas, 64.778 (el 95%) tienen una carga viral indetectable, lo que significa que no transmiten el virus.",
+"Según las mismas cifras, unas 93 mil personas viven con VIH en el país. La diferencia entre ambas cifras, cerca de 25 mil personas, corresponde a quienes no saben que tienen el virus o, sabiéndolo, no están en tratamiento. Es la brecha que preocupa a especialistas y organizaciones: el tratamiento existe y está garantizado, pero el miedo, el estigma y la distancia de los centros de salud dejan a miles fuera."
+],
+"origen": "El Mercurio, Cuerpo C, pág. 5, «Suman 68 mil casos VIH: Confirman peak de personas en tratamiento de últimos cinco años», miércoles 2 de diciembre de 2026.",
+"iso": "2026-12-02"
+},
+{
+"id": "apuestas-en-linea",
+"post": "apuestas-2026-12-02",
+"fecha": "Miércoles 2 de diciembre",
+"doc": "261202 Apuestas en linea",
+"area": "adicciones",
+"areas": [
+"adicciones",
+"salud",
+"ninez"
+],
+"kw": [
+"adicci",
+"juego",
+"ludopat",
+"jóvenes",
+"adolescen",
+"prevención",
+"salud mental",
+"familia"
+],
+"titulo": "Apostar desde la pieza",
+"img": "https://images.pexels.com/photos/3760284/pexels-photo-3760284.jpeg?auto=compress&cs=tinysrgb&w=1600",
+"img2": "https://images.pexels.com/photos/3775160/pexels-photo-3775160.jpeg?auto=compress&cs=tinysrgb&w=1600",
+"img3": "https://images.pexels.com/photos/7803785/pexels-photo-7803785.jpeg?auto=compress&cs=tinysrgb&w=1600",
+"orgs": [
+{
+"n": "Jugadores Anónimos Chile",
+"d": "Hermandad de personas que quieren dejar de jugar. Reuniones gratuitas en Av. Santa Isabel 0555, Providencia (miércoles y viernes 19:30, sábados 17:00) y por Zoom (martes, jueves y sábados 21:00). Teléfono 24 horas: +56 9 8342 9868. El único requisito es querer dejar de jugar.",
+"w": "https://www.jugadoresanonimoschile.cl"
+},
+{
+"n": "Corporación de Juego Responsable",
+"d": "Institución sin fines de lucro que investiga y promueve la prevención del juego problemático en Chile; agrupa a actores públicos y privados, incluida la industria del juego. Nacional.",
+"w": "https://www.corporacionjuegoresponsable.cl",
+"e": "contacto@corporacionjuegoresponsable.cl"
+}
+],
+"bajada": "Las apuestas en línea no se parecen a otras adicciones: no tienen olor ni tambaleo, caben en el bolsillo y están abiertas toda la noche. Qué pasa en el cerebro cuando se apuesta, cómo se descubrió que la incertidumbre engancha más que el premio, por qué los adolescentes son más vulnerables y qué ayuda a salir.",
+"noticia": "Apostar desde la pieza: el 8% de los adultos apostó en línea y la primera apuesta llega a los 15",
+"blocks": [
+{
+"k": "p",
+"h": "La Encuesta CEP de octubre y noviembre de 2026 midió por primera vez las apuestas en línea: el 8% de los adultos apostó dinero en sitios o aplicaciones de internet en el último año, y el 89% cree que generan adicción. Entre escolares, la primera apuesta en línea llega en promedio a los 15 años. La pregunta de fondo es por qué algo que empieza con montos chicos puede terminar con deudas, mentiras y una familia rota.",
+"src": "El Mercurio, Cuerpo B, pág. 9, «CEP: Un 8% de los chilenos apostó en el último año», 2 de diciembre de 2026"
+},
+{
+"k": "dato",
+"d": "89%",
+"h": "de los chilenos cree que las apuestas en línea generan adicción.",
+"src": "Encuesta CEP 97, octubre-noviembre de 2026, citada por El Mercurio, B 9"
+},
+{
+"k": "h",
+"h": "De dónde viene lo que sabemos"
+},
+{
+"k": "p",
+"h": "A mediados del siglo XX, el psicólogo B. F. Skinner observó algo en sus experimentos con animales: una conducta se repite más, y cuesta más apagarla, cuando el premio llega de forma impredecible que cuando llega siempre. Lo llamó refuerzo intermitente. Es exactamente la lógica de una máquina tragamonedas o de una apuesta: casi nunca se gana, pero nunca se sabe cuándo.",
+"src": "Natasha Dow Schüll, «Addiction by Design: Machine Gambling in Las Vegas», Princeton University Press, 2012: https://openlibrary.org/works/OL16521512W"
+},
+{
+"k": "p",
+"h": "En 2003, Christopher Fiorillo, Philippe Tobler y Wolfram Schultz, en la Universidad de Cambridge, midieron las neuronas de dopamina de monos que recibían premios con distintas probabilidades. Encontraron que estas neuronas no solo reaccionan al premio: aumentan su actividad mientras se espera un resultado incierto, y esa actividad es máxima cuando la probabilidad de ganar es de 50%. La incertidumbre, en sí misma, activa el sistema de recompensa.",
+"src": "Fiorillo, Tobler y Schultz, «Discrete Coding of Reward Probability and Uncertainty by Dopamine Neurons», Science, 2003: https://doi.org/10.1126/science.1077349"
+},
+{
+"k": "h",
+"h": "Qué es la ludopatía"
+},
+{
+"k": "p",
+"h": "El trastorno por juego de azar, o ludopatía, es la pérdida de control sobre las apuestas: se juega más de lo planeado, se persiguen las pérdidas para recuperarlas, se miente para ocultarlo y se sigue aunque dañe la familia, el trabajo o los estudios. Desde 2013, el manual de diagnóstico de la Asociación Estadounidense de Psiquiatría lo clasifica junto a las adicciones a sustancias: es la primera adicción sin droga reconocida como tal.",
+"src": "The Lancet Public Health Commission on gambling, Wardle y otros, 2024: https://doi.org/10.1016/S2468-2667(24)00167-1"
+},
+{
+"k": "q",
+"h": "Es una adicción que no se ve. No hay rasgos físicos evidentes. Vive de la esperanza de que vas a solucionar tus problemas",
+"who": "Jimmy Corvalán, psicólogo y exjugador"
+},
+{
+"k": "p",
+"h": "Por qué engancha: el «casi gano»"
+},
+{
+"k": "p",
+"h": "En 2009, Luke Clark y su equipo, en la Universidad de Cambridge, pusieron a personas a jugar en una tragamonedas simulada mientras les escaneaban el cerebro. Cuando el resultado quedaba muy cerca de ganar, sin ganar, las personas querían seguir jugando más que después de una pérdida clara, y en su cerebro se activaban las mismas zonas que responden a un premio. El «casi gano» se siente como una victoria, aunque sea una pérdida.",
+"src": "Clark y otros, «Gambling Near-Misses Enhance Motivation to Gamble and Recruit Win-Related Brain Circuitry», Neuron, 2009: https://doi.org/10.1016/j.neuron.2008.12.031"
+},
+{
+"k": "p",
+"h": "Las apuestas en línea suman a eso tres cosas: están disponibles las 24 horas, permiten apostar en segundos, con apuestas que duran minutos, y usan dinero digital que no se siente como plata. Jimmy Corvalán lo recuerda así: con las apuestas en línea «había apuestas que duraban 10 minutos» y los montos empezaron a subir.",
+"src": "Chócale, entrevista a Jimmy Corvalán, 9 de mayo de 2026: https://chocale.cl/2026/05/entrevista-jimmy-corvalan-psicologo-experto-en-adiccion-al-juego-y-ludopata-inactivo/"
+},
+{
+"k": "h",
+"h": "Por qué los adolescentes son más vulnerables"
+},
+{
+"k": "p",
+"h": "El psicólogo Laurence Steinberg, de la Universidad de Temple, explicó en 2008 por qué los adolescentes toman más riesgos: el sistema cerebral que busca recompensas se activa con fuerza en la pubertad, mientras que el sistema de control, en la corteza prefrontal, madura recién hacia los veinte años. Durante esos años hay un desfase: el acelerador está listo antes que el freno. Además, el riesgo aumenta cuando están con sus pares.",
+"src": "Steinberg, «A social neuroscience perspective on adolescent risk-taking», Developmental Review, 2008: https://doi.org/10.1016/j.dr.2007.08.002"
+},
+{
+"k": "p",
+"h": "Un adolescente con un celular, una cuenta de un amigo o un sitio sin verificación de edad tiene acceso a un juego diseñado para enganchar, en la etapa en que su cerebro es más sensible a la recompensa. Cristián Rebolledo, de la Escuela de Salud Pública de la Universidad de Chile, lo resume: hoy un adolescente puede apostar antes de entrar a clases o de noche desde su pieza, sin carnet ni autorización de un adulto.",
+"src": "Universidad de Chile, «No es un juego: ludopatía juvenil como problema de salud pública»: https://uchile.cl/noticias/236676/opinion-no-es-un-juego-ludopatia-juvenil-como-problema-de-salud-publica"
+},
+{
+"k": "h",
+"h": "Qué produce"
+},
+{
+"k": "p",
+"h": "La ludopatía se mide en deudas, pero se vive en las relaciones. La persona miente para ocultar pérdidas, pide plata, a veces empeña cosas que no son suyas y se aleja de quienes la quieren. Jimmy Corvalán llegó a deberle plata a todos sus amigos y gastó la que su mamá le regaló para postular a una casa. «El juego te rompe todos los límites éticos y morales», dice.",
+"src": "Chócale, 9 de mayo de 2026"
+},
+{
+"k": "p",
+"h": "La Comisión de The Lancet sobre el juego, que reunió evidencia de todo el mundo en 2024, concluyó que el daño no se limita a quien juega: alcanza a su familia, a su trabajo y a su comunidad, y se asocia con más depresión, problemas de salud y, en los casos graves, suicidio. Por eso propone tratarlo como un problema de salud pública.",
+"src": "Wardle y otros, The Lancet Public Health, 2024"
+},
+{
+"k": "h",
+"h": "Por qué la situación actual no alcanza"
+},
+{
+"k": "p",
+"h": "En Chile la discusión está abierta: la Corte Suprema ordenó en 2025 bloquear los sitios de apuestas en línea, y el Senado discute si prohibirlas o regularlas. Mientras tanto, el acceso sigue siendo fácil. La Corporación de Juego Responsable, que agrupa a actores públicos y privados, incluida la industria, estima que un 8,3% de la población tiene juego problemático y un 3,6% juego patológico, por sobre el rango mundial de 1% a 3%.",
+"src": "El Dínamo, marzo de 2026: https://www.eldinamo.cl/sociedad/2026/03/10/crisis-de-salud-mental-se-dispara-chile-triplica-promedio-global-de-juego-patologico-y-advierten-impacto-creciente-en-adolescentes/"
+},
+{
+"k": "p",
+"h": "Y la ayuda llega tarde: según Corvalán, solo el 8% de los jugadores busca ayuda."
+},
+{
+"k": "dato",
+"d": "8",
+"h": "de cada 100 personas con problemas de juego buscan ayuda.",
+"src": "Jimmy Corvalán, a Chócale, mayo de 2026"
+},
+{
+"k": "h",
+"h": "Qué marca la diferencia"
+},
+{
+"k": "p",
+"h": "La ludopatía no es un destino. Lo que más protege a un adolescente es un adulto que pregunta sin retar, que conoce las señales (cambios bruscos de ánimo o de plata, aislamiento, pedir préstamos, mentiras chicas) y que conversa antes de que haya un problema. Lo que más ayuda a quien ya está adentro es pedir ayuda: terapia y grupos de apoyo como Jugadores Anónimos, que se reúne gratis en Santiago y por internet.",
+"src": "Jugadores Anónimos Chile: https://www.jugadoresanonimoschile.cl"
+},
+{
+"k": "q",
+"h": "Dejas el juego y, de verdad, tu vida mejora",
+"who": "Jimmy Corvalán, psicólogo, sin apostar desde el 9 de diciembre de 2019"
+},
+{
+"k": "h",
+"h": "Qué significa para Chile hoy"
+},
+{
+"k": "p",
+"h": "Chile discute cómo controlar un mercado que creció más rápido que la ley. Pero mientras el Congreso decide, la conversación más urgente ocurre en las casas: casi nueve de cada diez personas creen que las apuestas en línea generan adicción, y la misma proporción cree que no deberían estar al alcance de menores. Hablar del tema con los jóvenes, sin alarma y sin sermón, es algo que cualquier adulto puede hacer.",
+"src": "Encuesta CEP 97, citada por El Mercurio, B 9, 2 de diciembre de 2026"
+}
+],
+"mas": [
+{
+"tipo": "Video",
+"t": "Atrapados por las apuestas: preocupantes cifras de jóvenes que apuestan en línea",
+"a": "— Reportajes 24 Horas, TVN",
+"y": "2026, 11 min, en español",
+"d": "Jóvenes con ludopatía cuentan cómo empezaron y especialistas explican el alza de esta adicción.",
+"u": "https://www.youtube.com/watch?v=s5Mz1-uVquw"
+},
+{
+"tipo": "Video",
+"t": "Ludopatía: Adicción al juego, avanza entre jóvenes y se potencia con la publicidad",
+"a": "— CNN Chile, Sana Mente",
+"y": "2025, 8 min, en español",
+"d": "Cómo el acceso digital y la publicidad empujan a los jóvenes hacia el juego.",
+"u": "https://www.youtube.com/watch?v=2vJdbSlyHzc"
+},
+{
+"tipo": "Video",
+"t": "Jóvenes ludópatas: el duro efecto de los casinos online",
+"a": "— 24 Horas, TVN",
+"y": "2025, 6 min, en español",
+"d": "Reportaje sobre la ludopatía juvenil y sus señales en la familia.",
+"u": "https://www.youtube.com/watch?v=J_7kk-6neUk"
+},
+{
+"tipo": "Libro",
+"t": "Addiction by Design: Machine Gambling in Las Vegas",
+"a": "— Natasha Dow Schüll",
+"y": "2012, en inglés",
+"d": "Cómo se diseñan las máquinas de juego para mantener jugando a las personas.",
+"u": "https://openlibrary.org/works/OL16521512W"
+},
+{
+"tipo": "Estudio",
+"t": "Gambling Near-Misses Enhance Motivation to Gamble and Recruit Win-Related Brain Circuitry",
+"a": "— Luke Clark y otros",
+"y": "2009, Neuron, en inglés",
+"d": "El experimento que mostró que el «casi gano» activa el cerebro como un premio.",
+"u": "https://doi.org/10.1016/j.neuron.2008.12.031"
+},
+{
+"tipo": "Estudio",
+"t": "A social neuroscience perspective on adolescent risk-taking",
+"a": "— Laurence Steinberg",
+"y": "2008, Developmental Review, en inglés",
+"d": "Por qué el cerebro adolescente busca recompensas antes de tener el freno listo.",
+"u": "https://doi.org/10.1016/j.dr.2007.08.002"
+},
+{
+"tipo": "Informe",
+"t": "The Lancet Public Health Commission on gambling",
+"a": "— Heather Wardle y otros",
+"y": "2024, en inglés",
+"d": "La revisión internacional sobre el daño de las apuestas y por qué es un problema de salud pública.",
+"u": "https://doi.org/10.1016/S2468-2667(24)00167-1"
+}
+],
+"tags": [
+"#apuestasenlínea",
+"#ludopatía",
+"#adolescentes",
+"#saludmental",
+"#jugadoresanónimos",
+"#pedirayuda",
+"#historias",
+"#recuperación",
+"#adicciones",
+"#pantallas",
+"#familia"
+],
+"historia": {
+"p": [
+"Jimmy Corvalán, psicólogo, jugó por más de diez años. Empezó en la adolescencia con apuestas chicas en juegos tradicionales; con las apuestas en línea los montos se dispararon («Había apuestas que duraban 10 minutos»). En 2019 tocó fondo: le debía plata a todos sus amigos, se quedó sin red y gastó la plata que su mamá le regaló para postular a una casa. «El juego te rompe todos los límites éticos y morales», dice. Dejó de apostar el 9 de diciembre de 2019, hizo terapia, se especializó en juego y hoy atiende a personas con ludopatía: «Dejas el juego y, de verdad, tu vida mejora».",
+"Contó su historia en una entrevista pública; antes de publicar el post 3 conviene avisarle (contacto a través de Chócale o sus redes profesionales)."
+],
+"src": "Chócale, «\"Si no tomas acción, tu vida se va a destruir\": Jimmy Corvalán, psicólogo experto en adicción al juego y ludópata inactivo», Francisca Del Pozo, 9 de mayo de 2026: https://chocale.cl/2026/05/entrevista-jimmy-corvalan-psicologo-experto-en-adiccion-al-juego-y-ludopata-inactivo/",
+"extra": ""
+},
+"ideas": [
+"Preguntarle a un joven cercano si sus amigos apuestan en línea, sin retar.",
+"Hacer juntos el test de 20 preguntas de Jugadores Anónimos.",
+"Activar en el celular de un adolescente el bloqueo de sitios de apuestas.",
+"Acompañar a alguien a su primera reunión de un grupo de apoyo."
+],
+"quePaso": [
+"La Encuesta CEP 97, aplicada cara a cara a 1.495 personas en 136 comunas entre el 9 de octubre y el 17 de noviembre de 2026, incluyó por primera vez un módulo sobre apuestas en línea. El 8% de los adultos dice apostar dinero en sitios o aplicaciones de internet: 4% menos de una vez al mes, 2% al menos una vez al mes y 2% al menos una vez a la semana. Aunque la práctica es minoritaria, el 89% cree que estas apuestas generan adicción, la misma proporción opina que las plataformas no deberían dar acceso a menores de 18 años y el 68% cree que el Estado debería prohibir su publicidad. Aldo Mascareño, investigador del CEP, lo lee como una preocupación por que la publicidad induzca a menores a apostar.",
+"El mismo 1 de diciembre de 2026 fracasó, por falta de quorum, la sesión de la comisión de Economía del Senado que iba a votar la idea de prohibir de forma general las apuestas en línea; la votación se retomará el 14 de diciembre."
+],
+"origen": "El Mercurio, Cuerpo B, pág. 9, «CEP: Un 8% de los chilenos apostó en el último año» y «Ante problemas \"logísticos\" para llegar a la comisión de Economía: Fracasa sesión para votar prohibición de las apuestas en línea por falta de quorum de senadores», N. Birchmeier, miércoles 2 de diciembre de 2026 (anunciado en la portada, A 1).",
+"iso": "2026-12-02"
+},
+{
+"id": "empleo-50",
+"post": "empleo-50-2026-12-02",
+"fecha": "Miércoles 2 de diciembre",
+"doc": "261202 Empleo despues de los 50",
+"area": "trabajo",
+"areas": [
+"trabajo",
+"mayores",
+"pobreza"
+],
+"kw": [
+"empleo",
+"trabajo",
+"capacitación",
+"oficio",
+"laboral",
+"mayor",
+"emprend",
+"inserción"
+],
+"titulo": "La experiencia no caduca",
+"img": "https://images.pexels.com/photos/5710527/pexels-photo-5710527.jpeg?auto=compress&cs=tinysrgb&w=1600",
+"img2": "https://images.pexels.com/photos/7983578/pexels-photo-7983578.jpeg?auto=compress&cs=tinysrgb&w=1600",
+"img3": "https://images.pexels.com/photos/8441791/pexels-photo-8441791.jpeg?auto=compress&cs=tinysrgb&w=1600",
+"orgs": [
+{
+"n": "Fundación Emplea",
+"d": "Fundación del Hogar de Cristo con programas de activación laboral y capacitación para personas excluidas del mercado laboral, en alianza con empresas. Recibe postulaciones de personas y alianzas con empresas. Nacional.",
+"w": "https://fundacionemplea.cl",
+"e": "activacionlaboral@fundacionemplea.cl"
+},
+{
+"n": "Corporación Tálanton",
+"d": "Corporación sin fines de lucro que promueve el talento de las personas de 50 años o más y una Red de Empresas para Todas las Edades. Nacional.",
+"w": "https://talanton.cl",
+"e": "contacto@talanton.cl"
+},
+{
+"n": "Bolsa Nacional de Empleo y OMIL",
+"d": "Bolsa de trabajo pública y oficinas municipales de intermediación laboral, con orientación y cursos gratuitos en cada comuna. Nacional.",
+"w": "https://www.bne.cl"
+},
+{
+"n": "Programa Experiencia Mayor (Sence)",
+"d": "Capacitación y bonificación para empresas que contratan a personas desempleadas de 50 años o más. Nacional.",
+"w": "https://www.chileatiende.gob.cl/fichas/56251-programa-experiencia-mayor"
+}
+],
+"bajada": "Después de los 50, buscar trabajo toma casi un año. No es falta de experiencia ni de ganas: muchas veces el currículum queda fuera por la fecha de nacimiento. Qué es el edadismo, cómo se demostró con experimentos, qué le hace a quien lo vive y qué ayuda a romperlo.",
+"noticia": "Buscar trabajo después de los 50: la experiencia que se valora y no se contrata",
+"blocks": [
+{
+"k": "p",
+"h": "La Encuesta CEP de octubre y noviembre de 2026 puso al empleo entre las principales preocupaciones del país, y el desempleo llegó a 10% en el trimestre agosto-octubre. Pero no todos lo viven igual. En una carta a La Tercera, Emilio Maldonado, de Factor Diverso, citó un estudio en que el 88,3% reconoce el aporte de quienes tienen 50 años o más, pero solo el 28,8% dice que es frecuente ver que se les contrate. La pregunta de fondo es qué pasa entre valorar la experiencia y contratarla.",
+"src": "El Mercurio, A 3, editorial «Una mala encuesta para el Gobierno», 2 de diciembre de 2026; La Tercera, carta «El desempleo también tiene edad», Emilio Maldonado, 29 de noviembre de 2026: https://www.latercera.com/cartas-al-director/noticia/el-desempleo-tambien-tiene-edad/"
+},
+{
+"k": "dato",
+"d": "10,5",
+"h": "meses tarda en promedio una persona mayor de 50 en encontrar trabajo: más que cualquier otro grupo de edad.",
+"src": "OCEC-UDP, citado por The Clinic, 22 de agosto de 2026"
+},
+{
+"k": "h",
+"h": "De dónde viene la palabra"
+},
+{
+"k": "p",
+"h": "En 1969, el psiquiatra estadounidense Robert Butler, que después fundaría el Instituto Nacional sobre el Envejecimiento de Estados Unidos, usó por primera vez la palabra «ageism», edadismo: los prejuicios y la discriminación contra las personas por su edad. La comparó con el racismo y el sexismo, y advirtió que tiene algo particular: es el único prejuicio contra un grupo al que todos vamos a pertenecer.",
+"src": "Butler, «Age-Ism: Another Form of Bigotry», The Gerontologist, 1969: https://doi.org/10.1093/geront/9.4_Part_1.243"
+},
+{
+"k": "p",
+"h": "Medio siglo después, en 2021, la Organización Mundial de la Salud publicó su Informe mundial sobre el edadismo. Concluyó que una de cada dos personas en el mundo tiene actitudes edadistas, que el trabajo es uno de los lugares donde más se discrimina por edad y que esa discriminación daña la salud y la economía.",
+"src": "OMS, «Informe mundial sobre el edadismo», 2021: https://www.who.int/publications/i/item/9789240016866"
+},
+{
+"k": "h",
+"h": "Qué es el edadismo en el trabajo"
+},
+{
+"k": "p",
+"h": "En el trabajo, el edadismo funciona con ideas que pocas veces se dicen en voz alta: que una persona mayor aprende más lento, que no se adapta a la tecnología, que se va a enfermar, que no aceptará un jefe más joven, que es «sobrecalificada» o cara. Son estereotipos: pueden ser ciertos para alguien, pero no para un grupo entero. Y deciden quién llega a la entrevista.",
+"src": "OMS, Informe mundial sobre el edadismo, 2021"
+},
+{
+"k": "p",
+"h": "Fabiola Méndez, publicista de 53 años, lo describe desde las entrevistas: «Siempre me hacen ver que tengo mucha experiencia para el cargo y siento que piensan que no me voy a adaptar».",
+"src": "The Clinic, «El mundo laboral después de los 50, la edad más difícil para quedar sin trabajo», Catalina Riquelme, 22 de agosto de 2026: https://www.theclinic.cl/2026/08/22/el-mundo-laboral-despues-de-los-50-la-edad-mas-dificil-para-quedar-sin-trabajo-no-me-hacia-problema-con-jefes-jovenes-pero-se-notaban-incomodos/"
+},
+{
+"k": "h",
+"h": "La evidencia más fuerte: el experimento de los currículums"
+},
+{
+"k": "p",
+"h": "¿Cómo se prueba que la edad pesa, si nadie lo reconoce? En 2019, los economistas David Neumark, Ian Burn y Patrick Button publicaron un experimento de campo: enviaron más de 40 mil postulaciones ficticias a ofertas reales de empleo en Estados Unidos. Los currículums eran equivalentes en todo, salvo en la edad que se podía deducir de ellos. Las personas mayores recibieron bastantes menos llamados, y la diferencia fue mayor para las mujeres.",
+"src": "Neumark, Burn y Button, «Is It Harder for Older Workers to Find Jobs? New and Improved Evidence from a Field Experiment», Journal of Political Economy, 2019: https://doi.org/10.1086/701029"
+},
+{
+"k": "p",
+"h": "En Chile no hay un experimento igual, pero sí señales. En el Panel Laboral de la Universidad Andrés Bello, el 92% de los especialistas en reclutamiento dijo haber recibido alguna vez instrucciones de descartar a un candidato por su edad, aun cuando cumplía los requisitos.",
+"src": "La Tercera, 29 de noviembre de 2026"
+},
+{
+"k": "dato",
+"d": "92%",
+"h": "de los reclutadores consultados recibió alguna vez la instrucción de descartar a alguien por su edad.",
+"src": "Panel Laboral UNAB, citado en La Tercera, 2026"
+},
+{
+"k": "h",
+"h": "Qué produce el desempleo largo"
+},
+{
+"k": "p",
+"h": "Estar sin trabajo no es solo perder un sueldo. En 2009, Karsten Paul y Klaus Moser revisaron más de 300 estudios y encontraron que el desempleo aumenta la depresión, la ansiedad y la baja autoestima, y que el daño crece mientras más dura. Para quien tiene más de 50 y tarda casi un año en encontrar trabajo, eso pesa más.",
+"src": "Paul y Moser, «Unemployment impairs mental health: Meta-analyses», Journal of Vocational Behavior, 2009: https://doi.org/10.1016/j.jvb.2009.01.001"
+},
+{
+"k": "p",
+"h": "El psicólogo Antonio Letelier lo explica desde la identidad: quien construyó durante décadas su vida alrededor de un oficio, al perderlo, puede sentir que pierde parte de su lugar en el mundo. Pablo, chef con 20 años de experiencia, lo dice más directo: «A los 50 es peor. Prácticamente eres un abuelo».",
+"src": "The Clinic, 22 de agosto de 2026"
+},
+{
+"k": "q",
+"h": "Ellos me daban trabajo y yo, a cambio, les enseñaba a trabajar",
+"who": "Pablo, chef, a The Clinic"
+},
+{
+"k": "h",
+"h": "Por qué la situación actual no alcanza"
+},
+{
+"k": "p",
+"h": "Chile envejece rápido y la población desempleada mayor de 55 años creció 19,1% entre fines de 2019 y fines de 2025, mientras la de 15 a 24 años bajó 6,4%. Existen herramientas, como el Programa Experiencia Mayor del Sence, que bonifica a empresas que contratan a personas de 50 años o más, pero se usan poco y no cambian lo que ocurre antes de la entrevista: quién decide a quién llamar.",
+"src": "OCEC-UDP, citado por The Clinic, 2026; ChileAtiende, Programa Experiencia Mayor: https://www.chileatiende.gob.cl/fichas/56251-programa-experiencia-mayor"
+},
+{
+"k": "p",
+"h": "Muchos terminan emprendiendo por necesidad. Pablo fabrica hoy moldes de silicona; Fabiola despacha productos de un emprendimiento. Es una salida digna, pero no siempre elegida."
+},
+{
+"k": "h",
+"h": "Qué marca la diferencia"
+},
+{
+"k": "p",
+"h": "La investigación sobre cómo se consigue trabajo tiene un clásico: en 1973, el sociólogo Mark Granovetter encontró que muchas personas consiguen empleo no a través de sus amigos cercanos, sino de conocidos, contactos más lejanos que les traen información nueva. Lo llamó «la fuerza de los lazos débiles». Para quien busca trabajo después de los 50, una recomendación o un dato a tiempo puede valer más que cien postulaciones.",
+"src": "Granovetter, «The Strength of Weak Ties», American Journal of Sociology, 1973: https://doi.org/10.1086/225469"
+},
+{
+"k": "p",
+"h": "La OMS identifica además tres estrategias que reducen el edadismo: políticas y normas contra la discriminación, educación para desarmar los estereotipos y contacto entre generaciones. En la práctica, cualquiera puede actuar en dos: revisar sus propios prejuicios cuando participa en una contratación y poner su red de contactos al servicio de alguien que busca.",
+"src": "OMS, Informe mundial sobre el edadismo, 2021"
+},
+{
+"k": "h",
+"h": "Qué significa para Chile hoy"
+},
+{
+"k": "p",
+"h": "En 2035, una de cada cuatro personas en Chile tendrá 60 años o más. Un país que deja fuera del trabajo a quienes tienen 50 desperdicia experiencia, empuja a familias a la informalidad y llega peor a la vejez. El debate sobre el empleo de la encuesta CEP suele centrarse en crecimiento e inversión; la edad es la parte de la conversación que depende también de cada uno.",
+"src": "Roberto Ampuero, «Hacia el envejecimiento activo», La Tercera, 1 de diciembre de 2026: https://www.latercera.com/opinion/noticia/hacia-el-envejecimiento-activo/"
+}
+],
+"mas": [
+{
+"tipo": "Video",
+"t": "Mayores de 50 años pueden demorar hasta 15 meses en encontrar trabajo",
+"a": "— Teletrece",
+"y": "2026, 16 min, en español",
+"d": "Reportaje con cifras y testimonios de personas de más de 50 que buscan trabajo.",
+"u": "https://www.youtube.com/watch?v=L5lX0Nvfqvk"
+},
+{
+"tipo": "Video",
+"t": "El alarmante sesgo que sufren los mayores de 50 para encontrar trabajo",
+"a": "— ADN Chile",
+"y": "2026, 10 min, en español",
+"d": "Una ejecutiva de Adecco explica cómo el edadismo se cuela en los procesos de selección.",
+"u": "https://www.youtube.com/watch?v=1IXTmxDJgnM"
+},
+{
+"tipo": "Video",
+"t": "El Edadismo",
+"a": "— Josep Vilajoana, TEDxBarcelonaSalon",
+"y": "2018, 16 min, en español",
+"d": "La discriminación por edad como una de las grandes formas de discriminación de nuestra sociedad.",
+"u": "https://www.youtube.com/watch?v=-Zlcn6IlSp8"
+},
+{
+"tipo": "Libro",
+"t": "This Chair Rocks: A Manifesto Against Ageism",
+"a": "— Ashton Applewhite",
+"y": "2016, en inglés",
+"d": "Cómo el edadismo, también en el trabajo, se apoya en prejuicios que no resisten la evidencia.",
+"u": "https://openlibrary.org/works/OL20042595W"
+},
+{
+"tipo": "Estudio",
+"t": "Is It Harder for Older Workers to Find Jobs?",
+"a": "— David Neumark, Ian Burn y Patrick Button",
+"y": "2019, Journal of Political Economy, en inglés",
+"d": "El experimento con más de 40 mil postulaciones que mostró que la edad sola reduce los llamados.",
+"u": "https://doi.org/10.1086/701029"
+},
+{
+"tipo": "Estudio",
+"t": "The Strength of Weak Ties",
+"a": "— Mark Granovetter",
+"y": "1973, American Journal of Sociology, en inglés",
+"d": "Por qué los conocidos lejanos ayudan más que los cercanos a conseguir trabajo.",
+"u": "https://doi.org/10.1086/225469"
+},
+{
+"tipo": "Informe",
+"t": "Informe mundial sobre el edadismo",
+"a": "— Organización Mundial de la Salud",
+"y": "2021, en español",
+"d": "El diagnóstico global del edadismo y las tres estrategias que lo reducen.",
+"u": "https://www.who.int/publications/i/item/9789240016866"
+}
+],
+"tags": [
+"#empleo",
+"#edadismo",
+"#mayoresde50",
+"#trabajo",
+"#redes",
+"#historias",
+"#emprender",
+"#desempleo",
+"#inclusiónlaboral",
+"#envejecimiento",
+"#experiencia"
+],
+"historia": {
+"p": [
+"Pablo (The Clinic lo identifica solo por su nombre), chef formado en Inacap, con 20 años de experiencia, inglés y francés, levantó el área de banquetería de un centro de eventos: «Ellos me daban trabajo y yo, a cambio, les enseñaba a trabajar». Después del estallido y la pandemia, con menos personal y el mismo sueldo, buscó otro trabajo, pero por puestos similares le ofrecían unos $650 mil. «A los 50 es peor. Prácticamente eres un abuelo y, más que una ayuda, terminas siendo un cacho», cuenta. Tiene tres hijos, dos de ellos chicos. No ha vuelto a una cocina: emprendió con Kmaleon Wood, donde fabrica moldes de silicona. «El camaleón siempre se termina adaptando al ambiente»."
+],
+"src": "The Clinic, «El mundo laboral después de los 50, la edad más difícil para quedar sin trabajo», Catalina Riquelme, 22 de agosto de 2026 (mismo enlace). En el reportaje aparecen también Fabiola Méndez, publicista de 53 años, y Verónica, que emprendió a los 53.",
+"extra": ""
+},
+"ideas": [
+"Escribirle a alguien de más de 50 que busca trabajo y preguntarle qué necesita.",
+"Revisarle el currículum y ayudarle con su perfil en LinkedIn.",
+"Pasar el dato de vacantes pensando en la experiencia, no en la edad.",
+"Preguntar en tu trabajo con qué criterios se elige a quién entrevistar."
+],
+"quePaso": [
+"La Encuesta CEP 97 (octubre-noviembre de 2026) puso al empleo, junto con la salud, entre las principales preocupaciones de la ciudadanía, solo detrás de la delincuencia. El editorial de El Mercurio del 2 de diciembre de 2026 pide que el empleo sea «eje central de una agenda renovada»; la encuesta muestra además que la falta de trabajos formales (32%) y los bajos sueldos (21%) son las razones principales para entrar en la informalidad, y que un 47% está dispuesto a trabajar más horas para complementar su salario, según la columna de Juan Luis Ossa, director del CEP, en la misma página A 2. En una carta, Soledad Hormazábal y José Antonio Valenzuela, de Pivotes, proponen una indemnización «a todo evento» voluntaria para nuevas contrataciones.",
+"El desempleo volvió a dos dígitos: 10% en el trimestre agosto-octubre de 2026, según el INE. Y la edad pesa: en una carta a La Tercera, Emilio Maldonado, director de Factor Diverso, citó el Panel Laboral de la Universidad Andrés Bello, donde el 92% de los especialistas en reclutamiento dijo haber recibido alguna vez instrucciones de descartar a un candidato por su edad, y el estudio «Chile No Sabe 2026»: el 88,3% reconoce el aporte de quienes tienen 50 años o más, pero solo el 28,8% dice que es frecuente ver que se les contrate."
+],
+"origen": "El Mercurio, Cuerpo A, pág. 3, editorial «Una mala encuesta para el Gobierno», y pág. 2, columna «Encuesta CEP: una ciudadanía en tensión», Juan Luis Ossa, y carta «Indemnización por años de servicio», Soledad Hormazábal y José Antonio Valenzuela (Pivotes), miércoles 2 de diciembre de 2026. La Tercera, carta «El desempleo también tiene edad», Emilio Maldonado (Factor Diverso), 29 de noviembre de 2026: https://www.latercera.com/cartas-al-director/noticia/el-desempleo-tambien-tiene-edad/",
+"iso": "2026-12-02"
+},
 {
 "id": "soledad-infantil",
 "post": "soledad-infantil-2026-12-01",

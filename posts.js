@@ -3244,6 +3244,396 @@ Cada vez que le compras a alguien como Elizabeth, ese sueño queda más cerca. �
     "note": "<b>Sticker de enlace</b> a Educación → Apoyo escolar y lectura."
    }
   ]
+ },
+
+/* ===== Miércoles 2 de diciembre de 2026 ===== */
+ {
+  "id": "vih-2026-12-02",
+  "fecha": "2026-12-02",
+  "dia": "Mié 2 dic",
+  "hl": "Salud",
+  "titulo": "Una prueba de 15 minutos",
+  "sub": "El Mercurio, Cuerpo C, pág. 5, «Suman 68 mil casos VIH: Confirman peak de personas en tratamiento de últimos cinco años», miércoles 2 de diciembre de 2026",
+  "tema": "diversidad-e-inclusion",
+  "subtema": "diversidades-sexuales-y-de-genero",
+  "publicar": true,
+  "posts": [
+   {
+    "tipo": "La noticia",
+    "slides": [
+     {
+      "c": "photo",
+      "img": "https://cdn.stocksnap.io/img-thumbs/960w/doctor-patient_7NQJS4WWQW.jpg",
+      "pos": "center 35%",
+      "h": "<div class=\"num\">25 mil</div><div class=\"gap\"></div><div class=\"m\">Guarda este número. En la siguiente lámina te explicamos de quiénes es.</div><div class=\"swipe\">→</div>"
+     },
+     {
+      "c": "ink",
+      "h": "<div class=\"k\">Son las personas con VIH en Chile que no están en tratamiento.</div><div class=\"gap\"></div><div class=\"m\">Viven con el virus unas 93 mil. Reciben tratamiento 68 mil.</div><div class=\"gap\"></div><div class=\"s\">Minsal, 1 de diciembre de 2026.</div>"
+     },
+     {
+      "c": "cream",
+      "h": "<div class=\"k\">Algunas no saben que lo tienen.</div><div class=\"gap\"></div><div class=\"m\">Otras lo saben, pero el miedo, la vergüenza o la distancia las alejaron del control.</div>"
+     },
+     {
+      "c": "white",
+      "h": "<div class=\"num\">95%</div><div class=\"gap\"></div><div class=\"m\">de quienes están en tratamiento tiene el virus indetectable. Y quien está indetectable no transmite el VIH.</div><div class=\"gap\"></div><div class=\"s\">Minsal, 2026.</div>"
+     },
+     {
+      "c": "orange",
+      "h": "<div class=\"eb\">Haz esto hoy</div><div class=\"m\">Hazte el examen de VIH, aunque creas que no lo necesitas. Es gratis y no pide orden médica.</div>"
+     },
+     {
+      "c": "blue",
+      "h": "<div class=\"k\">Hoy el VIH se trata. Lo que más daña es el silencio.</div><div class=\"gap\"></div><div class=\"m o\">Dónde testearte y quiénes acompañan: link en la bio.</div>"
+     }
+    ],
+    "cap": "25 mil. Guarda este número.\n\nSon las personas con VIH en Chile que no están en tratamiento: viven con el virus unas 93 mil y reciben tratamiento 68 mil (Minsal, 1 de diciembre de 2026).\n\nAlgunas no saben que lo tienen. Otras lo saben, pero el miedo, la vergüenza o la distancia las alejaron del control.\n\nEl 95% de quienes están en tratamiento tiene el virus indetectable. Y quien está indetectable no transmite el VIH.\n\nHaz esto hoy: hazte el examen de VIH, aunque creas que no lo necesitas. Es gratis y no pide orden médica.\n\nHoy el VIH se trata. Lo que más daña es el silencio. Dónde testearte y quiénes acompañan, en el link de la bio.\n\n#VIH #testeo #indetectable #saludsexual #MásUno"
+   },
+   {
+    "tipo": "Ideas",
+    "slides": [
+     {
+      "c": "photo",
+      "img": "https://cdn.stocksnap.io/img-thumbs/960w/coffee-espresso_K9KWKJVA2S.jpg",
+      "pos": "center 50%",
+      "tint": 1,
+      "h": "<div class=\"eb\">Ideas</div><div class=\"k\">Piensa en la última vez que alguien dijo «sida» como chiste.</div><div class=\"gap\"></div><div class=\"m\">La próxima vez, ¿qué dirías tú?</div><div class=\"swipe\">→</div>"
+     },
+     {
+      "c": "ink",
+      "h": "<div class=\"num\">1</div><div class=\"gap\"></div><div class=\"k\">Corrige con calma.</div><div class=\"gap\"></div><div class=\"m\">«El VIH hoy se trata, y con tratamiento no se transmite». Una frase cambia una sobremesa.</div>"
+     },
+     {
+      "c": "cream",
+      "h": "<div class=\"num\">2</div><div class=\"gap\"></div><div class=\"k\">Pregunta lo que importa.</div><div class=\"gap\"></div><div class=\"m\">Si alguien te cuenta su diagnóstico, no preguntes cómo fue. Pregunta cómo está y si quiere compañía para ir al control.</div>"
+     },
+     {
+      "c": "white",
+      "h": "<div class=\"num\">3</div><div class=\"gap\"></div><div class=\"k\">Hazte el test con alguien.</div><div class=\"gap\"></div><div class=\"m\">Con tu pareja o un amigo. El autotest es gratis en consultorios y ONG, y da el resultado en minutos.</div>"
+     },
+     {
+      "c": "orange",
+      "h": "<div class=\"num\">4</div><div class=\"gap\"></div><div class=\"k\">Sostén a quien acompaña.</div><div class=\"gap\"></div><div class=\"m\">Hay fundaciones que orientan a personas recién diagnosticadas para que nadie deje su tratamiento. Se puede donar.</div>"
+     },
+     {
+      "c": "blue",
+      "h": "<div class=\"k\">Nadie debería recibir un diagnóstico solo.</div><div class=\"gap\"></div><div class=\"m o\">Las organizaciones que acompañan: link en la bio.</div>"
+     }
+    ],
+    "cap": "Piensa en la última vez que alguien dijo «sida» como chiste. La próxima vez, ¿qué dirías tú?\n\n1. Corrige con calma: «El VIH hoy se trata, y con tratamiento no se transmite». Una frase cambia una sobremesa.\n2. Pregunta lo que importa. Si alguien te cuenta su diagnóstico, no preguntes cómo fue: pregunta cómo está y si quiere compañía para ir al control.\n3. Hazte el test con alguien, con tu pareja o un amigo. El autotest es gratis en consultorios y ONG.\n4. Sostén a quien acompaña. Hay fundaciones que orientan a personas recién diagnosticadas para que nadie deje su tratamiento.\n\nNadie debería recibir un diagnóstico solo. Las organizaciones que acompañan, en el link de la bio.\n\n#VIH #estigma #saludsexual #acompañar #MásUno"
+   },
+   {
+    "tipo": "Una historia",
+    "slides": [
+     {
+      "c": "photo",
+      "img": "https://cdn.stocksnap.io/img-thumbs/960w/woman-working_FTBGHTW6EJ.jpg",
+      "pos": "center 40%",
+      "h": "<div class=\"eb\">Una historia</div><div class=\"k\">Se estaba separando cuando le dieron el diagnóstico.</div><div class=\"gap\"></div><div class=\"m\">María Pía venía de años de violencia en su casa.</div><div class=\"swipe\">→</div>"
+     },
+     {
+      "c": "ink",
+      "h": "<div class=\"qt\">«Recibir el diagnóstico fue como un balde de agua fría».</div><div class=\"gap\"></div><div class=\"s\">María Pía Heimpell, en «Una Voz Savia» (El Desconcierto y Fundación Savia), noviembre de 2025.</div>"
+     },
+     {
+      "c": "cream",
+      "h": "<div class=\"k\">No lo enfrentó sola.</div><div class=\"gap\"></div><div class=\"m\">La sostuvieron otras mujeres que viven con VIH. Se lo contó a gente de confianza. Después, a sus hijas.</div>"
+     },
+     {
+      "c": "white",
+      "h": "<div class=\"k\">Volvió a trabajar. A confiar. A enamorarse.</div><div class=\"gap\"></div><div class=\"m\">Hoy es parte de Mujeres con Energía Positiva y acompaña a otras.</div>"
+     },
+     {
+      "c": "ink",
+      "h": "<div class=\"qt\">«Estoy indetectable, estoy bien».</div><div class=\"gap\"></div><div class=\"s\">María Pía Heimpell.</div>"
+     },
+     {
+      "c": "orange",
+      "h": "<div class=\"k\">A ella la salvó una red de mujeres que estuvo ahí.</div><div class=\"gap\"></div><div class=\"m o\">¿Para quién podrías ser tú esa red? Cómo acompañar: link en la bio.</div>"
+     }
+    ],
+    "cap": "Se estaba separando cuando le dieron el diagnóstico. María Pía Heimpell venía de años de violencia en su casa.\n\n«Recibir el diagnóstico fue como un balde de agua fría», contó en «Una Voz Savia», de El Desconcierto y Fundación Savia.\n\nNo lo enfrentó sola. La sostuvieron otras mujeres que viven con VIH. Se lo contó a gente de confianza y después a sus hijas. Volvió a trabajar, a confiar, a enamorarse. Hoy es parte de Mujeres con Energía Positiva y acompaña a otras.\n\n«Estoy indetectable, estoy bien».\n\nA ella la salvó una red de mujeres que estuvo ahí. ¿Para quién podrías ser tú esa red? Cómo acompañar, en el link de la bio.\n\n#VIH #mujeres #historias #indetectable #MásUno"
+   }
+  ],
+  "stories": [
+   {
+    "c": "ink",
+    "h": "<div class=\"k\">¿Te has hecho alguna vez el examen de VIH?</div><div class=\"poll\"><div>Sí</div><div>Nunca</div></div>",
+    "note": "<b>Encuesta.</b> Abre la conversación antes del post."
+   },
+   {
+    "c": "cream",
+    "light": 1,
+    "h": "<div class=\"ask\"><b>¿Qué te ha frenado para hacerte el test?</b><span>Escribe algo…</span></div>",
+    "note": "<b>Caja de preguntas.</b> Las respuestas (anónimas) sirven para un post de dudas frecuentes."
+   },
+   {
+    "c": "ink",
+    "h": "<div class=\"k\">Hazte el test: es gratis</div><div class=\"link\">🔗 Dónde y quiénes acompañan</div>",
+    "note": "<b>Sticker de enlace</b> a la historia en la web (Diversidad e inclusión → Diversidades sexuales y de género)."
+   }
+  ]
+ },
+ {
+  "id": "apuestas-2026-12-02",
+  "fecha": "2026-12-02",
+  "dia": "Mié 2 dic",
+  "hl": "Jóvenes",
+  "titulo": "Apostar desde la pieza",
+  "sub": "El Mercurio, Cuerpo B, pág. 9, «CEP: Un 8% de los chilenos apostó en el último año» y «Fracasa sesión para votar prohibición de las apuestas en línea por falta de quorum de senadores», miércoles 2 de diciembre de 2026",
+  "tema": "jovenes-y-adolescencia",
+  "subtema": "prevencion-de-riesgos",
+  "publicar": true,
+  "posts": [
+   {
+    "tipo": "La noticia",
+    "slides": [
+     {
+      "c": "photo",
+      "img": "https://cdn.stocksnap.io/img-thumbs/960w/man-browsing_U039DBUOV1.jpg",
+      "pos": "center 45%",
+      "h": "<div class=\"k\">Son las 23:40. Alguien en tu casa sigue con el celular.</div><div class=\"gap\"></div><div class=\"m\">No está viendo videos. Está apostando.</div><div class=\"swipe\">→</div>"
+     },
+     {
+      "c": "ink",
+      "h": "<div class=\"num\">8%</div><div class=\"gap\"></div><div class=\"m\">de los adultos en Chile apostó plata en sitios o aplicaciones de internet en el último año.</div><div class=\"gap\"></div><div class=\"s\">Encuesta CEP, noviembre de 2026.</div>"
+     },
+     {
+      "c": "cream",
+      "h": "<div class=\"num\">15</div><div class=\"gap\"></div><div class=\"m\">años: a esa edad, en promedio, los escolares hacen su primera apuesta en línea.</div><div class=\"gap\"></div><div class=\"s\">Corporación de Juego Responsable, «Pantallas que atrapan», 2025.</div>"
+     },
+     {
+      "c": "white",
+      "h": "<div class=\"k\">Es una adicción que no se ve.</div><div class=\"gap\"></div><div class=\"m\">No tiene olor ni tambaleo. Tiene deudas, mentiras y alguien que se encierra cada vez más.</div>"
+     },
+     {
+      "c": "orange",
+      "h": "<div class=\"eb\">Haz esto hoy</div><div class=\"m\">Pregúntale a un joven cercano si sus amigos apuestan en línea. Escucha sin retar.</div>"
+     },
+     {
+      "c": "blue",
+      "h": "<div class=\"k\">Pedir ayuda a tiempo cambia el final.</div><div class=\"gap\"></div><div class=\"m o\">Dónde hay apoyo gratis, para quien juega y para su familia: link en la bio.</div>"
+     }
+    ],
+    "cap": "Son las 23:40. Alguien en tu casa sigue con el celular. No está viendo videos: está apostando.\n\nEl 8% de los adultos en Chile apostó plata en sitios o aplicaciones de internet en el último año (Encuesta CEP, noviembre de 2026). Y los escolares hacen su primera apuesta en línea, en promedio, a los 15 años (Corporación de Juego Responsable, 2025).\n\nEs una adicción que no se ve. No tiene olor ni tambaleo. Tiene deudas, mentiras y alguien que se encierra cada vez más.\n\nHaz esto hoy: pregúntale a un joven cercano si sus amigos apuestan en línea. Escucha sin retar.\n\nPedir ayuda a tiempo cambia el final. Dónde hay apoyo gratis, para quien juega y para su familia, en el link de la bio.\n\n#apuestasenlínea #ludopatía #adolescentes #saludmental #MásUno"
+   },
+   {
+    "tipo": "Quién lo está haciendo",
+    "slides": [
+     {
+      "c": "photo",
+      "img": "https://cdn.stocksnap.io/img-thumbs/960w/computer-laptop_UB4RZ1RKPI.jpg",
+      "pos": "center 35%",
+      "tint": 1,
+      "h": "<div class=\"eb\">Quién lo está haciendo</div><div class=\"k\">Martes, jueves y sábado, 21:00. Una reunión que no cobra nada.</div><div class=\"gap\"></div><div class=\"m\">Para cualquiera que quiera dejar de apostar.</div><div class=\"swipe\">→</div>"
+     },
+     {
+      "c": "cream",
+      "h": "<div class=\"k\">Son Jugadores Anónimos.</div><div class=\"gap\"></div><div class=\"m\">Hombres y mujeres que comparten su experiencia para dejar de jugar y ayudar a otros a hacer lo mismo.</div>"
+     },
+     {
+      "c": "ink",
+      "h": "<div class=\"k\">El único requisito: querer dejar de jugar.</div><div class=\"gap\"></div><div class=\"m\">No hay cuotas ni inscripción. Se sostienen con los aportes de sus propios miembros.</div>"
+     },
+     {
+      "c": "white",
+      "h": "<div class=\"k\">En una sala o por Zoom.</div><div class=\"gap\"></div><div class=\"m\">En Providencia, miércoles y viernes a las 19:30 y sábados a las 17:00. En línea, martes, jueves y sábado a las 21:00. Y un teléfono que atiende las 24 horas.</div>"
+     },
+     {
+      "c": "orange",
+      "h": "<div class=\"k\">¿No sabes si alguien lo necesita?</div><div class=\"gap\"></div><div class=\"m\">Tienen 20 preguntas para reconocer el juego compulsivo. Responderlas juntos puede abrir la conversación.</div>"
+     },
+     {
+      "c": "blue",
+      "h": "<div class=\"k\">De una adicción no se sale solo.</div><div class=\"gap\"></div><div class=\"m o\">El teléfono y el acceso a las reuniones: en la bio.</div>"
+     }
+    ],
+    "cap": "Martes, jueves y sábado, a las 21:00, hay una reunión que no cobra nada. Es para cualquiera que quiera dejar de apostar.\n\nSon Jugadores Anónimos: hombres y mujeres que comparten su experiencia para dejar de jugar y ayudar a otros a hacer lo mismo. El único requisito es querer dejar de jugar. No hay cuotas ni inscripción.\n\nSe juntan en Providencia (miércoles y viernes a las 19:30, sábados a las 17:00) y por Zoom (martes, jueves y sábado a las 21:00). Tienen un teléfono que atiende las 24 horas.\n\n¿No sabes si alguien lo necesita? Tienen 20 preguntas para reconocer el juego compulsivo. Responderlas juntos puede abrir la conversación.\n\nDe una adicción no se sale solo. El teléfono y el acceso a las reuniones, en el link de la bio.\n\n#ludopatía #jugadoresanónimos #apuestasenlínea #pedirayuda #MásUno"
+   },
+   {
+    "tipo": "Una historia",
+    "slides": [
+     {
+      "c": "photo",
+      "img": "https://cdn.stocksnap.io/img-thumbs/960w/thinking-man_0XI3PE0LIO.jpg",
+      "pos": "center 45%",
+      "h": "<div class=\"eb\">Una historia</div><div class=\"k\">Empezó apostando poco. Terminó apostando todo.</div><div class=\"gap\"></div><div class=\"m\">Jimmy Corvalán jugó por más de diez años.</div><div class=\"swipe\">→</div>"
+     },
+     {
+      "c": "ink",
+      "h": "<div class=\"k\">En la adolescencia.</div><div class=\"gap\"></div><div class=\"m\">Apuestas chicas, en juegos tradicionales. Nada que pareciera grave.</div>"
+     },
+     {
+      "c": "cream",
+      "h": "<div class=\"k\">Después, las apuestas en línea.</div><div class=\"gap\"></div><div class=\"m\">«Había apuestas que duraban 10 minutos». Los montos se dispararon.</div>"
+     },
+     {
+      "c": "white",
+      "h": "<div class=\"k\">2019, lo más bajo.</div><div class=\"gap\"></div><div class=\"m\">Le debía plata a todos sus amigos y se quedó sin red. Gastó la plata que su mamá le dio para postular a una casa.</div>"
+     },
+     {
+      "c": "ink",
+      "h": "<div class=\"qt\">«El juego te rompe todos los límites éticos y morales».</div><div class=\"gap\"></div><div class=\"s\">Jimmy Corvalán, a Chócale, mayo de 2026.</div>"
+     },
+     {
+      "c": "cream",
+      "h": "<div class=\"k\">9 de diciembre de 2019: deja de apostar.</div><div class=\"gap\"></div><div class=\"m\">Hizo terapia. Hoy es psicólogo y atiende a personas con ludopatía.</div>"
+     },
+     {
+      "c": "orange",
+      "h": "<div class=\"k\">Solo 8 de cada 100 jugadores buscan ayuda, dice él.</div><div class=\"gap\"></div><div class=\"m o\">¿Hay alguien cerca tuyo entre los otros 92? Cómo acercarte: link en la bio.</div>"
+     }
+    ],
+    "cap": "Empezó apostando poco. Terminó apostando todo. Jimmy Corvalán jugó por más de diez años.\n\nEn la adolescencia, apuestas chicas en juegos tradicionales. Después llegaron las apuestas en línea: «Había apuestas que duraban 10 minutos», y los montos se dispararon.\n\nEn 2019 tocó fondo: le debía plata a todos sus amigos, se quedó sin red y gastó la plata que su mamá le dio para postular a una casa. «El juego te rompe todos los límites éticos y morales», le contó a Chócale.\n\nEl 9 de diciembre de 2019 dejó de apostar. Hizo terapia. Hoy es psicólogo y atiende a personas con ludopatía.\n\nSolo 8 de cada 100 jugadores buscan ayuda, dice él. ¿Hay alguien cerca tuyo entre los otros 92? Cómo acercarte, en el link de la bio.\n\n#ludopatía #apuestasenlínea #historias #recuperación #MásUno"
+   }
+  ],
+  "stories": [
+   {
+    "c": "ink",
+    "h": "<div class=\"k\">¿Sabes si algún joven cercano apuesta en línea?</div><div class=\"poll\"><div>Sí</div><div>No sé</div></div>",
+    "note": "<b>Encuesta.</b> Abre la conversación antes del post."
+   },
+   {
+    "c": "cream",
+    "light": 1,
+    "h": "<div class=\"ask\"><b>¿Qué señal te haría sospechar que alguien apuesta?</b><span>Escribe algo…</span></div>",
+    "note": "<b>Caja de preguntas.</b> Las respuestas sirven para un post de señales de alerta."
+   },
+   {
+    "c": "ink",
+    "h": "<div class=\"k\">Ayuda gratis, 24 horas</div><div class=\"link\">🔗 Prevención de riesgos</div>",
+    "note": "<b>Sticker de enlace</b> a Jóvenes y adolescencia → Prevención de riesgos."
+   }
+  ]
+ },
+ {
+  "id": "empleo-50-2026-12-02",
+  "fecha": "2026-12-02",
+  "dia": "Mié 2 dic",
+  "hl": "Trabajo",
+  "titulo": "La experiencia no caduca",
+  "sub": "El Mercurio, Cuerpo A, pág. 3, editorial «Una mala encuesta para el Gobierno» y pág. 2, carta de Pivotes; La Tercera, carta «El desempleo también tiene edad», Emilio Maldonado (Factor Diverso), 29 de noviembre de 2026",
+  "tema": "trabajo",
+  "subtema": "inclusion-laboral",
+  "publicar": false,
+  "posts": [
+   {
+    "tipo": "La noticia",
+    "slides": [
+     {
+      "c": "photo",
+      "img": "https://cdn.stocksnap.io/img-thumbs/960w/older-businessman_5BRQF1DZ8W.jpg",
+      "pos": "center 30%",
+      "h": "<div class=\"num\">88%</div><div class=\"gap\"></div><div class=\"m\">valora la experiencia de quienes tienen 50 años o más.</div><div class=\"swipe\">→</div>"
+     },
+     {
+      "c": "ink",
+      "h": "<div class=\"num\">28,8%</div><div class=\"gap\"></div><div class=\"m\">dice que es frecuente ver que los contraten.</div><div class=\"gap\"></div><div class=\"s\">Estudio «Chile No Sabe 2026», citado en La Tercera, noviembre de 2026.</div>"
+     },
+     {
+      "c": "cream",
+      "h": "<div class=\"k\">Entre esos dos números hay miles de personas esperando una llamada.</div><div class=\"gap\"></div><div class=\"m\">Después de los 50, encontrar trabajo toma en promedio 10,5 meses: más que a cualquier otra edad.</div><div class=\"gap\"></div><div class=\"s\">OCEC-UDP, 2026.</div>"
+     },
+     {
+      "c": "white",
+      "h": "<div class=\"k\">No es falta de ganas.</div><div class=\"gap\"></div><div class=\"m\">Muchas veces el currículum queda fuera antes de la primera entrevista, solo por la fecha de nacimiento.</div>"
+     },
+     {
+      "c": "orange",
+      "h": "<div class=\"eb\">Haz esto hoy</div><div class=\"m\">Escríbele a alguien de más de 50 que esté buscando trabajo y pregúntale qué necesita.</div>"
+     },
+     {
+      "c": "blue",
+      "h": "<div class=\"k\">Una red de contactos vale más que un aviso.</div><div class=\"gap\"></div><div class=\"m o\">Programas y organizaciones que ayudan a volver a trabajar: link en la bio.</div>"
+     }
+    ],
+    "cap": "El 88% valora la experiencia de quienes tienen 50 años o más. Solo el 28,8% dice que es frecuente ver que los contraten (estudio «Chile No Sabe 2026», citado en La Tercera).\n\nEntre esos dos números hay miles de personas esperando una llamada. Después de los 50, encontrar trabajo toma en promedio 10,5 meses: más que a cualquier otra edad (OCEC-UDP).\n\nNo es falta de ganas. Muchas veces el currículum queda fuera antes de la primera entrevista, solo por la fecha de nacimiento.\n\nHaz esto hoy: escríbele a alguien de más de 50 que esté buscando trabajo y pregúntale qué necesita.\n\nUna red de contactos vale más que un aviso. Programas y organizaciones que ayudan a volver a trabajar, en el link de la bio.\n\n#empleo #edadismo #mayoresde50 #trabajo #MásUno"
+   },
+   {
+    "tipo": "Ideas",
+    "slides": [
+     {
+      "c": "photo",
+      "img": "https://cdn.stocksnap.io/img-thumbs/960w/top-workspace_95I2IUOQ8A.jpg",
+      "pos": "center 50%",
+      "tint": 1,
+      "h": "<div class=\"eb\">Ideas</div><div class=\"k\">Tu lista de contactos puede ser el próximo trabajo de alguien.</div><div class=\"gap\"></div><div class=\"m\">4 formas de usarla.</div><div class=\"swipe\">→</div>"
+     },
+     {
+      "c": "ink",
+      "h": "<div class=\"num\">1</div><div class=\"gap\"></div><div class=\"k\">Revisa un currículum.</div><div class=\"gap\"></div><div class=\"m\">Ayuda a actualizarlo y a armar un perfil en LinkedIn. Una tarde basta.</div>"
+     },
+     {
+      "c": "cream",
+      "h": "<div class=\"num\">2</div><div class=\"gap\"></div><div class=\"k\">Pasa el dato.</div><div class=\"gap\"></div><div class=\"m\">Cuando veas una vacante, piensa en quién tiene la experiencia, no en quién tiene la edad.</div>"
+     },
+     {
+      "c": "white",
+      "h": "<div class=\"num\">3</div><div class=\"gap\"></div><div class=\"k\">Acompaña a la OMIL.</div><div class=\"gap\"></div><div class=\"m\">La oficina de empleo de cada municipio tiene bolsa de trabajo y cursos gratis. Ir con alguien cuesta menos.</div>"
+     },
+     {
+      "c": "orange",
+      "h": "<div class=\"num\">4</div><div class=\"gap\"></div><div class=\"k\">Pregunta en tu trabajo cómo se elige a quién entrevistar.</div><div class=\"gap\"></div><div class=\"m\">Que la edad no sea un filtro. El Sence bonifica a las empresas que contratan a personas de 50 años o más.</div>"
+     },
+     {
+      "c": "blue",
+      "h": "<div class=\"k\">La experiencia no caduca.</div><div class=\"gap\"></div><div class=\"m o\">Dónde capacitarse y buscar trabajo gratis: link en la bio.</div>"
+     }
+    ],
+    "cap": "Tu lista de contactos puede ser el próximo trabajo de alguien. 4 formas de usarla:\n\n1. Revisa un currículum. Ayuda a actualizarlo y a armar un perfil en LinkedIn. Una tarde basta.\n2. Pasa el dato. Cuando veas una vacante, piensa en quién tiene la experiencia, no en quién tiene la edad.\n3. Acompaña a la OMIL. La oficina de empleo de cada municipio tiene bolsa de trabajo y cursos gratis.\n4. Pregunta en tu trabajo cómo se elige a quién entrevistar. Que la edad no sea un filtro: el Sence bonifica a las empresas que contratan a personas de 50 años o más.\n\nLa experiencia no caduca. Dónde capacitarse y buscar trabajo gratis, en el link de la bio.\n\n#empleo #edadismo #mayoresde50 #redes #MásUno"
+   },
+   {
+    "tipo": "Una historia",
+    "slides": [
+     {
+      "c": "photo",
+      "img": "https://cdn.stocksnap.io/img-thumbs/960w/gas-stove_GRWEDXQU7I.jpg",
+      "pos": "center 50%",
+      "h": "<div class=\"eb\">Una historia</div><div class=\"k\">20 años de cocina. Habla inglés y francés.</div><div class=\"gap\"></div><div class=\"m\">Desde que pasó los 50, Pablo no ha vuelto a una.</div><div class=\"swipe\">→</div>"
+     },
+     {
+      "c": "ink",
+      "h": "<div class=\"k\">Levantó la banquetería de un centro de eventos.</div><div class=\"gap\"></div><div class=\"m\">«Ellos me daban trabajo y yo, a cambio, les enseñaba a trabajar».</div>"
+     },
+     {
+      "c": "cream",
+      "h": "<div class=\"k\">Después del estallido y la pandemia, buscó otro trabajo.</div><div class=\"gap\"></div><div class=\"m\">Por puestos como el suyo le ofrecían unos $650 mil.</div>"
+     },
+     {
+      "c": "ink",
+      "h": "<div class=\"qt\">«A los 50 es peor. Prácticamente eres un abuelo».</div><div class=\"gap\"></div><div class=\"s\">Pablo, chef, a The Clinic, agosto de 2026.</div>"
+     },
+     {
+      "c": "white",
+      "h": "<div class=\"k\">Tiene tres hijos. Dos todavía son chicos.</div><div class=\"gap\"></div><div class=\"m\">Se reinventó: hoy fabrica moldes de silicona con su emprendimiento, Kmaleon Wood. Por el camaleón, dice: se adapta.</div>"
+     },
+     {
+      "c": "orange",
+      "h": "<div class=\"k\">Él se adaptó. ¿Y nosotros?</div><div class=\"gap\"></div><div class=\"m o\">¿A quién de tu red le debes una llamada? Por dónde empezar: link en la bio.</div>"
+     }
+    ],
+    "cap": "20 años de cocina. Habla inglés y francés. Desde que pasó los 50, Pablo no ha vuelto a una.\n\nLevantó la banquetería de un centro de eventos: «Ellos me daban trabajo y yo, a cambio, les enseñaba a trabajar». Después del estallido y la pandemia buscó otro trabajo, pero por puestos como el suyo le ofrecían unos $650 mil.\n\n«A los 50 es peor. Prácticamente eres un abuelo», le contó a The Clinic. Tiene tres hijos; dos todavía son chicos.\n\nSe reinventó: hoy fabrica moldes de silicona con su emprendimiento, Kmaleon Wood. Por el camaleón, dice: se adapta.\n\nÉl se adaptó. ¿Y nosotros? ¿A quién de tu red le debes una llamada? Por dónde empezar, en el link de la bio.\n\n#empleo #mayoresde50 #historias #emprender #MásUno"
+   }
+  ],
+  "stories": [
+   {
+    "c": "ink",
+    "h": "<div class=\"k\">¿Conoces a alguien de más de 50 que esté buscando trabajo?</div><div class=\"poll\"><div>Sí</div><div>No</div></div>",
+    "note": "<b>Encuesta.</b> Abre la conversación antes del post."
+   },
+   {
+    "c": "cream",
+    "light": 1,
+    "h": "<div class=\"ask\"><b>¿Quién te ayudó a ti a encontrar tu primer trabajo?</b><span>Escribe algo…</span></div>",
+    "note": "<b>Caja de preguntas.</b> Las respuestas sirven para un post sobre redes de contactos."
+   },
+   {
+    "c": "ink",
+    "h": "<div class=\"k\">Volver a trabajar después de los 50</div><div class=\"link\">🔗 Inclusión laboral</div>",
+    "note": "<b>Sticker de enlace</b> a Trabajo → Inclusión laboral."
+   }
+  ]
  }
 ];
 const ICONS = `<svg viewBox="0 0 24 24"><path d="M12 21s-7.5-4.6-9.3-9.2C1.4 8.3 3.6 5 7 5c2 0 3.4 1.1 5 3 1.6-1.9 3-3 5-3 3.4 0 5.6 3.3 4.3 6.8C19.5 16.4 12 21 12 21z"/></svg><svg viewBox="0 0 24 24"><path d="M20.5 12a8.5 8.5 0 1 1-3.6-7l3.6-1-1 3.6A8.4 8.4 0 0 1 20.5 12z"/></svg><svg viewBox="0 0 24 24"><path d="M21 3 10 14M21 3l-7 18-4-7-7-4 18-7z"/></svg><svg class="save" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-5-6 5z"/></svg>`;
