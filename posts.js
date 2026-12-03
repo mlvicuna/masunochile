@@ -3634,7 +3634,137 @@ Cada vez que le compras a alguien como Elizabeth, ese sueño queda más cerca. �
     "note": "<b>Sticker de enlace</b> a Trabajo → Inclusión laboral."
    }
   ]
- }
+ },
+
+/* ===== Jueves 3 de diciembre de 2026 ===== */
+{
+ "id": "bomberos-2026-12-03",
+ "fecha": "2026-12-03",
+ "dia": "Jue 3 dic",
+ "hl": "Comunidad",
+ "titulo": "Llegan sin sueldo",
+ "sub": "El Mercurio, Cuerpo A, pág. 2, Cartas, «Antenoche balazos, ayer sirenas», Andrea Huneeus Vergara, jueves 3 de diciembre de 2026; La Tercera, «Turistas suizo y neerlandés deberán donar $10 millones cada uno a Bomberos tras usar cocinillas en Torres del Paine», 1 de diciembre de 2026",
+ "tema": "medio-ambiente",
+ "subtema": "incendios-y-emergencias",
+ "publicar": true,
+ "posts": [
+  {
+   "tipo": "La noticia",
+   "slides": [
+    {
+     "c": "photo",
+     "img": "https://images.pexels.com/photos/19832604/pexels-photo-19832604.jpeg?auto=compress&cs=tinysrgb&w=1200",
+     "pos": "center 30%",
+     "tint": 1,
+     "h": "<div class=\"eb\">Verdadero o falso</div><div class=\"k\">Los bomberos en Chile tienen sueldo.</div><div class=\"swipe\">→</div>"
+    },
+    {
+     "c": "ink",
+     "h": "<div class=\"k\">Falso.</div><div class=\"gap\"></div><div class=\"m\">Son 57.939 voluntarias y voluntarios. Ninguno recibe sueldo por apagar un incendio o por rescatarte.</div><div class=\"gap\"></div><div class=\"s\">Bomberos de Chile, Memoria 2024.</div>"
+    },
+    {
+     "c": "white",
+     "h": "<div class=\"num\">469</div><div class=\"gap\"></div><div class=\"m\">emergencias al día atendieron en 2024: incendios, choques, rescates, fugas de gas.</div><div class=\"gap\"></div><div class=\"s\">171.022 actos de servicio. Bomberos de Chile, 2024.</div>"
+    },
+    {
+     "c": "cream",
+     "h": "<div class=\"k\">Más de 50 rescates en un solo cerro.</div><div class=\"gap\"></div><div class=\"m\">En 2026, en el Manquehue: personas perdidas o fracturadas que bajaron gracias a voluntarios.</div><div class=\"gap\"></div><div class=\"s\">Carta de Andrea Huneeus, El Mercurio, 3 de diciembre de 2026.</div>"
+    },
+    {
+     "c": "orange",
+     "h": "<div class=\"eb\">Haz esto hoy</div><div class=\"m\">Busca la compañía de bomberos de tu comuna y pregunta cómo hacerte socio.</div>"
+    },
+    {
+     "c": "blue",
+     "h": "<div class=\"k\">Llegan cuando marcas 132.</div><div class=\"gap\"></div><div class=\"m o\">Cómo apoyarlos o sumarte: link en la bio.</div>"
+    }
+   ],
+   "cap": "Verdadero o falso: los bomberos en Chile tienen sueldo.\n\nFalso. Son 57.939 voluntarias y voluntarios, y ninguno recibe sueldo por apagar un incendio o por rescatarte (Bomberos de Chile, Memoria 2024).\n\nEn 2024 atendieron 171.022 emergencias: unas 469 al día. Incendios, choques, rescates, fugas de gas.\n\nSolo en el cerro Manquehue suman más de 50 rescates en 2026, según una carta de una vecina publicada en El Mercurio.\n\nHaz esto hoy: busca la compañía de bomberos de tu comuna y pregunta cómo hacerte socio.\n\nLlegan cuando marcas 132. Cómo apoyarlos o sumarte, en el link de la bio.\n\n#bomberos #voluntariado #bomberosdechile #emergencias #MásUno"
+  },
+  {
+   "tipo": "Ideas",
+   "slides": [
+    {
+     "c": "photo",
+     "img": "https://images.pexels.com/photos/19832610/pexels-photo-19832610.jpeg?auto=compress&cs=tinysrgb&w=1200",
+     "pos": "center 30%",
+     "h": "<div class=\"eb\">Ideas</div><div class=\"k\">No hace falta apagar un incendio para ser parte.</div><div class=\"gap\"></div><div class=\"m\">4 formas de sumarte a Bomberos.</div><div class=\"swipe\">→</div>"
+    },
+    {
+     "c": "ink",
+     "h": "<div class=\"num\">1</div><div class=\"gap\"></div><div class=\"k\">Hazte socio.</div><div class=\"gap\"></div><div class=\"m\">Un aporte mensual a la compañía de tu comuna ayuda a pagar equipos, combustible y mantención.</div>"
+    },
+    {
+     "c": "cream",
+     "h": "<div class=\"num\">2</div><div class=\"gap\"></div><div class=\"k\">No les des trabajo.</div><div class=\"gap\"></div><div class=\"m\">No quemes basura ni pastizales. En 2024 hubo 30.111 llamados por pastizales y basura.</div>"
+    },
+    {
+     "c": "white",
+     "h": "<div class=\"num\">3</div><div class=\"gap\"></div><div class=\"k\">Si vas al cerro, avisa tu ruta.</div><div class=\"gap\"></div><div class=\"m\">Di por dónde vas y a qué hora vuelves. El Socorro Andino tiene un aviso de salida en línea.</div>"
+    },
+    {
+     "c": "orange",
+     "h": "<div class=\"num\">4</div><div class=\"gap\"></div><div class=\"k\">Golpea la puerta del cuartel.</div><div class=\"gap\"></div><div class=\"m\">Desde los 18 años puedes postular como voluntario. Antes, hay brigadas juveniles.</div>"
+    },
+    {
+     "c": "blue",
+     "h": "<div class=\"k\">Una persona más en la compañía cambia la respuesta de todo un barrio.</div><div class=\"gap\"></div><div class=\"m o\">Dónde sumarte: link en la bio.</div>"
+    }
+   ],
+   "cap": "No hace falta apagar un incendio para ser parte. 4 formas de sumarte a Bomberos:\n\n1. Hazte socio. Un aporte mensual a la compañía de tu comuna ayuda a pagar equipos, combustible y mantención.\n2. No les des trabajo. No quemes basura ni pastizales: en 2024 hubo 30.111 llamados por pastizales y basura.\n3. Si vas al cerro, avisa tu ruta. Di por dónde vas y a qué hora vuelves; el Cuerpo de Socorro Andino tiene un aviso de salida en línea.\n4. Golpea la puerta del cuartel. Desde los 18 años puedes postular como voluntario, y antes hay brigadas juveniles.\n\nUna persona más en la compañía cambia la respuesta de todo un barrio. Dónde sumarte, en el link de la bio.\n\n#bomberos #voluntariado #prevención #comunidad #MásUno"
+  },
+  {
+   "tipo": "Una historia",
+   "slides": [
+    {
+     "c": "photo",
+     "img": "https://images.pexels.com/photos/5965219/pexels-photo-5965219.jpeg?auto=compress&cs=tinysrgb&w=1200",
+     "pos": "center 40%",
+     "h": "<div class=\"eb\">Una historia</div><div class=\"k\">Le tiene pánico al fuego.</div><div class=\"gap\"></div><div class=\"m\">Y es bombera.</div><div class=\"swipe\">→</div>"
+    },
+    {
+     "c": "cream",
+     "h": "<div class=\"k\">2020, en plena pandemia.</div><div class=\"gap\"></div><div class=\"m\">Eyleen tuvo que dejar su casa y se fue a vivir con su abuela en Maipú. Estaba, dice, «en un hoyo muy profundo».</div>"
+    },
+    {
+     "c": "ink",
+     "h": "<div class=\"qt\">«Si yo lo estaba pasando mal, lo que podía hacer era ayudar a la gente».</div><div class=\"gap\"></div><div class=\"s\">Eyleen Olate, a revista Paula (La Tercera), 2023.</div>"
+    },
+    {
+     "c": "white",
+     "h": "<div class=\"k\">Postuló a la Novena Compañía de Maipú.</div><div class=\"gap\"></div><div class=\"m\">Pasó de no querer salir de la cama a estar feliz. Su abuela fue la primera en notarlo.</div>"
+    },
+    {
+     "c": "cream",
+     "h": "<div class=\"k\">Al fuego en un edificio le teme.</div><div class=\"gap\"></div><div class=\"m\">Conoce su límite: si puede, trabaja afuera, en todo lo demás. «Los errores pueden costar vidas».</div>"
+    },
+    {
+     "c": "orange",
+     "h": "<div class=\"k\">Tenía miedo y se sumó igual.</div><div class=\"gap\"></div><div class=\"m o\">¿Y a ti qué te frena? Cómo ser voluntario: link en la bio.</div>"
+    }
+   ],
+   "cap": "Le tiene pánico al fuego. Y es bombera.\n\nEn 2020, en plena pandemia, Eyleen Olate tuvo que dejar su casa y se fue a vivir con su abuela en Maipú. Estaba, dice, «en un hoyo muy profundo».\n\n«Pensé en que, si yo lo estaba pasando mal, entonces lo que podía hacer era ayudar a la gente», le contó a la revista Paula. Postuló a la Novena Compañía de Bomberos de Maipú y pasó de no querer salir de la cama a estar feliz. Su abuela fue la primera en notarlo.\n\nAl fuego en un edificio le teme, y lo dice. Conoce su límite: si puede, trabaja afuera, en todo lo demás. «Los errores pueden costar vidas».\n\nTenía miedo y se sumó igual. ¿Y a ti qué te frena? Cómo ser voluntario, en el link de la bio.\n\n#bomberos #bomberas #historias #voluntariado #MásUno"
+  }
+ ],
+ "stories": [
+  {
+   "c": "ink",
+   "h": "<div class=\"k\">¿Los bomberos en Chile tienen sueldo?</div><div class=\"poll\"><div>Sí</div><div>No</div></div>",
+   "note": "<b>Encuesta.</b> Abre la conversación antes del post 1 (la respuesta correcta es «No»)."
+  },
+  {
+   "c": "cream",
+   "light": 1,
+   "h": "<div class=\"ask\"><b>¿Qué te frena para ser voluntario?</b><span>Escribe algo…</span></div>",
+   "note": "<b>Caja de preguntas.</b> Las respuestas sirven para un post de dudas frecuentes."
+  },
+  {
+   "c": "ink",
+   "h": "<div class=\"k\">Llegan sin sueldo</div><div class=\"link\">🔗 Cómo apoyarlos o sumarte</div>",
+   "note": "<b>Sticker de enlace</b> a la historia en la web (Medio ambiente → Incendios y emergencias)."
+  }
+ ]
+}
 ];
 const ICONS = `<svg viewBox="0 0 24 24"><path d="M12 21s-7.5-4.6-9.3-9.2C1.4 8.3 3.6 5 7 5c2 0 3.4 1.1 5 3 1.6-1.9 3-3 5-3 3.4 0 5.6 3.3 4.3 6.8C19.5 16.4 12 21 12 21z"/></svg><svg viewBox="0 0 24 24"><path d="M20.5 12a8.5 8.5 0 1 1-3.6-7l3.6-1-1 3.6A8.4 8.4 0 0 1 20.5 12z"/></svg><svg viewBox="0 0 24 24"><path d="M21 3 10 14M21 3l-7 18-4-7-7-4 18-7z"/></svg><svg class="save" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-5-6 5z"/></svg>`;
 function grad(s){

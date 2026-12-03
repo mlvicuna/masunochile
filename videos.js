@@ -5,6 +5,19 @@
    de y por = la reseña, que se muestra como un solo párrafo, sin etiquetas: de = qué muestra (1-2 frases); por = por qué está en esta historia (1 frase).
    Todos llevan reseña, también los de TED. Comprueba cada id antes de agregarlo (ver INSTRUCCIONES.md). */
 window.MU_VIDEOS={
+'bomberos-voluntarios':[
+ {p:'youtube',id:'glLCQ81XETE',t:'Un día con Bomberos de Chile: Las labores extremas de los voluntarios en las emergencias',a:'Meganoticias',y:'2025',dur:'5 min',lang:'En español',
+  de:'Un reportaje que acompaña a voluntarios de Bomberos durante sus turnos y las emergencias a las que acuden.',
+  por:'Muestra el trabajo que hay detrás de las 171 mil emergencias al año que atienden personas sin sueldo.'},
+ {p:'youtube',id:'M-GxfyPWYII',t:'Cifra histórica: Bomberos sumó 5.808 nuevos voluntarios en el 2023',a:'CHV Noticias',y:'2024',dur:'9 min',lang:'En español',
+  de:'La nota sobre el récord de nuevos voluntarios que ingresaron a Bomberos en 2023.',
+  por:'Ayuda a entender quiénes se suman y por qué, frente a la caída de ingresos de 2024.'},
+ {p:'youtube',id:'FFFrltnduxA',t:'Operativo de rescate en cerro Manquehue por 9 personas extraviadas',a:'Meganoticias',y:'2026',dur:'3 min',lang:'En español',
+  de:'Un operativo para rescatar a nueve personas perdidas en el cerro Manquehue.',
+  por:'Es el tipo de emergencia que describe la carta que dio origen a esta historia.'},
+ {p:'youtube',id:'UdQBqvoau5c',t:'Socorro Andino se queda sin financiamiento',a:'CHV Noticias',y:'2023',dur:'4 min',lang:'En español',
+  de:'Las dificultades de financiamiento del Cuerpo de Socorro Andino, voluntarios que rescatan en montaña.',
+  por:'Muestra por qué los aportes de la comunidad sostienen a quienes rescatan sin cobrar.'}],
 'vih':[
  {p:'youtube',id:'BmbZYoSJtgA',t:'María Pía Heimpell: «No fue el final, fue el comienzo»',a:'El Desconcierto y Fundación Savia · Una Voz Savia',y:'2025',dur:'24 min',lang:'En español',
   de:'La fotógrafa Kena Lorenzini conversa con María Pía Heimpell sobre su diagnóstico de VIH en medio de la violencia intrafamiliar, el apoyo de otras mujeres que viven con VIH y cómo volvió a trabajar y a confiar.',

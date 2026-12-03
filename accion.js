@@ -5,6 +5,13 @@
    faq   = 3 o 4 preguntas propias de esta historia, con los temores y dudas de quien la lee; respuesta en 2 o 3 frases, directa y seria.
    La mantiene la tarea diaria (paso 9). Ver INSTRUCCIONES.md. */
 window.MU_ACCION={
+'bomberos-voluntarios':{resumen:'En Chile, 57.939 voluntarias y voluntarios atienden las emergencias sin recibir sueldo: en 2024 fueron 171.022, unas 469 al día, entre incendios, choques, rescates y fugas de gas (Bomberos de Chile, Memoria 2024). Pero en 2024 los nuevos ingresos cayeron 68%. Importa porque Bomberos depende de la comunidad: de quienes se suman, de quienes los financian y de quienes no les dan trabajo evitable.',
+ hoy:'Busca la compañía de bomberos de tu comuna y pregunta cómo hacerte socio.',
+ ideas:['Guarda el 132 en tu celular','No quemes basura ni pastizales','Avisa tu ruta antes del cerro','Postula como voluntario desde los 18'],
+ faq:[['¿De verdad los bomberos no tienen sueldo?','Los voluntarios no reciben sueldo por su labor bomberil: trabajan o estudian en otra cosa y acuden cuando suena la alarma. Algunos funcionarios, como conductores de turno y operadores de central, sí son pagados. El Estado aporta parte de los recursos y el resto viene de socios y aportes.'],
+  ['¿Cómo me hago socio y cuánto cuesta?','Puedes ir al cuartel de tu comuna y preguntar, o usar formularios como ayudabomberos.cl, donde eliges comuna y compañía. Los aportes parten en unos pocos miles de pesos al mes. Antes de inscribirte, pregunta cómo darte de baja si lo necesitas.'],
+  ['¿Puedo ser bombero si me da miedo el fuego o no soy muy fuerte?','Sí. Hay formación de meses, trabajo en equipo y muchas tareas además de entrar a un incendio: rescates, primeros auxilios, logística, comunicaciones. Lo importante es la disciplina, la disponibilidad y conocer tus límites.'],
+  ['¿Y si no tengo tiempo para ser voluntario?','También ayudas siendo socio, evitando quemas y avisando tu ruta cuando vas al cerro. Cada llamado evitable deja un carro y un equipo libres para otra emergencia.']]},
 'vih':{resumen:'En Chile viven con VIH unas 93 mil personas y 68.188 reciben tratamiento: cerca de 25 mil están fuera, porque no saben que lo tienen o porque el miedo y el estigma las alejaron del control (Minsal, diciembre de 2026). El tratamiento es gratuito y funciona: el 95% de quienes se tratan tiene el virus indetectable y no lo transmite. Importa porque cerrar esa brecha depende de que hacerse el examen y vivir con VIH dejen de ser motivo de vergüenza.',
  hoy:'Hazte el examen de VIH: es gratis y no pide orden médica.',
  ideas:['Corrige un mito con calma','Hazte el test con alguien','Acompaña a un control','Dona a quien acompaña'],

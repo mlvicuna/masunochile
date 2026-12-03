@@ -3,6 +3,10 @@
    k = el título tal como sale del .docx (contenido.js), para encontrarla; t y a corrigen título y autor si el .docx los trae cambiados.
    La mantiene la tarea diaria (paso 9). Ver INSTRUCCIONES.md. */
 window.MU_LECTURAS={
+'bomberos-voluntarios':[
+ {k:'Fahrenheit 451',u:'https://openlibrary.org/works/OL103123W',r:'La novela de Ray Bradbury (1953) sobre un bombero cuyo trabajo, en un futuro distópico, es quemar libros. Fue la lectura escolar que llevó a Eyleen Olate, la bombera de esta historia, a entrar por primera vez a un cuartel.'},
+ {k:'Memoria 2024',u:'https://www.bomberos.cl/images/documentos/pdf/Memoria_2024.pdf',r:'El informe anual de Bomberos de Chile, con los voluntarios por región y el detalle de las 171.022 emergencias de 2024. De ahí salen las cifras de esta historia.'}
+],
 'vih':[
  {k:'Loco afán. Crónicas de sidario',u:'https://openlibrary.org/works/OL2582286W',r:'Crónicas de Pedro Lemebel sobre el sida en el Chile de los ochenta y noventa, cuando el diagnóstico era una condena y el estigma, total. Sirve para medir cuánto cambió el tratamiento y cuánto falta todavía en lo social.'},
  {k:'Risk of HIV transmission through condomless sex in serodifferent gay couples with the HIV-positive partner taking suppressive antiretroviral therapy (PARTNER)',u:'https://doi.org/10.1016/S0140-6736(19)30418-0',r:'El estudio PARTNER2 (The Lancet, 2019) siguió a 782 parejas en que uno vivía con VIH con el virus suprimido: no hubo ninguna transmisión dentro de la pareja. Es la base de «indetectable = intransmisible».'},

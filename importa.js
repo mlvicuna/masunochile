@@ -7,6 +7,12 @@
    compromiso = el paso grande, para quien quiere comprometerse en serio: t título, x qué implica, o organización (nombre igual que en orgs).
    Pedido de la usuaria, 28 nov 2026: menos «entenderlo», más relevancia, más interpelación, frases cortas. La mantiene la tarea diaria. */
 window.MU_IMPORTA={
+'bomberos-voluntarios':{gancho:'Cuando llamas al 132, llega alguien que no cobra por ir.',
+ cifras:[['57.939','voluntarias y voluntarios forman Bomberos de Chile, sin sueldo.','Bomberos de Chile, 2024'],['469','emergencias al día atendieron en 2024.','Bomberos de Chile, 2024'],['-68%','cayeron los nuevos voluntarios en 2024 frente a 2023.','CNN Chile y La Tercera, 2024']],
+ chile:'Chile responde a sus emergencias con vecinos voluntarios: si no se suman nuevos, el sistema se debilita justo cuando vienen veranos más secos.',
+ golpe:'A las comunas pequeñas y rurales, donde una compañía con pocos voluntarios tarda más en llegar.',
+ tu:'No hace falta ser héroe. Basta con sostener a la compañía de tu barrio y no darle trabajo evitable.',
+ compromiso:{t:'Súmate a tu compañía',x:'Postula como voluntario o voluntaria: meses de formación y años de servicio en tu barrio.',o:'Bomberos de Chile'}},
 'vih':{gancho:'Hoy el VIH se trata. Lo que más daña es el silencio.',
  cifras:[['25 mil','personas con VIH en Chile no están en tratamiento.','Minsal, 2026'],['95%','de quienes se tratan tiene el virus indetectable y no lo transmite.','Minsal, 2026'],['5 mil','nuevos casos al año, sobre todo entre los 25 y 29 años.','El Dínamo, 2026']],
  chile:'El tratamiento está garantizado y es gratuito: cada persona que llega a él cuida su salud y corta la transmisión.',
