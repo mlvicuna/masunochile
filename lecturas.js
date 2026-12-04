@@ -3,6 +3,13 @@
    k = el título tal como sale del .docx (contenido.js), para encontrarla; t y a corrigen título y autor si el .docx los trae cambiados.
    La mantiene la tarea diaria (paso 9). Ver INSTRUCCIONES.md. */
 window.MU_LECTURAS={
+'discapacidad-y-trabajo':[
+ {k:'Nothing About Us Without Us: Disability Oppression and Empowerment',u:'https://openlibrary.org/works/OL2622186W',r:'El libro de James I. Charlton (1998) que popularizó el lema «Nada sobre nosotros sin nosotros» y cuenta cómo las personas con discapacidad pasaron de ser objeto de caridad a exigir derechos, entre ellos el trabajo.'},
+ {k:'The Disability Employment Puzzle: A Field Experiment on Employer Hiring Behavior',u:'https://doi.org/10.1177/0019793917717474',r:'Experimento de Mason Ameri y otros (ILR Review, 2018) con 6.016 postulaciones idénticas: las que mencionaban una discapacidad recibieron 26% menos respuestas. Muestra que la puerta se cierra antes de la entrevista.'},
+ {k:'The Participation of People with Disabilities in the Workplace Across the Employment Cycle: Employer Concerns and Research Evidence',u:'https://doi.org/10.1007/s10869-018-9602-5',r:'Revisión de Silvia Bonaccio y otros (Journal of Business and Psychology, 2020) que compara los temores de los empleadores con lo que dice la investigación. Sirve para responder a quien cree que contratar a una persona con discapacidad es caro o arriesgado.'},
+ {k:'Informe mundial sobre la discapacidad',u:'https://www.who.int/publications/i/item/9789241564182',r:'La revisión mundial de la OMS y el Banco Mundial (2011) sobre las barreras que enfrentan las personas con discapacidad, con un capítulo sobre trabajo. Da el marco internacional de las cifras chilenas.'},
+ {k:'III Estudio Nacional de la Discapacidad',u:'https://www.senadis.gob.cl/pag/693/2004/iii_estudio_nacional_de_la_discapacidad',r:'La encuesta oficial de Senadis (2022) sobre discapacidad en Chile. De ahí salen las cifras de prevalencia y participación laboral de esta historia.'}
+],
 'bomberos-voluntarios':[
  {k:'Fahrenheit 451',u:'https://openlibrary.org/works/OL103123W',r:'La novela de Ray Bradbury (1953) sobre un bombero cuyo trabajo, en un futuro distópico, es quemar libros. Fue la lectura escolar que llevó a Eyleen Olate, la bombera de esta historia, a entrar por primera vez a un cuartel.'},
  {k:'Memoria 2024',u:'https://www.bomberos.cl/images/documentos/pdf/Memoria_2024.pdf',r:'El informe anual de Bomberos de Chile, con los voluntarios por región y el detalle de las 171.022 emergencias de 2024. De ahí salen las cifras de esta historia.'}

@@ -1,6 +1,315 @@
-window.MU_EXTRA={"areas": {"ninez": {"img": "https://images.unsplash.com/photo-1604823981611-de758faeee43?w=1200&q=75&auto=format&fit=crop", "frase": "Que cada niño crezca con un adulto que esté ahí.", "acc": [{"t": "hoy", "x": "Averigua cómo se postula para ser familia de acogida y compártelo con alguien que podría."}, {"t": "mes", "x": "Junta ropa, útiles o un regalo de Navidad para una residencia, a través de una fundación."}, {"t": "semana", "x": "Acompaña como voluntario, siempre al mismo niño, en un programa serio de mentoría."}, {"t": "oficio", "x": "Postula para ser familia de acogida."}]}, "mayores": {"img": "https://images.unsplash.com/photo-1764173039543-f9f197744e1b?w=1200&q=75&auto=format&fit=crop", "frase": "Contra la soledad, más encuentros.", "acc": [{"t": "hoy", "x": "Llama a una persona mayor que vive sola. Una conversación cambia el día."}, {"t": "mes", "x": "Visita un club de adulto mayor o una residencia de tu comuna con una actividad."}, {"t": "semana", "x": "Hazte voluntario de acompañamiento telefónico o presencial."}, {"t": "oficio", "x": "Enseña a usar el celular o internet a un grupo de personas mayores."}]}, "discapacidad": {"img": "https://images.unsplash.com/photo-1569937703691-0f9b8cf21a25?w=1200&q=75&auto=format&fit=crop", "frase": "Un país donde todos caben.", "acc": [{"t": "hoy", "x": "Revisa si tu negocio, tu edificio o tu evento es accesible para alguien en silla de ruedas."}, {"t": "mes", "x": "Participa en una actividad deportiva o cultural inclusiva como voluntario."}, {"t": "semana", "x": "Acompaña a una familia que cuida a una persona con discapacidad."}, {"t": "oficio", "x": "Abre una práctica o un puesto de trabajo a una persona con discapacidad."}]}, "salud": {"img": "https://images.unsplash.com/photo-1573497620053-ea5300f94f21?w=1200&q=75&auto=format&fit=crop", "frase": "Acompañar a quien lo está pasando mal.", "acc": [{"t": "hoy", "x": "Escríbele a alguien que sabes que lo está pasando mal. Solo pregunta cómo está."}, {"t": "mes", "x": "Dona sangre en el banco de sangre más cercano."}, {"t": "semana", "x": "Fórmate en primeros auxilios psicológicos y súmate a una línea de acompañamiento."}, {"t": "oficio", "x": "Ofrece horas profesionales a una fundación de salud mental o de rehabilitación."}]}, "educacion": {"img": "https://images.unsplash.com/photo-1758525861586-1c8c8e424dc8?w=1200&q=75&auto=format&fit=crop", "frase": "Leer, aprender y no dejar la escuela.", "acc": [{"t": "hoy", "x": "Lee un cuento en voz alta con un niño cercano."}, {"t": "mes", "x": "Dona libros en buen estado a una biblioteca comunitaria o escolar."}, {"t": "semana", "x": "Hazte tutor voluntario de lectura o matemáticas."}, {"t": "oficio", "x": "Comparte tu profesión en una charla de orientación vocacional en un liceo."}]}, "mujeres": {"img": "https://images.unsplash.com/photo-1765307639918-a99f7f3d9f75?w=1200&q=75&auto=format&fit=crop", "frase": "Autonomía, liderazgo y vidas libres de violencia.", "acc": [{"t": "hoy", "x": "Guarda y comparte el Fono 1455, de orientación en violencia contra la mujer."}, {"t": "mes", "x": "Apoya a una emprendedora de tu barrio comprando y recomendando."}, {"t": "semana", "x": "Hazte mentora de una mujer que vuelve a trabajar."}, {"t": "oficio", "x": "Ofrece orientación legal o psicológica a través de una fundación."}]}, "pobreza": {"img": "https://images.unsplash.com/photo-1781785273371-a959f34bfab0?w=1200&q=75&auto=format&fit=crop", "frase": "Barrios, campamentos, agua y comunidades rurales.", "acc": [{"t": "hoy", "x": "Compra directo a un productor o emprendedor de tu barrio o de una zona rural de tu región."}, {"t": "mes", "x": "Súmate a una construcción, una colecta o una jornada de trabajo con una organización de vivienda."}, {"t": "semana", "x": "Hazte voluntario estable en un comedor, un campamento o un programa de barrio."}, {"t": "oficio", "x": "Ofrece tu profesión: asesoría legal, arquitectura, contabilidad o salud para comités y juntas de vecinos."}]}, "trabajo": {"img": "https://images.unsplash.com/photo-1687422810663-c316494f725a?w=1200&q=75&auto=format&fit=crop", "frase": "Oficios, emprendimiento e inclusión laboral.", "acc": [{"t": "hoy", "x": "Comparte una oferta de trabajo con alguien que lo está buscando."}, {"t": "mes", "x": "Compra a un microemprendedor de tu barrio y recomiéndalo."}, {"t": "semana", "x": "Hazte mentor de un emprendedor con un programa de voluntariado profesional."}, {"t": "oficio", "x": "Enseña tu oficio en un taller de capacitación."}]}, "migrantes": {"img": "https://images.unsplash.com/photo-1770982699171-4422e81f4f02?w=1200&q=75&auto=format&fit=crop", "frase": "Acoger, integrar, convivir.", "acc": [{"t": "hoy", "x": "Saluda por su nombre a un vecino migrante y pregúntale de dónde viene."}, {"t": "mes", "x": "Dona ropa de abrigo o útiles a una organización que recibe migrantes."}, {"t": "semana", "x": "Hazte voluntario en clases de español o en orientación de trámites."}, {"t": "oficio", "x": "Ofrece asesoría legal, laboral o de salud a familias migrantes."}]}, "adicciones": {"img": "https://images.unsplash.com/photo-1565340419825-cd1ac212cbce?w=1200&q=75&auto=format&fit=crop", "frase": "Acompañar la recuperación, sin juicio.", "acc": [{"t": "hoy", "x": "Escríbele a alguien que sabes que lo está pasando mal. Solo pregunta cómo está."}, {"t": "mes", "x": "Dona sangre en el banco de sangre más cercano."}, {"t": "semana", "x": "Fórmate en primeros auxilios psicológicos y súmate a una línea de acompañamiento."}, {"t": "oficio", "x": "Ofrece horas profesionales a una fundación de salud mental o de rehabilitación."}]}, "ambiente": {"img": "https://images.unsplash.com/photo-1772171838855-96e0e49438fc?w=1200&q=75&auto=format&fit=crop", "frase": "Agua, naturaleza y emergencias.", "acc": [{"t": "hoy", "x": "Despeja 2 metros alrededor de tu casa: hojas secas, leña y bidones lejos de las paredes."}, {"t": "mes", "x": "Súmate a una limpieza de playa, cerro o río."}, {"t": "semana", "x": "Participa en una huerta comunitaria o un punto limpio de tu comuna."}, {"t": "oficio", "x": "Ayuda a organizar a tu junta de vecinos para prevenir incendios."}]}, "reinsercion": {"img": "https://images.unsplash.com/photo-1586726370832-3440a511e479?w=1200&q=75&auto=format&fit=crop", "frase": "Segundas oportunidades y apoyo a víctimas.", "acc": [{"t": "hoy", "x": "Infórmate de cómo funciona la reinserción en Chile. Los prejuicios también cierran puertas."}, {"t": "mes", "x": "Dona libros a una biblioteca penitenciaria a través de una fundación."}, {"t": "semana", "x": "Hazte voluntario en un programa de acompañamiento a personas que salen de la cárcel."}, {"t": "oficio", "x": "Contrata o capacita a una persona en proceso de reinserción."}]}}, "tiempos": [{"k": "hoy", "t": "Hoy, en 5 minutos"}, {"k": "mes", "t": "Una vez al mes"}, {"k": "semana", "t": "Todas las semanas"}, {"k": "oficio", "t": "Con mi profesión"}], "hoy": {"residencias": "Averigua cómo se postula para ser familia de acogida. Aunque no sea para ti, compártelo con alguien que podría.", "sala-cuna": "Pregunta en tu trabajo, tu curso o tu edificio quién tiene hijos chicos y con quién los deja. Puede que alguien necesite una mano.", "pobreza-territorial": "Compra algo hecho por un productor o artesano de una zona rural de tu región, directo y sin intermediarios. Y pregúntale cómo se vive allá.", "redes-sociales": "Esta noche, pregúntale a un niño o adolescente cercano qué es lo que más le gusta y lo que menos le gusta de las redes. Y escucha, sin retar."}, "foco": {"1789441011641-62a633902cea": "50% 85%", "1695556746253-ab635cedac50": "50% 15%", "1670251684279-67cc41b1758c": "60% 25%", "1778098678756-e761c9df9938": "62% 40%", "1616286608358-0e1b143f7d2f": "55% 30%", "1761839257647-df30867afd54": "50% 35%", "1758270704763-22072a90d3b6": "50% 45%", "1573496546038-82f9c39f6365": "50% 45%", "1765648684555-de2d0f6af467": "60% 40%", "1603129473525-4cd6f36fe057": "50% 25%", "1505685679686-2490cab6217d": "75% 30%", "1592381499682-33cee994fedd": "50% 55%", "1759852692971-a2abc6799cbd": "35% 15%", "1581726707445-75cbe4efc586": "55% 40%", "1486887396153-fa416526c108": "50% 55%", "1791318554903-cc1ef4931528": "50% 35%", "1577896850561-dc005e5b5689": "50% 35%", "1600104197373-c07cc35e4f61": "90% 55%", "1753164597612-5e71b83fda91": "40% 40%", "1687293233471-187c8df1beef": "55% 35%", "1491841550275-ad7854e35ca6": "30% 55%", "1758691031958-29541f3207a5": "55% 30%", "1532789339108-2ebc484efbf1": "50% 40%", "1638776156474-9b989930d62d": "50% 70%", "1759272548449-7b689a81c8fb": "45% 35%", "1507537362848-9c7e70b7b5c1": "50% 40%", "1597056161974-458b172dac56": "72% 85%", "1520127877998-122c33e8eb38": "50% 35%", "1761839262867-af53d08b0eb5": "50% 45%", "1770564512417-2b903f44ab93": "50% 40%", "1578645096265-51bee68d32c1": "50% 50%", "1648221350871-e3ae3c8d0f58": "50% 45%", "1756982477661-107a1c72c8fd": "50% 40%", "1763478868195-1c61e84a6949": "60% 22%", "1667318993180-edfa9748fe42": "45% 22%", "1641867943064-51eb03c560b8": "50% 40%", "1604823981611-de758faeee43": "50% 30%", "1764173039543-f9f197744e1b": "50% 35%", "1569937703691-0f9b8cf21a25": "50% 35%", "1573497620053-ea5300f94f21": "50% 35%", "1758525861586-1c8c8e424dc8": "50% 30%", "1765307639918-a99f7f3d9f75": "50% 35%", "1687422810663-c316494f725a": "55% 40%", "1758599668429-121d54188b9c": "70% 30%", "1790008882005-6ea2c9b7e75a": "60% 45%", "1758274252296-a63b1d7d4bb8": "50% 40%", "1607748862156-7c548e7e98f4": "50% 30%", "1758599668178-d9716bbda9d5": "50% 30%", "1761839256545-4268b03606c0": "65% 35%", "1544928938-6852c1925194": "50% 22%", "1770096679916-2cd9c720d400": "40% 40%", "1772249541673-237a516d5c5e": "50% 65%", "1776267034802-0f5c5a0b1807": "50% 75%", "1626073738443-f69ddf7cf8fb": "50% 50%", "1614338577197-5812cb856df7": "50% 60%", "1660796334912-8ce8e9c2cff0": "45% 50%", "1758525226653-490405551ce9": "60% 50%", "1556488450-afb93ae98ac6": "50% 25%", "1758685733897-80154016629f": "15% 95%", "1600101829065-d91f0d9c200b": "50% 85%", "1769353086138-19ee65291a04": "40% 40%", "1758525747620-00284612bffc": "50% 20%", "1759354848721-e23a7f51305d": "50% 30%", "1777846880906-7fed39eef24f": "40% 5%", "1563062067-7700e1d9ae1d": "75% 40%", "1730127730383-ace76bc55d16": "60% 45%", "1559061542-7f9ef5f51b62": "30% 40%", "1787281587844-4a4d5f03d4de": "40% 40%", "1745265797426-8db5c22cf9e3": "50% 30%", "19894924": "50% 55%", "19894926": "50% 55%", "37276554": "45% 40%", "1778098682395-72ef2bcd0f50": "50% 55%", "1778098684640-4d5d959acbe2": "50% 60%", "13465573": "40% 75%", "18075662": "50% 50%", "41001189": "50% 45%", "8342278": "60% 40%", "20459084": "50% 40%", "1778098684034-67f3437781d4": "50% 60%", "1778098681471-ec432e0cf4db": "60% 60%", "6957113": "50% 30%", "7659543": "50% 35%", "7176137": "50% 40%", "10029828": "50% 35%", "7516571": "60% 30%", "10029310": "50% 35%", "34185205": "40% 35%", "34185235": "35% 30%", "11839979": "50% 35%", "6334769": "40% 30%", "6334779": "55% 40%", "5889956": "50% 45%", "7282773": "50% 30%", "38240025": "50% 40%", "37827733": "40% 30%", "37829293": "50% 25%", "37810243": "50% 40%", "40490251": "45% 35%", "3428295": "35% 40%", "19610879": "45% 25%", "2179721": "50% 40%", "33317471": "60% 25%", "6129113": "35% 35%", "19034027": "40% 30%", "29765590": "50% 45%", "33940741": "45% 40%", "35703821": "55% 35%", "37852096": "50% 45%", "4226216": "55% 30%", "7705912": "50% 50%", "40316548": "45% 35%", "6382654": "50% 30%", "8430307": "50% 35%", "3760284": "55% 30%", "3775160": "55% 30%", "7803785": "45% 55%", "5710527": "55% 35%", "7983578": "50% 35%", "8441791": "55% 40%", "19832604": "35% 30%", "19832610": "50% 40%", "6547472": "60% 28%"}};
+window.MU_EXTRA={"areas": {"ninez": {"img": "https://images.unsplash.com/photo-1604823981611-de758faeee43?w=1200&q=75&auto=format&fit=crop", "frase": "Que cada niño crezca con un adulto que esté ahí.", "acc": [{"t": "hoy", "x": "Averigua cómo se postula para ser familia de acogida y compártelo con alguien que podría."}, {"t": "mes", "x": "Junta ropa, útiles o un regalo de Navidad para una residencia, a través de una fundación."}, {"t": "semana", "x": "Acompaña como voluntario, siempre al mismo niño, en un programa serio de mentoría."}, {"t": "oficio", "x": "Postula para ser familia de acogida."}]}, "mayores": {"img": "https://images.unsplash.com/photo-1764173039543-f9f197744e1b?w=1200&q=75&auto=format&fit=crop", "frase": "Contra la soledad, más encuentros.", "acc": [{"t": "hoy", "x": "Llama a una persona mayor que vive sola. Una conversación cambia el día."}, {"t": "mes", "x": "Visita un club de adulto mayor o una residencia de tu comuna con una actividad."}, {"t": "semana", "x": "Hazte voluntario de acompañamiento telefónico o presencial."}, {"t": "oficio", "x": "Enseña a usar el celular o internet a un grupo de personas mayores."}]}, "discapacidad": {"img": "https://images.unsplash.com/photo-1569937703691-0f9b8cf21a25?w=1200&q=75&auto=format&fit=crop", "frase": "Un país donde todos caben.", "acc": [{"t": "hoy", "x": "Revisa si tu negocio, tu edificio o tu evento es accesible para alguien en silla de ruedas."}, {"t": "mes", "x": "Participa en una actividad deportiva o cultural inclusiva como voluntario."}, {"t": "semana", "x": "Acompaña a una familia que cuida a una persona con discapacidad."}, {"t": "oficio", "x": "Abre una práctica o un puesto de trabajo a una persona con discapacidad."}]}, "salud": {"img": "https://images.unsplash.com/photo-1573497620053-ea5300f94f21?w=1200&q=75&auto=format&fit=crop", "frase": "Acompañar a quien lo está pasando mal.", "acc": [{"t": "hoy", "x": "Escríbele a alguien que sabes que lo está pasando mal. Solo pregunta cómo está."}, {"t": "mes", "x": "Dona sangre en el banco de sangre más cercano."}, {"t": "semana", "x": "Fórmate en primeros auxilios psicológicos y súmate a una línea de acompañamiento."}, {"t": "oficio", "x": "Ofrece horas profesionales a una fundación de salud mental o de rehabilitación."}]}, "educacion": {"img": "https://images.unsplash.com/photo-1758525861586-1c8c8e424dc8?w=1200&q=75&auto=format&fit=crop", "frase": "Leer, aprender y no dejar la escuela.", "acc": [{"t": "hoy", "x": "Lee un cuento en voz alta con un niño cercano."}, {"t": "mes", "x": "Dona libros en buen estado a una biblioteca comunitaria o escolar."}, {"t": "semana", "x": "Hazte tutor voluntario de lectura o matemáticas."}, {"t": "oficio", "x": "Comparte tu profesión en una charla de orientación vocacional en un liceo."}]}, "mujeres": {"img": "https://images.unsplash.com/photo-1765307639918-a99f7f3d9f75?w=1200&q=75&auto=format&fit=crop", "frase": "Autonomía, liderazgo y vidas libres de violencia.", "acc": [{"t": "hoy", "x": "Guarda y comparte el Fono 1455, de orientación en violencia contra la mujer."}, {"t": "mes", "x": "Apoya a una emprendedora de tu barrio comprando y recomendando."}, {"t": "semana", "x": "Hazte mentora de una mujer que vuelve a trabajar."}, {"t": "oficio", "x": "Ofrece orientación legal o psicológica a través de una fundación."}]}, "pobreza": {"img": "https://images.unsplash.com/photo-1781785273371-a959f34bfab0?w=1200&q=75&auto=format&fit=crop", "frase": "Barrios, campamentos, agua y comunidades rurales.", "acc": [{"t": "hoy", "x": "Compra directo a un productor o emprendedor de tu barrio o de una zona rural de tu región."}, {"t": "mes", "x": "Súmate a una construcción, una colecta o una jornada de trabajo con una organización de vivienda."}, {"t": "semana", "x": "Hazte voluntario estable en un comedor, un campamento o un programa de barrio."}, {"t": "oficio", "x": "Ofrece tu profesión: asesoría legal, arquitectura, contabilidad o salud para comités y juntas de vecinos."}]}, "trabajo": {"img": "https://images.unsplash.com/photo-1687422810663-c316494f725a?w=1200&q=75&auto=format&fit=crop", "frase": "Oficios, emprendimiento e inclusión laboral.", "acc": [{"t": "hoy", "x": "Comparte una oferta de trabajo con alguien que lo está buscando."}, {"t": "mes", "x": "Compra a un microemprendedor de tu barrio y recomiéndalo."}, {"t": "semana", "x": "Hazte mentor de un emprendedor con un programa de voluntariado profesional."}, {"t": "oficio", "x": "Enseña tu oficio en un taller de capacitación."}]}, "migrantes": {"img": "https://images.unsplash.com/photo-1770982699171-4422e81f4f02?w=1200&q=75&auto=format&fit=crop", "frase": "Acoger, integrar, convivir.", "acc": [{"t": "hoy", "x": "Saluda por su nombre a un vecino migrante y pregúntale de dónde viene."}, {"t": "mes", "x": "Dona ropa de abrigo o útiles a una organización que recibe migrantes."}, {"t": "semana", "x": "Hazte voluntario en clases de español o en orientación de trámites."}, {"t": "oficio", "x": "Ofrece asesoría legal, laboral o de salud a familias migrantes."}]}, "adicciones": {"img": "https://images.unsplash.com/photo-1565340419825-cd1ac212cbce?w=1200&q=75&auto=format&fit=crop", "frase": "Acompañar la recuperación, sin juicio.", "acc": [{"t": "hoy", "x": "Escríbele a alguien que sabes que lo está pasando mal. Solo pregunta cómo está."}, {"t": "mes", "x": "Dona sangre en el banco de sangre más cercano."}, {"t": "semana", "x": "Fórmate en primeros auxilios psicológicos y súmate a una línea de acompañamiento."}, {"t": "oficio", "x": "Ofrece horas profesionales a una fundación de salud mental o de rehabilitación."}]}, "ambiente": {"img": "https://images.unsplash.com/photo-1772171838855-96e0e49438fc?w=1200&q=75&auto=format&fit=crop", "frase": "Agua, naturaleza y emergencias.", "acc": [{"t": "hoy", "x": "Despeja 2 metros alrededor de tu casa: hojas secas, leña y bidones lejos de las paredes."}, {"t": "mes", "x": "Súmate a una limpieza de playa, cerro o río."}, {"t": "semana", "x": "Participa en una huerta comunitaria o un punto limpio de tu comuna."}, {"t": "oficio", "x": "Ayuda a organizar a tu junta de vecinos para prevenir incendios."}]}, "reinsercion": {"img": "https://images.unsplash.com/photo-1586726370832-3440a511e479?w=1200&q=75&auto=format&fit=crop", "frase": "Segundas oportunidades y apoyo a víctimas.", "acc": [{"t": "hoy", "x": "Infórmate de cómo funciona la reinserción en Chile. Los prejuicios también cierran puertas."}, {"t": "mes", "x": "Dona libros a una biblioteca penitenciaria a través de una fundación."}, {"t": "semana", "x": "Hazte voluntario en un programa de acompañamiento a personas que salen de la cárcel."}, {"t": "oficio", "x": "Contrata o capacita a una persona en proceso de reinserción."}]}}, "tiempos": [{"k": "hoy", "t": "Hoy, en 5 minutos"}, {"k": "mes", "t": "Una vez al mes"}, {"k": "semana", "t": "Todas las semanas"}, {"k": "oficio", "t": "Con mi profesión"}], "hoy": {"residencias": "Averigua cómo se postula para ser familia de acogida. Aunque no sea para ti, compártelo con alguien que podría.", "sala-cuna": "Pregunta en tu trabajo, tu curso o tu edificio quién tiene hijos chicos y con quién los deja. Puede que alguien necesite una mano.", "pobreza-territorial": "Compra algo hecho por un productor o artesano de una zona rural de tu región, directo y sin intermediarios. Y pregúntale cómo se vive allá.", "redes-sociales": "Esta noche, pregúntale a un niño o adolescente cercano qué es lo que más le gusta y lo que menos le gusta de las redes. Y escucha, sin retar."}, "foco": {"1789441011641-62a633902cea": "50% 85%", "1695556746253-ab635cedac50": "50% 15%", "1670251684279-67cc41b1758c": "60% 25%", "1778098678756-e761c9df9938": "62% 40%", "1616286608358-0e1b143f7d2f": "55% 30%", "1761839257647-df30867afd54": "50% 35%", "1758270704763-22072a90d3b6": "50% 45%", "1573496546038-82f9c39f6365": "50% 45%", "1765648684555-de2d0f6af467": "60% 40%", "1603129473525-4cd6f36fe057": "50% 25%", "1505685679686-2490cab6217d": "75% 30%", "1592381499682-33cee994fedd": "50% 55%", "1759852692971-a2abc6799cbd": "35% 15%", "1581726707445-75cbe4efc586": "55% 40%", "1486887396153-fa416526c108": "50% 55%", "1791318554903-cc1ef4931528": "50% 35%", "1577896850561-dc005e5b5689": "50% 35%", "1600104197373-c07cc35e4f61": "90% 55%", "1753164597612-5e71b83fda91": "40% 40%", "1687293233471-187c8df1beef": "55% 35%", "1491841550275-ad7854e35ca6": "30% 55%", "1758691031958-29541f3207a5": "55% 30%", "1532789339108-2ebc484efbf1": "50% 40%", "1638776156474-9b989930d62d": "50% 70%", "1759272548449-7b689a81c8fb": "45% 35%", "1507537362848-9c7e70b7b5c1": "50% 40%", "1597056161974-458b172dac56": "72% 85%", "1520127877998-122c33e8eb38": "50% 35%", "1761839262867-af53d08b0eb5": "50% 45%", "1770564512417-2b903f44ab93": "50% 40%", "1578645096265-51bee68d32c1": "50% 50%", "1648221350871-e3ae3c8d0f58": "50% 45%", "1756982477661-107a1c72c8fd": "50% 40%", "1763478868195-1c61e84a6949": "60% 22%", "1667318993180-edfa9748fe42": "45% 22%", "1641867943064-51eb03c560b8": "50% 40%", "1604823981611-de758faeee43": "50% 30%", "1764173039543-f9f197744e1b": "50% 35%", "1569937703691-0f9b8cf21a25": "50% 35%", "1573497620053-ea5300f94f21": "50% 35%", "1758525861586-1c8c8e424dc8": "50% 30%", "1765307639918-a99f7f3d9f75": "50% 35%", "1687422810663-c316494f725a": "55% 40%", "1758599668429-121d54188b9c": "70% 30%", "1790008882005-6ea2c9b7e75a": "60% 45%", "1758274252296-a63b1d7d4bb8": "50% 40%", "1607748862156-7c548e7e98f4": "50% 30%", "1758599668178-d9716bbda9d5": "50% 30%", "1761839256545-4268b03606c0": "65% 35%", "1544928938-6852c1925194": "50% 22%", "1770096679916-2cd9c720d400": "40% 40%", "1772249541673-237a516d5c5e": "50% 65%", "1776267034802-0f5c5a0b1807": "50% 75%", "1626073738443-f69ddf7cf8fb": "50% 50%", "1614338577197-5812cb856df7": "50% 60%", "1660796334912-8ce8e9c2cff0": "45% 50%", "1758525226653-490405551ce9": "60% 50%", "1556488450-afb93ae98ac6": "50% 25%", "1758685733897-80154016629f": "15% 95%", "1600101829065-d91f0d9c200b": "50% 85%", "1769353086138-19ee65291a04": "40% 40%", "1758525747620-00284612bffc": "50% 20%", "1759354848721-e23a7f51305d": "50% 30%", "1777846880906-7fed39eef24f": "40% 5%", "1563062067-7700e1d9ae1d": "75% 40%", "1730127730383-ace76bc55d16": "60% 45%", "1559061542-7f9ef5f51b62": "30% 40%", "1787281587844-4a4d5f03d4de": "40% 40%", "1745265797426-8db5c22cf9e3": "50% 30%", "19894924": "50% 55%", "19894926": "50% 55%", "37276554": "45% 40%", "1778098682395-72ef2bcd0f50": "50% 55%", "1778098684640-4d5d959acbe2": "50% 60%", "13465573": "40% 75%", "18075662": "50% 50%", "41001189": "50% 45%", "8342278": "60% 40%", "20459084": "50% 40%", "1778098684034-67f3437781d4": "50% 60%", "1778098681471-ec432e0cf4db": "60% 60%", "6957113": "50% 30%", "7659543": "50% 35%", "7176137": "50% 40%", "10029828": "50% 35%", "7516571": "60% 30%", "10029310": "50% 35%", "34185205": "40% 35%", "34185235": "35% 30%", "11839979": "50% 35%", "6334769": "40% 30%", "6334779": "55% 40%", "5889956": "50% 45%", "7282773": "50% 30%", "38240025": "50% 40%", "37827733": "40% 30%", "37829293": "50% 25%", "37810243": "50% 40%", "40490251": "45% 35%", "3428295": "35% 40%", "19610879": "45% 25%", "2179721": "50% 40%", "33317471": "60% 25%", "6129113": "35% 35%", "19034027": "40% 30%", "29765590": "50% 45%", "33940741": "45% 40%", "35703821": "55% 35%", "37852096": "50% 45%", "4226216": "55% 30%", "7705912": "50% 50%", "40316548": "45% 35%", "6382654": "50% 30%", "8430307": "50% 35%", "3760284": "55% 30%", "3775160": "55% 30%", "7803785": "45% 55%", "5710527": "55% 35%", "7983578": "50% 35%", "8441791": "55% 40%", "19832604": "35% 30%", "19832610": "50% 40%", "6547472": "60% 28%", "7495965": "35% 30%", "6248948": "45% 30%", "7495226": "50% 35%"}};
 /* Noticias de la semana (18 y 19 nov 2026): informes, desarrollos web y posts. Generado por build_content.py. */
 window.MU_NEWS=[
+{
+"id": "discapacidad-y-trabajo",
+"post": "discapacidad-trabajo-2026-12-04",
+"fecha": "Viernes 4 de diciembre",
+"doc": "261204 Discapacidad y trabajo",
+"area": "discapacidad",
+"areas": [
+"discapacidad",
+"trabajo",
+"mujeres"
+],
+"kw": [
+"discapacidad",
+"inclusión laboral",
+"laboral",
+"empleo",
+"trabajo",
+"capacitación",
+"inclusión",
+"oficio"
+],
+"titulo": "Capacidad, no caridad",
+"img": "https://images.pexels.com/photos/7495965/pexels-photo-7495965.jpeg?auto=compress&cs=tinysrgb&w=1600",
+"img2": "https://images.pexels.com/photos/6248948/pexels-photo-6248948.jpeg?auto=compress&cs=tinysrgb&w=1600",
+"img3": "https://images.pexels.com/photos/7495226/pexels-photo-7495226.jpeg?auto=compress&cs=tinysrgb&w=1600",
+"orgs": [
+{
+"n": "Fundación TACAL",
+"d": "Desde 1985 forma gratis para el trabajo a personas con discapacidad mayores de 18 años y las acompaña en la búsqueda de empleo; también asesora a empresas. Se postula con un formulario en línea y recibe donaciones. Independencia, Región Metropolitana.",
+"w": "https://fundaciontacal.cl",
+"ig": "https://www.instagram.com/fundacion_tacal/"
+},
+{
+"n": "Fundación Descúbreme",
+"d": "Inclusión de personas con discapacidad cognitiva: programa de inclusión laboral con el formulario «Quiero trabajar», capacitación y una guía de instituciones por región. Recibe donaciones. Nacional.",
+"w": "https://www.descubreme.cl"
+},
+{
+"n": "Fundación Wazú",
+"d": "Formada por personas con discapacidad: bolsa de trabajo inclusiva, cursos gratuitos para la comunidad y asesorías para personas y familias. Nacional.",
+"w": "https://www.fundacionwazu.cl",
+"e": "hola@fundacionwazu.cl"
+},
+{
+"n": "Fundación Contrabajo",
+"d": "Inclusión laboral sostenible en empresas de personas con discapacidad intelectual, con apoyo a sus familias. Región Metropolitana.",
+"w": "https://fundacioncontrabajo.cl"
+},
+{
+"n": "Red de Empresas Inclusivas (ReIN)",
+"d": "Red de empresas, convocada por Sofofa, que comparte buenas prácticas de inclusión laboral de personas con discapacidad; sirve para que tu empresa empiece. Región Metropolitana.",
+"w": "https://www.reinchile.cl"
+}
+],
+"bajada": "En Chile, menos de la mitad de los adultos con discapacidad trabaja o busca empleo. No es porque no puedan: es porque las puertas se cierran antes de la entrevista, y porque muchos lugares de trabajo no están pensados para ellos. Qué es la discapacidad, de dónde viene el prejuicio, qué dice la evidencia y qué marca la diferencia.",
+"noticia": "Capacidad, no caridad: mujeres con discapacidad que encontraron trabajo",
+"blocks": [
+{
+"k": "p",
+"h": "El 3 de diciembre de 2026, Día Internacional de las Personas con Discapacidad, la revista Paula contó la historia de dos mujeres. Digna tiene fibromialgia y hubo un año en que no podía levantarse de la cama; hoy es asistente administrativa y estudia. Nicole tuvo un accidente cerebrovascular a los 17; buscó trabajo ya capacitada, y las empresas no la llamaban. Las dos tenían las capacidades. La pregunta es por qué, en un país donde una de cada seis personas adultas vive con alguna discapacidad, conseguir un trabajo sigue dependiendo de la suerte de encontrar a alguien dispuesto a mirar más allá.",
+"src": "La Tercera, revista Paula, «Discapacidad y trabajo: mujeres que desafían la idea de que siempre dependerán de otros», Karen Vera, 3 de diciembre de 2026: https://www.latercera.com/paula/noticia/discapacidad-y-trabajo-mujeres-que-desafian-la-idea-de-que-siempre-dependeran-de-otros/"
+},
+{
+"k": "dato",
+"d": "2.703.893",
+"h": "adultos en Chile tienen alguna discapacidad: el 17,6% de la población de 18 años y más.",
+"src": "Senadis, III Estudio Nacional de la Discapacidad, 2022: https://www.senadis.gob.cl/pag/693/2004/iii_estudio_nacional_de_la_discapacidad"
+},
+{
+"k": "h",
+"h": "De la caridad a los derechos"
+},
+{
+"k": "p",
+"h": "Durante buena parte del siglo XX, la discapacidad se miró como un problema médico de la persona, que había que curar o, si no se podía, asistir con caridad. Las personas con discapacidad vivían en sus casas o en instituciones, y el trabajo, cuando existía, era un taller aparte. Ese enfoque cambió desde los años setenta, cuando los propios movimientos de personas con discapacidad empezaron a decir que el problema no estaba solo en su cuerpo, sino en un mundo construido sin ellas. Su lema lo resume: «Nada sobre nosotros sin nosotros».",
+"src": "James I. Charlton, «Nothing About Us Without Us: Disability Oppression and Empowerment», University of California Press, 1998: https://openlibrary.org/works/OL2622186W"
+},
+{
+"k": "p",
+"h": "Ese giro llegó al derecho internacional con la Convención sobre los Derechos de las Personas con Discapacidad, aprobada por Naciones Unidas en 2006. Chile la firmó en 2007 y la ratificó el 29 de julio de 2008. Su artículo 27 reconoce el derecho a trabajar en un entorno abierto e inclusivo, en igualdad de condiciones. En 2010, la Ley 20.422 trajo esas ideas a la ley chilena, y en 2017 la Ley 21.015 creó la obligación de que empresas y organismos con más de 100 trabajadores contraten al menos un 1% de personas con discapacidad.",
+"src": "Naciones Unidas, Colección de Tratados, estado de la Convención: https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=IV-15&chapter=4&clang=_en · Ley 20.422: https://www.bcn.cl/leychile/navegar?idNorma=1010903 · Ley 21.015: https://www.bcn.cl/leychile/navegar?idNorma=1103997"
+},
+{
+"k": "h",
+"h": "Qué es la discapacidad"
+},
+{
+"k": "p",
+"h": "La discapacidad no es una enfermedad ni un diagnóstico: es lo que pasa cuando una condición de salud se encuentra con barreras. Una persona en silla de ruedas no tiene discapacidad para trabajar en una oficina con ascensor; la tiene en una sin ascensor. Por eso la Organización Mundial de la Salud la describe como una interacción entre la persona y su entorno, y por eso una misma condición puede limitar mucho o poco según dónde se viva y se trabaje.",
+"src": "Organización Mundial de la Salud y Banco Mundial, «Informe mundial sobre la discapacidad», 2011: https://www.who.int/publications/i/item/9789241564182"
+},
+{
+"k": "p",
+"h": "Hay discapacidades que se ven y otras que no. La fibromialgia, el dolor crónico, algunas condiciones de salud mental o neurológicas pueden limitar el día a día sin que nadie lo note. En 2023, la Ley 21.531 protegió a las personas con fibromialgia y otros dolores crónicos no oncológicos frente a la discriminación. Para ellas, la barrera más común no es una escalera: es una jornada que no admite días malos.",
+"src": "La Tercera, revista Paula, 3 de diciembre de 2026 (mismo enlace)."
+},
+{
+"k": "p",
+"h": "Lo que permite trabajar a muchas personas con discapacidad son los «ajustes razonables»: cambios en el puesto, el horario o la forma de trabajar que no imponen una carga desproporcionada al empleador. Para Digna fue poder trabajar desde su casa los días de dolor; para otros, un lector de pantalla, instrucciones por escrito o una pausa más.",
+"src": "Convención sobre los Derechos de las Personas con Discapacidad, artículos 2 y 27 (mismo enlace de Naciones Unidas)."
+},
+{
+"k": "h",
+"h": "Por qué se cierran las puertas"
+},
+{
+"k": "p",
+"h": "La razón más repetida por quienes trabajan en inclusión laboral no es técnica, sino cultural: el prejuicio de que una persona con discapacidad rendirá menos, faltará más o costará más. Andrea Zondek, que fundó TACAL en 1985, recuerda a un gerente que le dijo que le complicaba contratar «a alguien que no puede hacerlo todo». Su respuesta: «¿Y quién puede, tú, yo? Nadie hace todo».",
+"src": "Radio Universidad de Chile, «A siete años de la Ley de Inclusión: menos de la mitad de las empresas cumple la cuota legal», 3 de diciembre de 2025: https://radio.uchile.cl/2025/12/03/a-siete-anos-de-la-ley-de-inclusion-menos-de-la-mitad-de-las-empresas-cumple-la-cuota-legal/"
+},
+{
+"k": "p",
+"h": "Ese prejuicio pesa más en las mujeres. En Chile, el 51,1% de los hombres con discapacidad trabaja o busca empleo; entre las mujeres, el 39,7%. Muchas cargan además con el cuidado de hijos o de otros familiares, y con la idea, repetida desde niñas, de que siempre dependerán de alguien.",
+"src": "III Estudio Nacional de la Discapacidad, 2022, citado por La Tercera, revista Paula, 3 de diciembre de 2026 (mismo enlace)."
+},
+{
+"k": "q",
+"h": "No es caridad contratar a personas con discapacidad, es capacidad",
+"who": "Andrea Zondek, presidenta de Fundación TACAL, a Radio Universidad de Chile, 2025"
+},
+{
+"k": "h",
+"h": "La evidencia más fuerte"
+},
+{
+"k": "p",
+"h": "Para medir el prejuicio sin preguntarle a nadie, un equipo de la Universidad de Rutgers, encabezado por Mason Ameri y Lisa Schur, envió 6.016 postulaciones ficticias a ofertas de trabajo en contabilidad en Estados Unidos. Las cartas eran iguales en todo, salvo en un detalle: un tercio mencionaba una lesión medular, otro tercio síndrome de Asperger y el resto no decía nada. En ninguno de los dos casos la discapacidad afectaba la capacidad de hacer ese trabajo.",
+"src": "Mason Ameri y otros, «The Disability Employment Puzzle: A Field Experiment on Employer Hiring Behavior», ILR Review, 2018: https://doi.org/10.1177/0019793917717474"
+},
+{
+"k": "p",
+"h": "Las postulaciones que mencionaban una discapacidad recibieron 26% menos respuestas de interés. La brecha fue mayor entre los postulantes con más experiencia y en las empresas pequeñas, no obligadas por la ley estadounidense contra la discriminación. Es decir: la puerta se cerraba antes de la entrevista, sin que nadie hubiera visto trabajar a la persona.",
+"src": "Ameri y otros, 2018 (mismo enlace)."
+},
+{
+"k": "dato",
+"d": "26%",
+"h": "menos respuestas recibieron postulaciones idénticas por el solo hecho de mencionar una discapacidad.",
+"src": "Ameri y otros, ILR Review, 2018 (mismo enlace)."
+},
+{
+"k": "p",
+"h": "¿Tienen fundamento los temores de los empleadores? Una revisión de la investigación hecha por Silvia Bonaccio y su equipo, de la Universidad de Ottawa, comparó las preocupaciones más comunes (costo de los ajustes, productividad, ausencias, reacción de los compañeros) con lo que dicen los estudios: la evidencia no las respalda, y la mayoría de los ajustes cuesta poco o nada.",
+"src": "Silvia Bonaccio y otros, «The Participation of People with Disabilities in the Workplace Across the Employment Cycle: Employer Concerns and Research Evidence», Journal of Business and Psychology, 2020: https://doi.org/10.1007/s10869-018-9602-5"
+},
+{
+"k": "h",
+"h": "Por qué la ley no basta"
+},
+{
+"k": "p",
+"h": "La Ley 21.015 abrió puertas, pero no las suficientes. En 2024 había 11.620 empresas privadas obligadas y solo 4.277 informaron cumplir la cuota del 1%; en el Estado, cerca del 15% de los organismos cumple. Solo alrededor del 1% de las empresas que no cumplen termina multada.",
+"src": "Radio Universidad de Chile, 3 de diciembre de 2025 (mismo enlace)."
+},
+{
+"k": "p",
+"h": "Además, cumplir no siempre significa contratar. Según Fundación Wazú, con datos del Ministerio de Desarrollo Social, solo el 18% de los contratos asociados a la ley corresponde a puestos nuevos; el resto regulariza a personas que ya trabajaban. Y la ley permite medidas alternativas, como donar a una organización, que cumplen la norma sin sumar a nadie al equipo. La Ley 21.690, de 2024, subirá la cuota al 2% solo cuando el 80% de los obligados cumpla el 1%, y limita esas alternativas.",
+"src": "El Mostrador, «Alertan que 3 de cada 4 empresas aún incumple la Ley de Inclusión Laboral en Chile», 6 de mayo de 2026: https://www.elmostrador.cl/agenda-pais/agenda-inclusiva/2026/05/06/alertan-que-3-de-cada-4-empresas-aun-incumple-la-ley-de-inclusion-laboral-en-chile/ · Ley 21.690: https://www.bcn.cl/leychile/navegar?idNorma=1206100"
+},
+{
+"k": "p",
+"h": "Una cuota llena un número, pero no hace que el empleo dure. Para Zondek, la pena o la responsabilidad social pueden abrir la puerta, pero si todo queda en ese gesto, el trabajo no se sostiene: lo que funciona es que, con el tiempo, el equipo se olvide de que la persona tiene una discapacidad.",
+"src": "La Tercera, revista Paula, 3 de diciembre de 2026 (mismo enlace)."
+},
+{
+"k": "h",
+"h": "Qué marca la diferencia"
+},
+{
+"k": "p",
+"h": "Las historias de Digna y Nicole muestran tres cosas que se repiten en la experiencia de las fundaciones: formación pensada para cada persona, alguien que acompañe la llegada al trabajo, y jefaturas que pregunten qué se necesita en vez de suponerlo. Nicole lo dice así: «Encontré muchas personas que vieron cosas que yo no veía en mí». Digna habla de «los pequeños gestos»: poder ir al médico, trabajar desde la casa los días de dolor.",
+"src": "La Tercera, revista Paula, 3 de diciembre de 2026 (mismo enlace)."
+},
+{
+"k": "q",
+"h": "Son los pequeños gestos, las muestras de preocupación de las jefaturas y las consideraciones cotidianas las que me han permitido desenvolverme en un espacio de confianza",
+"who": "Digna, a revista Paula, 2026"
+},
+{
+"k": "p",
+"h": "Ese modelo, formar y acompañar, es el que sigue TACAL desde 1985, cuando empezó con cinco jóvenes en una casa de adobe donada por el Hogar de Cristo en Independencia. Hoy, dice Zondek, tiene egresados con 28 años de carrera en una misma empresa, algunos ascendidos a cargos de jefatura «porque son buenos en lo que hacen, no por ser inclusivos».",
+"src": "Fundación TACAL, línea de tiempo: https://fundaciontacal.cl/nuestra-fundacion/linea-de-tiempo/ · Radio Universidad de Chile, 3 de diciembre de 2025 (mismo enlace)."
+},
+{
+"k": "h",
+"h": "Qué significa para Chile hoy"
+},
+{
+"k": "p",
+"h": "Un empleo estable no es solo un sueldo. Para una persona con discapacidad es independencia económica, el derecho a decidir sobre su vida y, muchas veces, la salida de la pobreza para toda su familia: la discapacidad es más frecuente en los hogares de menores ingresos, y cuando una mujer con discapacidad consigue trabajo, dice Zondek, «esa familia sale del círculo de la pobreza».",
+"src": "Senadis, III Estudio Nacional de la Discapacidad, 2022 (mismo enlace) · La Tercera, revista Paula, 3 de diciembre de 2026 (mismo enlace)."
+},
+{
+"k": "p",
+"h": "Esto ocurre en un mal momento para el trabajo en Chile: el desempleo llegó a 10% en el trimestre agosto-octubre de 2026 y la búsqueda de empleo dura en promedio 8,6 meses. Cuando hay menos puestos, quienes ya enfrentaban prejuicios quedan más atrás. Por eso la inclusión no puede esperar a que la economía mejore: depende de decisiones concretas en cada equipo de trabajo, como abrir un proceso de selección accesible, ofrecer un horario flexible o simplemente preguntar qué hace falta.",
+"src": "El Mercurio, Cuerpo B, pág. 1, «La búsqueda laboral dura más de un año en mayores de 50, y sus expectativas empeoran», 4 de diciembre de 2026 (con datos del INE)."
+}
+],
+"mas": [
+{
+"tipo": "Video",
+"t": "A 9 años de la ley de inclusión laboral: 30% de personas con discapacidad tiene empleo formal",
+"a": "— 24 Horas, TVN",
+"y": "2026, 18 min, en español",
+"d": "Una entrevista que repasa por qué más de la mitad de las empresas obligadas no cumple la ley y cita un estudio de la Universidad Católica según el cual solo un 30% de las personas con discapacidad en edad de trabajar tiene empleo formal; pone en contexto las cifras de esta historia.",
+"u": "https://www.youtube.com/watch?v=2FCFMI0XZIM"
+},
+{
+"tipo": "Video",
+"t": "Las voces de la deuda de la inclusión laboral: una tarea pendiente en Chile",
+"a": "— CHV Noticias",
+"y": "2024, 10 min, en español",
+"d": "Un reportaje con personas con discapacidad que buscan trabajo y cuentan qué encuentran en las empresas; son las mismas puertas cerradas que vivió Nicole.",
+"u": "https://www.youtube.com/watch?v=GTPOMactnOo"
+},
+{
+"tipo": "Video",
+"t": "Más de 800 mil personas en Chile sufren fibromialgia",
+"a": "— Teletrece",
+"y": "2026, 11 min, en español",
+"d": "Una nota sobre una condición que no se ve; ayuda a entender lo que vive Digna y por qué la flexibilidad le permitió seguir trabajando.",
+"u": "https://www.youtube.com/watch?v=0lpI2f-Z3P4"
+},
+{
+"tipo": "Video",
+"t": "I'm not your inspiration, thank you very much",
+"a": "— Stella Young, TEDxSydney",
+"y": "2014, 9 min, en inglés con subtítulos",
+"d": "La periodista australiana explica por qué ver a las personas con discapacidad como «inspiración» es otra forma de no verlas como iguales; es la misma idea de Zondek cuando dice que la pena dura un ratito.",
+"u": "https://www.ted.com/talks/stella_young_i_m_not_your_inspiration_thank_you_very_much"
+},
+{
+"tipo": "Libro",
+"t": "Nothing About Us Without Us: Disability Oppression and Empowerment",
+"a": "— James I. Charlton",
+"y": "1998",
+"d": "El libro que popularizó el lema «Nada sobre nosotros sin nosotros» y cuenta cómo las personas con discapacidad pasaron de ser objeto de caridad a exigir derechos, entre ellos el trabajo.",
+"u": "https://openlibrary.org/works/OL2622186W"
+},
+{
+"tipo": "Estudio",
+"t": "The Disability Employment Puzzle: A Field Experiment on Employer Hiring Behavior",
+"a": "— Mason Ameri y otros",
+"y": "2018",
+"d": "El experimento con 6.016 postulaciones idénticas que mostró que mencionar una discapacidad reduce en 26% las respuestas de los empleadores.",
+"u": "https://doi.org/10.1177/0019793917717474"
+},
+{
+"tipo": "Estudio",
+"t": "The Participation of People with Disabilities in the Workplace Across the Employment Cycle: Employer Concerns and Research Evidence",
+"a": "— Silvia Bonaccio y otros",
+"y": "2020",
+"d": "Revisa uno por uno los temores de los empleadores frente a lo que muestra la investigación; sirve para responder a quien dice que contratar a una persona con discapacidad es caro o arriesgado.",
+"u": "https://doi.org/10.1007/s10869-018-9602-5"
+},
+{
+"tipo": "Informe",
+"t": "Informe mundial sobre la discapacidad",
+"a": "— Organización Mundial de la Salud y Banco Mundial",
+"y": "2011",
+"d": "La revisión mundial de las barreras que enfrentan las personas con discapacidad, con un capítulo sobre trabajo y empleo; da el marco internacional de las cifras chilenas.",
+"u": "https://www.who.int/publications/i/item/9789241564182"
+},
+{
+"tipo": "Informe",
+"t": "III Estudio Nacional de la Discapacidad",
+"a": "— Senadis",
+"y": "2022",
+"d": "La encuesta oficial sobre discapacidad en Chile; de ahí salen las cifras de prevalencia y participación laboral de esta historia.",
+"u": "https://www.senadis.gob.cl/pag/693/2004/iii_estudio_nacional_de_la_discapacidad"
+}
+],
+"tags": [
+"#discapacidad",
+"#inclusionlaboral",
+"#trabajo",
+"#mujeres",
+"#fundaciones",
+"#empleo",
+"#historias",
+"#díadeladiscapacidad",
+"#fibromialgia",
+"#ajustesrazonables",
+"#ley21015",
+"#autonomía",
+"#discapacidadinvisible"
+],
+"historia": {
+"p": [
+"Nicole tiene 38 años. A los 17 sufrió un accidente cerebrovascular que le dejó secuelas motoras; después vino una depresión y le costó volver a confiar en sus capacidades. Años más tarde, ya con experiencia y capacitada, salió a buscar trabajo, pero las empresas no la llamaban. Llegó a la Fundación TACAL: «Encontré muchas personas que vieron cosas que yo no veía en mí». Tiene dos hijos y un trabajo de veinte horas a la semana ya no le alcanzaba, así que volvió a estudiar, se formó como asistente contable y hoy es asistente administrativa en una consultora. «Mi meta es llegar al departamento de contabilidad».",
+"En el mismo reportaje aparece Digna, de 49 años, con fibromialgia, que lleva un año y cuatro meses como asistente administrativa: «Son los pequeños gestos, las muestras de preocupación de las jefaturas y las consideraciones cotidianas las que me han permitido desenvolverme en un espacio de confianza».",
+"Antes de publicar el post 3, avisar a Nicole a través de la revista Paula o de Fundación TACAL."
+],
+"src": "La Tercera, revista Paula, Karen Vera, 3 de diciembre de 2026 (mismo enlace). El reportaje solo da sus nombres de pila.",
+"extra": ""
+},
+"ideas": [
+"Preguntar en tu trabajo cuántas personas con discapacidad trabajan ahí y qué falta para que sean más.",
+"Mandarle a quien busca trabajo la postulación de una fundación de inclusión laboral.",
+"Proponer en tu equipo que las ofertas de trabajo y las entrevistas sean accesibles.",
+"Acompañar como mentor a alguien que se está formando para su primer trabajo."
+],
+"quePaso": [
+"La revista Paula de La Tercera publicó el 3 de diciembre de 2026, Día Internacional de las Personas con Discapacidad, un reportaje sobre dos mujeres con discapacidad que encontraron trabajo. Digna, de 49 años, tiene fibromialgia: hubo un año en que no quería levantarse de la cama; hoy es asistente administrativa en una empresa de seguridad y estudia Administración de Empresas. Puede trabajar desde su casa los días de dolor porque su jefatura acordó con ella cómo organizar el trabajo. Nicole, de 38, tuvo un accidente cerebrovascular a los 17 que le dejó secuelas motoras; después de una depresión volvió a estudiar, se formó como asistente contable y hoy es asistente administrativa en una consultora. Las dos pasaron por la Fundación TACAL, que forma y acompaña a personas con discapacidad en su llegada al trabajo.",
+"El reportaje cita el III Estudio Nacional de la Discapacidad (2022): el 43,9% de los adultos con discapacidad trabaja o busca empleo, frente al 68% de quienes no tienen discapacidad; entre las mujeres con discapacidad la cifra baja a 39,7% y entre quienes tienen discapacidad severa, a 35,6%. Andrea Zondek, presidenta y fundadora de TACAL, dice que la pena o la caridad pueden abrir una puerta, pero no sostienen un empleo: «La pena dura un ratito»."
+],
+"origen": "La Tercera, revista Paula, «Discapacidad y trabajo: mujeres que desafían la idea de que siempre dependerán de otros», Karen Vera, 3 de diciembre de 2026: https://www.latercera.com/paula/noticia/discapacidad-y-trabajo-mujeres-que-desafian-la-idea-de-que-siempre-dependeran-de-otros/",
+"iso": "2026-12-04"
+},
 {
 "id": "bomberos-voluntarios",
 "post": "bomberos-2026-12-03",
@@ -21,7 +330,7 @@ window.MU_NEWS=[
 "prevención",
 "socorro"
 ],
-"titulo": "Llegan sin sueldo",
+"titulo": "Bomberos por vocación",
 "img": "https://images.pexels.com/photos/19832604/pexels-photo-19832604.jpeg?auto=compress&cs=tinysrgb&w=1600",
 "img2": "https://images.pexels.com/photos/6547472/pexels-photo-6547472.jpeg?auto=compress&cs=tinysrgb&w=1600",
 "img3": "https://images.pexels.com/photos/19832610/pexels-photo-19832610.jpeg?auto=compress&cs=tinysrgb&w=1600",

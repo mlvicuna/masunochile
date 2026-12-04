@@ -5,6 +5,13 @@
    faq   = 3 o 4 preguntas propias de esta historia, con los temores y dudas de quien la lee; respuesta en 2 o 3 frases, directa y seria.
    La mantiene la tarea diaria (paso 9). Ver INSTRUCCIONES.md. */
 window.MU_ACCION={
+'discapacidad-y-trabajo':{resumen:'En Chile, 2,7 millones de adultos viven con alguna discapacidad, y solo el 43,9% trabaja o busca empleo, frente al 68% de quienes no tienen discapacidad; entre las mujeres, el 39,7% (Senadis, 2022). Muchas tienen la formación y las ganas, pero las puertas se cierran antes de la entrevista. Importa porque un empleo estable les da independencia y, muchas veces, saca de la pobreza a toda su familia.',
+ hoy:'Pregunta en tu trabajo cuántas personas con discapacidad trabajan ahí y qué falta.',
+ ideas:['Comparte una postulación de inclusión laboral','Propón entrevistas y ofertas accesibles','Acompaña como mentor a quien se forma','Pide que tu empresa sume a alguien'],
+ faq:[['¿No es más caro contratar a una persona con discapacidad?','La investigación muestra que la mayoría de los ajustes cuesta poco o nada: un horario flexible, instrucciones por escrito, un escritorio a otra altura. Lo que más pesa es el prejuicio, no el costo. Las fundaciones de inclusión laboral además acompañan a la empresa en el proceso.'],
+  ['¿Y si no sé cómo tratar a una persona con discapacidad en mi equipo?','Pregúntale, igual que a cualquier compañero: qué necesita para hacer bien su trabajo. No hace falta saberlo todo de antemano. Evita la lástima y los elogios exagerados; trátala como a una colega más.'],
+  ['¿Una discapacidad que no se ve, como la fibromialgia, también cuenta?','Sí. Hay condiciones que no se notan y que limitan el día a día, como el dolor crónico o algunas de salud mental. En Chile, la Ley 21.531 protege a las personas con fibromialgia de la discriminación. Muchas veces lo que necesitan es flexibilidad en los días malos.'],
+  ['Conozco a alguien con discapacidad que busca trabajo. ¿Dónde lo mando?','A fundaciones que forman y acompañan gratis, como TACAL, Descúbreme o Wazú: tienen formularios de postulación y bolsas de trabajo inclusivas. Ofrécele ayuda para llenar el formulario o acompañarlo a la primera entrevista.']]},
 'bomberos-voluntarios':{resumen:'En Chile, 57.939 voluntarias y voluntarios atienden las emergencias sin recibir sueldo: en 2024 fueron 171.022, unas 469 al día, entre incendios, choques, rescates y fugas de gas (Bomberos de Chile, Memoria 2024). Pero en 2024 los nuevos ingresos cayeron 68%. Importa porque Bomberos depende de la comunidad: de quienes se suman, de quienes los financian y de quienes no les dan trabajo evitable.',
  hoy:'Busca la compañía de bomberos de tu comuna y pregunta cómo hacerte socio.',
  ideas:['Guarda el 132 en tu celular','No quemes basura ni pastizales','Avisa tu ruta antes del cerro','Postula como voluntario desde los 18'],
@@ -126,7 +133,7 @@ window.MU_ACCION={
 'orientacion-jovenes':{resumen:'Más de la mitad de los jóvenes siente que el colegio no los prepara para su futuro laboral, y muchos no conocen a nadie que trabaje en lo que les gustaría. Importa porque el talento está repartido de forma pareja, pero los contactos no: un adulto que le muestra el camino a un joven puede cambiar hacia dónde va.',
  hoy:'Ofrécele un café a un joven y cuéntale cómo llegaste a lo que haces.',
  ideas:['Revísale el currículum','Hazle una entrevista de práctica','Muéstrale tu lugar de trabajo','Sé mentor durante un año'],
- faq:[['¿Y si mi trabajo no es interesante?','Para alguien que no conoce a nadie en ese mundo, lo es. Saber cómo es un día normal de una pega vale más que cualquier folleto.'],
+ faq:[['¿Y si mi trabajo no es interesante?','Para alguien que no conoce a nadie en ese mundo, lo es. Saber cómo es un día normal en un trabajo vale más que cualquier folleto.'],
   ['¿No tengo que ser experto para orientar?','No. Lo que más sirve es contar tu camino real, con los errores incluidos, y escuchar más de lo que hablas.'],
   ['¿Cuánto tiempo pide ser mentor?','Depende del programa, pero suele ser una conversación al mes durante un año. Lo importante es no desaparecer a mitad de camino.']]},
 'violencia-mujer':{resumen:'El 85% de las mujeres en Chile ha vivido alguna forma de violencia, pero cuatro de cada diez no la reconocen como tal, y muchas no saben dónde pedir ayuda. Importa porque lo que no se nombra no se puede salir: una amiga que escucha, cree y conoce la ruta de ayuda puede ser el primer paso.',
@@ -201,7 +208,7 @@ window.MU_ACCION={
  hoy:'Preséntale a alguien que busca trabajo una persona de tu red.',
  ideas:['Reenvía ofertas de trabajo','Revisa un currículum','Recomienda a alguien','Sé mentor en una fundación'],
  faq:[['¿De verdad sirve presentarle gente?','Sí. La investigación muestra que muchos trabajos se consiguen por conocidos más lejanos, no por los amigos cercanos.'],
-  ['¿Qué le digo a alguien que está sin trabajo?','Pregúntale cómo está, no solo si encontró algo. Perder la pega pega en el ánimo, no solo en la plata.'],
+  ['¿Qué le digo a alguien que está sin trabajo?','Pregúntale cómo está, no solo si encontró algo. Perder el trabajo golpea el ánimo, no solo en la plata.'],
   ['¿Y si recomiendo a alguien y le va mal?','Recomienda por lo que conoces de esa persona y dilo así. Abrir una puerta no te hace responsable de todo lo que pase después.']]},
 'cancer-infantil':{resumen:'Muchos niños con cáncer de regiones tienen que tratarse lejos de su casa, a veces por meses, junto a un familiar que deja todo para acompañarlos. Casa Familia los recibe con techo, comida y contención. Importa porque nadie debería enfrentar un cáncer infantil sin un lugar donde quedarse.',
  hoy:'Agenda una donación de sangre cerca tuyo.',

@@ -2160,14 +2160,14 @@ Cada vez que le compras a alguien como Elizabeth, ese sueño queda más cerca. �
     },
     {
      "c": "ink",
-     "h": "<div class=\"k\">3. Pedir intérprete.</div><div class=\"gap\"></div><div class=\"m\">En la reunión de apoderados, en el evento del barrio, en la charla de la pega. Que alguien pregunte ya cambia las cosas.</div>"
+     "h": "<div class=\"k\">3. Pedir intérprete.</div><div class=\"gap\"></div><div class=\"m\">En la reunión de apoderados, en el evento del barrio, en la charla del trabajo. Que alguien pregunte ya cambia las cosas.</div>"
     },
     {
      "c": "blue",
      "h": "<div class=\"k\">Dónde aprender, con quién:</div><div class=\"gap\"></div><div class=\"m o\">en el link de la bio.</div>"
     }
    ],
-   "cap": "Verdadero o falso: la lengua de señas es igual en todo el mundo.\n\nFalso. Cada país tiene la suya. La lengua de señas chilena (LSCh) tiene su propia gramática y es lengua oficial de las personas sordas por ley desde 2021.\n\nTres maneras de empezar a hablarla:\n1. Saludar: hola, ¿cómo estás?, gracias. Con eso una persona sorda ya sabe que la quieres conocer.\n2. Hacer un curso, mejor si lo enseñan personas sordas: así aprendes la lengua y la cultura que viene con ella.\n3. Pedir intérprete en la reunión de apoderados, en el evento del barrio o en la charla de la pega. Que alguien pregunte ya cambia las cosas.\n\nDónde aprender y con quién: en el link de la bio.\n\n#lenguadeseñas #LSCh #culturasorda #MásUno"
+   "cap": "Verdadero o falso: la lengua de señas es igual en todo el mundo.\n\nFalso. Cada país tiene la suya. La lengua de señas chilena (LSCh) tiene su propia gramática y es lengua oficial de las personas sordas por ley desde 2021.\n\nTres maneras de empezar a hablarla:\n1. Saludar: hola, ¿cómo estás?, gracias. Con eso una persona sorda ya sabe que la quieres conocer.\n2. Hacer un curso, mejor si lo enseñan personas sordas: así aprendes la lengua y la cultura que viene con ella.\n3. Pedir intérprete en la reunión de apoderados, en el evento del barrio o en la charla del trabajo. Que alguien pregunte ya cambia las cosas.\n\nDónde aprender y con quién: en el link de la bio.\n\n#lenguadeseñas #LSCh #culturasorda #MásUno"
   },
   {
    "tipo": "Una historia",
@@ -2450,10 +2450,10 @@ Cada vez que le compras a alguien como Elizabeth, ese sueño queda más cerca. �
     },
     {
      "c": "orange",
-     "h": "<div class=\"k\">Afuera la espera la pregunta más difícil: quién le va a dar trabajo.</div><div class=\"gap\"></div><div class=\"m o\">Piensa en tu pega: ¿quién decide ahí las contrataciones? Quienes acompañan la salida, en la bio.</div>"
+     "h": "<div class=\"k\">Afuera la espera la pregunta más difícil: quién le va a dar trabajo.</div><div class=\"gap\"></div><div class=\"m o\">Piensa en tu trabajo: ¿quién decide ahí las contrataciones? Quienes acompañan la salida, en la bio.</div>"
     }
    ],
-   "cap": "Geraldine Naranjo dejó el colegio en primero medio para cuidar a su hijo. Lo terminó en la cárcel.\n\nTiene 32 años y pasó siete meses en la cárcel de mujeres de San Miguel, imputada por tráfico de drogas. En el quinto piso de un módulo funciona la Escuela Hugo Morales Bizama. «Yo nunca pude estudiar estando libre», le contó a The Clinic: tenía hijos y tenía que trabajar. «Ir a estudiar me daba ánimo. Me hacía sentir más libre».\n\nHoy termina cuarto medio desde su casa, con arresto domiciliario y tres hijos. Promedio 6,4. Afuera la espera la pregunta más difícil: quién le va a dar trabajo.\n\nPiensa en tu pega: ¿quién decide ahí las contrataciones? Quienes acompañan la salida, en el link de la bio.\n\n#reinserción #educación #historias #MásUno"
+   "cap": "Geraldine Naranjo dejó el colegio en primero medio para cuidar a su hijo. Lo terminó en la cárcel.\n\nTiene 32 años y pasó siete meses en la cárcel de mujeres de San Miguel, imputada por tráfico de drogas. En el quinto piso de un módulo funciona la Escuela Hugo Morales Bizama. «Yo nunca pude estudiar estando libre», le contó a The Clinic: tenía hijos y tenía que trabajar. «Ir a estudiar me daba ánimo. Me hacía sentir más libre».\n\nHoy termina cuarto medio desde su casa, con arresto domiciliario y tres hijos. Promedio 6,4. Afuera la espera la pregunta más difícil: quién le va a dar trabajo.\n\nPiensa en tu trabajo: ¿quién decide ahí las contrataciones? Quienes acompañan la salida, en el link de la bio.\n\n#reinserción #educación #historias #MásUno"
   }
  ],
  "stories": [
@@ -3642,7 +3642,7 @@ Cada vez que le compras a alguien como Elizabeth, ese sueño queda más cerca. �
  "fecha": "2026-12-03",
  "dia": "Jue 3 dic",
  "hl": "Comunidad",
- "titulo": "Llegan sin sueldo",
+ "titulo": "Bomberos por vocación",
  "sub": "El Mercurio, Cuerpo A, pág. 2, Cartas, «Antenoche balazos, ayer sirenas», Andrea Huneeus Vergara, jueves 3 de diciembre de 2026; La Tercera, «Turistas suizo y neerlandés deberán donar $10 millones cada uno a Bomberos tras usar cocinillas en Torres del Paine», 1 de diciembre de 2026",
  "tema": "medio-ambiente",
  "subtema": "incendios-y-emergencias",
@@ -3760,8 +3760,142 @@ Cada vez que le compras a alguien como Elizabeth, ese sueño queda más cerca. �
   },
   {
    "c": "ink",
-   "h": "<div class=\"k\">Llegan sin sueldo</div><div class=\"link\">🔗 Cómo apoyarlos o sumarte</div>",
+   "h": "<div class=\"k\">Bomberos por vocación</div><div class=\"link\">🔗 Cómo apoyarlos o sumarte</div>",
    "note": "<b>Sticker de enlace</b> a la historia en la web (Medio ambiente → Incendios y emergencias)."
+  }
+ ]
+},
+
+/* ===== Viernes 4 de diciembre de 2026 ===== */
+{
+ "id": "discapacidad-trabajo-2026-12-04",
+ "fecha": "2026-12-04",
+ "dia": "Vie 4 dic",
+ "hl": "Inclusión",
+ "titulo": "Capacidad, no caridad",
+ "sub": "La Tercera, revista Paula, «Discapacidad y trabajo: mujeres que desafían la idea de que siempre dependerán de otros», Karen Vera, 3 de diciembre de 2026 (Día Internacional de las Personas con Discapacidad)",
+ "tema": "trabajo",
+ "subtema": "inclusion-laboral",
+ "publicar": true,
+ "posts": [
+  {
+   "tipo": "La noticia",
+   "slides": [
+    {
+     "c": "photo",
+     "img": "https://images.pexels.com/photos/7495965/pexels-photo-7495965.jpeg?auto=compress&cs=tinysrgb&w=1200",
+     "pos": "center 35%",
+     "tint": 1,
+     "h": "<div class=\"eb\">Mini test</div><div class=\"k\">3 preguntas sobre trabajo y discapacidad en Chile.</div><div class=\"gap\"></div><div class=\"m\">Contesta antes de deslizar.</div><div class=\"swipe\">→</div>"
+    },
+    {
+     "c": "ink",
+     "h": "<div class=\"m\">1</div><div class=\"gap\"></div><div class=\"k\">¿Cuántos adultos en Chile viven con alguna discapacidad?</div><div class=\"gap\"></div><div class=\"m\">a) 1 de cada 20<br>b) 1 de cada 6</div>"
+    },
+    {
+     "c": "cream",
+     "h": "<div class=\"num\">1 de 6</div><div class=\"gap\"></div><div class=\"m\">Son 2,7 millones de adultos: el 17,6%. Más mujeres que hombres.</div><div class=\"gap\"></div><div class=\"s\">Senadis, III Estudio Nacional de la Discapacidad, 2022.</div>"
+    },
+    {
+     "c": "white",
+     "h": "<div class=\"m\">2</div><div class=\"gap\"></div><div class=\"k\">¿Cuántos de ellos trabajan o buscan trabajo?</div><div class=\"gap\"></div><div class=\"num\">44%</div><div class=\"m\">Entre quienes no tienen discapacidad, 68%. Entre las mujeres con discapacidad, 40%.</div><div class=\"gap\"></div><div class=\"s\">III Estudio Nacional de la Discapacidad, 2022, citado por Paula.</div>"
+    },
+    {
+     "c": "ink",
+     "h": "<div class=\"m\">3</div><div class=\"gap\"></div><div class=\"k\">Digna tiene fibromialgia. ¿Qué necesitó para seguir trabajando?</div><div class=\"gap\"></div><div class=\"m\">Poder trabajar desde su casa los días de dolor. Y una jefatura que preguntara qué necesitaba.</div>"
+    },
+    {
+     "c": "orange",
+     "h": "<div class=\"eb\">Haz esto hoy</div><div class=\"m\">Pregunta en tu trabajo cuántas personas con discapacidad trabajan ahí, y qué falta para que sean más.</div>"
+    },
+    {
+     "c": "blue",
+     "h": "<div class=\"k\">Capacidad, no caridad.</div><div class=\"gap\"></div><div class=\"m o\">Quiénes forman y acompañan a quien busca trabajo: link en la bio.</div>"
+    }
+   ],
+   "cap": "Mini test: 3 preguntas sobre trabajo y discapacidad en Chile. Contesta antes de deslizar.\n\n1. ¿Cuántos adultos en Chile viven con alguna discapacidad? 1 de cada 6: son 2,7 millones, el 17,6% (Senadis, III Estudio Nacional de la Discapacidad, 2022).\n\n2. ¿Cuántos de ellos trabajan o buscan trabajo? El 44%, frente al 68% de quienes no tienen discapacidad. Entre las mujeres con discapacidad, el 40%.\n\n3. Digna tiene fibromialgia. ¿Qué necesitó para seguir trabajando? Poder trabajar desde su casa los días de dolor, y una jefatura que le preguntara qué necesitaba. «Son los pequeños gestos», le contó a la revista Paula.\n\nHaz esto hoy: pregunta en tu trabajo cuántas personas con discapacidad trabajan ahí, y qué falta para que sean más.\n\nCapacidad, no caridad. Quiénes forman y acompañan a quien busca trabajo, en el link de la bio.\n\n#discapacidad #inclusionlaboral #trabajo #mujeres #MásUno"
+  },
+  {
+   "tipo": "Quién lo está haciendo",
+   "slides": [
+    {
+     "c": "photo",
+     "img": "https://images.pexels.com/photos/7495226/pexels-photo-7495226.jpeg?auto=compress&cs=tinysrgb&w=1200",
+     "pos": "center 40%",
+     "h": "<div class=\"eb\">Quién lo está haciendo</div><div class=\"k\">«La pena dura un ratito».</div><div class=\"gap\"></div><div class=\"m\">Lo que sí dura es un trabajo. Una fundación lleva 40 años probándolo.</div><div class=\"swipe\">→</div>"
+    },
+    {
+     "c": "cream",
+     "h": "<div class=\"k\">Fundación TACAL.</div><div class=\"gap\"></div><div class=\"m\">Forma gratis para el trabajo a personas con discapacidad y las acompaña hasta que consiguen empleo, y también después.</div>"
+    },
+    {
+     "c": "ink",
+     "h": "<div class=\"num\">5</div><div class=\"gap\"></div><div class=\"m\">jóvenes fueron los primeros, en 1985, en una casa de adobe donada por el Hogar de Cristo en Independencia. En 1989 llegó el primer contrato.</div><div class=\"gap\"></div><div class=\"s\">Fundación TACAL, línea de tiempo.</div>"
+    },
+    {
+     "c": "white",
+     "h": "<div class=\"qt\">«No es caridad contratar a personas con discapacidad, es capacidad».</div><div class=\"gap\"></div><div class=\"s\">Andrea Zondek, presidenta de TACAL, a Radio U. de Chile, 2025. Tienen egresados con 28 años de carrera en una misma empresa.</div>"
+    },
+    {
+     "c": "orange",
+     "h": "<div class=\"k\">Cómo sumarte.</div><div class=\"gap\"></div><div class=\"m\">Si tienes discapacidad y más de 18 años, puedes postular. Si no, mándale la postulación a quien la necesite.</div>"
+    },
+    {
+     "c": "blue",
+     "h": "<div class=\"k\">Un sueldo propio cambia la economía de una casa entera.</div><div class=\"gap\"></div><div class=\"m o\">La postulación y otras fundaciones que acompañan: link en la bio.</div>"
+    }
+   ],
+   "cap": "«La pena dura un ratito». Lo dice Andrea Zondek, presidenta de la Fundación TACAL, que lleva más de 40 años abriendo puertas de trabajo a personas con discapacidad.\n\nTACAL forma gratis para el trabajo a personas con discapacidad y las acompaña hasta que consiguen empleo, y también después. Empezó en 1985 con cinco jóvenes, en una casa de adobe donada por el Hogar de Cristo en Independencia; en 1989 llegó el primer contrato.\n\n«No es caridad contratar a personas con discapacidad, es capacidad», dice Zondek. Tienen egresados con 28 años de carrera en una misma empresa.\n\nCómo sumarte: si tienes discapacidad y más de 18 años, puedes postular. Si no, mándale la postulación a quien la necesite.\n\nUn sueldo propio cambia la economía de una casa entera. La postulación y otras fundaciones que acompañan, en el link de la bio.\n\n#inclusionlaboral #discapacidad #fundaciones #empleo #MásUno"
+  },
+  {
+   "tipo": "Una historia",
+   "slides": [
+    {
+     "c": "photo",
+     "img": "https://images.pexels.com/photos/8297043/pexels-photo-8297043.jpeg?auto=compress&cs=tinysrgb&w=1200",
+     "pos": "center 30%",
+     "h": "<div class=\"eb\">Una historia</div><div class=\"k\">A los 17 tuvo un accidente cerebrovascular.</div><div class=\"gap\"></div><div class=\"m\">A los 38, Nicole quiere llegar al departamento de contabilidad.</div><div class=\"swipe\">→</div>"
+    },
+    {
+     "c": "cream",
+     "h": "<div class=\"k\">Después vino la depresión.</div><div class=\"gap\"></div><div class=\"m\">Le quedaron secuelas motoras y le costó volver a confiar en sí misma. Años después, ya capacitada, buscó trabajo. Las empresas no la llamaban.</div>"
+    },
+    {
+     "c": "ink",
+     "h": "<div class=\"qt\">«Encontré muchas personas que vieron cosas que yo no veía en mí».</div><div class=\"gap\"></div><div class=\"s\">Nicole, a revista Paula (La Tercera), diciembre de 2026.</div>"
+    },
+    {
+     "c": "white",
+     "h": "<div class=\"k\">Veinte horas no alcanzaban.</div><div class=\"gap\"></div><div class=\"m\">Tiene dos hijos y necesitaba jornada completa. Volvió a estudiar y se formó como asistente contable.</div>"
+    },
+    {
+     "c": "cream",
+     "h": "<div class=\"k\">Hoy trabaja en una consultora.</div><div class=\"gap\"></div><div class=\"m\">Es asistente administrativa. «Mi meta es llegar al departamento de contabilidad».</div>"
+    },
+    {
+     "c": "orange",
+     "h": "<div class=\"k\">Alguien vio lo que ella no veía.</div><div class=\"gap\"></div><div class=\"m o\">¿Qué talento le estás pasando por alto a alguien cercano? Dónde hay apoyo: link en la bio.</div>"
+    }
+   ],
+   "cap": "A los 17, Nicole tuvo un accidente cerebrovascular que le dejó secuelas motoras. Después vino una depresión, y le costó volver a confiar en sus capacidades.\n\nAños más tarde, ya capacitada y con experiencia, salió a buscar trabajo. Las empresas no la llamaban. Llegó a la Fundación TACAL: «Encontré muchas personas que vieron cosas que yo no veía en mí», le contó a la revista Paula.\n\nTiene dos hijos, y un trabajo de veinte horas no alcanzaba. Volvió a estudiar, se formó como asistente contable y hoy es asistente administrativa en una consultora. «Mi meta es llegar al departamento de contabilidad».\n\nAlguien vio lo que ella no veía. ¿Qué talento le estás pasando por alto a alguien cercano? Dónde hay apoyo, en el link de la bio.\n\n#discapacidad #historias #inclusionlaboral #mujeres #MásUno"
+  }
+ ],
+ "stories": [
+  {
+   "c": "ink",
+   "h": "<div class=\"k\">¿Cuántos adultos en Chile tienen alguna discapacidad?</div><div class=\"poll\"><div>1 de cada 20</div><div>1 de cada 6</div></div>",
+   "note": "<b>Encuesta.</b> Abre la conversación antes del post 1 (la respuesta correcta es «1 de cada 6»)."
+  },
+  {
+   "c": "cream",
+   "light": 1,
+   "h": "<div class=\"ask\"><b>¿Trabaja alguna persona con discapacidad en tu equipo?</b><span>Cuéntanos…</span></div>",
+   "note": "<b>Caja de preguntas.</b> Las respuestas sirven para un post de experiencias reales."
+  },
+  {
+   "c": "ink",
+   "h": "<div class=\"k\">Capacidad, no caridad</div><div class=\"link\">🔗 Quiénes acompañan a quien busca trabajo</div>",
+   "note": "<b>Sticker de enlace</b> a la historia en la web (Trabajo → Inclusión laboral)."
   }
  ]
 }

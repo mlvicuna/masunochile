@@ -5,6 +5,19 @@
    de y por = la reseña, que se muestra como un solo párrafo, sin etiquetas: de = qué muestra (1-2 frases); por = por qué está en esta historia (1 frase).
    Todos llevan reseña, también los de TED. Comprueba cada id antes de agregarlo (ver INSTRUCCIONES.md). */
 window.MU_VIDEOS={
+'discapacidad-y-trabajo':[
+ {p:'youtube',id:'2FCFMI0XZIM',t:'A 9 años de la ley de inclusión laboral: 30% de personas con discapacidad tiene empleo formal',a:'24 Horas, TVN',y:'2026',dur:'18 min',lang:'En español',
+  de:'Una entrevista que repasa por qué más de la mitad de las empresas obligadas no cumple la Ley de Inclusión Laboral y cita un estudio de la Universidad Católica: solo un 30% de las personas con discapacidad en edad de trabajar tiene empleo formal.',
+  por:'Pone en contexto las cifras de esta historia.'},
+ {p:'youtube',id:'GTPOMactnOo',t:'Las voces de la deuda de la inclusión laboral: una tarea pendiente en Chile',a:'CHV Noticias',y:'2024',dur:'10 min',lang:'En español',
+  de:'Un reportaje con personas con discapacidad que buscan trabajo y cuentan qué encuentran en las empresas.',
+  por:'Son las mismas puertas cerradas que vivió Nicole antes de llegar a TACAL.'},
+ {p:'youtube',id:'0lpI2f-Z3P4',t:'Más de 800 mil personas en Chile sufren fibromialgia',a:'Teletrece',y:'2026',dur:'11 min',lang:'En español',
+  de:'Una nota sobre la fibromialgia en Chile, una condición que no se ve.',
+  por:'Ayuda a entender lo que vive Digna y por qué la flexibilidad le permitió seguir trabajando.'},
+ {p:'ted',id:'stella_young_i_m_not_your_inspiration_thank_you_very_much',t:'I\'m not your inspiration, thank you very much',a:'Stella Young · TEDxSydney',y:'2014',dur:'9 min',lang:'En inglés, con subtítulos',
+  de:'La periodista australiana Stella Young, que usaba silla de ruedas, explica por qué tratar a las personas con discapacidad como «inspiración» es otra forma de no verlas como iguales.',
+  por:'Es la misma idea de Andrea Zondek cuando dice que la pena dura un ratito.'}],
 'bomberos-voluntarios':[
  {p:'youtube',id:'glLCQ81XETE',t:'Un día con Bomberos de Chile: Las labores extremas de los voluntarios en las emergencias',a:'Meganoticias',y:'2025',dur:'5 min',lang:'En español',
   de:'Un reportaje que acompaña a voluntarios de Bomberos durante sus turnos y las emergencias a las que acuden.',
