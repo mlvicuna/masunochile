@@ -1,0 +1,538 @@
+/* +1 la minga social · web-minga
+   Una sola página con rutas por hash, para que funcione abierta con doble clic y en GitHub Pages.
+   #/                inicio
+   #/temas           todas las áreas y temas
+   #/tema/<id>       tema
+   #/area/<id>       área
+   #/noticias        noticias (filtro ?tema=)
+   #/noticia/<id>    noticia
+   #/buscar?q=       buscador */
+(function(){
+  'use strict';
+  var D = window.TEMA_DATA || {};
+  var AREAS = window.AREAS || [];
+  var LISTA = window.TEMAS_LISTA || [];
+  var NOTICIAS = (window.NOTICIAS || []).slice().sort(function(a,b){ return a.iso < b.iso ? 1 : -1; });
+  var main = document.getElementById('principal');
+  var barraHoy = document.getElementById('barraHoy');
+  var observadores = [];
+
+  /* ---------- utilidades ---------- */
+  function esc(s){ return String(s == null ? '' : s).replace(/[&<>"']/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]; }); }
+  function norm(s){ return String(s||'').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,''); }
+  var MESES = ['enero','febrero','marzo','abril','mayo','junio','julio','agosto','septiembre','octubre','noviembre','diciembre'];
+  function fecha(iso){ var p = iso.split('-'); return (+p[2]) + ' de ' + MESES[+p[1]-1] + ' de ' + p[0]; }
+  function area(id){ return AREAS.find(function(a){ return a.id === id; }); }
+  function tema(id){ return LISTA.find(function(t){ return t.id === id; }); }
+  function listo(id){ return !!D[id]; }
+  function colorTema(id){ var d = D[id]; if (d && d.color) return d.color; var t = tema(id); return t ? area(t.areas[0]).c : 'coral'; }
+  function noticiasDe(id){ return NOTICIAS.filter(function(n){ return n.temas.indexOf(id) > -1; }); }
+  function dominio(u){ try { return new URL(u).hostname.replace(/^www\./,''); } catch(e){ return u; } }
+
+  var ICO = {
+    flecha: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg>',
+    check: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>',
+    play: '<svg viewBox="0 0 10 10" aria-hidden="true"><path d="M2 1l7 4-7 4z"/></svg>',
+    libro: '<svg viewBox="0 0 10 10" aria-hidden="true"><path d="M1 1.5h3.2c.5 0 .8.3.8.8V9c0-.4-.3-.7-.8-.7H1zM9 1.5H5.8c-.5 0-.8.3-.8.8V9c0-.4.3-.7.8-.7H9z"/></svg>',
+    doc: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 2.5h8l4 4v15H6z"/><path d="M14 2.5v4h4M9 11h6M9 14.5h6M9 18h4"/></svg>',
+    informe: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 2.5h8l4 4v15H6z"/><path d="M14 2.5v4h4M9.5 18v-3M12 18v-6M14.5 18v-4.5"/></svg>',
+    guia: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3.5h14v17H5z"/><path d="M8 8.5l1.5 1.5L12 7.5M8 14l1.5 1.5L12 13M14 9h2.5M14 14.5h2.5"/></svg>',
+    columna: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20.5l3.5-.8L19 8.2 15.8 5 4.3 16.5z"/><path d="M13.8 7l3.2 3.2"/></svg>',
+    tomo: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 5c3-1 6.5-1 9.5 1 3-2 6.5-2 9.5-1v14c-3-1-6.5-1-9.5 1-3-2-6.5-2-9.5-1z"/><path d="M12 6v14"/></svg>',
+    lupa: '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg>'
+  };
+
+  /* ---------- estado de acciones (se guarda solo en este navegador) ---------- */
+  function hechas(id){ try { return JSON.parse(localStorage.getItem('minga-hoy-' + id)) || []; } catch(e){ return []; } }
+  function guardar(id, arr){ try { localStorage.setItem('minga-hoy-' + id, JSON.stringify(arr)); } catch(e){} }
+
+  /* ---------- piezas ---------- */
+  function etiquetas(ids){
+    return '<ul class="etiquetas">' + ids.map(function(id){
+      var t = tema(id); if (!t) return '';
+      return '<li><span class="etiqueta c-' + colorTema(id) + '">' + esc(t.n) + '</span></li>';
+    }).join('') + '</ul>';
+  }
+  function tarjetaNoticia(n){
+    return '<a class="noticia" href="#/noticia/' + n.id + '">' +
+      '<div class="noticia-img"><img src="' + esc(n.img) + '" alt="" loading="lazy"></div>' +
+      '<p class="noticia-fecha">' + fecha(n.iso) + '</p>' +
+      '<h3>' + esc(n.t) + '</h3>' +
+      '<p class="noticia-gancho">' + esc(n.gancho) + '</p>' +
+      etiquetas(n.temas) + '</a>';
+  }
+  function fotosDe(id){ return (window.FOTOS && window.FOTOS[id]) || []; }
+  function foto(f, cls, carga){ return f ? '<img class="' + cls + '" src="' + esc(f.src) + '" alt="' + esc(f.alt) + '" style="object-position:' + esc(f.pos) + '" loading="' + (carga || 'lazy') + '" decoding="async">' : ''; }
+  function baldosa(id){
+    var t = tema(id), d = D[id];
+    var a = d.hoy[0];
+    return '<a class="baldosa c-' + colorTema(id) + '" href="#/tema/' + id + '">' +
+      foto(fotosDe(id)[0], 'baldosa-foto') +
+      '<h3>' + esc(t.n) + '</h3>' +
+      '<p class="baldosa-accion"><small>Empieza hoy · ' + esc(a.tiempo) + '</small>' + esc(a.t) + '</p>' +
+      '<span class="baldosa-ir">Ver el desafío ' + ICO.flecha + '</span></a>';
+  }
+  function tedSlug(u){ return (String(u).match(/ted\.com\/talks\/([^?/#]+)/) || [])[1]; }
+  function ytId(u){ return (String(u).match(/(?:youtu\.be\/|[?&]v=|embed\/)([\w-]{11})/) || [])[1]; }
+  function vimeoId(u){ return (String(u).match(/vimeo\.com\/(?:video\/)?(\d+)/) || [])[1]; }
+  function tarjetaVideo(v){
+    var src = tedSlug(v.url) ? 'https://embed.ted.com/talks/' + tedSlug(v.url) + '?language=es'
+            : ytId(v.url) ? 'https://www.youtube-nocookie.com/embed/' + ytId(v.url) + '?rel=0'
+            : vimeoId(v.url) ? 'https://player.vimeo.com/video/' + vimeoId(v.url) + '?dnt=1' : '';
+    return '<article class="video">' +
+      (src ? '<div class="video-marco"><iframe src="' + esc(src) + '" title="' + esc(v.t) + '" loading="lazy" allow="autoplay; fullscreen; encrypted-media; picture-in-picture" allowfullscreen></iframe></div>' : '') +
+      '<p class="recurso-meta"><span><span class="ico">' + ICO.play + '</span>' + esc(v.donde) + '</span><span>' + esc(v.quien) + '</span>' + (v.dur ? '<span>' + esc(v.dur) + '</span>' : '') + '</p>' +
+      '<h4><a href="' + esc(v.url) + '" target="_blank" rel="noopener">' + esc(v.t) + '</a></h4><p>' + esc(v.r) + '</p></article>';
+  }
+  function claseLectura(tipo){
+    var t = norm(tipo);
+    if (/libro/.test(t)) return ['tomo', 'Libro', 'azul'];
+    if (/informe|reporte|encuesta|evaluaci|resumen/.test(t)) return ['informe', 'Informe', 'lila'];
+    if (/guia|manual|sitio/.test(t)) return ['guia', 'Guía', 'helecho'];
+    if (/columna/.test(t)) return ['columna', 'Columna', 'rosado'];
+    return ['doc', 'Estudio', 'durazno'];
+  }
+  function tarjetaLectura(l){
+    var k = claseLectura(l.tipo);
+    return '<a class="lectura" href="' + esc(l.url) + '" target="_blank" rel="noopener">' +
+      '<span class="lectura-tapa c-' + k[2] + '" aria-hidden="true">' + ICO[k[0]] + '<b>' + k[1] + '</b></span>' +
+      '<span class="lectura-txt"><span class="recurso-meta"><span>' + esc(l.tipo) + '</span>' + (l.anio && l.anio !== '—' ? '<span>' + esc(l.anio) + '</span>' : '') + '</span>' +
+      '<strong>' + esc(l.t) + '</strong><small>' + esc(l.autor) + '</small><span class="lectura-r">' + esc(l.r) + '</span></span></a>';
+  }
+  function logoOrg(o){
+    var dom = dominio(o.url), ini = o.n.replace(/^(Fundación|Corporación|Servicio( de)?|Programa)\s+/i,'').charAt(0);
+    return '<span class="org-logo" data-ini="' + esc(ini) + '"><img src="https://www.google.com/s2/favicons?domain=' + encodeURIComponent(dom) + '&sz=64" alt="" loading="lazy" onerror="this.parentNode.textContent=this.parentNode.dataset.ini"></span>';
+  }
+
+  /* ======================================================
+     INICIO
+     ====================================================== */
+  function destacados(){
+    var orden = [];
+    NOTICIAS.slice().sort(function(x,y){ return x.iso < y.iso ? 1 : -1; }).forEach(function(n){
+      n.temas.forEach(function(t){ if (listo(t) && orden.indexOf(t) < 0) orden.push(t); });
+    });
+    LISTA.forEach(function(t){ if (listo(t.id) && orden.indexOf(t.id) < 0) orden.push(t.id); });
+    return orden.slice(0, 3);
+  }
+  /* portada: fotos de la web anterior, con el +1 saliendo del pulgar */
+  var HERO = [
+    {id:'1721245446685-89c2c80b8b95', w:1000, h:667, cara:[.58,.42], mano:[.545,.25], txt:'Ellos ya se sumaron.', alt:'Una mujer y un hombre sonríen con el pulgar arriba en el campo, con cerros detrás'},
+    {id:'1634089916298-9fa27180526c', w:1000, h:667, cara:[.48,.3], mano:[.64,.2], txt:'Ella ya se sumó.', alt:'Una mujer mayor sonríe con los dos pulgares arriba'},
+    {id:'1662945812236-604cdf61cf8e', w:1000, h:1490, cara:[.5,.42], mano:[.6,.33], txt:'Él ya se sumó.', alt:'Un joven en el pasto levanta el pulgar'},
+    {id:'1778098678756-e761c9df9938', w:1200, h:800, cara:[.51,.47], mano:[.559,.43], txt:'Él ya se sumó.', alt:'Un vecino arriba del techo de una casa, con una pala, levanta el pulgar'},
+    {id:'1755549476789-4672eb1a6229', w:1000, h:1500, cara:[.51,.36], mano:[.5,.1], txt:'Él ya se sumó.', alt:'Un hombre con gorra sonríe y levanta el pulgar'}
+  ];
+  function srcHero(f, w){ return 'https://images.unsplash.com/photo-' + f.id + '?w=' + w + '&q=75&auto=format&fit=crop'; }
+  function destacados(){
+    var orden = [];
+    NOTICIAS.slice().sort(function(x,y){ return x.iso < y.iso ? 1 : -1; }).forEach(function(n){
+      n.temas.forEach(function(t){ if (listo(t) && orden.indexOf(t) < 0) orden.push(t); });
+    });
+    LISTA.forEach(function(t){ if (listo(t.id) && orden.indexOf(t.id) < 0) orden.push(t.id); });
+    return orden;
+  }
+  function vistaInicio(){
+    var t = tema(destacados()[0]), a = t && D[t.id].hoy[0];
+    var ns = NOTICIAS.slice().sort(function(x,y){ return x.iso < y.iso ? 1 : -1; }).slice(0, 3);
+    return '<section class="ih" aria-labelledby="ih-t"><div class="ih-media" id="ihMedia">' +
+        HERO.map(function(f, i){ return '<img class="ih-img' + (i ? '' : ' on') + '" data-i="' + i + '"' + (i ? ' data-src="' + srcHero(f, 2000) + '" aria-hidden="true"' : ' src="' + srcHero(f, 2000) + '" fetchpriority="high"') + ' alt="' + esc(f.alt) + '">'; }).join('') +
+        '<span class="ih-like" id="ihLike" aria-hidden="true"><b>+1</b><em></em></span></div>' +
+      '<div class="envoltura ih-in"><div class="ih-txt">' +
+        '<h1 class="portada-titulo" id="ih-t"><span class="l1">¿Qué vas a</span> <span class="l1">hacer tú?</span><span class="l2">Empieza hoy.</span></h1>' +
+        '<p class="ih-lede">Los problemas sociales de Chile parecen enormes, pero una parte de cada uno depende de ti, de tu familia y de tus vecinos. Parte por lo que puedes hacer hoy.</p>' +
+        '<div class="ih-cta"><a class="pildora llena" href="#areas">Dónde puedes ayudar</a><a class="pildora" href="#/noticias">Lo que está pasando</a></div>' +
+        (a ? '<p class="ih-ya">Para partir ahora: <a href="#/tema/' + t.id + '">' + esc(a.t) + '</a> (' + esc(a.tiempo) + ')</p>' : '') +
+      '</div></div><div class="ih-puntos" id="ihPuntos">' + HERO.map(function(f, i){ return '<button type="button" aria-label="Foto ' + (i+1) + ' de ' + HERO.length + '"' + (i ? '' : ' class="on"') + '></button>'; }).join('') + '</div></section>' +
+      '<section class="bloque envoltura" id="areas" aria-labelledby="areas-t"><div class="bloque-cab"><h2 class="titulo-2" id="areas-t">Dónde puedes ayudar</h2></div>' +
+        '<div class="areas-fotos">' + AREAS.map(tarjetaArea).join('') + '</div></section>' +
+      '<section class="minga" aria-labelledby="minga-t"><div class="envoltura">' +
+        '<div class="minga-cab"><h2 id="minga-t"><span>Lo que solos no podemos,</span> <span>lo movemos entre todos.</span></h2>' +
+        '<p class="minga-lede">En Chiloé, cuando una familia tiene que mover su casa, no llama a una empresa: llama a la minga.</p></div>' +
+        '<figure class="minga-foto"><div><img src="img/minga.webp" alt="Vista desde arriba de una minga en Chiloé: cientos de personas rodean una casa blanca que llevan hacia el mar" loading="lazy"><p class="minga-frase">Nadie mueve una casa solo.</p></div>' +
+        '<figcaption>Una minga en Chiloé: los vecinos acompañan el traslado de una casa hasta el mar.</figcaption></figure>' +
+        '<div class="minga-in"><div class="minga-txt">' +
+          '<p>Llegan los vecinos con bueyes, manos y ganas, y entre todos tiran la casa por el campo o la hacen flotar por el mar hasta su nuevo lugar. Nadie cobra. Se devuelve la mano cuando otro la necesita, y el día termina en una mesa larga.</p>' +
+          '<p>+1 es eso, con lo que está pasando hoy en Chile. No somos una fundación y no te pedimos plata: te contamos qué pasa, qué puedes hacer tú y quiénes ya están trabajando en eso, para que te sumes.</p></div>' +
+          '<p class="minga-cierre">¿Por qué +1? Porque no hacen falta héroes. Hace falta uno más. Y ese puedes ser tú.</p></div>' +
+        '<ol class="minga-pasos"><li><b>Alguien lo necesita.</b><span>Cada desafío te muestra quién.</span></li><li><b>Pones una mano.</b><span>Una llamada, una hora, un libro, una visita.</span></li><li><b>Se devuelve la mano.</b><span>Hoy ayudas tú; mañana, otro.</span></li><li><b>Se termina en una mesa.</b><span>No es ayuda de uno a otro: es entre todos.</span></li></ol>' +
+      '</div></section>' +
+      '<section class="bloque envoltura"><div class="bloque-cab"><h2 class="titulo-2">Lo que está pasando</h2><p>Cada noticia te lleva a un desafío y a lo que puedes hacer.</p></div>' +
+        '<div class="noticias">' + ns.map(tarjetaNoticia).join('') + '</div>' +
+        '<p style="margin-top:34px"><a class="pildora" href="#/noticias">Todas las noticias</a></p></section>';
+  }
+  function activarInicio(){
+    var box = document.getElementById('ihMedia'), like = document.getElementById('ihLike'), puntos = document.getElementById('ihPuntos');
+    if (!box) return;
+    var imgs = [].slice.call(box.querySelectorAll('.ih-img')), dots = [].slice.call(puntos.querySelectorAll('button')), i = 0;
+    function ubicar(){
+      var cw = box.clientWidth, ch = box.clientHeight, movil = cw < 760;
+      imgs.forEach(function(img, k){
+        var F = HERO[k], r = F.w / F.h, w, h, left, top;
+        if (!movil && r < 1){ h = ch * 1.08; w = h * r; left = cw - w; top = Math.min(0, Math.max(ch - h, .5 * ch - F.cara[1] * h)); }
+        else {
+          w = movil ? Math.max(cw, ch * r) * 1.2 : Math.max(cw * .95, ch * r * 1.02); h = w / r;
+          var tx = movil ? .5 : .72, ty = movil ? .55 : .5, maxL = movil ? 0 : cw * .3;
+          left = Math.min(maxL, Math.max(cw - w, tx * cw - F.cara[0] * w)); top = Math.min(0, Math.max(ch - h, ty * ch - F.cara[1] * h));
+        }
+        img.classList.toggle('funde', left > 0);
+        img.style.width = w + 'px'; img.style.height = h + 'px'; img.style.left = left + 'px'; img.style.top = top + 'px';
+        img.dataset.geo = JSON.stringify([left, top, w, h]);
+      });
+      var g = JSON.parse(imgs[i].dataset.geo), F = HERO[i], x = g[0] + F.mano[0] * g[2];
+      like.style.left = Math.min(cw - 90, x) + 'px';
+      like.style.top = Math.max(movil ? 110 : 170, g[1] + F.mano[1] * g[3]) + 'px';
+      like.querySelector('em').textContent = F.txt;
+      like.classList.remove('izq');
+      if (x + 14 + like.scrollWidth > cw - 8) like.classList.add('izq');
+      if (like.classList.contains('izq')) like.style.left = Math.max(Math.min(cw - 90, x), like.scrollWidth - 80) + 'px';
+    }
+    function ir(n){
+      like.classList.remove('on');
+      setTimeout(function(){
+        imgs[i].classList.remove('on'); i = (n + imgs.length) % imgs.length;
+        var im = imgs[i]; if (!im.getAttribute('src')) im.src = im.dataset.src;
+        im.classList.add('on'); ubicar();
+        dots.forEach(function(d, j){ d.classList.toggle('on', j === i); });
+        setTimeout(function(){ like.classList.add('on'); }, 600);
+      }, 300);
+    }
+    dots.forEach(function(d, j){ d.onclick = function(){ ir(j); reiniciar(); }; });
+    ubicar(); setTimeout(function(){ like.classList.add('on'); }, 500);
+    var quieto = matchMedia('(prefers-reduced-motion: reduce)').matches;
+    function reiniciar(){
+      clearInterval(window.__heroT);
+      if (!quieto) window.__heroT = setInterval(function(){
+        if (!document.getElementById('ihMedia')) { clearInterval(window.__heroT); return; }
+        if (!document.hidden) ir(i + 1);
+      }, 6000);
+    }
+    reiniciar();
+    setTimeout(function(){ var n = imgs[1]; if (n && !n.getAttribute('src')) n.src = n.dataset.src; }, 2500);
+    if (!window.__heroRZ){ window.__heroRZ = true; addEventListener('resize', function(){ if (document.getElementById('ihMedia')) ubicar(); }, {passive:true}); }
+  }
+  function panelHoy(id){
+    var t = tema(id); if (!t) return '';
+    var a = D[t.id].hoy[0];
+    return '<aside class="portada-hoy" aria-labelledby="ph-t"><h2 id="ph-t">Para partir ahora</h2>' +
+      '<p class="ph-accion"><span class="accion-tiempo">' + esc(a.tiempo) + '</span>' + esc(a.t) + '</p>' +
+      '<p class="ph-tema">Del desafío ' + esc(t.n.toLowerCase()) + '.</p>' +
+      '<a class="ph-ir" href="#/tema/' + t.id + '">Ver las tres acciones ' + ICO.flecha + '</a>' +
+      '<a class="ph-mas" href="#areas">O mira otros desafíos</a></aside>';
+  }
+  function fotoArea(id){
+    var f = window.FOTOS_AREA && window.FOTOS_AREA[id];
+    if (f) return f;
+    var t = LISTA.find(function(x){ return x.areas[0] === id && listo(x.id); }) || LISTA.find(function(x){ return x.areas.indexOf(id) > -1 && listo(x.id); });
+    return t ? (fotosDe(t.id)[1] || fotosDe(t.id)[0]) : null;
+  }
+  function tarjetaArea(a){
+    return '<a class="area-foto c-' + a.c + '" href="#/area/' + a.id + '">' + foto(fotoArea(a.id), 'area-foto-img') + '<span class="area-foto-n">' + esc(a.n) + '</span></a>';
+  }
+  function areasHTML(){
+    return '<div class="areas">' + AREAS.map(function(a){
+      var ts = LISTA.filter(function(t){ return t.areas.indexOf(a.id) > -1; });
+      ts.sort(function(x,y){ return (listo(y.id)?1:0) - (listo(x.id)?1:0); });
+      return '<article class="area c-' + a.c + '"><div class="area-cab"><span class="area-punto"></span><h3><a href="#/area/' + a.id + '">' + esc(a.n) + '</a></h3></div>' +
+        '<p class="area-frase">' + esc(a.frase) + '</p><ul>' + ts.map(function(t){
+          return listo(t.id) ? '<li><a href="#/tema/' + t.id + '">' + esc(t.n) + '<em>Listo</em></a></li>'
+                             : '<li><a href="#/tema/' + t.id + '" style="color:#6f695e;font-weight:500">' + esc(t.n) + '<em>En preparación</em></a></li>';
+        }).join('') + '</ul></article>';
+    }).join('') + '</div>';
+  }
+  function vistaTemas(){
+    return '<section class="portada envoltura" style="padding-bottom:24px"><h1 class="titulo">Desafíos</h1><p class="bajada">' + LISTA.length + ' desafíos agrupados en ' + AREAS.length + ' áreas. Cada uno parte por lo que puedes hacer tú.</p></section>' +
+      '<section class="envoltura" style="padding-bottom:96px">' + areasHTML() + '</section>';
+  }
+  function vistaArea(id){
+    var a = area(id); if (!a) return vistaNoEncontrada();
+    var ts = LISTA.filter(function(t){ return t.areas.indexOf(id) > -1; });
+    var listos = ts.filter(function(t){ return listo(t.id); });
+    var prep = ts.filter(function(t){ return !listo(t.id); });
+    var ns = NOTICIAS.filter(function(n){ return n.temas.some(function(x){ return ts.some(function(t){ return t.id === x; }); }); });
+    var f = fotoArea(id);
+    return '<section class="area-cab-foto c-' + a.c + '"><div class="area-cab-txt"><p class="migas-area"><a href="#/">Inicio</a></p><h1 class="titulo">' + esc(a.n) + '</h1><p class="bajada">' + esc(a.frase) + '</p>' +
+        '<p class="area-cuenta">' + ts.length + (ts.length === 1 ? ' desafío' : ' desafíos') + (listos.length ? ', ' + listos.length + (listos.length === 1 ? ' ya desarrollado' : ' ya desarrollados') : '') + '.</p></div>' +
+        (f ? '<div class="area-cab-img">' + foto(f, '', 'eager') + '</div>' : '') + '</section>' +
+      (listos.length ? '<div class="mosaico mosaico-area">' + listos.map(function(t){ return baldosa(t.id); }).join('') + '</div>' : '') +
+      (prep.length ? '<section class="bloque envoltura" style="padding-bottom:0"><h2 class="titulo-3">En preparación</h2><div class="areas" style="margin-top:14px"><article class="area"><ul>' +
+        prep.map(function(t){ return '<li><a href="#/tema/' + t.id + '">' + esc(t.n) + '<em>En preparación</em></a></li>'; }).join('') + '</ul></article></div></section>' : '') +
+      (ns.length ? '<section class="bloque envoltura"><div class="bloque-cab"><h2 class="titulo-2">Noticias del área</h2></div><div class="noticias">' + ns.map(tarjetaNoticia).join('') + '</div></section>' : '');
+  }
+  function vistaTema(id){
+    var t = tema(id); if (!t) return vistaNoEncontrada();
+    var d = D[id];
+    if (!d) return vistaPreparacion(t);
+    var c = colorTema(id);
+    var ns = noticiasDe(id);
+    var hs = hechas(id);
+    var idx = [];
+
+    var migas = '<ul class="migas">' + t.areas.map(function(aid){ var a = area(aid); return '<li><a href="#/area/' + aid + '">' + esc(a.n) + '</a></li>'; }).join('') + '</ul>';
+
+    var hoy = '<section class="hoy' + (hs.length === d.hoy.length ? ' completa' : '') + '" id="hoy" aria-labelledby="hoy-t">' +
+      '<h2 id="hoy-t">¿Qué vas a hacer tú?<span>Empieza hoy.</span></h2>' +
+      '<p class="hoy-sub">Tres cosas concretas, de la más rápida a la que pide un poco más. Márcalas cuando las hagas.</p>' +
+      '<ol class="hoy-lista">' + d.hoy.map(function(a, i){
+        var on = hs.indexOf(i) > -1;
+        return '<li class="accion' + (on ? ' hecha' : '') + '"><label class="accion-fila"><input type="checkbox" data-i="' + i + '"' + (on ? ' checked' : '') + '>' +
+          '<span class="check">' + ICO.check + '</span><span class="accion-t"><span class="accion-tiempo">' + esc(a.tiempo) + '</span>' + esc(a.t) + '</span></label>' +
+          '<p class="accion-d">' + esc(a.d) + '</p></li>';
+      }).join('') + '</ol>' +
+      '<div class="hoy-logro" role="status"><p>Lo hiciste. Si quieres seguir, más abajo hay formas de ayudar para esta semana, este mes y para sumarte a una organización.</p></div>' +
+      '<div class="hoy-pie"><p class="hoy-estado" id="hoyEstado"></p><a class="pildora" href="#mas">¿Quieres hacer más?</a></div>' +
+    '</section>';
+
+    var ficha = '<div class="ficha c-' + c + '">' +
+      '<section class="ficha-tema" aria-labelledby="tema-t">' + migas +
+        '<h1 class="titulo" id="tema-t">' + esc(t.n) + '</h1>' +
+        '<p class="bajada">' + esc(d.bajada) + '</p>' +
+        '<div class="ficha-cifra"><span class="n">' + esc(d.cifra.n) + '</span><p class="t">' + esc(d.cifra.t) + '</p><p class="f">' + esc(d.cifra.f) + '</p></div>' +
+      '</section>' + hoy +
+      (fotosDe(id)[0] ? '<div class="ficha-foto">' + foto(fotosDe(id)[0], '', 'eager') + '</div>' : '') + '</div>';
+
+    var ayuda = d.ayuda ? '<aside class="ayuda" aria-label="Ayuda inmediata"><div class="envoltura"><p class="ayuda-t">Si necesitas ayuda ahora</p><ul>' +
+      d.ayuda.map(function(x){ return '<li><a href="tel:' + x.n.replace(/\D/g,'') + '">' + esc(x.n) + '</a><span><b>' + esc(x.t) + '</b>. ' + esc(x.d) + '</span></li>'; }).join('') + '</ul></div></aside>' : '';
+
+    var importa = '<section class="importa envoltura" aria-label="Por qué te toca"><p>' + esc(d.importa) + '</p></section>';
+
+    var caps = d.capitulos.map(function(cp, i){
+      idx.push({id: cp.id, t: cp.titulo});
+      return '<section class="capitulo c-' + c + '" id="' + cp.id + '"><div class="capitulo-cab"><span class="parte" aria-hidden="true">' + (i+1) + '</span><h2>' + esc(cp.titulo) + '</h2></div>' +
+        cp.bloques.map(bloque).join('') + '</section>' +
+        ((i === 0 || i === 2) && fotosDe(id)[i ? 2 : 1] ? '<figure class="foto-cap">' + foto(fotosDe(id)[i ? 2 : 1], '') + '</figure>' : '');
+    }).join('');
+    idx.push(null);
+    idx.push({id:'mas', t:'¿Quieres hacer más?'});
+    if (d.orgs) idx.push({id:'organizaciones', t:'Organizaciones'});
+    idx.push({id:'profundizar', t:'Para profundizar'});
+    idx.push({id:'dudas', t:'Dudas frecuentes'});
+    if (ns.length) idx.push({id:'noticias', t:'Noticias relacionadas'});
+
+    var indice = '<nav class="indice" aria-label="Índice del desafío"><p class="indice-t">En este desafío</p><ol>' + idx.map(function(x){
+      return x ? '<li><a href="#' + x.id + '" data-ancla="' + x.id + '">' + esc(x.t) + '</a></li>' : '<li class="sep" aria-hidden="true"></li>';
+    }).join('') + '</ol></nav>';
+
+    var niveles = ['Esta semana','Este mes','Súmate'];
+    var mas = '<section class="seccion mas" id="mas"><div class="envoltura"><div class="seccion-cab"><h2 class="titulo-2">¿Quieres hacer más?</h2><p>Acciones con evidencia de que ayudan, ordenadas de menos a más compromiso.</p></div>' +
+      '<div class="niveles">' + niveles.map(function(nv){
+        var xs = d.mas.filter(function(m){ return m.nivel === nv; }); if (!xs.length) return '';
+        return '<div class="nivel"><h3 class="nivel-t">' + nv + '</h3>' + xs.map(function(m){
+          return '<article><h3>' + esc(m.t) + '</h3><p>' + esc(m.d) + '</p>' + (m.link ? '<a href="' + esc(m.link) + '" target="_blank" rel="noopener">' + esc(m.linkT || dominio(m.link)) + '</a>' : '') + '</article>';
+        }).join('') + '</div>';
+      }).join('') + '</div></div></section>';
+
+    var orgs = d.orgs ? '<section class="seccion" id="organizaciones"><div class="envoltura"><div class="seccion-cab"><h2 class="titulo-2">Organizaciones que ya trabajan en esto</h2><p>+1 no intermedia: entra directo a su sitio para sumarte o informarte.</p></div><div class="orgs">' +
+      d.orgs.map(function(o){ return '<a class="org" href="' + esc(o.url) + '" target="_blank" rel="noopener">' + logoOrg(o) + '<div><h3>' + esc(o.n) + '</h3><p>' + esc(o.d) + '</p><span class="org-url">' + esc(dominio(o.url)) + '</span></div></a>'; }).join('') +
+      '</div></div></section>' : '';
+
+    var prof = '<section class="seccion profundizar" id="profundizar"><div class="envoltura"><div class="seccion-cab"><h2 class="titulo-2">Para profundizar</h2><p>Charlas, estudios y libros para entender mejor el desafío. Cada uno con una reseña breve.</p></div>' +
+      ((d.videos||[]).length ? '<h3 class="prof-t">Para ver</h3><div class="videos">' + d.videos.map(tarjetaVideo).join('') + '</div>' : '') +
+      ((d.lecturas||[]).length ? '<h3 class="prof-t">Para leer</h3><div class="lecturas">' + d.lecturas.map(tarjetaLectura).join('') + '</div>' : '') +
+      '</div></section>';
+
+    var dudas = '<section class="seccion dudas" id="dudas"><div class="envoltura"><h2 class="titulo-2">Dudas frecuentes</h2><div class="faq">' +
+      d.faq.map(function(f){ return '<details><summary>' + esc(f.q) + '</summary><p>' + esc(f.a) + '</p></details>'; }).join('') + '</div></div></section>';
+
+    var rel = ns.length ? '<section class="seccion relacionadas" id="noticias"><div class="envoltura"><div class="seccion-cab"><h2 class="titulo-2">Noticias relacionadas</h2><p>Todas las noticias de +1 que tocan este desafío, de la más reciente a la más antigua.</p></div><div class="noticias">' + ns.map(tarjetaNoticia).join('') + '</div></div></section>' : '';
+
+    var fuentes = '<section class="fuentes envoltura"><details><summary>Fuentes de este desafío (' + d.fuentes.length + ')</summary><ol>' +
+      d.fuentes.map(function(f){ return '<li><a href="' + esc(f.url) + '" target="_blank" rel="noopener">' + esc(f.t) + '</a></li>'; }).join('') +
+      '</ol><p class="nota-fuentes">Las cifras llevan su fuente en el texto. Si encuentras un error, avísanos.</p></details></section>';
+
+    return '<div class="entra">' + ficha + '</div>' + ayuda + importa +
+      '<div class="envoltura cuerpo">' + indice + '<div>' + caps + '</div></div>' +
+      mas + orgs + prof + dudas + rel + fuentes;
+  }
+
+  function bloque(b){
+    if (b.p) return '<p>' + esc(b.p) + '</p>';
+    if (b.lista) return '<ul>' + b.lista.map(function(x){ return '<li>' + esc(x) + '</li>'; }).join('') + '</ul>';
+    if (b.cifra) return '<figure class="dato c-' + (b.cifra.c || 'negro') + '"><span class="n">' + esc(b.cifra.n) + '</span><p class="t">' + esc(b.cifra.t) + '</p><p class="f">' + esc(b.cifra.f) + '</p></figure>';
+    if (b.cita) return '<figure class="cita"><blockquote>' + esc(b.cita.t) + '</blockquote><figcaption><b>' + esc(b.cita.quien) + '</b>, ' + esc(b.cita.cargo) + (b.cita.cuando ? ' (' + esc(b.cita.cuando) + ')' : '') + '</figcaption></figure>';
+    return '';
+  }
+
+  function vistaPreparacion(t){
+    var a = area(t.areas[0]); var ns = noticiasDe(t.id);
+    return '<section class="ficha-tema c-' + a.c + '" style="min-height:0"><div class="envoltura" style="padding:0">' +
+      '<ul class="migas">' + t.areas.map(function(aid){ return '<li><a href="#/area/' + aid + '">' + esc(area(aid).n) + '</a></li>'; }).join('') + '</ul>' +
+      '<h1 class="titulo">' + esc(t.n) + '</h1><p class="bajada">Estamos preparando este desafío a fondo, con lo que puedes hacer tú y la evidencia que lo respalda.</p></div></section>' +
+      (ns.length ? '<section class="bloque envoltura"><div class="bloque-cab"><h2 class="titulo-2">Mientras tanto, empieza por aquí</h2><p>Cada noticia trae algo que puedes hacer hoy.</p></div><div class="noticias">' + ns.map(tarjetaNoticia).join('') + '</div></section>'
+        : '<section class="prep envoltura"><p>Mientras tanto, revisa los desafíos que ya están listos.</p><a class="pildora llena" href="#/">Ver desafíos listos</a></section>');
+  }
+
+  /* ======================================================
+     NOTICIAS
+     ====================================================== */
+  function vistaNoticias(q){
+    var filtro = q.tema || '';
+    var conNoticias = LISTA.filter(function(t){ return noticiasDe(t.id).length; });
+    var ns = filtro ? noticiasDe(filtro) : NOTICIAS;
+    return '<section class="portada envoltura" style="padding-bottom:28px"><h1 class="titulo">Noticias</h1><p class="bajada">Cada noticia lleva a uno o más desafíos, y en cada desafío está lo que puedes hacer.</p></section>' +
+      '<section class="envoltura" style="padding-bottom:96px"><div class="filtros" role="group" aria-label="Filtrar por desafío">' +
+        '<a class="filtro" href="#/noticias" aria-pressed="' + (!filtro) + '">Todas</a>' +
+        conNoticias.map(function(t){ return '<a class="filtro" href="#/noticias?tema=' + t.id + '" aria-pressed="' + (filtro === t.id) + '">' + esc(t.n) + '</a>'; }).join('') +
+      '</div><div class="noticias">' + ns.map(tarjetaNoticia).join('') + '</div></section>';
+  }
+  function vistaNoticia(id){
+    var n = NOTICIAS.find(function(x){ return x.id === id; }); if (!n) return vistaNoEncontrada();
+    var listos = n.temas.filter(listo);
+    return '<article><div class="nota"><div class="nota-img"><img src="' + esc(n.img) + '" alt=""></div>' +
+      '<div class="nota-txt"><p class="noticia-fecha">' + fecha(n.iso) + '</p><h1 class="titulo">' + esc(n.t) + '</h1>' +
+      '<p class="nota-gancho">' + esc(n.gancho) + '</p><p class="nota-que">' + esc(n.que) + '</p></div></div>' +
+      '<section class="nota-temas"><div class="envoltura"><h2 class="nota-hoy">Empieza hoy: ' + esc(n.hoy.replace(/\.$/,'')) + '.</h2>' +
+      '<p>Esta noticia es parte de ' + (n.temas.length > 1 ? 'estos desafíos' : 'este desafío') + '. Ahí encuentras más formas de ayudar.</p>' +
+      (listos.length ? '<div class="mosaico">' + listos.map(baldosa).join('') + '</div>' : '') +
+      '<div class="etiquetas" style="margin-top:20px">' + n.temas.filter(function(x){ return !listo(x); }).map(function(x){ var t = tema(x); return t ? '<a class="etiqueta c-' + colorTema(x) + '" href="#/tema/' + x + '">' + esc(t.n) + ' (en preparación)</a>' : ''; }).join('') + '</div>' +
+      '</div></section></article>';
+  }
+
+  /* ======================================================
+     BUSCADOR
+     ====================================================== */
+  var INDICE = null;
+  function armarIndice(){
+    INDICE = [];
+    LISTA.forEach(function(t){
+      var d = D[t.id], txt = t.n;
+      if (d){
+        txt += ' ' + d.bajada + ' ' + d.importa + ' ' + d.hoy.map(function(a){ return a.t + ' ' + a.d; }).join(' ') + ' ' +
+          d.capitulos.map(function(c){ return c.titulo + ' ' + c.bloques.map(function(b){ return b.p || (b.lista||[]).join(' ') || (b.cita ? b.cita.t + ' ' + b.cita.quien : '') || (b.cifra ? b.cifra.t : ''); }).join(' '); }).join(' ') + ' ' +
+          d.mas.map(function(m){ return m.t + ' ' + m.d; }).join(' ') + ' ' + d.faq.map(function(f){ return f.q + ' ' + f.a; }).join(' ');
+      }
+      INDICE.push({tipo:'tema', id:t.id, t:t.n, txt:txt, resumen: d ? d.bajada : 'Desafío en preparación.', url:'#/tema/' + t.id});
+    });
+    NOTICIAS.forEach(function(n){ INDICE.push({tipo:'noticia', id:n.id, t:n.t, txt:n.t + ' ' + n.gancho + ' ' + n.que + ' ' + n.hoy, resumen:n.gancho, url:'#/noticia/' + n.id}); });
+  }
+  function fragmento(txt, q){
+    var nt = norm(txt), i = nt.indexOf(q); if (i < 0) return '';
+    var a = Math.max(0, i - 70), b = Math.min(txt.length, i + q.length + 110);
+    return (a ? '…' : '') + esc(txt.slice(a, i)) + '<mark>' + esc(txt.slice(i, i + q.length)) + '</mark>' + esc(txt.slice(i + q.length, b)) + (b < txt.length ? '…' : '');
+  }
+  function buscar(q){
+    if (!INDICE) armarIndice();
+    var nq = norm(q).trim(); if (nq.length < 2) return null;
+    var palabras = nq.split(/\s+/);
+    return INDICE.map(function(r){
+      var nt = norm(r.txt), nti = norm(r.t);
+      if (!palabras.every(function(p){ return nt.indexOf(p) > -1; })) return null;
+      var score = palabras.reduce(function(s,p){ return s + (nti.indexOf(p) > -1 ? 10 : 0) + (nt.split(p).length - 1); }, 0);
+      return {r:r, s:score, frag: fragmento(r.txt.replace(/\s+/g,' '), palabras[0])};
+    }).filter(Boolean).sort(function(a,b){ return b.s - a.s; });
+  }
+  function vistaBuscar(q){
+    var v = q.q || '';
+    return '<section class="buscador envoltura"><h1 class="titulo">Buscar</h1>' +
+      '<label class="campo-buscar">' + ICO.lupa + '<span class="oculto">Buscar en desafíos y noticias</span><input id="q" type="search" autocomplete="off" placeholder="Soledad, bullying, acogida…" value="' + esc(v) + '"></label></section>' +
+      '<section class="resultados envoltura" id="resultados" aria-live="polite"></section>';
+  }
+  function pintarResultados(q){
+    var cont = document.getElementById('resultados'); if (!cont) return;
+    var rs = buscar(q);
+    if (rs === null){
+      cont.innerHTML = '<p class="vacio">Busca por desafío, palabra o lugar. Prueba con:</p><div class="sugerencias">' +
+        ['familia de acogida','soledad','bullying','leer en voz alta','celular','mentoría'].map(function(s){ return '<button class="filtro" type="button" data-sug="' + s + '">' + s + '</button>'; }).join('') + '</div>';
+      return;
+    }
+    if (!rs.length){ cont.innerHTML = '<p class="vacio">No encontramos «' + esc(q) + '». Prueba con una palabra más corta o revisa la lista de desafíos.</p><a class="pildora" href="#/temas">Ver todos los desafíos</a>'; return; }
+    var ts = rs.filter(function(x){ return x.r.tipo === 'tema'; }), ns = rs.filter(function(x){ return x.r.tipo === 'noticia'; });
+    function grupo(t, xs){ return xs.length ? '<div class="res-grupo"><h2>' + t + ' (' + xs.length + ')</h2>' + xs.map(function(x){ return '<a class="res" href="' + x.r.url + '"><h3>' + esc(x.r.t) + '</h3><p>' + (x.frag || esc(x.r.resumen)) + '</p></a>'; }).join('') + '</div>' : ''; }
+    cont.innerHTML = grupo('Desafíos', ts) + grupo('Noticias', ns);
+  }
+
+  function vistaNoEncontrada(){
+    return '<section class="prep envoltura"><h1 class="titulo">No está aquí</h1><p>La página que buscas no existe o cambió de dirección.</p><a class="pildora llena" href="#/">Ir al inicio</a></section>';
+  }
+
+  /* ======================================================
+     ROUTER
+     ====================================================== */
+  function ruta(){
+    var h = location.hash.replace(/^#/, '') || '/';
+    if (h.charAt(0) !== '/') return null; // ancla interna
+    var partes = h.split('?'), p = partes[0].split('/').filter(Boolean), q = {};
+    (partes[1] || '').split('&').forEach(function(kv){ if (!kv) return; var x = kv.split('='); q[decodeURIComponent(x[0])] = decodeURIComponent((x[1] || '').replace(/\+/g,' ')); });
+    return {p:p, q:q};
+  }
+  function render(){
+    var r = ruta(); if (!r) return;
+    observadores.forEach(function(o){ o.disconnect(); }); observadores = [];
+    barraHoy.hidden = true; barraHoy.classList.remove('visible');
+    var html, sec = r.p[0] || '', nav = '';
+    if (!sec) html = vistaInicio();
+    else if (sec === 'temas'){ html = vistaTemas(); nav = 'temas'; }
+    else if (sec === 'tema') { html = vistaTema(r.p[1]); nav = 'temas'; }
+    else if (sec === 'area') { html = vistaArea(r.p[1]); nav = 'temas'; }
+    else if (sec === 'noticias'){ html = vistaNoticias(r.q); nav = 'noticias'; }
+    else if (sec === 'noticia'){ html = vistaNoticia(r.p[1]); nav = 'noticias'; }
+    else if (sec === 'buscar'){ html = vistaBuscar(r.q); nav = 'buscar'; }
+    else html = vistaNoEncontrada();
+    main.innerHTML = html;
+    document.querySelectorAll('[data-nav]').forEach(function(a){ if (a.dataset.nav === nav) a.setAttribute('aria-current','page'); else a.removeAttribute('aria-current'); });
+    var t = sec === 'tema' && tema(r.p[1]);
+    document.title = (t ? t.n + ' · ' : '') + '+1 la minga social';
+    window.scrollTo(0,0);
+    main.focus({preventScroll:true});
+    if (sec === 'tema' && D[r.p[1]]) activarTema(r.p[1]);
+    if (sec === 'buscar') activarBuscar(r.q.q || '');
+    if (!sec) activarInicio();
+    var btn = document.getElementById('btnHoy');
+    btn.setAttribute('href', sec === 'tema' && D[r.p[1]] ? '#hoy' : '#areas');
+  }
+
+  function activarTema(id){
+    var d = D[id], card = document.getElementById('hoy'), estado = document.getElementById('hoyEstado');
+    function actualizar(){
+      var hs = hechas(id), n = hs.length, tot = d.hoy.length;
+      estado.innerHTML = n ? 'Llevas <strong>' + n + ' de ' + tot + '</strong>.' : 'Ninguna marcada todavía.';
+      card.classList.toggle('completa', n === tot);
+      document.getElementById('barraHoyTxt').textContent = n === tot ? 'Hiciste las ' + tot + ' acciones de hoy.' : (n ? 'Llevas ' + n + ' de ' + tot + ' acciones de hoy.' : '¿Qué vas a hacer tú hoy?');
+    }
+    card.addEventListener('change', function(e){
+      var i = +e.target.dataset.i, hs = hechas(id);
+      if (e.target.checked){ if (hs.indexOf(i) < 0) hs.push(i); } else hs = hs.filter(function(x){ return x !== i; });
+      guardar(id, hs);
+      e.target.closest('.accion').classList.toggle('hecha', e.target.checked);
+      actualizar();
+    });
+    actualizar();
+    // barra fija cuando la tarjeta sale de la vista
+    barraHoy.hidden = false;
+    var o1 = new IntersectionObserver(function(es){ barraHoy.classList.toggle('visible', !es[0].isIntersecting && es[0].boundingClientRect.top < 0); }, {threshold:0});
+    o1.observe(card); observadores.push(o1);
+    document.getElementById('barraHoyBtn').onclick = function(){ card.scrollIntoView({behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block:'start'}); };
+    // índice activo
+    var links = [].slice.call(document.querySelectorAll('.indice a'));
+    var o2 = new IntersectionObserver(function(es){
+      es.forEach(function(e){ if (e.isIntersecting){ links.forEach(function(a){ a.classList.toggle('activo', a.dataset.ancla === e.target.id); }); } });
+    }, {rootMargin:'-30% 0px -60% 0px'});
+    links.forEach(function(a){ var s = document.getElementById(a.dataset.ancla); if (s) o2.observe(s); });
+    observadores.push(o2);
+  }
+
+  function activarBuscar(q){
+    var input = document.getElementById('q');
+    pintarResultados(q);
+    input.focus();
+    var tm;
+    input.addEventListener('input', function(){
+      clearTimeout(tm);
+      tm = setTimeout(function(){ history.replaceState(null, '', '#/buscar' + (input.value ? '?q=' + encodeURIComponent(input.value) : '')); pintarResultados(input.value); }, 120);
+    });
+    document.getElementById('resultados').addEventListener('click', function(e){
+      var s = e.target.closest('[data-sug]'); if (!s) return; input.value = s.dataset.sug; input.dispatchEvent(new Event('input'));
+    });
+  }
+
+  // anclas internas sin romper la ruta
+  document.addEventListener('click', function(e){
+    var a = e.target.closest('a[href^="#"]'); if (!a) return;
+    var h = a.getAttribute('href'); if (h.charAt(1) === '/') return;
+    var el = document.getElementById(h.slice(1));
+    if (el){ e.preventDefault(); el.scrollIntoView({behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth'}); }
+  });
+  window.addEventListener('scroll', function(){ document.getElementById('barra').classList.toggle('con-linea', scrollY > 8); }, {passive:true});
+  window.addEventListener('hashchange', render);
+  render();
+})();
