@@ -3898,6 +3898,262 @@ Cada vez que le compras a alguien como Elizabeth, ese sueño queda más cerca. �
    "note": "<b>Sticker de enlace</b> a la historia en la web (Trabajo → Inclusión laboral)."
   }
  ]
+},
+
+/* ===== Sábado 5 de diciembre de 2026 ===== */
+{
+ "id": "contribuciones-2026-12-05",
+ "fecha": "2026-12-05",
+ "dia": "Sáb 5 dic",
+ "hl": "Mayores",
+ "titulo": "Una mano con el trámite",
+ "sub": "El Mercurio, Cuerpo B, pág. 5, «La exención de contribuciones para adultos mayores», 5 de diciembre de 2026",
+ "tema": "personas-mayores",
+ "subtema": "vejez-activa",
+ "publicar": true,
+ "posts": [
+  {
+   "tipo": "La noticia",
+   "slides": [
+    {
+     "c": "photo",
+     "img": "https://images.pexels.com/photos/3791665/pexels-photo-3791665.jpeg?auto=compress&cs=tinysrgb&w=1200",
+     "pos": "center 40%",
+     "tint": 1,
+     "h": "<div class=\"eb\">Hasta el 31 de diciembre</div><div class=\"k\">Hay un trámite que puede dejar en cero las contribuciones de una persona mayor.</div><div class=\"gap\"></div><div class=\"m\">Y se hace, sobre todo, en línea.</div><div class=\"swipe\">→</div>"
+    },
+    {
+     "c": "ink",
+     "h": "<div class=\"num\">17%</div><div class=\"gap\"></div><div class=\"m\">de las personas mayores sabe hacer trámites digitales sin ayuda.</div><div class=\"gap\"></div><div class=\"s\">Fundación Conecta Mayor UC, citada por La Tercera, 2023.</div>"
+    },
+    {
+     "c": "cream",
+     "h": "<div class=\"k\">Lo que pide el trámite:</div><div class=\"gap\"></div><div class=\"m\">1. Tener 65 años o más.<br>2. Que sea la casa donde vive, al día en contribuciones y aseo.<br>3. Una declaración jurada en sii.cl, con ClaveÚnica, o en una oficina del SII.</div><div class=\"gap\"></div><div class=\"s\">Servicio de Impuestos Internos, noviembre de 2026.</div>"
+    },
+    {
+     "c": "white",
+     "h": "<div class=\"k\">Lo difícil no es el beneficio.</div><div class=\"gap\"></div><div class=\"m\">Es la clave, el formulario, la pantalla. Y no tener a quién preguntarle.</div>"
+    },
+    {
+     "c": "orange",
+     "h": "<div class=\"eb\">Haz esto hoy</div><div class=\"m\">Llama a una persona mayor de tu familia o tu barrio y pregúntale si ya hizo el trámite de las contribuciones.</div>"
+    },
+    {
+     "c": "blue",
+     "h": "<div class=\"k\">Una mano a tiempo vale más que un tutorial.</div><div class=\"gap\"></div><div class=\"m o\">Talleres y voluntariados digitales cerca tuyo: link en la bio.</div>"
+    }
+   ],
+   "cap": "Hasta el 31 de diciembre de 2026, las personas de 65 años o más pueden pedir que la casa donde viven deje de pagar contribuciones desde 2027. Se hace una sola vez, y sobre todo en línea.\n\nSolo el 17% de las personas mayores sabe hacer trámites digitales sin ayuda (Fundación Conecta Mayor UC, citada por La Tercera, 2023).\n\nLo que pide el trámite: tener 65 años o más; que sea la vivienda donde vive, al día en contribuciones y derechos de aseo; y una declaración jurada en sii.cl (formulario «Ingreso de Solicitudes de Bienes Raíces», con ClaveÚnica o clave tributaria) o en una oficina del SII.\n\nLo difícil no es el beneficio. Es la clave, el formulario, la pantalla. Y no tener a quién preguntarle.\n\nHaz esto hoy: llama a una persona mayor de tu familia o tu barrio y pregúntale si ya hizo el trámite de las contribuciones.\n\nUna mano a tiempo vale más que un tutorial. Talleres y voluntariados digitales cerca tuyo, en el link de la bio.\n\n#personasmayores #brechadigital #contribuciones #vejezactiva #MásUno"
+  },
+  {
+   "tipo": "Ideas",
+   "slides": [
+    {
+     "c": "photo",
+     "img": "https://images.pexels.com/photos/7551629/pexels-photo-7551629.jpeg?auto=compress&cs=tinysrgb&w=1200",
+     "pos": "center 35%",
+     "h": "<div class=\"eb\">Ideas</div><div class=\"k\">En estos talleres hay una regla: el profesor no toca el celular.</div><div class=\"gap\"></div><div class=\"m\">4 formas de ayudar a una persona mayor con lo digital, sin hacerlo por ella.</div><div class=\"swipe\">→</div>"
+    },
+    {
+     "c": "cream",
+     "h": "<div class=\"m\">1</div><div class=\"gap\"></div><div class=\"k\">Ayúdale a sacar su ClaveÚnica.</div><div class=\"gap\"></div><div class=\"m\">Sin ella, casi ningún trámite del Estado se hace en línea. Se pide en ChileAtiende.</div>"
+    },
+    {
+     "c": "ink",
+     "h": "<div class=\"m\">2</div><div class=\"gap\"></div><div class=\"k\">Escríbele los pasos en un papel, con letra grande.</div><div class=\"gap\"></div><div class=\"m\">Y que los haga ella, con sus manos.</div>"
+    },
+    {
+     "c": "white",
+     "h": "<div class=\"m\">3</div><div class=\"gap\"></div><div class=\"k\">Acompáñala a un taller digital.</div><div class=\"gap\"></div><div class=\"m\">Hay talleres de Senama en municipios, de Antofagasta a Magallanes.</div>"
+    },
+    {
+     "c": "orange",
+     "h": "<div class=\"m\">4</div><div class=\"gap\"></div><div class=\"k\">Hazte voluntario digital.</div><div class=\"gap\"></div><div class=\"m\">Hay programas que forman voluntarios para enseñar a usar el celular, uno a uno.</div>"
+    },
+    {
+     "c": "blue",
+     "h": "<div class=\"k\">Ser autónomo también es poder hacer un trámite.</div><div class=\"gap\"></div><div class=\"m o\">Dónde hay talleres y voluntariados: link en la bio.</div>"
+    }
+   ],
+   "cap": "En los talleres digitales que Senama y la Fundación Conecta Mayor UC hicieron en 2026 hay una regla: el profesor no toca el celular. Cada persona hace todo con sus manos.\n\n4 formas de ayudar a una persona mayor con lo digital, sin hacerlo por ella:\n\n1. Ayúdale a sacar su ClaveÚnica. Sin ella, casi ningún trámite del Estado se hace en línea. Se pide en ChileAtiende.\n\n2. Escríbele los pasos en un papel, con letra grande. Y que los haga ella.\n\n3. Acompáñala a un taller digital. Hay talleres de Senama en municipios, de Antofagasta a Magallanes.\n\n4. Hazte voluntario digital. Hay programas que forman voluntarios para enseñar a usar el celular, uno a uno.\n\nSer autónomo también es poder hacer un trámite. Dónde hay talleres y voluntariados, en el link de la bio.\n\n#personasmayores #inclusiondigital #voluntariado #claveunica #MásUno"
+  },
+  {
+   "tipo": "Una historia",
+   "slides": [
+    {
+     "c": "photo",
+     "img": "https://images.pexels.com/photos/7983563/pexels-photo-7983563.jpeg?auto=compress&cs=tinysrgb&w=1200",
+     "pos": "center 40%",
+     "h": "<div class=\"eb\">Una historia</div><div class=\"k\">Don Ramón tenía 77 años. Verónica, un viaje de hora y media para llegar a su casa.</div><div class=\"swipe\">→</div>"
+    },
+    {
+     "c": "ink",
+     "h": "<div class=\"k\">Un ACV lo dejó en silla de ruedas.</div><div class=\"gap\"></div><div class=\"m\">Ramón Guzmán, mecánico de Maipú, se enfermó de covid y después tuvo un accidente cerebrovascular. De tecnología sabía muy poco.</div>"
+    },
+    {
+     "c": "cream",
+     "h": "<div class=\"k\">Ella se inscribió en un voluntariado.</div><div class=\"gap\"></div><div class=\"m\">Verónica Toro estudiaba Terapia Ocupacional en la U. San Sebastián. Se formó con Conecta Mayor para enseñar a usar el celular, casa por casa.</div>"
+    },
+    {
+     "c": "white",
+     "h": "<div class=\"qt\">«La ausencia de las habilidades digitales termina excluyendo a los adultos mayores».</div><div class=\"gap\"></div><div class=\"s\">Gerardo Hume, académico de la U. San Sebastián y gestor del voluntariado, a La Tercera, 2023.</div>"
+    },
+    {
+     "c": "ink",
+     "h": "<div class=\"k\">Quería hablar con su familia del sur.</div><div class=\"gap\"></div><div class=\"m\">Terminó contestando videollamadas por WhatsApp sin ayuda.</div>"
+    },
+    {
+     "c": "blue",
+     "h": "<div class=\"k\">Alguien le prestó su paciencia.</div><div class=\"gap\"></div><div class=\"m o\">¿A quién podrías prestarle la tuya? Voluntariados digitales: link en la bio.</div>"
+    }
+   ],
+   "cap": "Ramón Guzmán es mecánico y vive en Maipú. A los 77 años, después de un covid, tuvo un accidente cerebrovascular que lo dejó en silla de ruedas. De tecnología sabía muy poco, y quería hablar con su familia del sur.\n\nVerónica Toro estudiaba Terapia Ocupacional en la Universidad San Sebastián. Se inscribió en un voluntariado: la Fundación Conecta Mayor UC la formó para enseñar a usar el celular en las casas de personas mayores. Para llegar a la de don Ramón viajaba hora y media.\n\n«La ausencia de las habilidades digitales termina excluyendo a los adultos mayores», dice Gerardo Hume, el académico que impulsó ese voluntariado.\n\nDon Ramón terminó contestando videollamadas por WhatsApp sin ayuda (La Tercera, contenido de la U. San Sebastián, 2023).\n\nAlguien le prestó su paciencia. ¿A quién podrías prestarle la tuya? Voluntariados digitales, en el link de la bio.\n\n#historias #personasmayores #voluntariado #brechadigital #MásUno"
+  }
+ ],
+ "stories": [
+  {
+   "c": "ink",
+   "h": "<div class=\"k\">¿Una persona mayor cercana sabe hacer trámites en línea sola?</div><div class=\"gap\"></div><div class=\"m\">Sí, sola<br>Necesita ayuda</div>",
+   "note": "Encuesta. Abre la conversación antes del post 1."
+  },
+  {
+   "c": "orange",
+   "h": "<div class=\"eb\">Hasta el 31 de diciembre</div><div class=\"m\">65 años o más + la casa donde vive = puede pedir no pagar contribuciones desde 2027.</div>",
+   "note": "Dato con sticker de cuenta regresiva al 31 de diciembre de 2026."
+  },
+  {
+   "c": "blue",
+   "h": "<div class=\"k\">Una mano con el trámite</div><div class=\"gap\"></div><div class=\"m\">🔗 Talleres y voluntariados digitales</div>",
+   "note": "Sticker de enlace a la historia en la web (Personas mayores → Vejez activa)."
+  }
+ ]
+},
+{
+ "id": "asistencia-2026-12-05",
+ "fecha": "2026-12-05",
+ "dia": "Sáb 5 dic",
+ "hl": "Educación",
+ "titulo": "Cada silla vacía cuenta",
+ "sub": "El Mercurio, Cuerpo A, pág. 2, carta «Sillas vacías», Ximena Macari M., profesora del Colegio Trigales del Maipo, 5 de diciembre de 2026",
+ "tema": "educacion",
+ "subtema": "que-ningun-nino-deje-la-escuela",
+ "publicar": true,
+ "posts": [
+  {
+   "tipo": "La noticia",
+   "slides": [
+    {
+     "c": "photo",
+     "img": "https://images.pexels.com/photos/37829287/pexels-photo-37829287.jpeg?auto=compress&cs=tinysrgb&w=1200",
+     "pos": "center 60%",
+     "tint": 1,
+     "h": "<div class=\"eb\">Sillas vacías</div><div class=\"qt\">«Cada una de esas sillas representa una oportunidad de aprendizaje que no está ocurriendo».</div><div class=\"gap\"></div><div class=\"s\">Ximena Macari, profesora, en una carta a El Mercurio.</div><div class=\"swipe\">→</div>"
+    },
+    {
+     "c": "ink",
+     "h": "<div class=\"num\">125 mil</div><div class=\"gap\"></div><div class=\"m\">estudiantes faltan cada día de diciembre. Es el mes con más ausencias del año.</div><div class=\"gap\"></div><div class=\"s\">Red INSA Chile, con datos del Centro de Estudios del Mineduc, 2025.</div>"
+    },
+    {
+     "c": "cream",
+     "h": "<div class=\"k\">Mito: «Con las notas cerradas, ya no cuenta».</div><div class=\"gap\"></div><div class=\"m\">Realidad: cada día es una clase que no vuelve. Y para pasar de curso hay que asistir al 85% de las clases del año.</div>"
+    },
+    {
+     "c": "white",
+     "h": "<div class=\"num\">1 de 4</div><div class=\"gap\"></div><div class=\"m\">estudiantes fue a menos del 85% de las clases en el primer semestre de 2026.</div><div class=\"gap\"></div><div class=\"s\">Acción Educar, con datos del Mineduc, 2026.</div>"
+    },
+    {
+     "c": "orange",
+     "h": "<div class=\"eb\">Haz esto hoy</div><div class=\"m\">Cuenta los días que ha faltado este año un niño de tu familia. Suelen ser más de los que uno cree.</div>"
+    },
+    {
+     "c": "blue",
+     "h": "<div class=\"k\">Diciembre también cuenta.</div><div class=\"gap\"></div><div class=\"m o\">Quiénes trabajan para que ningún niño falte: link en la bio.</div>"
+    }
+   ],
+   "cap": "«Cada una de esas sillas representa una oportunidad de aprendizaje que no está ocurriendo». Lo escribió Ximena Macari, profesora de Lenguaje, en una carta a El Mercurio, mirando las sillas vacías de su sala.\n\nCada día de diciembre faltan a clases cerca de 125 mil estudiantes. Es el mes con más ausencias del año (Red INSA Chile, con datos del Centro de Estudios del Mineduc, 2025).\n\nMito: «con las notas cerradas, ya no cuenta». Realidad: cada día es una clase que no vuelve, y para pasar de curso hay que asistir al 85% de las clases del año.\n\n1 de cada 4 estudiantes fue a menos del 85% de las clases en el primer semestre de 2026 (Acción Educar, con datos del Mineduc).\n\nHaz esto hoy: cuenta los días que ha faltado este año un niño de tu familia. Suelen ser más de los que uno cree.\n\nDiciembre también cuenta. Quiénes trabajan para que ningún niño falte, en el link de la bio.\n\n#asistenciaescolar #educacion #cadadiacuenta #infancia #MásUno"
+  },
+  {
+   "tipo": "Quién lo está haciendo",
+   "slides": [
+    {
+     "c": "photo",
+     "img": "https://images.pexels.com/photos/37827733/pexels-photo-37827733.jpeg?auto=compress&cs=tinysrgb&w=1200",
+     "pos": "center 30%",
+     "h": "<div class=\"eb\">Quién lo está haciendo</div><div class=\"k\">«Sin asistencia no hay aprendizaje».</div><div class=\"gap\"></div><div class=\"m\">Una fundación chilena se dedica solo a que los niños no falten.</div><div class=\"swipe\">→</div>"
+    },
+    {
+     "c": "cream",
+     "h": "<div class=\"k\">Fundación Presente.</div><div class=\"gap\"></div><div class=\"m\">Desde 2014 acompaña a colegios para que cada día de clases cuente: miran la asistencia a tiempo y trabajan con profesores, estudiantes y familias.</div>"
+    },
+    {
+     "c": "ink",
+     "h": "<div class=\"num\">2,8 veces</div><div class=\"gap\"></div><div class=\"m\">más subió la asistencia en los colegios que acompañó en 2025 que en el promedio del país.</div><div class=\"gap\"></div><div class=\"s\">Fundación Presente, 2025.</div>"
+    },
+    {
+     "c": "white",
+     "h": "<div class=\"k\">Detrás de cada ausencia hay una barrera.</div><div class=\"gap\"></div><div class=\"m\">No sentirse parte del curso, un acoso, un problema en la casa. Por eso no basta con retar.</div><div class=\"gap\"></div><div class=\"s\">Red INSA Chile, 2026.</div>"
+    },
+    {
+     "c": "orange",
+     "h": "<div class=\"k\">Cómo sumarte.</div><div class=\"gap\"></div><div class=\"m\">Hazte socio de la fundación. O cuéntale al colegio de tu barrio que existe una red gratuita para cuidar la asistencia.</div>"
+    },
+    {
+     "c": "blue",
+     "h": "<div class=\"k\">Que alguien note la silla vacía cambia las ganas de volver.</div><div class=\"gap\"></div><div class=\"m o\">La red y otras fundaciones: link en la bio.</div>"
+    }
+   ],
+   "cap": "«Sin asistencia no hay aprendizaje». Es el lema de la Fundación Presente, que desde 2014 se dedica a que los niños no falten a clases.\n\nAcompaña a colegios para que cada día cuente: miran la asistencia a tiempo y trabajan con profesores, estudiantes y familias. En 2025, la asistencia de los colegios que acompañó subió 2,8 veces más que el promedio del país, según la fundación.\n\nDetrás de cada ausencia hay una barrera: no sentirse parte del curso, un acoso, un problema en la casa (Red INSA Chile). Por eso no basta con retar.\n\nCómo sumarte: hazte socio de la fundación. O cuéntale al colegio de tu barrio que existe la Red por la Asistencia Escolar, gratuita, de Fundación Presente y AUTER.\n\nQue alguien note la silla vacía cambia las ganas de volver. La red y otras fundaciones, en el link de la bio.\n\n#asistenciaescolar #fundaciones #educacion #colegios #MásUno"
+  },
+  {
+   "tipo": "Una historia",
+   "slides": [
+    {
+     "c": "photo",
+     "img": "https://images.pexels.com/photos/7156144/pexels-photo-7156144.jpeg?auto=compress&cs=tinysrgb&w=1200",
+     "pos": "center 30%",
+     "h": "<div class=\"eb\">Una historia</div><div class=\"k\">Una profesora de Puente Alto les dice a sus alumnas: lo que escriban lo va a leer alguien de verdad.</div><div class=\"swipe\">→</div>"
+    },
+    {
+     "c": "ink",
+     "h": "<div class=\"k\">Escribieron cartas al director.</div><div class=\"gap\"></div><div class=\"m\">Fue en una clase de Lenguaje de sexto básico, en el Colegio Trigales del Maipo, en Bajos de Mena, en 2025. Una se publicó.</div>"
+    },
+    {
+     "c": "cream",
+     "h": "<div class=\"qt\">«Tengo 11 años y vivo en Bajos de Mena».</div><div class=\"gap\"></div><div class=\"s\">Así empezaba la carta de Maite, publicada en El Mercurio en agosto de 2025. Contaba los balazos que se oyen de noche.</div>"
+    },
+    {
+     "c": "white",
+     "h": "<div class=\"k\">La carta recorrió Chile.</div><div class=\"gap\"></div><div class=\"m\">La profesora Ximena Macari la usó para enseñarles algo más: que tienen voz y pueden opinar sobre lo que pasa.</div>"
+    },
+    {
+     "c": "ink",
+     "h": "<div class=\"k\">Esta vez la carta es de ella.</div><div class=\"gap\"></div><div class=\"m\">En diciembre de 2026 escribió sobre las sillas vacías de su sala: cada una es una clase que alguien no tuvo.</div>"
+    },
+    {
+     "c": "blue",
+     "h": "<div class=\"k\">Una sala de clases puede cambiar el mundo, dice. Pero hay que estar ahí.</div><div class=\"gap\"></div><div class=\"m o\">Cómo ayudar a que nadie falte: link en la bio.</div>"
+    }
+   ],
+   "cap": "Ximena Macari es profesora de Lenguaje en el Colegio Trigales del Maipo, de la Fundación Nocedal, en Bajos de Mena, Puente Alto. Antes de que sus alumnas escriban, les dice que lo leerá alguien de verdad.\n\nEn 2025, en una clase de sexto básico, escribieron cartas al director. Una se publicó en El Mercurio en agosto: «Tengo 11 años y vivo en Bajos de Mena», empezaba Maite, y contaba los balazos que se oyen de noche. La carta recorrió Chile.\n\nLa profesora la usó para enseñarles algo más: que tienen voz y pueden opinar sobre lo que pasa (La Tercera, septiembre de 2025).\n\nEn diciembre de 2026 la carta fue de ella: escribió sobre las sillas vacías de su sala, donde cada una es una clase que alguien no tuvo.\n\nUna sala de clases puede cambiar el mundo, dice. Pero hay que estar ahí. Cómo ayudar a que nadie falte, en el link de la bio.\n\n#historias #profesoras #asistenciaescolar #educacion #MásUno"
+  }
+ ],
+ "stories": [
+  {
+   "c": "ink",
+   "h": "<div class=\"k\">¿Cuál es el mes en que más niños faltan al colegio?</div><div class=\"gap\"></div><div class=\"m\">Junio<br>Diciembre</div>",
+   "note": "Encuesta. La respuesta correcta es diciembre (Red INSA Chile, 2025)."
+  },
+  {
+   "c": "cream",
+   "h": "<div class=\"k\">¿Cuántos días faltó este año el niño o la niña de tu casa?</div><div class=\"gap\"></div><div class=\"m\">Cuéntanos…</div>",
+   "note": "Caja de preguntas. Invita a hacer la cuenta del «Haz esto hoy»."
+  },
+  {
+   "c": "blue",
+   "h": "<div class=\"k\">Cada silla vacía cuenta</div><div class=\"gap\"></div><div class=\"m\">🔗 Quiénes trabajan para que nadie falte</div>",
+   "note": "Sticker de enlace a la historia en la web (Educación → Que ningún niño deje la escuela)."
+  }
+ ]
 }
 ];
 const ICONS = `<svg viewBox="0 0 24 24"><path d="M12 21s-7.5-4.6-9.3-9.2C1.4 8.3 3.6 5 7 5c2 0 3.4 1.1 5 3 1.6-1.9 3-3 5-3 3.4 0 5.6 3.3 4.3 6.8C19.5 16.4 12 21 12 21z"/></svg><svg viewBox="0 0 24 24"><path d="M20.5 12a8.5 8.5 0 1 1-3.6-7l3.6-1-1 3.6A8.4 8.4 0 0 1 20.5 12z"/></svg><svg viewBox="0 0 24 24"><path d="M21 3 10 14M21 3l-7 18-4-7-7-4 18-7z"/></svg><svg class="save" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-5-6 5z"/></svg>`;

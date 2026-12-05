@@ -7,6 +7,18 @@
    compromiso = el paso grande, para quien quiere comprometerse en serio: t título, x qué implica, o organización (nombre igual que en orgs).
    Pedido de la usuaria, 28 nov 2026: menos «entenderlo», más relevancia, más interpelación, frases cortas. La mantiene la tarea diaria. */
 window.MU_IMPORTA={
+'contribuciones-mayores':{gancho:'Un derecho que exige una pantalla deja afuera a quien no sabe usarla.',
+ cifras:[['17%','de las personas mayores sabe hacer trámites digitales sin ayuda.','Conecta Mayor UC, 2023'],['23%','de las personas mayores con celular lo usa para hacer trámites.','PUC, en PNUD, 2024'],['4 millones','de personas mayores de 60 se atienden en Fonasa.','T13, 2026']],
+ chile:'Chile envejece y digitaliza sus servicios al mismo tiempo: si la autonomía digital no crece, los beneficios llegarán solo a quien tiene a alguien al lado.',
+ golpe:'A las personas mayores que viven solas, en zonas rurales o lejos de su familia, y a quienes tienen menos años de estudio.',
+ tu:'No hace falta ser experto. Basta con una llamada a tiempo y la paciencia de sentarse al lado.',
+ compromiso:{t:'Hazte voluntario digital',x:'Fórmate para enseñar a personas mayores a usar el celular, uno a uno, o apoya con una donación los talleres.',o:'Fundación Conecta Mayor UC'}},
+'asistencia-escolar':{gancho:'Faltar un día parece poco. Sumados, son semanas de clases que no vuelven.',
+ cifras:[['1 de 4','estudiantes fue a menos del 85% de las clases en el primer semestre de 2026.','Acción Educar, 2026'],['125 mil','estudiantes menos van a clases cada día de diciembre.','Red INSA Chile, 2025'],['-50 pts','en matemáticas en PISA para quienes faltaron más de tres meses seguidos.','OCDE, 2026']],
+ chile:'El ausentismo es la antesala de la deserción: cuidar la asistencia es la forma más temprana y barata de que ningún niño deje la escuela.',
+ golpe:'A los niños de educación parvularia y primero medio, y a los barrios donde el camino al colegio da miedo.',
+ tu:'Que un niño vaya a clases no depende solo del colegio. Depende de que alguien note cuando no está.',
+ compromiso:{t:'Apadrina a un estudiante',x:'Con un aporte mensual financias la educación de un niño en un colegio gratuito de Bajos de Mena o La Pintana.',o:'Fundación de Educación Nocedal'}},
 'discapacidad-y-trabajo':{gancho:'No es caridad. Es capacidad que Chile está dejando afuera.',
  cifras:[['1 de 6','adultos en Chile vive con alguna discapacidad: 2,7 millones.','Senadis, 2022'],['44%','de los adultos con discapacidad trabaja o busca empleo, frente al 68% del resto.','Senadis, 2022'],['36%','de las empresas obligadas a contratar al menos 1% informó cumplir en 2024.','Radio U. de Chile, 2025']],
  chile:'Un país que deja fuera del trabajo a una de cada seis personas adultas pierde talento, ingresos y familias que podrían salir de la pobreza.',

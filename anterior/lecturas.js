@@ -3,6 +3,16 @@
    k = el título tal como sale del .docx (contenido.js), para encontrarla; t y a corrigen título y autor si el .docx los trae cambiados.
    La mantiene la tarea diaria (paso 9). Ver INSTRUCCIONES.md. */
 window.MU_LECTURAS={
+'contribuciones-mayores':[
+ {k:'This Chair Rocks: A Manifesto Against Ageism',u:'https://openlibrary.org/works/OL20042595W',r:'Un libro de Ashton Applewhite (2016) sobre el edadismo, el prejuicio de que con la edad se deja de aprender. Ayuda a ver la brecha digital como un problema de diseño y de trato, no de capacidad.'},
+ {k:'Internet Use and Depression Among Retired Older Adults in the United States: A Longitudinal Analysis',u:'https://doi.org/10.1093/geronb/gbu018',r:'Estudio de Shelia R. Cotten y otros (The Journals of Gerontology, 2014) que siguió a miles de personas jubiladas y asoció el uso de internet a menos depresión. Muestra que la autonomía digital también es salud.'},
+ {k:'Policy Note 24: Chile',u:'https://www.undp.org/sites/g/files/zskgke326/files/2024-03/policy_note_24_chile-es.pdf',r:'Informe del PNUD (2024) sobre la brecha digital en Chile, con las cifras de uso del celular entre las personas mayores; de ahí sale el 23% que hace trámites.'}
+],
+'asistencia-escolar':[
+ {k:'Present, Engaged, and Accounted For',u:'https://www.nccp.org/publication/present-engaged-and-accounted-for/',r:'Informe de Hedy Chang y Mariajosé Romero (National Center for Children in Poverty, 2008) que puso nombre al ausentismo crónico en los primeros años de escuela y mostró que se puede prevenir.'},
+ {k:'Reducing student absences at scale by targeting parents\' misbeliefs',u:'https://doi.org/10.1038/s41562-018-0328-1',r:'Experimento de Todd Rogers y Avi Feller (Nature Human Behaviour, 2018) con 28.080 familias: los padres subestiman las faltas de sus hijos, y decírselo redujo el ausentismo crónico en 10% o más. Es la base del «Haz esto hoy».'},
+ {k:'The Effect of Mentoring on School Attendance and Academic Outcomes: A Randomized Evaluation of the Check & Connect Program',u:'https://doi.org/10.1002/pam.22264',r:'Evaluación con sorteo de Jonathan Guryan y otros (Journal of Policy Analysis and Management, 2020): con un adulto que acompaña a cada estudiante que falta, las ausencias bajaron 22,9% entre quinto y séptimo básico.'}
+],
 'discapacidad-y-trabajo':[
  {k:'Nothing About Us Without Us: Disability Oppression and Empowerment',u:'https://openlibrary.org/works/OL2622186W',r:'El libro de James I. Charlton (1998) que popularizó el lema «Nada sobre nosotros sin nosotros» y cuenta cómo las personas con discapacidad pasaron de ser objeto de caridad a exigir derechos, entre ellos el trabajo.'},
  {k:'The Disability Employment Puzzle: A Field Experiment on Employer Hiring Behavior',u:'https://doi.org/10.1177/0019793917717474',r:'Experimento de Mason Ameri y otros (ILR Review, 2018) con 6.016 postulaciones idénticas: las que mencionaban una discapacidad recibieron 26% menos respuestas. Muestra que la puerta se cierra antes de la entrevista.'},

@@ -1,6 +1,520 @@
-window.MU_EXTRA={"areas": {"ninez": {"img": "https://images.unsplash.com/photo-1604823981611-de758faeee43?w=1200&q=75&auto=format&fit=crop", "frase": "Que cada niño crezca con un adulto que esté ahí.", "acc": [{"t": "hoy", "x": "Averigua cómo se postula para ser familia de acogida y compártelo con alguien que podría."}, {"t": "mes", "x": "Junta ropa, útiles o un regalo de Navidad para una residencia, a través de una fundación."}, {"t": "semana", "x": "Acompaña como voluntario, siempre al mismo niño, en un programa serio de mentoría."}, {"t": "oficio", "x": "Postula para ser familia de acogida."}]}, "mayores": {"img": "https://images.unsplash.com/photo-1764173039543-f9f197744e1b?w=1200&q=75&auto=format&fit=crop", "frase": "Contra la soledad, más encuentros.", "acc": [{"t": "hoy", "x": "Llama a una persona mayor que vive sola. Una conversación cambia el día."}, {"t": "mes", "x": "Visita un club de adulto mayor o una residencia de tu comuna con una actividad."}, {"t": "semana", "x": "Hazte voluntario de acompañamiento telefónico o presencial."}, {"t": "oficio", "x": "Enseña a usar el celular o internet a un grupo de personas mayores."}]}, "discapacidad": {"img": "https://images.unsplash.com/photo-1569937703691-0f9b8cf21a25?w=1200&q=75&auto=format&fit=crop", "frase": "Un país donde todos caben.", "acc": [{"t": "hoy", "x": "Revisa si tu negocio, tu edificio o tu evento es accesible para alguien en silla de ruedas."}, {"t": "mes", "x": "Participa en una actividad deportiva o cultural inclusiva como voluntario."}, {"t": "semana", "x": "Acompaña a una familia que cuida a una persona con discapacidad."}, {"t": "oficio", "x": "Abre una práctica o un puesto de trabajo a una persona con discapacidad."}]}, "salud": {"img": "https://images.unsplash.com/photo-1573497620053-ea5300f94f21?w=1200&q=75&auto=format&fit=crop", "frase": "Acompañar a quien lo está pasando mal.", "acc": [{"t": "hoy", "x": "Escríbele a alguien que sabes que lo está pasando mal. Solo pregunta cómo está."}, {"t": "mes", "x": "Dona sangre en el banco de sangre más cercano."}, {"t": "semana", "x": "Fórmate en primeros auxilios psicológicos y súmate a una línea de acompañamiento."}, {"t": "oficio", "x": "Ofrece horas profesionales a una fundación de salud mental o de rehabilitación."}]}, "educacion": {"img": "https://images.unsplash.com/photo-1758525861586-1c8c8e424dc8?w=1200&q=75&auto=format&fit=crop", "frase": "Leer, aprender y no dejar la escuela.", "acc": [{"t": "hoy", "x": "Lee un cuento en voz alta con un niño cercano."}, {"t": "mes", "x": "Dona libros en buen estado a una biblioteca comunitaria o escolar."}, {"t": "semana", "x": "Hazte tutor voluntario de lectura o matemáticas."}, {"t": "oficio", "x": "Comparte tu profesión en una charla de orientación vocacional en un liceo."}]}, "mujeres": {"img": "https://images.unsplash.com/photo-1765307639918-a99f7f3d9f75?w=1200&q=75&auto=format&fit=crop", "frase": "Autonomía, liderazgo y vidas libres de violencia.", "acc": [{"t": "hoy", "x": "Guarda y comparte el Fono 1455, de orientación en violencia contra la mujer."}, {"t": "mes", "x": "Apoya a una emprendedora de tu barrio comprando y recomendando."}, {"t": "semana", "x": "Hazte mentora de una mujer que vuelve a trabajar."}, {"t": "oficio", "x": "Ofrece orientación legal o psicológica a través de una fundación."}]}, "pobreza": {"img": "https://images.unsplash.com/photo-1781785273371-a959f34bfab0?w=1200&q=75&auto=format&fit=crop", "frase": "Barrios, campamentos, agua y comunidades rurales.", "acc": [{"t": "hoy", "x": "Compra directo a un productor o emprendedor de tu barrio o de una zona rural de tu región."}, {"t": "mes", "x": "Súmate a una construcción, una colecta o una jornada de trabajo con una organización de vivienda."}, {"t": "semana", "x": "Hazte voluntario estable en un comedor, un campamento o un programa de barrio."}, {"t": "oficio", "x": "Ofrece tu profesión: asesoría legal, arquitectura, contabilidad o salud para comités y juntas de vecinos."}]}, "trabajo": {"img": "https://images.unsplash.com/photo-1687422810663-c316494f725a?w=1200&q=75&auto=format&fit=crop", "frase": "Oficios, emprendimiento e inclusión laboral.", "acc": [{"t": "hoy", "x": "Comparte una oferta de trabajo con alguien que lo está buscando."}, {"t": "mes", "x": "Compra a un microemprendedor de tu barrio y recomiéndalo."}, {"t": "semana", "x": "Hazte mentor de un emprendedor con un programa de voluntariado profesional."}, {"t": "oficio", "x": "Enseña tu oficio en un taller de capacitación."}]}, "migrantes": {"img": "https://images.unsplash.com/photo-1770982699171-4422e81f4f02?w=1200&q=75&auto=format&fit=crop", "frase": "Acoger, integrar, convivir.", "acc": [{"t": "hoy", "x": "Saluda por su nombre a un vecino migrante y pregúntale de dónde viene."}, {"t": "mes", "x": "Dona ropa de abrigo o útiles a una organización que recibe migrantes."}, {"t": "semana", "x": "Hazte voluntario en clases de español o en orientación de trámites."}, {"t": "oficio", "x": "Ofrece asesoría legal, laboral o de salud a familias migrantes."}]}, "adicciones": {"img": "https://images.unsplash.com/photo-1565340419825-cd1ac212cbce?w=1200&q=75&auto=format&fit=crop", "frase": "Acompañar la recuperación, sin juicio.", "acc": [{"t": "hoy", "x": "Escríbele a alguien que sabes que lo está pasando mal. Solo pregunta cómo está."}, {"t": "mes", "x": "Dona sangre en el banco de sangre más cercano."}, {"t": "semana", "x": "Fórmate en primeros auxilios psicológicos y súmate a una línea de acompañamiento."}, {"t": "oficio", "x": "Ofrece horas profesionales a una fundación de salud mental o de rehabilitación."}]}, "ambiente": {"img": "https://images.unsplash.com/photo-1772171838855-96e0e49438fc?w=1200&q=75&auto=format&fit=crop", "frase": "Agua, naturaleza y emergencias.", "acc": [{"t": "hoy", "x": "Despeja 2 metros alrededor de tu casa: hojas secas, leña y bidones lejos de las paredes."}, {"t": "mes", "x": "Súmate a una limpieza de playa, cerro o río."}, {"t": "semana", "x": "Participa en una huerta comunitaria o un punto limpio de tu comuna."}, {"t": "oficio", "x": "Ayuda a organizar a tu junta de vecinos para prevenir incendios."}]}, "reinsercion": {"img": "https://images.unsplash.com/photo-1586726370832-3440a511e479?w=1200&q=75&auto=format&fit=crop", "frase": "Segundas oportunidades y apoyo a víctimas.", "acc": [{"t": "hoy", "x": "Infórmate de cómo funciona la reinserción en Chile. Los prejuicios también cierran puertas."}, {"t": "mes", "x": "Dona libros a una biblioteca penitenciaria a través de una fundación."}, {"t": "semana", "x": "Hazte voluntario en un programa de acompañamiento a personas que salen de la cárcel."}, {"t": "oficio", "x": "Contrata o capacita a una persona en proceso de reinserción."}]}}, "tiempos": [{"k": "hoy", "t": "Hoy, en 5 minutos"}, {"k": "mes", "t": "Una vez al mes"}, {"k": "semana", "t": "Todas las semanas"}, {"k": "oficio", "t": "Con mi profesión"}], "hoy": {"residencias": "Averigua cómo se postula para ser familia de acogida. Aunque no sea para ti, compártelo con alguien que podría.", "sala-cuna": "Pregunta en tu trabajo, tu curso o tu edificio quién tiene hijos chicos y con quién los deja. Puede que alguien necesite una mano.", "pobreza-territorial": "Compra algo hecho por un productor o artesano de una zona rural de tu región, directo y sin intermediarios. Y pregúntale cómo se vive allá.", "redes-sociales": "Esta noche, pregúntale a un niño o adolescente cercano qué es lo que más le gusta y lo que menos le gusta de las redes. Y escucha, sin retar."}, "foco": {"1789441011641-62a633902cea": "50% 85%", "1695556746253-ab635cedac50": "50% 15%", "1670251684279-67cc41b1758c": "60% 25%", "1778098678756-e761c9df9938": "62% 40%", "1616286608358-0e1b143f7d2f": "55% 30%", "1761839257647-df30867afd54": "50% 35%", "1758270704763-22072a90d3b6": "50% 45%", "1573496546038-82f9c39f6365": "50% 45%", "1765648684555-de2d0f6af467": "60% 40%", "1603129473525-4cd6f36fe057": "50% 25%", "1505685679686-2490cab6217d": "75% 30%", "1592381499682-33cee994fedd": "50% 55%", "1759852692971-a2abc6799cbd": "35% 15%", "1581726707445-75cbe4efc586": "55% 40%", "1486887396153-fa416526c108": "50% 55%", "1791318554903-cc1ef4931528": "50% 35%", "1577896850561-dc005e5b5689": "50% 35%", "1600104197373-c07cc35e4f61": "90% 55%", "1753164597612-5e71b83fda91": "40% 40%", "1687293233471-187c8df1beef": "55% 35%", "1491841550275-ad7854e35ca6": "30% 55%", "1758691031958-29541f3207a5": "55% 30%", "1532789339108-2ebc484efbf1": "50% 40%", "1638776156474-9b989930d62d": "50% 70%", "1759272548449-7b689a81c8fb": "45% 35%", "1507537362848-9c7e70b7b5c1": "50% 40%", "1597056161974-458b172dac56": "72% 85%", "1520127877998-122c33e8eb38": "50% 35%", "1761839262867-af53d08b0eb5": "50% 45%", "1770564512417-2b903f44ab93": "50% 40%", "1578645096265-51bee68d32c1": "50% 50%", "1648221350871-e3ae3c8d0f58": "50% 45%", "1756982477661-107a1c72c8fd": "50% 40%", "1763478868195-1c61e84a6949": "60% 22%", "1667318993180-edfa9748fe42": "45% 22%", "1641867943064-51eb03c560b8": "50% 40%", "1604823981611-de758faeee43": "50% 30%", "1764173039543-f9f197744e1b": "50% 35%", "1569937703691-0f9b8cf21a25": "50% 35%", "1573497620053-ea5300f94f21": "50% 35%", "1758525861586-1c8c8e424dc8": "50% 30%", "1765307639918-a99f7f3d9f75": "50% 35%", "1687422810663-c316494f725a": "55% 40%", "1758599668429-121d54188b9c": "70% 30%", "1790008882005-6ea2c9b7e75a": "60% 45%", "1758274252296-a63b1d7d4bb8": "50% 40%", "1607748862156-7c548e7e98f4": "50% 30%", "1758599668178-d9716bbda9d5": "50% 30%", "1761839256545-4268b03606c0": "65% 35%", "1544928938-6852c1925194": "50% 22%", "1770096679916-2cd9c720d400": "40% 40%", "1772249541673-237a516d5c5e": "50% 65%", "1776267034802-0f5c5a0b1807": "50% 75%", "1626073738443-f69ddf7cf8fb": "50% 50%", "1614338577197-5812cb856df7": "50% 60%", "1660796334912-8ce8e9c2cff0": "45% 50%", "1758525226653-490405551ce9": "60% 50%", "1556488450-afb93ae98ac6": "50% 25%", "1758685733897-80154016629f": "15% 95%", "1600101829065-d91f0d9c200b": "50% 85%", "1769353086138-19ee65291a04": "40% 40%", "1758525747620-00284612bffc": "50% 20%", "1759354848721-e23a7f51305d": "50% 30%", "1777846880906-7fed39eef24f": "40% 5%", "1563062067-7700e1d9ae1d": "75% 40%", "1730127730383-ace76bc55d16": "60% 45%", "1559061542-7f9ef5f51b62": "30% 40%", "1787281587844-4a4d5f03d4de": "40% 40%", "1745265797426-8db5c22cf9e3": "50% 30%", "19894924": "50% 55%", "19894926": "50% 55%", "37276554": "45% 40%", "1778098682395-72ef2bcd0f50": "50% 55%", "1778098684640-4d5d959acbe2": "50% 60%", "13465573": "40% 75%", "18075662": "50% 50%", "41001189": "50% 45%", "8342278": "60% 40%", "20459084": "50% 40%", "1778098684034-67f3437781d4": "50% 60%", "1778098681471-ec432e0cf4db": "60% 60%", "6957113": "50% 30%", "7659543": "50% 35%", "7176137": "50% 40%", "10029828": "50% 35%", "7516571": "60% 30%", "10029310": "50% 35%", "34185205": "40% 35%", "34185235": "35% 30%", "11839979": "50% 35%", "6334769": "40% 30%", "6334779": "55% 40%", "5889956": "50% 45%", "7282773": "50% 30%", "38240025": "50% 40%", "37827733": "40% 30%", "37829293": "50% 25%", "37810243": "50% 40%", "40490251": "45% 35%", "3428295": "35% 40%", "19610879": "45% 25%", "2179721": "50% 40%", "33317471": "60% 25%", "6129113": "35% 35%", "19034027": "40% 30%", "29765590": "50% 45%", "33940741": "45% 40%", "35703821": "55% 35%", "37852096": "50% 45%", "4226216": "55% 30%", "7705912": "50% 50%", "40316548": "45% 35%", "6382654": "50% 30%", "8430307": "50% 35%", "3760284": "55% 30%", "3775160": "55% 30%", "7803785": "45% 55%", "5710527": "55% 35%", "7983578": "50% 35%", "8441791": "55% 40%", "19832604": "35% 30%", "19832610": "50% 40%", "6547472": "60% 28%", "7495965": "35% 30%", "6248948": "45% 30%", "7495226": "50% 35%"}};
+window.MU_EXTRA={"areas": {"ninez": {"img": "https://images.unsplash.com/photo-1604823981611-de758faeee43?w=1200&q=75&auto=format&fit=crop", "frase": "Que cada niño crezca con un adulto que esté ahí.", "acc": [{"t": "hoy", "x": "Averigua cómo se postula para ser familia de acogida y compártelo con alguien que podría."}, {"t": "mes", "x": "Junta ropa, útiles o un regalo de Navidad para una residencia, a través de una fundación."}, {"t": "semana", "x": "Acompaña como voluntario, siempre al mismo niño, en un programa serio de mentoría."}, {"t": "oficio", "x": "Postula para ser familia de acogida."}]}, "mayores": {"img": "https://images.unsplash.com/photo-1764173039543-f9f197744e1b?w=1200&q=75&auto=format&fit=crop", "frase": "Contra la soledad, más encuentros.", "acc": [{"t": "hoy", "x": "Llama a una persona mayor que vive sola. Una conversación cambia el día."}, {"t": "mes", "x": "Visita un club de adulto mayor o una residencia de tu comuna con una actividad."}, {"t": "semana", "x": "Hazte voluntario de acompañamiento telefónico o presencial."}, {"t": "oficio", "x": "Enseña a usar el celular o internet a un grupo de personas mayores."}]}, "discapacidad": {"img": "https://images.unsplash.com/photo-1569937703691-0f9b8cf21a25?w=1200&q=75&auto=format&fit=crop", "frase": "Un país donde todos caben.", "acc": [{"t": "hoy", "x": "Revisa si tu negocio, tu edificio o tu evento es accesible para alguien en silla de ruedas."}, {"t": "mes", "x": "Participa en una actividad deportiva o cultural inclusiva como voluntario."}, {"t": "semana", "x": "Acompaña a una familia que cuida a una persona con discapacidad."}, {"t": "oficio", "x": "Abre una práctica o un puesto de trabajo a una persona con discapacidad."}]}, "salud": {"img": "https://images.unsplash.com/photo-1573497620053-ea5300f94f21?w=1200&q=75&auto=format&fit=crop", "frase": "Acompañar a quien lo está pasando mal.", "acc": [{"t": "hoy", "x": "Escríbele a alguien que sabes que lo está pasando mal. Solo pregunta cómo está."}, {"t": "mes", "x": "Dona sangre en el banco de sangre más cercano."}, {"t": "semana", "x": "Fórmate en primeros auxilios psicológicos y súmate a una línea de acompañamiento."}, {"t": "oficio", "x": "Ofrece horas profesionales a una fundación de salud mental o de rehabilitación."}]}, "educacion": {"img": "https://images.unsplash.com/photo-1758525861586-1c8c8e424dc8?w=1200&q=75&auto=format&fit=crop", "frase": "Leer, aprender y no dejar la escuela.", "acc": [{"t": "hoy", "x": "Lee un cuento en voz alta con un niño cercano."}, {"t": "mes", "x": "Dona libros en buen estado a una biblioteca comunitaria o escolar."}, {"t": "semana", "x": "Hazte tutor voluntario de lectura o matemáticas."}, {"t": "oficio", "x": "Comparte tu profesión en una charla de orientación vocacional en un liceo."}]}, "mujeres": {"img": "https://images.unsplash.com/photo-1765307639918-a99f7f3d9f75?w=1200&q=75&auto=format&fit=crop", "frase": "Autonomía, liderazgo y vidas libres de violencia.", "acc": [{"t": "hoy", "x": "Guarda y comparte el Fono 1455, de orientación en violencia contra la mujer."}, {"t": "mes", "x": "Apoya a una emprendedora de tu barrio comprando y recomendando."}, {"t": "semana", "x": "Hazte mentora de una mujer que vuelve a trabajar."}, {"t": "oficio", "x": "Ofrece orientación legal o psicológica a través de una fundación."}]}, "pobreza": {"img": "https://images.unsplash.com/photo-1781785273371-a959f34bfab0?w=1200&q=75&auto=format&fit=crop", "frase": "Barrios, campamentos, agua y comunidades rurales.", "acc": [{"t": "hoy", "x": "Compra directo a un productor o emprendedor de tu barrio o de una zona rural de tu región."}, {"t": "mes", "x": "Súmate a una construcción, una colecta o una jornada de trabajo con una organización de vivienda."}, {"t": "semana", "x": "Hazte voluntario estable en un comedor, un campamento o un programa de barrio."}, {"t": "oficio", "x": "Ofrece tu profesión: asesoría legal, arquitectura, contabilidad o salud para comités y juntas de vecinos."}]}, "trabajo": {"img": "https://images.unsplash.com/photo-1687422810663-c316494f725a?w=1200&q=75&auto=format&fit=crop", "frase": "Oficios, emprendimiento e inclusión laboral.", "acc": [{"t": "hoy", "x": "Comparte una oferta de trabajo con alguien que lo está buscando."}, {"t": "mes", "x": "Compra a un microemprendedor de tu barrio y recomiéndalo."}, {"t": "semana", "x": "Hazte mentor de un emprendedor con un programa de voluntariado profesional."}, {"t": "oficio", "x": "Enseña tu oficio en un taller de capacitación."}]}, "migrantes": {"img": "https://images.unsplash.com/photo-1770982699171-4422e81f4f02?w=1200&q=75&auto=format&fit=crop", "frase": "Acoger, integrar, convivir.", "acc": [{"t": "hoy", "x": "Saluda por su nombre a un vecino migrante y pregúntale de dónde viene."}, {"t": "mes", "x": "Dona ropa de abrigo o útiles a una organización que recibe migrantes."}, {"t": "semana", "x": "Hazte voluntario en clases de español o en orientación de trámites."}, {"t": "oficio", "x": "Ofrece asesoría legal, laboral o de salud a familias migrantes."}]}, "adicciones": {"img": "https://images.unsplash.com/photo-1565340419825-cd1ac212cbce?w=1200&q=75&auto=format&fit=crop", "frase": "Acompañar la recuperación, sin juicio.", "acc": [{"t": "hoy", "x": "Escríbele a alguien que sabes que lo está pasando mal. Solo pregunta cómo está."}, {"t": "mes", "x": "Dona sangre en el banco de sangre más cercano."}, {"t": "semana", "x": "Fórmate en primeros auxilios psicológicos y súmate a una línea de acompañamiento."}, {"t": "oficio", "x": "Ofrece horas profesionales a una fundación de salud mental o de rehabilitación."}]}, "ambiente": {"img": "https://images.unsplash.com/photo-1772171838855-96e0e49438fc?w=1200&q=75&auto=format&fit=crop", "frase": "Agua, naturaleza y emergencias.", "acc": [{"t": "hoy", "x": "Despeja 2 metros alrededor de tu casa: hojas secas, leña y bidones lejos de las paredes."}, {"t": "mes", "x": "Súmate a una limpieza de playa, cerro o río."}, {"t": "semana", "x": "Participa en una huerta comunitaria o un punto limpio de tu comuna."}, {"t": "oficio", "x": "Ayuda a organizar a tu junta de vecinos para prevenir incendios."}]}, "reinsercion": {"img": "https://images.unsplash.com/photo-1586726370832-3440a511e479?w=1200&q=75&auto=format&fit=crop", "frase": "Segundas oportunidades y apoyo a víctimas.", "acc": [{"t": "hoy", "x": "Infórmate de cómo funciona la reinserción en Chile. Los prejuicios también cierran puertas."}, {"t": "mes", "x": "Dona libros a una biblioteca penitenciaria a través de una fundación."}, {"t": "semana", "x": "Hazte voluntario en un programa de acompañamiento a personas que salen de la cárcel."}, {"t": "oficio", "x": "Contrata o capacita a una persona en proceso de reinserción."}]}}, "tiempos": [{"k": "hoy", "t": "Hoy, en 5 minutos"}, {"k": "mes", "t": "Una vez al mes"}, {"k": "semana", "t": "Todas las semanas"}, {"k": "oficio", "t": "Con mi profesión"}], "hoy": {"residencias": "Averigua cómo se postula para ser familia de acogida. Aunque no sea para ti, compártelo con alguien que podría.", "sala-cuna": "Pregunta en tu trabajo, tu curso o tu edificio quién tiene hijos chicos y con quién los deja. Puede que alguien necesite una mano.", "pobreza-territorial": "Compra algo hecho por un productor o artesano de una zona rural de tu región, directo y sin intermediarios. Y pregúntale cómo se vive allá.", "redes-sociales": "Esta noche, pregúntale a un niño o adolescente cercano qué es lo que más le gusta y lo que menos le gusta de las redes. Y escucha, sin retar."}, "foco": {"1789441011641-62a633902cea": "50% 85%", "1695556746253-ab635cedac50": "50% 15%", "1670251684279-67cc41b1758c": "60% 25%", "1778098678756-e761c9df9938": "62% 40%", "1616286608358-0e1b143f7d2f": "55% 30%", "1761839257647-df30867afd54": "50% 35%", "1758270704763-22072a90d3b6": "50% 45%", "1573496546038-82f9c39f6365": "50% 45%", "1765648684555-de2d0f6af467": "60% 40%", "1603129473525-4cd6f36fe057": "50% 25%", "1505685679686-2490cab6217d": "75% 30%", "1592381499682-33cee994fedd": "50% 55%", "1759852692971-a2abc6799cbd": "35% 15%", "1581726707445-75cbe4efc586": "55% 40%", "1486887396153-fa416526c108": "50% 55%", "1791318554903-cc1ef4931528": "50% 35%", "1577896850561-dc005e5b5689": "50% 35%", "1600104197373-c07cc35e4f61": "90% 55%", "1753164597612-5e71b83fda91": "40% 40%", "1687293233471-187c8df1beef": "55% 35%", "1491841550275-ad7854e35ca6": "30% 55%", "1758691031958-29541f3207a5": "55% 30%", "1532789339108-2ebc484efbf1": "50% 40%", "1638776156474-9b989930d62d": "50% 70%", "1759272548449-7b689a81c8fb": "45% 35%", "1507537362848-9c7e70b7b5c1": "50% 40%", "1597056161974-458b172dac56": "72% 85%", "1520127877998-122c33e8eb38": "50% 35%", "1761839262867-af53d08b0eb5": "50% 45%", "1770564512417-2b903f44ab93": "50% 40%", "1578645096265-51bee68d32c1": "50% 50%", "1648221350871-e3ae3c8d0f58": "50% 45%", "1756982477661-107a1c72c8fd": "50% 40%", "1763478868195-1c61e84a6949": "60% 22%", "1667318993180-edfa9748fe42": "45% 22%", "1641867943064-51eb03c560b8": "50% 40%", "1604823981611-de758faeee43": "50% 30%", "1764173039543-f9f197744e1b": "50% 35%", "1569937703691-0f9b8cf21a25": "50% 35%", "1573497620053-ea5300f94f21": "50% 35%", "1758525861586-1c8c8e424dc8": "50% 30%", "1765307639918-a99f7f3d9f75": "50% 35%", "1687422810663-c316494f725a": "55% 40%", "1758599668429-121d54188b9c": "70% 30%", "1790008882005-6ea2c9b7e75a": "60% 45%", "1758274252296-a63b1d7d4bb8": "50% 40%", "1607748862156-7c548e7e98f4": "50% 30%", "1758599668178-d9716bbda9d5": "50% 30%", "1761839256545-4268b03606c0": "65% 35%", "1544928938-6852c1925194": "50% 22%", "1770096679916-2cd9c720d400": "40% 40%", "1772249541673-237a516d5c5e": "50% 65%", "1776267034802-0f5c5a0b1807": "50% 75%", "1626073738443-f69ddf7cf8fb": "50% 50%", "1614338577197-5812cb856df7": "50% 60%", "1660796334912-8ce8e9c2cff0": "45% 50%", "1758525226653-490405551ce9": "60% 50%", "1556488450-afb93ae98ac6": "50% 25%", "1758685733897-80154016629f": "15% 95%", "1600101829065-d91f0d9c200b": "50% 85%", "1769353086138-19ee65291a04": "40% 40%", "1758525747620-00284612bffc": "50% 20%", "1759354848721-e23a7f51305d": "50% 30%", "1777846880906-7fed39eef24f": "40% 5%", "1563062067-7700e1d9ae1d": "75% 40%", "1730127730383-ace76bc55d16": "60% 45%", "1559061542-7f9ef5f51b62": "30% 40%", "1787281587844-4a4d5f03d4de": "40% 40%", "1745265797426-8db5c22cf9e3": "50% 30%", "19894924": "50% 55%", "19894926": "50% 55%", "37276554": "45% 40%", "1778098682395-72ef2bcd0f50": "50% 55%", "1778098684640-4d5d959acbe2": "50% 60%", "13465573": "40% 75%", "18075662": "50% 50%", "41001189": "50% 45%", "8342278": "60% 40%", "20459084": "50% 40%", "1778098684034-67f3437781d4": "50% 60%", "1778098681471-ec432e0cf4db": "60% 60%", "6957113": "50% 30%", "7659543": "50% 35%", "7176137": "50% 40%", "10029828": "50% 35%", "7516571": "60% 30%", "10029310": "50% 35%", "34185205": "40% 35%", "34185235": "35% 30%", "11839979": "50% 35%", "6334769": "40% 30%", "6334779": "55% 40%", "5889956": "50% 45%", "7282773": "50% 30%", "38240025": "50% 40%", "37827733": "40% 30%", "37829293": "50% 25%", "37810243": "50% 40%", "40490251": "45% 35%", "3428295": "35% 40%", "19610879": "45% 25%", "2179721": "50% 40%", "33317471": "60% 25%", "6129113": "35% 35%", "19034027": "40% 30%", "29765590": "50% 45%", "33940741": "45% 40%", "35703821": "55% 35%", "37852096": "50% 45%", "4226216": "55% 30%", "7705912": "50% 50%", "40316548": "45% 35%", "6382654": "50% 30%", "8430307": "50% 35%", "3760284": "55% 30%", "3775160": "55% 30%", "7803785": "45% 55%", "5710527": "55% 35%", "7983578": "50% 35%", "8441791": "55% 40%", "19832604": "35% 30%", "19832610": "50% 40%", "6547472": "60% 28%", "7495965": "35% 30%", "6248948": "45% 30%", "7495226": "50% 35%", "3791665": "45% 40%", "7551629": "60% 35%", "7983563": "60% 35%", "7156144": "70% 25%", "19014374": "50% 35%"}};
 /* Noticias de la semana (18 y 19 nov 2026): informes, desarrollos web y posts. Generado por build_content.py. */
 window.MU_NEWS=[
+{
+"id": "contribuciones-mayores",
+"post": "contribuciones-2026-12-05",
+"fecha": "Sábado 5 de diciembre",
+"doc": "261205 Contribuciones mayores",
+"area": "mayores",
+"areas": [
+"mayores",
+"pobreza"
+],
+"kw": [
+"mayor",
+"digital",
+"tecnolog",
+"trámite",
+"autonom",
+"envejec",
+"acompañ",
+"voluntari"
+],
+"titulo": "Una mano con el trámite",
+"img": "https://images.pexels.com/photos/3791665/pexels-photo-3791665.jpeg?auto=compress&cs=tinysrgb&w=1600",
+"img2": "https://images.pexels.com/photos/7551629/pexels-photo-7551629.jpeg?auto=compress&cs=tinysrgb&w=1600",
+"img3": "https://images.pexels.com/photos/7983563/pexels-photo-7983563.jpeg?auto=compress&cs=tinysrgb&w=1600",
+"orgs": [
+{
+"n": "Fundación Conecta Mayor UC",
+"d": "Organización de la Universidad Católica que promueve la inclusión digital de las personas mayores: talleres con Senama y municipios, la app gratuita Espacio Mayor y un voluntariado (la convocatoria individual se anuncia en sus redes). Recibe socios: $5.000 financian una sesión de capacitación digital. Nacional.",
+"w": "https://conectamayor.cl",
+"ig": "https://www.instagram.com/conectamayor/",
+"e": "voluntariado@conectamayor.cl"
+},
+{
+"n": "Programa 60+Digital UC",
+"d": "Guías simples para personas mayores (WhatsApp, pagos digitales, ciberseguridad) y recursos para tutores: para quien quiere enseñarle a alguien. En línea, nacional.",
+"w": "https://60masdigital.uc.cl"
+},
+{
+"n": "ChileAtiende",
+"d": "En sus sucursales se obtiene y se recupera la ClaveÚnica, necesaria para la mayoría de los trámites del Estado en línea, entre ellos la exención de contribuciones. Nacional.",
+"w": "https://www.chileatiende.gob.cl/fichas/11331-claveunica"
+},
+{
+"n": "Servicio de Impuestos Internos",
+"d": "La exención de contribuciones para personas de 65 años o más se pide hasta el 31 de diciembre de 2026 en sii.cl, con el formulario «Ingreso de Solicitudes de Bienes Raíces», o en la dirección regional del SII. Nacional.",
+"w": "https://www.sii.cl"
+}
+],
+"bajada": "Cada vez más derechos y beneficios se piden por internet. Para la mayoría es un ahorro de tiempo; para muchas personas mayores es una puerta cerrada. Qué es la brecha digital en la vejez, de dónde viene, qué produce y qué ayuda de verdad a cruzarla.",
+"noticia": "Una mano con el trámite: la exención de contribuciones que muchas personas mayores no pueden pedir solas",
+"blocks": [
+{
+"k": "p",
+"h": "Desde el 1 de enero de 2027, las personas de 65 años o más pueden dejar de pagar contribuciones por la casa donde viven. Es un beneficio grande para hogares que muchas veces viven de una pensión. Pero no llega solo: hay que pedirlo antes del 31 de diciembre de 2026 con una declaración jurada, entrando al sitio del SII con ClaveÚnica o clave tributaria, o yendo a una oficina. La pregunta de fondo es incómoda: ¿de qué sirve un derecho que solo puede ejercer quien sabe usar una pantalla?",
+"src": "El Mercurio, Cuerpo B, pág. 5, «La exención de contribuciones para adultos mayores», 5 de diciembre de 2026."
+},
+{
+"k": "dato",
+"d": "17%",
+"h": "de las personas mayores sabe hacer trámites digitales sin ayuda.",
+"src": "Fundación Conecta Mayor UC, citada por La Tercera, Laboratorio de Contenidos, 27 de septiembre de 2023: https://www.latercera.com/laboratoriodecontenidos/formando-para-crear/universitarios-mejoran-la-vida-de-adultos-mayores-con-capacitacion-presencial-en-el-uso-de-la-tecnologia/"
+},
+{
+"k": "h",
+"h": "De dónde viene la brecha"
+},
+{
+"k": "p",
+"h": "La expresión «brecha digital» nació a fines de los noventa para hablar de quién tenía computador e internet y quién no. Con los años, el acceso se extendió: hoy en Chile casi todos los hogares tienen internet y la mayoría de las personas mayores tiene celular. Pero los investigadores se dieron cuenta de que tener el aparato no es lo mismo que poder usarlo. Por eso hoy se habla de una segunda brecha, la de las habilidades, y de una tercera, la de los beneficios: quién logra convertir la tecnología en algo útil para su vida.",
+"src": "PNUD Chile, «Policy Note 24», 2024: https://www.undp.org/sites/g/files/zskgke326/files/2024-03/policy_note_24_chile-es.pdf"
+},
+{
+"k": "p",
+"h": "En Chile, la segunda y la tercera brecha pesan sobre las personas mayores. Entre quienes tienen celular, el 60% lo usa solo para llamadas y mensajes, y apenas el 23% para hacer trámites. Mientras tanto, el Estado trasladó a internet la mayoría de sus servicios, y la ClaveÚnica pasó a ser la llave de casi todo.",
+"src": "Pontificia Universidad Católica, 2023, citada por PNUD Chile, Policy Note 24, 2024 (mismo enlace)."
+},
+{
+"k": "h",
+"h": "Qué es la autonomía digital"
+},
+{
+"k": "p",
+"h": "La autonomía digital es poder hacer por uno mismo lo que hoy exige una pantalla: pedir una hora médica, comprar un bono, postular a un beneficio, hablar con la familia por videollamada, reconocer un fraude. No se trata de saber «de tecnología», sino de poder resolver la propia vida sin depender siempre de otro.",
+"src": "Fundación Conecta Mayor UC: https://conectamayor.cl"
+},
+{
+"k": "p",
+"h": "Cuando falta, la ayuda suele venir de hijos o nietos, que no siempre están ni tienen tiempo. Según Conecta Mayor UC, el 83% de las personas mayores necesita a otra persona para hacer trámites digitales. Y no todas la tienen: quienes viven solas, lejos de su familia o en zonas rurales quedan más expuestas.",
+"src": "La Tercera, Laboratorio de Contenidos, 2023 (mismo enlace)."
+},
+{
+"k": "h",
+"h": "Qué produce quedar afuera"
+},
+{
+"k": "p",
+"h": "Quedar fuera de lo digital no es solo una incomodidad. Tiene costos concretos: beneficios que no se piden, horas médicas que no se consiguen, plata que se paga de más, fraudes que se creen. Y tiene costos menos visibles: la sensación de agobio frente a una pantalla, la vergüenza de preguntar otra vez y la dependencia de otros para asuntos personales.",
+"src": "La Tercera, Laboratorio de Contenidos, 2023 (mismo enlace)."
+},
+{
+"k": "q",
+"h": "La ausencia de las habilidades digitales termina excluyendo a los adultos mayores de un sistema que hoy día está diseñado para interactuar desde las plataformas digitales",
+"who": "Gerardo Hume, académico de la Universidad San Sebastián, a La Tercera, 2023"
+},
+{
+"k": "p",
+"h": "También afecta los vínculos. Una persona mayor que no usa WhatsApp queda fuera de los grupos familiares, de las fotos de los nietos, de las invitaciones del barrio. La soledad, que en la vejez ya es un riesgo, crece cuando la vida social se mudó a un teléfono que no se sabe usar.",
+"src": "24 Horas, TVN, «Informe 24: Se resisten al olvido digital», 2023: https://www.youtube.com/watch?v=rl7l19aL5ck"
+},
+{
+"k": "h",
+"h": "Por qué no basta con poner el trámite en línea"
+},
+{
+"k": "p",
+"h": "Los servicios digitales suelen diseñarse pensando en usuarios jóvenes: letras chicas, muchos pasos, claves que caducan, mensajes de error que no explican nada. Para una persona que aprendió a hacer trámites en una ventanilla, cada uno de esos detalles es un obstáculo. Mantener una opción presencial ayuda, pero muchas veces queda lejos o exige filas largas.",
+"src": "Banco Interamericano de Desarrollo, «¿(Des)conectados? Servicios públicos digitales y el reto de la equidad: Hallazgos para Chile»: https://publications.iadb.org/en/node/38014"
+},
+{
+"k": "p",
+"h": "Detrás está también el edadismo: la idea de que las personas mayores «no pueden aprender» o «no les interesa». Esa idea hace que nadie se tome el tiempo de enseñarles y que el diseño de los servicios no las considere. La escritora Ashton Applewhite lo describe como un prejuicio que las propias personas mayores terminan creyendo sobre sí mismas.",
+"src": "Ashton Applewhite, «This Chair Rocks: A Manifesto Against Ageism», 2016: https://openlibrary.org/works/OL20042595W"
+},
+{
+"k": "h",
+"h": "La evidencia"
+},
+{
+"k": "p",
+"h": "¿Importa de verdad que una persona mayor use internet? Un equipo encabezado por la socióloga Shelia Cotten siguió durante varios años a miles de personas jubiladas en Estados Unidos, con datos del Health and Retirement Study. Comparando a quienes usaban internet con quienes no, y controlando por su salud y situación, encontraron que usar internet se asociaba a una menor probabilidad de depresión. La explicación que proponen es simple: internet ayuda a mantener el contacto y a sentirse menos aislado.",
+"src": "Shelia R. Cotten y otros, «Internet Use and Depression Among Retired Older Adults in the United States: A Longitudinal Analysis», The Journals of Gerontology: Series B, 2014: https://doi.org/10.1093/geronb/gbu018"
+},
+{
+"k": "p",
+"h": "En Chile, la experiencia de los programas de capacitación apunta en la misma dirección. Según Conecta Mayor UC, quienes pasan por sus programas de empoderamiento digital aumentan en promedio 77% sus habilidades digitales. En los talleres que hizo en 2026 con Senama, en 46 comunas de 14 regiones, hay una regla: el profesor no toca el celular del alumno; cada persona hace todo con sus manos.",
+"src": "Pauta, «Desde WhatsApp hasta la ClaveÚnica: más de 700 personas mayores aprenden a usar sus celulares en Chile», 27 de noviembre de 2026: https://www.pauta.cl/tendencias/2026/11/27/desde-whatsapp-hasta-la-claveunica-mas-de-700-personas-mayores-aprenden-a-usar-sus-celulares-en-chile.html"
+},
+{
+"k": "h",
+"h": "Qué marca la diferencia"
+},
+{
+"k": "p",
+"h": "Lo que más ayuda no es un tutorial, sino una persona. Las experiencias que funcionan comparten tres rasgos: alguien que enseña con paciencia y a la medida, práctica con el propio teléfono y metas concretas que importan a quien aprende, como hablar con un nieto o pedir una hora. Por eso el voluntariado intergeneracional funciona tan bien: un joven que enseña y una persona mayor que aprende, cara a cara.",
+"src": "La Tercera, Laboratorio de Contenidos, 2023 (mismo enlace)."
+},
+{
+"k": "p",
+"h": "Así fue con Ramón Guzmán, mecánico de Maipú, que a los 77 años quedó en silla de ruedas después de un accidente cerebrovascular. Verónica Toro, estudiante de Terapia Ocupacional, viajaba hora y media para enseñarle a usar el celular en su casa. Terminó contestando videollamadas por WhatsApp sin ayuda.",
+"src": "La Tercera, Laboratorio de Contenidos (contenido de la Universidad San Sebastián), 27 de septiembre de 2023 (mismo enlace)."
+},
+{
+"k": "q",
+"h": "Se puede aprender durante toda la vida. No hay una edad ni un tiempo para poder aprender",
+"who": "Muriel Abad, directora nacional de Senama, 2026"
+},
+{
+"k": "h",
+"h": "Qué significa para Chile hoy"
+},
+{
+"k": "p",
+"h": "Chile envejece rápido, y lo digital avanza más rápido aún. Casi 4 millones de personas mayores de 60 años se atienden en Fonasa, y cada vez más de sus trámites pasan por una aplicación. Si la autonomía digital no crece al mismo ritmo, los beneficios pensados para las personas mayores terminarán llegando solo a quienes tienen a alguien al lado.",
+"src": "T13, «Fonasa y Conecta Mayor UC firman convenio para facilitar trámites de personas mayores», 13 de noviembre de 2026: https://www.t13.cl/noticia/te-puede-servir/fonasa-conecta-mayor-uc-firman-convenio-facilitar-tramites-personas-mayores-13-11-2026"
+},
+{
+"k": "p",
+"h": "La exención de contribuciones de 2027 es un ejemplo claro: más de 200 mil personas mayores podrían pedirla, pero solo quienes lo hagan antes del 31 de diciembre de 2026 la tendrán desde enero. La diferencia entre recibirla o no puede ser una llamada a tiempo y alguien que se siente al lado con paciencia.",
+"src": "The Clinic, 11 de noviembre de 2026: https://www.theclinic.cl/2026/11/11/mas-de-200-mil-adultos-mayores-podrian-acceder-a-la-exencion-del-100-de-las-contribuciones-revisa-como-acceder-al-beneficio/"
+}
+],
+"mas": [
+{
+"tipo": "Video",
+"t": "Exención de contribuciones para mayores de 65 años: cómo postular y hasta cuándo",
+"a": "— CNN Chile",
+"y": "2026, 7 min, en español",
+"d": "El abogado tributario Pablo Mahu explica cómo se pide la exención al SII y hasta cuándo; sirve para acompañar a una persona mayor a hacer el trámite paso a paso.",
+"u": "https://www.youtube.com/watch?v=-6mHw92AdBs"
+},
+{
+"tipo": "Video",
+"t": "Sólo el 23% de los adultos mayores son autónomos digitales: la preocupante brecha digital en Chile",
+"a": "— CHV Noticias",
+"y": "2026, 12 min, en español",
+"d": "Un reportaje sobre por qué solo uno de cada cuatro adultos mayores es autónomo en lo digital, cuando cada vez más trámites solo se hacen en línea.",
+"u": "https://www.youtube.com/watch?v=UO-VEXPvzDo"
+},
+{
+"tipo": "Video",
+"t": "Informe 24: Se resisten al olvido digital: personas mayores y la tecnología",
+"a": "— 24 Horas, TVN",
+"y": "2023, 13 min, en español",
+"d": "Personas mayores que aprenden a usar el celular para no quedar fuera de los grupos familiares; muestra lo que cambia cuando alguien les enseña con paciencia.",
+"u": "https://www.youtube.com/watch?v=rl7l19aL5ck"
+},
+{
+"tipo": "Libro",
+"t": "This Chair Rocks: A Manifesto Against Ageism",
+"a": "— Ashton Applewhite",
+"y": "2016",
+"d": "Un libro sobre el edadismo, el prejuicio de que con la edad se deja de aprender; ayuda a ver la brecha digital como un problema de diseño y de trato, no de capacidad.",
+"u": "https://openlibrary.org/works/OL20042595W"
+},
+{
+"tipo": "Estudio",
+"t": "Internet Use and Depression Among Retired Older Adults in the United States: A Longitudinal Analysis",
+"a": "— Shelia R. Cotten y otros",
+"y": "2014",
+"d": "El seguimiento de miles de personas jubiladas que asoció el uso de internet a menos depresión; muestra que la autonomía digital también es salud.",
+"u": "https://doi.org/10.1093/geronb/gbu018"
+},
+{
+"tipo": "Informe",
+"t": "Policy Note 24: Chile",
+"a": "— PNUD",
+"y": "2024",
+"d": "Reúne las cifras de la brecha digital en Chile, entre ellas el uso del celular entre las personas mayores; de ahí sale el 23% que hace trámites.",
+"u": "https://www.undp.org/sites/g/files/zskgke326/files/2024-03/policy_note_24_chile-es.pdf"
+}
+],
+"tags": [
+"#personasmayores",
+"#brechadigital",
+"#contribuciones",
+"#vejezactiva",
+"#inclusiondigital",
+"#voluntariado",
+"#claveunica",
+"#historias",
+"#autonomía",
+"#edadismo",
+"#trámites",
+"#intergeneracional"
+],
+"historia": {
+"p": [
+"Ramón Guzmán es mecánico automotriz y vive en Maipú. A los 77 años, después de contagiarse de covid, tuvo un accidente cerebrovascular que lo dejó en silla de ruedas, sin poder volver a trabajar y con menos contacto con otras personas. De tecnología sabía muy poco y quería comunicarse con su familia del sur. Se inscribió en su municipio en el Programa de Empoderamiento Digital de Fundación Conecta Mayor UC. Su profesora fue Verónica Toro, estudiante de cuarto año de Terapia Ocupacional de la Universidad San Sebastián, que se sumó a un voluntariado para enseñar a usar el celular en las casas de personas mayores; para llegar a la de don Ramón viajaba hora y media. Don Ramón terminó contestando videollamadas por WhatsApp sin ayuda.",
+"Otra voz reciente: Graciela, participante de un taller de Senama y Conecta Mayor UC en Independencia: «Ahora me siento tan feliz y mi hijo me cambió el teléfono. Hago videollamadas, puedo ver WhatsApp» (Pauta, 27 de noviembre de 2026, mismo enlace).",
+"Antes de publicar el post 3, avisar a la Universidad San Sebastián y a Fundación Conecta Mayor UC para que lo sepan don Ramón y Verónica."
+],
+"src": "La Tercera, Laboratorio de Contenidos (contenido de la Universidad San Sebastián), «Universitarios mejoran la vida de adultos mayores con capacitación presencial en el uso de la tecnología», 27 de septiembre de 2023: https://www.latercera.com/laboratoriodecontenidos/formando-para-crear/universitarios-mejoran-la-vida-de-adultos-mayores-con-capacitacion-presencial-en-el-uso-de-la-tecnologia/ (es una historia de 2023 y el artículo es patrocinado por la universidad).",
+"extra": ""
+},
+"ideas": [
+"Llamar a una persona mayor cercana y preguntarle si ya pidió la exención.",
+"Ayudarle a sacar su ClaveÚnica y anotarle los pasos en un papel.",
+"Acompañarla a un taller digital de su municipio.",
+"Formarse como voluntario digital y enseñar a usar el celular uno a uno."
+],
+"quePaso": [
+"El Mercurio recordó el 5 de diciembre de 2026 que el 31 de diciembre vence el plazo para que las personas de 65 años o más pidan la nueva exención del 100% de las contribuciones (impuesto territorial) de su vivienda principal, que rige desde el 1 de enero de 2027. El beneficio viene de la Ley de Reconstrucción (Ley 21.850). Para pedirlo, el propietario debe hacer una declaración jurada en el sitio del Servicio de Impuestos Internos, entrando con su clave tributaria o ClaveÚnica y llenando el formulario «Ingreso de Solicitudes de Bienes Raíces», o ir a la dirección regional del SII. Si se pide hasta el 31 de diciembre de 2026, la exención se ve en las cuotas del primer semestre de 2027.",
+"Según el SII, hay que ser persona natural de 65 años o más, que sea la vivienda donde se vive (incluye estacionamiento y bodega en la misma dirección), estar al día en contribuciones y derechos de aseo y, si hay copropiedad, tener al menos el 50% (25% si se heredó del cónyuge o conviviente civil). La declaración se hace una sola vez y se renueva sola mientras se cumplan los requisitos. Dar información falsa tiene una multa de 300% del impuesto eludido. La exención es distinta del Beneficio para Adultos Mayores (BAM), que rebaja 50% o 100% y se asigna automáticamente. El trámite, sobre todo en línea, deja fuera a muchas personas mayores que no manejan claves ni formularios digitales."
+],
+"origen": "El Mercurio, Cuerpo B, pág. 5, «La exención de contribuciones para adultos mayores», 5 de diciembre de 2026. Diario El Día (con BioBioChile), «Exención de contribuciones: adultos mayores de 65 años pueden solicitar 100% de rebaja», 11 de noviembre de 2026: https://www.diarioeldia.cl/noticias/2026/11/11/156539-exencion-de-contribuciones-adultos-mayores-de-65-anos-pueden-solicitar-100por_ciento-de-rebaja · El Reporte Diario, «Exención de contribuciones: trámite para adultos mayores ya está en el SII», 26 de noviembre de 2026: https://reportediario.cl/2026/11/26/exencion-de-contribuciones-tramite-para-adultos-mayores-ya-esta-en-el-sii/",
+"iso": "2026-12-05"
+},
+{
+"id": "asistencia-escolar",
+"post": "asistencia-2026-12-05",
+"fecha": "Sábado 5 de diciembre",
+"doc": "261205 Asistencia escolar",
+"area": "educacion",
+"areas": [
+"educacion",
+"ninez",
+"pobreza"
+],
+"kw": [
+"asistencia",
+"escuela",
+"escolar",
+"colegio",
+"deserción",
+"reinserción",
+"educación",
+"niñ"
+],
+"titulo": "Cada silla vacía cuenta",
+"img": "https://images.pexels.com/photos/37827733/pexels-photo-37827733.jpeg?auto=compress&cs=tinysrgb&w=1600",
+"img2": "https://images.pexels.com/photos/19014374/pexels-photo-19014374.jpeg?auto=compress&cs=tinysrgb&w=1600",
+"img3": "https://images.pexels.com/photos/7156144/pexels-photo-7156144.jpeg?auto=compress&cs=tinysrgb&w=1600",
+"orgs": [
+{
+"n": "Fundación Presente",
+"d": "Desde 2014 acompaña a colegios, jardines y servicios locales para prevenir el ausentismo crónico con el programa «Cada Día Cuenta»; con AUTER coordina la Red por la Asistencia Escolar, gratuita para equipos de colegios y jardines. Recibe socios. Nacional.",
+"w": "https://programapresente.com",
+"e": "contacto@programapresente.com"
+},
+{
+"n": "Fundación de Educación Nocedal",
+"d": "Cuatro colegios gratuitos técnico-profesionales en La Pintana y Puente Alto, entre ellos el Colegio Trigales del Maipo, en Bajos de Mena. Se puede apadrinar a un estudiante con un aporte mensual o donar. Región Metropolitana.",
+"w": "https://nocedal.cl"
+},
+{
+"n": "Fundación Educacional Oportunidad",
+"d": "Programa de asistencia escolar en la educación parvularia; lidera la Red INSA Chile, que reúne a organizaciones, centros académicos y el Mineduc para mejorar la asistencia. Nacional.",
+"w": "https://www.fundacionoportunidad.cl"
+},
+{
+"n": "Enseña Chile",
+"d": "Selecciona y forma a profesionales para enseñar dos años en escuelas vulnerables; la postulación está abierta en su sitio. Nacional.",
+"w": "https://ensenachile.cl"
+}
+],
+"bajada": "Faltar un día parece poco. Pero las ausencias se acumulan sin que nadie las cuente, y cuando llegan a ser muchas cambian lo que un niño aprende, cómo se siente en su curso y si termina el colegio. Qué es el ausentismo crónico, por qué pasa y qué ayuda a que los niños vuelvan.",
+"noticia": "Cada silla vacía cuenta: una profesora mira a las alumnas que faltan a clases",
+"blocks": [
+{
+"k": "p",
+"h": "Ximena Macari, profesora de Lenguaje en Bajos de Mena, escribió a El Mercurio desde su sala: ve a sus alumnas aprendiendo, pero no puede dejar de mirar las sillas vacías. Cada una, dice, es una oportunidad que no vuelve. Su carta llega en el mes con más ausencias del año, cuando con las notas cerradas muchos piensan que ya da lo mismo ir. La pregunta es por qué tantos niños faltan, y por qué importa tanto más de lo que parece.",
+"src": "El Mercurio, Cuerpo A, pág. 2, «Sillas vacías», Ximena Macari M., 5 de diciembre de 2026."
+},
+{
+"k": "dato",
+"d": "125",
+"h": "mil estudiantes menos van a clases cada día de diciembre que en noviembre.",
+"src": "Red INSA Chile, con datos del Centro de Estudios del Mineduc, 26 de noviembre de 2026: https://www.fundacionoportunidad.cl/diciembre-es-el-mes-con-mas-inasistencia-del-ano-organizaciones-llaman-a-ir-a-clases-hasta-el-ultimo-dia/"
+},
+{
+"k": "h",
+"h": "Cómo se descubrió que faltar importa"
+},
+{
+"k": "p",
+"h": "Durante mucho tiempo, las escuelas miraron solo la asistencia promedio del curso. Un curso con 90% de asistencia parecía estar bien. A comienzos de los años 2000, investigadores en Estados Unidos empezaron a mirar a cada estudiante por separado y encontraron algo que el promedio escondía: un grupo de niños que faltaba mucho, aunque el curso pareciera completo. En 2008, Hedy Chang y Mariajosé Romero mostraron que ese «ausentismo crónico» empezaba ya en los primeros años de escuela y que predecía peores resultados después.",
+"src": "Hedy Chang y Mariajosé Romero, «Present, Engaged, and Accounted For», National Center for Children in Poverty, 2008: https://www.nccp.org/publication/present-engaged-and-accounted-for/"
+},
+{
+"k": "p",
+"h": "Desde entonces, la mayoría de los países mide la asistencia de cada niño. En Chile, el Ministerio de Educación distingue entre asistencia esperada, inasistencia reiterada y grave (menos de 85%) e inasistencia crítica (menos de 50%). Faltar al 15% de las clases equivale a casi seis semanas en un año escolar, sin que nadie lo note día a día.",
+"src": "Acción Educar, con datos del Mineduc, 2026, en El Repuertero: https://www.elrepuertero.cl/noticia/accion-educar/asistencia-escolar-se-recupera-en-2026-pero-1-de-cada-10-estudiantes-de-parvul"
+},
+{
+"k": "h",
+"h": "Por qué pasa"
+},
+{
+"k": "p",
+"h": "Detrás de cada ausencia hay una razón, y casi nunca es flojera. Hay niños que se enferman y familias sin quién los cuide; hay barrios donde el camino al colegio da miedo; hay estudiantes que no se sienten parte de su curso o que sufren acoso; hay casas con problemas que pesan más que una clase. Y hay una idea cultural: que algunos días «no cuentan», como los de diciembre o los viernes antes de un feriado.",
+"src": "Red INSA Chile, 26 de noviembre de 2026 (mismo enlace)."
+},
+{
+"k": "p",
+"h": "Un estudio con familias de Estados Unidos encontró además que los padres no saben cuántos días faltan sus hijos: subestiman las ausencias, porque cada una parece aislada y justificada. Si nadie las suma, el problema no se ve hasta que es grande.",
+"src": "Todd Rogers y Avi Feller, «Reducing student absences at scale by targeting parents' misbeliefs», Nature Human Behaviour, 2018: https://doi.org/10.1038/s41562-018-0328-1"
+},
+{
+"k": "h",
+"h": "Qué produce faltar"
+},
+{
+"k": "p",
+"h": "Cada clase perdida es contenido que hay que recuperar solo, y los aprendizajes se construyen unos sobre otros: quien se pierde las fracciones llega perdido a los porcentajes. Pero faltar también rompe el vínculo con el curso y con los profesores. Un niño que falta mucho se siente cada vez más ajeno, y esa sensación lo hace faltar más. Es un círculo que, si no se corta, puede terminar en la deserción.",
+"src": "Hedy Chang y Mariajosé Romero, 2008 (mismo enlace)."
+},
+{
+"k": "p",
+"h": "La OCDE midió el costo: los estudiantes de 15 años que alguna vez faltaron más de tres meses seguidos obtienen casi 50 puntos menos en matemáticas en PISA, aun después de considerar el nivel socioeconómico de su familia y de su escuela. Las ausencias largas, además, se asocian a más exposición al acoso escolar.",
+"src": "OCDE, «Every Day Counts», 2026, reseñado por Ex-Ante en T13, 21 de junio de 2026: https://www.t13.cl/noticia/ex-ante/nacional/informe-ocde-alerta-chile-pais-mayor-inasistencia-escolar-basica-21-6-2026"
+},
+{
+"k": "q",
+"h": "Cada una de esas sillas representa una oportunidad de aprendizaje que hoy no está ocurriendo",
+"who": "Ximena Macari, profesora, en El Mercurio, 2026"
+},
+{
+"k": "h",
+"h": "Dónde está Chile"
+},
+{
+"k": "p",
+"h": "La pandemia disparó el ausentismo y Chile todavía no se recupera del todo. En el primer semestre de 2026, el 23,8% de los estudiantes, 689.779 niños y jóvenes, tuvo menos de 85% de asistencia, y el 9,4% perdió más de un mes de clases. Antes de la pandemia, en 2018, eran el 6,4%. Lo más grave está en los extremos: en la educación parvularia, el 16,5% perdió más de un mes, y en primero medio se concentran los que pierden más de la mitad del semestre.",
+"src": "Acción Educar, con datos del Mineduc, 2026 (mismo enlace)."
+},
+{
+"k": "p",
+"h": "Chile, junto con Eslovaquia, tiene la inasistencia autorreportada más alta entre 59 países en cuarto básico, según la prueba TIMSS. Es un patrón poco común: en la enseñanza media, en cambio, Chile aparece con menos ausencias que muchos países. El problema empieza temprano.",
+"src": "OCDE, «Every Day Counts», 2026, en T13 (mismo enlace)."
+},
+{
+"k": "dato",
+"d": "1",
+"h": "de cada 4 estudiantes fue a menos del 85% de las clases en el primer semestre de 2026.",
+"src": "Acción Educar, 2026 (mismo enlace)."
+},
+{
+"k": "h",
+"h": "La evidencia más fuerte"
+},
+{
+"k": "p",
+"h": "Si los padres no saben cuántos días faltan sus hijos, ¿qué pasa si alguien se los dice? Todd Rogers, de Harvard, y Avi Feller, de Berkeley, lo probaron con un experimento con las familias de 28.080 estudiantes con riesgo de ausentismo, desde kínder hasta cuarto medio. A unas les mandaron, varias veces en el año, cartas personalizadas con el total de días que su hijo había faltado; a otras, nada. Las versiones más efectivas redujeron el ausentismo crónico en 10% o más, y bajaron incluso las ausencias de los hermanos. Resultó más de diez veces más costo-efectiva que las mejores prácticas de entonces.",
+"src": "Rogers y Feller, Nature Human Behaviour, 2018 (mismo enlace)."
+},
+{
+"k": "p",
+"h": "Otra pieza viene de Chicago. Jonathan Guryan y su equipo evaluaron con sorteo el programa Check & Connect, en que un adulto sigue de cerca a cada estudiante que empieza a faltar, habla con él y con su familia y lo ayuda a volver. Entre quinto y séptimo básico, las ausencias bajaron 4,2 días al año, un 22,9%. No mejoró por sí solo las notas, lo que muestra que estar en la sala es la condición, no la meta.",
+"src": "Jonathan Guryan y otros, «The Effect of Mentoring on School Attendance and Academic Outcomes: A Randomized Evaluation of the Check & Connect Program», Journal of Policy Analysis and Management, 2020: https://doi.org/10.1002/pam.22264"
+},
+{
+"k": "h",
+"h": "Qué marca la diferencia"
+},
+{
+"k": "p",
+"h": "Dos cosas se repiten en lo que funciona: que alguien mire la asistencia de cada niño a tiempo, y que alguien note su ausencia y se lo diga. En Chile, Fundación Presente trabaja con colegios desde 2014 con ese enfoque, y según la fundación, en 2025 la asistencia de los colegios que acompañó subió 2,8 veces más que el promedio nacional.",
+"src": "Fundación Presente: https://programapresente.com"
+},
+{
+"k": "p",
+"h": "La otra mitad está en la sala de clases. Para Millycent Contreras, del CIAE de la Universidad de Chile, la asistencia no se sostiene solo pidiéndoles a las familias que lleven a sus hijos: el colegio tiene que ofrecer experiencias que valgan la pena hasta el último día. Es lo que hace Ximena Macari cuando les dice a sus alumnas que lo que escriban lo leerá alguien real.",
+"src": "Red INSA Chile, 26 de noviembre de 2026 (mismo enlace) · La Tercera, «La historia detrás de la carta de la niña en Bajos de Mena y los relatos de sus compañeras», 2 de septiembre de 2025: https://www.latercera.com/tendencias/noticia/la-historia-detras-de-la-carta-de-la-nina-en-bajos-de-mena-y-los-relatos-de-sus-companeras/"
+},
+{
+"k": "h",
+"h": "Qué significa para Chile hoy"
+},
+{
+"k": "p",
+"h": "Las sillas vacías de hoy son la deserción de mañana: en Chile unos 110 mil niños y jóvenes ya están fuera del sistema escolar, y casi siempre ese camino empezó con faltas que nadie contó. Cuidar la asistencia es la forma más temprana y más barata de evitarlo.",
+"src": "Hogar de Cristo, carta en La Tercera, 21 de noviembre de 2026: https://www.latercera.com/cartas-al-director/noticia/proyectos-congelados/"
+},
+{
+"k": "p",
+"h": "Diciembre es una buena prueba. Para pasar de curso se necesita, en general, asistir al 85% de las clases del año, y las últimas semanas también cuentan. Que un niño vaya hasta el último día, y que alguien note cuando no está, depende menos del Ministerio que de las personas que lo rodean.",
+"src": "Red INSA Chile, 26 de noviembre de 2026 (mismo enlace)."
+}
+],
+"mas": [
+{
+"tipo": "Video",
+"t": "No sentir miedo es un lujo\": La cruda carta de niña de 11 años por balaceras cerca de su hogar",
+"a": "— BioBio",
+"y": "2025, 16 min, en español",
+"d": "La nota sobre la carta de Maite, de Bajos de Mena, en la que su profesora Ximena Macari cuenta cómo nació en una clase de Lenguaje; es la sala de clases detrás de esta historia.",
+"u": "https://www.youtube.com/watch?v=XgDnJ2A72xk"
+},
+{
+"tipo": "Video",
+"t": "Fundación Presente: \"Es importante pasar asistencia para evitar la deserción escolar",
+"a": "— 24 Horas, TVN",
+"y": "2021, 11 min, en español",
+"d": "Rebeca Molina, directora de Fundación Presente, explica por qué registrar la asistencia y actuar cuando un estudiante empieza a faltar previene la deserción.",
+"u": "https://www.youtube.com/watch?v=hLR4PKSJS3g"
+},
+{
+"tipo": "Video",
+"t": "Why millions of students are chronically absent from schools in the U.S.",
+"a": "— PBS NewsHour",
+"y": "2023, 6 min, en inglés",
+"d": "Hedy Chang, de Attendance Works, explica por qué el ausentismo se duplicó tras la pandemia y qué ayuda a revertirlo.",
+"u": "https://www.youtube.com/watch?v=J7YU4xWaO6I"
+},
+{
+"tipo": "Informe",
+"t": "Present, Engaged, and Accounted For",
+"a": "— Hedy Chang y Mariajosé Romero",
+"y": "2008",
+"d": "El informe que puso nombre al ausentismo crónico en los primeros años de escuela y mostró que se puede prevenir.",
+"u": "https://www.nccp.org/publication/present-engaged-and-accounted-for/"
+},
+{
+"tipo": "Estudio",
+"t": "Reducing student absences at scale by targeting parents' misbeliefs",
+"a": "— Todd Rogers y Avi Feller",
+"y": "2018",
+"d": "El experimento que mostró que los padres subestiman las faltas de sus hijos y que decírselo reduce el ausentismo.",
+"u": "https://doi.org/10.1038/s41562-018-0328-1"
+},
+{
+"tipo": "Estudio",
+"t": "The Effect of Mentoring on School Attendance and Academic Outcomes: A Randomized Evaluation of the Check & Connect Program",
+"a": "— Jonathan Guryan y otros",
+"y": "2020",
+"d": "La evaluación con sorteo de un programa en que un adulto acompaña a cada estudiante que falta; las ausencias bajaron 22,9% entre quinto y séptimo básico.",
+"u": "https://doi.org/10.1002/pam.22264"
+}
+],
+"tags": [
+"#asistenciaescolar",
+"#educacion",
+"#cadadiacuenta",
+"#infancia",
+"#fundaciones",
+"#colegios",
+"#historias",
+"#profesoras",
+"#ausentismo",
+"#desercionescolar",
+"#bajosdemena",
+"#diciembretambiencuenta"
+],
+"historia": {
+"p": [
+"Ximena Macari es profesora jefe de sexto básico y profesora de Lenguaje en el Colegio Trigales del Maipo, de la Fundación Nocedal, en Bajos de Mena. Antes de que sus alumnas escriban, les dice que su texto lo leerá alguien real, «para que así exista una motivación y un sentido de responsabilidad». En agosto de 2025, en una unidad llamada «Antes de opinar, me debo informar», las 36 alumnas del curso escribieron cartas al director. El Mercurio publicó la de Maite, de 11 años: «Tengo 11 años y vivo en Bajos de Mena», empezaba, y contaba que su hermana chica tirita con los balazos de la noche. La carta recorrió Chile. La profesora la usó para mostrarles a sus alumnas que son «capaces de problematizar situaciones que ocurren, de dejar de normalizar y que sepan que tienen una voz». En diciembre de 2026 fue ella la que escribió: sobre las sillas vacías de su sala.",
+"Antes de publicar el post 3, avisar a la profesora Ximena Macari a través de Fundación Nocedal. Maite es menor de edad: el post solo cita la primera frase de su carta, ya publicada, sin foto ni más datos."
+],
+"src": "La Tercera, «La historia detrás de la carta de la niña en Bajos de Mena y los relatos de sus compañeras», Nicole Iporre, 2 de septiembre de 2025: https://www.latercera.com/tendencias/noticia/la-historia-detras-de-la-carta-de-la-nina-en-bajos-de-mena-y-los-relatos-de-sus-companeras/ · El Mercurio, Cuerpo A, pág. 2, «Sillas vacías», 5 de diciembre de 2026.",
+"extra": ""
+},
+"ideas": [
+"Contar los días que ha faltado este año un niño cercano.",
+"Preguntarle por qué falta, sin retarlo, y escuchar.",
+"Ofrecerse para llevar al colegio al hijo de una vecina.",
+"Apadrinar a un estudiante o hacerse socio de una fundación educacional."
+],
+"quePaso": [
+"Ximena Macari, profesora de Lenguaje del Colegio Trigales del Maipo (Fundación Nocedal, Bajos de Mena, Puente Alto), publicó el 5 de diciembre de 2026 una carta en El Mercurio titulada «Sillas vacías». Escribe en medio de una clase: ve a sus estudiantes respondiendo, opinando y escribiendo, pero no puede dejar de mirar las sillas de las que faltan. Cada una, dice, es una oportunidad de aprendizaje que no está ocurriendo y que no vuelve, y una clase no es solo una hora de contenidos, sino «un espacio de encuentro, de pensamiento, de expresión y de aprendizaje».",
+"La carta llega en el mes con más ausencias del año. Según la Red INSA Chile, con datos del Centro de Estudios del Mineduc, en diciembre de 2025 la asistencia cayó 3,6 puntos respecto de noviembre: cerca de 125 mil estudiantes menos en las salas cada día, porque con las notas cerradas se instala la idea de que las últimas semanas «ya no cuentan». En el primer semestre de 2026, el 23,8% de los estudiantes (689.779) tuvo menos de 85% de asistencia, y el 9,4% perdió más de un mes de clases (Acción Educar)."
+],
+"origen": "El Mercurio, Cuerpo A, pág. 2, «Sillas vacías», Ximena Macari M., 5 de diciembre de 2026. Fundación Educacional Oportunidad (Red INSA Chile), «Diciembre es el mes con más inasistencia del año: organizaciones llaman a ir a clases hasta el último día», 26 de noviembre de 2026: https://www.fundacionoportunidad.cl/diciembre-es-el-mes-con-mas-inasistencia-del-ano-organizaciones-llaman-a-ir-a-clases-hasta-el-ultimo-dia/ · El Repuertero, «Asistencia escolar se recupera en 2026, pero 1 de cada 10 estudiantes de parvularia y media pierde más de un mes de clases» (estudio de Acción Educar): https://www.elrepuertero.cl/noticia/accion-educar/asistencia-escolar-se-recupera-en-2026-pero-1-de-cada-10-estudiantes-de-parvul",
+"iso": "2026-12-05"
+},
 {
 "id": "discapacidad-y-trabajo",
 "post": "discapacidad-trabajo-2026-12-04",

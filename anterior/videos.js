@@ -5,6 +5,26 @@
    de y por = la reseña, que se muestra como un solo párrafo, sin etiquetas: de = qué muestra (1-2 frases); por = por qué está en esta historia (1 frase).
    Todos llevan reseña, también los de TED. Comprueba cada id antes de agregarlo (ver INSTRUCCIONES.md). */
 window.MU_VIDEOS={
+'contribuciones-mayores':[
+ {p:'youtube',id:'-6mHw92AdBs',t:'Exención de contribuciones para mayores de 65 años: cómo postular y hasta cuándo',a:'CNN Chile',y:'2026',dur:'7 min',lang:'En español',
+  de:'El abogado tributario Pablo Mahu explica en CNN AM cómo se pide al SII la exención total de contribuciones de la vivienda principal y hasta cuándo hay plazo.',
+  por:'Sirve para acompañar a una persona mayor a hacer el trámite paso a paso.'},
+ {p:'youtube',id:'UO-VEXPvzDo',t:'Sólo el 23% de los adultos mayores son autónomos digitales: la preocupante brecha digital en Chile',a:'CHV Noticias',y:'2026',dur:'12 min',lang:'En español',
+  de:'Un reportaje sobre por qué solo uno de cada cuatro adultos mayores en Chile es autónomo en lo digital, cuando cada vez más trámites solo se hacen en línea.',
+  por:'Es exactamente el muro que levanta el trámite de esta historia.'},
+ {p:'youtube',id:'rl7l19aL5ck',t:'Informe 24: Se resisten al olvido digital: personas mayores y la tecnología',a:'24 Horas, TVN',y:'2023',dur:'13 min',lang:'En español',
+  de:'Personas mayores que aprenden a usar el celular para no quedar fuera de los grupos familiares ni depender de otros.',
+  por:'Muestra lo que cambia cuando alguien enseña con paciencia, como Verónica a don Ramón.'}],
+'asistencia-escolar':[
+ {p:'youtube',id:'XgDnJ2A72xk',t:'«No sentir miedo es un lujo»: la cruda carta de niña de 11 años por balaceras cerca de su hogar',a:'BioBio',y:'2025',dur:'16 min',lang:'En español',
+  de:'La nota sobre la carta de Maite, de Bajos de Mena, publicada en El Mercurio; su profesora Ximena Macari cuenta cómo nació en una clase de Lenguaje.',
+  por:'Es la sala de clases que hay detrás de la carta «Sillas vacías».'},
+ {p:'youtube',id:'hLR4PKSJS3g',t:'Fundación Presente: «Es importante pasar asistencia para evitar la deserción escolar»',a:'24 Horas, TVN',y:'2021',dur:'11 min',lang:'En español',
+  de:'Rebeca Molina, directora ejecutiva de Fundación Presente, explica por qué registrar la asistencia y actuar cuando un estudiante empieza a faltar previene la deserción.',
+  por:'Es el trabajo de la fundación que aparece en esta historia.'},
+ {p:'youtube',id:'J7YU4xWaO6I',t:'Why millions of students are chronically absent from schools in the U.S.',a:'PBS NewsHour',y:'2023',dur:'6 min',lang:'En inglés',
+  de:'Una entrevista con Hedy Chang, fundadora de Attendance Works, sobre por qué el ausentismo crónico se duplicó tras la pandemia y qué ayuda a revertirlo.',
+  por:'Muestra que las sillas vacías no son solo un problema chileno, y que hay respuestas probadas.'}],
 'discapacidad-y-trabajo':[
  {p:'youtube',id:'2FCFMI0XZIM',t:'A 9 años de la ley de inclusión laboral: 30% de personas con discapacidad tiene empleo formal',a:'24 Horas, TVN',y:'2026',dur:'18 min',lang:'En español',
   de:'Una entrevista que repasa por qué más de la mitad de las empresas obligadas no cumple la Ley de Inclusión Laboral y cita un estudio de la Universidad Católica: solo un 30% de las personas con discapacidad en edad de trabajar tiene empleo formal.',
