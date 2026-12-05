@@ -58,7 +58,7 @@ html{scrollbar-color:var(--oscuro) var(--crema)}
 /* ---------- Utilidades ---------- */
 .envoltura{max-width:var(--ancho); margin:0 auto; padding:0 clamp(16px,4vw,40px)}
 .titulo{font:400 clamp(44px,7.2vw,96px)/1.15 var(--f-titulo); text-transform:uppercase; letter-spacing:-.005em; margin:0; text-wrap:balance}
-.titulo-2{font:400 clamp(34px,4.6vw,60px)/1.15 var(--f-titulo); text-transform:uppercase; margin:0 0 18px; text-wrap:balance}
+.titulo-2{font:400 clamp(30px,3.4vw,46px)/1.15 var(--f-titulo); text-transform:uppercase; margin:0 0 18px; text-wrap:balance}
 .titulo-3{font:800 clamp(21px,2.2vw,26px)/1.18 var(--f-ui); letter-spacing:-.02em; margin:0 0 10px; text-wrap:balance}
 .bajada{font:500 clamp(18px,1.7vw,21px)/1.5 var(--f-texto); max-width:46ch; margin:18px 0 0}
 .pildora{display:inline-flex; align-items:center; gap:8px; font:700 15px/1 var(--f-ui); padding:13px 22px; border-radius:var(--r-pill); text-decoration:none; border:2px solid currentColor; background:transparent; cursor:pointer; transition:background .2s, color .2s}
@@ -492,18 +492,18 @@ html{scrollbar-color:var(--oscuro) var(--crema)}
 /* la minga */
 .minga{background:var(--oscuro); color:#fff; padding:clamp(72px,9vw,120px) 0}
 .minga-cab{max-width:860px; margin:0 auto 36px; text-align:center}
-.minga h2{font:400 clamp(40px,5.2vw,76px)/1.12 var(--f-titulo); text-transform:uppercase; margin:0; text-wrap:balance}
+.minga h2{font:600 clamp(28px,3.2vw,46px)/1.2 var(--f-ui); letter-spacing:-.02em; margin:0; text-wrap:balance}
 .minga h2 span{display:block}
 .minga h2 span + span{color:var(--helecho)}
 .minga-lede{font:500 clamp(18px,1.8vw,22px)/1.5 var(--f-texto); color:#cfe6d6; margin:18px auto 0; max-width:46ch}
 .minga-foto{margin:0}
 .minga-foto > div{position:relative; overflow:hidden; border-radius:var(--r)}
 .minga-foto img{display:block; width:100%; aspect-ratio:16/8; object-fit:cover}
-.minga-frase{position:absolute; left:clamp(18px,3vw,40px); bottom:clamp(16px,3vw,36px); margin:0; font:400 clamp(28px,3.6vw,54px)/1.05 var(--f-titulo); text-transform:uppercase; color:#fff; text-shadow:0 2px 24px rgba(0,0,0,.6); max-width:14ch}
+.minga-frase{position:absolute; left:clamp(18px,3vw,40px); bottom:clamp(16px,3vw,36px); margin:0; font:700 clamp(18px,1.6vw,24px)/1.2 var(--f-ui); color:#fff; text-shadow:0 2px 18px rgba(0,0,0,.7); max-width:none}
 .minga-foto figcaption{font:500 13px/1.5 var(--f-texto); color:#cfe6d6; margin-top:10px}
 .minga-in{display:grid; grid-template-columns:minmax(0,1.1fr) minmax(0,1fr); gap:28px clamp(32px,6vw,80px); margin-top:clamp(36px,5vw,56px); align-items:start}
 .minga-txt p{font:500 17.5px/1.7 var(--f-texto); color:#e3efe6; margin:0 0 18px}
-.minga-cierre{font:400 clamp(28px,3vw,42px)/1.15 var(--f-titulo); text-transform:uppercase; margin:0; color:#fff}
+.minga-cierre{font:600 clamp(20px,1.8vw,26px)/1.35 var(--f-ui); letter-spacing:-.01em; margin:0; color:#fff}
 .minga-pasos{list-style:none; margin:clamp(36px,5vw,56px) 0 0; padding:28px 0 0; border-top:1.5px solid rgba(255,255,255,.18); display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:28px; counter-reset:m}
 .minga-pasos li{counter-increment:m}
 .minga-pasos li::before{content:counter(m); display:grid; place-items:center; width:34px; height:34px; border-radius:50%; background:var(--helecho); color:var(--negro); font:400 18px/1 var(--f-titulo); margin-bottom:14px}
