@@ -139,25 +139,22 @@
         HERO.map(function(f, i){ return '<img class="ih-img' + (i ? '' : ' on') + '" data-i="' + i + '"' + (i ? ' data-src="' + srcHero(f, 2000) + '" aria-hidden="true"' : ' src="' + srcHero(f, 2000) + '" fetchpriority="high"') + ' alt="' + esc(f.alt) + '">'; }).join('') +
         '<span class="ih-like" id="ihLike" aria-hidden="true"><b>+1</b><em></em></span></div>' +
       '<div class="envoltura ih-in"><div class="ih-txt">' +
-        '<h1 class="portada-titulo" id="ih-t"><span class="l1">Chile</span> <span class="l2">te necesita.</span></h1>' +
-        '<p class="ih-lede">Muy cerca de ti hay niños, jóvenes y personas mayores que hoy lo están pasando mal. Lo que viven parece enorme, y lo es. Pero todo camino largo empieza con un primer paso, y el tuyo importa: se suma al de muchos otros que, como tú, decidieron hacer algo.</p>' +
+        '<h1 class="portada-titulo" id="ih-t"><span class="l1">Chile necesita una minga.</span> <span class="l2">Chile te necesita.</span></h1>' +
+        '<p class="ih-lede">Muy cerca de ti hay niños, jóvenes y personas mayores que hoy lo están pasando mal. Lo que viven es enorme, y por eso necesita a muchos. Todo empieza con un primer paso, y el tuyo importa.</p>' +
         '<div class="ih-cta"><a class="pildora llena" href="#areas">Dónde puedes ayudar</a><a class="pildora" href="#/noticias">Lo que está pasando</a></div>' +
       '</div></div><div class="ih-puntos" id="ihPuntos">' + HERO.map(function(f, i){ return '<button type="button" aria-label="Foto ' + (i+1) + ' de ' + HERO.length + '"' + (i ? '' : ' class="on"') + '></button>'; }).join('') + '</div></section>' +
-      '<section class="tagore" aria-label="El espíritu de +1"><figure><blockquote><p>Quien planta árboles sabiendo que nunca se sentará a su sombra ha empezado a comprender el sentido de la vida.</p></blockquote><figcaption>Rabindranath Tagore</figcaption></figure>' +
-        '<p class="tagore-txt">Mucho de lo que hagas no lo vas a ver florecer. Alguien, algún día, se va a sentar a su sombra. Ese es el espíritu de +1.</p></section>' +
-      '<section class="bloque envoltura" id="areas" aria-labelledby="areas-t"><div class="bloque-cab"><h2 class="titulo-2" id="areas-t">Dónde puedes ayudar</h2></div>' +
-        '<div class="areas-fotos">' + AREAS.map(tarjetaArea).join('') + '</div></section>' +
       '<section class="minga" aria-labelledby="minga-t"><div class="envoltura">' +
         '<div class="minga-cab"><h2 id="minga-t"><span>Lo que solos no podemos,</span> <span>lo movemos entre todos.</span></h2>' +
-        '<p class="minga-lede">En Chiloé, cuando una familia tiene que mover su casa, no llama a una empresa: llama a la minga.</p></div>' +
-        '<figure class="minga-foto"><div><img src="img/minga.webp" alt="Vista desde arriba de una minga en Chiloé: cientos de personas rodean una casa blanca que llevan hacia el mar" loading="lazy"><p class="minga-frase">Nadie mueve una casa solo.</p></div>' +
+        '</div>' +
+        '<figure class="minga-foto"><div><img src="img/minga.webp" alt="Vista desde arriba de una minga en Chiloé: cientos de personas rodean una casa blanca que llevan hacia el mar" loading="lazy"><p class="minga-frase">Esto es una minga.</p></div>' +
         '<figcaption>Una minga en Chiloé: los vecinos acompañan el traslado de una casa hasta el mar.</figcaption></figure>' +
         '<div class="minga-in"><div class="minga-txt">' +
-          '<p>Llegan los vecinos con bueyes, manos y ganas, y entre todos tiran la casa por el campo o la hacen flotar por el mar hasta su nuevo lugar. Nadie cobra. Se devuelve la mano cuando otro la necesita, y el día termina en una mesa larga.</p>' +
           '<p>+1 es eso, con lo que está pasando hoy en Chile. No somos una fundación y no te pedimos plata: te contamos qué pasa, qué puedes hacer tú y quiénes ya están trabajando en eso, para que te sumes.</p></div>' +
           '<p class="minga-cierre">¿Por qué +1? Porque no hacen falta héroes. Hace falta uno más. Y ese puedes ser tú.</p></div>' +
         '<ol class="minga-pasos"><li><b>Alguien lo necesita.</b><span>Cada desafío te muestra quién.</span></li><li><b>Pones una mano.</b><span>Una llamada, una hora, un libro, una visita.</span></li><li><b>Se devuelve la mano.</b><span>Hoy ayudas tú; mañana, otro.</span></li><li><b>Se termina en una mesa.</b><span>No es ayuda de uno a otro: es entre todos.</span></li></ol>' +
       '</div></section>' +
+      '<section class="bloque envoltura" id="areas" aria-labelledby="areas-t"><div class="bloque-cab"><h2 class="titulo-2" id="areas-t">Dónde puedes ayudar</h2></div>' +
+        '<div class="areas-fotos">' + AREAS.map(tarjetaArea).join('') + '</div></section>' +
       '<section class="bloque envoltura"><div class="bloque-cab"><h2 class="titulo-2">Lo que está pasando</h2><p>Cada noticia te lleva a un desafío y a lo que puedes hacer.</p></div>' +
         '<div class="noticias">' + ns.map(tarjetaNoticia).join('') + '</div>' +
         '<p style="margin-top:34px"><a class="pildora" href="#/noticias">Todas las noticias</a></p></section>';
