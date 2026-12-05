@@ -501,7 +501,7 @@ html{scrollbar-color:var(--oscuro) var(--crema)}
 .minga-foto img{display:block; width:100%; aspect-ratio:16/8; object-fit:cover}
 .minga-frase{position:absolute; left:clamp(18px,3vw,40px); bottom:clamp(16px,3vw,36px); margin:0; font:700 clamp(18px,1.6vw,24px)/1.2 var(--f-ui); color:#fff; text-shadow:0 2px 18px rgba(0,0,0,.7); max-width:none}
 .minga-foto figcaption{font:500 13px/1.5 var(--f-texto); color:#cfe6d6; margin-top:10px}
-.minga-in{display:grid; grid-template-columns:minmax(0,1.1fr) minmax(0,1fr); gap:28px clamp(32px,6vw,80px); margin-top:clamp(36px,5vw,56px); align-items:start}
+.minga-in{margin:clamp(36px,5vw,56px) auto 0; max-width:40ch; text-align:center; text-wrap:balance}
 .minga-txt p{font:500 17.5px/1.7 var(--f-texto); color:#e3efe6; margin:0 0 18px}
 .minga-cierre{font:600 clamp(20px,1.8vw,26px)/1.35 var(--f-ui); letter-spacing:-.01em; margin:0; color:#fff}
 .minga-pasos{list-style:none; margin:clamp(36px,5vw,56px) 0 0; padding:28px 0 0; border-top:1.5px solid rgba(255,255,255,.18); display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:28px; counter-reset:m}

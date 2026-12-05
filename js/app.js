@@ -148,9 +148,7 @@
         '</div>' +
         '<figure class="minga-foto"><div><img src="img/minga.webp" alt="Vista desde arriba de una minga en Chiloé: cientos de personas rodean una casa blanca que llevan hacia el mar" loading="lazy"><p class="minga-frase">Esto es una minga.</p></div>' +
         '<figcaption>Una minga en Chiloé: los vecinos acompañan el traslado de una casa hasta el mar.</figcaption></figure>' +
-        '<div class="minga-in"><div class="minga-txt">' +
-          '<p>+1 es eso, con lo que está pasando hoy en Chile. No somos una fundación y no te pedimos plata: te contamos qué pasa, qué puedes hacer tú y quiénes ya están trabajando en eso, para que te sumes.</p></div>' +
-          '<p class="minga-cierre">¿Por qué +1? Porque no hacen falta héroes. Hace falta uno más. Y ese puedes ser tú.</p></div>' +
+        '<div class="minga-in"><p class="minga-cierre">No hacen falta héroes. Hace falta uno más. Y ese puedes ser tú.</p></div>' +
         '<ol class="minga-pasos"><li><b>Alguien lo necesita.</b><span>Cada desafío te muestra quién.</span></li><li><b>Pones una mano.</b><span>Una llamada, una hora, un libro, una visita.</span></li><li><b>Se devuelve la mano.</b><span>Hoy ayudas tú; mañana, otro.</span></li><li><b>Se termina en una mesa.</b><span>No es ayuda de uno a otro: es entre todos.</span></li></ol>' +
       '</div></section>' +
       '<section class="bloque envoltura" id="areas" aria-labelledby="areas-t"><div class="bloque-cab"><h2 class="titulo-2" id="areas-t">Dónde puedes ayudar</h2></div>' +
