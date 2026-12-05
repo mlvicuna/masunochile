@@ -139,11 +139,12 @@
         HERO.map(function(f, i){ return '<img class="ih-img' + (i ? '' : ' on') + '" data-i="' + i + '"' + (i ? ' data-src="' + srcHero(f, 2000) + '" aria-hidden="true"' : ' src="' + srcHero(f, 2000) + '" fetchpriority="high"') + ' alt="' + esc(f.alt) + '">'; }).join('') +
         '<span class="ih-like" id="ihLike" aria-hidden="true"><b>+1</b><em></em></span></div>' +
       '<div class="envoltura ih-in"><div class="ih-txt">' +
-        '<h1 class="portada-titulo" id="ih-t"><span class="l1">¿Qué vas a</span> <span class="l1">hacer tú?</span><span class="l2">Empieza hoy.</span></h1>' +
-        '<p class="ih-lede">Los problemas sociales de Chile parecen enormes, pero una parte de cada uno depende de ti, de tu familia y de tus vecinos. Parte por lo que puedes hacer hoy.</p>' +
+        '<h1 class="portada-titulo" id="ih-t"><span class="l1">Chile</span> <span class="l2">te necesita.</span></h1>' +
+        '<p class="ih-lede">Muy cerca de ti hay niños, jóvenes y personas mayores que hoy lo están pasando mal. Lo que viven parece enorme, y lo es. Pero todo camino largo empieza con un primer paso, y el tuyo importa: se suma al de muchos otros que, como tú, decidieron hacer algo.</p>' +
         '<div class="ih-cta"><a class="pildora llena" href="#areas">Dónde puedes ayudar</a><a class="pildora" href="#/noticias">Lo que está pasando</a></div>' +
-        (a ? '<p class="ih-ya">Para partir ahora: <a href="#/tema/' + t.id + '">' + esc(a.t) + '</a> (' + esc(a.tiempo) + ')</p>' : '') +
       '</div></div><div class="ih-puntos" id="ihPuntos">' + HERO.map(function(f, i){ return '<button type="button" aria-label="Foto ' + (i+1) + ' de ' + HERO.length + '"' + (i ? '' : ' class="on"') + '></button>'; }).join('') + '</div></section>' +
+      '<section class="tagore" aria-label="El espíritu de +1"><figure><blockquote><p>Quien planta árboles sabiendo que nunca se sentará a su sombra ha empezado a comprender el sentido de la vida.</p></blockquote><figcaption>Rabindranath Tagore</figcaption></figure>' +
+        '<p class="tagore-txt">Mucho de lo que hagas no lo vas a ver florecer. Alguien, algún día, se va a sentar a su sombra. Ese es el espíritu de +1.</p></section>' +
       '<section class="bloque envoltura" id="areas" aria-labelledby="areas-t"><div class="bloque-cab"><h2 class="titulo-2" id="areas-t">Dónde puedes ayudar</h2></div>' +
         '<div class="areas-fotos">' + AREAS.map(tarjetaArea).join('') + '</div></section>' +
       '<section class="minga" aria-labelledby="minga-t"><div class="envoltura">' +
@@ -270,37 +271,47 @@
 
     var migas = '<ul class="migas">' + t.areas.map(function(aid){ var a = area(aid); return '<li><a href="#/area/' + aid + '">' + esc(a.n) + '</a></li>'; }).join('') + '</ul>';
 
-    var hoy = '<section class="hoy' + (hs.length === d.hoy.length ? ' completa' : '') + '" id="hoy" aria-labelledby="hoy-t">' +
-      '<h2 id="hoy-t">¿Qué vas a hacer tú?<span>Empieza hoy.</span></h2>' +
-      '<p class="hoy-sub">Tres cosas concretas, de la más rápida a la que pide un poco más. Márcalas cuando las hagas.</p>' +
+    var R = (window.REFLEXION || {})[id] || {};
+    var f0 = fotosDe(id)[R.foto || 0];
+    var otras = fotosDe(id).filter(function(f){ return f !== f0; });
+
+    var apertura = '<section class="apertura" aria-labelledby="tema-t"><div class="apertura-in">' + migas +
+      '<h1 class="apertura-titulo" id="tema-t">' + esc(t.n) + '</h1>' +
+      '<div class="escena">' + (R.escena || [d.bajada]).map(function(p){ return '<p>' + esc(p) + '</p>'; }).join('') + '</div>' +
+      '</div>' + (f0 ? '<figure class="apertura-foto">' + foto(f0, '', 'eager') + '</figure>' : '') + '</section>';
+
+    var dato = '<section class="dato-central" aria-label="Lo que está pasando"><div class="dato-in c-' + c + '"><p class="dato-n">' + esc(d.cifra.n) + '</p>' +
+      '<div><p class="dato-t">' + esc(d.cifra.t) + '</p><p class="dato-f">' + esc(d.cifra.f) + '</p></div></div>' +
+      '<p class="dato-importa">' + esc(d.importa) + '</p></section>';
+
+    var pausa = R.cita ? '<section class="pausa" aria-label="Para pensar"><figure><blockquote><p>' + esc(R.cita.t) + '</p></blockquote>' +
+      '<figcaption>' + esc(R.cita.quien) + (R.cita.obra ? ', <cite>' + esc(R.cita.obra) + '</cite>' : '') + '</figcaption></figure></section>' : '';
+
+    var hoy = '<section class="hoy llamado' + (hs.length === d.hoy.length ? ' completa' : '') + '" id="hoy" aria-labelledby="hoy-t"><div class="llamado-in">' +
+      '<h2 id="hoy-t">' + esc(R.llamado || 'Te necesitan.') + '</h2>' +
+      (R.quien ? '<p class="llamado-quien">' + esc(R.quien) + '</p>' : '') +
+      '<p class="llamado-suma">' + esc(window.REFLEXION_SUMA || '') + '</p>' +
+      '<h3 class="paso-t">Tu primer paso</h3>' +
+      '<p class="hoy-sub">Tres cosas concretas, con respaldo, de la más simple a la que pide un poco más. Márcalas cuando las hagas.</p>' +
       '<ol class="hoy-lista">' + d.hoy.map(function(a, i){
         var on = hs.indexOf(i) > -1;
         return '<li class="accion' + (on ? ' hecha' : '') + '"><label class="accion-fila"><input type="checkbox" data-i="' + i + '"' + (on ? ' checked' : '') + '>' +
           '<span class="check">' + ICO.check + '</span><span class="accion-t"><span class="accion-tiempo">' + esc(a.tiempo) + '</span>' + esc(a.t) + '</span></label>' +
           '<p class="accion-d">' + esc(a.d) + '</p></li>';
       }).join('') + '</ol>' +
-      '<div class="hoy-logro" role="status"><p>Lo hiciste. Si quieres seguir, más abajo hay formas de ayudar para esta semana, este mes y para sumarte a una organización.</p></div>' +
+      '<div class="hoy-logro" role="status"><p>Lo hiciste. Ya eres parte. Si quieres seguir, más abajo hay formas de ayudar para esta semana, este mes y para sumarte a una organización.</p></div>' +
       '<div class="hoy-pie"><p class="hoy-estado" id="hoyEstado"></p><a class="pildora" href="#mas">¿Quieres hacer más?</a></div>' +
-    '</section>';
-
-    var ficha = '<div class="ficha c-' + c + '">' +
-      '<section class="ficha-tema" aria-labelledby="tema-t">' + migas +
-        '<h1 class="titulo" id="tema-t">' + esc(t.n) + '</h1>' +
-        '<p class="bajada">' + esc(d.bajada) + '</p>' +
-        '<div class="ficha-cifra"><span class="n">' + esc(d.cifra.n) + '</span><p class="t">' + esc(d.cifra.t) + '</p><p class="f">' + esc(d.cifra.f) + '</p></div>' +
-      '</section>' + hoy +
-      (fotosDe(id)[0] ? '<div class="ficha-foto">' + foto(fotosDe(id)[0], '', 'eager') + '</div>' : '') + '</div>';
+    '</div></section>';
 
     var ayuda = d.ayuda ? '<aside class="ayuda" aria-label="Ayuda inmediata"><div class="envoltura"><p class="ayuda-t">Si necesitas ayuda ahora</p><ul>' +
       d.ayuda.map(function(x){ return '<li><a href="tel:' + x.n.replace(/\D/g,'') + '">' + esc(x.n) + '</a><span><b>' + esc(x.t) + '</b>. ' + esc(x.d) + '</span></li>'; }).join('') + '</ul></div></aside>' : '';
 
-    var importa = '<section class="importa envoltura" aria-label="Por qué te toca"><p>' + esc(d.importa) + '</p></section>';
 
     var caps = d.capitulos.map(function(cp, i){
       idx.push({id: cp.id, t: cp.titulo});
       return '<section class="capitulo c-' + c + '" id="' + cp.id + '"><div class="capitulo-cab"><span class="parte" aria-hidden="true">' + (i+1) + '</span><h2>' + esc(cp.titulo) + '</h2></div>' +
         cp.bloques.map(bloque).join('') + '</section>' +
-        ((i === 0 || i === 2) && fotosDe(id)[i ? 2 : 1] ? '<figure class="foto-cap">' + foto(fotosDe(id)[i ? 2 : 1], '') + '</figure>' : '');
+        ((i === 0 || i === 2) && otras[i ? 1 : 0] ? '<figure class="foto-cap">' + foto(otras[i ? 1 : 0], '') + '</figure>' : '');
     }).join('');
     idx.push(null);
     idx.push({id:'mas', t:'¿Quieres hacer más?'});
@@ -340,7 +351,8 @@
       d.fuentes.map(function(f){ return '<li><a href="' + esc(f.url) + '" target="_blank" rel="noopener">' + esc(f.t) + '</a></li>'; }).join('') +
       '</ol><p class="nota-fuentes">Las cifras llevan su fuente en el texto. Si encuentras un error, avísanos.</p></details></section>';
 
-    return '<div class="entra">' + ficha + '</div>' + ayuda + importa +
+    return '<div class="entra">' + apertura + '</div>' + ayuda + dato + pausa + hoy +
+      '<div class="entender envoltura"><h2 class="titulo-2">Para entenderlo mejor</h2></div>' +
       '<div class="envoltura cuerpo">' + indice + '<div>' + caps + '</div></div>' +
       mas + orgs + prof + dudas + rel + fuentes;
   }
@@ -487,7 +499,7 @@
       var hs = hechas(id), n = hs.length, tot = d.hoy.length;
       estado.innerHTML = n ? 'Llevas <strong>' + n + ' de ' + tot + '</strong>.' : 'Ninguna marcada todavía.';
       card.classList.toggle('completa', n === tot);
-      document.getElementById('barraHoyTxt').textContent = n === tot ? 'Hiciste las ' + tot + ' acciones de hoy.' : (n ? 'Llevas ' + n + ' de ' + tot + ' acciones de hoy.' : '¿Qué vas a hacer tú hoy?');
+      document.getElementById('barraHoyTxt').textContent = n === tot ? 'Hiciste las ' + tot + ' acciones de hoy.' : (n ? 'Llevas ' + n + ' de ' + tot + ' acciones de hoy.' : 'Te necesitan. Tu primer paso está más arriba.');
     }
     card.addEventListener('change', function(e){
       var i = +e.target.dataset.i, hs = hechas(id);

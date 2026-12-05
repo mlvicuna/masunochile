@@ -532,3 +532,73 @@ html{scrollbar-color:var(--oscuro) var(--crema)}
 .area-cab-img{position:relative; min-height:280px}
 .area-cab-img img{position:absolute; inset:0; width:100%; height:100%; object-fit:cover}
 @media (max-width:860px){.area-cab-foto{grid-template-columns:1fr} .area-cab-img{order:-1; min-height:0; aspect-ratio:3/2} .migas-area{margin-bottom:18px}}
+
+/* =========================================================
+   Desafío reflexivo (dic 2026): primero una escena que se pueda ver,
+   después el dato, una pausa para pensar y el llamado «te necesitan».
+   Las fotos acompañan; no ocupan la pantalla.
+   ========================================================= */
+.apertura{--sobre:var(--tinta); padding:clamp(28px,5vw,72px) 0 0}
+.apertura-in{max-width:860px; margin:0 auto; padding:0 clamp(16px,4vw,40px)}
+.apertura .migas{margin-bottom:clamp(20px,3vw,36px)}
+.apertura .migas a{border-color:var(--linea); opacity:1; color:var(--tinta-2)}
+.apertura-titulo{font:400 clamp(22px,2.2vw,30px)/1.1 var(--f-titulo); text-transform:uppercase; letter-spacing:.01em; color:var(--coral-h); margin:0 0 clamp(18px,2.4vw,28px)}
+.escena p{margin:0; text-wrap:pretty}
+.escena p:first-child{font:600 clamp(30px,3.7vw,54px)/1.12 var(--f-ui); letter-spacing:-.025em; color:var(--tinta); text-wrap:balance}
+.escena p + p{font:500 clamp(18px,1.6vw,22px)/1.6 var(--f-texto); color:var(--tinta-2); max-width:44ch; margin-top:clamp(18px,2.2vw,28px)}
+.apertura-foto{max-width:1120px; margin:clamp(36px,5vw,64px) auto 0; padding:0 clamp(16px,4vw,40px)}
+.apertura-foto img{width:100%; aspect-ratio:16/8; max-height:min(58svh,540px); object-fit:cover; border-radius:var(--r)}
+
+.dato-central{max-width:860px; margin:0 auto; padding:clamp(56px,7vw,96px) clamp(16px,4vw,40px) clamp(48px,6vw,80px)}
+.dato-in{display:grid; grid-template-columns:auto minmax(0,1fr); gap:6px clamp(18px,2.4vw,32px); align-items:center; padding-left:clamp(16px,2vw,24px); border-left:6px solid var(--campo)}
+.dato-n{font:400 clamp(52px,6vw,88px)/.95 var(--f-titulo); letter-spacing:-.01em; margin:0; color:var(--tinta)}
+.dato-t{font:700 clamp(17px,1.5vw,20px)/1.4 var(--f-ui); margin:0; max-width:40ch}
+.dato-f{font:500 13px/1.45 var(--f-texto); color:var(--tinta-2); margin:6px 0 0; max-width:56ch}
+.dato-importa{font:400 clamp(17px,1.4vw,19px)/1.7 var(--f-texto); color:var(--tinta); max-width:62ch; margin:clamp(28px,3.4vw,40px) 0 0; text-wrap:pretty}
+
+.pausa{background:var(--lila); color:var(--negro); padding:clamp(64px,8vw,112px) clamp(16px,4vw,40px)}
+.pausa figure{max-width:900px; margin:0 auto}
+.pausa blockquote{margin:0}
+.pausa blockquote p{margin:0; font:500 clamp(26px,3.1vw,44px)/1.28 var(--f-ui); letter-spacing:-.02em; text-wrap:balance}
+.pausa blockquote p::before{content:"«"} .pausa blockquote p::after{content:"»"}
+.pausa figcaption{margin-top:clamp(20px,2.4vw,30px); font:700 16px/1.4 var(--f-ui); color:#2c2350}
+.pausa cite{font-style:normal; font-weight:500}
+
+.llamado{display:block; padding:clamp(64px,8vw,112px) clamp(16px,4vw,40px)}
+.llamado-in{max-width:860px; margin:0 auto; display:flex; flex-direction:column}
+.llamado h2{font:400 clamp(42px,5.4vw,78px)/1.06 var(--f-titulo); text-transform:uppercase; margin:0; text-wrap:balance}
+.llamado-quien{font:600 clamp(20px,2vw,26px)/1.35 var(--f-ui); color:var(--helecho); margin:18px 0 0; max-width:36ch}
+.llamado-suma{font:400 clamp(16.5px,1.3vw,18px)/1.7 var(--f-texto); color:#d9ebdf; max-width:60ch; margin:clamp(24px,3vw,36px) 0 0; padding-top:clamp(24px,3vw,36px); border-top:1.5px solid rgba(255,255,255,.18)}
+.paso-t{font:400 clamp(28px,2.6vw,36px)/1.1 var(--f-titulo); text-transform:uppercase; color:var(--helecho); margin:clamp(40px,5vw,64px) 0 0}
+.llamado .hoy-sub{margin-top:10px}
+.llamado .hoy-pie{margin-top:8px}
+
+.entender{padding-top:clamp(64px,8vw,104px)}
+.entender .titulo-2{margin-bottom:clamp(18px,2.4vw,32px)}
+
+.entra .apertura-in > *, .entra .apertura-foto{animation:sube .7s var(--ease) both}
+.entra .apertura-in > *:nth-child(2){animation-delay:.06s}
+.entra .apertura-in > *:nth-child(3){animation-delay:.14s}
+.entra .apertura-foto{animation-delay:.24s}
+
+@media (max-width:760px){
+  .apertura-foto{padding:0}
+  .apertura-foto img{aspect-ratio:4/3; border-radius:0; max-height:none}
+  .dato-in{grid-template-columns:1fr}
+}
+
+/* portada: Tagore */
+.tagore{max-width:980px; margin:0 auto; padding:clamp(72px,9vw,128px) clamp(16px,4vw,40px) clamp(24px,4vw,48px)}
+.tagore figure{margin:0}
+.tagore blockquote{margin:0}
+.tagore blockquote p{margin:0; font:600 clamp(28px,3.6vw,52px)/1.18 var(--f-ui); letter-spacing:-.025em; text-wrap:balance}
+.tagore blockquote p::before{content:"«"} .tagore blockquote p::after{content:"»"}
+.tagore figcaption{margin-top:20px; font:700 16px/1.3 var(--f-ui); color:var(--coral-h)}
+.tagore-txt{font:500 clamp(18px,1.6vw,21px)/1.6 var(--f-texto); color:var(--tinta-2); max-width:46ch; margin:clamp(24px,3vw,36px) 0 0}
+
+/* fotos más mesuradas en pantallas grandes */
+.ih{min-height:min(76svh,700px)}
+.minga-foto img{aspect-ratio:21/9}
+.area-cab-foto{grid-template-columns:minmax(0,1fr) minmax(0,min(42vw,620px)); min-height:min(52svh,460px)}
+.foto-cap{max-width:560px}
+@media (max-width:860px){.area-cab-foto{grid-template-columns:1fr}}
