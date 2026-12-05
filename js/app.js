@@ -225,6 +225,11 @@
   function tarjetaArea(a){
     return '<a class="area-foto c-' + a.c + '" href="#/area/' + a.id + '">' + foto(fotoArea(a.id), 'area-foto-img') + '<span class="area-foto-n">' + esc(a.n) + '</span></a>';
   }
+  function tarjetaDesafio(t, a){
+    var f = fotosDe(t.id)[0], ok = listo(t.id);
+    return '<a class="area-foto desafio-foto c-' + (ok ? colorTema(t.id) : a.c) + '" href="#/tema/' + t.id + '">' + (f ? foto(f, 'area-foto-img') : '<span class="area-foto-img"></span>') +
+      '<span class="area-foto-n">' + esc(t.n) + (ok ? '' : '<small>En preparación</small>') + '</span></a>';
+  }
   function areasHTML(){
     return '<div class="areas">' + AREAS.map(function(a){
       var ts = LISTA.filter(function(t){ return t.areas.indexOf(a.id) > -1; });
@@ -237,8 +242,8 @@
     }).join('') + '</div>';
   }
   function vistaTemas(){
-    return '<section class="portada envoltura" style="padding-bottom:24px"><h1 class="titulo">Desafíos</h1><p class="bajada">' + LISTA.length + ' desafíos agrupados en ' + AREAS.length + ' áreas. Cada uno parte por lo que puedes hacer tú.</p></section>' +
-      '<section class="envoltura" style="padding-bottom:96px">' + areasHTML() + '</section>';
+    return '<section class="portada envoltura" style="padding-bottom:8px"><h1 class="titulo">Desafíos</h1></section>' +
+      '<section class="envoltura" style="padding-bottom:96px"><div class="areas-fotos">' + AREAS.map(tarjetaArea).join('') + '</div></section>';
   }
   function vistaArea(id){
     var a = area(id); if (!a) return vistaNoEncontrada();
@@ -250,9 +255,7 @@
     return '<section class="area-cab-foto c-' + a.c + '"><div class="area-cab-txt"><p class="migas-area"><a href="#/">Inicio</a></p><h1 class="titulo">' + esc(a.n) + '</h1><p class="bajada">' + esc(a.frase) + '</p>' +
         '<p class="area-cuenta">' + ts.length + (ts.length === 1 ? ' desafío' : ' desafíos') + (listos.length ? ', ' + listos.length + (listos.length === 1 ? ' ya desarrollado' : ' ya desarrollados') : '') + '.</p></div>' +
         (f ? '<div class="area-cab-img">' + foto(f, '', 'eager') + '</div>' : '') + '</section>' +
-      (listos.length ? '<div class="mosaico mosaico-area">' + listos.map(function(t){ return baldosa(t.id); }).join('') + '</div>' : '') +
-      (prep.length ? '<section class="bloque envoltura" style="padding-bottom:0"><h2 class="titulo-3">En preparación</h2><div class="areas" style="margin-top:14px"><article class="area"><ul>' +
-        prep.map(function(t){ return '<li><a href="#/tema/' + t.id + '">' + esc(t.n) + '<em>En preparación</em></a></li>'; }).join('') + '</ul></article></div></section>' : '') +
+      '<section class="bloque envoltura" style="padding-top:clamp(36px,5vw,64px)"><div class="desafios-fotos">' + listos.concat(prep).map(function(t){ return tarjetaDesafio(t, a); }).join('') + '</div></section>' +
       (ns.length ? '<section class="bloque envoltura"><div class="bloque-cab"><h2 class="titulo-2">Noticias del área</h2></div><div class="noticias">' + ns.map(tarjetaNoticia).join('') + '</div></section>' : '');
   }
   function vistaTema(id){

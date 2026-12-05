@@ -44,7 +44,30 @@
       P('7282773', '50% 30%', 'Una madre sostiene a su hijo en brazos'),
       U('1568295448224-f5c0aad9ddc4', '50% 30%', 'Una abuela abraza a una guagua dormida'),
       U('1705598141124-3feb2b46ba5b', '50% 50%', 'Una mujer conversa con un niño en un banco')
-    ]
+    ],
+    /* Desafíos en preparación: una foto para su baldosa en la página del área. */
+    'soledad-adolescentes': [P('29765590', '50% 35%', 'Una niña camina sola al colegio con su mochila')],
+    'desercion': [P('33940741', '50% 40%', 'Una persona estudia de noche con una lámpara')],
+    'neurodivergencias': [U('1494451930944-8998635c2123', '50% 40%', 'Una madre junta su cara con la de su hijo')],
+    'suicidio': [P('20459084', '50% 35%', 'Dos personas conversan sentadas a una mesa')],
+    'estigma': [U('1758274252296-a63b1d7d4bb8', '50% 40%', 'Dos mujeres conversan en una mesa al aire libre')],
+    'adicciones': [P('3760284', '55% 30%', 'Un hombre mira su celular en su pieza')],
+    'duelo': [U('1484973768669-7fb6b5451095', '50% 45%', 'Una persona consuela a otra en un sillón')],
+    'donacion': [U('1615461066159-fea0960485d5', '50% 50%', 'Una persona dona sangre')],
+    'trato-digno': [P('10029828', '50% 40%', 'Dos jóvenes conversan en lengua de señas')],
+    'cuidar-a-quien-cuida': [P('6957113', '50% 35%', 'Una mujer cuida a una persona mayor en su casa')],
+    'redes-de-cuidado': [P('3428295', '35% 40%', 'Una pareja de personas mayores camina por su barrio')],
+    'calle-vivienda': [U('1610396453031-c64b629c4b58', '50% 45%', 'Un hombre en situación de calle sentado en la vereda')],
+    'empleo': [U('1769353086138-19ee65291a04', '50% 40%', 'Un hombre trabaja en su taller')],
+    'emprendedores': [U('1753351052363-53ce102830eb', '50% 35%', 'Una mujer en el café que abrió')],
+    'cohesion': [U('1578496780896-7081cc23c111', '50% 45%', 'Una familia comparte la comida')],
+    'migrantes': [U('1495802515684-de80695df90e', '50% 35%', 'Retrato de una mujer haitiana')],
+    'indigenas': [U('1635894452975-a74dffebc0d0', '50% 50%', 'Mujeres con ropa tradicional andina')],
+    'reinsercion': [P('11839979', '50% 40%', 'Manos que escriben en un cuaderno')],
+    'violencia': [U('1609703244163-8a9b0056e2a3', '50% 35%', 'Una mujer joven, seria, mira a la cámara')],
+    'incendios': [P('19894924', '50% 45%', 'Un carro de bomberos frente a un incendio en Linares')],
+    'agua-residuos': [U('1616680214084-22670de1bc82', '50% 45%', 'Voluntarios limpian una playa')],
+    'animales': [U('1633857816315-1513abfc8f08', '50% 40%', 'Una mujer abraza a un perro')]
   };
   /* Foto de cada área en la portada. Las que no están aquí usan la primera foto de su primer desafío listo. */
   window.FOTOS_AREA = {
