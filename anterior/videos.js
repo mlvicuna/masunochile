@@ -5,6 +5,19 @@
    de y por = la reseña, que se muestra como un solo párrafo, sin etiquetas: de = qué muestra (1-2 frases); por = por qué está en esta historia (1 frase).
    Todos llevan reseña, también los de TED. Comprueba cada id antes de agregarlo (ver INSTRUCCIONES.md). */
 window.MU_VIDEOS={
+'ninas-y-matematicas':[
+ {p:'youtube',id:'6ipXKrgXSfU',t:'Ingrid Olea y Fernanda Ramírez conversan de «Todas Cuentan»',a:'Fundación Educación 2020',y:'2026',dur:'38 min',lang:'En español',
+  de:'Una conversación del pódcast Gestión on Top, de Ingeniería Industrial UC y T13 Radio, con la directora de Educación 2020 sobre el programa en que universitarias acompañan a niñas de 3° básico en matemáticas.',
+  por:'Es la respuesta temprana que piden las expertas de esta historia: llegar antes de cuarto medio.'},
+ {p:'youtube',id:'7snnRaC4t5c',t:'Why do people get so anxious about math?',a:'Orly Rubinsten · TED-Ed',y:'2017',dur:'5 min',lang:'En inglés',
+  de:'Una lección animada que explica qué es la ansiedad matemática, qué le pasa al cuerpo y a la mente frente a un problema, y qué ayuda a bajarla.',
+  por:'Ayuda a entender por qué una joven preparada puede no presentarse a la prueba.'},
+ {p:'youtube',id:'3icoSeGqQtY',t:'How you can be good at math, and other surprising facts about learning',a:'Jo Boaler · TEDxStanford',y:'2016',dur:'13 min',lang:'En inglés',
+  de:'La profesora de educación matemática de Stanford muestra que no existen las «personas de matemáticas» y que los mensajes de los adultos cambian cómo aprende un niño.',
+  por:'Es la base de las frases que proponemos cambiar en esta historia.'},
+ {p:'youtube',id:'CcE4y5NtLgk',t:'Niñas Pro en el Campamento Invernal de Programación Competitiva 2019',a:'Corporación Niñas Pro',y:'2020',dur:'2 min',lang:'En español',
+  de:'Cuatro estudiantes de enseñanza media de Niñas Pro en un campamento de programación pensado para universitarios.',
+  por:'Muestra en acción a la organización que fundaron Jazmine Maldonado y Vanessa Peña.'}],
 'contribuciones-mayores':[
  {p:'youtube',id:'-6mHw92AdBs',t:'Exención de contribuciones para mayores de 65 años: cómo postular y hasta cuándo',a:'CNN Chile',y:'2026',dur:'7 min',lang:'En español',
   de:'El abogado tributario Pablo Mahu explica en CNN AM cómo se pide al SII la exención total de contribuciones de la vivienda principal y hasta cuándo hay plazo.',

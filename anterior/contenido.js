@@ -1,6 +1,310 @@
-window.MU_EXTRA={"areas": {"ninez": {"img": "https://images.unsplash.com/photo-1604823981611-de758faeee43?w=1200&q=75&auto=format&fit=crop", "frase": "Que cada niño crezca con un adulto que esté ahí.", "acc": [{"t": "hoy", "x": "Averigua cómo se postula para ser familia de acogida y compártelo con alguien que podría."}, {"t": "mes", "x": "Junta ropa, útiles o un regalo de Navidad para una residencia, a través de una fundación."}, {"t": "semana", "x": "Acompaña como voluntario, siempre al mismo niño, en un programa serio de mentoría."}, {"t": "oficio", "x": "Postula para ser familia de acogida."}]}, "mayores": {"img": "https://images.unsplash.com/photo-1764173039543-f9f197744e1b?w=1200&q=75&auto=format&fit=crop", "frase": "Contra la soledad, más encuentros.", "acc": [{"t": "hoy", "x": "Llama a una persona mayor que vive sola. Una conversación cambia el día."}, {"t": "mes", "x": "Visita un club de adulto mayor o una residencia de tu comuna con una actividad."}, {"t": "semana", "x": "Hazte voluntario de acompañamiento telefónico o presencial."}, {"t": "oficio", "x": "Enseña a usar el celular o internet a un grupo de personas mayores."}]}, "discapacidad": {"img": "https://images.unsplash.com/photo-1569937703691-0f9b8cf21a25?w=1200&q=75&auto=format&fit=crop", "frase": "Un país donde todos caben.", "acc": [{"t": "hoy", "x": "Revisa si tu negocio, tu edificio o tu evento es accesible para alguien en silla de ruedas."}, {"t": "mes", "x": "Participa en una actividad deportiva o cultural inclusiva como voluntario."}, {"t": "semana", "x": "Acompaña a una familia que cuida a una persona con discapacidad."}, {"t": "oficio", "x": "Abre una práctica o un puesto de trabajo a una persona con discapacidad."}]}, "salud": {"img": "https://images.unsplash.com/photo-1573497620053-ea5300f94f21?w=1200&q=75&auto=format&fit=crop", "frase": "Acompañar a quien lo está pasando mal.", "acc": [{"t": "hoy", "x": "Escríbele a alguien que sabes que lo está pasando mal. Solo pregunta cómo está."}, {"t": "mes", "x": "Dona sangre en el banco de sangre más cercano."}, {"t": "semana", "x": "Fórmate en primeros auxilios psicológicos y súmate a una línea de acompañamiento."}, {"t": "oficio", "x": "Ofrece horas profesionales a una fundación de salud mental o de rehabilitación."}]}, "educacion": {"img": "https://images.unsplash.com/photo-1758525861586-1c8c8e424dc8?w=1200&q=75&auto=format&fit=crop", "frase": "Leer, aprender y no dejar la escuela.", "acc": [{"t": "hoy", "x": "Lee un cuento en voz alta con un niño cercano."}, {"t": "mes", "x": "Dona libros en buen estado a una biblioteca comunitaria o escolar."}, {"t": "semana", "x": "Hazte tutor voluntario de lectura o matemáticas."}, {"t": "oficio", "x": "Comparte tu profesión en una charla de orientación vocacional en un liceo."}]}, "mujeres": {"img": "https://images.unsplash.com/photo-1765307639918-a99f7f3d9f75?w=1200&q=75&auto=format&fit=crop", "frase": "Autonomía, liderazgo y vidas libres de violencia.", "acc": [{"t": "hoy", "x": "Guarda y comparte el Fono 1455, de orientación en violencia contra la mujer."}, {"t": "mes", "x": "Apoya a una emprendedora de tu barrio comprando y recomendando."}, {"t": "semana", "x": "Hazte mentora de una mujer que vuelve a trabajar."}, {"t": "oficio", "x": "Ofrece orientación legal o psicológica a través de una fundación."}]}, "pobreza": {"img": "https://images.unsplash.com/photo-1781785273371-a959f34bfab0?w=1200&q=75&auto=format&fit=crop", "frase": "Barrios, campamentos, agua y comunidades rurales.", "acc": [{"t": "hoy", "x": "Compra directo a un productor o emprendedor de tu barrio o de una zona rural de tu región."}, {"t": "mes", "x": "Súmate a una construcción, una colecta o una jornada de trabajo con una organización de vivienda."}, {"t": "semana", "x": "Hazte voluntario estable en un comedor, un campamento o un programa de barrio."}, {"t": "oficio", "x": "Ofrece tu profesión: asesoría legal, arquitectura, contabilidad o salud para comités y juntas de vecinos."}]}, "trabajo": {"img": "https://images.unsplash.com/photo-1687422810663-c316494f725a?w=1200&q=75&auto=format&fit=crop", "frase": "Oficios, emprendimiento e inclusión laboral.", "acc": [{"t": "hoy", "x": "Comparte una oferta de trabajo con alguien que lo está buscando."}, {"t": "mes", "x": "Compra a un microemprendedor de tu barrio y recomiéndalo."}, {"t": "semana", "x": "Hazte mentor de un emprendedor con un programa de voluntariado profesional."}, {"t": "oficio", "x": "Enseña tu oficio en un taller de capacitación."}]}, "migrantes": {"img": "https://images.unsplash.com/photo-1770982699171-4422e81f4f02?w=1200&q=75&auto=format&fit=crop", "frase": "Acoger, integrar, convivir.", "acc": [{"t": "hoy", "x": "Saluda por su nombre a un vecino migrante y pregúntale de dónde viene."}, {"t": "mes", "x": "Dona ropa de abrigo o útiles a una organización que recibe migrantes."}, {"t": "semana", "x": "Hazte voluntario en clases de español o en orientación de trámites."}, {"t": "oficio", "x": "Ofrece asesoría legal, laboral o de salud a familias migrantes."}]}, "adicciones": {"img": "https://images.unsplash.com/photo-1565340419825-cd1ac212cbce?w=1200&q=75&auto=format&fit=crop", "frase": "Acompañar la recuperación, sin juicio.", "acc": [{"t": "hoy", "x": "Escríbele a alguien que sabes que lo está pasando mal. Solo pregunta cómo está."}, {"t": "mes", "x": "Dona sangre en el banco de sangre más cercano."}, {"t": "semana", "x": "Fórmate en primeros auxilios psicológicos y súmate a una línea de acompañamiento."}, {"t": "oficio", "x": "Ofrece horas profesionales a una fundación de salud mental o de rehabilitación."}]}, "ambiente": {"img": "https://images.unsplash.com/photo-1772171838855-96e0e49438fc?w=1200&q=75&auto=format&fit=crop", "frase": "Agua, naturaleza y emergencias.", "acc": [{"t": "hoy", "x": "Despeja 2 metros alrededor de tu casa: hojas secas, leña y bidones lejos de las paredes."}, {"t": "mes", "x": "Súmate a una limpieza de playa, cerro o río."}, {"t": "semana", "x": "Participa en una huerta comunitaria o un punto limpio de tu comuna."}, {"t": "oficio", "x": "Ayuda a organizar a tu junta de vecinos para prevenir incendios."}]}, "reinsercion": {"img": "https://images.unsplash.com/photo-1586726370832-3440a511e479?w=1200&q=75&auto=format&fit=crop", "frase": "Segundas oportunidades y apoyo a víctimas.", "acc": [{"t": "hoy", "x": "Infórmate de cómo funciona la reinserción en Chile. Los prejuicios también cierran puertas."}, {"t": "mes", "x": "Dona libros a una biblioteca penitenciaria a través de una fundación."}, {"t": "semana", "x": "Hazte voluntario en un programa de acompañamiento a personas que salen de la cárcel."}, {"t": "oficio", "x": "Contrata o capacita a una persona en proceso de reinserción."}]}}, "tiempos": [{"k": "hoy", "t": "Hoy, en 5 minutos"}, {"k": "mes", "t": "Una vez al mes"}, {"k": "semana", "t": "Todas las semanas"}, {"k": "oficio", "t": "Con mi profesión"}], "hoy": {"residencias": "Averigua cómo se postula para ser familia de acogida. Aunque no sea para ti, compártelo con alguien que podría.", "sala-cuna": "Pregunta en tu trabajo, tu curso o tu edificio quién tiene hijos chicos y con quién los deja. Puede que alguien necesite una mano.", "pobreza-territorial": "Compra algo hecho por un productor o artesano de una zona rural de tu región, directo y sin intermediarios. Y pregúntale cómo se vive allá.", "redes-sociales": "Esta noche, pregúntale a un niño o adolescente cercano qué es lo que más le gusta y lo que menos le gusta de las redes. Y escucha, sin retar."}, "foco": {"1789441011641-62a633902cea": "50% 85%", "1695556746253-ab635cedac50": "50% 15%", "1670251684279-67cc41b1758c": "60% 25%", "1778098678756-e761c9df9938": "62% 40%", "1616286608358-0e1b143f7d2f": "55% 30%", "1761839257647-df30867afd54": "50% 35%", "1758270704763-22072a90d3b6": "50% 45%", "1573496546038-82f9c39f6365": "50% 45%", "1765648684555-de2d0f6af467": "60% 40%", "1603129473525-4cd6f36fe057": "50% 25%", "1505685679686-2490cab6217d": "75% 30%", "1592381499682-33cee994fedd": "50% 55%", "1759852692971-a2abc6799cbd": "35% 15%", "1581726707445-75cbe4efc586": "55% 40%", "1486887396153-fa416526c108": "50% 55%", "1791318554903-cc1ef4931528": "50% 35%", "1577896850561-dc005e5b5689": "50% 35%", "1600104197373-c07cc35e4f61": "90% 55%", "1753164597612-5e71b83fda91": "40% 40%", "1687293233471-187c8df1beef": "55% 35%", "1491841550275-ad7854e35ca6": "30% 55%", "1758691031958-29541f3207a5": "55% 30%", "1532789339108-2ebc484efbf1": "50% 40%", "1638776156474-9b989930d62d": "50% 70%", "1759272548449-7b689a81c8fb": "45% 35%", "1507537362848-9c7e70b7b5c1": "50% 40%", "1597056161974-458b172dac56": "72% 85%", "1520127877998-122c33e8eb38": "50% 35%", "1761839262867-af53d08b0eb5": "50% 45%", "1770564512417-2b903f44ab93": "50% 40%", "1578645096265-51bee68d32c1": "50% 50%", "1648221350871-e3ae3c8d0f58": "50% 45%", "1756982477661-107a1c72c8fd": "50% 40%", "1763478868195-1c61e84a6949": "60% 22%", "1667318993180-edfa9748fe42": "45% 22%", "1641867943064-51eb03c560b8": "50% 40%", "1604823981611-de758faeee43": "50% 30%", "1764173039543-f9f197744e1b": "50% 35%", "1569937703691-0f9b8cf21a25": "50% 35%", "1573497620053-ea5300f94f21": "50% 35%", "1758525861586-1c8c8e424dc8": "50% 30%", "1765307639918-a99f7f3d9f75": "50% 35%", "1687422810663-c316494f725a": "55% 40%", "1758599668429-121d54188b9c": "70% 30%", "1790008882005-6ea2c9b7e75a": "60% 45%", "1758274252296-a63b1d7d4bb8": "50% 40%", "1607748862156-7c548e7e98f4": "50% 30%", "1758599668178-d9716bbda9d5": "50% 30%", "1761839256545-4268b03606c0": "65% 35%", "1544928938-6852c1925194": "50% 22%", "1770096679916-2cd9c720d400": "40% 40%", "1772249541673-237a516d5c5e": "50% 65%", "1776267034802-0f5c5a0b1807": "50% 75%", "1626073738443-f69ddf7cf8fb": "50% 50%", "1614338577197-5812cb856df7": "50% 60%", "1660796334912-8ce8e9c2cff0": "45% 50%", "1758525226653-490405551ce9": "60% 50%", "1556488450-afb93ae98ac6": "50% 25%", "1758685733897-80154016629f": "15% 95%", "1600101829065-d91f0d9c200b": "50% 85%", "1769353086138-19ee65291a04": "40% 40%", "1758525747620-00284612bffc": "50% 20%", "1759354848721-e23a7f51305d": "50% 30%", "1777846880906-7fed39eef24f": "40% 5%", "1563062067-7700e1d9ae1d": "75% 40%", "1730127730383-ace76bc55d16": "60% 45%", "1559061542-7f9ef5f51b62": "30% 40%", "1787281587844-4a4d5f03d4de": "40% 40%", "1745265797426-8db5c22cf9e3": "50% 30%", "19894924": "50% 55%", "19894926": "50% 55%", "37276554": "45% 40%", "1778098682395-72ef2bcd0f50": "50% 55%", "1778098684640-4d5d959acbe2": "50% 60%", "13465573": "40% 75%", "18075662": "50% 50%", "41001189": "50% 45%", "8342278": "60% 40%", "20459084": "50% 40%", "1778098684034-67f3437781d4": "50% 60%", "1778098681471-ec432e0cf4db": "60% 60%", "6957113": "50% 30%", "7659543": "50% 35%", "7176137": "50% 40%", "10029828": "50% 35%", "7516571": "60% 30%", "10029310": "50% 35%", "34185205": "40% 35%", "34185235": "35% 30%", "11839979": "50% 35%", "6334769": "40% 30%", "6334779": "55% 40%", "5889956": "50% 45%", "7282773": "50% 30%", "38240025": "50% 40%", "37827733": "40% 30%", "37829293": "50% 25%", "37810243": "50% 40%", "40490251": "45% 35%", "3428295": "35% 40%", "19610879": "45% 25%", "2179721": "50% 40%", "33317471": "60% 25%", "6129113": "35% 35%", "19034027": "40% 30%", "29765590": "50% 45%", "33940741": "45% 40%", "35703821": "55% 35%", "37852096": "50% 45%", "4226216": "55% 30%", "7705912": "50% 50%", "40316548": "45% 35%", "6382654": "50% 30%", "8430307": "50% 35%", "3760284": "55% 30%", "3775160": "55% 30%", "7803785": "45% 55%", "5710527": "55% 35%", "7983578": "50% 35%", "8441791": "55% 40%", "19832604": "35% 30%", "19832610": "50% 40%", "6547472": "60% 28%", "7495965": "35% 30%", "6248948": "45% 30%", "7495226": "50% 35%", "3791665": "45% 40%", "7551629": "60% 35%", "7983563": "60% 35%", "7156144": "70% 25%", "19014374": "50% 35%"}};
+window.MU_EXTRA={"areas": {"ninez": {"img": "https://images.unsplash.com/photo-1604823981611-de758faeee43?w=1200&q=75&auto=format&fit=crop", "frase": "Que cada niño crezca con un adulto que esté ahí.", "acc": [{"t": "hoy", "x": "Averigua cómo se postula para ser familia de acogida y compártelo con alguien que podría."}, {"t": "mes", "x": "Junta ropa, útiles o un regalo de Navidad para una residencia, a través de una fundación."}, {"t": "semana", "x": "Acompaña como voluntario, siempre al mismo niño, en un programa serio de mentoría."}, {"t": "oficio", "x": "Postula para ser familia de acogida."}]}, "mayores": {"img": "https://images.unsplash.com/photo-1764173039543-f9f197744e1b?w=1200&q=75&auto=format&fit=crop", "frase": "Contra la soledad, más encuentros.", "acc": [{"t": "hoy", "x": "Llama a una persona mayor que vive sola. Una conversación cambia el día."}, {"t": "mes", "x": "Visita un club de adulto mayor o una residencia de tu comuna con una actividad."}, {"t": "semana", "x": "Hazte voluntario de acompañamiento telefónico o presencial."}, {"t": "oficio", "x": "Enseña a usar el celular o internet a un grupo de personas mayores."}]}, "discapacidad": {"img": "https://images.unsplash.com/photo-1569937703691-0f9b8cf21a25?w=1200&q=75&auto=format&fit=crop", "frase": "Un país donde todos caben.", "acc": [{"t": "hoy", "x": "Revisa si tu negocio, tu edificio o tu evento es accesible para alguien en silla de ruedas."}, {"t": "mes", "x": "Participa en una actividad deportiva o cultural inclusiva como voluntario."}, {"t": "semana", "x": "Acompaña a una familia que cuida a una persona con discapacidad."}, {"t": "oficio", "x": "Abre una práctica o un puesto de trabajo a una persona con discapacidad."}]}, "salud": {"img": "https://images.unsplash.com/photo-1573497620053-ea5300f94f21?w=1200&q=75&auto=format&fit=crop", "frase": "Acompañar a quien lo está pasando mal.", "acc": [{"t": "hoy", "x": "Escríbele a alguien que sabes que lo está pasando mal. Solo pregunta cómo está."}, {"t": "mes", "x": "Dona sangre en el banco de sangre más cercano."}, {"t": "semana", "x": "Fórmate en primeros auxilios psicológicos y súmate a una línea de acompañamiento."}, {"t": "oficio", "x": "Ofrece horas profesionales a una fundación de salud mental o de rehabilitación."}]}, "educacion": {"img": "https://images.unsplash.com/photo-1758525861586-1c8c8e424dc8?w=1200&q=75&auto=format&fit=crop", "frase": "Leer, aprender y no dejar la escuela.", "acc": [{"t": "hoy", "x": "Lee un cuento en voz alta con un niño cercano."}, {"t": "mes", "x": "Dona libros en buen estado a una biblioteca comunitaria o escolar."}, {"t": "semana", "x": "Hazte tutor voluntario de lectura o matemáticas."}, {"t": "oficio", "x": "Comparte tu profesión en una charla de orientación vocacional en un liceo."}]}, "mujeres": {"img": "https://images.unsplash.com/photo-1765307639918-a99f7f3d9f75?w=1200&q=75&auto=format&fit=crop", "frase": "Autonomía, liderazgo y vidas libres de violencia.", "acc": [{"t": "hoy", "x": "Guarda y comparte el Fono 1455, de orientación en violencia contra la mujer."}, {"t": "mes", "x": "Apoya a una emprendedora de tu barrio comprando y recomendando."}, {"t": "semana", "x": "Hazte mentora de una mujer que vuelve a trabajar."}, {"t": "oficio", "x": "Ofrece orientación legal o psicológica a través de una fundación."}]}, "pobreza": {"img": "https://images.unsplash.com/photo-1781785273371-a959f34bfab0?w=1200&q=75&auto=format&fit=crop", "frase": "Barrios, campamentos, agua y comunidades rurales.", "acc": [{"t": "hoy", "x": "Compra directo a un productor o emprendedor de tu barrio o de una zona rural de tu región."}, {"t": "mes", "x": "Súmate a una construcción, una colecta o una jornada de trabajo con una organización de vivienda."}, {"t": "semana", "x": "Hazte voluntario estable en un comedor, un campamento o un programa de barrio."}, {"t": "oficio", "x": "Ofrece tu profesión: asesoría legal, arquitectura, contabilidad o salud para comités y juntas de vecinos."}]}, "trabajo": {"img": "https://images.unsplash.com/photo-1687422810663-c316494f725a?w=1200&q=75&auto=format&fit=crop", "frase": "Oficios, emprendimiento e inclusión laboral.", "acc": [{"t": "hoy", "x": "Comparte una oferta de trabajo con alguien que lo está buscando."}, {"t": "mes", "x": "Compra a un microemprendedor de tu barrio y recomiéndalo."}, {"t": "semana", "x": "Hazte mentor de un emprendedor con un programa de voluntariado profesional."}, {"t": "oficio", "x": "Enseña tu oficio en un taller de capacitación."}]}, "migrantes": {"img": "https://images.unsplash.com/photo-1770982699171-4422e81f4f02?w=1200&q=75&auto=format&fit=crop", "frase": "Acoger, integrar, convivir.", "acc": [{"t": "hoy", "x": "Saluda por su nombre a un vecino migrante y pregúntale de dónde viene."}, {"t": "mes", "x": "Dona ropa de abrigo o útiles a una organización que recibe migrantes."}, {"t": "semana", "x": "Hazte voluntario en clases de español o en orientación de trámites."}, {"t": "oficio", "x": "Ofrece asesoría legal, laboral o de salud a familias migrantes."}]}, "adicciones": {"img": "https://images.unsplash.com/photo-1565340419825-cd1ac212cbce?w=1200&q=75&auto=format&fit=crop", "frase": "Acompañar la recuperación, sin juicio.", "acc": [{"t": "hoy", "x": "Escríbele a alguien que sabes que lo está pasando mal. Solo pregunta cómo está."}, {"t": "mes", "x": "Dona sangre en el banco de sangre más cercano."}, {"t": "semana", "x": "Fórmate en primeros auxilios psicológicos y súmate a una línea de acompañamiento."}, {"t": "oficio", "x": "Ofrece horas profesionales a una fundación de salud mental o de rehabilitación."}]}, "ambiente": {"img": "https://images.unsplash.com/photo-1772171838855-96e0e49438fc?w=1200&q=75&auto=format&fit=crop", "frase": "Agua, naturaleza y emergencias.", "acc": [{"t": "hoy", "x": "Despeja 2 metros alrededor de tu casa: hojas secas, leña y bidones lejos de las paredes."}, {"t": "mes", "x": "Súmate a una limpieza de playa, cerro o río."}, {"t": "semana", "x": "Participa en una huerta comunitaria o un punto limpio de tu comuna."}, {"t": "oficio", "x": "Ayuda a organizar a tu junta de vecinos para prevenir incendios."}]}, "reinsercion": {"img": "https://images.unsplash.com/photo-1586726370832-3440a511e479?w=1200&q=75&auto=format&fit=crop", "frase": "Segundas oportunidades y apoyo a víctimas.", "acc": [{"t": "hoy", "x": "Infórmate de cómo funciona la reinserción en Chile. Los prejuicios también cierran puertas."}, {"t": "mes", "x": "Dona libros a una biblioteca penitenciaria a través de una fundación."}, {"t": "semana", "x": "Hazte voluntario en un programa de acompañamiento a personas que salen de la cárcel."}, {"t": "oficio", "x": "Contrata o capacita a una persona en proceso de reinserción."}]}}, "tiempos": [{"k": "hoy", "t": "Hoy, en 5 minutos"}, {"k": "mes", "t": "Una vez al mes"}, {"k": "semana", "t": "Todas las semanas"}, {"k": "oficio", "t": "Con mi profesión"}], "hoy": {"residencias": "Averigua cómo se postula para ser familia de acogida. Aunque no sea para ti, compártelo con alguien que podría.", "sala-cuna": "Pregunta en tu trabajo, tu curso o tu edificio quién tiene hijos chicos y con quién los deja. Puede que alguien necesite una mano.", "pobreza-territorial": "Compra algo hecho por un productor o artesano de una zona rural de tu región, directo y sin intermediarios. Y pregúntale cómo se vive allá.", "redes-sociales": "Esta noche, pregúntale a un niño o adolescente cercano qué es lo que más le gusta y lo que menos le gusta de las redes. Y escucha, sin retar."}, "foco": {"1789441011641-62a633902cea": "50% 85%", "1695556746253-ab635cedac50": "50% 15%", "1670251684279-67cc41b1758c": "60% 25%", "1778098678756-e761c9df9938": "62% 40%", "1616286608358-0e1b143f7d2f": "55% 30%", "1761839257647-df30867afd54": "50% 35%", "1758270704763-22072a90d3b6": "50% 45%", "1573496546038-82f9c39f6365": "50% 45%", "1765648684555-de2d0f6af467": "60% 40%", "1603129473525-4cd6f36fe057": "50% 25%", "1505685679686-2490cab6217d": "75% 30%", "1592381499682-33cee994fedd": "50% 55%", "1759852692971-a2abc6799cbd": "35% 15%", "1581726707445-75cbe4efc586": "55% 40%", "1486887396153-fa416526c108": "50% 55%", "1791318554903-cc1ef4931528": "50% 35%", "1577896850561-dc005e5b5689": "50% 35%", "1600104197373-c07cc35e4f61": "90% 55%", "1753164597612-5e71b83fda91": "40% 40%", "1687293233471-187c8df1beef": "55% 35%", "1491841550275-ad7854e35ca6": "30% 55%", "1758691031958-29541f3207a5": "55% 30%", "1532789339108-2ebc484efbf1": "50% 40%", "1638776156474-9b989930d62d": "50% 70%", "1759272548449-7b689a81c8fb": "45% 35%", "1507537362848-9c7e70b7b5c1": "50% 40%", "1597056161974-458b172dac56": "72% 85%", "1520127877998-122c33e8eb38": "50% 35%", "1761839262867-af53d08b0eb5": "50% 45%", "1770564512417-2b903f44ab93": "50% 40%", "1578645096265-51bee68d32c1": "50% 50%", "1648221350871-e3ae3c8d0f58": "50% 45%", "1756982477661-107a1c72c8fd": "50% 40%", "1763478868195-1c61e84a6949": "60% 22%", "1667318993180-edfa9748fe42": "45% 22%", "1641867943064-51eb03c560b8": "50% 40%", "1604823981611-de758faeee43": "50% 30%", "1764173039543-f9f197744e1b": "50% 35%", "1569937703691-0f9b8cf21a25": "50% 35%", "1573497620053-ea5300f94f21": "50% 35%", "1758525861586-1c8c8e424dc8": "50% 30%", "1765307639918-a99f7f3d9f75": "50% 35%", "1687422810663-c316494f725a": "55% 40%", "1758599668429-121d54188b9c": "70% 30%", "1790008882005-6ea2c9b7e75a": "60% 45%", "1758274252296-a63b1d7d4bb8": "50% 40%", "1607748862156-7c548e7e98f4": "50% 30%", "1758599668178-d9716bbda9d5": "50% 30%", "1761839256545-4268b03606c0": "65% 35%", "1544928938-6852c1925194": "50% 22%", "1770096679916-2cd9c720d400": "40% 40%", "1772249541673-237a516d5c5e": "50% 65%", "1776267034802-0f5c5a0b1807": "50% 75%", "1626073738443-f69ddf7cf8fb": "50% 50%", "1614338577197-5812cb856df7": "50% 60%", "1660796334912-8ce8e9c2cff0": "45% 50%", "1758525226653-490405551ce9": "60% 50%", "1556488450-afb93ae98ac6": "50% 25%", "1758685733897-80154016629f": "15% 95%", "1600101829065-d91f0d9c200b": "50% 85%", "1769353086138-19ee65291a04": "40% 40%", "1758525747620-00284612bffc": "50% 20%", "1759354848721-e23a7f51305d": "50% 30%", "1777846880906-7fed39eef24f": "40% 5%", "1563062067-7700e1d9ae1d": "75% 40%", "1730127730383-ace76bc55d16": "60% 45%", "1559061542-7f9ef5f51b62": "30% 40%", "1787281587844-4a4d5f03d4de": "40% 40%", "1745265797426-8db5c22cf9e3": "50% 30%", "19894924": "50% 55%", "19894926": "50% 55%", "37276554": "45% 40%", "1778098682395-72ef2bcd0f50": "50% 55%", "1778098684640-4d5d959acbe2": "50% 60%", "13465573": "40% 75%", "18075662": "50% 50%", "41001189": "50% 45%", "8342278": "60% 40%", "20459084": "50% 40%", "1778098684034-67f3437781d4": "50% 60%", "1778098681471-ec432e0cf4db": "60% 60%", "6957113": "50% 30%", "7659543": "50% 35%", "7176137": "50% 40%", "10029828": "50% 35%", "7516571": "60% 30%", "10029310": "50% 35%", "34185205": "40% 35%", "34185235": "35% 30%", "11839979": "50% 35%", "6334769": "40% 30%", "6334779": "55% 40%", "5889956": "50% 45%", "7282773": "50% 30%", "38240025": "50% 40%", "37827733": "40% 30%", "37829293": "50% 25%", "37810243": "50% 40%", "40490251": "45% 35%", "3428295": "35% 40%", "19610879": "45% 25%", "2179721": "50% 40%", "33317471": "60% 25%", "6129113": "35% 35%", "19034027": "40% 30%", "29765590": "50% 45%", "33940741": "45% 40%", "35703821": "55% 35%", "37852096": "50% 45%", "4226216": "55% 30%", "7705912": "50% 50%", "40316548": "45% 35%", "6382654": "50% 30%", "8430307": "50% 35%", "3760284": "55% 30%", "3775160": "55% 30%", "7803785": "45% 55%", "5710527": "55% 35%", "7983578": "50% 35%", "8441791": "55% 40%", "19832604": "35% 30%", "19832610": "50% 40%", "6547472": "60% 28%", "7495965": "35% 30%", "6248948": "45% 30%", "7495226": "50% 35%", "3791665": "45% 40%", "7551629": "60% 35%", "7983563": "60% 35%", "7156144": "70% 25%", "19014374": "50% 35%", "37810245": "45% 30%", "37739905": "40% 30%", "37827709": "55% 30%"}};
 /* Noticias de la semana (18 y 19 nov 2026): informes, desarrollos web y posts. Generado por build_content.py. */
 window.MU_NEWS=[
+{
+"id": "ninas-y-matematicas",
+"post": "ninas-matematicas-2026-12-06",
+"fecha": "Domingo 6 de diciembre",
+"doc": "261206 Ninas y matematicas",
+"area": "educacion",
+"areas": [
+"educacion",
+"mujeres",
+"ninez"
+],
+"kw": [
+"matemát",
+"ciencia",
+"tecnolog",
+"niñas",
+"mujer",
+"programación",
+"tutor",
+"educación"
+],
+"titulo": "Las matemáticas también son suyas",
+"img": "https://images.pexels.com/photos/37810245/pexels-photo-37810245.jpeg?auto=compress&cs=tinysrgb&w=1600",
+"img2": "https://images.pexels.com/photos/37739905/pexels-photo-37739905.jpeg?auto=compress&cs=tinysrgb&w=1600",
+"img3": "https://images.pexels.com/photos/37827709/pexels-photo-37827709.jpeg?auto=compress&cs=tinysrgb&w=1600",
+"orgs": [
+{
+"n": "Fundación Educación 2020 · Todas Cuentan",
+"d": "Programa gratuito para niñas de 3° básico de tres escuelas públicas de Quinta Normal, con la Escuela de Ingeniería UC: cada niña trabaja con una tutora universitaria una vez a la semana, durante 12 semanas. Recibe donaciones de personas e instituciones. Región Metropolitana.",
+"w": "https://todascuentan.educacion2020.cl"
+},
+{
+"n": "Niñas Pro",
+"d": "Corporación de voluntariado que desde 2016 da cursos gratuitos de programación, ciencia y tecnología a niñas y adolescentes, con más de 80 voluntarias. Se puede donar, hacerse socia o auspiciar un curso. Coquimbo, Valparaíso, Santiago, Concepción y en línea.",
+"w": "https://ninaspro.cl"
+},
+{
+"n": "Fundación Inspiring Girls Chile",
+"d": "Desde 2017, mujeres de distintas profesiones van como voluntarias a colegios a contar su trayectoria, en charlas, talleres y el programa STEMos Inspiradas. Recibe voluntarias y los colegios pueden pedir una actividad. Nacional.",
+"w": "https://inspiring-girls.cl",
+"ig": "https://www.instagram.com/inspiringirlscl/",
+"e": "chile@inspiring-girls.com"
+}
+],
+"bajada": "Ninguna niña nace sintiéndose mala para los números. Esa idea se aprende, poco a poco, de lo que escucha en la casa, en la sala y en la televisión, y a los 17 años puede pesar más que lo que de verdad sabe. Qué dice la investigación sobre la brecha de género en matemáticas, de dónde viene y qué ayuda a cerrarla.",
+"noticia": "Treinta mil que no llegaron: las niñas y la prueba de Matemática",
+"blocks": [
+{
+"k": "p",
+"h": "Para la Admisión 2027, 74.277 mujeres se inscribieron en la PAES de Matemática 2, la prueba que piden las ingenierías, las ciencias y la economía. Llegaron a darla 44.440. Entre los hombres asistió el 71%; entre las mujeres, el 60%. En todas las demás pruebas las mujeres llegan más que los hombres. La pregunta no es si las jóvenes pueden con esa prueba, sino por qué tantas deciden, antes de entrar a la sala, que no es para ellas.",
+"src": "El Mercurio, Cuerpo C, pág. 14, «Falta de confianza y estereotipos: las razones de alta inasistencia de mujeres a PAES específica de Matemática», Javiera Herrera, 6 de diciembre de 2026, con cifras preliminares del Demre."
+},
+{
+"k": "dato",
+"d": "30",
+"h": "mil jóvenes inscritas en la PAES de Matemática 2 no llegaron a rendirla.",
+"src": "El Mercurio, 6 de diciembre de 2026 (mismo artículo)."
+},
+{
+"k": "q",
+"h": "Nadie va a dar una prueba que siente perdida de antemano",
+"who": "Ingrid Olea, directora ejecutiva de Educación 2020, en El Mercurio, 2026"
+},
+{
+"k": "h",
+"h": "No es biología"
+},
+{
+"k": "p",
+"h": "Durante mucho tiempo se dio por hecho que los hombres eran naturalmente mejores para las matemáticas. La investigación lo desmiente. En 2008, un estudio con datos de 40 países mostró que la brecha cambia según la cultura: en los países donde las mujeres tienen más oportunidades, la diferencia se achica o desaparece. Si fuera biológica, sería parecida en todas partes.",
+"src": "Luigi Guiso, Ferdinando Monte, Paola Sapienza y Luigi Zingales, «Culture, Gender, and Math», Science, 2008: https://doi.org/10.1126/science.1154094"
+},
+{
+"k": "p",
+"h": "Dos años después, Nicole Else-Quest, Janet Hyde y Marcia Linn reunieron los resultados de 69 países en las pruebas internacionales y llegaron a lo mismo: en promedio, niñas y niños rinden casi igual, y donde hay brecha, esta se relaciona con la participación de las mujeres en la educación, el trabajo y la investigación. En PISA 2022, Finlandia mostró una diferencia de cinco puntos a favor de las niñas.",
+"src": "Nicole Else-Quest, Janet Hyde y Marcia Linn, «Cross-national patterns of gender differences in mathematics: A meta-analysis», Psychological Bulletin, 2010: https://doi.org/10.1037/a0018053 · Alejandra Mizala y Lorena Ortega, CIPER, 25 de abril de 2025: https://www.ciperchile.cl/2025/04/25/suma-y-sigue-el-aumento-de-las-brechas-de-genero-en-matematicas-que-lo-explica-y-como-reducirla/"
+},
+{
+"k": "h",
+"h": "Cómo se instala la idea"
+},
+{
+"k": "p",
+"h": "La idea de que las matemáticas «son de hombres» llega muy temprano. Lin Bian, Sarah-Jane Leslie y Andrei Cimpian preguntaron a niñas y niños de 5 a 7 años en Estados Unidos quién era «muy, muy inteligente». A los 5 años, cada uno elegía a alguien de su propio género. A los 6, las niñas ya eran menos propensas a pensar que las mujeres podían serlo, y empezaban a evitar juegos presentados como «para niños muy, muy inteligentes». Nadie se los enseñó en una clase: lo absorbieron del ambiente.",
+"src": "Lin Bian, Sarah-Jane Leslie y Andrei Cimpian, «Gender stereotypes about intellectual ability emerge early and influence children's interests», Science, 2017: https://doi.org/10.1126/science.aah6524"
+},
+{
+"k": "p",
+"h": "Los adultos cercanos pesan mucho. Sian Beilock y su equipo, de la Universidad de Chicago, siguieron durante un año a 17 profesoras de primero y segundo básico y a sus estudiantes. Al comienzo, no había diferencia entre niñas y niños. Al final, en los cursos de las profesoras más ansiosas frente a las matemáticas, las niñas creían más que «los niños son buenos en matemáticas y las niñas en lectura», y las que lo creían tenían peores resultados. A los niños no les pasó.",
+"src": "Sian Beilock, Elizabeth Gunderson, Gerardo Ramirez y Susan Levine, «Female teachers' math anxiety affects girls' math achievement», PNAS, 2010: https://doi.org/10.1073/pnas.0910967107"
+},
+{
+"k": "h",
+"h": "Qué es la ansiedad matemática"
+},
+{
+"k": "p",
+"h": "La ansiedad matemática es miedo o tensión frente a los números: el corazón se acelera ante una prueba, la mente se pone en blanco. No es lo mismo que no saber. Ocupa la memoria de trabajo, la que se necesita para resolver un problema, y por eso alguien preparado puede rendir menos de lo que sabe. Y lleva a evitar: quien siente miedo elige no ir a la clase difícil, no tomar el electivo, no inscribirse en la prueba.",
+"src": "Orly Rubinsten, «Why do people get so anxious about math?», TED-Ed, 2017: https://www.youtube.com/watch?v=7snnRaC4t5c"
+},
+{
+"k": "p",
+"h": "En Chile, las expertas lo ven en los datos. Según Analía Jaimovich, de Summa, las niñas experimentan mayor ansiedad matemática, y en el mismo Simce declararon con más frecuencia que las pruebas de matemáticas son «demasiado difíciles». La subsecretaría de Educación Superior constató que la menor asistencia de las mujeres a Matemática 2 se mantiene incluso entre estudiantes con resultados parecidos en Matemática 1: no se explica solo por lo que saben.",
+"src": "El Mercurio, Cuerpo C, pág. 14, 6 de diciembre de 2026 (mismo artículo)."
+},
+{
+"k": "h",
+"h": "Por qué la escuela no basta"
+},
+{
+"k": "p",
+"h": "Los profesores también traen sus ideas. Alejandra Mizala, Francisco Martínez y Salomé Martínez pidieron a 208 estudiantes de pedagogía básica en Chile que imaginaran el futuro de un alumno con bajo rendimiento. Cuando el alumno era niño, esperaban que mejorara; cuando era niña, menos. Pasaba solo en matemáticas, no en otras asignaturas, y era más fuerte entre los futuros profesores más ansiosos frente a los números.",
+"src": "Alejandra Mizala, Francisco Martínez y Salomé Martínez, «Pre-service elementary school teachers' expectations about student performance», Teaching and Teacher Education, 2015: https://doi.org/10.1016/j.tate.2015.04.006"
+},
+{
+"k": "p",
+"h": "Esas expectativas no siempre son conscientes, pero se notan. Estudios en salas de clases chilenas encontraron que los docentes de matemáticas interactúan más, y con preguntas más profundas, con los niños que con las niñas. Para Mizala y Ortega, esas expectativas pueden volverse profecías que se cumplen solas.",
+"src": "Alejandra Mizala y Lorena Ortega, CIPER, 2025 (mismo enlace)."
+},
+{
+"k": "h",
+"h": "La evidencia en Chile"
+},
+{
+"k": "p",
+"h": "Antes de la pandemia, la brecha chilena venía bajando. La pandemia la abrió de nuevo. En el Simce 2025, los niños superaron a las niñas por 15 puntos en Matemática de 4° básico; en 2018 eran 5. En 8° básico la brecha fue de 11 puntos, y en 2° medio, de 8, el doble que en 2018. En PISA 2022, Chile fue el tercer país con mayor brecha entre 81 economías, y el único de América Latina y el Caribe donde más que se duplicó.",
+"src": "CIAE e Instituto de Estudios Avanzados en Educación, Universidad de Chile, «SIMCE 2025: persiste brecha de género tras recuperación», 2026: https://uchile.cl/noticias/237640/simce-2025-persiste-brecha-de-genero-tras-recuperacion · Mizala y Ortega, CIPER, 2025 (mismo enlace)."
+},
+{
+"k": "dato",
+"d": "15",
+"h": "puntos separan a niñas y niños en Matemática de 4° básico (Simce 2025); en 2018 eran 5.",
+"src": "CIAE, Universidad de Chile, 2026 (mismo enlace)."
+},
+{
+"k": "p",
+"h": "Un análisis de las trayectorias de aprendizaje mostró además dos cosas duras: solo los niños de colegios de nivel socioeconómico alto evitaron las pérdidas de la pandemia en matemáticas, y las niñas que más retrocedieron fueron las que antes tenían mejor desempeño. Se perdió, justamente, a las que más prometían.",
+"src": "Meneses, Ortega y otros, 2025, citado por Mizala y Ortega en CIPER, 2025 (mismo enlace)."
+},
+{
+"k": "h",
+"h": "Lo que se pierde a los 17"
+},
+{
+"k": "p",
+"h": "No dar Matemática 2 cierra puertas concretas. Para la Admisión 2027, 521 programas exigen esa prueba, cerca de una cuarta parte de la admisión centralizada. Son, sobre todo, carreras de ingeniería, ciencias y economía, con alta empleabilidad y mejores sueldos. «Ahí, a los 17 o 18 años, empieza a construirse buena parte de la brecha salarial y de la segregación laboral que después vemos», dice Analía Jaimovich.",
+"src": "El Mercurio, Cuerpo C, pág. 14, 6 de diciembre de 2026 (mismo artículo)."
+},
+{
+"k": "p",
+"h": "La consecuencia se ve en la educación superior. En 2025, las mujeres fueron el 52,9% de quienes entraron a primer año de pregrado, pero en las carreras de tecnología la diferencia fue de 58,4 puntos porcentuales a favor de los hombres. Isabela Munevar, de la Universidad de los Andes, agrega lo más triste: muchas se quedan sin saber cómo les habría ido, y a varias les habría alcanzado el puntaje.",
+"src": "Subsecretaría de Educación Superior, Informe de Brechas de Género 2025: https://www.mineduc.cl/el-529-de-las-matriculas-de-primer-ano-en-pregrado-corresponde-a-mujeres-subsecretaria-de-educacion-superior-presenta-informe-de-brechas-de-genero-2025/ · El Mercurio, 6 de diciembre de 2026."
+},
+{
+"k": "h",
+"h": "Qué marca la diferencia"
+},
+{
+"k": "p",
+"h": "La confianza se puede reconstruir, y mientras antes, mejor. La profesora de Stanford Jo Boaler ha mostrado que no existen las «personas de matemáticas»: el cerebro aprende con el esfuerzo y con los errores, y los mensajes de los adultos cambian cómo un niño enfrenta un problema. Elogiar cómo pensó, y no «lo inteligente que es», y tratar el error como parte del camino, son cambios chicos con efecto grande.",
+"src": "Jo Boaler, «Mathematical Mindsets», 2015: https://openlibrary.org/works/OL20022865W · Jo Boaler, TEDxStanford, 2016: https://www.youtube.com/watch?v=3icoSeGqQtY"
+},
+{
+"k": "p",
+"h": "La otra pieza son los referentes cercanos y la atención personal. Mizala y Ortega recomiendan tutorías, mentorías y clubes de ciencia, además de formar a los docentes para notar sus propios sesgos. En Chile ya hay experiencias: en el programa Todas Cuentan, de Educación 2020 y la Escuela de Ingeniería UC, cada niña de 3° básico de tres escuelas públicas de Quinta Normal trabaja con una tutora universitaria una vez a la semana, durante 12 semanas; la tutora no le da la respuesta, le pregunta cómo lo pensó. Y en los cursos de Niñas Pro, las adolescentes que se sentían solas en su colegio encuentran a otras como ellas.",
+"src": "Mizala y Ortega, CIPER, 2025 (mismo enlace) · Educación 2020, Todas Cuentan: https://todascuentan.educacion2020.cl · Revista Paula, entrevista a Jazmine Maldonado, 30 de mayo de 2021: https://www.latercera.com/paula/ingeniera-civil-en-computacion-y-cofundadora-de-ninas-pro-jazmine-maldonado-la-computacion-y-la-ciencia-no-son-cosas-de-hombres/"
+},
+{
+"k": "q",
+"h": "Muchas de ellas decían que en los colegios se sentían solas",
+"who": "Jazmine Maldonado, cofundadora de Niñas Pro, en revista Paula, 2021"
+},
+{
+"k": "h",
+"h": "Qué significa para Chile hoy"
+},
+{
+"k": "p",
+"h": "La brecha no se juega en la PAES: se juega en 3° básico, en la mesa de la casa, en lo que un adulto dice cuando una niña se equivoca. Si solo se actúa en 4° medio, como advierte Analía Jaimovich, se llega demasiado tarde. Cada joven que no se presenta a una prueba que podía dar es talento que el país pierde para la ciencia, la ingeniería y la tecnología, y una mujer que gana menos de lo que podría.",
+"src": "El Mercurio, 6 de diciembre de 2026 (mismo artículo)."
+},
+{
+"k": "p",
+"h": "La buena noticia es que esto no depende solo de una reforma. Depende de las frases que se repiten en una familia, de una profesora que espera lo mismo de todos, de una universitaria que dedica una hora a la semana a una niña. La confianza que se perdió de a poco también se recupera de a poco.",
+"src": "Mizala y Ortega, CIPER, 2025 (mismo enlace)."
+}
+],
+"mas": [
+{
+"tipo": "Video",
+"t": "Ingrid Olea y Fernanda Ramírez conversan de \"Todas Cuentan",
+"a": "— Fundación Educación 2020",
+"y": "2026, 38 min, en español",
+"d": "Una conversación del pódcast Gestión on Top, de Ingeniería Industrial UC y T13 Radio, sobre el programa en que universitarias acompañan a niñas de 3° básico en matemáticas; es la respuesta temprana que piden las expertas de esta historia.",
+"u": "https://www.youtube.com/watch?v=6ipXKrgXSfU"
+},
+{
+"tipo": "Video",
+"t": "Why do people get so anxious about math?",
+"a": "— Orly Rubinsten, TED-Ed",
+"y": "2017, 5 min, en inglés",
+"d": "Una lección animada que explica qué es la ansiedad matemática y qué ayuda a bajarla; ayuda a entender por qué una joven preparada puede no presentarse a la prueba.",
+"u": "https://www.youtube.com/watch?v=7snnRaC4t5c"
+},
+{
+"tipo": "Video",
+"t": "How you can be good at math, and other surprising facts about learning",
+"a": "— Jo Boaler, TEDxStanford",
+"y": "2016, 13 min, en inglés",
+"d": "La investigadora de Stanford muestra que no existen «personas de matemáticas» y que los mensajes de los adultos cambian cómo aprende un niño.",
+"u": "https://www.youtube.com/watch?v=3icoSeGqQtY"
+},
+{
+"tipo": "Video",
+"t": "Niñas Pro en el Campamento Invernal de Programación Competitiva 2019",
+"a": "— Corporación Niñas Pro",
+"y": "2020, 2 min, en español",
+"d": "Cuatro estudiantes de enseñanza media de Niñas Pro en un campamento de programación para universitarios; muestra a la organización de la historia en acción.",
+"u": "https://www.youtube.com/watch?v=CcE4y5NtLgk"
+},
+{
+"tipo": "Libro",
+"t": "Mathematical Mindsets",
+"a": "— Jo Boaler",
+"y": "2015",
+"d": "Cómo enseñar matemáticas para que nadie se crea «malo para los números»: el error como parte del aprendizaje y el peso de los mensajes de los adultos.",
+"u": "https://openlibrary.org/works/OL20022865W"
+},
+{
+"tipo": "Libro",
+"t": "Brave, Not Perfect",
+"a": "— Reshma Saujani",
+"y": "2019",
+"d": "La fundadora de Girls Who Code explica cómo a las niñas se las educa para ser perfectas y no valientes, y por qué eso las aleja de lo que les cuesta.",
+"u": "https://openlibrary.org/works/OL20161410W"
+},
+{
+"tipo": "Estudio",
+"t": "Gender stereotypes about intellectual ability emerge early and influence children's interests",
+"a": "— Lin Bian, Sarah-Jane Leslie y Andrei Cimpian",
+"y": "2017",
+"d": "Muestra que a los 6 años las niñas ya dudan de que las mujeres puedan ser «muy, muy inteligentes».",
+"u": "https://doi.org/10.1126/science.aah6524"
+},
+{
+"tipo": "Estudio",
+"t": "Female teachers' math anxiety affects girls' math achievement",
+"a": "— Sian Beilock y otras",
+"y": "2010",
+"d": "La ansiedad matemática de las profesoras de primeros básicos se asoció a que sus alumnas creyeran el estereotipo y rindieran menos.",
+"u": "https://doi.org/10.1073/pnas.0910967107"
+},
+{
+"tipo": "Estudio",
+"t": "Pre-service elementary school teachers' expectations about student performance",
+"a": "— Alejandra Mizala, Francisco Martínez y Salomé Martínez",
+"y": "2015",
+"d": "Futuros profesores chilenos esperan menos de una niña que de un niño con el mismo bajo rendimiento en matemáticas.",
+"u": "https://doi.org/10.1016/j.tate.2015.04.006"
+},
+{
+"tipo": "Columna",
+"t": "Suma y sigue: el aumento de las brechas de género en matemáticas, qué lo explica y cómo reducirla",
+"a": "— Alejandra Mizala y Lorena Ortega, CIPER",
+"y": "2025",
+"d": "La mejor síntesis chilena de la brecha, sus causas y las propuestas basadas en evidencia.",
+"u": "https://www.ciperchile.cl/2025/04/25/suma-y-sigue-el-aumento-de-las-brechas-de-genero-en-matematicas-que-lo-explica-y-como-reducirla/"
+}
+],
+"tags": [
+"#niñasenSTEM",
+"#matematicas",
+"#PAES",
+"#educacion",
+"#crianza",
+"#historias",
+"#mujeresenciencia",
+"#programacion",
+"#brechadegenero",
+"#ansiedadmatematica",
+"#estereotipos",
+"#mujeresenSTEM",
+"#tutorias"
+],
+"historia": {
+"p": [
+"Jazmine Maldonado y Vanessa Peña estudiaban ingeniería en computación en la Universidad de Chile y les llamaba la atención que en sus salas casi no hubiera mujeres. Se preguntaron si de verdad faltaba interés o si las niñas habían aprendido que ese no era su lugar. En 2016 abrieron un curso de programación competitiva solo para alumnas, para prepararlas para las Olimpiadas Chilenas de Informática: se inscribieron 30. En el segundo semestre, cuando se corrió la voz, llegaron 200 de distintos colegios. «Muchas de ellas decían que en los colegios se sentían solas y no habían podido comunicar sus intereses, pero en este curso estaban acompañadas», contó Jazmine Maldonado. En 2019 se formalizaron como la corporación Niñas Pro. La entrevista es de 2021; según su sitio, en 2026 Niñas Pro tiene más de 80 voluntarias, cursos gratuitos en Coquimbo, Valparaíso, Santiago, Concepción y en línea, y diez años de trabajo."
+],
+"src": "revista Paula (La Tercera), «Ingeniera civil en computación y cofundadora de Niñas Pro, Jazmine Maldonado: \"La computación y la ciencia no son cosas de hombres\"», Emiliana Pariente, 30 de mayo de 2021: https://www.latercera.com/paula/ingeniera-civil-en-computacion-y-cofundadora-de-ninas-pro-jazmine-maldonado-la-computacion-y-la-ciencia-no-son-cosas-de-hombres/ · Niñas Pro: https://ninaspro.cl",
+"extra": ""
+},
+"ideas": [
+"Preguntarle a una niña cómo pensó un problema, sin darle la respuesta.",
+"Dejar de decir «yo era mala para las matemáticas» delante de niñas y niños.",
+"Contar en un colegio cómo usas las matemáticas en tu trabajo.",
+"Ser tutora o voluntaria de un programa para niñas, o financiarlo."
+],
+"quePaso": [
+"Según las cifras preliminares de asistencia a la PAES a las que accedió El Mercurio, 74.277 mujeres se inscribieron en la prueba específica de Matemática (M2) del proceso de Admisión 2027, pero solo 44.440 llegaron a rendirla: el 59,83%. Entre los hombres, de cerca de 90 mil inscritos, asistió el 71,29%. Casi 30 mil jóvenes que habían considerado esa opción no se presentaron, aunque la directora del Demre, Leonor Varas, había llamado a las inscritas a ir: «Es una prueba difícil, los puntajes son bajos, pero eso ocurre para todos, no especialmente para ellas». En el resto de las pruebas la asistencia fue mayor (83% en Matemática 1 y 85% en Competencia Lectora), y las mujeres llegan más que los hombres a todas, menos a esta.",
+"Las expertas consultadas lo atribuyen a la falta de confianza y a los estereotipos, que empiezan en la educación básica. La subsecretaria de Educación Superior, Fernanda Valdés, dice que la brecha persiste incluso entre estudiantes con resultados parecidos en Matemática 1, y que sin un puntaje vigente en M2 se pierde la opción de postular a cerca de una cuarta parte de los programas de la admisión centralizada: 521 carreras para la Admisión 2027, entre ellas ingenierías, ciencias y economía. «Si solo actuamos en 4º medio, llegamos demasiado tarde», advierte Analía Jaimovich, directora de Investigación de Summa."
+],
+"origen": "El Mercurio, Cuerpo C, pág. 14, «Falta de confianza y estereotipos: las razones de alta inasistencia de mujeres a PAES específica de Matemática», Javiera Herrera, 6 de diciembre de 2026 (también en la portada, Cuerpo A, pág. 1).",
+"iso": "2026-12-06"
+},
 {
 "id": "contribuciones-mayores",
 "post": "contribuciones-2026-12-05",

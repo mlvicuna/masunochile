@@ -7,6 +7,12 @@
    compromiso = el paso grande, para quien quiere comprometerse en serio: t título, x qué implica, o organización (nombre igual que en orgs).
    Pedido de la usuaria, 28 nov 2026: menos «entenderlo», más relevancia, más interpelación, frases cortas. La mantiene la tarea diaria. */
 window.MU_IMPORTA={
+'ninas-y-matematicas':{gancho:'No les falta talento. Les falta que alguien les diga que las matemáticas también son suyas.',
+ cifras:[['30 mil','jóvenes inscritas en la PAES de Matemática 2 no llegaron a darla.','Demre, en El Mercurio, 2026'],['15 pts','separan a niñas y niños en Matemática en 4° básico; en 2018 eran 5.','Simce 2025, CIAE U. de Chile'],['3°','lugar de Chile entre 81 países con mayor brecha de género en matemáticas.','PISA 2022, OCDE']],
+ chile:'Cada niña que se convence de que no sirve para los números es talento que Chile pierde para la ciencia, la ingeniería y la tecnología.',
+ golpe:'A las niñas de colegios públicos y a las que tenían mejor desempeño, que fueron las que más retrocedieron tras la pandemia.',
+ tu:'La confianza se pierde en lo que dicen los adultos. Y se recupera igual: con lo que tú le digas a una niña.',
+ compromiso:{t:'Acompaña a una niña en matemáticas',x:'Con un aporte financias tutorías de 12 semanas para niñas de 3° básico de escuelas públicas.',o:'Fundación Educación 2020 · Todas Cuentan'}},
 'contribuciones-mayores':{gancho:'Un derecho que exige una pantalla deja afuera a quien no sabe usarla.',
  cifras:[['17%','de las personas mayores sabe hacer trámites digitales sin ayuda.','Conecta Mayor UC, 2023'],['23%','de las personas mayores con celular lo usa para hacer trámites.','PUC, en PNUD, 2024'],['4 millones','de personas mayores de 60 se atienden en Fonasa.','T13, 2026']],
  chile:'Chile envejece y digitaliza sus servicios al mismo tiempo: si la autonomía digital no crece, los beneficios llegarán solo a quien tiene a alguien al lado.',

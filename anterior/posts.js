@@ -4154,6 +4154,136 @@ Cada vez que le compras a alguien como Elizabeth, ese sueño queda más cerca. �
    "note": "Sticker de enlace a la historia en la web (Educación → Que ningún niño deje la escuela)."
   }
  ]
+},
+
+/* ===== Domingo 6 de diciembre de 2026 ===== */
+{
+ "id": "ninas-matematicas-2026-12-06",
+ "fecha": "2026-12-06",
+ "dia": "Dom 6 dic",
+ "hl": "Educación",
+ "titulo": "Las matemáticas también son suyas",
+ "sub": "El Mercurio, Cuerpo C, pág. 14, «Falta de confianza y estereotipos: las razones de alta inasistencia de mujeres a PAES específica de Matemática», Javiera Herrera, 6 de diciembre de 2026",
+ "tema": "educacion",
+ "subtema": "apoyo-escolar-y-lectura",
+ "publicar": true,
+ "posts": [
+  {
+   "tipo": "La noticia",
+   "slides": [
+    {
+     "c": "photo",
+     "img": "https://images.pexels.com/photos/37810245/pexels-photo-37810245.jpeg?auto=compress&cs=tinysrgb&w=1200",
+     "pos": "center 35%",
+     "tint": 1,
+     "h": "<div class=\"eb\">PAES 2026</div><div class=\"num\">30 mil</div><div class=\"gap\"></div><div class=\"m\">jóvenes se inscribieron. Y no llegaron a dar la prueba.</div><div class=\"swipe\">→</div>"
+    },
+    {
+     "c": "ink",
+     "h": "<div class=\"k\">Eran mujeres. La prueba era Matemática 2.</div><div class=\"gap\"></div><div class=\"m\">De 74.277 inscritas, llegaron 44.440: el 60%. Entre los hombres llegó el 71%.</div><div class=\"gap\"></div><div class=\"s\">Demre, cifras preliminares, en El Mercurio, diciembre de 2026.</div>"
+    },
+    {
+     "c": "cream",
+     "h": "<div class=\"qt\">«Nadie va a dar una prueba que siente perdida de antemano».</div><div class=\"gap\"></div><div class=\"s\">Ingrid Olea, directora ejecutiva de Educación 2020.</div>"
+    },
+    {
+     "c": "white",
+     "h": "<div class=\"num\">15 pts</div><div class=\"gap\"></div><div class=\"m\">separan a niñas y niños en Matemática en 4° básico. En 2018 eran 5.</div><div class=\"gap\"></div><div class=\"s\">Simce 2025, analizado por el CIAE de la U. de Chile.</div>"
+    },
+    {
+     "c": "orange",
+     "h": "<div class=\"eb\">Haz esto hoy</div><div class=\"m\">Pregúntale a una niña cercana qué problema de matemáticas resolvió esta semana. Y cómo lo pensó.</div>"
+    },
+    {
+     "c": "blue",
+     "h": "<div class=\"k\">La confianza no se pierde en cuarto medio. Se pierde mucho antes.</div><div class=\"gap\"></div><div class=\"m o\">Quiénes acompañan a niñas en matemáticas: link en la bio.</div>"
+    }
+   ],
+   "cap": "30 mil jóvenes se inscribieron para dar la PAES de Matemática 2 y no llegaron. Eran mujeres.\n\nDe 74.277 inscritas, rindieron la prueba 44.440: el 60%. Entre los hombres llegó el 71% (Demre, cifras preliminares publicadas por El Mercurio, diciembre de 2026). Sin esa prueba no se puede postular a cerca de una cuarta parte de las carreras universitarias, entre ellas ingenierías, ciencias y economía.\n\n«Nadie va a dar una prueba que siente perdida de antemano», dice Ingrid Olea, directora ejecutiva de Educación 2020. No les falta capacidad: les falta confianza.\n\nY esa confianza se pierde temprano. En el Simce 2025, los niños superaron a las niñas por 15 puntos en Matemática de 4° básico; en 2018 la diferencia era de 5 (CIAE, Universidad de Chile).\n\nHaz esto hoy: pregúntale a una niña cercana qué problema de matemáticas resolvió esta semana. Y cómo lo pensó.\n\nLa confianza no se pierde en cuarto medio. Se pierde mucho antes. Quiénes acompañan a niñas en matemáticas, en el link de la bio.\n\n#niñasenSTEM #matematicas #PAES #educacion #MásUno"
+  },
+  {
+   "tipo": "Ideas",
+   "slides": [
+    {
+     "c": "photo",
+     "img": "https://images.pexels.com/photos/37827709/pexels-photo-37827709.jpeg?auto=compress&cs=tinysrgb&w=1200",
+     "pos": "55% 30%",
+     "h": "<div class=\"eb\">Ideas</div><div class=\"k\">Lo que una niña oye sobre matemáticas, se lo cree.</div><div class=\"gap\"></div><div class=\"m\">4 frases para cambiar desde hoy.</div><div class=\"swipe\">→</div>"
+    },
+    {
+     "c": "cream",
+     "h": "<div class=\"m\">1</div><div class=\"gap\"></div><div class=\"k\">En vez de «yo también era mala para las matemáticas»…</div><div class=\"gap\"></div><div class=\"m\">…di «a mí me costaba, y aprendí». El miedo de los adultos se contagia.</div>"
+    },
+    {
+     "c": "ink",
+     "h": "<div class=\"m\">2</div><div class=\"gap\"></div><div class=\"k\">En vez de «qué inteligente eres»…</div><div class=\"gap\"></div><div class=\"m\">…di «qué bien lo pensaste». Lo que se elogia es el esfuerzo, que sí depende de ella.</div>"
+    },
+    {
+     "c": "white",
+     "h": "<div class=\"m\">3</div><div class=\"gap\"></div><div class=\"k\">En vez de darle la respuesta…</div><div class=\"gap\"></div><div class=\"m\">…pregúntale cómo llegó hasta ahí. Equivocarse es parte de aprender.</div>"
+    },
+    {
+     "c": "orange",
+     "h": "<div class=\"m\">4</div><div class=\"gap\"></div><div class=\"k\">Préstale tu tiempo.</div><div class=\"gap\"></div><div class=\"m\">Hay programas donde universitarias acompañan a niñas de 3° básico en matemáticas, una vez a la semana.</div>"
+    },
+    {
+     "c": "blue",
+     "h": "<div class=\"k\">Ninguna niña nace «mala para las matemáticas».</div><div class=\"gap\"></div><div class=\"m o\">Tutorías, cursos y charlas para sumarte: link en la bio.</div>"
+    }
+   ],
+   "cap": "Lo que una niña escucha sobre las matemáticas, se lo termina creyendo. 4 frases para cambiar desde hoy:\n\n1. En vez de «yo también era mala para las matemáticas», di «a mí me costaba, y aprendí». La ansiedad de los adultos frente a las matemáticas se contagia: un estudio en Estados Unidos encontró que la de las profesoras de primero y segundo básico se asociaba a peores resultados de sus alumnas (Beilock y otras, PNAS, 2010).\n\n2. En vez de «qué inteligente eres», di «qué bien lo pensaste». Lo que se elogia es el esfuerzo, que sí depende de ella.\n\n3. En vez de darle la respuesta, pregúntale cómo llegó hasta ahí. Equivocarse es parte de aprender.\n\n4. Préstale tu tiempo. Hay programas donde universitarias de ingeniería y ciencias acompañan a niñas de 3° básico en matemáticas, una vez a la semana.\n\nNinguna niña nace «mala para las matemáticas». Tutorías, cursos y charlas para sumarte, en el link de la bio.\n\n#niñasenSTEM #matematicas #crianza #educacion #MásUno"
+  },
+  {
+   "tipo": "Una historia",
+   "slides": [
+    {
+     "c": "photo",
+     "img": "https://images.pexels.com/photos/37739905/pexels-photo-37739905.jpeg?auto=compress&cs=tinysrgb&w=1200",
+     "pos": "45% 30%",
+     "h": "<div class=\"eb\">Una historia</div><div class=\"k\">Abrieron un curso de programación solo para niñas. No sabían si iba a llegar alguien.</div><div class=\"gap\"></div><div class=\"m\">Llegaron 30.</div><div class=\"swipe\">→</div>"
+    },
+    {
+     "c": "white",
+     "h": "<div class=\"k\">2016. Jazmine y Vanessa estudiaban computación.</div><div class=\"gap\"></div><div class=\"m\">En la U. de Chile. En sus salas casi no había mujeres. ¿Faltaba interés, o sobraba un estereotipo?</div>"
+    },
+    {
+     "c": "ink",
+     "h": "<div class=\"eb\">Ese mismo año</div><div class=\"num\">200</div><div class=\"gap\"></div><div class=\"m\">niñas de distintos colegios se inscribieron en el segundo curso, cuando se corrió la voz.</div>"
+    },
+    {
+     "c": "cream",
+     "h": "<div class=\"qt\">«Muchas de ellas decían que en los colegios se sentían solas».</div><div class=\"gap\"></div><div class=\"s\">— Jazmine Maldonado, cofundadora de Niñas Pro, en revista Paula, 2021.</div>"
+    },
+    {
+     "c": "white",
+     "h": "<div class=\"k\">Hoy, Niñas Pro tiene más de 80 voluntarias.</div><div class=\"gap\"></div><div class=\"m\">Cursos gratuitos de programación y ciencia para niñas y adolescentes, de Coquimbo a Concepción.</div>"
+    },
+    {
+     "c": "orange",
+     "h": "<div class=\"k\">Alguien les mostró que había un lugar para ellas.</div><div class=\"gap\"></div><div class=\"m o\">¿A qué niña podrías mostrárselo tú? Link en la bio.</div>"
+    }
+   ],
+   "cap": "En 2016, Jazmine Maldonado y Vanessa Peña estudiaban computación en la Universidad de Chile. En sus salas casi no había mujeres, y se preguntaron si de verdad faltaba interés o si sobraba un estereotipo.\n\nAbrieron un curso de programación solo para niñas. Llegaron 30. En el segundo, cuando se corrió la voz, se inscribieron 200 de distintos colegios.\n\n«Muchas de ellas decían que en los colegios se sentían solas», contó Jazmine Maldonado a revista Paula en 2021. En el curso, por fin, estaban acompañadas.\n\nAsí nació Niñas Pro. Hoy tiene más de 80 voluntarias y da cursos gratuitos de programación y ciencia para niñas y adolescentes, de Coquimbo a Concepción.\n\nAlguien les mostró que había un lugar para ellas. ¿A qué niña podrías mostrárselo tú? En el link de la bio.\n\n#historias #mujeresenciencia #niñasenSTEM #programacion #MásUno"
+  }
+ ],
+ "stories": [
+  {
+   "c": "ink",
+   "h": "<div class=\"k\">¿Quiénes se inscriben más para la PAES de Matemática 2 y después no llegan a darla?</div><div class=\"gap\"></div><div class=\"m\">Los hombres<br>Las mujeres</div>",
+   "note": "Encuesta. La respuesta es las mujeres: llegó el 60% de las inscritas y el 71% de los inscritos (Demre, cifras preliminares, 2026)."
+  },
+  {
+   "c": "cream",
+   "light": true,
+   "h": "<div class=\"k\">¿Quién te hizo sentir buena (o malo) para las matemáticas?</div><div class=\"gap\"></div><div class=\"m\">Cuéntanos…</div>",
+   "note": "Caja de preguntas. Abre la conversación sobre los adultos que marcan la relación con las matemáticas."
+  },
+  {
+   "c": "blue",
+   "h": "<div class=\"k\">Las matemáticas también son suyas</div><div class=\"gap\"></div><div class=\"m\">🔗 Tutorías y cursos para niñas</div>",
+   "note": "Sticker de enlace a la historia en la web (Educación → Apoyo escolar y lectura)."
+  }
+ ]
 }
 ];
 const ICONS = `<svg viewBox="0 0 24 24"><path d="M12 21s-7.5-4.6-9.3-9.2C1.4 8.3 3.6 5 7 5c2 0 3.4 1.1 5 3 1.6-1.9 3-3 5-3 3.4 0 5.6 3.3 4.3 6.8C19.5 16.4 12 21 12 21z"/></svg><svg viewBox="0 0 24 24"><path d="M20.5 12a8.5 8.5 0 1 1-3.6-7l3.6-1-1 3.6A8.4 8.4 0 0 1 20.5 12z"/></svg><svg viewBox="0 0 24 24"><path d="M21 3 10 14M21 3l-7 18-4-7-7-4 18-7z"/></svg><svg class="save" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-5-6 5z"/></svg>`;
