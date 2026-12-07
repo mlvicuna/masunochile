@@ -1,6 +1,585 @@
-window.MU_EXTRA={"areas": {"ninez": {"img": "https://images.unsplash.com/photo-1604823981611-de758faeee43?w=1200&q=75&auto=format&fit=crop", "frase": "Que cada niño crezca con un adulto que esté ahí.", "acc": [{"t": "hoy", "x": "Averigua cómo se postula para ser familia de acogida y compártelo con alguien que podría."}, {"t": "mes", "x": "Junta ropa, útiles o un regalo de Navidad para una residencia, a través de una fundación."}, {"t": "semana", "x": "Acompaña como voluntario, siempre al mismo niño, en un programa serio de mentoría."}, {"t": "oficio", "x": "Postula para ser familia de acogida."}]}, "mayores": {"img": "https://images.unsplash.com/photo-1764173039543-f9f197744e1b?w=1200&q=75&auto=format&fit=crop", "frase": "Contra la soledad, más encuentros.", "acc": [{"t": "hoy", "x": "Llama a una persona mayor que vive sola. Una conversación cambia el día."}, {"t": "mes", "x": "Visita un club de adulto mayor o una residencia de tu comuna con una actividad."}, {"t": "semana", "x": "Hazte voluntario de acompañamiento telefónico o presencial."}, {"t": "oficio", "x": "Enseña a usar el celular o internet a un grupo de personas mayores."}]}, "discapacidad": {"img": "https://images.unsplash.com/photo-1569937703691-0f9b8cf21a25?w=1200&q=75&auto=format&fit=crop", "frase": "Un país donde todos caben.", "acc": [{"t": "hoy", "x": "Revisa si tu negocio, tu edificio o tu evento es accesible para alguien en silla de ruedas."}, {"t": "mes", "x": "Participa en una actividad deportiva o cultural inclusiva como voluntario."}, {"t": "semana", "x": "Acompaña a una familia que cuida a una persona con discapacidad."}, {"t": "oficio", "x": "Abre una práctica o un puesto de trabajo a una persona con discapacidad."}]}, "salud": {"img": "https://images.unsplash.com/photo-1573497620053-ea5300f94f21?w=1200&q=75&auto=format&fit=crop", "frase": "Acompañar a quien lo está pasando mal.", "acc": [{"t": "hoy", "x": "Escríbele a alguien que sabes que lo está pasando mal. Solo pregunta cómo está."}, {"t": "mes", "x": "Dona sangre en el banco de sangre más cercano."}, {"t": "semana", "x": "Fórmate en primeros auxilios psicológicos y súmate a una línea de acompañamiento."}, {"t": "oficio", "x": "Ofrece horas profesionales a una fundación de salud mental o de rehabilitación."}]}, "educacion": {"img": "https://images.unsplash.com/photo-1758525861586-1c8c8e424dc8?w=1200&q=75&auto=format&fit=crop", "frase": "Leer, aprender y no dejar la escuela.", "acc": [{"t": "hoy", "x": "Lee un cuento en voz alta con un niño cercano."}, {"t": "mes", "x": "Dona libros en buen estado a una biblioteca comunitaria o escolar."}, {"t": "semana", "x": "Hazte tutor voluntario de lectura o matemáticas."}, {"t": "oficio", "x": "Comparte tu profesión en una charla de orientación vocacional en un liceo."}]}, "mujeres": {"img": "https://images.unsplash.com/photo-1765307639918-a99f7f3d9f75?w=1200&q=75&auto=format&fit=crop", "frase": "Autonomía, liderazgo y vidas libres de violencia.", "acc": [{"t": "hoy", "x": "Guarda y comparte el Fono 1455, de orientación en violencia contra la mujer."}, {"t": "mes", "x": "Apoya a una emprendedora de tu barrio comprando y recomendando."}, {"t": "semana", "x": "Hazte mentora de una mujer que vuelve a trabajar."}, {"t": "oficio", "x": "Ofrece orientación legal o psicológica a través de una fundación."}]}, "pobreza": {"img": "https://images.unsplash.com/photo-1781785273371-a959f34bfab0?w=1200&q=75&auto=format&fit=crop", "frase": "Barrios, campamentos, agua y comunidades rurales.", "acc": [{"t": "hoy", "x": "Compra directo a un productor o emprendedor de tu barrio o de una zona rural de tu región."}, {"t": "mes", "x": "Súmate a una construcción, una colecta o una jornada de trabajo con una organización de vivienda."}, {"t": "semana", "x": "Hazte voluntario estable en un comedor, un campamento o un programa de barrio."}, {"t": "oficio", "x": "Ofrece tu profesión: asesoría legal, arquitectura, contabilidad o salud para comités y juntas de vecinos."}]}, "trabajo": {"img": "https://images.unsplash.com/photo-1687422810663-c316494f725a?w=1200&q=75&auto=format&fit=crop", "frase": "Oficios, emprendimiento e inclusión laboral.", "acc": [{"t": "hoy", "x": "Comparte una oferta de trabajo con alguien que lo está buscando."}, {"t": "mes", "x": "Compra a un microemprendedor de tu barrio y recomiéndalo."}, {"t": "semana", "x": "Hazte mentor de un emprendedor con un programa de voluntariado profesional."}, {"t": "oficio", "x": "Enseña tu oficio en un taller de capacitación."}]}, "migrantes": {"img": "https://images.unsplash.com/photo-1770982699171-4422e81f4f02?w=1200&q=75&auto=format&fit=crop", "frase": "Acoger, integrar, convivir.", "acc": [{"t": "hoy", "x": "Saluda por su nombre a un vecino migrante y pregúntale de dónde viene."}, {"t": "mes", "x": "Dona ropa de abrigo o útiles a una organización que recibe migrantes."}, {"t": "semana", "x": "Hazte voluntario en clases de español o en orientación de trámites."}, {"t": "oficio", "x": "Ofrece asesoría legal, laboral o de salud a familias migrantes."}]}, "adicciones": {"img": "https://images.unsplash.com/photo-1565340419825-cd1ac212cbce?w=1200&q=75&auto=format&fit=crop", "frase": "Acompañar la recuperación, sin juicio.", "acc": [{"t": "hoy", "x": "Escríbele a alguien que sabes que lo está pasando mal. Solo pregunta cómo está."}, {"t": "mes", "x": "Dona sangre en el banco de sangre más cercano."}, {"t": "semana", "x": "Fórmate en primeros auxilios psicológicos y súmate a una línea de acompañamiento."}, {"t": "oficio", "x": "Ofrece horas profesionales a una fundación de salud mental o de rehabilitación."}]}, "ambiente": {"img": "https://images.unsplash.com/photo-1772171838855-96e0e49438fc?w=1200&q=75&auto=format&fit=crop", "frase": "Agua, naturaleza y emergencias.", "acc": [{"t": "hoy", "x": "Despeja 2 metros alrededor de tu casa: hojas secas, leña y bidones lejos de las paredes."}, {"t": "mes", "x": "Súmate a una limpieza de playa, cerro o río."}, {"t": "semana", "x": "Participa en una huerta comunitaria o un punto limpio de tu comuna."}, {"t": "oficio", "x": "Ayuda a organizar a tu junta de vecinos para prevenir incendios."}]}, "reinsercion": {"img": "https://images.unsplash.com/photo-1586726370832-3440a511e479?w=1200&q=75&auto=format&fit=crop", "frase": "Segundas oportunidades y apoyo a víctimas.", "acc": [{"t": "hoy", "x": "Infórmate de cómo funciona la reinserción en Chile. Los prejuicios también cierran puertas."}, {"t": "mes", "x": "Dona libros a una biblioteca penitenciaria a través de una fundación."}, {"t": "semana", "x": "Hazte voluntario en un programa de acompañamiento a personas que salen de la cárcel."}, {"t": "oficio", "x": "Contrata o capacita a una persona en proceso de reinserción."}]}}, "tiempos": [{"k": "hoy", "t": "Hoy, en 5 minutos"}, {"k": "mes", "t": "Una vez al mes"}, {"k": "semana", "t": "Todas las semanas"}, {"k": "oficio", "t": "Con mi profesión"}], "hoy": {"residencias": "Averigua cómo se postula para ser familia de acogida. Aunque no sea para ti, compártelo con alguien que podría.", "sala-cuna": "Pregunta en tu trabajo, tu curso o tu edificio quién tiene hijos chicos y con quién los deja. Puede que alguien necesite una mano.", "pobreza-territorial": "Compra algo hecho por un productor o artesano de una zona rural de tu región, directo y sin intermediarios. Y pregúntale cómo se vive allá.", "redes-sociales": "Esta noche, pregúntale a un niño o adolescente cercano qué es lo que más le gusta y lo que menos le gusta de las redes. Y escucha, sin retar."}, "foco": {"1789441011641-62a633902cea": "50% 85%", "1695556746253-ab635cedac50": "50% 15%", "1670251684279-67cc41b1758c": "60% 25%", "1778098678756-e761c9df9938": "62% 40%", "1616286608358-0e1b143f7d2f": "55% 30%", "1761839257647-df30867afd54": "50% 35%", "1758270704763-22072a90d3b6": "50% 45%", "1573496546038-82f9c39f6365": "50% 45%", "1765648684555-de2d0f6af467": "60% 40%", "1603129473525-4cd6f36fe057": "50% 25%", "1505685679686-2490cab6217d": "75% 30%", "1592381499682-33cee994fedd": "50% 55%", "1759852692971-a2abc6799cbd": "35% 15%", "1581726707445-75cbe4efc586": "55% 40%", "1486887396153-fa416526c108": "50% 55%", "1791318554903-cc1ef4931528": "50% 35%", "1577896850561-dc005e5b5689": "50% 35%", "1600104197373-c07cc35e4f61": "90% 55%", "1753164597612-5e71b83fda91": "40% 40%", "1687293233471-187c8df1beef": "55% 35%", "1491841550275-ad7854e35ca6": "30% 55%", "1758691031958-29541f3207a5": "55% 30%", "1532789339108-2ebc484efbf1": "50% 40%", "1638776156474-9b989930d62d": "50% 70%", "1759272548449-7b689a81c8fb": "45% 35%", "1507537362848-9c7e70b7b5c1": "50% 40%", "1597056161974-458b172dac56": "72% 85%", "1520127877998-122c33e8eb38": "50% 35%", "1761839262867-af53d08b0eb5": "50% 45%", "1770564512417-2b903f44ab93": "50% 40%", "1578645096265-51bee68d32c1": "50% 50%", "1648221350871-e3ae3c8d0f58": "50% 45%", "1756982477661-107a1c72c8fd": "50% 40%", "1763478868195-1c61e84a6949": "60% 22%", "1667318993180-edfa9748fe42": "45% 22%", "1641867943064-51eb03c560b8": "50% 40%", "1604823981611-de758faeee43": "50% 30%", "1764173039543-f9f197744e1b": "50% 35%", "1569937703691-0f9b8cf21a25": "50% 35%", "1573497620053-ea5300f94f21": "50% 35%", "1758525861586-1c8c8e424dc8": "50% 30%", "1765307639918-a99f7f3d9f75": "50% 35%", "1687422810663-c316494f725a": "55% 40%", "1758599668429-121d54188b9c": "70% 30%", "1790008882005-6ea2c9b7e75a": "60% 45%", "1758274252296-a63b1d7d4bb8": "50% 40%", "1607748862156-7c548e7e98f4": "50% 30%", "1758599668178-d9716bbda9d5": "50% 30%", "1761839256545-4268b03606c0": "65% 35%", "1544928938-6852c1925194": "50% 22%", "1770096679916-2cd9c720d400": "40% 40%", "1772249541673-237a516d5c5e": "50% 65%", "1776267034802-0f5c5a0b1807": "50% 75%", "1626073738443-f69ddf7cf8fb": "50% 50%", "1614338577197-5812cb856df7": "50% 60%", "1660796334912-8ce8e9c2cff0": "45% 50%", "1758525226653-490405551ce9": "60% 50%", "1556488450-afb93ae98ac6": "50% 25%", "1758685733897-80154016629f": "15% 95%", "1600101829065-d91f0d9c200b": "50% 85%", "1769353086138-19ee65291a04": "40% 40%", "1758525747620-00284612bffc": "50% 20%", "1759354848721-e23a7f51305d": "50% 30%", "1777846880906-7fed39eef24f": "40% 5%", "1563062067-7700e1d9ae1d": "75% 40%", "1730127730383-ace76bc55d16": "60% 45%", "1559061542-7f9ef5f51b62": "30% 40%", "1787281587844-4a4d5f03d4de": "40% 40%", "1745265797426-8db5c22cf9e3": "50% 30%", "19894924": "50% 55%", "19894926": "50% 55%", "37276554": "45% 40%", "1778098682395-72ef2bcd0f50": "50% 55%", "1778098684640-4d5d959acbe2": "50% 60%", "13465573": "40% 75%", "18075662": "50% 50%", "41001189": "50% 45%", "8342278": "60% 40%", "20459084": "50% 40%", "1778098684034-67f3437781d4": "50% 60%", "1778098681471-ec432e0cf4db": "60% 60%", "6957113": "50% 30%", "7659543": "50% 35%", "7176137": "50% 40%", "10029828": "50% 35%", "7516571": "60% 30%", "10029310": "50% 35%", "34185205": "40% 35%", "34185235": "35% 30%", "11839979": "50% 35%", "6334769": "40% 30%", "6334779": "55% 40%", "5889956": "50% 45%", "7282773": "50% 30%", "38240025": "50% 40%", "37827733": "40% 30%", "37829293": "50% 25%", "37810243": "50% 40%", "40490251": "45% 35%", "3428295": "35% 40%", "19610879": "45% 25%", "2179721": "50% 40%", "33317471": "60% 25%", "6129113": "35% 35%", "19034027": "40% 30%", "29765590": "50% 45%", "33940741": "45% 40%", "35703821": "55% 35%", "37852096": "50% 45%", "4226216": "55% 30%", "7705912": "50% 50%", "40316548": "45% 35%", "6382654": "50% 30%", "8430307": "50% 35%", "3760284": "55% 30%", "3775160": "55% 30%", "7803785": "45% 55%", "5710527": "55% 35%", "7983578": "50% 35%", "8441791": "55% 40%", "19832604": "35% 30%", "19832610": "50% 40%", "6547472": "60% 28%", "7495965": "35% 30%", "6248948": "45% 30%", "7495226": "50% 35%", "3791665": "45% 40%", "7551629": "60% 35%", "7983563": "60% 35%", "7156144": "70% 25%", "19014374": "50% 35%", "37810245": "45% 30%", "37739905": "40% 30%", "37827709": "55% 30%"}};
+window.MU_EXTRA={"areas": {"ninez": {"img": "https://images.unsplash.com/photo-1604823981611-de758faeee43?w=1200&q=75&auto=format&fit=crop", "frase": "Que cada niño crezca con un adulto que esté ahí.", "acc": [{"t": "hoy", "x": "Averigua cómo se postula para ser familia de acogida y compártelo con alguien que podría."}, {"t": "mes", "x": "Junta ropa, útiles o un regalo de Navidad para una residencia, a través de una fundación."}, {"t": "semana", "x": "Acompaña como voluntario, siempre al mismo niño, en un programa serio de mentoría."}, {"t": "oficio", "x": "Postula para ser familia de acogida."}]}, "mayores": {"img": "https://images.unsplash.com/photo-1764173039543-f9f197744e1b?w=1200&q=75&auto=format&fit=crop", "frase": "Contra la soledad, más encuentros.", "acc": [{"t": "hoy", "x": "Llama a una persona mayor que vive sola. Una conversación cambia el día."}, {"t": "mes", "x": "Visita un club de adulto mayor o una residencia de tu comuna con una actividad."}, {"t": "semana", "x": "Hazte voluntario de acompañamiento telefónico o presencial."}, {"t": "oficio", "x": "Enseña a usar el celular o internet a un grupo de personas mayores."}]}, "discapacidad": {"img": "https://images.unsplash.com/photo-1569937703691-0f9b8cf21a25?w=1200&q=75&auto=format&fit=crop", "frase": "Un país donde todos caben.", "acc": [{"t": "hoy", "x": "Revisa si tu negocio, tu edificio o tu evento es accesible para alguien en silla de ruedas."}, {"t": "mes", "x": "Participa en una actividad deportiva o cultural inclusiva como voluntario."}, {"t": "semana", "x": "Acompaña a una familia que cuida a una persona con discapacidad."}, {"t": "oficio", "x": "Abre una práctica o un puesto de trabajo a una persona con discapacidad."}]}, "salud": {"img": "https://images.unsplash.com/photo-1573497620053-ea5300f94f21?w=1200&q=75&auto=format&fit=crop", "frase": "Acompañar a quien lo está pasando mal.", "acc": [{"t": "hoy", "x": "Escríbele a alguien que sabes que lo está pasando mal. Solo pregunta cómo está."}, {"t": "mes", "x": "Dona sangre en el banco de sangre más cercano."}, {"t": "semana", "x": "Fórmate en primeros auxilios psicológicos y súmate a una línea de acompañamiento."}, {"t": "oficio", "x": "Ofrece horas profesionales a una fundación de salud mental o de rehabilitación."}]}, "educacion": {"img": "https://images.unsplash.com/photo-1758525861586-1c8c8e424dc8?w=1200&q=75&auto=format&fit=crop", "frase": "Leer, aprender y no dejar la escuela.", "acc": [{"t": "hoy", "x": "Lee un cuento en voz alta con un niño cercano."}, {"t": "mes", "x": "Dona libros en buen estado a una biblioteca comunitaria o escolar."}, {"t": "semana", "x": "Hazte tutor voluntario de lectura o matemáticas."}, {"t": "oficio", "x": "Comparte tu profesión en una charla de orientación vocacional en un liceo."}]}, "mujeres": {"img": "https://images.unsplash.com/photo-1765307639918-a99f7f3d9f75?w=1200&q=75&auto=format&fit=crop", "frase": "Autonomía, liderazgo y vidas libres de violencia.", "acc": [{"t": "hoy", "x": "Guarda y comparte el Fono 1455, de orientación en violencia contra la mujer."}, {"t": "mes", "x": "Apoya a una emprendedora de tu barrio comprando y recomendando."}, {"t": "semana", "x": "Hazte mentora de una mujer que vuelve a trabajar."}, {"t": "oficio", "x": "Ofrece orientación legal o psicológica a través de una fundación."}]}, "pobreza": {"img": "https://images.unsplash.com/photo-1781785273371-a959f34bfab0?w=1200&q=75&auto=format&fit=crop", "frase": "Barrios, campamentos, agua y comunidades rurales.", "acc": [{"t": "hoy", "x": "Compra directo a un productor o emprendedor de tu barrio o de una zona rural de tu región."}, {"t": "mes", "x": "Súmate a una construcción, una colecta o una jornada de trabajo con una organización de vivienda."}, {"t": "semana", "x": "Hazte voluntario estable en un comedor, un campamento o un programa de barrio."}, {"t": "oficio", "x": "Ofrece tu profesión: asesoría legal, arquitectura, contabilidad o salud para comités y juntas de vecinos."}]}, "trabajo": {"img": "https://images.unsplash.com/photo-1687422810663-c316494f725a?w=1200&q=75&auto=format&fit=crop", "frase": "Oficios, emprendimiento e inclusión laboral.", "acc": [{"t": "hoy", "x": "Comparte una oferta de trabajo con alguien que lo está buscando."}, {"t": "mes", "x": "Compra a un microemprendedor de tu barrio y recomiéndalo."}, {"t": "semana", "x": "Hazte mentor de un emprendedor con un programa de voluntariado profesional."}, {"t": "oficio", "x": "Enseña tu oficio en un taller de capacitación."}]}, "migrantes": {"img": "https://images.unsplash.com/photo-1770982699171-4422e81f4f02?w=1200&q=75&auto=format&fit=crop", "frase": "Acoger, integrar, convivir.", "acc": [{"t": "hoy", "x": "Saluda por su nombre a un vecino migrante y pregúntale de dónde viene."}, {"t": "mes", "x": "Dona ropa de abrigo o útiles a una organización que recibe migrantes."}, {"t": "semana", "x": "Hazte voluntario en clases de español o en orientación de trámites."}, {"t": "oficio", "x": "Ofrece asesoría legal, laboral o de salud a familias migrantes."}]}, "adicciones": {"img": "https://images.unsplash.com/photo-1565340419825-cd1ac212cbce?w=1200&q=75&auto=format&fit=crop", "frase": "Acompañar la recuperación, sin juicio.", "acc": [{"t": "hoy", "x": "Escríbele a alguien que sabes que lo está pasando mal. Solo pregunta cómo está."}, {"t": "mes", "x": "Dona sangre en el banco de sangre más cercano."}, {"t": "semana", "x": "Fórmate en primeros auxilios psicológicos y súmate a una línea de acompañamiento."}, {"t": "oficio", "x": "Ofrece horas profesionales a una fundación de salud mental o de rehabilitación."}]}, "ambiente": {"img": "https://images.unsplash.com/photo-1772171838855-96e0e49438fc?w=1200&q=75&auto=format&fit=crop", "frase": "Agua, naturaleza y emergencias.", "acc": [{"t": "hoy", "x": "Despeja 2 metros alrededor de tu casa: hojas secas, leña y bidones lejos de las paredes."}, {"t": "mes", "x": "Súmate a una limpieza de playa, cerro o río."}, {"t": "semana", "x": "Participa en una huerta comunitaria o un punto limpio de tu comuna."}, {"t": "oficio", "x": "Ayuda a organizar a tu junta de vecinos para prevenir incendios."}]}, "reinsercion": {"img": "https://images.unsplash.com/photo-1586726370832-3440a511e479?w=1200&q=75&auto=format&fit=crop", "frase": "Segundas oportunidades y apoyo a víctimas.", "acc": [{"t": "hoy", "x": "Infórmate de cómo funciona la reinserción en Chile. Los prejuicios también cierran puertas."}, {"t": "mes", "x": "Dona libros a una biblioteca penitenciaria a través de una fundación."}, {"t": "semana", "x": "Hazte voluntario en un programa de acompañamiento a personas que salen de la cárcel."}, {"t": "oficio", "x": "Contrata o capacita a una persona en proceso de reinserción."}]}}, "tiempos": [{"k": "hoy", "t": "Hoy, en 5 minutos"}, {"k": "mes", "t": "Una vez al mes"}, {"k": "semana", "t": "Todas las semanas"}, {"k": "oficio", "t": "Con mi profesión"}], "hoy": {"residencias": "Averigua cómo se postula para ser familia de acogida. Aunque no sea para ti, compártelo con alguien que podría.", "sala-cuna": "Pregunta en tu trabajo, tu curso o tu edificio quién tiene hijos chicos y con quién los deja. Puede que alguien necesite una mano.", "pobreza-territorial": "Compra algo hecho por un productor o artesano de una zona rural de tu región, directo y sin intermediarios. Y pregúntale cómo se vive allá.", "redes-sociales": "Esta noche, pregúntale a un niño o adolescente cercano qué es lo que más le gusta y lo que menos le gusta de las redes. Y escucha, sin retar."}, "foco": {"1789441011641-62a633902cea": "50% 85%", "1695556746253-ab635cedac50": "50% 15%", "1670251684279-67cc41b1758c": "60% 25%", "1778098678756-e761c9df9938": "62% 40%", "1616286608358-0e1b143f7d2f": "55% 30%", "1761839257647-df30867afd54": "50% 35%", "1758270704763-22072a90d3b6": "50% 45%", "1573496546038-82f9c39f6365": "50% 45%", "1765648684555-de2d0f6af467": "60% 40%", "1603129473525-4cd6f36fe057": "50% 25%", "1505685679686-2490cab6217d": "75% 30%", "1592381499682-33cee994fedd": "50% 55%", "1759852692971-a2abc6799cbd": "35% 15%", "1581726707445-75cbe4efc586": "55% 40%", "1486887396153-fa416526c108": "50% 55%", "1791318554903-cc1ef4931528": "50% 35%", "1577896850561-dc005e5b5689": "50% 35%", "1600104197373-c07cc35e4f61": "90% 55%", "1753164597612-5e71b83fda91": "40% 40%", "1687293233471-187c8df1beef": "55% 35%", "1491841550275-ad7854e35ca6": "30% 55%", "1758691031958-29541f3207a5": "55% 30%", "1532789339108-2ebc484efbf1": "50% 40%", "1638776156474-9b989930d62d": "50% 70%", "1759272548449-7b689a81c8fb": "45% 35%", "1507537362848-9c7e70b7b5c1": "50% 40%", "1597056161974-458b172dac56": "72% 85%", "1520127877998-122c33e8eb38": "50% 35%", "1761839262867-af53d08b0eb5": "50% 45%", "1770564512417-2b903f44ab93": "50% 40%", "1578645096265-51bee68d32c1": "50% 50%", "1648221350871-e3ae3c8d0f58": "50% 45%", "1756982477661-107a1c72c8fd": "50% 40%", "1763478868195-1c61e84a6949": "60% 22%", "1667318993180-edfa9748fe42": "45% 22%", "1641867943064-51eb03c560b8": "50% 40%", "1604823981611-de758faeee43": "50% 30%", "1764173039543-f9f197744e1b": "50% 35%", "1569937703691-0f9b8cf21a25": "50% 35%", "1573497620053-ea5300f94f21": "50% 35%", "1758525861586-1c8c8e424dc8": "50% 30%", "1765307639918-a99f7f3d9f75": "50% 35%", "1687422810663-c316494f725a": "55% 40%", "1758599668429-121d54188b9c": "70% 30%", "1790008882005-6ea2c9b7e75a": "60% 45%", "1758274252296-a63b1d7d4bb8": "50% 40%", "1607748862156-7c548e7e98f4": "50% 30%", "1758599668178-d9716bbda9d5": "50% 30%", "1761839256545-4268b03606c0": "65% 35%", "1544928938-6852c1925194": "50% 22%", "1770096679916-2cd9c720d400": "40% 40%", "1772249541673-237a516d5c5e": "50% 65%", "1776267034802-0f5c5a0b1807": "50% 75%", "1626073738443-f69ddf7cf8fb": "50% 50%", "1614338577197-5812cb856df7": "50% 60%", "1660796334912-8ce8e9c2cff0": "45% 50%", "1758525226653-490405551ce9": "60% 50%", "1556488450-afb93ae98ac6": "50% 25%", "1758685733897-80154016629f": "15% 95%", "1600101829065-d91f0d9c200b": "50% 85%", "1769353086138-19ee65291a04": "40% 40%", "1758525747620-00284612bffc": "50% 20%", "1759354848721-e23a7f51305d": "50% 30%", "1777846880906-7fed39eef24f": "40% 5%", "1563062067-7700e1d9ae1d": "75% 40%", "1730127730383-ace76bc55d16": "60% 45%", "1559061542-7f9ef5f51b62": "30% 40%", "1787281587844-4a4d5f03d4de": "40% 40%", "1745265797426-8db5c22cf9e3": "50% 30%", "19894924": "50% 55%", "19894926": "50% 55%", "37276554": "45% 40%", "1778098682395-72ef2bcd0f50": "50% 55%", "1778098684640-4d5d959acbe2": "50% 60%", "13465573": "40% 75%", "18075662": "50% 50%", "41001189": "50% 45%", "8342278": "60% 40%", "20459084": "50% 40%", "1778098684034-67f3437781d4": "50% 60%", "1778098681471-ec432e0cf4db": "60% 60%", "6957113": "50% 30%", "7659543": "50% 35%", "7176137": "50% 40%", "10029828": "50% 35%", "7516571": "60% 30%", "10029310": "50% 35%", "34185205": "40% 35%", "34185235": "35% 30%", "11839979": "50% 35%", "6334769": "40% 30%", "6334779": "55% 40%", "5889956": "50% 45%", "7282773": "50% 30%", "38240025": "50% 40%", "37827733": "40% 30%", "37829293": "50% 25%", "37810243": "50% 40%", "40490251": "45% 35%", "3428295": "35% 40%", "19610879": "45% 25%", "2179721": "50% 40%", "33317471": "60% 25%", "6129113": "35% 35%", "19034027": "40% 30%", "29765590": "50% 45%", "33940741": "45% 40%", "35703821": "55% 35%", "37852096": "50% 45%", "4226216": "55% 30%", "7705912": "50% 50%", "40316548": "45% 35%", "6382654": "50% 30%", "8430307": "50% 35%", "3760284": "55% 30%", "3775160": "55% 30%", "7803785": "45% 55%", "5710527": "55% 35%", "7983578": "50% 35%", "8441791": "55% 40%", "19832604": "35% 30%", "19832610": "50% 40%", "6547472": "60% 28%", "7495965": "35% 30%", "6248948": "45% 30%", "7495226": "50% 35%", "3791665": "45% 40%", "7551629": "60% 35%", "7983563": "60% 35%", "7156144": "70% 25%", "19014374": "50% 35%", "37810245": "45% 30%", "37739905": "40% 30%", "37827709": "55% 30%", "5029929": "50% 35%", "37809797": "62% 40%", "13834214": "45% 30%", "3775093": "50% 30%", "8865442": "50% 35%", "6874470": "45% 30%"}};
 /* Noticias de la semana (18 y 19 nov 2026): informes, desarrollos web y posts. Generado por build_content.py. */
 window.MU_NEWS=[
+{
+"id": "calor-en-la-escuela",
+"post": "patios-calor-2026-12-07",
+"fecha": "Lunes 7 de diciembre",
+"doc": "261207 Calor en la escuela",
+"area": "educacion",
+"areas": [
+"educacion",
+"ambiente",
+"ninez"
+],
+"kw": [
+"patio",
+"escuela",
+"árbol",
+"áreas verdes",
+"ambiente",
+"educación",
+"niñ",
+"comunidad"
+],
+"titulo": "Un patio que dé sombra",
+"img": "https://images.pexels.com/photos/5029929/pexels-photo-5029929.jpeg?auto=compress&cs=tinysrgb&w=1600",
+"img2": "https://images.pexels.com/photos/37809797/pexels-photo-37809797.jpeg?auto=compress&cs=tinysrgb&w=1600",
+"img3": "https://images.pexels.com/photos/13834214/pexels-photo-13834214.jpeg?auto=compress&cs=tinysrgb&w=1600",
+"orgs": [
+{
+"n": "Fundación Patio Vivo",
+"d": "Desde 2014 transforma patios de jardines, escuelas y liceos en paisajes de aprendizaje, con árboles, sombra y suelo natural, diseñados con cada comunidad; más de 2.300 árboles plantados en nueve regiones. Se puede donar desde $1.000 o hacerse socio; las empresas pueden hacer voluntariado. Nacional.",
+"w": "https://patiovivo.cl",
+"ig": "https://www.instagram.com/patiovivo/",
+"e": "info@patiovivo.cl"
+},
+{
+"n": "Fundación Mi Parque",
+"d": "Recupera plazas y patios escolares en barrios vulnerables con diseño participativo y jornadas de construcción tipo minga; más de 400 proyectos. Recibe voluntarios para sus cuadrillas, donaciones, socios y postulaciones de patios educativos. Nacional.",
+"w": "https://miparque.cl/es/como-ayudar/voluntariado-02/"
+},
+{
+"n": "Fundación Reforestemos",
+"d": "Reforestación con árboles nativos: se puede plantar o regalar un árbol, o registrarse como voluntario. Nacional.",
+"w": "https://reforestemos.org"
+}
+],
+"bajada": "Una sala a 30 grados no es solo incómoda: un niño acalorado pone menos atención, recuerda menos y juega menos. Qué se sabe del efecto del calor en el aprendizaje, por qué los patios de cemento lo empeoran y por qué la sombra de un árbol también es una política educativa.",
+"noticia": "Un patio que dé sombra: el calor entra a la sala de clases",
+"blocks": [
+{
+"k": "p",
+"h": "En una sala de clases de Santiago, una investigadora midió 34 grados. No en un desierto ni en una escuela abandonada: en un aula común, en primavera. Las escuelas chilenas se construyeron pensando en el frío, y el clima está cambiando más rápido que ellas. La pregunta no es si los niños sufren el calor, eso cualquiera lo sabe, sino cuánto aprendizaje se pierde en esas horas y quién lo pierde más.",
+"src": "El Mercurio, Cuerpo A, pág. 9, «Los colegios todavía tienen una tarea pendiente en el manejo del calor extremo», C. González, 7 de diciembre de 2026."
+},
+{
+"k": "dato",
+"d": "34",
+"h": "°C midió Maureen Trebilcock en una sala de clases de Santiago.",
+"src": "El Mercurio, 7 de diciembre de 2026 (mismo artículo)."
+},
+{
+"k": "q",
+"h": "Las escuelas chilenas están muy poco preparadas en general para el calor",
+"who": "Martín Andrade, director ejecutivo de Corporación Ciudades, en El Mercurio, 2026"
+},
+{
+"k": "h",
+"h": "Cómo se descubrió"
+},
+{
+"k": "p",
+"h": "Durante años, el calor en la escuela se trató como un asunto de comodidad. Cambió cuando los economistas cruzaron datos de temperatura con resultados de pruebas de millones de estudiantes. El estudio más citado, de R. Jisung Park y sus colegas, usó los puntajes de 10 millones de estudiantes de Estados Unidos que dieron la prueba PSAT más de una vez, y los comparó con la temperatura de cada día de clases que vivieron entre una prueba y otra.",
+"src": "R. Jisung Park, Joshua Goodman, Michael Hurwitz y Jonathan Smith, «Heat and Learning», American Economic Journal: Economic Policy, 2020: https://doi.org/10.1257/pol.20180612"
+},
+{
+"k": "p",
+"h": "El resultado fue claro: en escuelas sin aire acondicionado, un año escolar apenas 1 °F más caluroso, unos 0,55 °C, redujo el aprendizaje de ese año en cerca de 1%. El efecto no venía del día de la prueba, sino de la suma de muchos días calurosos en la sala. Y golpeaba más a los estudiantes de minorías, que suelen estar en escuelas con peor infraestructura.",
+"src": "Park y otros, 2020 (mismo enlace)."
+},
+{
+"k": "h",
+"h": "Qué le pasa a un niño con calor"
+},
+{
+"k": "p",
+"h": "Con calor, el cuerpo gasta energía en enfriarse: suda, acelera el corazón y manda más sangre a la piel. Lo que queda para pensar es menos. Un estudio global con datos de más de 14 millones de estudiantes de 61 países, publicado en 2025 en la revista PLOS Climate, concluyó que la exposición prolongada al calor disminuye la atención y la memoria de trabajo, las dos herramientas que más se usan para aprender.",
+"src": "estudio en PLOS Climate (2025), citado por El Mercurio, Cuerpo A, pág. 9, 7 de diciembre de 2026."
+},
+{
+"k": "p",
+"h": "Los niños, además, no son adultos chicos. Investigadores chilenos que estudiaron el confort térmico en salas de clases encontraron que los niños son más sensibles a las temperaturas altas que los adultos, y que las normas de confort pensadas para oficinas no les sirven.",
+"src": "Revista AUS, 2016, estudio de universidades chilenas sobre confort térmico en escuelas: https://www.redalyc.org/pdf/2817/281750069011.pdf."
+},
+{
+"k": "h",
+"h": "Por qué el patio de cemento lo empeora"
+},
+{
+"k": "p",
+"h": "La mayoría de los patios escolares de Chile se diseñaron como un espacio residual entre salas: una superficie plana de cemento o asfalto, sin árboles. Esas superficies acumulan el calor del día y lo devuelven, así que el patio se vuelve el lugar más caluroso del colegio justo cuando los niños salen a jugar. Muchos terminan el recreo en la sombra de un muro, sin moverse.",
+"src": "Fundación Patio Vivo, en ArchDaily, 28 de enero de 2020: https://www.archdaily.com/932655/patio-vivo-transforming-schoolyards-into-learning-landscapes"
+},
+{
+"k": "p",
+"h": "«Son espacios que acumulan y transmiten calor, dificultando su uso durante los meses más cálidos», explica Marcial Huneeus, de Fundación Patio Vivo. Y eso tiene otro costo: el recreo es el único momento del día en que muchos niños juegan afuera. Ángela Ibáñez, cofundadora de Patio Vivo, lo dice así: es en el recreo cuando los niños deciden qué hacer y cómo.",
+"src": "El Mercurio, 7 de diciembre de 2026 (mismo artículo); Pauta, 6 de mayo de 2020: https://www.pauta.cl/tendencias/2020/05/06/el-patio-del-recreo-el-tercer-educador-patio-vivo.html"
+},
+{
+"k": "q",
+"h": "Es en el recreo cuando los niños deciden qué hacer y cómo",
+"who": "Ángela Ibáñez, cofundadora de Fundación Patio Vivo, en Pauta, 2020"
+},
+{
+"k": "h",
+"h": "Por qué lo que hay no alcanza"
+},
+{
+"k": "p",
+"h": "Chile tiene, desde 2025, una reglamentación térmica para edificios educacionales. Pero se demoró 13 años en entrar en vigor y está pensada sobre todo para el invierno: aislar, calefaccionar, no perder calor. Para el verano, que cada año empieza antes, casi no hay reglas. Maureen Trebilcock, académica de la Universidad del Biobío e investigadora de Cedeus, la considera desactualizada.",
+"src": "El Mercurio, 7 de diciembre de 2026 (mismo artículo)."
+},
+{
+"k": "p",
+"h": "A eso se suma una exigencia nueva. Desde marzo de 2027, la Ley 21.778 pide 60 minutos diarios de actividad física en los colegios. Sin sombra, agua y horarios pensados para el calor, esa hora puede convertirse en un riesgo en vez de una ayuda.",
+"src": "El Mercurio, 7 de diciembre de 2026 (mismo artículo)."
+},
+{
+"k": "p",
+"h": "Los académicos Felipe Kong (UDP), Kay Bergamini (UC) y Margarita Jans (UDP) proponen mirar la escuela como «infraestructura crítica»: un lugar que debe seguir funcionando con calor, esmog o lluvia, como un hospital. Recuerdan que el 40,4% de las escuelas rurales municipales no tiene abastecimiento regular de agua potable.",
+"src": "CIPER, 24 de octubre de 2025: https://www.ciperchile.cl/2025/10/24/dia-internacional-contra-el-cambio-climatico-la-escuela-como-infraestructura-critica-y-aula-viva/"
+},
+{
+"k": "h",
+"h": "La evidencia en América Latina y en Chile"
+},
+{
+"k": "p",
+"h": "En noviembre de 2025, el BID publicó el primer estudio regional sobre calor y educación. Estima que cuando la temperatura supera los 26,7 °C el aprendizaje baja de forma sistemática, y que cada día de calor extra puede restar en promedio un 1% de lo que se aprende en un año escolar.",
+"src": "BID, «Educación a prueba de calor en América Latina y el Caribe», María Soledad Bos, Dante Contreras y Liora Schwartz, editores, 2025: https://publications.iadb.org/es/educacion-prueba-de-calor-en-america-latina-y-el-caribe"
+},
+{
+"k": "dato",
+"d": "1%",
+"h": "del aprendizaje anual puede perderse por cada día de clases sobre 26,7 °C.",
+"src": "BID, 2025 (mismo enlace)."
+},
+{
+"k": "p",
+"h": "En Chile, una tesis de Ignacio Hume en la Universidad de Chile (2024) cruzó el clima con los resultados de pruebas estandarizadas: con temperaturas exteriores sobre 21 °C, los puntajes bajan, y el efecto es más fuerte en los colegios vulnerables. Es el mismo patrón que en Estados Unidos: el calor amplía las brechas que ya existen.",
+"src": "El Mercurio, 7 de diciembre de 2026, recuadro «Efectos en el aprendizaje»."
+},
+{
+"k": "h",
+"h": "Lo que se acumula con los años"
+},
+{
+"k": "p",
+"h": "Un punto de aprendizaje perdido parece poco. El problema es que se repite cada verano y se suma. Erich Martens, citando el informe del BID, advierte que diez días de calor al año pueden equivaler, a lo largo de la vida escolar, a una pérdida importante de escolaridad y a menores ingresos laborales en la adultez.",
+"src": "Erich Martens, El Desconcierto, 26 de octubre de 2026: https://eldesconcierto.cl/opinion/cuando-el-calor-extremo-se-fortalece-los-aprendizajes-se-debilitan-n5463421."
+},
+{
+"k": "p",
+"h": "Y el horizonte no mejora. En octubre de 2026, el Centro de Predicción Climática de la NOAA estimó en más de 83% la probabilidad de que El Niño se vuelva muy fuerte entre enero y marzo de 2027, justo cuando empieza el año escolar.",
+"src": "El Desconcierto, 26 de octubre de 2026 (mismo enlace)."
+},
+{
+"k": "h",
+"h": "Qué marca la diferencia"
+},
+{
+"k": "p",
+"h": "No todo requiere aire acondicionado. Lo primero es saber dónde está el problema: recorrer el patio y las salas a mediodía y anotar dónde quema, dónde hay sombra y dónde corre el aire. Después vienen medidas simples: ventanas a distintas alturas para que el aire circule, cortinas y celosías, techos aislados o cubiertas vegetales, y sombra con árboles, pérgolas o toldos.",
+"src": "Maureen Trebilcock y Martín Andrade, en El Mercurio, 7 de diciembre de 2026 (mismo artículo)."
+},
+{
+"k": "p",
+"h": "El patio es donde más se puede cambiar. En la Escuela Millahue de Cerro Navia, Fundación Patio Vivo convirtió un patio de cemento en un pequeño bosque urbano, con 24 árboles frutales, especies nativas y más de 350 plantas, y trabaja con los profesores para hacer clases afuera. En 12 años, la fundación ha plantado más de 2.300 árboles en patios de nueve regiones.",
+"src": "El Mercurio, 7 de diciembre de 2026; Espacio 13C, 5 de octubre de 2026: https://www.13.cl/c/programas/espacio-13c/fundacion-patio-vivo-cumple-12-anos-y-estrena-cuatro-nuevos-espacios-de"
+},
+{
+"k": "q",
+"h": "No todos los cambios requieren grandes inversiones, pero sí planificación",
+"who": "Marcial Huneeus, Fundación Patio Vivo, en El Mercurio, 2026"
+},
+{
+"k": "h",
+"h": "Qué significa para Chile hoy"
+},
+{
+"k": "p",
+"h": "Chile tiene un verano cada vez más largo y escuelas diseñadas para el invierno. Los que más pierden son los niños de comunas con menos áreas verdes y colegios con menos recursos, donde los patios son de cemento y las salas no tienen cómo enfriarse. Un árbol plantado este verano dará sombra en varios años: por eso se planta ahora.",
+"src": "El Mercurio, 7 de diciembre de 2026 (mismo artículo)."
+},
+{
+"k": "p",
+"h": "Las vacaciones son el momento: los expertos recomiendan aprovechar el verano para diagnosticar el calor del colegio y preparar sombra y ventilación antes de marzo, cuando empiece la nueva hora diaria de actividad física.",
+"src": "Martín Andrade y Marcial Huneeus, en El Mercurio, 7 de diciembre de 2026 (mismo artículo)."
+}
+],
+"mas": [
+{
+"tipo": "Video",
+"t": "Patio Vivo: los nuevos patios escolares contra las olas de calor",
+"a": "— Fundación Patio Vivo",
+"y": "2024, 3 min, en español",
+"d": "La nota de Canal 13 sobre patios con árboles, sombra y suelo natural donde antes había cemento; muestra en concreto lo que propone esta historia.",
+"u": "https://www.youtube.com/watch?v=EK2PTiCpRIc"
+},
+{
+"tipo": "Video",
+"t": "Ideas de estudiantes transformaron el patio escolar: la acción de Fundación Patio Vivo",
+"a": "— NTV Chile",
+"y": "2026, 4 min, en español",
+"d": "El nuevo patio del Liceo El Llano, en Pirque, diseñado con las ideas de alumnos y profesores; muestra que el cambio parte por escuchar a la comunidad.",
+"u": "https://www.youtube.com/watch?v=35epq2JUpds"
+},
+{
+"tipo": "Video",
+"t": "Chile | Fundación Patio Vivo: Greening School Grounds",
+"a": "— Children & Nature Network",
+"y": "2023, 3 min",
+"d": "La red internacional que promueve el contacto de los niños con la naturaleza presenta a Patio Vivo como ejemplo; muestra que los patios verdes son una tendencia mundial.",
+"u": "https://www.youtube.com/watch?v=__POSfqzvTw"
+},
+{
+"tipo": "Video",
+"t": "Efectos del calor extremo en el cerebro y recomendaciones para protegerse",
+"a": "— 24 Horas, TVN",
+"y": "2026, 4 min, en español",
+"d": "El meteorólogo Iván Torres explica cómo el calor afecta el funcionamiento del cerebro y qué ayuda; sirve para entender por qué un niño no aprende igual con calor.",
+"u": "https://www.youtube.com/watch?v=Tgp80kfxyLU"
+},
+{
+"tipo": "Libro",
+"t": "Last Child in the Woods",
+"a": "— Richard Louv",
+"y": "2005",
+"d": "El libro que reunió la evidencia sobre lo que pierden los niños que crecen sin naturaleza; es la base de la idea de que el patio también educa.",
+"u": "https://openlibrary.org/works/OL2110114W"
+},
+{
+"tipo": "Estudio",
+"t": "Heat and Learning",
+"a": "— R. Jisung Park, Joshua Goodman, Michael Hurwitz y Jonathan Smith",
+"y": "2020",
+"d": "Con 10 millones de estudiantes, mostró que el calor resta aprendizaje y golpea más a quienes ya tienen menos.",
+"u": "https://doi.org/10.1257/pol.20180612"
+},
+{
+"tipo": "Informe",
+"t": "Educación a prueba de calor en América Latina y el Caribe",
+"a": "— BID",
+"y": "2025",
+"d": "El primer estudio regional sobre calor y aprendizaje, con propuestas para adaptar las escuelas.",
+"u": "https://publications.iadb.org/es/educacion-prueba-de-calor-en-america-latina-y-el-caribe"
+},
+{
+"tipo": "Columna",
+"t": "Día Internacional contra el Cambio Climático: la escuela como infraestructura crítica y aula viva",
+"a": "— Felipe Kong, Kay Bergamini y Margarita Jans, CIPER",
+"y": "2025",
+"d": "Por qué la escuela chilena debe prepararse para el clima que viene.",
+"u": "https://www.ciperchile.cl/2025/10/24/dia-internacional-contra-el-cambio-climatico-la-escuela-como-infraestructura-critica-y-aula-viva/"
+}
+],
+"tags": [
+"#patiosescolares",
+"#calor",
+"#educacion",
+"#cambioclimatico",
+"#arboles",
+"#comunidad",
+"#historias",
+"#naturaleza",
+"#olasdecalor",
+"#infraestructuraescolar",
+"#juego",
+"#aprendizaje"
+],
+"historia": {
+"p": [
+"Ángela Ibáñez es magíster en Arquitectura del Paisaje. Antes de fundar Patio Vivo pasó por Enseña Chile, enseñando en escuelas y liceos vulnerables, y ahí vio de cerca los problemas de convivencia en los recreos: patios de cemento, sin sombra, sin nada que hacer. «Cuando trabajé en Enseña Chile pude ver de cerca los problemas de convivencia escolar», contó a Pauta en 2020. Se convenció de que el recreo es el momento en que los niños deciden qué hacer y cómo, y que el patio podía ser un «tercer educador». Con María José Carmona y María de los Ángeles Molina fundó Patio Vivo, que trabaja desde 2014 rediseñando patios junto a cada comunidad escolar. En octubre de 2026, al cumplir 12 años, la fundación estaba en nueve regiones, había llegado a más de 61 mil estudiantes, transformado más de 72.700 metros cuadrados y plantado más de 2.300 árboles (Espacio 13C, 5 de octubre de 2026)."
+],
+"src": "Pauta, «El patio del recreo, el tercer educador», 6 de mayo de 2020: https://www.pauta.cl/tendencias/2020/05/06/el-patio-del-recreo-el-tercer-educador-patio-vivo.html · Pauta, 5 de mayo de 2023: https://www.pauta.cl/ciudad/2023/05/05/patio-vivo-arquitectura-volcada-a-la-educacion.html · Espacio 13C, 5 de octubre de 2026: https://www.13.cl/c/programas/espacio-13c/fundacion-patio-vivo-cumple-12-anos-y-estrena-cuatro-nuevos-espacios-de · https://patiovivo.cl/nosotros/",
+"extra": ""
+},
+"ideas": [
+"Mira el patio a mediodía: ¿dónde hay sombra?",
+"Propón en el centro de padres un mapa del calor.",
+"Dona un árbol para el patio de una escuela.",
+"Súmate a una jornada para transformar un patio."
+],
+"quePaso": [
+"El Mercurio publicó el 7 de diciembre de 2026 que buena parte de los colegios de Chile no está preparada para el calor extremo. «Las escuelas chilenas están muy poco preparadas en general para el calor. Están mucho más preparadas para el frío», dijo Martín Andrade, director ejecutivo de Corporación Ciudades, que participa en el proyecto Escuelas Cool. Maureen Trebilcock, académica de la Universidad del Biobío e investigadora de Cedeus, midió el confort térmico en 34 aulas de Santiago y Concepción: en Santiago encontró salas sobre 28 °C, y alguna con 34 °C. Advierte que la reglamentación térmica para edificios educacionales que empezó a regir en 2025 está pensada para el invierno y «ya está desactualizada».",
+"La nota cita un informe del BID según el cual cada jornada escolar sobre 26,7 °C puede reducir en promedio un 1% el aprendizaje del año, y destaca que los patios, casi siempre de cemento y asfalto, acumulan calor. Marcial Huneeus, de Fundación Patio Vivo, contó cómo la fundación transformó el patio de cemento de la Escuela Millahue, en Cerro Navia, en un pequeño bosque urbano con 24 árboles frutales, especies nativas y más de 350 plantas: «No todos los cambios requieren grandes inversiones, pero sí planificación». Desde marzo de 2027 la Ley 21.778 exige 60 minutos diarios de actividad física en los colegios, lo que hará todavía más necesario tener sombra."
+],
+"origen": "El Mercurio, Cuerpo A, pág. 9, «Los colegios todavía tienen una tarea pendiente en el manejo del calor extremo», C. González, 7 de diciembre de 2026; y en la misma página, el recuadro «Efectos en el aprendizaje».",
+"iso": "2026-12-07"
+},
+{
+"id": "explotacion-digital",
+"post": "explotacion-digital-2026-12-07",
+"fecha": "Lunes 7 de diciembre",
+"doc": "261207 Explotacion sexual digital",
+"area": "ninez",
+"areas": [
+"ninez",
+"mujeres"
+],
+"kw": [
+"abuso",
+"explotación",
+"maltrato",
+"protección",
+"niñ",
+"infancia",
+"víctima",
+"prevención"
+],
+"titulo": "Con quién juega en línea",
+"img": "https://images.pexels.com/photos/3775093/pexels-photo-3775093.jpeg?auto=compress&cs=tinysrgb&w=1600",
+"img2": "https://images.pexels.com/photos/8865442/pexels-photo-8865442.jpeg?auto=compress&cs=tinysrgb&w=1600",
+"img3": "https://images.pexels.com/photos/6874470/pexels-photo-6874470.jpeg?auto=compress&cs=tinysrgb&w=1600",
+"orgs": [
+{
+"n": "Fundación para la Confianza",
+"d": "Desde 2010 previene el abuso sexual infantil y acompaña a víctimas y familias: orientación gratuita por WhatsApp (+56 9 6227 2718) y programas de prevención en colegios. Se puede ser socio. Nacional.",
+"w": "https://www.paralaconfianza.org/socio/"
+},
+{
+"n": "Fundación Valientes",
+"d": "Antes Niñas Valientes: trabaja con comunidades educativas en buen trato y convivencia, y con la participación de niñas y adolescentes; más de 11 mil niños y 6 mil adultos en 13 regiones. Integra Actuar es Urgente. Recibe socios y donaciones. Nacional.",
+"w": "https://www.fundacionvalientes.org/hazte-socio",
+"e": "contacto@fundacionvalientes.org"
+},
+{
+"n": "World Vision Chile",
+"d": "Organización de protección de la niñez que integra la plataforma Actuar es Urgente. Se puede ser socio desde $7.000 mensuales o apadrinar. Nacional.",
+"w": "https://www.worldvision.cl/ser-socio"
+},
+{
+"n": "Actuar es Urgente",
+"d": "Plataforma de nueve organizaciones contra la explotación sexual de niños. En su sitio están todos los canales de denuncia: Fono Niños 147, Fono Familia 149, Ministerio Público 600 333 0000, Denuncia Seguro *4242. Nacional.",
+"w": "https://actuaresurgente.cl/involucrate-2/"
+}
+],
+"bajada": "La explotación sexual de niños ya no separa la pantalla de la calle: puede empezar en un videojuego y seguir en persona, o al revés. Cómo actúa quien busca a un niño en línea, por qué el secreto es su herramienta principal y por qué la mejor protección es un adulto con quien se pueda hablar sin miedo.",
+"noticia": "Con quién juega en línea: la explotación sexual de niños ya no separa la pantalla de la calle",
+"blocks": [
+{
+"k": "p",
+"h": "Las causas por explotación sexual de menores de edad en Chile pasaron de 171 en 2017 a 967 en 2025. Parte del aumento es porque hoy se denuncia más, pero el último boletín de Actuar es Urgente advierte algo que cambia la forma de mirar el problema: el contacto con el niño, la captura y la producción del material pueden ocurrir en línea, en persona o en los dos espacios a la vez. La pregunta para cualquier adulto ya no es solo dónde está un niño, sino con quién está hablando.",
+"src": "Actuar es Urgente, Boletín N° 8, «Ojo con las redes», con datos del Ministerio Público, en El Mercurio, Cuerpo C, pág. 9, 7 de diciembre de 2026."
+},
+{
+"k": "dato",
+"d": "466%",
+"h": "subieron las causas por explotación sexual de menores de edad entre 2017 y 2025.",
+"src": "Actuar es Urgente, Boletín N° 8, 2026 (mismo artículo)."
+},
+{
+"k": "h",
+"h": "De dónde viene lo que sabemos"
+},
+{
+"k": "p",
+"h": "Durante mucho tiempo, la explotación sexual infantil se pensó como una secuencia: primero el abuso, fuera de la pantalla, y después internet como canal para difundir las imágenes. Ese modelo ya no alcanza. Los informes internacionales y las denuncias muestran que los agresores buscan a los niños donde están: en los juegos en línea, las redes sociales y las aplicaciones de mensajería.",
+"src": "Actuar es Urgente, Boletín N° 8, en El Mercurio, 7 de diciembre de 2026 (mismo artículo)."
+},
+{
+"k": "p",
+"h": "WeProtect Global Alliance, que reúne a gobiernos, empresas y organizaciones, documentó en su evaluación de 2023 que una conversación en una plataforma de juegos puede escalar a una situación de alto riesgo de grooming en 19 segundos, y en promedio en 45 minutos.",
+"src": "WeProtect Global Alliance, «Global Threat Assessment 2023»: https://www.weprotect.org/global-threat-assessment-23/"
+},
+{
+"k": "q",
+"h": "Se publica una foto y ésta llega a todos los rincones del mundo",
+"who": "Rafael Rodríguez, vocero de Actuar es Urgente, en El Mostrador, 2026"
+},
+{
+"k": "h",
+"h": "Qué es el grooming"
+},
+{
+"k": "p",
+"h": "Grooming es el proceso con que un adulto se gana la confianza de un niño o una niña para abusar de él. En línea suele seguir un camino parecido: un contacto amable, a veces haciéndose pasar por alguien de su edad; regalos o recompensas, como monedas o premios para el juego; una relación que se vuelve exclusiva y secreta; y después el pedido de fotos, que luego se usan para chantajear. La extorsión con la amenaza de difundir imágenes es una de las cinco formas de explotación digital que identifica el boletín.",
+"src": "Actuar es Urgente, Boletín N° 8 (mismo artículo); PantallasAmigas, «Internet Grooming», 2013: https://www.youtube.com/watch?v=Pa2ttVRA-xU"
+},
+{
+"k": "p",
+"h": "Las otras cuatro son la compraventa de material de abuso sexual, su transmisión en vivo, los pedidos de material a cambio de dinero y las proposiciones directas en redes sociales y videojuegos.",
+"src": "Actuar es Urgente, Boletín N° 8 (mismo artículo)."
+},
+{
+"k": "h",
+"h": "Por qué el niño calla"
+},
+{
+"k": "p",
+"h": "El secreto no es un efecto secundario del grooming: es su herramienta central. Quien abusa construye una relación que el niño siente como propia, le hace creer que él también es culpable y le advierte que si cuenta lo van a castigar, le van a quitar el celular o van a difundir sus fotos. Por eso tantos niños no hablan, aunque tengan padres cercanos.",
+"src": "Fundación para la Confianza, orientación a familias: https://www.paralaconfianza.org/ayuda/."
+},
+{
+"k": "p",
+"h": "Las señales de alerta que difundió la campaña de prevención del Gobierno con UNICEF y Carabineros apuntan justamente a ese secreto: dinero o regalos sin explicación, aislamiento y reserva, relaciones desiguales con adultos que ofrecen favores, contacto digital con desconocidos y cambios bruscos de conducta o de apariencia.",
+"src": "Emol, 19 de noviembre de 2026: https://www.emol.com/noticias/Nacional/2026/11/18/1217507/campana-prevencion-explotacion-sexual-chile.html"
+},
+{
+"k": "h",
+"h": "Por qué lo que hay no alcanza"
+},
+{
+"k": "p",
+"h": "Chile no sabe cuántos niños son víctimas de explotación sexual en entornos digitales. La estadística pública de la Fiscalía registra los delitos contra menores de edad, pero no la edad exacta de la víctima ni si hubo medios digitales. Y cuenta los delitos que entran al sistema, no los que ocurren.",
+"src": "Actuar es Urgente, Boletín N° 8 (mismo artículo)."
+},
+{
+"k": "p",
+"h": "Las policías trabajan sobre todo con los reportes que llegan desde el Centro Nacional para Niños Desaparecidos y Explotados de Estados Unidos (NCMEC), que a su vez recibe los avisos de las empresas, no de las víctimas. Por eso la plataforma propone una línea de denuncia nacional especializada, que trabaje directo con las plataformas para bajar el material y acortar el tiempo que pasa en línea.",
+"src": "Actuar es Urgente, Boletín N° 8 (mismo artículo)."
+},
+{
+"k": "h",
+"h": "La evidencia en Chile"
+},
+{
+"k": "p",
+"h": "Las víctimas en denuncias al Ministerio Público por explotación sexual subieron 73% entre 2022 y 2024, de 979 a 1.691. El 86% son niñas y adolescentes mujeres, y la Defensoría de la Niñez advierte que el alza se concentra entre los 14 y los 17 años.",
+"src": "Marco de Acción 2024-2032 y Defensoría de la Niñez, en Emol, 19 de noviembre de 2026 (mismo enlace); 24 Horas, 18 de mayo de 2026: https://www.24horas.cl/actualidad/nacional/explotacion-sexual-infantil-en-chile-denuncias-aumentan-73-y-advierten-expansion-delito"
+},
+{
+"k": "dato",
+"d": "86%",
+"h": "de las víctimas de explotación sexual identificadas son niñas y adolescentes mujeres.",
+"src": "Defensoría de la Niñez, en Emol, 2026 (mismo enlace)."
+},
+{
+"k": "p",
+"h": "Los delitos de producción, difusión, almacenamiento y transmisión de material de abuso sexual infantil pasaron de 591 en 2017 a 1.396 en 2025, y al 18 de noviembre de 2026 los dos grupos de delitos ya sumaban 2.752 ingresos, más que en todo 2025.",
+"src": "Actuar es Urgente, Boletín N° 8 (mismo artículo)."
+},
+{
+"k": "h",
+"h": "Lo que deja en la vida"
+},
+{
+"k": "p",
+"h": "El daño no termina cuando termina el contacto. Las imágenes pueden seguir circulando por años, y cada vez que reaparecen la víctima vuelve a vivirlo. Por eso las organizaciones insisten en el tiempo: mientras antes se denuncia, antes se puede pedir a las plataformas que bajen el material.",
+"src": "Actuar es Urgente, Boletín N° 8 (mismo artículo)."
+},
+{
+"k": "p",
+"h": "El problema es más grave entre las niñas bajo protección del Estado. Una comisión investigadora de la Cámara de Diputados sobre explotación sexual en residencias de protección dio origen a la propia plataforma Actuar es Urgente, y sus organizaciones han alertado que muchas de esas niñas son contactadas a través de redes sociales.",
+"src": "Actuar es Urgente, «Quiénes somos»: https://actuaresurgente.cl/quienes-somos/."
+},
+{
+"k": "h",
+"h": "Qué marca la diferencia"
+},
+{
+"k": "p",
+"h": "Lo que más protege no es un programa de control, sino un adulto disponible. Un niño que sabe de antemano que puede contar cualquier cosa, sin castigo, corta la herramienta principal del agresor, que es el secreto. Preguntar a qué juega y con quién, conocer las aplicaciones que usa, acordar que nadie le pide fotos ni secretos, y repetir que contar nunca trae castigo, son medidas que cualquier adulto puede tomar.",
+"src": "Fundación para la Confianza (mismo enlace); Marco de Acción contra la explotación sexual de niños, niñas y adolescentes, UNICEF Chile y otros, 2026: https://www.unicef.org/chile/informes/marco-explotacion-sexual-de-NNA"
+},
+{
+"k": "p",
+"h": "Lo demostró un caso de noviembre de 2026 en Independencia: unos alumnos de básica vieron material de abuso sexual infantil en un computador con la sesión abierta de su profesor, lo contaron, el director lo denunció y en poco más de una hora la PDI lo detuvo. El caso está en investigación.",
+"src": "Emol, 9 de noviembre de 2026: https://www.emol.com/noticias/Nacional/2026/11/09/1216561/profesor-pornografia-intantil-detenido-independencia.html"
+},
+{
+"k": "p",
+"h": "Cuando hay una sospecha, los canales son claros: Fono Niños de Carabineros 147, Fono Familia 149, Ministerio Público 600 333 0000, Denuncia Seguro *4242 (anónimo) y Fono Infancia 800 200 818. Si el niño corre peligro inmediato, Carabineros 133 o PDI 134.",
+"src": "Actuar es Urgente, «Involúcrate»: https://actuaresurgente.cl/involucrate-2/"
+},
+{
+"k": "h",
+"h": "Qué significa para Chile hoy"
+},
+{
+"k": "p",
+"h": "Chile discute prohibir las redes sociales a los menores de 14 años y crear una línea especializada de denuncia. Las dos cosas pueden ayudar, pero ninguna reemplaza lo que pasa en una casa, una sala de clases o un club deportivo cuando un adulto pregunta y escucha. En mayo de 2026 el país publicó un Marco de Acción nacional contra la explotación sexual de niños; su éxito depende también de que cada adulto sepa reconocer las señales.",
+"src": "Marco de Acción, UNICEF Chile y otros, 2026 (mismo enlace)."
+},
+{
+"k": "q",
+"h": "Una línea de denuncia nacional permitiría un canal directo y especializado con las empresas para que bajen el contenido",
+"who": "Actuar es Urgente, Boletín N° 8, 2026"
+}
+],
+"mas": [
+{
+"tipo": "Video",
+"t": "Atención a los niños: enfrentamos a pedófilos que acechan en videojuegos",
+"a": "— Reportajes T13",
+"y": "2024, 10 min, en español",
+"d": "Un equipo de Teletrece se infiltró en los videojuegos más usados por niños en Chile y muestra cómo adultos piden fotos a cambio de recompensas; es la quinta forma de explotación que describe el boletín.",
+"u": "https://www.youtube.com/watch?v=0eYjP81D6PY"
+},
+{
+"tipo": "Video",
+"t": "“Este delito es silencioso”: casos de explotación sexual infantil en Chile aumentan hasta 89%",
+"a": "— El Mostrador",
+"y": "2026, 12 min, en español",
+"d": "Un programa sobre el alza de las denuncias y el trabajo de policías, Fiscalía y municipios; pone en contexto las cifras de esta historia.",
+"u": "https://www.youtube.com/watch?v=7mGXSMu7ruc"
+},
+{
+"tipo": "Video",
+"t": "Internet Grooming: ciberacoso sexual a niños/as y adolescentes y su prevención",
+"a": "— PantallasAmigas",
+"y": "2013, 3 min, en español",
+"d": "Una animación que explica cómo un adulto se gana la confianza de un niño en línea y la convierte en chantaje; sirve para verla y conversarla en familia.",
+"u": "https://www.youtube.com/watch?v=Pa2ttVRA-xU"
+},
+{
+"tipo": "Video",
+"t": "Explotación Sexual Comercial Infantil en Chile",
+"a": "— Fundación San Carlos de Maipo",
+"y": "2022, 16 min, en español",
+"d": "Un reportaje de Meganoticias sobre las conclusiones de la comisión investigadora de la Cámara sobre niñas bajo protección del Estado; muestra de dónde nació Actuar es Urgente.",
+"u": "https://www.youtube.com/watch?v=dPwP3ZNRAQ0"
+},
+{
+"tipo": "Libro",
+"t": "The Anxious Generation",
+"a": "— Jonathan Haidt",
+"y": "2024",
+"d": "Sobre cómo la infancia pasó del juego en la calle al teléfono, y por qué los adultos protegen de más en el mundo real y de menos en el digital.",
+"u": "https://openlibrary.org/works/OL37575384W"
+},
+{
+"tipo": "Informe",
+"t": "Marco de acción contra la explotación sexual de niños, niñas y adolescentes",
+"a": "— Subsecretaría de la Niñez, Servicio de Protección Especializada, UNICEF Chile y Defensoría de la Niñez",
+"y": "2026",
+"d": "La estrategia nacional, con señales de alerta y circuitos de protección.",
+"u": "https://www.unicef.org/chile/informes/marco-explotacion-sexual-de-NNA"
+},
+{
+"tipo": "Informe",
+"t": "Global Threat Assessment 2023",
+"a": "— WeProtect Global Alliance",
+"y": "2023",
+"d": "El informe internacional sobre explotación sexual infantil en línea, de donde sale el dato de los 19 segundos.",
+"u": "https://www.weprotect.org/global-threat-assessment-23/"
+}
+],
+"tags": [
+"#grooming",
+"#proteccioninfantil",
+"#videojuegos",
+"#crianza",
+"#vidadigital",
+"#infancia",
+"#historias",
+"#explotacionsexualinfantil",
+"#redessociales",
+"#denuncia",
+"#abusosexualinfantil"
+],
+"historia": {
+"p": [
+"El 9 de noviembre de 2026, en un colegio municipal de Independencia, un grupo de alumnos de enseñanza básica usó un computador en el que su profesor había dejado la sesión abierta. En una red social vieron fotos y videos de abuso sexual infantil. No se lo guardaron: lo contaron. El director hizo la denuncia y, en poco más de una hora, detectives de la Brigada de Investigación Criminal de Independencia detuvieron al profesor de 36 años. La Fiscalía Centro Norte lo formalizó por almacenamiento y distribución de material de abuso sexual infantil, con 120 días de investigación, y la Municipalidad de Independencia se querelló. Es una historia sin nombres, porque los protagonistas son niños, pero muestra lo que cambia cuando un niño sabe que puede contarle algo a un adulto, y cuando ese adulto actúa en el momento.",
+"Antes de publicar el post 3: el caso está en investigación y el profesor no ha sido condenado; no nombrar el colegio ni dar detalles que identifiquen a los niños. Falta una historia humana de alguien que trabaje en esto con nombre propio: buscar en Fundación Valientes (fundacionvalientes.org) o en el seminario de Actuar es Urgente del 10 de diciembre de 2026."
+],
+"src": "Emol, «Profesor detenido en Independencia», 9 de noviembre de 2026: https://www.emol.com/noticias/Nacional/2026/11/09/1216561/profesor-pornografia-intantil-detenido-independencia.html · T13, 9 de noviembre de 2026: https://www.t13.cl/noticia/nacional/detienen-profesor-almacenamiento-material-pornografico-infantil-independencia-9-11-2026 · El Mercurio, 7 de diciembre de 2026, Cuerpo C, pág. 9.",
+"extra": ""
+},
+"ideas": [
+"Pregúntale a un niño a qué juega y con quién.",
+"Dile que puede contarte todo, sin castigo.",
+"Aprende las señales de alerta del grooming.",
+"Hazte socio de una fundación que protege niños."
+],
+"quePaso": [
+"Actuar es Urgente, una plataforma de nueve organizaciones de la sociedad civil, publicó su Boletín N° 8, «Ojo con las redes», sobre la explotación sexual de niñas, niños y adolescentes en entornos digitales. Identifica cinco formas: extorsiones con la amenaza de difundir imágenes, compraventa de material de abuso sexual, su transmisión en vivo, pedidos de material a cambio de dinero y proposiciones por redes sociales y videojuegos en línea. Con datos del Ministerio Público, los ingresos por explotación sexual de menores de edad pasaron de 171 en 2017 a 967 en 2025, y los delitos de producción, difusión, almacenamiento y transmisión de material de abuso sexual infantil, de 591 a 1.396. Al 18 de noviembre de 2026 ya habían ingresado 2.752 delitos de ambos grupos, más que los 2.363 de todo 2025. El boletín advierte que parte del aumento puede deberse a que hoy se denuncia y se detecta más, y que la estadística pública de la Fiscalía no registra la edad de la víctima ni si hubo medios digitales.",
+"Rafael Rodríguez, vocero de la plataforma y gerente de Fundación San Carlos de Maipo, citó un estudio de WeProtect de 2023: en un videojuego, a una conversación le bastan en promedio 45 minutos para volverse de alto riesgo, y el mínimo registrado fue de 19 segundos. La plataforma propone una línea de denuncia especializada en delitos sexuales contra la niñez, que trabaje directo con las empresas para bajar el material, y un registro común entre Fiscalía, policías, Defensoría de la Niñez y el Servicio de Protección Especializada."
+],
+"origen": "El Mercurio, Cuerpo C, pág. 9, «Proponen “línea especializada” de denuncia por aumento de explotación sexual infantil y unificar registros», E. Candia, 7 de diciembre de 2026. El Mostrador, «Delitos asociados al material de abuso sexual infantil aumentaron un 136% en ocho años en Chile», 2 de diciembre de 2026: https://www.elmostrador.cl/noticias/2026/12/02/delitos-asociados-al-material-de-abuso-sexual-infantil-aumentaron-un-136-en-ocho-anos-en-chile/",
+"iso": "2026-12-07"
+},
 {
 "id": "ninas-y-matematicas",
 "post": "ninas-matematicas-2026-12-06",

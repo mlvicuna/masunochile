@@ -4284,6 +4284,258 @@ Cada vez que le compras a alguien como Elizabeth, ese sueño queda más cerca. �
    "note": "Sticker de enlace a la historia en la web (Educación → Apoyo escolar y lectura)."
   }
  ]
+},
+
+/* ===== Lunes 7 de diciembre de 2026 ===== */
+{
+ "id": "patios-calor-2026-12-07",
+ "fecha": "2026-12-07",
+ "dia": "Lun 7 dic",
+ "hl": "Educación",
+ "titulo": "Un patio que dé sombra",
+ "sub": "El Mercurio, Cuerpo A, pág. 9, «Los colegios todavía tienen una tarea pendiente en el manejo del calor extremo», C. González, 7 de diciembre de 2026",
+ "tema": "medio-ambiente",
+ "subtema": "cuidado-del-agua-y-la-naturaleza",
+ "publicar": true,
+ "posts": [
+  {
+   "tipo": "La noticia",
+   "slides": [
+    {
+     "c": "photo",
+     "img": "https://images.pexels.com/photos/37809797/pexels-photo-37809797.jpeg?auto=compress&cs=tinysrgb&w=1200",
+     "pos": "60% 40%",
+     "tint": 1,
+     "h": "<div class=\"eb\">Piensa en tu colegio</div><div class=\"k\">¿Había un árbol en el patio?</div><div class=\"gap\"></div><div class=\"m\">¿O solo cemento y sol?</div><div class=\"swipe\">→</div>"
+    },
+    {
+     "c": "ink",
+     "h": "<div class=\"num\">34 °C</div><div class=\"gap\"></div><div class=\"m\">midieron en una sala de clases de Santiago.</div><div class=\"gap\"></div><div class=\"s\">Maureen Trebilcock, U. del Biobío y Cedeus, en El Mercurio, diciembre de 2026.</div>"
+    },
+    {
+     "c": "cream",
+     "h": "<div class=\"k\">Sobre 26,7 °C, cada día de clases resta un 1% de lo que se aprende en el año.</div><div class=\"gap\"></div><div class=\"s\">BID, «Educación a prueba de calor», 2025.</div>"
+    },
+    {
+     "c": "white",
+     "h": "<div class=\"qt\">«Las escuelas chilenas están mucho más preparadas para el frío».</div><div class=\"gap\"></div><div class=\"s\">Martín Andrade, Corporación Ciudades.</div>"
+    },
+    {
+     "c": "orange",
+     "h": "<div class=\"eb\">Haz esto hoy</div><div class=\"m\">Pregúntale a un niño cercano dónde se esconde del sol en el recreo.</div>"
+    },
+    {
+     "c": "blue",
+     "h": "<div class=\"k\">Un árbol tarda años en dar sombra. Por eso se planta ahora.</div><div class=\"gap\"></div><div class=\"m o\">Fundaciones que cambian patios: link en la bio.</div>"
+    }
+   ],
+   "cap": "Piensa en el patio de tu colegio. ¿Había un árbol? ¿O solo cemento y sol?\n\nEn una sala de clases de Santiago se midieron 34 °C (Maureen Trebilcock, U. del Biobío y Cedeus, en El Mercurio, diciembre de 2026). Y el calor no es solo incomodidad: según el BID, cada día de clases sobre 26,7 °C resta en promedio un 1% de lo que se aprende en el año.\n\n«Las escuelas chilenas están muy poco preparadas en general para el calor. Están mucho más preparadas para el frío», dice Martín Andrade, de Corporación Ciudades.\n\nHaz esto hoy: pregúntale a un niño cercano dónde se esconde del sol en el recreo.\n\nUn árbol tarda años en dar sombra. Por eso se planta ahora. Fundaciones que cambian patios, en el link de la bio.\n\n#patiosescolares #calor #educacion #cambioclimatico #MásUno"
+  },
+  {
+   "tipo": "Ideas",
+   "slides": [
+    {
+     "c": "photo",
+     "img": "https://images.pexels.com/photos/5030010/pexels-photo-5030010.jpeg?auto=compress&cs=tinysrgb&w=1200",
+     "pos": "center 50%",
+     "h": "<div class=\"eb\">Ideas</div><div class=\"k\">3 cosas para que el patio esté listo en marzo.</div><div class=\"gap\"></div><div class=\"m\">Las vacaciones son el momento.</div><div class=\"swipe\">→</div>"
+    },
+    {
+     "c": "white",
+     "h": "<div class=\"m\">1</div><div class=\"gap\"></div><div class=\"k\">Haz un mapa del calor.</div><div class=\"gap\"></div><div class=\"m\">Recorre el patio a mediodía con otros apoderados: dónde quema, dónde hay sombra, dónde corre aire.</div>"
+    },
+    {
+     "c": "ink",
+     "h": "<div class=\"m\">2</div><div class=\"gap\"></div><div class=\"k\">Planta.</div><div class=\"gap\"></div><div class=\"m\">Un árbol nativo, una enredadera, un toldo. «No todos los cambios requieren grandes inversiones, pero sí planificación».</div><div class=\"gap\"></div><div class=\"s\">Marcial Huneeus, Fundación Patio Vivo.</div>"
+    },
+    {
+     "c": "orange",
+     "h": "<div class=\"m\">3</div><div class=\"gap\"></div><div class=\"k\">Pon las manos.</div><div class=\"gap\"></div><div class=\"m\">Hay jornadas donde vecinos y apoderados transforman patios escolares, como en una minga.</div>"
+    },
+    {
+     "c": "cream",
+     "h": "<div class=\"k\">El patio también educa.</div><div class=\"gap\"></div><div class=\"m o\">Dónde donar un árbol o sumarte a una jornada: link en la bio.</div>"
+    }
+   ],
+   "cap": "3 cosas para que el patio de una escuela esté listo en marzo:\n\n1. Haz un mapa del calor. Recorre el patio a mediodía con otros apoderados y anota dónde quema el suelo, dónde hay sombra y dónde corre aire. Es lo primero que recomiendan los expertos para aprovechar las vacaciones.\n\n2. Planta. Un árbol nativo, una enredadera, un toldo. «No todos los cambios requieren grandes inversiones, pero sí planificación», dice Marcial Huneeus, de Fundación Patio Vivo.\n\n3. Pon las manos. Hay jornadas donde vecinos y apoderados transforman patios escolares, como en una minga.\n\nEn la Escuela Millahue de Cerro Navia, un patio de cemento se convirtió en un pequeño bosque con 24 árboles frutales y más de 350 plantas.\n\nEl patio también educa. Dónde donar un árbol o sumarte a una jornada, en el link de la bio.\n\n#patiosescolares #arboles #comunidad #educacion #MásUno"
+  },
+  {
+   "tipo": "Una historia",
+   "slides": [
+    {
+     "c": "photo",
+     "img": "https://images.pexels.com/photos/5029929/pexels-photo-5029929.jpeg?auto=compress&cs=tinysrgb&w=1200",
+     "pos": "50% 40%",
+     "tint": 1,
+     "h": "<div class=\"eb\">Una historia</div><div class=\"qt\">«Es en el recreo cuando los niños deciden qué hacer y cómo».</div><div class=\"swipe\">→</div>"
+    },
+    {
+     "c": "cream",
+     "h": "<div class=\"k\">Ángela Ibáñez es arquitecta del paisaje.</div><div class=\"gap\"></div><div class=\"m\">Antes de eso, enseñó en escuelas vulnerables con Enseña Chile. Y miró los recreos.</div>"
+    },
+    {
+     "c": "ink",
+     "h": "<div class=\"k\">Patios de cemento. Sin sombra. Sin nada que hacer.</div><div class=\"gap\"></div><div class=\"m\">Ahí empezaban muchos de los conflictos.</div>"
+    },
+    {
+     "c": "white",
+     "h": "<div class=\"k\">Con dos amigas fundó Patio Vivo.</div><div class=\"gap\"></div><div class=\"m\">Desde 2014 rediseñan patios junto a cada comunidad: árboles, tierra, sombra, lugares para jugar.</div>"
+    },
+    {
+     "c": "blue",
+     "h": "<div class=\"num\">2.300</div><div class=\"gap\"></div><div class=\"m\">árboles plantados en patios de nueve regiones. Más de 61 mil estudiantes.</div><div class=\"gap\"></div><div class=\"s\">Espacio 13C, octubre de 2026.</div>"
+    },
+    {
+     "c": "orange",
+     "h": "<div class=\"k\">Alguien plantó la sombra que otros van a disfrutar.</div><div class=\"gap\"></div><div class=\"m o\">¿Qué patio podrías cambiar tú? Link en la bio.</div>"
+    }
+   ],
+   "cap": "«Es en el recreo cuando los niños deciden qué hacer y cómo».\n\nÁngela Ibáñez es magíster en Arquitectura del Paisaje. Antes, enseñó en escuelas vulnerables con Enseña Chile, y miró los recreos: patios de cemento, sin sombra, sin nada que hacer. «Cuando trabajé en Enseña Chile pude ver de cerca los problemas de convivencia escolar», contó a Pauta en 2020.\n\nCon María José Carmona y María de los Ángeles Molina fundó Patio Vivo. Desde 2014 rediseñan patios junto a cada comunidad escolar: árboles, tierra, sombra y lugares para jugar y aprender afuera.\n\nEn 12 años han plantado más de 2.300 árboles en patios de nueve regiones y llegado a más de 61 mil estudiantes (Espacio 13C, octubre de 2026).\n\nAlguien plantó la sombra que otros van a disfrutar. ¿Qué patio podrías cambiar tú? En el link de la bio.\n\n#historias #patiosescolares #naturaleza #educacion #MásUno"
+  }
+ ],
+ "stories": [
+  {
+   "c": "ink",
+   "h": "<div class=\"k\">¿Cuántos grados había en tu sala de clases en diciembre?</div><div class=\"gap\"></div><div class=\"m\">Menos de 25 / Más de 30</div>",
+   "note": "Encuesta. Abre la conversación: en Santiago se midieron salas a 34 °C (El Mercurio, 2026)."
+  },
+  {
+   "c": "cream",
+   "light": 1,
+   "h": "<div class=\"k\">¿Qué tenía el patio de tu colegio?</div><div class=\"gap\"></div><div class=\"m\">Cuéntanos…</div>",
+   "note": "Caja de preguntas sobre los patios de la infancia."
+  },
+  {
+   "c": "orange",
+   "h": "<div class=\"k\">Un patio que dé sombra</div><div class=\"gap\"></div><div class=\"m\">🔗 Dona un árbol o súmate a una jornada</div>",
+   "note": "Sticker de enlace a la historia en la web (Medio ambiente → Cuidado del agua y la naturaleza)."
+  }
+ ]
+},
+{
+ "id": "explotacion-digital-2026-12-07",
+ "fecha": "2026-12-07",
+ "dia": "Lun 7 dic",
+ "hl": "Infancia",
+ "titulo": "Con quién juega en línea",
+ "sub": "El Mercurio, Cuerpo C, pág. 9, «Proponen “línea especializada” de denuncia por aumento de explotación sexual infantil y unificar registros», E. Candia, 7 de diciembre de 2026",
+ "tema": "infancia",
+ "subtema": "prevencion-del-maltrato-y-el-abuso",
+ "publicar": true,
+ "posts": [
+  {
+   "tipo": "La noticia",
+   "slides": [
+    {
+     "c": "photo",
+     "img": "https://images.pexels.com/photos/8517924/pexels-photo-8517924.jpeg?auto=compress&cs=tinysrgb&w=1200",
+     "pos": "center 50%",
+     "tint": 1,
+     "h": "<div class=\"num\">19 segundos</div><div class=\"swipe\">→</div>"
+    },
+    {
+     "c": "ink",
+     "h": "<div class=\"k\">Es lo mínimo que tardó una conversación en un videojuego en volverse peligrosa para un niño.</div><div class=\"gap\"></div><div class=\"m\">En promedio, 45 minutos.</div><div class=\"gap\"></div><div class=\"s\">WeProtect, 2023, citado por Actuar es Urgente.</div>"
+    },
+    {
+     "c": "white",
+     "h": "<div class=\"num\">466%</div><div class=\"gap\"></div><div class=\"m\">subieron las causas por explotación sexual de menores de edad entre 2017 y 2025.</div><div class=\"gap\"></div><div class=\"s\">Ministerio Público, en Actuar es Urgente, Boletín N° 8, 2026.</div>"
+    },
+    {
+     "c": "cream",
+     "h": "<div class=\"k\">Ya no hay una línea entre la pantalla y la calle.</div><div class=\"gap\"></div><div class=\"m\">El contacto puede empezar en un juego y seguir en persona. O al revés.</div>"
+    },
+    {
+     "c": "orange",
+     "h": "<div class=\"eb\">Haz esto hoy</div><div class=\"m\">Pregúntale a un niño cercano a qué juega en línea. Y con quién.</div>"
+    },
+    {
+     "c": "blue",
+     "h": "<div class=\"k\">No hace falta saber de videojuegos. Hace falta preguntar.</div><div class=\"gap\"></div><div class=\"m o\">Quiénes protegen a los niños: link en la bio.</div>"
+    }
+   ],
+   "cap": "19 segundos.\n\nEs lo mínimo que tardó una conversación en un videojuego en volverse de alto riesgo para un niño, según un estudio de WeProtect de 2023. En promedio, 45 minutos.\n\nEn Chile, las causas por explotación sexual de menores de edad pasaron de 171 en 2017 a 967 en 2025: un 466% más (Ministerio Público, en el Boletín N° 8 de Actuar es Urgente). Parte del alza es porque hoy se denuncia más, pero el informe advierte algo nuevo: el contacto puede empezar en un juego o una red social y seguir en persona, o al revés.\n\nHaz esto hoy: pregúntale a un niño cercano a qué juega en línea. Y con quién.\n\nNo hace falta saber de videojuegos. Hace falta preguntar. Quiénes protegen a los niños, en el link de la bio.\n\nSi sospechas de un caso: Fono Niños 147, Fono Familia 149 o Denuncia Seguro *4242.\n\n#grooming #proteccioninfantil #videojuegos #crianza #MásUno"
+  },
+  {
+   "tipo": "Ideas",
+   "slides": [
+    {
+     "c": "photo",
+     "img": "https://images.pexels.com/photos/8865442/pexels-photo-8865442.jpeg?auto=compress&cs=tinysrgb&w=1200",
+     "pos": "50% 35%",
+     "h": "<div class=\"eb\">Mito o realidad</div><div class=\"k\">3 cosas que creemos sobre los niños en internet.</div><div class=\"swipe\">→</div>"
+    },
+    {
+     "c": "cream",
+     "h": "<div class=\"eb\">Mito</div><div class=\"k\">«Eso pasa en otras casas».</div><div class=\"gap\"></div><div class=\"m\">Realidad: pasa en los juegos y apps que usan todos los niños. Por eso conviene hablarlo en todas las casas.</div>"
+    },
+    {
+     "c": "ink",
+     "h": "<div class=\"eb\">Mito</div><div class=\"k\">«Si le pasa algo, me lo va a contar».</div><div class=\"gap\"></div><div class=\"m\">Realidad: quien abusa pide secreto y amenaza. El niño tiene que saber, de antes, que contarte nunca trae castigo.</div>"
+    },
+    {
+     "c": "white",
+     "h": "<div class=\"eb\">Mito</div><div class=\"k\">«Con quitarle el celular se acaba».</div><div class=\"gap\"></div><div class=\"m\">Realidad: si contar significa perder el celular, deja de contar. Mejor acompañar y conversar.</div>"
+    },
+    {
+     "c": "orange",
+     "h": "<div class=\"k\">La protección empieza con una conversación sin retos.</div><div class=\"gap\"></div><div class=\"m o\">Señales de alerta y dónde pedir ayuda: link en la bio.</div>"
+    }
+   ],
+   "cap": "3 cosas que creemos sobre los niños en internet:\n\nMito: «Eso pasa en otras casas». Realidad: el grooming ocurre en los juegos, redes y apps que usan todos los niños. Por eso conviene hablarlo en todas las casas.\n\nMito: «Si le pasa algo, me lo va a contar». Realidad: quien abusa pide secreto, a veces con amenazas. El niño tiene que saber, desde antes, que contarte nunca trae castigo.\n\nMito: «Con quitarle el celular se acaba». Realidad: si contar significa perder el celular, deja de contar. Mejor acompañar y conversar.\n\nLas víctimas de explotación sexual en denuncias al Ministerio Público subieron 73% entre 2022 y 2024; el 86% son niñas y adolescentes mujeres (Defensoría de la Niñez).\n\nLa protección empieza con una conversación sin retos. Señales de alerta y dónde pedir ayuda, en el link de la bio.\n\n#grooming #crianza #proteccioninfantil #vidadigital #MásUno"
+  },
+  {
+   "tipo": "Una historia",
+   "slides": [
+    {
+     "c": "photo",
+     "img": "https://images.pexels.com/photos/3775093/pexels-photo-3775093.jpeg?auto=compress&cs=tinysrgb&w=1200",
+     "pos": "50% 30%",
+     "tint": 1,
+     "h": "<div class=\"eb\">Una historia</div><div class=\"k\">Vieron algo que no debían ver.</div><div class=\"gap\"></div><div class=\"k\">Y lo contaron.</div><div class=\"swipe\">→</div>"
+    },
+    {
+     "c": "white",
+     "h": "<div class=\"k\">Noviembre de 2026. Un colegio de Independencia.</div><div class=\"gap\"></div><div class=\"m\">Unos alumnos de básica usan un computador. Su profesor dejó la sesión abierta.</div>"
+    },
+    {
+     "c": "ink",
+     "h": "<div class=\"k\">En una red social había imágenes de abuso sexual infantil.</div><div class=\"gap\"></div><div class=\"m\">No se lo guardaron. Se lo dijeron a un adulto.</div>"
+    },
+    {
+     "c": "cream",
+     "h": "<div class=\"k\">El director denunció.</div><div class=\"gap\"></div><div class=\"m\">En poco más de una hora, la PDI detuvo al profesor. El caso está en investigación.</div><div class=\"gap\"></div><div class=\"s\">Emol y T13, noviembre de 2026.</div>"
+    },
+    {
+     "c": "blue",
+     "h": "<div class=\"k\">Contar fue lo valiente.</div><div class=\"gap\"></div><div class=\"m\">Escuchar y actuar, lo que les tocaba a los adultos.</div>"
+    },
+    {
+     "c": "orange",
+     "h": "<div class=\"k\">¿Sabe el niño más cercano a ti que puede contarte cualquier cosa?</div><div class=\"gap\"></div><div class=\"m o\">Cómo ayudar: link en la bio.</div>"
+    }
+   ],
+   "cap": "Vieron algo que no debían ver. Y lo contaron.\n\nEn noviembre de 2026, en un colegio municipal de Independencia, unos alumnos de básica usaron un computador donde su profesor había dejado la sesión abierta. En una red social había imágenes de abuso sexual infantil.\n\nNo se lo guardaron: se lo dijeron a un adulto. El director hizo la denuncia y, en poco más de una hora, la PDI detuvo al profesor. El caso está en investigación (Emol y T13, noviembre de 2026).\n\nContar fue lo valiente. Escuchar y actuar en el momento era lo que les tocaba a los adultos, y lo hicieron.\n\n¿Sabe el niño más cercano a ti que puede contarte cualquier cosa? Cómo ayudar, en el link de la bio.\n\n#historias #proteccioninfantil #grooming #infancia #MásUno"
+  }
+ ],
+ "stories": [
+  {
+   "c": "ink",
+   "h": "<div class=\"k\">¿Sabes con quién juega en línea el niño más cercano a ti?</div><div class=\"gap\"></div><div class=\"m\">Sí / No / Nunca lo pregunté</div>",
+   "note": "Encuesta. Lleva a la acción de «Haz esto hoy»."
+  },
+  {
+   "c": "cream",
+   "light": 1,
+   "h": "<div class=\"k\">Señales de alerta</div><div class=\"gap\"></div><div class=\"m\">Secretos con un adulto, regalos sin explicación, cambios bruscos, contacto digital con desconocidos.</div>",
+   "note": "Señales de la campaña de prevención del Gobierno y UNICEF (Emol, noviembre de 2026)."
+  },
+  {
+   "c": "orange",
+   "h": "<div class=\"k\">Con quién juega en línea</div><div class=\"gap\"></div><div class=\"m\">🔗 Dónde pedir ayuda y a quién sumarte</div>",
+   "note": "Sticker de enlace a la historia en la web (Infancia → Prevención del maltrato y el abuso)."
+  }
+ ]
 }
 ];
 const ICONS = `<svg viewBox="0 0 24 24"><path d="M12 21s-7.5-4.6-9.3-9.2C1.4 8.3 3.6 5 7 5c2 0 3.4 1.1 5 3 1.6-1.9 3-3 5-3 3.4 0 5.6 3.3 4.3 6.8C19.5 16.4 12 21 12 21z"/></svg><svg viewBox="0 0 24 24"><path d="M20.5 12a8.5 8.5 0 1 1-3.6-7l3.6-1-1 3.6A8.4 8.4 0 0 1 20.5 12z"/></svg><svg viewBox="0 0 24 24"><path d="M21 3 10 14M21 3l-7 18-4-7-7-4 18-7z"/></svg><svg class="save" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-5-6 5z"/></svg>`;

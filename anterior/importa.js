@@ -7,6 +7,18 @@
    compromiso = el paso grande, para quien quiere comprometerse en serio: t título, x qué implica, o organización (nombre igual que en orgs).
    Pedido de la usuaria, 28 nov 2026: menos «entenderlo», más relevancia, más interpelación, frases cortas. La mantiene la tarea diaria. */
 window.MU_IMPORTA={
+'explotacion-digital':{gancho:"El secreto es la herramienta de quien abusa. Una conversación lo rompe.",
+ cifras:[["466%", "subieron las causas por explotación sexual de menores entre 2017 y 2025.", "Ministerio Público, en Actuar es Urgente, 2026"], ["86%", "de las víctimas identificadas son niñas y adolescentes mujeres.", "Defensoría de la Niñez, 2026"], ["19 seg", "tardó, como mínimo, una conversación en un videojuego en volverse de alto riesgo.", "WeProtect, 2023"]],
+ chile:"Un país que no protege a sus niños en línea deja crecer un delito que marca vidas enteras y que cruza fronteras.",
+ golpe:"A las adolescentes de 14 a 17 años y a las niñas bajo protección del Estado, que muchas veces no tienen a quién contarle.",
+ tu:"No hace falta saber de tecnología. Hace falta ser el adulto al que un niño se atreve a contarle.",
+ compromiso:{t:"Protege a niños del abuso",x:"Como socio financias orientación gratuita a víctimas y programas de prevención en colegios.",o:"Fundación para la Confianza"}},
+'calor-en-la-escuela':{gancho:"Las escuelas de Chile se hicieron para el frío. El calor ya llegó.",
+ cifras:[["34 °C", "midieron en una sala de clases de Santiago.", "U. del Biobío y Cedeus, en El Mercurio, 2026"], ["1%", "del aprendizaje del año puede perderse por cada día de clases sobre 26,7 °C.", "BID, 2025"], ["40%", "de las escuelas rurales municipales no tiene agua potable regular.", "AMULEN 2021, en CIPER"]],
+ chile:"Con veranos más largos, un país que no adapta sus escuelas pierde aprendizaje cada año, sin que nadie lo note.",
+ golpe:"A los niños de comunas con menos áreas verdes y colegios con menos recursos, donde el patio es de cemento.",
+ tu:"Un árbol tarda años en dar sombra. Alguien tiene que plantarlo ahora, y puede ser contigo.",
+ compromiso:{t:"Planta sombra en un patio",x:"Con un aporte desde $10.000 financias árboles y flora nativa para patios de escuelas.",o:"Fundación Patio Vivo"}},
 'ninas-y-matematicas':{gancho:'No les falta talento. Les falta que alguien les diga que las matemáticas también son suyas.',
  cifras:[['30 mil','jóvenes inscritas en la PAES de Matemática 2 no llegaron a darla.','Demre, en El Mercurio, 2026'],['15 pts','separan a niñas y niños en Matemática en 4° básico; en 2018 eran 5.','Simce 2025, CIAE U. de Chile'],['3°','lugar de Chile entre 81 países con mayor brecha de género en matemáticas.','PISA 2022, OCDE']],
  chile:'Cada niña que se convence de que no sirve para los números es talento que Chile pierde para la ciencia, la ingeniería y la tecnología.',
