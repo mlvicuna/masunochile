@@ -4536,6 +4536,401 @@ Cada vez que le compras a alguien como Elizabeth, ese sueño queda más cerca. �
    "note": "Sticker de enlace a la historia en la web (Infancia → Prevención del maltrato y el abuso)."
   }
  ]
+},
+
+/* ===== Martes 8 de diciembre de 2026 ===== */
+{
+ "id": "cuidar-trabajar-2026-12-08",
+ "fecha": "2026-12-08",
+ "dia": "Mar 8 dic",
+ "hl": "Cuidados",
+ "titulo": "Cuidar sin perder el trabajo",
+ "sub": "El Mercurio, Cuerpo A, pág. 2, carta «Castigado por cuidar a mi hijo», Marco Gavilán Ceza, 8 de diciembre de 2026",
+ "tema": "cuidados",
+ "subtema": "apoyo-a-quienes-cuidan",
+ "publicar": true,
+ "posts": [
+  {
+   "tipo": "La noticia",
+   "slides": [
+    {
+     "c": "photo",
+     "img": "https://images.pexels.com/photos/3021973/pexels-photo-3021973.jpeg?auto=compress&cs=tinysrgb&w=1200",
+     "pos": "60% 35%",
+     "tint": 1,
+     "h": "<div class=\"eb\">Una carta</div><div class=\"qt\">«Seis meses después, me despidieron».</div><div class=\"gap\"></div><div class=\"s\">Marco Gavilán, papá de un niño autista. El Mercurio, diciembre de 2026.</div><div class=\"swipe\">→</div>"
+    },
+    {
+     "c": "cream",
+     "h": "<div class=\"m\">Trabajó 19 años en la misma empresa.</div><div class=\"gap\"></div><div class=\"k\">En 2024 a su hijo le diagnosticaron autismo.</div><div class=\"gap\"></div><div class=\"m\">Cuando el niño se descompensaba, él tenía que salir a ayudar.</div>"
+    },
+    {
+     "c": "ink",
+     "h": "<div class=\"m\">Pidió lo que la ley le permite: teletrabajo tres días a la semana. Se lo dieron.</div><div class=\"gap\"></div><div class=\"k\">Fue el único de su unidad.</div>"
+    },
+    {
+     "c": "white",
+     "h": "<div class=\"num\">1 de 50</div><div class=\"gap\"></div><div class=\"m\">niños en Chile es autista.</div><div class=\"gap\"></div><div class=\"s\">Yáñez y otros, Andes Pediatrica, 2021.</div>"
+    },
+    {
+     "c": "orange",
+     "h": "<div class=\"eb\">Haz esto hoy</div><div class=\"m\">Pregúntale a alguien de tu trabajo que cuida a un hijo qué horario le haría la vida más fácil.</div>"
+    },
+    {
+     "c": "blue",
+     "h": "<div class=\"k\">Detrás de cada «salió temprano» hay alguien que cuida.</div><div class=\"gap\"></div><div class=\"m o\">Quiénes acompañan a las familias que cuidan: link en la bio.</div>"
+    }
+   ],
+   "cap": "«Seis meses después, me despidieron».\n\nMarco Gavilán trabajó 19 años en la misma empresa. En 2024 a su hijo le diagnosticaron autismo, y cada vez que el niño se descompensaba él tenía que salir a ayudar. Pidió lo que permite la ley de conciliación: teletrabajo tres días a la semana. Se lo dieron. Fue el único de su unidad. Seis meses después lo despidieron. Lo contó en una carta a El Mercurio, en diciembre de 2026.\n\nEn Chile, 1 de cada 50 niños es autista (Yáñez y otros, Andes Pediatrica, 2021). Detrás de cada uno hay una mamá o un papá que trabaja y cuida a la vez.\n\nHaz esto hoy: pregúntale a alguien de tu trabajo que cuida a un hijo qué horario le haría la vida más fácil.\n\nDetrás de cada «salió temprano» hay alguien que cuida. Quiénes acompañan a las familias que cuidan, en el link de la bio.\n\n#cuidados #autismo #conciliacion #trabajo #MásUno"
+  },
+  {
+   "tipo": "Ideas",
+   "slides": [
+    {
+     "c": "photo",
+     "img": "https://images.pexels.com/photos/14318650/pexels-photo-14318650.jpeg?auto=compress&cs=tinysrgb&w=1200",
+     "pos": "50% 40%",
+     "tint": 1,
+     "h": "<div class=\"eb\">¿Verdadero o falso?</div><div class=\"k\">Cuidar a un hijo con autismo es un asunto de cada familia.</div><div class=\"swipe\">→</div>"
+    },
+    {
+     "c": "ink",
+     "h": "<div class=\"k\">Falso.</div><div class=\"gap\"></div><div class=\"m\">Casi la mitad de quienes cuidan con jornada extensa vive una sobrecarga intensa.</div><div class=\"gap\"></div><div class=\"s\">ENDIDE 2022, Ministerio de Desarrollo Social.</div>"
+    },
+    {
+     "c": "cream",
+     "h": "<div class=\"eb\">¿Verdadero o falso?</div><div class=\"k\">La ley obliga a ofrecer teletrabajo a quien cuida.</div>"
+    },
+    {
+     "c": "white",
+     "h": "<div class=\"k\">Verdadero.</div><div class=\"gap\"></div><div class=\"m\">La Ley 21.645 lo exige para quienes cuidan a niños menores de 14 años o a personas con discapacidad. Pedirlo no debería costar el empleo.</div>"
+    },
+    {
+     "c": "orange",
+     "h": "<div class=\"eb\">Lo que sí está en tus manos</div><div class=\"m\">Cubrir un turno. No poner reuniones a las seis de la tarde. Ofrecerte a buscar al niño un día. Preguntar sin juzgar.</div>"
+    },
+    {
+     "c": "blue",
+     "h": "<div class=\"k\">Una red se teje con favores chicos.</div><div class=\"gap\"></div><div class=\"m o\">Organizaciones de familias que cuidan: link en la bio.</div>"
+    }
+   ],
+   "cap": "¿Verdadero o falso?\n\n«Cuidar a un hijo con autismo es un asunto de cada familia». Falso. Casi la mitad de las personas que cuidan con jornada extensa vive una sobrecarga intensa (ENDIDE 2022, Ministerio de Desarrollo Social). Nadie aguanta eso solo.\n\n«La ley obliga a ofrecer teletrabajo a quien cuida». Verdadero. La Ley 21.645 lo exige para quienes tienen a su cuidado a niños menores de 14 años o a personas con discapacidad. Pedirlo no debería costar el empleo.\n\nLo que sí está en tus manos, en tu trabajo o en tu familia: cubrir un turno, no poner reuniones a las seis de la tarde, ofrecerte a buscar al niño un día, preguntar sin juzgar.\n\nUna red se teje con favores chicos. Organizaciones de familias que cuidan, en el link de la bio.\n\n#cuidados #autismo #neurodiversidad #trabajo #MásUno"
+  },
+  {
+   "tipo": "Una historia",
+   "slides": [
+    {
+     "c": "photo",
+     "img": "https://images.pexels.com/photos/6972731/pexels-photo-6972731.jpeg?auto=compress&cs=tinysrgb&w=1200",
+     "pos": "35% 40%",
+     "tint": 1,
+     "h": "<div class=\"eb\">Una historia</div><div class=\"qt\">«Cuando solicitamos trabajo, desaparecen».</div><div class=\"gap\"></div><div class=\"s\">Claudio Muñoz Vergara, en CIPER, 2025.</div><div class=\"swipe\">→</div>"
+    },
+    {
+     "c": "cream",
+     "h": "<div class=\"m\">Claudio es papá de Emilia.</div><div class=\"gap\"></div><div class=\"k\">Tiene 13 años y autismo severo. Se lo diagnosticaron a los 4.</div>"
+    },
+    {
+     "c": "ink",
+     "h": "<div class=\"num\">2 años y medio</div><div class=\"gap\"></div><div class=\"m\">llevaba sin trabajo en julio de 2025.</div><div class=\"gap\"></div><div class=\"s\">CIPER, 22 de julio de 2025.</div>"
+    },
+    {
+     "c": "white",
+     "h": "<div class=\"m\">No por falta de ganas. Hay muy pocos empleos que permitan trabajar a distancia y cuidar a la vez.</div>"
+    },
+    {
+     "c": "cream",
+     "h": "<div class=\"m\">Le dicen que quien cuida tiene empatía, paciencia y responsabilidad.</div><div class=\"gap\"></div><div class=\"k\">Lo que falta es alguien que le abra la puerta.</div>"
+    },
+    {
+     "c": "blue",
+     "h": "<div class=\"k\">Un horario posible puede sostener a una familia entera.</div><div class=\"gap\"></div><div class=\"m o\">¿Quién en tu trabajo podría abrir esa puerta? Link en la bio.</div>"
+    }
+   ],
+   "cap": "«Cuando solicitamos trabajo, desaparecen».\n\nClaudio Muñoz Vergara es papá de Emilia, que tiene 13 años y autismo severo, diagnosticado a los 4. En julio de 2025 escribió a CIPER: llevaba dos años y medio sin trabajo. No por falta de ganas, sino porque hay muy pocos empleos que permitan trabajar a distancia y cuidar a la vez.\n\nCuenta que a quienes cuidan les reconocen empatía, paciencia y responsabilidad, «todas excelentes características para un trabajador», pero que cuando piden trabajo las puertas se cierran.\n\nUn horario posible puede sostener a una familia entera. ¿Quién en tu trabajo podría abrir esa puerta? En el link de la bio.\n\n#historias #cuidadores #autismo #trabajo #MásUno"
+  }
+ ],
+ "stories": [
+  {
+   "c": "ink",
+   "h": "<div class=\"k\">¿En tu trabajo alguien cuida a un hijo con discapacidad?</div><div class=\"gap\"></div><div class=\"m\">Sí / No sé</div>",
+   "note": "Encuesta. Abre la conversación sobre quienes cuidan y trabajan."
+  },
+  {
+   "c": "cream",
+   "light": 1,
+   "h": "<div class=\"k\">¿Qué te ayudaría a ti, si cuidaras a alguien?</div><div class=\"gap\"></div><div class=\"m\">Cuéntanos…</div>",
+   "note": "Caja de preguntas."
+  },
+  {
+   "c": "orange",
+   "h": "<div class=\"k\">Cuidar sin perder el trabajo</div><div class=\"gap\"></div><div class=\"m\">🔗 Quiénes acompañan a las familias que cuidan</div>",
+   "note": "Sticker de enlace a la historia en la web (Cuidados → Apoyo a quienes cuidan)."
+  }
+ ]
+},
+{
+ "id": "sin-trabajo-2026-12-08",
+ "fecha": "2026-12-08",
+ "dia": "Mar 8 dic",
+ "hl": "Trabajo",
+ "titulo": "Sin trabajo, pero no solo",
+ "sub": "La Tercera, cartas «Generación de empleo» (Gonzalo Durán, 8 de diciembre de 2026) y «Salud mental a la espera» (Matías González Tugas, 7 de diciembre de 2026); El Mercurio, Cuerpo A, pág. 2, carta «Recién vamos en 42», 8 de diciembre de 2026",
+ "tema": "trabajo",
+ "subtema": "capacitacion-y-oficios",
+ "publicar": true,
+ "posts": [
+  {
+   "tipo": "La noticia",
+   "slides": [
+    {
+     "c": "ink",
+     "h": "<div class=\"num\">1.000.000</div><div class=\"gap\"></div><div class=\"m\">Lee de nuevo. Un millón.</div><div class=\"swipe\">→</div>"
+    },
+    {
+     "c": "cream",
+     "h": "<div class=\"k\">Más de un millón de personas en Chile busca trabajo y no lo encuentra.</div><div class=\"gap\"></div><div class=\"s\">INE, citado por Gonzalo Durán (U. de Chile y Fundación SOL) en La Tercera, diciembre de 2026.</div>"
+    },
+    {
+     "c": "photo",
+     "img": "https://images.pexels.com/photos/7927339/pexels-photo-7927339.jpeg?auto=compress&cs=tinysrgb&w=1200",
+     "pos": "45% 30%",
+     "tint": 1,
+     "h": "<div class=\"num\">62 mil</div><div class=\"gap\"></div><div class=\"m\">personas de 50 años o más llevan al menos un año buscando.</div><div class=\"gap\"></div><div class=\"s\">La Tercera, diciembre de 2026.</div>"
+    },
+    {
+     "c": "white",
+     "h": "<div class=\"k\">Perder el trabajo no es solo perder el sueldo.</div><div class=\"gap\"></div><div class=\"m\">Se pierde la rutina, los compañeros, la razón para salir de la casa en la mañana.</div>"
+    },
+    {
+     "c": "orange",
+     "h": "<div class=\"eb\">Haz esto hoy</div><div class=\"m\">Escríbele a alguien que perdió su trabajo. No para darle consejos: para preguntarle cómo está.</div>"
+    },
+    {
+     "c": "blue",
+     "h": "<div class=\"k\">Nadie busca trabajo mejor estando solo.</div><div class=\"gap\"></div><div class=\"m o\">Dónde orientan y capacitan gratis: link en la bio.</div>"
+    }
+   ],
+   "cap": "Un millón. Más de un millón de personas en Chile busca trabajo y no lo encuentra, según las cifras del INE que citó Gonzalo Durán (U. de Chile y Fundación SOL) en una carta a La Tercera, en diciembre de 2026. Más de 62 mil personas de 50 años o más llevan al menos un año buscando.\n\nPerder el trabajo no es solo perder el sueldo. Se pierde la rutina, los compañeros, la razón para salir de la casa en la mañana. Y con eso, muchas veces, las ganas.\n\nHaz esto hoy: escríbele a alguien que perdió su trabajo. No para darle consejos: para preguntarle cómo está.\n\nNadie busca trabajo mejor estando solo. Dónde orientan y capacitan gratis, en el link de la bio.\n\nSi tú o alguien cercano lo está pasando muy mal, llama al *4141, la línea gratuita del Minsal, las 24 horas.\n\n#desempleo #saludmental #trabajo #comunidad #MásUno"
+  },
+  {
+   "tipo": "Quién lo está haciendo",
+   "slides": [
+    {
+     "c": "photo",
+     "img": "https://images.pexels.com/photos/6624305/pexels-photo-6624305.jpeg?auto=compress&cs=tinysrgb&w=1200",
+     "pos": "55% 30%",
+     "tint": 1,
+     "h": "<div class=\"eb\">Quién lo está haciendo</div><div class=\"k\">Una fundación para volver a trabajar.</div><div class=\"swipe\">→</div>"
+    },
+    {
+     "c": "cream",
+     "h": "<div class=\"m\">Fundación Emplea nació en 2011, dentro del Hogar de Cristo.</div><div class=\"gap\"></div><div class=\"k\">Acompaña a personas que quedaron fuera del mundo laboral.</div>"
+    },
+    {
+     "c": "ink",
+     "h": "<div class=\"m\">Cursos gratuitos de oficios, apresto laboral y búsqueda de empleo, en alianza con empresas de todo Chile.</div>"
+    },
+    {
+     "c": "white",
+     "h": "<div class=\"num\">1.032</div><div class=\"gap\"></div><div class=\"m\">personas encontraron trabajo con su apoyo en un solo año.</div><div class=\"gap\"></div><div class=\"s\">La Tercera, 2021, con datos de 2020.</div>"
+    },
+    {
+     "c": "orange",
+     "h": "<div class=\"eb\">Cómo sumarte</div><div class=\"m\">Si buscas trabajo, postula. Si tienes una empresa, abre vacantes con ellos. Si conoces a alguien cesante, pásale el dato.</div>"
+    },
+    {
+     "c": "blue",
+     "h": "<div class=\"k\">A veces la ayuda es un dato bien pasado.</div><div class=\"gap\"></div><div class=\"m o\">El link para postular está en la bio.</div>"
+    }
+   ],
+   "cap": "Quién lo está haciendo: Fundación Emplea.\n\nNació en 2011, dentro del Hogar de Cristo, para acompañar a personas que quedaron fuera del mundo laboral. Ofrece cursos gratuitos de oficios, apresto laboral y apoyo para buscar empleo, en alianza con empresas de todo Chile. Solo en 2020, 1.032 personas encontraron trabajo con su apoyo (La Tercera, 2021).\n\nCómo sumarte: si buscas trabajo, postula en su sitio. Si tienes una empresa, abre vacantes con ellos. Si conoces a alguien cesante, pásale el dato.\n\nA veces la ayuda es un dato bien pasado. El link para postular está en la bio.\n\n#empleo #capacitacion #oficios #trabajo #MásUno"
+  },
+  {
+   "tipo": "Una historia",
+   "slides": [
+    {
+     "c": "photo",
+     "img": "https://images.pexels.com/photos/6334228/pexels-photo-6334228.jpeg?auto=compress&cs=tinysrgb&w=1200",
+     "pos": "50% 50%",
+     "tint": 1,
+     "h": "<div class=\"eb\">Una historia</div><div class=\"qt\">«Estaba súper decepcionada de la vida».</div><div class=\"gap\"></div><div class=\"s\">Kelly Carrillo, en La Tercera, 2021.</div><div class=\"swipe\">→</div>"
+    },
+    {
+     "c": "cream",
+     "h": "<div class=\"m\">Kelly llegó desde Caracas en 2019, con su hija de un año.</div><div class=\"gap\"></div><div class=\"k\">Allá había trabajado en bancos.</div>"
+    },
+    {
+     "c": "ink",
+     "h": "<div class=\"m\">Acá postuló a bancos. Nadie le respondió. Trabajó de garzona. Llegó a tres entrevistas para un buen puesto, y no quedó.</div>"
+    },
+    {
+     "c": "white",
+     "h": "<div class=\"m\">Un grupo de WhatsApp le pasó un dato: un curso gratuito de Fundación Emplea.</div>"
+    },
+    {
+     "c": "photo",
+     "img": "https://images.pexels.com/photos/31335985/pexels-photo-31335985.jpeg?auto=compress&cs=tinysrgb&w=1200",
+     "pos": "50% 35%",
+     "tint": 1,
+     "h": "<div class=\"num\">1 de 300</div><div class=\"gap\"></div><div class=\"m\">Fue la primera seleccionada, entre más de 300 postulantes, para trabajar como operaria en una cervecería.</div>"
+    },
+    {
+     "c": "blue",
+     "h": "<div class=\"k\">Alguien compartió un dato. Eso cambió su año.</div><div class=\"gap\"></div><div class=\"m o\">¿A quién le podrías pasar el tuyo? Link en la bio.</div>"
+    }
+   ],
+   "cap": "«Estaba súper decepcionada de la vida».\n\nKelly Carrillo llegó desde Caracas en 2019, con su hija de un año. En Venezuela había trabajado en bancos. En Chile postuló a bancos y nadie le respondió; trabajó de garzona y llegó a tres entrevistas para un buen puesto, pero no quedó.\n\nUn grupo de WhatsApp le pasó un dato: un curso gratuito de Fundación Emplea. Se capacitó en plena pandemia y fue la primera seleccionada, entre más de 300 postulantes, para trabajar como operaria en una cervecería (La Tercera, marzo de 2021).\n\nAlguien compartió un dato. Eso cambió su año. ¿A quién le podrías pasar el tuyo? En el link de la bio.\n\n#historias #empleo #migrantes #trabajo #MásUno"
+  }
+ ],
+ "stories": [
+  {
+   "c": "ink",
+   "h": "<div class=\"k\">¿Conoces a alguien que esté buscando trabajo?</div><div class=\"gap\"></div><div class=\"m\">Sí / No</div>",
+   "note": "Encuesta."
+  },
+  {
+   "c": "cream",
+   "light": 1,
+   "h": "<div class=\"k\">¿Qué te sirvió cuando quedaste sin trabajo?</div><div class=\"gap\"></div><div class=\"m\">Cuéntanos…</div>",
+   "note": "Caja de preguntas: datos que la comunidad puede compartir."
+  },
+  {
+   "c": "orange",
+   "h": "<div class=\"k\">Sin trabajo, pero no solo</div><div class=\"gap\"></div><div class=\"m\">🔗 Dónde orientan y capacitan gratis</div>",
+   "note": "Sticker de enlace a la historia en la web (Trabajo → Capacitación y oficios). Incluir *4141."
+  }
+ ]
+},
+{
+ "id": "jovenes-mayores-2026-12-08",
+ "fecha": "2026-12-08",
+ "dia": "Mar 8 dic",
+ "hl": "Personas mayores",
+ "titulo": "Lo que la edad no quita",
+ "sub": "La Tercera, carta «Cómo vemos a las personas mayores», Edgardo Fuenzalida Rojas (Fundación Las Rosas), 8 de diciembre de 2026",
+ "tema": "personas-mayores",
+ "subtema": "buen-trato-y-edadismo",
+ "publicar": false,
+ "posts": [
+  {
+   "tipo": "La noticia",
+   "slides": [
+    {
+     "c": "cream",
+     "h": "<div class=\"eb\">Mini test</div><div class=\"k\">Responde rápido: ¿una persona de 75 años puede valerse por sí misma?</div><div class=\"gap\"></div><div class=\"m\">Sí · No · Depende</div><div class=\"swipe\">→</div>"
+    },
+    {
+     "c": "ink",
+     "h": "<div class=\"num\">72%</div><div class=\"gap\"></div><div class=\"m\">de los jóvenes de 18 a 25 años cree que las personas mayores ya no pueden valerse solas.</div><div class=\"gap\"></div><div class=\"s\">Encuesta de Inclusión y Exclusión Social de las Personas Mayores, U. de Chile y Senama, citada por Fundación Las Rosas, 2026.</div>"
+    },
+    {
+     "c": "white",
+     "h": "<div class=\"eb\">La realidad</div><div class=\"num\">8 de 10</div><div class=\"gap\"></div><div class=\"m\">personas mayores en Chile son autovalentes.</div><div class=\"gap\"></div><div class=\"s\">Senama, 2025.</div>"
+    },
+    {
+     "c": "photo",
+     "img": "https://images.pexels.com/photos/9987366/pexels-photo-9987366.jpeg?auto=compress&cs=tinysrgb&w=1200",
+     "pos": "45% 35%",
+     "tint": 1,
+     "h": "<div class=\"k\">No es que no puedan. Es que casi no las conocemos.</div>"
+    },
+    {
+     "c": "orange",
+     "h": "<div class=\"eb\">Haz esto hoy</div><div class=\"m\">Llama a una persona mayor y pídele que te enseñe algo que solo ella sabe hacer.</div>"
+    },
+    {
+     "c": "blue",
+     "h": "<div class=\"k\">La edad no quita lo que una persona sabe.</div><div class=\"gap\"></div><div class=\"m o\">Voluntariados para acompañar: link en la bio.</div>"
+    }
+   ],
+   "cap": "Responde rápido: ¿una persona de 75 años puede valerse por sí misma?\n\nEl 72% de los jóvenes de 18 a 25 años cree que las personas mayores ya no pueden valerse solas, según la Encuesta Nacional de Inclusión y Exclusión Social de las Personas Mayores (U. de Chile y Senama), que citó Fundación Las Rosas en una carta a La Tercera, en diciembre de 2026. La realidad: casi 8 de cada 10 personas mayores en Chile son autovalentes (Senama, 2025).\n\nNo es que no puedan. Es que casi no las conocemos.\n\nHaz esto hoy: llama a una persona mayor y pídele que te enseñe algo que solo ella sabe hacer.\n\nLa edad no quita lo que una persona sabe. Voluntariados para acompañar, en el link de la bio.\n\n#personasmayores #edadismo #intergeneracional #MásUno"
+  },
+  {
+   "tipo": "Ideas",
+   "slides": [
+    {
+     "c": "photo",
+     "img": "https://images.pexels.com/photos/5585289/pexels-photo-5585289.jpeg?auto=compress&cs=tinysrgb&w=1200",
+     "pos": "40% 35%",
+     "tint": 1,
+     "h": "<div class=\"eb\">Antes y después</div><div class=\"k\">Qué pasa cuando un joven llama cada semana a una persona mayor.</div><div class=\"swipe\">→</div>"
+    },
+    {
+     "c": "white",
+     "h": "<div class=\"eb\">Antes</div><div class=\"m\">Prejuicios: lenta, frágil, sola, sin nada que aportar.</div>"
+    },
+    {
+     "c": "ink",
+     "h": "<div class=\"eb\">Después</div><div class=\"k\">Los prejuicios hacia la vejez bajaron en la mayoría de los voluntarios.</div><div class=\"gap\"></div><div class=\"s\">Urrutia y otros, Anales en Gerontología, 2026, con voluntarios de Fundación Amanoz.</div>"
+    },
+    {
+     "c": "cream",
+     "h": "<div class=\"m\">1</div><div class=\"gap\"></div><div class=\"k\">Pide una receta, un consejo, una historia.</div><div class=\"gap\"></div><div class=\"m\">2</div><div class=\"gap\"></div><div class=\"k\">Acompaña por teléfono, una vez a la semana.</div>"
+    },
+    {
+     "c": "orange",
+     "h": "<div class=\"m\">3</div><div class=\"gap\"></div><div class=\"k\">Lleva a tu curso, tu equipo o tu grupo a visitar un hogar.</div>"
+    },
+    {
+     "c": "blue",
+     "h": "<div class=\"k\">Se aprende de ida y de vuelta.</div><div class=\"gap\"></div><div class=\"m o\">Dónde empezar: link en la bio.</div>"
+    }
+   ],
+   "cap": "Antes y después: qué pasa cuando un joven llama cada semana a una persona mayor.\n\nUn estudio con voluntarios de Fundación Amanoz midió los prejuicios hacia la vejez antes y después de un programa de acompañamiento telefónico: bajaron en la mayoría, sin importar su edad, sexo o estudios (Urrutia y otros, Anales en Gerontología, 2026).\n\nTres ideas para empezar:\n1. Pide una receta, un consejo, una historia.\n2. Acompaña por teléfono, una vez a la semana.\n3. Lleva a tu curso, tu equipo o tu grupo a visitar un hogar.\n\nSe aprende de ida y de vuelta. Dónde empezar, en el link de la bio.\n\n#personasmayores #voluntariado #edadismo #MásUno"
+  },
+  {
+   "tipo": "Una historia",
+   "slides": [
+    {
+     "c": "photo",
+     "img": "https://images.pexels.com/photos/6838549/pexels-photo-6838549.jpeg?auto=compress&cs=tinysrgb&w=1200",
+     "pos": "55% 30%",
+     "tint": 1,
+     "h": "<div class=\"eb\">Una historia</div><div class=\"qt\">«El beneficiado he sido yo».</div><div class=\"gap\"></div><div class=\"s\">Samuel González, voluntario de Fundación Amanoz.</div><div class=\"swipe\">→</div>"
+    },
+    {
+     "c": "cream",
+     "h": "<div class=\"m\">En la pandemia, Samuel empezó a llamar a Hortensia para acompañarla durante el encierro.</div>"
+    },
+    {
+     "c": "ink",
+     "h": "<div class=\"num\">60 años</div><div class=\"gap\"></div><div class=\"m\">casi, los separan.</div>"
+    },
+    {
+     "c": "white",
+     "h": "<div class=\"m\">Las llamadas siguieron cuando terminó el encierro.</div><div class=\"gap\"></div><div class=\"k\">Hoy él dice que Hortensia le enseñó de la vida lo que a sus 25 años nunca habría sabido.</div>"
+    },
+    {
+     "c": "cream",
+     "h": "<div class=\"m\">Elsa, de 79 años, habla así de su voluntario:</div><div class=\"gap\"></div><div class=\"qt\">«Es mi ángel de la guarda».</div>"
+    },
+    {
+     "c": "blue",
+     "h": "<div class=\"k\">Empezó como un favor. Terminó siendo una amistad.</div><div class=\"gap\"></div><div class=\"m o\">¿A quién llamarías tú cada semana? Link en la bio.</div>"
+    }
+   ],
+   "cap": "«El beneficiado he sido yo».\n\nSamuel González empezó como voluntario de Fundación Amanoz en la pandemia, llamando a Hortensia para acompañarla durante el encierro. Casi 60 años los separan. Las llamadas siguieron. Hoy, a sus 25 años, dice que ella le ha enseñado de la vida con una sabiduría que él jamás habría tenido (G5noticias, noviembre de 2026).\n\nElsa Villarroel, de 79 años, de Rancagua, habla así de su voluntario: «Es mi ángel de la guarda».\n\nEmpezó como un favor. Terminó siendo una amistad. ¿A quién llamarías tú cada semana? En el link de la bio.\n\n#historias #personasmayores #voluntariado #intergeneracional #MásUno"
+  }
+ ],
+ "stories": [
+  {
+   "c": "ink",
+   "h": "<div class=\"k\">¿Cuándo fue la última vez que conversaste con una persona mayor que no es de tu familia?</div><div class=\"gap\"></div><div class=\"m\">Esta semana / Hace mucho</div>",
+   "note": "Encuesta."
+  },
+  {
+   "c": "cream",
+   "light": 1,
+   "h": "<div class=\"k\">¿Qué te enseñó una persona mayor?</div><div class=\"gap\"></div><div class=\"m\">Cuéntanos…</div>",
+   "note": "Caja de preguntas."
+  },
+  {
+   "c": "orange",
+   "h": "<div class=\"k\">Lo que la edad no quita</div><div class=\"gap\"></div><div class=\"m\">🔗 Voluntariados para acompañar</div>",
+   "note": "Sticker de enlace a la historia en la web (Personas mayores → Buen trato y edadismo)."
+  }
+ ]
 }
 ];
 const ICONS = `<svg viewBox="0 0 24 24"><path d="M12 21s-7.5-4.6-9.3-9.2C1.4 8.3 3.6 5 7 5c2 0 3.4 1.1 5 3 1.6-1.9 3-3 5-3 3.4 0 5.6 3.3 4.3 6.8C19.5 16.4 12 21 12 21z"/></svg><svg viewBox="0 0 24 24"><path d="M20.5 12a8.5 8.5 0 1 1-3.6-7l3.6-1-1 3.6A8.4 8.4 0 0 1 20.5 12z"/></svg><svg viewBox="0 0 24 24"><path d="M21 3 10 14M21 3l-7 18-4-7-7-4 18-7z"/></svg><svg class="save" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-5-6 5z"/></svg>`;

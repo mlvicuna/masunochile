@@ -1,6 +1,798 @@
-window.MU_EXTRA={"areas": {"ninez": {"img": "https://images.unsplash.com/photo-1604823981611-de758faeee43?w=1200&q=75&auto=format&fit=crop", "frase": "Que cada niño crezca con un adulto que esté ahí.", "acc": [{"t": "hoy", "x": "Averigua cómo se postula para ser familia de acogida y compártelo con alguien que podría."}, {"t": "mes", "x": "Junta ropa, útiles o un regalo de Navidad para una residencia, a través de una fundación."}, {"t": "semana", "x": "Acompaña como voluntario, siempre al mismo niño, en un programa serio de mentoría."}, {"t": "oficio", "x": "Postula para ser familia de acogida."}]}, "mayores": {"img": "https://images.unsplash.com/photo-1764173039543-f9f197744e1b?w=1200&q=75&auto=format&fit=crop", "frase": "Contra la soledad, más encuentros.", "acc": [{"t": "hoy", "x": "Llama a una persona mayor que vive sola. Una conversación cambia el día."}, {"t": "mes", "x": "Visita un club de adulto mayor o una residencia de tu comuna con una actividad."}, {"t": "semana", "x": "Hazte voluntario de acompañamiento telefónico o presencial."}, {"t": "oficio", "x": "Enseña a usar el celular o internet a un grupo de personas mayores."}]}, "discapacidad": {"img": "https://images.unsplash.com/photo-1569937703691-0f9b8cf21a25?w=1200&q=75&auto=format&fit=crop", "frase": "Un país donde todos caben.", "acc": [{"t": "hoy", "x": "Revisa si tu negocio, tu edificio o tu evento es accesible para alguien en silla de ruedas."}, {"t": "mes", "x": "Participa en una actividad deportiva o cultural inclusiva como voluntario."}, {"t": "semana", "x": "Acompaña a una familia que cuida a una persona con discapacidad."}, {"t": "oficio", "x": "Abre una práctica o un puesto de trabajo a una persona con discapacidad."}]}, "salud": {"img": "https://images.unsplash.com/photo-1573497620053-ea5300f94f21?w=1200&q=75&auto=format&fit=crop", "frase": "Acompañar a quien lo está pasando mal.", "acc": [{"t": "hoy", "x": "Escríbele a alguien que sabes que lo está pasando mal. Solo pregunta cómo está."}, {"t": "mes", "x": "Dona sangre en el banco de sangre más cercano."}, {"t": "semana", "x": "Fórmate en primeros auxilios psicológicos y súmate a una línea de acompañamiento."}, {"t": "oficio", "x": "Ofrece horas profesionales a una fundación de salud mental o de rehabilitación."}]}, "educacion": {"img": "https://images.unsplash.com/photo-1758525861586-1c8c8e424dc8?w=1200&q=75&auto=format&fit=crop", "frase": "Leer, aprender y no dejar la escuela.", "acc": [{"t": "hoy", "x": "Lee un cuento en voz alta con un niño cercano."}, {"t": "mes", "x": "Dona libros en buen estado a una biblioteca comunitaria o escolar."}, {"t": "semana", "x": "Hazte tutor voluntario de lectura o matemáticas."}, {"t": "oficio", "x": "Comparte tu profesión en una charla de orientación vocacional en un liceo."}]}, "mujeres": {"img": "https://images.unsplash.com/photo-1765307639918-a99f7f3d9f75?w=1200&q=75&auto=format&fit=crop", "frase": "Autonomía, liderazgo y vidas libres de violencia.", "acc": [{"t": "hoy", "x": "Guarda y comparte el Fono 1455, de orientación en violencia contra la mujer."}, {"t": "mes", "x": "Apoya a una emprendedora de tu barrio comprando y recomendando."}, {"t": "semana", "x": "Hazte mentora de una mujer que vuelve a trabajar."}, {"t": "oficio", "x": "Ofrece orientación legal o psicológica a través de una fundación."}]}, "pobreza": {"img": "https://images.unsplash.com/photo-1781785273371-a959f34bfab0?w=1200&q=75&auto=format&fit=crop", "frase": "Barrios, campamentos, agua y comunidades rurales.", "acc": [{"t": "hoy", "x": "Compra directo a un productor o emprendedor de tu barrio o de una zona rural de tu región."}, {"t": "mes", "x": "Súmate a una construcción, una colecta o una jornada de trabajo con una organización de vivienda."}, {"t": "semana", "x": "Hazte voluntario estable en un comedor, un campamento o un programa de barrio."}, {"t": "oficio", "x": "Ofrece tu profesión: asesoría legal, arquitectura, contabilidad o salud para comités y juntas de vecinos."}]}, "trabajo": {"img": "https://images.unsplash.com/photo-1687422810663-c316494f725a?w=1200&q=75&auto=format&fit=crop", "frase": "Oficios, emprendimiento e inclusión laboral.", "acc": [{"t": "hoy", "x": "Comparte una oferta de trabajo con alguien que lo está buscando."}, {"t": "mes", "x": "Compra a un microemprendedor de tu barrio y recomiéndalo."}, {"t": "semana", "x": "Hazte mentor de un emprendedor con un programa de voluntariado profesional."}, {"t": "oficio", "x": "Enseña tu oficio en un taller de capacitación."}]}, "migrantes": {"img": "https://images.unsplash.com/photo-1770982699171-4422e81f4f02?w=1200&q=75&auto=format&fit=crop", "frase": "Acoger, integrar, convivir.", "acc": [{"t": "hoy", "x": "Saluda por su nombre a un vecino migrante y pregúntale de dónde viene."}, {"t": "mes", "x": "Dona ropa de abrigo o útiles a una organización que recibe migrantes."}, {"t": "semana", "x": "Hazte voluntario en clases de español o en orientación de trámites."}, {"t": "oficio", "x": "Ofrece asesoría legal, laboral o de salud a familias migrantes."}]}, "adicciones": {"img": "https://images.unsplash.com/photo-1565340419825-cd1ac212cbce?w=1200&q=75&auto=format&fit=crop", "frase": "Acompañar la recuperación, sin juicio.", "acc": [{"t": "hoy", "x": "Escríbele a alguien que sabes que lo está pasando mal. Solo pregunta cómo está."}, {"t": "mes", "x": "Dona sangre en el banco de sangre más cercano."}, {"t": "semana", "x": "Fórmate en primeros auxilios psicológicos y súmate a una línea de acompañamiento."}, {"t": "oficio", "x": "Ofrece horas profesionales a una fundación de salud mental o de rehabilitación."}]}, "ambiente": {"img": "https://images.unsplash.com/photo-1772171838855-96e0e49438fc?w=1200&q=75&auto=format&fit=crop", "frase": "Agua, naturaleza y emergencias.", "acc": [{"t": "hoy", "x": "Despeja 2 metros alrededor de tu casa: hojas secas, leña y bidones lejos de las paredes."}, {"t": "mes", "x": "Súmate a una limpieza de playa, cerro o río."}, {"t": "semana", "x": "Participa en una huerta comunitaria o un punto limpio de tu comuna."}, {"t": "oficio", "x": "Ayuda a organizar a tu junta de vecinos para prevenir incendios."}]}, "reinsercion": {"img": "https://images.unsplash.com/photo-1586726370832-3440a511e479?w=1200&q=75&auto=format&fit=crop", "frase": "Segundas oportunidades y apoyo a víctimas.", "acc": [{"t": "hoy", "x": "Infórmate de cómo funciona la reinserción en Chile. Los prejuicios también cierran puertas."}, {"t": "mes", "x": "Dona libros a una biblioteca penitenciaria a través de una fundación."}, {"t": "semana", "x": "Hazte voluntario en un programa de acompañamiento a personas que salen de la cárcel."}, {"t": "oficio", "x": "Contrata o capacita a una persona en proceso de reinserción."}]}}, "tiempos": [{"k": "hoy", "t": "Hoy, en 5 minutos"}, {"k": "mes", "t": "Una vez al mes"}, {"k": "semana", "t": "Todas las semanas"}, {"k": "oficio", "t": "Con mi profesión"}], "hoy": {"residencias": "Averigua cómo se postula para ser familia de acogida. Aunque no sea para ti, compártelo con alguien que podría.", "sala-cuna": "Pregunta en tu trabajo, tu curso o tu edificio quién tiene hijos chicos y con quién los deja. Puede que alguien necesite una mano.", "pobreza-territorial": "Compra algo hecho por un productor o artesano de una zona rural de tu región, directo y sin intermediarios. Y pregúntale cómo se vive allá.", "redes-sociales": "Esta noche, pregúntale a un niño o adolescente cercano qué es lo que más le gusta y lo que menos le gusta de las redes. Y escucha, sin retar."}, "foco": {"1789441011641-62a633902cea": "50% 85%", "1695556746253-ab635cedac50": "50% 15%", "1670251684279-67cc41b1758c": "60% 25%", "1778098678756-e761c9df9938": "62% 40%", "1616286608358-0e1b143f7d2f": "55% 30%", "1761839257647-df30867afd54": "50% 35%", "1758270704763-22072a90d3b6": "50% 45%", "1573496546038-82f9c39f6365": "50% 45%", "1765648684555-de2d0f6af467": "60% 40%", "1603129473525-4cd6f36fe057": "50% 25%", "1505685679686-2490cab6217d": "75% 30%", "1592381499682-33cee994fedd": "50% 55%", "1759852692971-a2abc6799cbd": "35% 15%", "1581726707445-75cbe4efc586": "55% 40%", "1486887396153-fa416526c108": "50% 55%", "1791318554903-cc1ef4931528": "50% 35%", "1577896850561-dc005e5b5689": "50% 35%", "1600104197373-c07cc35e4f61": "90% 55%", "1753164597612-5e71b83fda91": "40% 40%", "1687293233471-187c8df1beef": "55% 35%", "1491841550275-ad7854e35ca6": "30% 55%", "1758691031958-29541f3207a5": "55% 30%", "1532789339108-2ebc484efbf1": "50% 40%", "1638776156474-9b989930d62d": "50% 70%", "1759272548449-7b689a81c8fb": "45% 35%", "1507537362848-9c7e70b7b5c1": "50% 40%", "1597056161974-458b172dac56": "72% 85%", "1520127877998-122c33e8eb38": "50% 35%", "1761839262867-af53d08b0eb5": "50% 45%", "1770564512417-2b903f44ab93": "50% 40%", "1578645096265-51bee68d32c1": "50% 50%", "1648221350871-e3ae3c8d0f58": "50% 45%", "1756982477661-107a1c72c8fd": "50% 40%", "1763478868195-1c61e84a6949": "60% 22%", "1667318993180-edfa9748fe42": "45% 22%", "1641867943064-51eb03c560b8": "50% 40%", "1604823981611-de758faeee43": "50% 30%", "1764173039543-f9f197744e1b": "50% 35%", "1569937703691-0f9b8cf21a25": "50% 35%", "1573497620053-ea5300f94f21": "50% 35%", "1758525861586-1c8c8e424dc8": "50% 30%", "1765307639918-a99f7f3d9f75": "50% 35%", "1687422810663-c316494f725a": "55% 40%", "1758599668429-121d54188b9c": "70% 30%", "1790008882005-6ea2c9b7e75a": "60% 45%", "1758274252296-a63b1d7d4bb8": "50% 40%", "1607748862156-7c548e7e98f4": "50% 30%", "1758599668178-d9716bbda9d5": "50% 30%", "1761839256545-4268b03606c0": "65% 35%", "1544928938-6852c1925194": "50% 22%", "1770096679916-2cd9c720d400": "40% 40%", "1772249541673-237a516d5c5e": "50% 65%", "1776267034802-0f5c5a0b1807": "50% 75%", "1626073738443-f69ddf7cf8fb": "50% 50%", "1614338577197-5812cb856df7": "50% 60%", "1660796334912-8ce8e9c2cff0": "45% 50%", "1758525226653-490405551ce9": "60% 50%", "1556488450-afb93ae98ac6": "50% 25%", "1758685733897-80154016629f": "15% 95%", "1600101829065-d91f0d9c200b": "50% 85%", "1769353086138-19ee65291a04": "40% 40%", "1758525747620-00284612bffc": "50% 20%", "1759354848721-e23a7f51305d": "50% 30%", "1777846880906-7fed39eef24f": "40% 5%", "1563062067-7700e1d9ae1d": "75% 40%", "1730127730383-ace76bc55d16": "60% 45%", "1559061542-7f9ef5f51b62": "30% 40%", "1787281587844-4a4d5f03d4de": "40% 40%", "1745265797426-8db5c22cf9e3": "50% 30%", "19894924": "50% 55%", "19894926": "50% 55%", "37276554": "45% 40%", "1778098682395-72ef2bcd0f50": "50% 55%", "1778098684640-4d5d959acbe2": "50% 60%", "13465573": "40% 75%", "18075662": "50% 50%", "41001189": "50% 45%", "8342278": "60% 40%", "20459084": "50% 40%", "1778098684034-67f3437781d4": "50% 60%", "1778098681471-ec432e0cf4db": "60% 60%", "6957113": "50% 30%", "7659543": "50% 35%", "7176137": "50% 40%", "10029828": "50% 35%", "7516571": "60% 30%", "10029310": "50% 35%", "34185205": "40% 35%", "34185235": "35% 30%", "11839979": "50% 35%", "6334769": "40% 30%", "6334779": "55% 40%", "5889956": "50% 45%", "7282773": "50% 30%", "38240025": "50% 40%", "37827733": "40% 30%", "37829293": "50% 25%", "37810243": "50% 40%", "40490251": "45% 35%", "3428295": "35% 40%", "19610879": "45% 25%", "2179721": "50% 40%", "33317471": "60% 25%", "6129113": "35% 35%", "19034027": "40% 30%", "29765590": "50% 45%", "33940741": "45% 40%", "35703821": "55% 35%", "37852096": "50% 45%", "4226216": "55% 30%", "7705912": "50% 50%", "40316548": "45% 35%", "6382654": "50% 30%", "8430307": "50% 35%", "3760284": "55% 30%", "3775160": "55% 30%", "7803785": "45% 55%", "5710527": "55% 35%", "7983578": "50% 35%", "8441791": "55% 40%", "19832604": "35% 30%", "19832610": "50% 40%", "6547472": "60% 28%", "7495965": "35% 30%", "6248948": "45% 30%", "7495226": "50% 35%", "3791665": "45% 40%", "7551629": "60% 35%", "7983563": "60% 35%", "7156144": "70% 25%", "19014374": "50% 35%", "37810245": "45% 30%", "37739905": "40% 30%", "37827709": "55% 30%", "5029929": "50% 18%", "37809797": "62% 40%", "13834214": "45% 30%", "3775093": "50% 30%", "8865442": "50% 35%", "6874470": "45% 30%"}};
+window.MU_EXTRA={"areas": {"ninez": {"img": "https://images.unsplash.com/photo-1604823981611-de758faeee43?w=1200&q=75&auto=format&fit=crop", "frase": "Que cada niño crezca con un adulto que esté ahí.", "acc": [{"t": "hoy", "x": "Averigua cómo se postula para ser familia de acogida y compártelo con alguien que podría."}, {"t": "mes", "x": "Junta ropa, útiles o un regalo de Navidad para una residencia, a través de una fundación."}, {"t": "semana", "x": "Acompaña como voluntario, siempre al mismo niño, en un programa serio de mentoría."}, {"t": "oficio", "x": "Postula para ser familia de acogida."}]}, "mayores": {"img": "https://images.unsplash.com/photo-1764173039543-f9f197744e1b?w=1200&q=75&auto=format&fit=crop", "frase": "Contra la soledad, más encuentros.", "acc": [{"t": "hoy", "x": "Llama a una persona mayor que vive sola. Una conversación cambia el día."}, {"t": "mes", "x": "Visita un club de adulto mayor o una residencia de tu comuna con una actividad."}, {"t": "semana", "x": "Hazte voluntario de acompañamiento telefónico o presencial."}, {"t": "oficio", "x": "Enseña a usar el celular o internet a un grupo de personas mayores."}]}, "discapacidad": {"img": "https://images.unsplash.com/photo-1569937703691-0f9b8cf21a25?w=1200&q=75&auto=format&fit=crop", "frase": "Un país donde todos caben.", "acc": [{"t": "hoy", "x": "Revisa si tu negocio, tu edificio o tu evento es accesible para alguien en silla de ruedas."}, {"t": "mes", "x": "Participa en una actividad deportiva o cultural inclusiva como voluntario."}, {"t": "semana", "x": "Acompaña a una familia que cuida a una persona con discapacidad."}, {"t": "oficio", "x": "Abre una práctica o un puesto de trabajo a una persona con discapacidad."}]}, "salud": {"img": "https://images.unsplash.com/photo-1573497620053-ea5300f94f21?w=1200&q=75&auto=format&fit=crop", "frase": "Acompañar a quien lo está pasando mal.", "acc": [{"t": "hoy", "x": "Escríbele a alguien que sabes que lo está pasando mal. Solo pregunta cómo está."}, {"t": "mes", "x": "Dona sangre en el banco de sangre más cercano."}, {"t": "semana", "x": "Fórmate en primeros auxilios psicológicos y súmate a una línea de acompañamiento."}, {"t": "oficio", "x": "Ofrece horas profesionales a una fundación de salud mental o de rehabilitación."}]}, "educacion": {"img": "https://images.unsplash.com/photo-1758525861586-1c8c8e424dc8?w=1200&q=75&auto=format&fit=crop", "frase": "Leer, aprender y no dejar la escuela.", "acc": [{"t": "hoy", "x": "Lee un cuento en voz alta con un niño cercano."}, {"t": "mes", "x": "Dona libros en buen estado a una biblioteca comunitaria o escolar."}, {"t": "semana", "x": "Hazte tutor voluntario de lectura o matemáticas."}, {"t": "oficio", "x": "Comparte tu profesión en una charla de orientación vocacional en un liceo."}]}, "mujeres": {"img": "https://images.unsplash.com/photo-1765307639918-a99f7f3d9f75?w=1200&q=75&auto=format&fit=crop", "frase": "Autonomía, liderazgo y vidas libres de violencia.", "acc": [{"t": "hoy", "x": "Guarda y comparte el Fono 1455, de orientación en violencia contra la mujer."}, {"t": "mes", "x": "Apoya a una emprendedora de tu barrio comprando y recomendando."}, {"t": "semana", "x": "Hazte mentora de una mujer que vuelve a trabajar."}, {"t": "oficio", "x": "Ofrece orientación legal o psicológica a través de una fundación."}]}, "pobreza": {"img": "https://images.unsplash.com/photo-1781785273371-a959f34bfab0?w=1200&q=75&auto=format&fit=crop", "frase": "Barrios, campamentos, agua y comunidades rurales.", "acc": [{"t": "hoy", "x": "Compra directo a un productor o emprendedor de tu barrio o de una zona rural de tu región."}, {"t": "mes", "x": "Súmate a una construcción, una colecta o una jornada de trabajo con una organización de vivienda."}, {"t": "semana", "x": "Hazte voluntario estable en un comedor, un campamento o un programa de barrio."}, {"t": "oficio", "x": "Ofrece tu profesión: asesoría legal, arquitectura, contabilidad o salud para comités y juntas de vecinos."}]}, "trabajo": {"img": "https://images.unsplash.com/photo-1687422810663-c316494f725a?w=1200&q=75&auto=format&fit=crop", "frase": "Oficios, emprendimiento e inclusión laboral.", "acc": [{"t": "hoy", "x": "Comparte una oferta de trabajo con alguien que lo está buscando."}, {"t": "mes", "x": "Compra a un microemprendedor de tu barrio y recomiéndalo."}, {"t": "semana", "x": "Hazte mentor de un emprendedor con un programa de voluntariado profesional."}, {"t": "oficio", "x": "Enseña tu oficio en un taller de capacitación."}]}, "migrantes": {"img": "https://images.unsplash.com/photo-1770982699171-4422e81f4f02?w=1200&q=75&auto=format&fit=crop", "frase": "Acoger, integrar, convivir.", "acc": [{"t": "hoy", "x": "Saluda por su nombre a un vecino migrante y pregúntale de dónde viene."}, {"t": "mes", "x": "Dona ropa de abrigo o útiles a una organización que recibe migrantes."}, {"t": "semana", "x": "Hazte voluntario en clases de español o en orientación de trámites."}, {"t": "oficio", "x": "Ofrece asesoría legal, laboral o de salud a familias migrantes."}]}, "adicciones": {"img": "https://images.unsplash.com/photo-1565340419825-cd1ac212cbce?w=1200&q=75&auto=format&fit=crop", "frase": "Acompañar la recuperación, sin juicio.", "acc": [{"t": "hoy", "x": "Escríbele a alguien que sabes que lo está pasando mal. Solo pregunta cómo está."}, {"t": "mes", "x": "Dona sangre en el banco de sangre más cercano."}, {"t": "semana", "x": "Fórmate en primeros auxilios psicológicos y súmate a una línea de acompañamiento."}, {"t": "oficio", "x": "Ofrece horas profesionales a una fundación de salud mental o de rehabilitación."}]}, "ambiente": {"img": "https://images.unsplash.com/photo-1772171838855-96e0e49438fc?w=1200&q=75&auto=format&fit=crop", "frase": "Agua, naturaleza y emergencias.", "acc": [{"t": "hoy", "x": "Despeja 2 metros alrededor de tu casa: hojas secas, leña y bidones lejos de las paredes."}, {"t": "mes", "x": "Súmate a una limpieza de playa, cerro o río."}, {"t": "semana", "x": "Participa en una huerta comunitaria o un punto limpio de tu comuna."}, {"t": "oficio", "x": "Ayuda a organizar a tu junta de vecinos para prevenir incendios."}]}, "reinsercion": {"img": "https://images.unsplash.com/photo-1586726370832-3440a511e479?w=1200&q=75&auto=format&fit=crop", "frase": "Segundas oportunidades y apoyo a víctimas.", "acc": [{"t": "hoy", "x": "Infórmate de cómo funciona la reinserción en Chile. Los prejuicios también cierran puertas."}, {"t": "mes", "x": "Dona libros a una biblioteca penitenciaria a través de una fundación."}, {"t": "semana", "x": "Hazte voluntario en un programa de acompañamiento a personas que salen de la cárcel."}, {"t": "oficio", "x": "Contrata o capacita a una persona en proceso de reinserción."}]}}, "tiempos": [{"k": "hoy", "t": "Hoy, en 5 minutos"}, {"k": "mes", "t": "Una vez al mes"}, {"k": "semana", "t": "Todas las semanas"}, {"k": "oficio", "t": "Con mi profesión"}], "hoy": {"residencias": "Averigua cómo se postula para ser familia de acogida. Aunque no sea para ti, compártelo con alguien que podría.", "sala-cuna": "Pregunta en tu trabajo, tu curso o tu edificio quién tiene hijos chicos y con quién los deja. Puede que alguien necesite una mano.", "pobreza-territorial": "Compra algo hecho por un productor o artesano de una zona rural de tu región, directo y sin intermediarios. Y pregúntale cómo se vive allá.", "redes-sociales": "Esta noche, pregúntale a un niño o adolescente cercano qué es lo que más le gusta y lo que menos le gusta de las redes. Y escucha, sin retar."}, "foco": {"1789441011641-62a633902cea": "50% 85%", "1695556746253-ab635cedac50": "50% 15%", "1670251684279-67cc41b1758c": "60% 25%", "1778098678756-e761c9df9938": "62% 40%", "1616286608358-0e1b143f7d2f": "55% 30%", "1761839257647-df30867afd54": "50% 35%", "1758270704763-22072a90d3b6": "50% 45%", "1573496546038-82f9c39f6365": "50% 45%", "1765648684555-de2d0f6af467": "60% 40%", "1603129473525-4cd6f36fe057": "50% 25%", "1505685679686-2490cab6217d": "75% 30%", "1592381499682-33cee994fedd": "50% 55%", "1759852692971-a2abc6799cbd": "35% 15%", "1581726707445-75cbe4efc586": "55% 40%", "1486887396153-fa416526c108": "50% 55%", "1791318554903-cc1ef4931528": "50% 35%", "1577896850561-dc005e5b5689": "50% 35%", "1600104197373-c07cc35e4f61": "90% 55%", "1753164597612-5e71b83fda91": "40% 40%", "1687293233471-187c8df1beef": "55% 35%", "1491841550275-ad7854e35ca6": "30% 55%", "1758691031958-29541f3207a5": "55% 30%", "1532789339108-2ebc484efbf1": "50% 40%", "1638776156474-9b989930d62d": "50% 70%", "1759272548449-7b689a81c8fb": "45% 35%", "1507537362848-9c7e70b7b5c1": "50% 40%", "1597056161974-458b172dac56": "72% 85%", "1520127877998-122c33e8eb38": "50% 35%", "1761839262867-af53d08b0eb5": "50% 45%", "1770564512417-2b903f44ab93": "50% 40%", "1578645096265-51bee68d32c1": "50% 50%", "1648221350871-e3ae3c8d0f58": "50% 45%", "1756982477661-107a1c72c8fd": "50% 40%", "1763478868195-1c61e84a6949": "60% 22%", "1667318993180-edfa9748fe42": "45% 22%", "1641867943064-51eb03c560b8": "50% 40%", "1604823981611-de758faeee43": "50% 30%", "1764173039543-f9f197744e1b": "50% 35%", "1569937703691-0f9b8cf21a25": "50% 35%", "1573497620053-ea5300f94f21": "50% 35%", "1758525861586-1c8c8e424dc8": "50% 30%", "1765307639918-a99f7f3d9f75": "50% 35%", "1687422810663-c316494f725a": "55% 40%", "1758599668429-121d54188b9c": "70% 30%", "1790008882005-6ea2c9b7e75a": "60% 45%", "1758274252296-a63b1d7d4bb8": "50% 40%", "1607748862156-7c548e7e98f4": "50% 30%", "1758599668178-d9716bbda9d5": "50% 30%", "1761839256545-4268b03606c0": "65% 35%", "1544928938-6852c1925194": "50% 22%", "1770096679916-2cd9c720d400": "40% 40%", "1772249541673-237a516d5c5e": "50% 65%", "1776267034802-0f5c5a0b1807": "50% 75%", "1626073738443-f69ddf7cf8fb": "50% 50%", "1614338577197-5812cb856df7": "50% 60%", "1660796334912-8ce8e9c2cff0": "45% 50%", "1758525226653-490405551ce9": "60% 50%", "1556488450-afb93ae98ac6": "50% 25%", "1758685733897-80154016629f": "15% 95%", "1600101829065-d91f0d9c200b": "50% 85%", "1769353086138-19ee65291a04": "40% 40%", "1758525747620-00284612bffc": "50% 20%", "1759354848721-e23a7f51305d": "50% 30%", "1777846880906-7fed39eef24f": "40% 5%", "1563062067-7700e1d9ae1d": "75% 40%", "1730127730383-ace76bc55d16": "60% 45%", "1559061542-7f9ef5f51b62": "30% 40%", "1787281587844-4a4d5f03d4de": "40% 40%", "1745265797426-8db5c22cf9e3": "50% 30%", "19894924": "50% 55%", "19894926": "50% 55%", "37276554": "45% 40%", "1778098682395-72ef2bcd0f50": "50% 55%", "1778098684640-4d5d959acbe2": "50% 60%", "13465573": "40% 75%", "18075662": "50% 50%", "41001189": "50% 45%", "8342278": "60% 40%", "20459084": "50% 40%", "1778098684034-67f3437781d4": "50% 60%", "1778098681471-ec432e0cf4db": "60% 60%", "6957113": "50% 30%", "7659543": "50% 35%", "7176137": "50% 40%", "10029828": "50% 35%", "7516571": "60% 30%", "10029310": "50% 35%", "34185205": "40% 35%", "34185235": "35% 30%", "11839979": "50% 35%", "6334769": "40% 30%", "6334779": "55% 40%", "5889956": "50% 45%", "7282773": "50% 30%", "38240025": "50% 40%", "37827733": "40% 30%", "37829293": "50% 25%", "37810243": "50% 40%", "40490251": "45% 35%", "3428295": "35% 40%", "19610879": "45% 25%", "2179721": "50% 40%", "33317471": "60% 25%", "6129113": "35% 35%", "19034027": "40% 30%", "29765590": "50% 45%", "33940741": "45% 40%", "35703821": "55% 35%", "37852096": "50% 45%", "4226216": "55% 30%", "7705912": "50% 50%", "40316548": "45% 35%", "6382654": "50% 30%", "8430307": "50% 35%", "3760284": "55% 30%", "3775160": "55% 30%", "7803785": "45% 55%", "5710527": "55% 35%", "7983578": "50% 35%", "8441791": "55% 40%", "19832604": "35% 30%", "19832610": "50% 40%", "6547472": "60% 28%", "7495965": "35% 30%", "6248948": "45% 30%", "7495226": "50% 35%", "3791665": "45% 40%", "7551629": "60% 35%", "7983563": "60% 35%", "7156144": "70% 25%", "19014374": "50% 35%", "37810245": "45% 30%", "37739905": "40% 30%", "37827709": "55% 30%", "5029929": "50% 18%", "37809797": "62% 40%", "13834214": "45% 30%", "3775093": "50% 30%", "8865442": "50% 35%", "6874470": "45% 30%", "3021973": "60% 30%", "6972731": "35% 35%", "14318650": "50% 40%", "7927339": "45% 30%", "6624305": "55% 25%", "31335985": "50% 35%", "9987366": "45% 35%", "5585289": "40% 35%", "6838549": "55% 30%"}};
 /* Noticias de la semana (18 y 19 nov 2026): informes, desarrollos web y posts. Generado por build_content.py. */
 window.MU_NEWS=[
+{
+"id": "cuidar-y-trabajar",
+"post": "cuidar-trabajar-2026-12-08",
+"fecha": "Martes 8 de diciembre",
+"doc": "261208 Cuidar y trabajar",
+"area": "discapacidad",
+"areas": [
+"discapacidad",
+"ninez",
+"trabajo",
+"mujeres"
+],
+"kw": [
+"autis",
+"TEA",
+"asperger",
+"cuidador",
+"discapacidad",
+"familia",
+"neurodiv",
+"inclusión"
+],
+"titulo": "Cuidar sin perder el trabajo",
+"img": "https://images.pexels.com/photos/3021973/pexels-photo-3021973.jpeg?auto=compress&cs=tinysrgb&w=1600",
+"img2": "https://images.pexels.com/photos/6972731/pexels-photo-6972731.jpeg?auto=compress&cs=tinysrgb&w=1600",
+"img3": "https://images.pexels.com/photos/14318650/pexels-photo-14318650.jpeg?auto=compress&cs=tinysrgb&w=1600",
+"orgs": [
+{
+"n": "Asociación Yo Cuido",
+"d": "Organización de cuidadoras y cuidadores no remunerados, fundada en 2017: acompaña, visibiliza y defiende los derechos de quienes cuidan y publica guías sobre sus derechos. Nacional.",
+"w": "https://yocuido.cl"
+},
+{
+"n": "Fundación TEAmo Más",
+"d": "Fundación de personas autistas y sus familias: asesoría a familias, intervención temprana y fonoaudiología. Recibe donaciones. Región Metropolitana y Talca.",
+"w": "https://www.fundacionteamomas.cl",
+"e": "contacto@fundacionteamomas.cl"
+},
+{
+"n": "Fundación Sin Barreras",
+"d": "Terapias a costo accesible para niños y adolescentes autistas y una red de familias que se acompaña. Quilicura, Huechuraba y Lampa.",
+"w": "https://www.fundacionsinbarreras.cl"
+},
+{
+"n": "Red Local de Apoyos y Cuidados · Chile Cuida",
+"d": "Programa del Ministerio de Desarrollo Social con atención domiciliaria y respiro para personas cuidadoras, en más de 150 comunas. Se pide en la municipalidad.",
+"w": "https://www.desarrollosocialyfamilia.gob.cl/programas-sociales/cuidados"
+}
+],
+"bajada": "Pedir un horario flexible para cuidar a un hijo con discapacidad es un derecho en Chile desde 2024. Pero en muchos trabajos todavía se paga caro. Qué es la conciliación entre trabajo y cuidado, por qué quien la pide queda bajo sospecha, qué muestra la evidencia sobre el trabajo flexible y qué cambia de verdad la situación de una familia que cuida.",
+"noticia": "Cuidar sin perder el trabajo: un papá despedido seis meses después de pedir teletrabajo para cuidar a su hijo autista",
+"blocks": [
+{
+"k": "p",
+"h": "Marco Gavilán trabajó 19 años en la misma empresa. Cuando a su hijo le diagnosticaron autismo, pidió lo que la ley le permite: trabajar desde la casa tres días a la semana, para poder salir cuando el niño se descompensa. Se lo dieron, y fue el único de su unidad. Seis meses después lo despidieron. Su carta deja una pregunta que va más allá de su caso: ¿por qué un derecho pensado para proteger a quien cuida puede terminar dejándolo más expuesto?",
+"src": "El Mercurio, Cuerpo A, pág. 2, carta «Castigado por cuidar a mi hijo», Marco Gavilán Ceza, 8 de diciembre de 2026."
+},
+{
+"k": "q",
+"h": "Una ley que expone a quien la usa no concilia nada",
+"who": "Marco Gavilán Ceza, en El Mercurio, 2026"
+},
+{
+"k": "p",
+"h": "La respuesta tiene tres partes: lo que significa cuidar a un hijo con una condición como el autismo, lo que todavía se piensa en muchos lugares de trabajo sobre quien pide flexibilidad, y lo que la evidencia dice sobre si esa flexibilidad funciona."
+},
+{
+"k": "h",
+"h": "De dónde viene la idea de conciliar"
+},
+{
+"k": "p",
+"h": "En 1989 la socióloga Arlie Russell Hochschild, de la Universidad de California en Berkeley, publicó «The Second Shift». Había seguido durante años a parejas en que ambos trabajaban y encontró que, al terminar la jornada pagada, empezaba otra: la casa, los hijos, los enfermos. A ese trabajo lo llamó «el segundo turno», y mostró que casi siempre recaía en una sola persona, por lo general la madre. Desde entonces se habla de conciliación: que el trabajo pagado y el trabajo de cuidar puedan convivir sin que uno destruya al otro.",
+"src": "Arlie Russell Hochschild, «The Second Shift», 1989: https://openlibrary.org/works/OL2627285W"
+},
+{
+"k": "p",
+"h": "En Chile, la Ley 21.645, publicada el 29 de diciembre de 2023, llevó esa idea al Código del Trabajo. Obliga al empleador a ofrecer teletrabajo, total o parcial, a quienes cuidan a niños menores de 14 años o a personas con discapacidad o dependencia, cuando el trabajo lo permite, y a responder la solicitud en 15 días. También da preferencia a quienes cuidan para tomar vacaciones en el período de vacaciones escolares.",
+"src": "Biblioteca del Congreso Nacional, Ley Fácil, «¿Se debe ofrecer teletrabajo a quienes cuidan a niños o personas con discapacidad?»: https://www.bcn.cl/portal/leyfacil/recurso/teletrabajo-para-cuidadores-y-cuidadoras"
+},
+{
+"k": "h",
+"h": "Qué significa cuidar a un hijo autista"
+},
+{
+"k": "p",
+"h": "El autismo no es una enfermedad, sino una forma distinta de procesar el mundo, que en algunos niños viene con grandes necesidades de apoyo. Un estudio en población urbana chilena estimó que alrededor de 1 de cada 50 niños es autista, una cifra alta para el mundo. Para muchas familias eso significa terapias semanales, reuniones con el colegio, controles médicos y, sobre todo, imprevistos: una crisis sensorial, una descompensación, una llamada del colegio a media mañana.",
+"src": "Yáñez, Maira y otros, «Estimación de la prevalencia de trastorno del Espectro Autista en población urbana chilena», Andes Pediatrica, 2021: https://doi.org/10.32641/andespediatr.v92i4.2503"
+},
+{
+"k": "dato",
+"d": "1",
+"h": "de cada 50 niños en Chile sería autista.",
+"src": "Yáñez y otros, 2021 (mismo enlace)."
+},
+{
+"k": "p",
+"h": "Ese cuidado no tiene horario y pesa. El informe del Ministerio de Desarrollo Social sobre las personas cuidadoras, con datos de la ENDIDE 2022, encontró que el 71,9% de quienes cuidan dentro del hogar son mujeres, y que en el grupo que cuida con jornada extensa y poco apoyo, casi la mitad, el 47,9%, vive una sobrecarga intensa, un estado asociado a más enfermedades en quien cuida.",
+"src": "Ministerio de Desarrollo Social y Familia, «Perfiles de personas cuidadoras», ENDIDE 2022: https://observatorio.ministeriodesarrollosocial.gob.cl/storage/docs/endide/Informe_ENDIDE_PersonasCuidadoras.pdf"
+},
+{
+"k": "h",
+"h": "Por qué quien pide flexibilidad queda bajo sospecha"
+},
+{
+"k": "p",
+"h": "En muchos lugares de trabajo sigue vigente una idea del «trabajador ideal»: alguien siempre disponible, sin nada fuera de la oficina que le exija salir. Quien pide adaptar su jornada para cuidar rompe esa imagen, y eso tiene costos aunque rinda igual. Las investigadoras Joan C. Williams, Mary Blair-Loy y Jennifer Berdahl llamaron a esto el «estigma de la flexibilidad»: quienes usan horarios flexibles por razones de cuidado suelen ser vistos como menos comprometidos, y lo pagan en evaluaciones, ascensos y, a veces, despidos.",
+"src": "Joan C. Williams, Mary Blair-Loy y Jennifer L. Berdahl, «Cultural Schemas, Social Class, and the Flexibility Stigma», Journal of Social Issues, 2013: https://doi.org/10.1111/josi.12012"
+},
+{
+"k": "p",
+"h": "Ese estigma pega distinto a hombres y mujeres. A las madres se les supone que van a pedir; a los padres que piden se los mira como si estuvieran haciendo algo fuera de lo esperado. Por eso el caso de un papá que pide teletrabajo para cuidar es especialmente revelador: muestra que el problema no es solo de las mujeres, sino de cómo se entiende el compromiso con el trabajo.",
+"src": "Williams y otras, 2013 (mismo enlace)."
+},
+{
+"k": "h",
+"h": "Lo que produce: menos trabajo, más pobreza, más desgaste"
+},
+{
+"k": "p",
+"h": "Cuando cuidar y trabajar no caben en el mismo día, alguien deja de trabajar. La encuesta Casen 2024 lo muestra en los hogares más pobres: los que tienen a una persona con dependencia tienen en promedio 0,5 personas ocupadas, frente a 0,8 en los hogares pobres sin dependencia. Menos sueldo justo donde los gastos en terapias, remedios y traslados son mayores.",
+"src": "Ministerio de Desarrollo Social y Familia, Casen 2024, «Dependencia y cuidados»: https://observatorio.ministeriodesarrollosocial.gob.cl/storage/docs/casen/2024/Dependencia_y_Cuidados_Casen2024.pdf"
+},
+{
+"k": "p",
+"h": "Claudio Muñoz Vergara, papá de Emilia, una adolescente con autismo severo, lo contó en una carta a CIPER en julio de 2025: llevaba dos años y medio sin trabajo porque casi no encontraba empleos que le permitieran trabajar a distancia. «Cuando solicitamos trabajo desaparecen», escribió. Detrás de una estadística como la de la Casen hay historias como la suya.",
+"src": "CIPER, carta «Perdiendo la inocencia: carta de un padre desempleado con una hija con TEA», Claudio Muñoz Vergara, 22 de julio de 2025: https://www.ciperchile.cl/2025/07/22/perdiendo-la-inocencia-carta-de-un-padre-desempleado-con-una-hija-con-tea/"
+},
+{
+"k": "h",
+"h": "Por qué la ley sola no alcanza"
+},
+{
+"k": "p",
+"h": "La Ley 21.645 obliga a ofrecer teletrabajo, pero no protege especialmente a quien lo usa frente a un despido posterior, como sí ocurre con el fuero maternal. Eso deja a la familia en una posición difícil: pedir el derecho puede marcar a quien lo pide. Marco Gavilán pregunta cuántos padres y madres prefieren no pedirlo por miedo.",
+"src": "El Mercurio, 8 de diciembre de 2026 (misma carta); BCN, Ley Fácil (mismo enlace)."
+},
+{
+"k": "p",
+"h": "Las familias autistas sienten algo parecido con la Ley TEA (Ley 21.545, de 2023). Daniel Morales Riquelme, presidente de Fundación Soy Autista, sostuvo en CIPER que en la práctica ha sido «una declaración de intenciones». Las leyes abren una puerta; que se pueda cruzar depende de cómo se aplican en cada trabajo, en cada colegio, en cada jefatura.",
+"src": "CIPER, carta «El desamparo de las familias autistas», Daniel Morales Riquelme, 10 de julio de 2025: https://www.ciperchile.cl/2025/07/10/el-desamparo-de-las-familias-autistas/"
+},
+{
+"k": "h",
+"h": "La evidencia: dar flexibilidad no baja el rendimiento"
+},
+{
+"k": "p",
+"h": "El temor de muchas empresas es que el teletrabajo signifique menos productividad. La evidencia más fuerte dice lo contrario. En 2014, Nicholas Bloom, de la Universidad de Stanford, y sus colegas publicaron un experimento en una gran agencia de viajes china: a la mitad de los voluntarios de un centro de llamadas, sorteados al azar, los mandaron a trabajar desde la casa durante nueve meses. Rindieron más que sus compañeros de oficina, y renunciaron mucho menos.",
+"src": "Nicholas Bloom, James Liang, John Roberts y Zhichun Jenny Ying, «Does Working from Home Work? Evidence from a Chinese Experiment», The Quarterly Journal of Economics, 2015: https://doi.org/10.1093/qje/qju032"
+},
+{
+"k": "p",
+"h": "Diez años después repitieron la prueba con trabajo híbrido. Con 1.612 trabajadores de la misma empresa, también sorteados, los que trabajaban dos días a la semana desde la casa tuvieron las mismas evaluaciones y ascensos que los demás, y renunciaron un tercio menos. Los que más se beneficiaron fueron quienes tenían más dificultades para llegar a la oficina, entre ellos quienes cuidaban a alguien.",
+"src": "Nicholas Bloom, Ruobing Han y James Liang, «Hybrid working from home improves retention without damaging performance», Nature, 2024: https://doi.org/10.1038/s41586-024-07500-2"
+},
+{
+"k": "p",
+"h": "Un tercio menos de renuncias entre quienes trabajaban dos días desde la casa.",
+"src": "Bloom, Han y Liang, Nature, 2024 (mismo enlace)."
+},
+{
+"k": "h",
+"h": "Qué marca la diferencia"
+},
+{
+"k": "p",
+"h": "Los estudios sobre el estigma de la flexibilidad coinciden en algo: lo decisivo no es la política escrita, sino lo que hacen las jefaturas y los compañeros. Cuando la flexibilidad se ofrece a todos y no como un favor excepcional, cuando un jefe la usa también, cuando las reuniones importantes no se ponen a la hora de la salida, el estigma baja. Cuando quien la pide es «el único de la unidad», queda expuesto.",
+"src": "Williams y otras, 2013 (mismo enlace)."
+},
+{
+"k": "p",
+"h": "También importa la red alrededor de la familia. El mismo informe de la ENDIDE muestra que la sobrecarga es mucho menor en los grupos que cuentan con más apoyo social. Un compañero que cubre un turno, un vecino que busca al niño, un abuelo que se queda una tarde: ninguno reemplaza una política pública, pero cada uno le devuelve horas a quien cuida.",
+"src": "Ministerio de Desarrollo Social y Familia, «Perfiles de personas cuidadoras», ENDIDE 2022 (mismo enlace)."
+},
+{
+"k": "h",
+"h": "Qué significa para Chile hoy"
+},
+{
+"k": "p",
+"h": "Chile tiene un derecho a la conciliación escrito en la ley y miles de familias que cuidan a niños con autismo u otras condiciones. Lo que falta es que pedir ese derecho deje de ser un riesgo. Eso no depende solo del Congreso: depende de cada empresa que decide si quien cuida es un problema o un trabajador valioso, y de cada compañero que decide si mira con sospecha o con apoyo al que sale temprano.",
+"src": "El Mercurio, 8 de diciembre de 2026; Casen 2024 (mismos enlaces)."
+}
+],
+"mas": [
+{
+"tipo": "Video",
+"t": "El desamparo de las familias con niños TEA",
+"a": "— Reportajes CHV, CHV Noticias",
+"y": "2025, 16 min, en español",
+"d": "El reportaje de Chilevisión que muestra a familias que crían solas a hijos autistas, con terapias caras y poca comprensión; ayuda a ver por qué un papá como Marco tiene que salir del trabajo cuando su hijo se descompensa.",
+"u": "https://www.youtube.com/watch?v=8K0A6BNeNrY"
+},
+{
+"tipo": "Video",
+"t": "Nueva ley regula teletrabajo para cuidadores",
+"a": "— 24 Horas, TVN",
+"y": "2023, 3 min, en español",
+"d": "La nota del día en que se promulgó la Ley de Conciliación; explica qué derecho pidió Marco y qué promete la ley.",
+"u": "https://www.youtube.com/watch?v=7gttbdVZtUQ"
+},
+{
+"tipo": "Video",
+"t": "Testimonios de madres y padres cuidadores",
+"a": "— Defensoría de la Niñez",
+"y": "2021, 5 min, en español",
+"d": "Madres y padres cuentan lo que significa cuidar todos los días; pone voz a lo que no se ve en la oficina.",
+"u": "https://www.youtube.com/watch?v=7MuHKy7gkRk"
+},
+{
+"tipo": "Video",
+"t": "Autocuidado en personas cuidadoras",
+"a": "— Sana Mente, CNN Chile",
+"y": "2023, 5 min, en español",
+"d": "Por qué cuidar a quien cuida es esencial cuando un hijo tiene una discapacidad.",
+"u": "https://www.youtube.com/watch?v=UIaXz8pqq7Y"
+},
+{
+"tipo": "Libro",
+"t": "The Second Shift",
+"a": "— Arlie Russell Hochschild",
+"y": "1989",
+"d": "El clásico que mostró cómo el cuidado sigue después de la jornada pagada y casi siempre recae en una sola persona.",
+"u": "https://openlibrary.org/works/OL2627285W"
+},
+{
+"tipo": "Estudio",
+"t": "Cultural Schemas, Social Class, and the Flexibility Stigma",
+"a": "— Joan C. Williams, Mary Blair-Loy y Jennifer L. Berdahl",
+"y": "2013",
+"d": "Explica por qué quien pide flexibilidad para cuidar es visto como menos comprometido.",
+"u": "https://doi.org/10.1111/josi.12012"
+},
+{
+"tipo": "Estudio",
+"t": "Hybrid working from home improves retention without damaging performance",
+"a": "— Nicholas Bloom, Ruobing Han y James Liang",
+"y": "2024",
+"d": "El experimento que mostró que el trabajo híbrido no baja el rendimiento y reduce las renuncias.",
+"u": "https://doi.org/10.1038/s41586-024-07500-2"
+},
+{
+"tipo": "Informe",
+"t": "Perfiles de personas cuidadoras",
+"a": "— Ministerio de Desarrollo Social y Familia",
+"y": "ENDIDE 2022",
+"d": "Quiénes cuidan en Chile y con cuánta sobrecarga.",
+"u": "https://observatorio.ministeriodesarrollosocial.gob.cl/storage/docs/endide/Informe_ENDIDE_PersonasCuidadoras.pdf"
+}
+],
+"tags": [
+"#cuidados",
+"#autismo",
+"#conciliacion",
+"#trabajo",
+"#neurodiversidad",
+"#cuidadores",
+"#historias",
+"#teletrabajo",
+"#discapacidad",
+"#familias",
+"#saludmental",
+"#corresponsabilidad"
+],
+"historia": {
+"p": [
+"Claudio Muñoz Vergara es magíster en Dirección y Gestión Pública y papá de Emilia, que a los 13 años vive con un trastorno del espectro autista de nivel 3, diagnosticado a los 4. En julio de 2025 escribió a CIPER que llevaba dos años y medio sin trabajo: «NO PODEMOS TRABAJAR, no porque no queramos», sino porque las ofertas de trabajo híbrido o teletrabajo son muy escasas. Contó que a quienes cuidan les reconocen «empatía, amor, paciencia, responsabilidad», pero que «cuando solicitamos trabajo desaparecen». Pidió audiencias por la Ley de Lobby con autoridades de todos los niveles y con los 24 ministerios para que se publiquen ofertas laborales compatibles con el cuidado; la mayoría se las rechazó.",
+"La carta es de julio de 2025; antes de publicar el post 3, escribirle (por CIPER o LinkedIn) para pedirle permiso y saber cómo está hoy. Avisar también a Marco Gavilán antes de usar su carta en el post 1."
+],
+"src": "CIPER, carta «Perdiendo la inocencia: carta de un padre desempleado con una hija con TEA», Claudio Muñoz Vergara, 22 de julio de 2025: https://www.ciperchile.cl/2025/07/22/perdiendo-la-inocencia-carta-de-un-padre-desempleado-con-una-hija-con-tea/",
+"extra": ""
+},
+"ideas": [
+"Pregúntale a quien cuida qué horario le acomoda.",
+"No pongas reuniones a la hora de la salida.",
+"Cubre un turno o busca al niño un día.",
+"Propón en tu empresa una política para quienes cuidan."
+],
+"quePaso": [
+"El Mercurio publicó el 8 de diciembre de 2026 la carta «Castigado por cuidar a mi hijo», de Marco Gavilán Ceza. Cuenta que trabajó 19 años en la misma empresa y que en 2024 a su hijo mayor le diagnosticaron trastorno del espectro autista (TEA). Cada vez que el niño se descompensaba, él tenía que salir a apoyar a la madre y a ir al colegio. Pidió acogerse a la Ley 21.645, de conciliación de la vida personal, familiar y laboral: presentó a Recursos Humanos el diagnóstico y la credencial de discapacidad, y obtuvo tres días de teletrabajo a la semana. «Fui el único de mi unidad. Seis meses después, me despidieron», escribe.",
+"Gavilán sostiene que la ley es «una promesa a medias»: obliga al empleador a ofrecer teletrabajo a quienes cuidan, pero no da fuero ni un resguardo especial frente al despido a quien lo pide. Termina preguntando cuántos padres y madres de niños con discapacidad prefieren no pedirlo por miedo a correr la misma suerte. La Ley 21.645 se publicó en el Diario Oficial el 29 de diciembre de 2023 y obliga a ofrecer trabajo a distancia o teletrabajo, total o parcial, a quienes tienen a su cuidado a niños menores de 14 años o a personas con discapacidad o dependencia, cuando la naturaleza del trabajo lo permite; el empleador debe responder en 15 días."
+],
+"origen": "El Mercurio, Cuerpo A, pág. 2, carta «Castigado por cuidar a mi hijo», Marco Gavilán Ceza, 8 de diciembre de 2026. Ley 21.645, Biblioteca del Congreso Nacional: https://www.bcn.cl/leychile/navegar?idLey=21645 · Ley Fácil, «¿Se debe ofrecer teletrabajo a quienes cuidan a niños o personas con discapacidad?»: https://www.bcn.cl/portal/leyfacil/recurso/teletrabajo-para-cuidadores-y-cuidadoras",
+"iso": "2026-12-08"
+},
+{
+"id": "sin-trabajo",
+"post": "sin-trabajo-2026-12-08",
+"fecha": "Martes 8 de diciembre",
+"doc": "261208 Sin trabajo",
+"area": "trabajo",
+"areas": [
+"trabajo",
+"salud",
+"pobreza"
+],
+"kw": [
+"empleo",
+"trabajo",
+"capacitación",
+"oficio",
+"laboral",
+"salud mental",
+"cesant",
+"apoyo"
+],
+"titulo": "Sin trabajo, pero no solo",
+"img": "https://images.pexels.com/photos/7927339/pexels-photo-7927339.jpeg?auto=compress&cs=tinysrgb&w=1600",
+"img2": "https://images.pexels.com/photos/6624305/pexels-photo-6624305.jpeg?auto=compress&cs=tinysrgb&w=1600",
+"img3": "https://images.pexels.com/photos/31335985/pexels-photo-31335985.jpeg?auto=compress&cs=tinysrgb&w=1600",
+"orgs": [
+{
+"n": "Fundación Emplea",
+"d": "Fundación del Hogar de Cristo que desde 2011 apoya a personas excluidas del mercado laboral con activación laboral, cursos gratuitos de oficios y alianzas con empresas. Recibe postulaciones de personas y alianzas con empresas. Nacional.",
+"w": "https://fundacionemplea.cl",
+"ig": "https://www.instagram.com/empleafundacion/",
+"e": "activacionlaboral@fundacionemplea.cl"
+},
+{
+"n": "Bolsa Nacional de Empleo y OMIL",
+"d": "Bolsa de trabajo pública y oficinas municipales de intermediación laboral, con orientación y cursos gratuitos en cada comuna. Nacional.",
+"w": "https://www.bne.cl"
+},
+{
+"n": "Corporación Tálanton",
+"d": "Corporación sin fines de lucro que promueve el talento de las personas de 50 años o más y una Red de Empresas para Todas las Edades. Nacional.",
+"w": "https://talanton.cl",
+"e": "contacto@talanton.cl"
+},
+{
+"n": "Línea *4141 del Minsal",
+"d": "Atención gratuita y confidencial, las 24 horas, de psicólogos capacitados en crisis, para quien lo está pasando mal y para quien quiere ayudar a alguien. Nacional.",
+"w": "https://www.minsal.cl/linea-de-atencion-4141-no-estas-solo-no-estas-sola/"
+},
+{
+"n": "Hablemos de Todo · Injuv",
+"d": "Chat gratuito y anónimo de orientación en salud mental para jóvenes. Nacional.",
+"w": "https://hablemosdetodo.injuv.gob.cl"
+}
+],
+"bajada": "Quedarse sin trabajo no es solo un problema de plata. Con el empleo se van la rutina, los compañeros, el lugar en el mundo. Qué descubrió un estudio de hace casi cien años en un pueblo sin fábrica, qué muestra la evidencia sobre desempleo y salud mental, y por qué lo que más protege a quien busca trabajo es no buscarlo solo.",
+"noticia": "Sin trabajo, pero no solo: más de un millón de personas busca empleo y la espera también pesa en la salud mental",
+"blocks": [
+{
+"k": "p",
+"h": "En diciembre de 2026, más de un millón de personas en Chile busca trabajo y no lo encuentra, 170 mil más que un año antes. Más de 62 mil personas de 50 años o más llevan al menos un año buscando. Detrás de cada número hay alguien que se despierta sin un lugar adonde ir. La pregunta de fondo no es solo cuándo volverá el empleo, sino qué le pasa a una persona mientras lo espera, y qué pueden hacer quienes están cerca.",
+"src": "La Tercera, carta «Generación de empleo», Gonzalo Durán S. (U. de Chile y Fundación SOL), con datos del INE, 8 de diciembre de 2026: https://www.latercera.com/cartas-al-director/noticia/generacion-de-empleo/"
+},
+{
+"k": "dato",
+"d": "1",
+"h": "millón de personas desocupadas en Chile.",
+"src": "INE, citado por Gonzalo Durán en La Tercera, 8 de diciembre de 2026 (mismo enlace)."
+},
+{
+"k": "h",
+"h": "Cómo se descubrió: el pueblo donde se paró el tiempo"
+},
+{
+"k": "p",
+"h": "En 1930 cerró la fábrica textil de Marienthal, un pueblo cerca de Viena, y casi todas las familias quedaron sin trabajo. Un año después llegaron tres jóvenes investigadores, Marie Jahoda, Paul Lazarsfeld y Hans Zeisel. Esperaban encontrar rabia, protestas, organización. Encontraron otra cosa: apatía. La gente dejó de ir a la biblioteca aunque era gratis, dejó de leer el diario, dejó de participar en los clubes. Los hombres caminaban más lento por la calle y se detenían más veces. Muchos ya no usaban reloj: el tiempo había perdido forma.",
+"src": "Marie Jahoda, Paul Lazarsfeld y Hans Zeisel, «Die Arbeitslosen von Marienthal» (1933; en inglés, «Marienthal: The Sociography of an Unemployed Community»): https://openlibrary.org/works/OL21222290W"
+},
+{
+"k": "p",
+"h": "El estudio se volvió un clásico porque mostró algo que los números de desempleo no ven: que el trabajo organiza la vida entera, y que cuando falta, la vida se desarma de a poco, sin ruido."
+},
+{
+"k": "h",
+"h": "Qué da un trabajo, además del sueldo"
+},
+{
+"k": "p",
+"h": "Años después, Marie Jahoda ordenó lo que había visto en Marienthal. El trabajo, dijo, da un ingreso, pero también da cinco cosas que casi no notamos hasta que faltan: una estructura del día, contacto con personas fuera de la familia, la sensación de ser parte de un propósito común, una identidad («soy gasfíter», «soy profesora») y una razón para estar activo. Las llamó las funciones latentes del empleo.",
+"src": "Jahoda y otros, 1933 (mismo enlace)."
+},
+{
+"k": "p",
+"h": "Por eso el desempleo puede doler incluso cuando hay un seguro de cesantía o ahorros. Se pierde la conversación del almuerzo, el motivo para vestirse, la respuesta a la pregunta «¿y tú a qué te dedicas?». Y mientras más dura la búsqueda, más se nota."
+},
+{
+"k": "h",
+"h": "Lo que produce en la salud mental"
+},
+{
+"k": "p",
+"h": "La evidencia más completa la reunieron Karsten Paul y Klaus Moser, que analizaron 323 estudios de distintos países. Entre las personas desempleadas, el 34% tenía problemas de salud mental, como depresión o ansiedad, frente al 16% de las empleadas. Pero lo más importante fue la dirección: no es solo que las personas con problemas pierdan el trabajo, sino que perder el trabajo empeora la salud mental, y volver a trabajar la mejora.",
+"src": "Karsten I. Paul y Klaus Moser, «Unemployment impairs mental health: Meta-analyses», Journal of Vocational Behavior, 2009: https://doi.org/10.1016/j.jvb.2009.01.001"
+},
+{
+"k": "dato",
+"d": "34%",
+"h": "de las personas desempleadas tiene problemas de salud mental, frente al 16% de las empleadas.",
+"src": "Paul y Moser, 2009 (mismo enlace)."
+},
+{
+"k": "p",
+"h": "El daño fue mayor en el desempleo largo y en los países con menos protección social. Y hay un factor que agrava todo: la soledad. En Chile, el 52% de las personas dice sentirse solo al menos algunas veces, según la Encuesta Bicentenario UC 2026; entre los jóvenes, el 59%.",
+"src": "Paul y Moser, 2009; Encuesta Bicentenario UC 2026, citada por Matías González Tugas en La Tercera, 7 de diciembre de 2026: https://www.latercera.com/cartas-al-director/noticia/salud-mental-a-la-espera/"
+},
+{
+"k": "h",
+"h": "Por qué la ayuda que hay no alcanza"
+},
+{
+"k": "p",
+"h": "El seguro de cesantía cubre una parte del sueldo durante algunos meses, y después se termina. La atención de salud mental en el sistema público tiene listas largas: a octubre de 2026 había 23.257 consultas de psiquiatría adulto en espera, con una mediana de 214 días. El psiquiatra Matías González Tugas, decano de Medicina de la UDP, lo resume así:",
+"src": "Matías González Tugas, La Tercera, 7 de diciembre de 2026 (mismo enlace)."
+},
+{
+"k": "q",
+"h": "En salud mental, la espera puede terminar en una crisis que ya no da tiempo",
+"who": "Matías González Tugas, decano de Medicina UDP, en La Tercera, 2026"
+},
+{
+"k": "p",
+"h": "Por eso propone reforzar la atención primaria y su trabajo en los barrios, donde el desempleo y la soledad pueden detectarse antes. Los economistas discuten las causas del desempleo y las soluciones: Gonzalo Durán, de Fundación SOL, pide generar empleo directo y más protección social; Juan Pablo Swett, de la Multigremial Nacional, culpa a políticas que encarecen contratar. Pero mientras esa discusión sigue, la persona cesante vive sus días ahora.",
+"src": "La Tercera, 7 y 8 de diciembre de 2026; El Mercurio, Cuerpo A, pág. 2, carta «Recién vamos en 42», 8 de diciembre de 2026."
+},
+{
+"k": "h",
+"h": "Qué marca la diferencia"
+},
+{
+"k": "p",
+"h": "Volver a trabajar es lo que más ayuda, y en eso la capacitación y los contactos importan. Pero mientras se busca, lo que protege es lo mismo que Marienthal mostró que se pierde: estructura, contacto, propósito. Las personas que mantienen una rutina, que siguen viendo a otros y que sienten que están avanzando en algo, como un curso, sufren menos. Por eso los programas que acompañan la búsqueda, y no solo entregan una lista de avisos, funcionan mejor.",
+"src": "Paul y Moser, 2009 (mismo enlace); Jahoda y otros, 1933 (mismo enlace)."
+},
+{
+"k": "p",
+"h": "La historia de Kelly Carrillo lo muestra en chico. Llegó desde Venezuela en 2019, postuló a bancos sin respuesta y quedó, en sus palabras, «súper decepcionada de la vida». Un dato en un grupo de WhatsApp la llevó a un curso gratuito de Fundación Emplea, y de ahí a ser la primera seleccionada, entre más de 300, para un trabajo en una cervecería. No la salvó un programa abstracto: la salvó un dato que alguien compartió y un lugar que la acompañó.",
+"src": "La Tercera, «Pandemia: relato de excluidos», 9 de marzo de 2021: https://www.latercera.com/piensa-digital/noticia/pandemia-relato-de-excluidos/1017286/"
+},
+{
+"k": "q",
+"h": "Estaba súper decepcionada de la vida",
+"who": "Kelly Carrillo, en La Tercera, 2021"
+},
+{
+"k": "p",
+"h": "Y cuando el desánimo se vuelve desesperanza, hay ayuda inmediata: la línea *4141 del Minsal atiende gratis, las 24 horas, a quien está pasando por una crisis y a quien quiere ayudar a alguien.",
+"src": "Ministerio de Salud, Línea *4141: https://www.minsal.cl/linea-de-atencion-4141-no-estas-solo-no-estas-sola/"
+},
+{
+"k": "h",
+"h": "Qué significa para Chile hoy"
+},
+{
+"k": "p",
+"h": "Con más de un millón de personas buscando trabajo, casi todos conocemos a alguien que está en esa espera: un vecino, una tía, un compañero de curso. La economía decidirá cuándo vuelve el empleo. Pero si esa espera se vive solo o acompañado depende también de quienes están cerca: de un mensaje que pregunta cómo estás, de un dato que se pasa, de una empresa que abre un cupo.",
+"src": "La Tercera, 8 de diciembre de 2026 (mismo enlace)."
+}
+],
+"mas": [
+{
+"tipo": "Video",
+"t": "Salud mental: efectos psicológicos por alta tasa de desempleo en Chile",
+"a": "— Canal 9 BioBío TV",
+"y": "2026, 12 min, en español",
+"d": "Un programa de Concepción que conversa sobre cómo el desempleo afecta el ánimo y la salud mental de quienes lo viven; es la pregunta de esta historia.",
+"u": "https://www.youtube.com/watch?v=R36OCbdLvA4"
+},
+{
+"tipo": "Video",
+"t": "Why we all need to practice emotional first aid",
+"a": "— Guy Winch, TEDx",
+"y": "2014, 17 min, en inglés con subtítulos en español",
+"d": "El psicólogo explica que el rechazo, el fracaso y la soledad son heridas que hay que cuidar; ayuda a entender lo que pasa por dentro después de muchas postulaciones sin respuesta.",
+"u": "https://www.ted.com/talks/guy_winch_why_we_all_need_to_practice_emotional_first_aid"
+},
+{
+"tipo": "Video",
+"t": "Qué hacer con la cesantía ilustrada en Chile: suman jóvenes con título, pero sin empleo",
+"a": "— 24 Horas, TVN",
+"y": "2026, 13 min, en español",
+"d": "Jóvenes profesionales que no encuentran trabajo; muestra que el desempleo también toca a quienes hicieron todo «como se debía».",
+"u": "https://www.youtube.com/watch?v=O9W1X3aFeOo"
+},
+{
+"tipo": "Libro",
+"t": "Marienthal: The Sociography of an Unemployed Community",
+"a": "— Marie Jahoda, Paul Lazarsfeld y Hans Zeisel",
+"y": "1933",
+"d": "El estudio fundador sobre lo que el desempleo le hace a una comunidad.",
+"u": "https://openlibrary.org/works/OL21222290W"
+},
+{
+"tipo": "Estudio",
+"t": "Unemployment impairs mental health: Meta-analyses",
+"a": "— Karsten I. Paul y Klaus Moser",
+"y": "2009",
+"d": "La revisión de 323 estudios que mostró que el desempleo daña la salud mental y que volver a trabajar la mejora.",
+"u": "https://doi.org/10.1016/j.jvb.2009.01.001"
+},
+{
+"tipo": "Reportaje",
+"t": "Pandemia: relato de excluidos",
+"a": "— La Tercera",
+"y": "2021",
+"d": "Historias de personas que volvieron a trabajar después de capacitarse en Fundación Emplea.",
+"u": "https://www.latercera.com/piensa-digital/noticia/pandemia-relato-de-excluidos/1017286/"
+}
+],
+"tags": [
+"#desempleo",
+"#saludmental",
+"#trabajo",
+"#comunidad",
+"#empleo",
+"#capacitacion",
+"#oficios",
+"#historias",
+"#migrantes",
+"#soledad",
+"#cesantia",
+"#prevenciondelsuicidio"
+],
+"historia": {
+"p": [
+"Kelly Carrillo nació en Caracas, estudió comercio internacional y trabajó en bancos en Venezuela. Llegó a Chile en 2019, con su hija de un año y su pareja; al principio no tenían ni cama. Postuló a instituciones financieras sin respuesta, trabajó de garzona y llegó hasta la tercera entrevista para un puesto en un banco, sin quedar: «Ahí estaba como súper decepcionada de la vida», contó. Por un grupo de WhatsApp supo de un curso gratuito de Fundación Emplea. Se capacitó en plena cuarentena, en clases en línea, y entre más de 300 postulantes fue la primera seleccionada para trabajar como operaria en una cervecería. «Me siento bastante satisfecha», dijo."
+],
+"src": "La Tercera, «Pandemia: relato de excluidos», 9 de marzo de 2021: https://www.latercera.com/piensa-digital/noticia/pandemia-relato-de-excluidos/1017286/",
+"extra": ""
+},
+"ideas": [
+"Escríbele a alguien que quedó sin trabajo.",
+"Pasa los datos de empleo que te lleguen.",
+"Revisa su currículum o practica una entrevista.",
+"Abre en tu empresa un cupo para alguien que vuelve."
+],
+"quePaso": [
+"La Tercera publicó el 8 de diciembre de 2026 la carta «Generación de empleo», de Gonzalo Durán S., académico de la Universidad de Chile y economista de Fundación SOL. Con cifras del INE, escribe que Chile registra «más de un millón de desocupados, 170 mil más que hace un año»; que otros 818 mil ocupados también buscan empleo; que hay 93 mil desalentados que dejaron de buscar por falta de oportunidades y 690 mil subempleados. Agrega que «más de 62 mil desocupados de 50 años o más llevan al menos un año buscando empleo y 37 mil llevan dos años o más», y pregunta de qué viven cuando se agota el Seguro de Cesantía. El mismo día, en El Mercurio, Juan Pablo Swett, presidente de la Multigremial Nacional, advirtió en la carta «Recién vamos en 42» que el desempleo seguirá al alza.",
+"La víspera, La Tercera había publicado «Salud mental a la espera», de Matías González Tugas, psiquiatra y decano de la Facultad de Medicina de la UDP. Parte de un hecho del 30 de noviembre de 2026: un hombre de 32 años que llevaba cinco meses cesante se hizo daño gravemente frente a La Moneda porque «quería desesperadamente ser escuchado». González recuerda que a octubre había 23.257 consultas de psiquiatría adulto en espera, con una mediana de 214 días, y que según la Encuesta Bicentenario UC 2026 el 52% de los chilenos se siente solo al menos algunas veces (59% entre los jóvenes). Propone reforzar la atención primaria y su trabajo comunitario, «donde el desempleo y la soledad pueden detectarse antes»."
+],
+"origen": "La Tercera, carta «Generación de empleo», Gonzalo Durán S., 8 de diciembre de 2026: https://www.latercera.com/cartas-al-director/noticia/generacion-de-empleo/ · La Tercera, carta «Salud mental a la espera», Matías González Tugas, 7 de diciembre de 2026: https://www.latercera.com/cartas-al-director/noticia/salud-mental-a-la-espera/ · El Mercurio, Cuerpo A, pág. 2, carta «Recién vamos en 42», Juan Pablo Swett, 8 de diciembre de 2026.",
+"iso": "2026-12-08"
+},
+{
+"id": "jovenes-y-mayores",
+"post": "jovenes-mayores-2026-12-08",
+"fecha": "Martes 8 de diciembre",
+"doc": "261208 Jovenes y mayores",
+"area": "mayores",
+"areas": [
+"mayores"
+],
+"kw": [
+"mayor",
+"acompañ",
+"soledad",
+"voluntari",
+"intergener",
+"hogar",
+"envejec",
+"visita"
+],
+"titulo": "Lo que la edad no quita",
+"img": "https://images.pexels.com/photos/9987366/pexels-photo-9987366.jpeg?auto=compress&cs=tinysrgb&w=1600",
+"img2": "https://images.pexels.com/photos/5585289/pexels-photo-5585289.jpeg?auto=compress&cs=tinysrgb&w=1600",
+"img3": "https://images.pexels.com/photos/6838549/pexels-photo-6838549.jpeg?auto=compress&cs=tinysrgb&w=1600",
+"orgs": [
+{
+"n": "Fundación Amanoz",
+"d": "Desde 2000 acompaña por teléfono y en persona a personas mayores contra la soledad no deseada; su programa Vincula + Edades une a voluntarios de 18 a 40 años con personas mayores de 60. Se postula con «Quiero ser voluntario»; hay entrevista y capacitación. Región Metropolitana, Rancagua y Coyhaique.",
+"w": "https://www.amanoz.cl/voluntariado/",
+"ig": "https://www.instagram.com/fundacionamanoz/",
+"e": "oficina@amanoz.cl"
+},
+{
+"n": "Fundación Las Rosas",
+"d": "28 hogares para personas mayores de escasos recursos, con más de 2.200 residentes. Recibe voluntarios, donaciones y visitas de colegios. Nacional.",
+"w": "https://www.fundacionlasrosas.cl/voluntariado/",
+"e": "info@flrosas.cl"
+},
+{
+"n": "Fundación Conecta Mayor UC",
+"d": "Inclusión digital y social de las personas mayores, con talleres y un voluntariado. Recibe socios. Nacional.",
+"w": "https://conectamayor.cl",
+"ig": "https://www.instagram.com/conectamayor/",
+"e": "voluntariado@conectamayor.cl"
+}
+],
+"bajada": "Siete de cada diez jóvenes en Chile creen que las personas mayores ya no pueden valerse solas, aunque casi ocho de cada diez sí pueden. Ese error no nace de la maldad, sino de la distancia. Qué dice la psicología sobre los prejuicios y el contacto, qué mostró un estudio chileno con jóvenes voluntarios y por qué el encuentro entre generaciones le hace bien a los dos lados.",
+"noticia": "Lo que la edad no quita: siete de cada diez jóvenes creen que las personas mayores ya no pueden valerse solas",
+"blocks": [
+{
+"k": "p",
+"h": "La 8.ª Encuesta Nacional de Inclusión y Exclusión Social de las Personas Mayores, de la Universidad de Chile y Senama, preguntó a mil personas cómo ven la vejez. Según la carta de Fundación Las Rosas que la citó, el 72% de los jóvenes de 18 a 25 años cree que las personas mayores ya no pueden valerse por sí mismas. Al mismo tiempo, Senama recuerda que casi el 80% de ellas es autovalente. La pregunta es por qué una generación imagina a la otra tan distinta de como es, y qué se puede hacer para acortar esa distancia.",
+"src": "La Tercera, carta «Cómo vemos a las personas mayores», Edgardo Fuenzalida Rojas (Fundación Las Rosas), 8 de diciembre de 2026: https://www.latercera.com/cartas-al-director/noticia/como-vemos-a-las-personas-mayores/"
+},
+{
+"k": "dato",
+"d": "72%",
+"h": "de los jóvenes de 18 a 25 años cree que las personas mayores ya no pueden valerse solas.",
+"src": "8.ª Encuesta de Inclusión y Exclusión Social de las Personas Mayores (U. de Chile y Senama), citada en La Tercera, 8 de diciembre de 2026."
+},
+{
+"k": "h",
+"h": "Qué se sabe de cómo miramos la vejez"
+},
+{
+"k": "p",
+"h": "Los primeros resultados de la encuesta, de septiembre de 2025, dibujan un país que le teme a envejecer. Las emociones que más despierta la vejez son el miedo (35,3%) y la tristeza (19,1%); el 72,3% cree que con los años baja la satisfacción con la vida, y el 42,1% piensa que su propia vejez será peor que las etapas anteriores. El 68,5% opina que los aportes de las personas mayores no se aprovechan.",
+"src": "Radio Universidad de Chile, «Miedo y tristeza como emociones predominantes: estudio advierte percepciones negativas sobre la vejez», 26 de septiembre de 2025: https://radio.uchile.cl/2025/09/26/miedo-y-tristeza-como-emociones-predominantes-estudio-advierte-percepciones-negativas-sobre-la-vejez/"
+},
+{
+"k": "p",
+"h": "La psicóloga Daniela Thumala, de la Universidad de Chile, que ha estudiado estas percepciones por años, lo resume así: la ciudadanía mira la vejez como deterioro y dependencia, «siendo que la mayoría de los adultos mayores en Chile no es dependiente, es autónoma».",
+"src": "Daniela Thumala en «Última Mirada», CNN Chile, 2022: https://www.youtube.com/watch?v=Go2b13CAq9o"
+},
+{
+"k": "q",
+"h": "La mayoría de los adultos mayores en Chile no es dependiente, es autónoma",
+"who": "Daniela Thumala, psicóloga de la Universidad de Chile, en CNN Chile, 2022"
+},
+{
+"k": "h",
+"h": "Qué es el edadismo"
+},
+{
+"k": "p",
+"h": "A esa mirada se le llama edadismo: los estereotipos, prejuicios y discriminaciones por la edad. Tiene una particularidad que lo distingue de otros prejuicios, como explica la escritora Ashton Applewhite: es el único dirigido contra un grupo al que todos, si tenemos suerte, vamos a pertenecer. Por eso daña dos veces: a las personas mayores de hoy y a los jóvenes que, al crecer con miedo a envejecer, llegan peor preparados a su propia vejez.",
+"src": "Ashton Applewhite, «Let's end ageism», TED, 2017: https://www.ted.com/talks/ashton_applewhite_let_s_end_ageism"
+},
+{
+"k": "h",
+"h": "Por qué pasa: la distancia"
+},
+{
+"k": "p",
+"h": "En 1954 el psicólogo Gordon Allport, de la Universidad de Harvard, propuso una idea simple: muchos prejuicios se sostienen porque los grupos no se conocen. Si personas de grupos distintos se encuentran en condiciones de igualdad, con un objetivo común y con tiempo, los estereotipos tienden a bajar. La llamó la hipótesis del contacto.",
+"src": "Gordon W. Allport, «The Nature of Prejudice», 1954: https://openlibrary.org/works/OL3420407W"
+},
+{
+"k": "p",
+"h": "Medio siglo después, Thomas Pettigrew y Linda Tropp la pusieron a prueba con 515 estudios de todo el mundo. El contacto reducía el prejuicio en casi todos los casos, y más cuando se daba en las condiciones que Allport había descrito. El mecanismo principal no era aprender datos, sino bajar la ansiedad frente al otro y aprender a ponerse en su lugar.",
+"src": "Thomas F. Pettigrew y Linda R. Tropp, «A meta-analytic test of intergroup contact theory», Journal of Personality and Social Psychology, 2006: https://doi.org/10.1037/0022-3514.90.5.751"
+},
+{
+"k": "p",
+"h": "Hoy muchos jóvenes casi no conversan con personas mayores fuera de su familia. Las ciudades, los trabajos y hasta las redes sociales separan a las generaciones. Sin ese contacto, la imagen de la vejez se arma con lo que se ve de lejos: la fila del consultorio, la noticia de una persona mayor sola."
+},
+{
+"k": "h",
+"h": "La evidencia: qué funciona contra el edadismo"
+},
+{
+"k": "p",
+"h": "En 2019, un equipo encabezado por David Burnes, de la Universidad de Toronto, revisó 63 estudios sobre intervenciones para reducir el edadismo. Encontró que tanto la educación sobre la vejez como el contacto entre generaciones mejoran las actitudes, y que lo más efectivo es combinarlos: conocer a personas mayores reales y, a la vez, aprender sobre lo que de verdad es envejecer.",
+"src": "David Burnes y otros, «Interventions to Reduce Ageism Against Older Adults: A Systematic Review and Meta-Analysis», American Journal of Public Health, 2019: https://doi.org/10.2105/AJPH.2019.305123"
+},
+{
+"k": "p",
+"h": "En Chile hay evidencia propia. Beatriz Urrutia (Universidad Autónoma de Chile), Diana León (UC Christus), Camila Dávila (Fundación Amanoz) y Natalia Rojas midieron, con un cuestionario de estereotipos sobre la vejez, a jóvenes voluntarios antes y después de participar en un programa de acompañamiento telefónico a personas mayores en Renca, Paine y Melipilla. Los prejuicios bajaron de forma significativa en la mayoría, sin importar la edad, el sexo, los estudios o si antes habían tenido experiencia con personas mayores.",
+"src": "Beatriz Urrutia, Diana León, Camila Dávila y Natalia Rojas, «Disminución de estereotipos negativos sobre la vejez en jóvenes voluntarios», Anales en Gerontología, 2026: https://doi.org/10.15517/wgxbbn98"
+},
+{
+"k": "h",
+"h": "Qué produce el encuentro, en los dos lados"
+},
+{
+"k": "p",
+"h": "El contacto no solo cambia al joven. Para muchas personas mayores, una llamada semanal es la diferencia entre el aislamiento y la compañía. Fundación Amanoz midió el riesgo de aislamiento social de quienes participaron en su acompañamiento telefónico: en Coyhaique, en 2024, bajó de 85% a 49%; en la Región Metropolitana, en 2025, de 48,4% a 27,4%.",
+"src": "G5noticias, «Acompañamiento telefónico semanal logra disminuir hasta en 36 puntos el riesgo de aislamiento en personas mayores», 23 de noviembre de 2026: https://g5noticias.cl/2026/11/23/acompanamiento-telefonico-semanal-logra-disminuir-hasta-en-36-puntos-el-riesgo-de-aislamiento-en-personas-mayores/"
+},
+{
+"k": "dato",
+"d": "36",
+"h": "puntos bajó el riesgo de aislamiento de personas mayores acompañadas por teléfono en Coyhaique.",
+"src": "Fundación Amanoz, en G5noticias, 2026 (mismo enlace)."
+},
+{
+"k": "p",
+"h": "Samuel González, voluntario de Amanoz desde la pandemia, lo cuenta desde el otro lado: empezó llamando a Hortensia para acompañarla en el encierro, casi 60 años los separan, y la relación siguió. «El beneficiado he sido yo», dice.",
+"src": "G5noticias, 23 de noviembre de 2026 (mismo enlace)."
+},
+{
+"k": "q",
+"h": "Originalmente empecé llamándola para acompañarla durante el encierro. Sin embargo, el beneficiado he sido yo",
+"who": "Samuel González, voluntario de Fundación Amanoz, en G5noticias, 2026"
+},
+{
+"k": "h",
+"h": "Por qué la situación actual no alcanza"
+},
+{
+"k": "p",
+"h": "El 84% de los encuestados cree que Chile está poco o nada preparado para el envejecimiento, y el 56,7% piensa que el cuidado de las personas mayores es responsabilidad de las familias. Pero muchas personas mayores no tienen familia cerca: el 23% vive sola. Para ellas, si la mirada del resto de la sociedad no cambia, no queda nadie.",
+"src": "Radio Universidad de Chile, 26 de septiembre de 2025 (mismo enlace); VI Encuesta Nacional de Calidad de Vida en la Vejez, citada en G5noticias, 2026 (mismo enlace)."
+},
+{
+"k": "h",
+"h": "Qué significa para Chile hoy"
+},
+{
+"k": "p",
+"h": "Chile envejece rápido: en 2035, una de cada cinco personas tendrá 65 años o más. Los jóvenes de hoy serán las personas mayores de 2070. Cómo miren hoy la vejez definirá cómo la vivan ellos mismos y cómo traten a sus padres y abuelos. La evidencia es clara en algo alentador: el prejuicio no es un destino. Baja cuando las generaciones se conocen, y para eso basta, a veces, una llamada a la semana.",
+"src": "proyecciones del INE, citadas en G5noticias, 2026 (mismo enlace); Urrutia y otros, 2026 (mismo enlace)."
+}
+],
+"mas": [
+{
+"tipo": "Video",
+"t": "Let's end ageism",
+"a": "— Ashton Applewhite, TED",
+"y": "2017, 11 min, en inglés con subtítulos en español",
+"d": "La escritora explica que el edadismo es el único prejuicio contra un grupo al que todos vamos a pertenecer; pone nombre a lo que muestra la encuesta.",
+"u": "https://www.ted.com/talks/ashton_applewhite_let_s_end_ageism"
+},
+{
+"tipo": "Video",
+"t": "Ps. Daniela Thumala: \"La mayoría de los adultos mayores en Chile son autónomos",
+"a": "— Última Mirada, CNN Chile",
+"y": "2022, 26 min, en español",
+"d": "La investigadora de la U. de Chile conversa sobre cómo vemos a las personas mayores y por qué esa mirada no calza con la realidad.",
+"u": "https://www.youtube.com/watch?v=Go2b13CAq9o"
+},
+{
+"tipo": "Video",
+"t": "Voluntariado de acompañamiento telefónico AMANOZ",
+"a": "— Fundación Amanoz",
+"y": "2022, 1 min, en español",
+"d": "La invitación a ser voluntario telefónico; muestra lo simple que es empezar.",
+"u": "https://www.youtube.com/watch?v=PhYwMwD-VHQ"
+},
+{
+"tipo": "Libro",
+"t": "This Chair Rocks: A Manifesto Against Ageism",
+"a": "— Ashton Applewhite",
+"y": "2016",
+"d": "Desarma con humor los mitos sobre la vejez.",
+"u": "https://openlibrary.org/works/OL20042595W"
+},
+{
+"tipo": "Libro",
+"t": "The Nature of Prejudice",
+"a": "— Gordon W. Allport",
+"y": "1954",
+"d": "El libro donde nació la hipótesis del contacto.",
+"u": "https://openlibrary.org/works/OL3420407W"
+},
+{
+"tipo": "Estudio",
+"t": "Disminución de estereotipos negativos sobre la vejez en jóvenes voluntarios",
+"a": "— Beatriz Urrutia y otros",
+"y": "2026",
+"d": "El estudio chileno que mostró que acompañar a una persona mayor baja los prejuicios.",
+"u": "https://doi.org/10.15517/wgxbbn98"
+},
+{
+"tipo": "Estudio",
+"t": "Interventions to Reduce Ageism Against Older Adults",
+"a": "— David Burnes y otros",
+"y": "2019",
+"d": "La revisión de 63 estudios que mostró qué funciona contra el edadismo.",
+"u": "https://doi.org/10.2105/AJPH.2019.305123"
+}
+],
+"tags": [
+"#personasmayores",
+"#edadismo",
+"#intergeneracional",
+"#voluntariado",
+"#historias",
+"#soledad",
+"#buentrato",
+"#vejez",
+"#acompanamiento",
+"#jovenes",
+"#envejecimiento"
+],
+"historia": {
+"p": [
+"Samuel González empezó como voluntario de Fundación Amanoz durante la pandemia, llamando por teléfono a Hortensia para acompañarla en el encierro. «A pesar de que nos separan casi 60 años, hemos construido una relación que se ha mantenido con el tiempo», contó en noviembre de 2026. «Hortensia me ha enseñado de la vida con una sabiduría y una perspectiva que, a mis 25 años, jamás habría tenido. Originalmente empecé llamándola para acompañarla durante el encierro. Sin embargo, el beneficiado he sido yo». En la misma nota, Elsa Villarroel, de 79 años, de Rancagua, dice de su voluntario: «Para mí, él es mi ángel de la guarda que siempre está»."
+],
+"src": "G5noticias, «Acompañamiento telefónico semanal logra disminuir hasta en 36 puntos el riesgo de aislamiento en personas mayores», 23 de noviembre de 2026: https://g5noticias.cl/2026/11/23/acompanamiento-telefonico-semanal-logra-disminuir-hasta-en-36-puntos-el-riesgo-de-aislamiento-en-personas-mayores/",
+"extra": ""
+},
+"ideas": [
+"Pide a una persona mayor que te enseñe algo.",
+"Llámala una vez a la semana.",
+"Hazte voluntario telefónico en una fundación.",
+"Organiza con tu curso o equipo visitas a un hogar."
+],
+"quePaso": [
+"La Tercera publicó el 8 de diciembre de 2026 la carta «Cómo vemos a las personas mayores», de Edgardo Fuenzalida Rojas, gerente general de Fundación Las Rosas. Cita la 8.ª Encuesta Nacional de Inclusión y Exclusión Social de las Personas Mayores (Universidad de Chile y Senama): el 72% de los jóvenes de 18 a 25 años cree que las personas mayores ya no pueden valerse por sí mismas, el 85% las ve marginadas y el 69% estima que su aporte se aprovecha poco o nada. «Reconocemos su exclusión, pero las miramos desde sus limitaciones, no desde su experiencia», escribe. Añade que el 84% cree que Chile está poco o nada preparado para el envejecimiento, pero el 57% atribuye su bienestar a las familias, lo que olvida a quienes no tienen redes. Cierra: «La verdadera medida de cuánto las valoramos no está solo en cómo las miramos, sino en lo que estamos dispuestos a hacer por ellas».",
+"La encuesta se aplicó entre el 20 de febrero y el 6 de marzo de 2025 a mil personas de 18 años y más. Sus primeros resultados, difundidos por la Universidad de Chile en septiembre de 2025, mostraron además que el 72,3% cree que con los años baja la satisfacción con la vida y que las emociones que más despierta la vejez son el miedo (35,3%) y la tristeza (19,1%)."
+],
+"origen": "La Tercera, carta «Cómo vemos a las personas mayores», Edgardo Fuenzalida Rojas, 8 de diciembre de 2026: https://www.latercera.com/cartas-al-director/noticia/como-vemos-a-las-personas-mayores/ · Radio Universidad de Chile, «Miedo y tristeza como emociones predominantes: estudio advierte percepciones negativas sobre la vejez», 26 de septiembre de 2025: https://radio.uchile.cl/2025/09/26/miedo-y-tristeza-como-emociones-predominantes-estudio-advierte-percepciones-negativas-sobre-la-vejez/",
+"iso": "2026-12-08"
+},
 {
 "id": "calor-en-la-escuela",
 "post": "patios-calor-2026-12-07",
