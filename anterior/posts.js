@@ -4931,7 +4931,277 @@ Cada vez que le compras a alguien como Elizabeth, ese sueño queda más cerca. �
    "note": "Sticker de enlace a la historia en la web (Personas mayores → Buen trato y edadismo)."
   }
  ]
-}
+},
+
+/* ===== Miércoles 9 de diciembre de 2026 ===== */
+{
+  "id": "duelo-hijo-2026-12-09",
+  "fecha": "2026-12-09",
+  "dia": "Mié 9 dic",
+  "hl": "Salud mental",
+  "titulo": "Cuando muere un hijo",
+  "sub": "El Mercurio, Cuerpo A, pág. 2, carta «En el duelo no hay privilegiados», Dania Ulloa, Nicole Yazigi, Sophie Resano, Paulina Espinoza y Cecilia Edwards, 9 de diciembre de 2026",
+  "tema": "salud-mental",
+  "subtema": "acompanar-a-quien-lo-esta-pasando-mal",
+  "publicar": true,
+  "posts": [
+   {
+    "tipo": "La noticia",
+    "slides": [
+     {
+      "c": "photo",
+      "img": "https://images.pexels.com/photos/8871546/pexels-photo-8871546.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "pos": "50% 50%",
+      "tint": 1,
+      "h": "<div class=\"k\">Si pierdes a tu pareja, eres viuda.</div><div class=\"gap\"></div><div class=\"k\">Si pierdes a tus padres, huérfano.</div><div class=\"gap\"></div><div class=\"m\">Si pierdes a un hijo, no hay palabra.</div><div class=\"swipe\">→</div>"
+     },
+     {
+      "c": "cream",
+      "h": "<div class=\"eb\">Una carta</div><div class=\"m\">Cinco madres que perdieron a un hijo escribieron a El Mercurio en diciembre de 2026.</div><div class=\"gap\"></div><div class=\"qt\">«Hablar del duelo en voz alta no es un espectáculo: es un acto de generosidad».</div>"
+     },
+     {
+      "c": "ink",
+      "h": "<div class=\"m\">Dicen que los pódcast, las entrevistas y las conversaciones sobre la muerte las sostuvieron.</div><div class=\"gap\"></div><div class=\"k\">Les recordaron que no estaban solas.</div>"
+     },
+     {
+      "c": "white",
+      "h": "<div class=\"num\">10 días</div><div class=\"gap\"></div><div class=\"m\">de permiso da la ley por la muerte de un hijo.</div><div class=\"gap\"></div><div class=\"s\">Código del Trabajo, art. 66.</div><div class=\"gap\"></div><div class=\"m\">El duelo dura mucho más. Ahí entran los demás.</div>"
+     },
+     {
+      "c": "orange",
+      "h": "<div class=\"eb\">Haz esto hoy</div><div class=\"m\">Escríbele a alguien que perdió a un hijo. Nombra a su hijo por su nombre.</div>"
+     },
+     {
+      "c": "blue",
+      "h": "<div class=\"k\">El silencio no protege a nadie.</div><div class=\"gap\"></div><div class=\"m o\">Grupos de madres y padres que acompañan: link en la bio.</div>"
+     }
+    ],
+    "cap": "Si pierdes a tu pareja, eres viuda. Si pierdes a tus padres, huérfano. Si pierdes a un hijo, no hay palabra.\n\nCinco madres que perdieron a un hijo escribieron a El Mercurio en diciembre de 2026 para defender los espacios donde se habla del duelo: «Hablar del duelo en voz alta no es un espectáculo: es un acto de generosidad». Contaron que escuchar a otros las sostuvo y les recordó que no estaban solas.\n\nLa ley da 10 días de permiso por la muerte de un hijo (Código del Trabajo, art. 66). El duelo dura mucho más. Ahí entramos los demás.\n\nHaz esto hoy: escríbele a alguien que perdió a un hijo. Nombra a su hijo por su nombre.\n\nEl silencio no protege a nadie. Grupos de madres y padres que acompañan, en el link de la bio.\n\n#duelo #saludmental #acompañar #MásUno"
+   },
+   {
+    "tipo": "Ideas",
+    "slides": [
+     {
+      "c": "photo",
+      "img": "https://images.pexels.com/photos/6670097/pexels-photo-6670097.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "pos": "50% 35%",
+      "tint": 1,
+      "h": "<div class=\"eb\">Acompañar un duelo</div><div class=\"k\">3 frases que duelen.</div><div class=\"gap\"></div><div class=\"m\">Y 4 cosas que sí ayudan.</div><div class=\"swipe\">→</div>"
+     },
+     {
+      "c": "ink",
+      "h": "<div class=\"eb\">No ayuda</div><div class=\"m\">«El tiempo lo cura todo».</div><div class=\"gap\"></div><div class=\"m\">«Tienes que ser fuerte».</div><div class=\"gap\"></div><div class=\"m\">«Por lo menos tienes otros hijos».</div>"
+     },
+     {
+      "c": "cream",
+      "h": "<div class=\"num\">1</div><div class=\"k\">Nombra a su hijo.</div><div class=\"gap\"></div><div class=\"m\">Que alguien más lo recuerde es un regalo, no una herida.</div>"
+     },
+     {
+      "c": "white",
+      "h": "<div class=\"num\">2</div><div class=\"k\">Lleva comida. Haz un trámite.</div><div class=\"gap\"></div><div class=\"m\">Ofrecer «lo que necesites» obliga a pedir. Mejor llega con algo concreto.</div>"
+     },
+     {
+      "c": "cream",
+      "h": "<div class=\"num\">3</div><div class=\"k\">Anota su cumpleaños.</div><div class=\"gap\"></div><div class=\"m\">Las fechas pesan años después. Ese día, escribe.</div>"
+     },
+     {
+      "c": "orange",
+      "h": "<div class=\"num\">4</div><div class=\"k\">Sigue ahí cuando todos se van.</div><div class=\"gap\"></div><div class=\"m\">Al mes, a los seis meses, al año.</div>"
+     },
+     {
+      "c": "blue",
+      "h": "<div class=\"k\">No hay frase que arregle el dolor. Hay presencia.</div><div class=\"gap\"></div><div class=\"m o\">Dónde acompañan a madres y padres en duelo: link en la bio.</div>"
+     }
+    ],
+    "cap": "Acompañar un duelo: 3 frases que duelen y 4 cosas que sí ayudan.\n\nNo ayuda: «el tiempo lo cura todo», «tienes que ser fuerte», «por lo menos tienes otros hijos».\n\nSí ayuda:\n1. Nombra a su hijo. Que alguien más lo recuerde es un regalo, no una herida.\n2. Lleva comida o haz un trámite. «Lo que necesites» obliga a pedir; mejor llega con algo concreto.\n3. Anota su cumpleaños. Las fechas pesan años después.\n4. Sigue ahí cuando todos se van: al mes, a los seis meses, al año.\n\nNo hay frase que arregle el dolor. Hay presencia. Dónde acompañan a madres y padres en duelo, en el link de la bio.\n\n#duelo #acompañar #saludmental #MásUno"
+   },
+   {
+    "tipo": "Una historia",
+    "slides": [
+     {
+      "c": "photo",
+      "img": "https://images.pexels.com/photos/6874550/pexels-photo-6874550.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "pos": "70% 30%",
+      "tint": 1,
+      "h": "<div class=\"eb\">Una historia</div><div class=\"qt\">«Decidí devolver todo ese amor».</div><div class=\"gap\"></div><div class=\"s\">Sonia Montero, Renacer La Serena.</div><div class=\"swipe\">→</div>"
+     },
+     {
+      "c": "cream",
+      "h": "<div class=\"m\">Sonia perdió a su hijo Axel.</div><div class=\"gap\"></div><div class=\"k\">Llegó a Renacer, un grupo de madres y padres en duelo.</div>"
+     },
+     {
+      "c": "ink",
+      "h": "<div class=\"m\">Ahí encontró fuerza para salir adelante.</div><div class=\"gap\"></div><div class=\"k\">Y se quedó, para acompañar a los que venían después.</div>"
+     },
+     {
+      "c": "white",
+      "h": "<div class=\"num\">+20 años</div><div class=\"gap\"></div><div class=\"m\">fue monitora del grupo en La Serena. Hoy tiene 80.</div><div class=\"gap\"></div><div class=\"s\">FM Plus, diciembre de 2025.</div>"
+     },
+     {
+      "c": "cream",
+      "h": "<div class=\"m\">Le entregó la posta a Paola Soza, que perdió a su hijo Diego.</div><div class=\"gap\"></div><div class=\"qt\">«Me enseñaron a honrar la memoria de nuestros hijos».</div>"
+     },
+     {
+      "c": "blue",
+      "h": "<div class=\"k\">Nadie elige este camino. Pero nadie debería caminarlo solo.</div><div class=\"gap\"></div><div class=\"m o\">¿Hay alguien en tu vida que lleva meses sin que le pregunten? Link en la bio.</div>"
+     }
+    ],
+    "cap": "«Decidí devolver todo ese amor».\n\nSonia Montero perdió a su hijo Axel. Llegó a Renacer, un grupo de madres y padres en duelo, y ahí encontró fuerza para salir adelante. Se quedó para acompañar a los que venían después: fue monitora del grupo en La Serena por más de veinte años. Hoy tiene 80.\n\nLe entregó la posta a Paola Soza, que perdió a su hijo Diego: «Me enseñaron a honrar la memoria de nuestros hijos» (FM Plus, diciembre de 2025).\n\nNadie elige este camino. Pero nadie debería caminarlo solo. ¿Hay alguien en tu vida que lleva meses sin que le pregunten? En el link de la bio.\n\n#historias #duelo #Renacer #MásUno"
+   }
+  ],
+  "stories": [
+   {
+    "c": "ink",
+    "h": "<div class=\"k\">¿Alguna vez no supiste qué decirle a alguien en duelo?</div><div class=\"gap\"></div><div class=\"m\">Sí / Siempre</div>",
+    "note": "Encuesta. Abre la conversación sin juzgar."
+   },
+   {
+    "c": "cream",
+    "light": 1,
+    "h": "<div class=\"k\">¿Qué te ayudó a ti cuando perdiste a alguien?</div><div class=\"gap\"></div><div class=\"m\">Cuéntanos…</div>",
+    "note": "Caja de preguntas. Responder con cuidado; derivar al *4141 si alguien escribe en crisis."
+   },
+   {
+    "c": "orange",
+    "h": "<div class=\"k\">Cuando muere un hijo</div><div class=\"gap\"></div><div class=\"m\">🔗 Dónde acompañan a madres y padres en duelo</div>",
+    "note": "Sticker de enlace a la historia en la web (Salud mental → Acompañar a quien lo está pasando mal)."
+   }
+  ]
+ },
+ {
+  "id": "profesor-mulchen-2026-12-09",
+  "fecha": "2026-12-09",
+  "dia": "Mié 9 dic",
+  "hl": "Educación",
+  "titulo": "El profe que creyó primero",
+  "sub": "El Mercurio, Cuerpo A, pág. 8, «Profesor de Mulchén es destacado como uno de los 50 mejores docentes del mundo», 9 de diciembre de 2026",
+  "tema": "educacion",
+  "subtema": "apoyo-escolar-y-lectura",
+  "publicar": true,
+  "posts": [
+   {
+    "tipo": "La noticia",
+    "slides": [
+     {
+      "c": "photo",
+      "img": "https://images.pexels.com/photos/39190888/pexels-photo-39190888.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "pos": "50% 50%",
+      "tint": 1,
+      "h": "<div class=\"num\">15% → 45%</div><div class=\"swipe\">→</div>"
+     },
+     {
+      "c": "cream",
+      "h": "<div class=\"m\">Es cuánto subió, en cinco años, el ingreso a la universidad de los alumnos científico-humanistas de un liceo público de Mulchén.</div><div class=\"gap\"></div><div class=\"s\">Elige Educar, 2026.</div>"
+     },
+     {
+      "c": "ink",
+      "h": "<div class=\"m\">Detrás hay un profesor de matemáticas: Jaime Molina.</div><div class=\"gap\"></div><div class=\"k\">Armó un preuniversitario gratis dentro del liceo. Y cada año rinde la PAES junto a sus alumnos.</div>"
+     },
+     {
+      "c": "orange",
+      "h": "<div class=\"eb\">Haz esto hoy</div><div class=\"m\">Escríbele al profe que te marcó. Dile qué hizo por ti.</div>"
+     },
+     {
+      "c": "white",
+      "h": "<div class=\"num\">50</div><div class=\"gap\"></div><div class=\"m\">finalistas en el mundo del Global Teacher Prize 2027, entre más de 20 mil postulaciones. Él es uno.</div><div class=\"gap\"></div><div class=\"s\">El Mercurio, 9 de diciembre de 2026.</div>"
+     },
+     {
+      "c": "blue",
+      "h": "<div class=\"k\">Un profe cambia una vida. Muchos, un país.</div><div class=\"gap\"></div><div class=\"m o\">Quiénes buscan voluntarios para acompañar a estudiantes: link en la bio.</div>"
+     }
+    ],
+    "cap": "15% → 45%.\n\nEs cuánto subió, en cinco años, el ingreso a la universidad de los alumnos científico-humanistas del Liceo Bicentenario Nuevo Mundo de Mulchén, un liceo público (Elige Educar, 2026). Detrás hay un profesor de matemáticas, Jaime Molina: armó un preuniversitario gratis dentro del liceo, enseña con problemas de la vida diaria y cada año rinde la PAES junto a sus alumnos.\n\nEntre más de 20 mil postulaciones de 125 países, quedó entre los 50 finalistas del Global Teacher Prize 2027 (El Mercurio, 9 de diciembre de 2026).\n\nHaz esto hoy: escríbele al profe que te marcó. Dile qué hizo por ti.\n\nUn profe cambia una vida. Muchos, un país. Quiénes buscan voluntarios para acompañar a estudiantes, en el link de la bio.\n\n#educacion #profesores #PAES #MásUno"
+   },
+   {
+    "tipo": "Ideas",
+    "slides": [
+     {
+      "c": "photo",
+      "img": "https://images.pexels.com/photos/771317/pexels-photo-771317.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "pos": "60% 35%",
+      "tint": 1,
+      "h": "<div class=\"eb\">Un minuto</div><div class=\"k\">Piensa en el profe que te cambió algo.</div><div class=\"gap\"></div><div class=\"m\">¿Qué hizo exactamente?</div><div class=\"swipe\">→</div>"
+     },
+     {
+      "c": "ink",
+      "h": "<div class=\"m\">Casi nunca es una clase brillante.</div><div class=\"gap\"></div><div class=\"k\">Es que alguien creyó que podías.</div>"
+     },
+     {
+      "c": "cream",
+      "h": "<div class=\"eb\">Idea 1</div><div class=\"k\">Agradécele.</div><div class=\"gap\"></div><div class=\"m\">Un mensaje de dos líneas puede sostener a un profe todo un año.</div>"
+     },
+     {
+      "c": "white",
+      "h": "<div class=\"eb\">Idea 2</div><div class=\"k\">Cuenta tu trabajo en un liceo.</div><div class=\"gap\"></div><div class=\"m\">Muchos jóvenes no conocen a nadie que haya estudiado lo que sueñan.</div>"
+     },
+     {
+      "c": "cream",
+      "h": "<div class=\"eb\">Idea 3</div><div class=\"k\">Sé tutor de un estudiante de cuarto medio.</div><div class=\"gap\"></div><div class=\"m\">Una conversación al mes sobre su futuro.</div>"
+     },
+     {
+      "c": "orange",
+      "h": "<div class=\"eb\">Idea 4</div><div class=\"k\">Hazte socio de quienes apoyan a los profes.</div>"
+     },
+     {
+      "c": "blue",
+      "h": "<div class=\"k\">Puedes ser el adulto que cree primero.</div><div class=\"gap\"></div><div class=\"m o\">Dónde sumarte, en el link de la bio.</div>"
+     }
+    ],
+    "cap": "Piensa en el profe que te cambió algo. ¿Qué hizo exactamente?\n\nCasi nunca es una clase brillante. Es que alguien creyó que podías.\n\n1. Agradécele. Un mensaje de dos líneas puede sostener a un profe todo un año.\n2. Cuenta tu trabajo en un liceo. Muchos jóvenes no conocen a nadie que haya estudiado lo que sueñan.\n3. Sé tutor de un estudiante de cuarto medio: una conversación al mes sobre su futuro.\n4. Hazte socio de quienes apoyan a los profes.\n\nPuedes ser el adulto que cree primero. Dónde sumarte, en el link de la bio.\n\n#educacion #mentorias #profesores #MásUno"
+   },
+   {
+    "tipo": "Una historia",
+    "slides": [
+     {
+      "c": "photo",
+      "img": "https://images.pexels.com/photos/8197535/pexels-photo-8197535.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "pos": "30% 35%",
+      "tint": 1,
+      "h": "<div class=\"eb\">Una historia</div><div class=\"qt\">«Mi familia no tenía dinero para pagarme un preuniversitario».</div><div class=\"gap\"></div><div class=\"s\">Felipe Lonconao, Mulchén.</div><div class=\"swipe\">→</div>"
+     },
+     {
+      "c": "cream",
+      "h": "<div class=\"m\">Felipe estudiaba en el Liceo Nuevo Mundo de Mulchén.</div><div class=\"gap\"></div><div class=\"k\">Le dijo a su profe que quería ser puntaje nacional.</div>"
+     },
+     {
+      "c": "ink",
+      "h": "<div class=\"qt\">«Le dije que íbamos a trabajar por ese sueño».</div><div class=\"gap\"></div><div class=\"s\">Jaime Molina, su profesor.</div>"
+     },
+     {
+      "c": "white",
+      "h": "<div class=\"num\">1.000</div><div class=\"gap\"></div><div class=\"m\">puntos sacó Felipe en la PAES de matemáticas. Fue el primer puntaje nacional de la historia de Mulchén.</div><div class=\"gap\"></div><div class=\"s\">El Desconcierto, enero de 2026.</div>"
+     },
+     {
+      "c": "cream",
+      "h": "<div class=\"m\">Se preparó en el preuniversitario gratis que su profe armó en el liceo.</div><div class=\"gap\"></div><div class=\"k\">Pedía clases extra. Hacía ensayo tras ensayo.</div>"
+     },
+     {
+      "c": "blue",
+      "h": "<div class=\"k\">Alguien creyó en él antes que nadie.</div><div class=\"gap\"></div><div class=\"m o\">¿Qué joven cerca tuyo necesita que alguien diga «vamos»? Link en la bio.</div>"
+     }
+    ],
+    "cap": "«Mi familia no tenía dinero para pagarme un preuniversitario».\n\nFelipe Lonconao estudiaba en el Liceo Bicentenario Nuevo Mundo de Mulchén y le dijo a su profesor, Jaime Molina, que quería ser puntaje nacional. «Le dije que íbamos a trabajar por ese sueño», contó el profe. Felipe se preparó en el preuniversitario gratis que Molina armó en el liceo, pidiendo clases extra y haciendo ensayo tras ensayo.\n\nSacó 1.000 puntos en la PAES de matemáticas: el primer puntaje nacional de la historia de Mulchén (El Desconcierto, enero de 2026).\n\nAlguien creyó en él antes que nadie. ¿Qué joven cerca tuyo necesita que alguien diga «vamos»? En el link de la bio.\n\n#historias #educacion #PAES #MásUno"
+   }
+  ],
+  "stories": [
+   {
+    "c": "ink",
+    "h": "<div class=\"k\">¿Te acuerdas del nombre del profe que te marcó?</div><div class=\"gap\"></div><div class=\"m\">Sí, nunca lo olvido / No</div>",
+    "note": "Encuesta."
+   },
+   {
+    "c": "cream",
+    "light": 1,
+    "h": "<div class=\"k\">Etiqueta al profe que te cambió la vida</div><div class=\"gap\"></div><div class=\"m\">👇</div>",
+    "note": "Caja de preguntas o menciones; repostear las respuestas."
+   },
+   {
+    "c": "orange",
+    "h": "<div class=\"k\">El profe que creyó primero</div><div class=\"gap\"></div><div class=\"m\">🔗 Dónde sumarte para acompañar a estudiantes</div>",
+    "note": "Sticker de enlace a la historia en la web (Educación → Apoyo escolar y lectura)."
+   }
+  ]
+ }
 ];
 const ICONS = `<svg viewBox="0 0 24 24"><path d="M12 21s-7.5-4.6-9.3-9.2C1.4 8.3 3.6 5 7 5c2 0 3.4 1.1 5 3 1.6-1.9 3-3 5-3 3.4 0 5.6 3.3 4.3 6.8C19.5 16.4 12 21 12 21z"/></svg><svg viewBox="0 0 24 24"><path d="M20.5 12a8.5 8.5 0 1 1-3.6-7l3.6-1-1 3.6A8.4 8.4 0 0 1 20.5 12z"/></svg><svg viewBox="0 0 24 24"><path d="M21 3 10 14M21 3l-7 18-4-7-7-4 18-7z"/></svg><svg class="save" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-5-6 5z"/></svg>`;
 function grad(s){

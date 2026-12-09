@@ -7,6 +7,18 @@
    compromiso = el paso grande, para quien quiere comprometerse en serio: t título, x qué implica, o organización (nombre igual que en orgs).
    Pedido de la usuaria, 28 nov 2026: menos «entenderlo», más relevancia, más interpelación, frases cortas. La mantiene la tarea diaria. */
 window.MU_IMPORTA={
+'duelo-por-un-hijo':{gancho:"Nadie debería atravesar la muerte de un hijo en silencio.",
+ cifras:[["10 días","de permiso da la ley por la muerte de un hijo. El duelo dura años.","Código del Trabajo, art. 66"],["5,8 por mil","es la mortalidad infantil en Chile; en 1993 era 13,1. Hoy pocos saben cómo acompañar esta pérdida.","INE, 2026"],["1993","desde ese año, Renacer reúne gratis a madres y padres en duelo, solo con voluntarios.","Renacer"]],
+ chile:"Un país que no sabe acompañar el duelo deja a muchas familias enfermando en silencio, lejos del trabajo y de su comunidad.",
+ golpe:"A las madres, cuya salud se resiente por años, y a quienes no tienen acceso a apoyo psicológico.",
+ tu:"No hace falta saber qué decir. Hace falta no desaparecer.",
+ compromiso:{t:"Acompaña a madres y padres en duelo",x:"Conoce los grupos de ayuda mutua y ayuda a que lleguen a quien los necesita.",o:"Renacer Padres en Duelo"}},
+'profesor-de-mulchen':{gancho:"Un profe que cree primero puede cambiar el destino de un estudiante.",
+ cifras:[["15% → 45%","subió en cinco años el ingreso a la universidad en el liceo de Jaime Molina.","Elige Educar, 2026"],["6,2%","de las horas de clases en Chile no tenía un docente idóneo en 2024.","Mineduc y Elige Educar, 2025"],["1 de 2","estudiantes vulnerables estaba poco o nada informado sobre becas y gratuidad antes de la PAES.","Fundación por una Carrera, 2026"]],
+ chile:"Cuando el talento de un liceo de regiones llega a la universidad, gana todo el país, no solo esa familia.",
+ golpe:"A los estudiantes de liceos públicos y de primera generación, que no pueden pagar un preuniversitario.",
+ tu:"No tienes que ser profesor para ser el adulto que dice «vamos».",
+ compromiso:{t:"Hazte tutor de matemáticas",x:"Haz reforzamiento para la PAES en un colegio de una red de escuelas vulnerables.",o:"Enseña Chile"}},
 'cuidar-y-trabajar':{gancho:"Cuidar a un hijo no debería costar el trabajo.",
  cifras:[["1 de 50","niños en Chile sería autista.","Yáñez y otros, Andes Pediatrica, 2021"],["47,9%","de quienes cuidan con jornada extensa y poco apoyo vive una sobrecarga intensa.","ENDIDE 2022"],["0,5","personas ocupadas tienen en promedio los hogares pobres con alguien dependiente; 0,8 los demás.","Casen 2024"]],
  chile:"Cada vez que alguien deja de trabajar para cuidar, Chile pierde talento y una familia queda más cerca de la pobreza.",

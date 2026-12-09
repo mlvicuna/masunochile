@@ -5,6 +5,20 @@
    faq   = 3 o 4 preguntas propias de esta historia, con los temores y dudas de quien la lee; respuesta en 2 o 3 frases, directa y seria.
    La mantiene la tarea diaria (paso 9). Ver INSTRUCCIONES.md. */
 window.MU_ACCION={
+'duelo-por-un-hijo':{resumen:"Cuando muere un hijo, la ley da 10 días de permiso, pero el duelo dura años y muchas madres y padres lo viven en silencio. En diciembre de 2026, cinco madres en duelo defendieron en El Mercurio que se hable de la muerte en voz alta, porque escuchar a otros las sostuvo. Importa porque lo que más ayuda a quien pierde a un hijo es que los demás no se alejen.",
+ hoy:"Escríbele a alguien que perdió a un hijo y nombra a su hijo por su nombre.",
+ ideas:["Nombra a su hijo al conversar","Lleva comida o haz un trámite","Anota el cumpleaños y escribe ese día","Acompaña a un grupo de padres en duelo"],
+ faq:[["¿No le hago daño si nombro a su hijo?","Casi siempre es al revés: lo que duele es que nadie lo nombre. Escuchar su nombre le recuerda a la madre o al padre que su hijo existió y que otros también lo recuerdan."],
+  ["¿Qué le digo si no sé qué decir?","Basta con «lo siento mucho, estoy aquí». Evita frases como «el tiempo lo cura todo» o «tienes que ser fuerte», y ofrece algo concreto: llevar comida, hacer un trámite, cuidar a los otros hijos."],
+  ["¿Cuánto dura un duelo así?","No tiene calendario. Las fechas, como el cumpleaños o la Navidad, pueden doler años después. Por eso acompañar al mes, a los seis meses y al año vale tanto como en el funeral."],
+  ["¿Cuándo hay que pedir ayuda profesional?","Si después de muchos meses el dolor no deja dormir, trabajar ni cuidar de sí, o aparecen ideas de no querer vivir, hay que buscar ayuda. La línea *4141 atiende gratis las 24 horas, también a quien quiere ayudar a otro."]]},
+'profesor-de-mulchen':{resumen:"Jaime Molina, profesor de matemáticas de un liceo público de Mulchén, quedó entre los 50 finalistas del Global Teacher Prize 2027. En cinco años, el ingreso a la universidad de sus estudiantes científico-humanistas subió de 15% a 45%, con un preuniversitario gratis dentro del liceo. Importa porque un buen profesor, o un adulto que cree en un joven, puede cambiar su destino.",
+ hoy:"Escríbele al profe que te marcó y dile qué hizo por ti.",
+ ideas:["Agradécele a un profe","Cuenta tu trabajo en un liceo","Sé tutor de matemáticas para la PAES","Hazte socio de quien apoya estudiantes"],
+ faq:[["¿Puedo ser tutor si no soy profesor?","Sí. Enseña Chile busca profesionales que hagan reforzamiento de matemáticas para la PAES en colegios de su red, y la evidencia muestra que tutores voluntarios bien preparados también mejoran el aprendizaje."],
+  ["¿Sirve de algo agradecerle a un profesor?","Mucho más de lo que parece. Chile tiene déficit de profesores, y muchos dejan la sala por cansancio o falta de reconocimiento. Un mensaje concreto sobre lo que hicieron por ti puede sostenerlos un año entero."],
+  ["No tengo tiempo para una tutoría semanal. ¿Qué más puedo hacer?","Contar tu trabajo en un liceo una vez, ayudar a un joven cercano a entender cómo postular a becas y gratuidad, o hacerte socio de una fundación que acompaña a estudiantes de primera generación."],
+  ["¿Cómo nomino a un profesor para un premio?","Elige Educar organiza el Global Teacher Prize Chile y abre cada año la postulación y nominación de profesores en su sitio."]]},
 'cuidar-y-trabajar':{resumen:"Desde 2024, la ley obliga a ofrecer teletrabajo a quienes cuidan a niños menores de 14 años o a personas con discapacidad. Pero pedirlo todavía puede costar caro: un papá de un niño autista fue despedido seis meses después de usar ese derecho. Importa porque 1 de cada 50 niños en Chile es autista, y cuando cuidar y trabajar no caben en el mismo día, la familia pierde un sueldo justo cuando más lo necesita.",
  hoy:"Pregúntale a alguien de tu trabajo que cuida a un hijo qué horario le ayudaría.",
  ideas:["Pregunta qué horario le acomoda","No pongas reuniones a la salida","Cubre un turno o busca al niño","Propón una política para quienes cuidan"],

@@ -1,6 +1,519 @@
-window.MU_EXTRA={"areas": {"ninez": {"img": "https://images.unsplash.com/photo-1604823981611-de758faeee43?w=1200&q=75&auto=format&fit=crop", "frase": "Que cada niño crezca con un adulto que esté ahí.", "acc": [{"t": "hoy", "x": "Averigua cómo se postula para ser familia de acogida y compártelo con alguien que podría."}, {"t": "mes", "x": "Junta ropa, útiles o un regalo de Navidad para una residencia, a través de una fundación."}, {"t": "semana", "x": "Acompaña como voluntario, siempre al mismo niño, en un programa serio de mentoría."}, {"t": "oficio", "x": "Postula para ser familia de acogida."}]}, "mayores": {"img": "https://images.unsplash.com/photo-1764173039543-f9f197744e1b?w=1200&q=75&auto=format&fit=crop", "frase": "Contra la soledad, más encuentros.", "acc": [{"t": "hoy", "x": "Llama a una persona mayor que vive sola. Una conversación cambia el día."}, {"t": "mes", "x": "Visita un club de adulto mayor o una residencia de tu comuna con una actividad."}, {"t": "semana", "x": "Hazte voluntario de acompañamiento telefónico o presencial."}, {"t": "oficio", "x": "Enseña a usar el celular o internet a un grupo de personas mayores."}]}, "discapacidad": {"img": "https://images.unsplash.com/photo-1569937703691-0f9b8cf21a25?w=1200&q=75&auto=format&fit=crop", "frase": "Un país donde todos caben.", "acc": [{"t": "hoy", "x": "Revisa si tu negocio, tu edificio o tu evento es accesible para alguien en silla de ruedas."}, {"t": "mes", "x": "Participa en una actividad deportiva o cultural inclusiva como voluntario."}, {"t": "semana", "x": "Acompaña a una familia que cuida a una persona con discapacidad."}, {"t": "oficio", "x": "Abre una práctica o un puesto de trabajo a una persona con discapacidad."}]}, "salud": {"img": "https://images.unsplash.com/photo-1573497620053-ea5300f94f21?w=1200&q=75&auto=format&fit=crop", "frase": "Acompañar a quien lo está pasando mal.", "acc": [{"t": "hoy", "x": "Escríbele a alguien que sabes que lo está pasando mal. Solo pregunta cómo está."}, {"t": "mes", "x": "Dona sangre en el banco de sangre más cercano."}, {"t": "semana", "x": "Fórmate en primeros auxilios psicológicos y súmate a una línea de acompañamiento."}, {"t": "oficio", "x": "Ofrece horas profesionales a una fundación de salud mental o de rehabilitación."}]}, "educacion": {"img": "https://images.unsplash.com/photo-1758525861586-1c8c8e424dc8?w=1200&q=75&auto=format&fit=crop", "frase": "Leer, aprender y no dejar la escuela.", "acc": [{"t": "hoy", "x": "Lee un cuento en voz alta con un niño cercano."}, {"t": "mes", "x": "Dona libros en buen estado a una biblioteca comunitaria o escolar."}, {"t": "semana", "x": "Hazte tutor voluntario de lectura o matemáticas."}, {"t": "oficio", "x": "Comparte tu profesión en una charla de orientación vocacional en un liceo."}]}, "mujeres": {"img": "https://images.unsplash.com/photo-1765307639918-a99f7f3d9f75?w=1200&q=75&auto=format&fit=crop", "frase": "Autonomía, liderazgo y vidas libres de violencia.", "acc": [{"t": "hoy", "x": "Guarda y comparte el Fono 1455, de orientación en violencia contra la mujer."}, {"t": "mes", "x": "Apoya a una emprendedora de tu barrio comprando y recomendando."}, {"t": "semana", "x": "Hazte mentora de una mujer que vuelve a trabajar."}, {"t": "oficio", "x": "Ofrece orientación legal o psicológica a través de una fundación."}]}, "pobreza": {"img": "https://images.unsplash.com/photo-1781785273371-a959f34bfab0?w=1200&q=75&auto=format&fit=crop", "frase": "Barrios, campamentos, agua y comunidades rurales.", "acc": [{"t": "hoy", "x": "Compra directo a un productor o emprendedor de tu barrio o de una zona rural de tu región."}, {"t": "mes", "x": "Súmate a una construcción, una colecta o una jornada de trabajo con una organización de vivienda."}, {"t": "semana", "x": "Hazte voluntario estable en un comedor, un campamento o un programa de barrio."}, {"t": "oficio", "x": "Ofrece tu profesión: asesoría legal, arquitectura, contabilidad o salud para comités y juntas de vecinos."}]}, "trabajo": {"img": "https://images.unsplash.com/photo-1687422810663-c316494f725a?w=1200&q=75&auto=format&fit=crop", "frase": "Oficios, emprendimiento e inclusión laboral.", "acc": [{"t": "hoy", "x": "Comparte una oferta de trabajo con alguien que lo está buscando."}, {"t": "mes", "x": "Compra a un microemprendedor de tu barrio y recomiéndalo."}, {"t": "semana", "x": "Hazte mentor de un emprendedor con un programa de voluntariado profesional."}, {"t": "oficio", "x": "Enseña tu oficio en un taller de capacitación."}]}, "migrantes": {"img": "https://images.unsplash.com/photo-1770982699171-4422e81f4f02?w=1200&q=75&auto=format&fit=crop", "frase": "Acoger, integrar, convivir.", "acc": [{"t": "hoy", "x": "Saluda por su nombre a un vecino migrante y pregúntale de dónde viene."}, {"t": "mes", "x": "Dona ropa de abrigo o útiles a una organización que recibe migrantes."}, {"t": "semana", "x": "Hazte voluntario en clases de español o en orientación de trámites."}, {"t": "oficio", "x": "Ofrece asesoría legal, laboral o de salud a familias migrantes."}]}, "adicciones": {"img": "https://images.unsplash.com/photo-1565340419825-cd1ac212cbce?w=1200&q=75&auto=format&fit=crop", "frase": "Acompañar la recuperación, sin juicio.", "acc": [{"t": "hoy", "x": "Escríbele a alguien que sabes que lo está pasando mal. Solo pregunta cómo está."}, {"t": "mes", "x": "Dona sangre en el banco de sangre más cercano."}, {"t": "semana", "x": "Fórmate en primeros auxilios psicológicos y súmate a una línea de acompañamiento."}, {"t": "oficio", "x": "Ofrece horas profesionales a una fundación de salud mental o de rehabilitación."}]}, "ambiente": {"img": "https://images.unsplash.com/photo-1772171838855-96e0e49438fc?w=1200&q=75&auto=format&fit=crop", "frase": "Agua, naturaleza y emergencias.", "acc": [{"t": "hoy", "x": "Despeja 2 metros alrededor de tu casa: hojas secas, leña y bidones lejos de las paredes."}, {"t": "mes", "x": "Súmate a una limpieza de playa, cerro o río."}, {"t": "semana", "x": "Participa en una huerta comunitaria o un punto limpio de tu comuna."}, {"t": "oficio", "x": "Ayuda a organizar a tu junta de vecinos para prevenir incendios."}]}, "reinsercion": {"img": "https://images.unsplash.com/photo-1586726370832-3440a511e479?w=1200&q=75&auto=format&fit=crop", "frase": "Segundas oportunidades y apoyo a víctimas.", "acc": [{"t": "hoy", "x": "Infórmate de cómo funciona la reinserción en Chile. Los prejuicios también cierran puertas."}, {"t": "mes", "x": "Dona libros a una biblioteca penitenciaria a través de una fundación."}, {"t": "semana", "x": "Hazte voluntario en un programa de acompañamiento a personas que salen de la cárcel."}, {"t": "oficio", "x": "Contrata o capacita a una persona en proceso de reinserción."}]}}, "tiempos": [{"k": "hoy", "t": "Hoy, en 5 minutos"}, {"k": "mes", "t": "Una vez al mes"}, {"k": "semana", "t": "Todas las semanas"}, {"k": "oficio", "t": "Con mi profesión"}], "hoy": {"residencias": "Averigua cómo se postula para ser familia de acogida. Aunque no sea para ti, compártelo con alguien que podría.", "sala-cuna": "Pregunta en tu trabajo, tu curso o tu edificio quién tiene hijos chicos y con quién los deja. Puede que alguien necesite una mano.", "pobreza-territorial": "Compra algo hecho por un productor o artesano de una zona rural de tu región, directo y sin intermediarios. Y pregúntale cómo se vive allá.", "redes-sociales": "Esta noche, pregúntale a un niño o adolescente cercano qué es lo que más le gusta y lo que menos le gusta de las redes. Y escucha, sin retar."}, "foco": {"1789441011641-62a633902cea": "50% 85%", "1695556746253-ab635cedac50": "50% 15%", "1670251684279-67cc41b1758c": "60% 25%", "1778098678756-e761c9df9938": "62% 40%", "1616286608358-0e1b143f7d2f": "55% 30%", "1761839257647-df30867afd54": "50% 35%", "1758270704763-22072a90d3b6": "50% 45%", "1573496546038-82f9c39f6365": "50% 45%", "1765648684555-de2d0f6af467": "60% 40%", "1603129473525-4cd6f36fe057": "50% 25%", "1505685679686-2490cab6217d": "75% 30%", "1592381499682-33cee994fedd": "50% 55%", "1759852692971-a2abc6799cbd": "35% 15%", "1581726707445-75cbe4efc586": "55% 40%", "1486887396153-fa416526c108": "50% 55%", "1791318554903-cc1ef4931528": "50% 35%", "1577896850561-dc005e5b5689": "50% 35%", "1600104197373-c07cc35e4f61": "90% 55%", "1753164597612-5e71b83fda91": "40% 40%", "1687293233471-187c8df1beef": "55% 35%", "1491841550275-ad7854e35ca6": "30% 55%", "1758691031958-29541f3207a5": "55% 30%", "1532789339108-2ebc484efbf1": "50% 40%", "1638776156474-9b989930d62d": "50% 70%", "1759272548449-7b689a81c8fb": "45% 35%", "1507537362848-9c7e70b7b5c1": "50% 40%", "1597056161974-458b172dac56": "72% 85%", "1520127877998-122c33e8eb38": "50% 35%", "1761839262867-af53d08b0eb5": "50% 45%", "1770564512417-2b903f44ab93": "50% 40%", "1578645096265-51bee68d32c1": "50% 50%", "1648221350871-e3ae3c8d0f58": "50% 45%", "1756982477661-107a1c72c8fd": "50% 40%", "1763478868195-1c61e84a6949": "60% 22%", "1667318993180-edfa9748fe42": "45% 22%", "1641867943064-51eb03c560b8": "50% 40%", "1604823981611-de758faeee43": "50% 30%", "1764173039543-f9f197744e1b": "50% 35%", "1569937703691-0f9b8cf21a25": "50% 35%", "1573497620053-ea5300f94f21": "50% 35%", "1758525861586-1c8c8e424dc8": "50% 30%", "1765307639918-a99f7f3d9f75": "50% 35%", "1687422810663-c316494f725a": "55% 40%", "1758599668429-121d54188b9c": "70% 30%", "1790008882005-6ea2c9b7e75a": "60% 45%", "1758274252296-a63b1d7d4bb8": "50% 40%", "1607748862156-7c548e7e98f4": "50% 30%", "1758599668178-d9716bbda9d5": "50% 30%", "1761839256545-4268b03606c0": "65% 35%", "1544928938-6852c1925194": "50% 22%", "1770096679916-2cd9c720d400": "40% 40%", "1772249541673-237a516d5c5e": "50% 65%", "1776267034802-0f5c5a0b1807": "50% 75%", "1626073738443-f69ddf7cf8fb": "50% 50%", "1614338577197-5812cb856df7": "50% 60%", "1660796334912-8ce8e9c2cff0": "45% 50%", "1758525226653-490405551ce9": "60% 50%", "1556488450-afb93ae98ac6": "50% 25%", "1758685733897-80154016629f": "15% 95%", "1600101829065-d91f0d9c200b": "50% 85%", "1769353086138-19ee65291a04": "40% 40%", "1758525747620-00284612bffc": "50% 20%", "1759354848721-e23a7f51305d": "50% 30%", "1777846880906-7fed39eef24f": "40% 5%", "1563062067-7700e1d9ae1d": "75% 40%", "1730127730383-ace76bc55d16": "60% 45%", "1559061542-7f9ef5f51b62": "30% 40%", "1787281587844-4a4d5f03d4de": "40% 40%", "1745265797426-8db5c22cf9e3": "50% 30%", "19894924": "50% 55%", "19894926": "50% 55%", "37276554": "45% 40%", "1778098682395-72ef2bcd0f50": "50% 55%", "1778098684640-4d5d959acbe2": "50% 60%", "13465573": "40% 75%", "18075662": "50% 50%", "41001189": "50% 45%", "8342278": "60% 40%", "20459084": "50% 40%", "1778098684034-67f3437781d4": "50% 60%", "1778098681471-ec432e0cf4db": "60% 60%", "6957113": "50% 30%", "7659543": "50% 35%", "7176137": "50% 40%", "10029828": "50% 35%", "7516571": "60% 30%", "10029310": "50% 35%", "34185205": "40% 35%", "34185235": "35% 30%", "11839979": "50% 35%", "6334769": "40% 30%", "6334779": "55% 40%", "5889956": "50% 45%", "7282773": "50% 30%", "38240025": "50% 40%", "37827733": "40% 30%", "37829293": "50% 25%", "37810243": "50% 40%", "40490251": "45% 35%", "3428295": "35% 40%", "19610879": "45% 25%", "2179721": "50% 40%", "33317471": "60% 25%", "6129113": "35% 35%", "19034027": "40% 30%", "29765590": "50% 45%", "33940741": "45% 40%", "35703821": "55% 35%", "37852096": "50% 45%", "4226216": "55% 30%", "7705912": "50% 50%", "40316548": "45% 35%", "6382654": "50% 30%", "8430307": "50% 35%", "3760284": "55% 30%", "3775160": "55% 30%", "7803785": "45% 55%", "5710527": "55% 35%", "7983578": "50% 35%", "8441791": "55% 40%", "19832604": "35% 30%", "19832610": "50% 40%", "6547472": "60% 28%", "7495965": "35% 30%", "6248948": "45% 30%", "7495226": "50% 35%", "3791665": "45% 40%", "7551629": "60% 35%", "7983563": "60% 35%", "7156144": "70% 25%", "19014374": "50% 35%", "37810245": "45% 30%", "37739905": "40% 30%", "37827709": "55% 30%", "5029929": "50% 18%", "37809797": "62% 40%", "13834214": "45% 30%", "3775093": "50% 30%", "8865442": "50% 35%", "6874470": "45% 30%", "3021973": "60% 30%", "6972731": "35% 35%", "14318650": "50% 40%", "7927339": "45% 30%", "6624305": "55% 25%", "31335985": "50% 35%", "9987366": "45% 35%", "5585289": "40% 35%", "6838549": "55% 30%"}};
+window.MU_EXTRA={"areas": {"ninez": {"img": "https://images.unsplash.com/photo-1604823981611-de758faeee43?w=1200&q=75&auto=format&fit=crop", "frase": "Que cada niño crezca con un adulto que esté ahí.", "acc": [{"t": "hoy", "x": "Averigua cómo se postula para ser familia de acogida y compártelo con alguien que podría."}, {"t": "mes", "x": "Junta ropa, útiles o un regalo de Navidad para una residencia, a través de una fundación."}, {"t": "semana", "x": "Acompaña como voluntario, siempre al mismo niño, en un programa serio de mentoría."}, {"t": "oficio", "x": "Postula para ser familia de acogida."}]}, "mayores": {"img": "https://images.unsplash.com/photo-1764173039543-f9f197744e1b?w=1200&q=75&auto=format&fit=crop", "frase": "Contra la soledad, más encuentros.", "acc": [{"t": "hoy", "x": "Llama a una persona mayor que vive sola. Una conversación cambia el día."}, {"t": "mes", "x": "Visita un club de adulto mayor o una residencia de tu comuna con una actividad."}, {"t": "semana", "x": "Hazte voluntario de acompañamiento telefónico o presencial."}, {"t": "oficio", "x": "Enseña a usar el celular o internet a un grupo de personas mayores."}]}, "discapacidad": {"img": "https://images.unsplash.com/photo-1569937703691-0f9b8cf21a25?w=1200&q=75&auto=format&fit=crop", "frase": "Un país donde todos caben.", "acc": [{"t": "hoy", "x": "Revisa si tu negocio, tu edificio o tu evento es accesible para alguien en silla de ruedas."}, {"t": "mes", "x": "Participa en una actividad deportiva o cultural inclusiva como voluntario."}, {"t": "semana", "x": "Acompaña a una familia que cuida a una persona con discapacidad."}, {"t": "oficio", "x": "Abre una práctica o un puesto de trabajo a una persona con discapacidad."}]}, "salud": {"img": "https://images.unsplash.com/photo-1573497620053-ea5300f94f21?w=1200&q=75&auto=format&fit=crop", "frase": "Acompañar a quien lo está pasando mal.", "acc": [{"t": "hoy", "x": "Escríbele a alguien que sabes que lo está pasando mal. Solo pregunta cómo está."}, {"t": "mes", "x": "Dona sangre en el banco de sangre más cercano."}, {"t": "semana", "x": "Fórmate en primeros auxilios psicológicos y súmate a una línea de acompañamiento."}, {"t": "oficio", "x": "Ofrece horas profesionales a una fundación de salud mental o de rehabilitación."}]}, "educacion": {"img": "https://images.unsplash.com/photo-1758525861586-1c8c8e424dc8?w=1200&q=75&auto=format&fit=crop", "frase": "Leer, aprender y no dejar la escuela.", "acc": [{"t": "hoy", "x": "Lee un cuento en voz alta con un niño cercano."}, {"t": "mes", "x": "Dona libros en buen estado a una biblioteca comunitaria o escolar."}, {"t": "semana", "x": "Hazte tutor voluntario de lectura o matemáticas."}, {"t": "oficio", "x": "Comparte tu profesión en una charla de orientación vocacional en un liceo."}]}, "mujeres": {"img": "https://images.unsplash.com/photo-1765307639918-a99f7f3d9f75?w=1200&q=75&auto=format&fit=crop", "frase": "Autonomía, liderazgo y vidas libres de violencia.", "acc": [{"t": "hoy", "x": "Guarda y comparte el Fono 1455, de orientación en violencia contra la mujer."}, {"t": "mes", "x": "Apoya a una emprendedora de tu barrio comprando y recomendando."}, {"t": "semana", "x": "Hazte mentora de una mujer que vuelve a trabajar."}, {"t": "oficio", "x": "Ofrece orientación legal o psicológica a través de una fundación."}]}, "pobreza": {"img": "https://images.unsplash.com/photo-1781785273371-a959f34bfab0?w=1200&q=75&auto=format&fit=crop", "frase": "Barrios, campamentos, agua y comunidades rurales.", "acc": [{"t": "hoy", "x": "Compra directo a un productor o emprendedor de tu barrio o de una zona rural de tu región."}, {"t": "mes", "x": "Súmate a una construcción, una colecta o una jornada de trabajo con una organización de vivienda."}, {"t": "semana", "x": "Hazte voluntario estable en un comedor, un campamento o un programa de barrio."}, {"t": "oficio", "x": "Ofrece tu profesión: asesoría legal, arquitectura, contabilidad o salud para comités y juntas de vecinos."}]}, "trabajo": {"img": "https://images.unsplash.com/photo-1687422810663-c316494f725a?w=1200&q=75&auto=format&fit=crop", "frase": "Oficios, emprendimiento e inclusión laboral.", "acc": [{"t": "hoy", "x": "Comparte una oferta de trabajo con alguien que lo está buscando."}, {"t": "mes", "x": "Compra a un microemprendedor de tu barrio y recomiéndalo."}, {"t": "semana", "x": "Hazte mentor de un emprendedor con un programa de voluntariado profesional."}, {"t": "oficio", "x": "Enseña tu oficio en un taller de capacitación."}]}, "migrantes": {"img": "https://images.unsplash.com/photo-1770982699171-4422e81f4f02?w=1200&q=75&auto=format&fit=crop", "frase": "Acoger, integrar, convivir.", "acc": [{"t": "hoy", "x": "Saluda por su nombre a un vecino migrante y pregúntale de dónde viene."}, {"t": "mes", "x": "Dona ropa de abrigo o útiles a una organización que recibe migrantes."}, {"t": "semana", "x": "Hazte voluntario en clases de español o en orientación de trámites."}, {"t": "oficio", "x": "Ofrece asesoría legal, laboral o de salud a familias migrantes."}]}, "adicciones": {"img": "https://images.unsplash.com/photo-1565340419825-cd1ac212cbce?w=1200&q=75&auto=format&fit=crop", "frase": "Acompañar la recuperación, sin juicio.", "acc": [{"t": "hoy", "x": "Escríbele a alguien que sabes que lo está pasando mal. Solo pregunta cómo está."}, {"t": "mes", "x": "Dona sangre en el banco de sangre más cercano."}, {"t": "semana", "x": "Fórmate en primeros auxilios psicológicos y súmate a una línea de acompañamiento."}, {"t": "oficio", "x": "Ofrece horas profesionales a una fundación de salud mental o de rehabilitación."}]}, "ambiente": {"img": "https://images.unsplash.com/photo-1772171838855-96e0e49438fc?w=1200&q=75&auto=format&fit=crop", "frase": "Agua, naturaleza y emergencias.", "acc": [{"t": "hoy", "x": "Despeja 2 metros alrededor de tu casa: hojas secas, leña y bidones lejos de las paredes."}, {"t": "mes", "x": "Súmate a una limpieza de playa, cerro o río."}, {"t": "semana", "x": "Participa en una huerta comunitaria o un punto limpio de tu comuna."}, {"t": "oficio", "x": "Ayuda a organizar a tu junta de vecinos para prevenir incendios."}]}, "reinsercion": {"img": "https://images.unsplash.com/photo-1586726370832-3440a511e479?w=1200&q=75&auto=format&fit=crop", "frase": "Segundas oportunidades y apoyo a víctimas.", "acc": [{"t": "hoy", "x": "Infórmate de cómo funciona la reinserción en Chile. Los prejuicios también cierran puertas."}, {"t": "mes", "x": "Dona libros a una biblioteca penitenciaria a través de una fundación."}, {"t": "semana", "x": "Hazte voluntario en un programa de acompañamiento a personas que salen de la cárcel."}, {"t": "oficio", "x": "Contrata o capacita a una persona en proceso de reinserción."}]}}, "tiempos": [{"k": "hoy", "t": "Hoy, en 5 minutos"}, {"k": "mes", "t": "Una vez al mes"}, {"k": "semana", "t": "Todas las semanas"}, {"k": "oficio", "t": "Con mi profesión"}], "hoy": {"residencias": "Averigua cómo se postula para ser familia de acogida. Aunque no sea para ti, compártelo con alguien que podría.", "sala-cuna": "Pregunta en tu trabajo, tu curso o tu edificio quién tiene hijos chicos y con quién los deja. Puede que alguien necesite una mano.", "pobreza-territorial": "Compra algo hecho por un productor o artesano de una zona rural de tu región, directo y sin intermediarios. Y pregúntale cómo se vive allá.", "redes-sociales": "Esta noche, pregúntale a un niño o adolescente cercano qué es lo que más le gusta y lo que menos le gusta de las redes. Y escucha, sin retar."}, "foco": {"1789441011641-62a633902cea": "50% 85%", "1695556746253-ab635cedac50": "50% 15%", "1670251684279-67cc41b1758c": "60% 25%", "1778098678756-e761c9df9938": "62% 40%", "1616286608358-0e1b143f7d2f": "55% 30%", "1761839257647-df30867afd54": "50% 35%", "1758270704763-22072a90d3b6": "50% 45%", "1573496546038-82f9c39f6365": "50% 45%", "1765648684555-de2d0f6af467": "60% 40%", "1603129473525-4cd6f36fe057": "50% 25%", "1505685679686-2490cab6217d": "75% 30%", "1592381499682-33cee994fedd": "50% 55%", "1759852692971-a2abc6799cbd": "35% 15%", "1581726707445-75cbe4efc586": "55% 40%", "1486887396153-fa416526c108": "50% 55%", "1791318554903-cc1ef4931528": "50% 35%", "1577896850561-dc005e5b5689": "50% 35%", "1600104197373-c07cc35e4f61": "90% 55%", "1753164597612-5e71b83fda91": "40% 40%", "1687293233471-187c8df1beef": "55% 35%", "1491841550275-ad7854e35ca6": "30% 55%", "1758691031958-29541f3207a5": "55% 30%", "1532789339108-2ebc484efbf1": "50% 40%", "1638776156474-9b989930d62d": "50% 70%", "1759272548449-7b689a81c8fb": "45% 35%", "1507537362848-9c7e70b7b5c1": "50% 40%", "1597056161974-458b172dac56": "72% 85%", "1520127877998-122c33e8eb38": "50% 35%", "1761839262867-af53d08b0eb5": "50% 45%", "1770564512417-2b903f44ab93": "50% 40%", "1578645096265-51bee68d32c1": "50% 50%", "1648221350871-e3ae3c8d0f58": "50% 45%", "1756982477661-107a1c72c8fd": "50% 40%", "1763478868195-1c61e84a6949": "60% 22%", "1667318993180-edfa9748fe42": "45% 22%", "1641867943064-51eb03c560b8": "50% 40%", "1604823981611-de758faeee43": "50% 30%", "1764173039543-f9f197744e1b": "50% 35%", "1569937703691-0f9b8cf21a25": "50% 35%", "1573497620053-ea5300f94f21": "50% 35%", "1758525861586-1c8c8e424dc8": "50% 30%", "1765307639918-a99f7f3d9f75": "50% 35%", "1687422810663-c316494f725a": "55% 40%", "1758599668429-121d54188b9c": "70% 30%", "1790008882005-6ea2c9b7e75a": "60% 45%", "1758274252296-a63b1d7d4bb8": "50% 40%", "1607748862156-7c548e7e98f4": "50% 30%", "1758599668178-d9716bbda9d5": "50% 30%", "1761839256545-4268b03606c0": "65% 35%", "1544928938-6852c1925194": "50% 22%", "1770096679916-2cd9c720d400": "40% 40%", "1772249541673-237a516d5c5e": "50% 65%", "1776267034802-0f5c5a0b1807": "50% 75%", "1626073738443-f69ddf7cf8fb": "50% 50%", "1614338577197-5812cb856df7": "50% 60%", "1660796334912-8ce8e9c2cff0": "45% 50%", "1758525226653-490405551ce9": "60% 50%", "1556488450-afb93ae98ac6": "50% 25%", "1758685733897-80154016629f": "15% 95%", "1600101829065-d91f0d9c200b": "50% 85%", "1769353086138-19ee65291a04": "40% 40%", "1758525747620-00284612bffc": "50% 20%", "1759354848721-e23a7f51305d": "50% 30%", "1777846880906-7fed39eef24f": "40% 5%", "1563062067-7700e1d9ae1d": "75% 40%", "1730127730383-ace76bc55d16": "60% 45%", "1559061542-7f9ef5f51b62": "30% 40%", "1787281587844-4a4d5f03d4de": "40% 40%", "1745265797426-8db5c22cf9e3": "50% 30%", "19894924": "50% 55%", "19894926": "50% 55%", "37276554": "45% 40%", "1778098682395-72ef2bcd0f50": "50% 55%", "1778098684640-4d5d959acbe2": "50% 60%", "13465573": "40% 75%", "18075662": "50% 50%", "41001189": "50% 45%", "8342278": "60% 40%", "20459084": "50% 40%", "1778098684034-67f3437781d4": "50% 60%", "1778098681471-ec432e0cf4db": "60% 60%", "6957113": "50% 30%", "7659543": "50% 35%", "7176137": "50% 40%", "10029828": "50% 35%", "7516571": "60% 30%", "10029310": "50% 35%", "34185205": "40% 35%", "34185235": "35% 30%", "11839979": "50% 35%", "6334769": "40% 30%", "6334779": "55% 40%", "5889956": "50% 45%", "7282773": "50% 30%", "38240025": "50% 40%", "37827733": "40% 30%", "37829293": "50% 25%", "37810243": "50% 40%", "40490251": "45% 35%", "3428295": "35% 40%", "19610879": "45% 25%", "2179721": "50% 40%", "33317471": "60% 25%", "6129113": "35% 35%", "19034027": "40% 30%", "29765590": "50% 45%", "33940741": "45% 40%", "35703821": "55% 35%", "37852096": "50% 45%", "4226216": "55% 30%", "7705912": "50% 50%", "40316548": "45% 35%", "6382654": "50% 30%", "8430307": "50% 35%", "3760284": "55% 30%", "3775160": "55% 30%", "7803785": "45% 55%", "5710527": "55% 35%", "7983578": "50% 35%", "8441791": "55% 40%", "19832604": "35% 30%", "19832610": "50% 40%", "6547472": "60% 28%", "7495965": "35% 30%", "6248948": "45% 30%", "7495226": "50% 35%", "3791665": "45% 40%", "7551629": "60% 35%", "7983563": "60% 35%", "7156144": "70% 25%", "19014374": "50% 35%", "37810245": "45% 30%", "37739905": "40% 30%", "37827709": "55% 30%", "5029929": "50% 18%", "37809797": "62% 40%", "13834214": "45% 30%", "3775093": "50% 30%", "8865442": "50% 35%", "6874470": "45% 30%", "3021973": "60% 30%", "6972731": "35% 35%", "14318650": "50% 40%", "7927339": "45% 30%", "6624305": "55% 25%", "31335985": "50% 35%", "9987366": "45% 35%", "5585289": "40% 35%", "6838549": "55% 30%", "6670097": "50% 35%", "6874550": "70% 30%", "8871546": "50% 50%", "39190888": "50% 55%", "771317": "60% 35%", "8197535": "30% 35%"}};
 /* Noticias de la semana (18 y 19 nov 2026): informes, desarrollos web y posts. Generado por build_content.py. */
 window.MU_NEWS=[
+{
+"id": "duelo-por-un-hijo",
+"post": "duelo-hijo-2026-12-09",
+"fecha": "Miércoles 9 de diciembre",
+"doc": "261209 Duelo por un hijo",
+"area": "salud",
+"areas": [
+"salud",
+"mujeres"
+],
+"kw": [
+"duelo",
+"salud mental",
+"acompañ",
+"apoyo",
+"psicol",
+"familia",
+"escucha",
+"crisis"
+],
+"titulo": "Cuando muere un hijo",
+"img": "https://images.pexels.com/photos/6670097/pexels-photo-6670097.jpeg?auto=compress&cs=tinysrgb&w=1600",
+"img2": "https://images.pexels.com/photos/6874550/pexels-photo-6874550.jpeg?auto=compress&cs=tinysrgb&w=1600",
+"img3": "https://images.pexels.com/photos/8871546/pexels-photo-8871546.jpeg?auto=compress&cs=tinysrgb&w=1600",
+"orgs": [
+{
+"n": "Renacer Padres en Duelo",
+"d": "Agrupación de madres y padres que perdieron a un hijo, formada en 1993: grupos de ayuda mutua gratuitos, coordinados solo por voluntarios que vivieron la misma pérdida. No cobra cuotas. Teléfonos +56 9 6191 2780 y +56 9 6170 1969. Santiago y regiones.",
+"w": "https://www.renacer.cl",
+"e": "contacto@renacer.cl"
+},
+{
+"n": "Fundación Amparos",
+"d": "Acompaña a madres y padres tras la muerte de un hijo, sobre todo durante el embarazo o al nacer: acompañamiento individual y grupal gratuito, y orientación para familiares y amigos sobre cómo acompañar. Recibe donaciones. Atiende a todo Chile.",
+"w": "https://amparos.cl"
+},
+{
+"n": "Línea *4141 del Minsal",
+"d": "Atención gratuita y confidencial, las 24 horas, de psicólogos capacitados en crisis, para quien lo está pasando mal y para quien quiere ayudar a alguien. Nacional.",
+"w": "https://www.minsal.cl/linea-de-atencion-4141-no-estas-solo-no-estas-sola/"
+}
+],
+"bajada": "Perder a un hijo es una de las experiencias más duras que puede vivir una persona, y una de las más solitarias. No tiene nombre, no tiene calendario y casi nadie sabe qué decir. Qué entendemos hoy del duelo, por qué el de un hijo es distinto, qué le hace al cuerpo y a la vida de los padres, y por qué lo que más ayuda es que otros se queden cerca.",
+"noticia": "Cuando muere un hijo: cinco madres en duelo defienden que se hable de la muerte en voz alta",
+"blocks": [
+{
+"k": "p",
+"h": "En diciembre de 2026, cinco madres que perdieron a un hijo escribieron a El Mercurio para defender los pódcast, programas y conversaciones donde se habla del duelo. Alguien en redes sociales los había llamado un «show» y un privilegio de pocos. Ellas respondieron que esas voces las sostuvieron cuando nada más lo hacía. La pregunta de fondo no es si hablar del duelo es bueno o no, sino por qué tantas personas en duelo se sienten solas, y qué podemos hacer los que estamos alrededor.",
+"src": "El Mercurio, Cuerpo A, pág. 2, carta «En el duelo no hay privilegiados», 9 de diciembre de 2026."
+},
+{
+"k": "p",
+"h": "«Hablar del duelo en voz alta no es un espectáculo: es un acto de generosidad».",
+"src": "Dania Ulloa, Nicole Yazigi, Sophie Resano, Paulina Espinoza y Cecilia Edwards, El Mercurio, 9 de diciembre de 2026."
+},
+{
+"k": "h",
+"h": "De «soltar» a seguir vinculados"
+},
+{
+"k": "p",
+"h": "Durante buena parte del siglo XX se pensó que hacer el duelo era soltar: retirar el afecto de quien murió para poder seguir con la vida. Esa idea venía de Sigmund Freud, que en 1917 describió el duelo como un trabajo de desprendimiento. Por décadas, médicos y psicólogos interpretaron que un padre que seguía hablando con su hijo muerto, o que guardaba su pieza intacta, no estaba «superando» la pérdida.",
+"src": "Sigmund Freud, «Duelo y melancolía», 1917."
+},
+{
+"k": "p",
+"h": "En 1996, los investigadores Dennis Klass, Phyllis Silverman y Steven Nickman reunieron estudios con padres, viudas y niños en duelo y propusieron otra mirada: los vínculos con quien murió no se cortan, se transforman. Muchos padres siguen siendo padres de su hijo muerto, lo recuerdan, lo incluyen en las fechas importantes, y eso no es un problema sino parte de cómo aprenden a vivir con la ausencia. Klass había llegado a esa conclusión acompañando por años a un grupo de ayuda mutua de padres en duelo.",
+"src": "Dennis Klass, Phyllis R. Silverman y Steven L. Nickman, «Continuing Bonds: New Understandings of Grief», 1996: https://openlibrary.org/works/OL19377044W"
+},
+{
+"k": "h",
+"h": "Qué es el duelo, en simple"
+},
+{
+"k": "p",
+"h": "El duelo no es una enfermedad: es la reacción normal ante la pérdida de alguien que se ama. No avanza por etapas ordenadas. Las psicólogas Margaret Stroebe y Henk Schut, de la Universidad de Utrecht, lo describieron como un ir y venir: a ratos la persona mira de frente la pérdida, llora, recuerda; a ratos vuelve a la vida diaria, trabaja, cocina, se ríe. Las dos cosas son necesarias. Quien solo mira el dolor se agota; quien solo lo evita, lo posterga.",
+"src": "Margaret Stroebe y Henk Schut, «The Dual Process Model of Coping with Bereavement», Death Studies, 1999: https://doi.org/10.1080/074811899201046"
+},
+{
+"k": "p",
+"h": "A veces, sin embargo, el dolor no afloja con los meses y deja a la persona sin poder retomar su vida. La Organización Mundial de la Salud reconoció en su clasificación de enfermedades (CIE-11) el «trastorno por duelo prolongado», y la muerte de un hijo es uno de los factores que más se asocian a él. En esos casos se necesita ayuda profesional.",
+"src": "Organización Mundial de la Salud, CIE-11, código 6B42: https://icd.who.int/browse/2024-01/mms/en · El Mostrador, 20 de octubre de 2026: https://www.elmostrador.cl/braga/2026/10/20/el-dolor-de-perder-un-hijo-el-duelo-de-una-madre-que-transforma-la-vida/"
+},
+{
+"k": "h",
+"h": "Por qué el de un hijo es distinto"
+},
+{
+"k": "p",
+"h": "La muerte de un hijo rompe el orden que todos damos por sentado: que los padres se van primero. Con el hijo no solo se pierde a una persona; se pierde un futuro entero que se había imaginado, con cumpleaños, estudios, viajes y nietos. Por eso las fechas siguen doliendo años después: el día en que habría cumplido 18, la graduación de sus compañeros, una Navidad.",
+"src": "El Mostrador, «El dolor de perder un hijo: el duelo de una madre que transforma la vida», 20 de octubre de 2026 (mismo enlace)."
+},
+{
+"k": "p",
+"h": "Ni siquiera hay una palabra para nombrarlo. Quien pierde a su pareja es viudo o viuda; quien pierde a sus padres, huérfano. Quien pierde a un hijo no tiene nombre, y ese vacío del idioma refleja el silencio que suele rodear esta pérdida. También aparece, casi siempre, la culpa: la pregunta de si se podría haber hecho algo distinto, aunque racionalmente se sepa que no.",
+"src": "El Mostrador, 20 de octubre de 2026 (mismo enlace)."
+},
+{
+"k": "h",
+"h": "Lo que deja en el cuerpo y en la vida"
+},
+{
+"k": "p",
+"h": "El duelo por un hijo no queda solo en el ánimo. Un equipo de la Universidad de Aarhus siguió por años a más de 21 mil padres daneses que habían perdido un hijo y los comparó con cerca de 300 mil que no. Las madres en duelo tuvieron un riesgo de morir mayor: por causas no naturales en los primeros años, y por causas naturales más adelante. En Suecia, otro estudio nacional encontró un patrón parecido en padres y madres.",
+"src": "Jiong Li y otros, «Mortality in parents after death of a child in Denmark: a nationwide follow-up study», The Lancet, 2003: https://doi.org/10.1016/S0140-6736(03)12387-2 · Mikael Rostila, Jan Saarela e Ichiro Kawachi, Journal of Epidemiology and Community Health, 2011: https://doi.org/10.1136/jech-2011-200339"
+},
+{
+"k": "p",
+"h": "Esos números no dicen que el duelo condene a nadie. Dicen que es un golpe al cuerpo, al sueño, a la salud y a los vínculos, y que mientras más sola esté una persona, más fuerte lo recibe."
+},
+{
+"k": "h",
+"h": "Por qué la situación actual no alcanza"
+},
+{
+"k": "p",
+"h": "En Chile, la ley da 10 días corridos de permiso pagado por la muerte de un hijo y un mes de fuero laboral. Para muchas familias, esos días se van en el funeral y los trámites; después llegan las cuentas, los otros hijos, el regreso al trabajo, y el mundo sigue como si nada.",
+"src": "Código del Trabajo, artículo 66: https://www.bcn.cl/leychile/navegar?idNorma=207436 · El Mostrador, 20 de octubre de 2026."
+},
+{
+"k": "dato",
+"d": "10",
+"h": "días de permiso da la ley por la muerte de un hijo.",
+"src": "Código del Trabajo, artículo 66."
+},
+{
+"k": "p",
+"h": "Pero lo que más falta no es tiempo legal, sino compañía. El psicólogo Kenneth Doka llamó «duelo desautorizado» al dolor que la sociedad no reconoce o espera que termine pronto. Cuando los amigos dejan de preguntar al mes, cuando nadie vuelve a nombrar al hijo por miedo a hacer daño, el duelo se vuelve más pesado. Además, la mortalidad infantil en Chile bajó de 13,1 por mil en 1993 a 5,8 por mil en 2025: hoy mueren muchos menos niños, y por eso menos personas alrededor saben cómo acompañar a una familia que pierde a uno.",
+"src": "Kenneth J. Doka (ed.), «Disenfranchised Grief: Recognizing Hidden Sorrow», 1989: https://openlibrary.org/works/OL2715724W · INE, Estadísticas Vitales, cifras provisionales 2025, 27 de mayo de 2026: https://www.ine.gob.cl/sala-de-prensa/prensa/general/noticia/2026/05/27/estad%C3%ADsticas-vitales-cifras-provisionales-2025-confirman-que-los-nacimientos-en-chile-disminuyeron-un-46-9-en-32-a%C3%B1os"
+},
+{
+"k": "h",
+"h": "Qué marca la diferencia"
+},
+{
+"k": "p",
+"h": "El duelo no se arregla con una frase. Por eso las frases hechas, aunque se digan con cariño, suelen doler: «tienes que ser fuerte», «el tiempo lo cura todo», «por algo pasan las cosas», «por lo menos tienes otros hijos». Lo que sí ayuda es reconocer la pérdida, nombrar al hijo por su nombre y ofrecer ayuda concreta: llevar comida, hacer un trámite, cuidar a los otros hijos, acompañar a una consulta, y seguir ahí cuando los demás ya se fueron.",
+"src": "El Mostrador, 20 de octubre de 2026 (mismo enlace)."
+},
+{
+"k": "p",
+"h": "Lo otro que marca la diferencia es encontrarse con quienes ya recorrieron ese camino. En Chile, la agrupación Renacer reúne desde 1993 a madres y padres que perdieron a un hijo, en grupos gratuitos coordinados por voluntarios que también vivieron esa pérdida. En La Serena, Sonia Montero llegó al grupo después de la muerte de su hijo Axel y se quedó más de veinte años como monitora; hoy acompaña Paola Soza, que perdió a su hijo Diego.",
+"src": "Renacer, «Quiénes somos»: https://www.renacer.cl/quienes-somos · FM Plus, 2 de diciembre de 2025: https://www.fmplus.cl/categoria/region-coquimbo/renacer-serena-apoyo-emocional-familias-duelo"
+},
+{
+"k": "p",
+"h": "«En Renacer encontré la fuerza para salir adelante y decidí devolver todo ese amor siendo monitora».",
+"src": "Sonia Montero, en FM Plus, 2 de diciembre de 2025."
+},
+{
+"k": "h",
+"h": "Qué significa para Chile hoy"
+},
+{
+"k": "p",
+"h": "Cada año miles de familias chilenas pierden a un hijo, por enfermedad, accidentes o violencia, antes de nacer o ya adulto. Ninguna política puede quitarles ese dolor. Pero la carta de diciembre de 2026 recuerda algo que está en manos de cualquiera: que hablar del duelo, y quedarse cerca de quien lo vive, ayuda a que nadie lo atraviese en silencio. Cuando el dolor no deja vivir, hay ayuda inmediata y gratuita en la línea *4141 del Minsal, las 24 horas.",
+"src": "El Mercurio, 9 de diciembre de 2026 · Ministerio de Salud, Línea *4141: https://www.minsal.cl/linea-de-atencion-4141-no-estas-solo-no-estas-sola/"
+}
+],
+"mas": [
+{
+"tipo": "Video",
+"t": "Grupo RENACER, Ayuda Mutua de padres que enfrentan la muerte de Hijos",
+"a": "— programa «Poliedro», Canal ORBE 21",
+"y": "2024, 24 min, en español",
+"d": "Integrantes de Renacer explican cómo funcionan sus grupos de ayuda mutua, donde madres y padres que llevan más tiempo acompañan a quienes recién perdieron a un hijo; es el mismo tipo de grupo que sostuvo a Sonia y a Paola.",
+"u": "https://www.youtube.com/watch?v=58__tbqTLq4"
+},
+{
+"tipo": "Video",
+"t": "Muerte y duelo por un hijo. Lo que nadie te advierte",
+"a": "— José Tomás Vicuña, Programa Duelar",
+"y": "2025, 7 min, en español",
+"d": "El psicólogo describe el duelo por un hijo como un quiebre en que el amor continúa y la ausencia pesa; ayuda a entender por qué no se «supera».",
+"u": "https://www.youtube.com/watch?v=xcUvqEzNHY8"
+},
+{
+"tipo": "Video",
+"t": "Lo que no nos enseñaron acerca del duelo",
+"a": "— María Florencia Martínez, TEDxEstaciónEwaldED",
+"y": "2025, 16 min, en español",
+"d": "La psicóloga plantea que hay que aprender a hablar del dolor del que nadie habla, que es lo que defiende la carta de las madres.",
+"u": "https://www.youtube.com/watch?v=m1w9gnFD9X0"
+},
+{
+"tipo": "Video",
+"t": "Duelo gestacional y perinatal: ¿Cómo enfrentar la muerte de un hijo?",
+"a": "— Hoy se habla, TVN",
+"y": "2023, 21 min, en español",
+"d": "Una conversación sobre la pérdida de un hijo durante el embarazo o al nacer, uno de los duelos más silenciados.",
+"u": "https://www.youtube.com/watch?v=Rr_Hlm8X3y0"
+},
+{
+"tipo": "Libro",
+"t": "Continuing Bonds: New Understandings of Grief",
+"a": "— Dennis Klass, Phyllis R. Silverman y Steven L. Nickman",
+"y": "1996",
+"d": "El libro que mostró que seguir vinculado a quien murió puede ser sano; explica por qué nombrar al hijo ayuda.",
+"u": "https://openlibrary.org/works/OL19377044W"
+},
+{
+"tipo": "Libro",
+"t": "Disenfranchised Grief: Recognizing Hidden Sorrow",
+"a": "— Kenneth J. Doka",
+"y": "1989",
+"d": "Pone nombre al duelo que la sociedad no reconoce o apura; ayuda a entender la soledad de quien sigue sufriendo cuando todos creen que ya pasó.",
+"u": "https://openlibrary.org/works/OL2715724W"
+},
+{
+"tipo": "Estudio",
+"t": "Mortality in parents after death of a child in Denmark",
+"a": "— Jiong Li y otros, The Lancet",
+"y": "2003",
+"d": "Mostró que el duelo por un hijo deja huella en la salud de las madres por años; sustenta por qué acompañar no es un lujo.",
+"u": "https://doi.org/10.1016/S0140-6736(03)12387-2"
+},
+{
+"tipo": "Reportaje",
+"t": "El dolor de perder un hijo: el duelo de una madre que transforma la vida",
+"a": "— El Mostrador",
+"y": "2026",
+"d": "Testimonios, evidencia y consejos concretos para acompañar a una madre o un padre en duelo.",
+"u": "https://www.elmostrador.cl/braga/2026/10/20/el-dolor-de-perder-un-hijo-el-duelo-de-una-madre-que-transforma-la-vida/"
+}
+],
+"tags": [
+"#duelo",
+"#saludmental",
+"#acompañar",
+"#historias",
+"#Renacer",
+"#dueloperinatal",
+"#muertedeunhijo",
+"#madresenduelo",
+"#ayudamutua",
+"#hablardelamuerte"
+],
+"historia": {
+"p": [
+"Sonia Montero perdió a su hijo Axel. En Renacer «Padres en Duelo», en La Serena, encontró apoyo para seguir: «En Renacer encontré la fuerza para salir adelante y decidí devolver todo ese amor siendo monitora». Fue monitora del grupo por más de dos décadas y, a los 80 años, le entregó esa tarea a Paola Soza, que perdió a su hijo Diego en un accidente en Australia. Paola cuenta: «La fundación me sostuvo cuando no quería vivir. Me enseñaron a honrar la memoria de nuestros hijos». El grupo hace reuniones para hermanos, encuentros familiares y busca llegar a Coquimbo, Ovalle, Vicuña y Andacollo."
+],
+"src": "FM Plus, «Renacer La Serena: apoyo emocional para familias en duelo», 2 de diciembre de 2025: https://www.fmplus.cl/categoria/region-coquimbo/renacer-serena-apoyo-emocional-familias-duelo",
+"extra": ""
+},
+"ideas": [
+"Nombra a su hijo cuando hables con ella.",
+"Lleva comida o haz un trámite sin preguntar.",
+"Anota el cumpleaños del hijo y escribe ese día.",
+"Acompaña a un grupo de madres y padres en duelo."
+],
+"quePaso": [
+"El Mercurio publicó el 9 de diciembre de 2026 la carta «En el duelo no hay privilegiados», firmada por Dania Ulloa, Nicole Yazigi, Sophie Resano, Paulina Espinoza y Cecilia Edwards, que se presentan como madres en duelo. Responden a un reel publicado en redes sociales que puso en duda el valor de los espacios donde se habla del duelo y de la muerte, y que los presentó como «un privilegio de pocos» o como un «show». Dicen que esas palabras les dolieron porque desconocen lo que esas conversaciones significan para quienes han perdido a un hijo.",
+"Las firmantes cuentan que los pódcast, programas, entrevistas y redes sociales donde se habla abiertamente del duelo han sido para ellas «un apoyo invaluable», que durante mucho tiempo estos temas se vivieron en silencio y que escuchar a otros les recordó que no estaban solas. Sostienen que estas conversaciones llegan también a quienes no tienen acceso a acompañamiento psicológico, y concluyen: «Hablar del duelo en voz alta no es un espectáculo: es un acto de generosidad»."
+],
+"origen": "El Mercurio, Cuerpo A, pág. 2, carta «En el duelo no hay privilegiados», 9 de diciembre de 2026.",
+"iso": "2026-12-09"
+},
+{
+"id": "profesor-de-mulchen",
+"post": "profesor-mulchen-2026-12-09",
+"fecha": "Miércoles 9 de diciembre",
+"doc": "261209 Profesor de Mulchen",
+"area": "educacion",
+"areas": [
+"educacion",
+"ninez"
+],
+"kw": [
+"educación",
+"escuela",
+"liceo",
+"estudiante",
+"tutor",
+"apoyo escolar",
+"jóvenes",
+"mentor"
+],
+"titulo": "El profe que creyó primero",
+"img": "https://images.pexels.com/photos/39190888/pexels-photo-39190888.jpeg?auto=compress&cs=tinysrgb&w=1600",
+"img2": "https://images.pexels.com/photos/771317/pexels-photo-771317.jpeg?auto=compress&cs=tinysrgb&w=1600",
+"img3": "https://images.pexels.com/photos/8197535/pexels-photo-8197535.jpeg?auto=compress&cs=tinysrgb&w=1600",
+"orgs": [
+{
+"n": "Enseña Chile",
+"d": "Forma a profesionales como profesores en escuelas vulnerables y tiene un Programa de Tutorías que busca voluntarios para hacer reforzamiento de matemáticas para la PAES en colegios de su red. Recibe voluntarios, postulaciones y donaciones. Nacional.",
+"w": "https://ensenachile.cl/programa-de-tutorias/"
+},
+{
+"n": "Fundación por una Carrera",
+"d": "Desde 2008 acompaña a jóvenes para que sean la primera generación técnica o profesional de su familia, con orientación gratuita para la PAES y un buscador de becas. Recibe donaciones, socios y voluntariado corporativo. Nacional.",
+"w": "https://porunacarrera.cl/dona/",
+"e": "contacto@porunacarrera.cl"
+},
+{
+"n": "Elige Educar",
+"d": "Promueve la valoración de la profesión docente y organiza el Global Teacher Prize Chile, donde cualquiera puede nominar a un profesor. Recibe socios y colaboradores. Nacional.",
+"w": "https://eligeeducar.cl/socios/"
+},
+{
+"n": "Fundación Belén Educa",
+"d": "Red de colegios en sectores vulnerables con un programa de tutorías: ejecutivos de empresas se reúnen una vez al mes con un estudiante de cuarto medio para conversar sobre su proyecto de vida. Recibe voluntariado corporativo y donaciones. Región Metropolitana.",
+"w": "https://www.beleneduca.cl/voluntariado.php",
+"e": "relaciones.institucionales@beleneduca.cl"
+}
+],
+"bajada": "Durante años se pensó que lo que un niño llega a ser lo decide, sobre todo, su familia. La investigación de las últimas décadas mostró otra cosa: un buen profesor deja huella en la vida adulta de sus alumnos. Qué hace distinto a un profesor así, cómo se midió su efecto, por qué creer en un estudiante cambia lo que logra y por qué en Chile esto importa más que nunca.",
+"noticia": "El profe que creyó primero: un profesor de matemáticas de un liceo público de Mulchén, entre los 50 mejores del mundo",
+"blocks": [
+{
+"k": "p",
+"h": "En diciembre de 2026, Jaime Molina, profesor de matemáticas de un liceo público de Mulchén, quedó entre los 50 finalistas del Global Teacher Prize, elegido entre más de 20 mil postulaciones de 125 países. En cinco años, el ingreso a la universidad de sus estudiantes científico-humanistas subió de 15% a 45%. La pregunta de fondo no es solo cómo lo hizo él, sino por qué un profesor puede pesar tanto en la vida de un joven, y qué puede hacer el resto para que más estudiantes tengan a alguien así.",
+"src": "El Mercurio, Cuerpo A, pág. 8, 9 de diciembre de 2026 · Elige Educar, noviembre de 2026: https://www.youtube.com/watch?v=LfKvMH_LIes"
+},
+{
+"k": "dato",
+"d": "15%",
+"h": "→ 45%: el ingreso a la universidad de los estudiantes científico-humanistas del Liceo Nuevo Mundo de Mulchén, en cinco años.",
+"src": "Elige Educar, 2026 (mismo enlace)."
+},
+{
+"k": "h",
+"h": "Cómo se descubrió: del informe Coleman a los datos de un millón de alumnos"
+},
+{
+"k": "p",
+"h": "En 1966, el sociólogo James Coleman entregó al gobierno de Estados Unidos un enorme estudio sobre 600 mil estudiantes. Su conclusión fue un balde de agua fría: las diferencias de logro dependían mucho más del origen familiar que de la escuela. Por años, esa idea alimentó la sensación de que la escuela poco podía hacer frente a la pobreza.",
+"src": "James S. Coleman y otros, «Equality of Educational Opportunity», 1966: https://eric.ed.gov/?id=ED012275"
+},
+{
+"k": "p",
+"h": "Con el tiempo, los investigadores empezaron a mirar no la escuela en promedio, sino a cada profesor. Al comparar a alumnos parecidos que tuvieron profesores distintos, apareció una diferencia enorme: con algunos profesores, los estudiantes aprendían en un año lo que con otros tardaban mucho más. La familia sigue importando, pero el profesor resultó ser lo que más pesa dentro de la escuela.",
+"src": "Raj Chetty, John Friedman y Jonah Rockoff, American Economic Review, 2014: https://doi.org/10.1257/aer.104.9.2633"
+},
+{
+"k": "h",
+"h": "Qué hace distinto a un buen profesor"
+},
+{
+"k": "p",
+"h": "No es solo dominar la materia. Los profesores que dejan huella suelen hacer tres cosas: esperan mucho de sus alumnos, les muestran que creen en ellos y construyen una relación. La educadora Rita Pierson lo resumió en una charla de 2013 que se volvió clásica: los niños no aprenden de quien no les cae bien, y cada uno necesita un adulto que nunca se rinda con él.",
+"src": "Rita Pierson, «Every kid needs a champion», TED Talks Education, 2013: https://www.ted.com/talks/rita_pierson_every_kid_needs_a_champion"
+},
+{
+"k": "p",
+"h": "«Cada niño merece un campeón».",
+"src": "Rita Pierson, TED, 2013."
+},
+{
+"k": "p",
+"h": "El educador Parker Palmer agrega que enseñar bien no es una técnica que se copia: nace de quién es el profesor y de su capacidad de conectar con cada estudiante. Jaime Molina lo hace a su manera: parte de problemas de la vida diaria, arma un campeonato de matemáticas y cada año rinde la PAES junto a sus alumnos para acompañarlos en los nervios.",
+"src": "Parker J. Palmer, «The Courage to Teach», 1997: https://openlibrary.org/works/OL13117W · El Mercurio, 9 de diciembre de 2026."
+},
+{
+"k": "h",
+"h": "Por qué creer en un estudiante cambia lo que logra"
+},
+{
+"k": "p",
+"h": "En 1968, los psicólogos Robert Rosenthal y Lenore Jacobson hicieron un experimento en una escuela de California: dijeron a los profesores que algunos alumnos, elegidos al azar, iban a «despegar» ese año. Al final, varios de esos niños, sobre todo los más pequeños, habían mejorado más que el resto. Lo llamaron el efecto Pigmalión: las expectativas del profesor se cuelan en cómo trata a cada alumno, cuánto lo desafía y cuánto le explica.",
+"src": "Robert Rosenthal y Lenore Jacobson, «Pygmalion in the classroom», The Urban Review, 1968: https://doi.org/10.1007/BF02322211"
+},
+{
+"k": "p",
+"h": "El estudio fue discutido después y el efecto resultó más pequeño de lo que se pensó al principio, pero la idea central se ha sostenido: cuando un adulto cree que un joven puede, ese joven se atreve más. A Felipe Lonconao, alumno de Molina, eso le cambió la vida: le dijo a su profesor que quería ser puntaje nacional, y el profesor le respondió que iban a trabajar juntos por ese sueño.",
+"src": "El Desconcierto, 6 de enero de 2026: https://eldesconcierto.cl/2026/01/06/la-historia-de-felipe-lonconao-puntaje-nacional-de-paes-de-mulchen-no-tenia-dinero-para-preuniversitario-y-profesor-lo-ayudo"
+},
+{
+"k": "p",
+"h": "«Felipe el año pasado me dijo que quería ser puntaje nacional y yo le dije que íbamos a trabajar por ese sueño».",
+"src": "Jaime Molina, en El Desconcierto, 6 de enero de 2026."
+},
+{
+"k": "h",
+"h": "La evidencia más fuerte"
+},
+{
+"k": "p",
+"h": "El estudio más citado sobre el efecto de un profesor lo hicieron Raj Chetty (Harvard), John Friedman (Brown) y Jonah Rockoff (Columbia). Unieron los registros escolares de más de un millón de estudiantes de una gran ciudad de Estados Unidos con sus declaraciones de impuestos de adultos. Así pudieron seguir a los alumnos por veinte años y comparar a quienes, por azar, tuvieron un profesor muy efectivo con quienes no.",
+"src": "Chetty, Friedman y Rockoff, 2014 (mismo enlace)."
+},
+{
+"k": "p",
+"h": "Los alumnos que tuvieron un profesor muy efectivo, aunque fuera un solo año, tuvieron más probabilidades de entrar a la universidad, de ganar más como adultos y menos de ser madres o padres adolescentes. Los investigadores calcularon que reemplazar a un profesor de bajo desempeño por uno promedio suma cientos de miles de dólares a los ingresos de por vida de un curso entero.",
+"src": "Chetty, Friedman y Rockoff, 2014 (mismo enlace)."
+},
+{
+"k": "h",
+"h": "Qué marca la diferencia fuera de la sala"
+},
+{
+"k": "p",
+"h": "El profesor no está solo. Una de las ayudas con más evidencia es la tutoría: un adulto que trabaja con uno o pocos estudiantes, con regularidad. Una revisión de 96 experimentos encontró que las tutorías mejoran el aprendizaje de forma notable, sobre todo cuando son frecuentes y en grupos chicos, y que no necesitan ser hechas solo por profesores: voluntarios bien preparados también logran efectos.",
+"src": "Andre Nickow, Philip Oreopoulos y Vincent Quan, «The Impressive Effects of Tutoring on PreK-12 Learning», NBER, 2020: https://doi.org/10.3386/w27476"
+},
+{
+"k": "p",
+"h": "También importa la información. Dos meses antes de la PAES 2026, la mitad de los estudiantes vulnerables estaba poco o nada informada sobre cómo postular a gratuidad, becas y créditos. Un adulto que explica el camino, que cuenta cómo es su trabajo o que acompaña la postulación puede ser la diferencia entre seguir estudiando o no.",
+"src": "Fundación por una Carrera, en G5 Noticias, 10 de septiembre de 2026: https://g5noticias.cl/2026/09/10/a-dos-meses-de-la-paes-50-de-estudiantes-vulnerables-esta-poco-o-nada-informado-sobre-postulacion-a-gratuidad-becas-y-creditos/"
+},
+{
+"k": "h",
+"h": "Qué significa para Chile hoy"
+},
+{
+"k": "p",
+"h": "Chile necesita más profesores como Jaime Molina, y no le sobran. En 2024 faltaban 123.789 horas semanales de clases de docentes idóneos y 235.602 de docentes especialistas, con Atacama y Los Lagos entre las regiones más afectadas. Cada profesor que deja la sala por agotamiento o falta de reconocimiento es un curso que pierde a su posible campeón.",
+"src": "Centro de Estudios Mineduc y Elige Educar, «Informe Déficit Docente 2024», 2025: https://eligeeducar.cl/content/uploads/2025/09/Informe-Deficit-Docente-2024.pdf"
+},
+{
+"k": "p",
+"h": "La historia de Mulchén muestra que un liceo público con estigma puede convertirse en un lugar de donde salen puntajes nacionales cuando alguien cree primero. Felipe fue el primer puntaje nacional de la historia de su comuna. El desafío es que esa historia no dependa de la suerte de tocar con un profesor excepcional, sino de que cada estudiante tenga cerca adultos que lo empujen.",
+"src": "El Desconcierto, 6 de enero de 2026 (mismo enlace)."
+}
+],
+"mas": [
+{
+"tipo": "Video",
+"t": "Jaime Molina, finalista de la categoría Educación Integral del Global Teacher Prize Chile 2026",
+"a": "— Elige Educar",
+"y": "2026, 3 min, en español",
+"d": "Presenta al profesor de Mulchén, su campeonato de matemáticas y su preuniversitario interno; de aquí sale el dato de 15% a 45%.",
+"u": "https://www.youtube.com/watch?v=LfKvMH_LIes"
+},
+{
+"tipo": "Video",
+"t": "Mulchén celebra la excelencia educativa",
+"a": "— Pacífico Medios",
+"y": "2025, 4 min, en español",
+"d": "La comuna celebra a Jaime Molina cuando fue elegido Profesor Bicentenario 2025; muestra lo que significa este reconocimiento para un lugar del sur.",
+"u": "https://www.youtube.com/watch?v=LixfxI_lFzc"
+},
+{
+"tipo": "Video",
+"t": "Every kid needs a champion",
+"a": "— Rita Pierson, TED",
+"y": "2013, 8 min, en inglés con subtítulos en español",
+"d": "La educadora explica por qué cada niño necesita un adulto que crea en él; es exactamente lo que Molina hizo con Felipe.",
+"u": "https://www.ted.com/talks/rita_pierson_every_kid_needs_a_champion"
+},
+{
+"tipo": "Video",
+"t": "Chile necesita valorar a los profesores\": El Global Teacher Prize 2026 busca al mejor docente",
+"a": "— 24 Horas, TVN",
+"y": "2026, 18 min, en español",
+"d": "Verónica Cabezas, de Elige Educar, explica el premio y por qué reconocer a los profesores importa.",
+"u": "https://www.youtube.com/watch?v=Pg0vwQOirI4"
+},
+{
+"tipo": "Libro",
+"t": "The Courage to Teach",
+"a": "— Parker J. Palmer",
+"y": "1997; en español, «El coraje de enseñar»",
+"d": "Sobre la vida interior del profesor y por qué enseñar bien depende de la relación con cada estudiante.",
+"u": "https://openlibrary.org/works/OL13117W"
+},
+{
+"tipo": "Estudio",
+"t": "Measuring the Impacts of Teachers II",
+"a": "— Raj Chetty, John Friedman y Jonah Rockoff, American Economic Review",
+"y": "2014",
+"d": "La evidencia de que un buen profesor cambia la vida adulta de sus alumnos.",
+"u": "https://doi.org/10.1257/aer.104.9.2633"
+},
+{
+"tipo": "Estudio",
+"t": "The Impressive Effects of Tutoring on PreK-12 Learning",
+"a": "— Andre Nickow, Philip Oreopoulos y Vincent Quan, NBER",
+"y": "2020",
+"d": "Revisión de 96 experimentos que muestra que las tutorías, también las de voluntarios, mejoran el aprendizaje.",
+"u": "https://doi.org/10.3386/w27476"
+},
+{
+"tipo": "Informe",
+"t": "Informe Déficit Docente 2024",
+"a": "— Centro de Estudios Mineduc y Elige Educar",
+"y": "2025",
+"d": "Cuántas horas de clases faltan en Chile por falta de profesores idóneos, y dónde.",
+"u": "https://eligeeducar.cl/content/uploads/2025/09/Informe-Deficit-Docente-2024.pdf"
+}
+],
+"tags": [
+"#educacion",
+"#profesores",
+"#PAES",
+"#mentorias",
+"#historias",
+"#matematicas",
+"#educacionpublica",
+"#primerageneracion",
+"#tutorias",
+"#GlobalTeacherPrize",
+"#Mulchen"
+],
+"historia": {
+"p": [
+"Felipe Lonconao Ríos estudió en el Liceo Bicentenario de Excelencia Nuevo Mundo de Mulchén y en enero de 2026 sacó 1.000 puntos en la PAES de matemáticas: el primer puntaje nacional de la historia de la comuna. Se preparó en el preuniversitario gratuito del liceo: «Fue mi profesor Jaime Molina que la verdad le agradezco todo, porque sin él no hubiese sido posible. Mi familia no tenía dinero para pagarme un preuniversitario y el profesor me dio esa posibilidad», dijo a CHV. Molina recordó: «Felipe el año pasado me dijo que quería ser puntaje nacional y yo le dije que íbamos a trabajar por ese sueño». Felipe pedía clases extra y hacía ensayos constantemente; quería estudiar Ingeniería Civil, aunque dependía de poder costear el arriendo lejos de Mulchén."
+],
+"src": "El Desconcierto, «La historia de Felipe Lonconao: Puntaje nacional PAES de Mulchén no tenía dinero para preuniversitario y profesor lo ayudó», Cristian Neira, 6 de enero de 2026: https://eldesconcierto.cl/2026/01/06/la-historia-de-felipe-lonconao-puntaje-nacional-de-paes-de-mulchen-no-tenia-dinero-para-preuniversitario-y-profesor-lo-ayudo",
+"extra": ""
+},
+"ideas": [
+"Escríbele al profe que te marcó.",
+"Cuenta tu trabajo en un liceo.",
+"Sé tutor de matemáticas para la PAES.",
+"Hazte socio de quien apoya a estudiantes."
+],
+"quePaso": [
+"Jaime Molina, profesor de Matemáticas del Liceo Bicentenario de Excelencia Nuevo Mundo de Mulchén (Región del Biobío), quedó entre los 50 finalistas del GEMS Education Global Teacher Prize 2027, un premio de un millón de dólares que entrega la Fundación Varkey con la Unesco y que en Chile organiza Elige Educar. Fue elegido entre más de 20 mil nominaciones y postulaciones de 125 países. El ganador se anunciará entre el 1 y el 3 de febrero de 2027 en Dubái.",
+"El Nuevo Mundo es un liceo público de unos 400 estudiantes que, según El Mercurio, cargaba con un estigma ligado a la delincuencia. Molina enseña a partir de situaciones de la vida diaria, creó un preuniversitario gratuito dentro del liceo y un campeonato de matemáticas, y cada año rinde la PAES junto a sus alumnos para acompañarlos en los nervios y recoger información para las generaciones siguientes. Según Elige Educar, en cinco años el ingreso a la universidad de sus estudiantes científico-humanistas pasó de 15% a 45%. En 2025 ya había sido elegido Profesor Bicentenario y es Ciudadano Distinguido de Mulchén."
+],
+"origen": "El Mercurio, Cuerpo A, pág. 8, «El ganador del Global Teacher Prize 2027 recibirá un millón de dólares: Profesor de Mulchén es destacado como uno de los 50 mejores docentes del mundo», 9 de diciembre de 2026, y portada (pág. 1). Elige Educar, video «Jaime Molina, finalista de la categoría Educación Integral del Global Teacher Prize Chile 2026», noviembre de 2026: https://www.youtube.com/watch?v=LfKvMH_LIes",
+"iso": "2026-12-09"
+},
 {
 "id": "cuidar-y-trabajar",
 "post": "cuidar-trabajar-2026-12-08",
