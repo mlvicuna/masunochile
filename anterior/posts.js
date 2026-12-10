@@ -5201,6 +5201,279 @@ Cada vez que le compras a alguien como Elizabeth, ese sueño queda más cerca. �
     "note": "Sticker de enlace a la historia en la web (Educación → Apoyo escolar y lectura)."
    }
   ]
+ },
+
+/* ===== Jueves 10 de diciembre de 2026 ===== */
+{
+  "id": "desercion-escolar-2026-12-10",
+  "fecha": "2026-12-10",
+  "dia": "Jue 10 dic",
+  "hl": "Educación",
+  "titulo": "La puerta de vuelta al colegio",
+  "sub": "La Tercera, editorial «La sociedad frente a la deserción escolar», 9 de diciembre de 2026; El Mercurio, Cuerpo C, pág. 7, «Ordenan colegios por desempeño», 10 de diciembre de 2026",
+  "tema": "educacion",
+  "subtema": "que-ningun-nino-deje-la-escuela",
+  "publicar": true,
+  "posts": [
+   {
+    "tipo": "La noticia",
+    "slides": [
+     {
+      "c": "photo",
+      "img": "https://images.pexels.com/photos/37829287/pexels-photo-37829287.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "pos": "50% 50%",
+      "tint": 1,
+      "h": "<div class=\"eb\">Mito</div><div class=\"k\">«Si dejó el colegio, ya no vuelve».</div><div class=\"swipe\">→</div>"
+     },
+     {
+      "c": "ink",
+      "h": "<div class=\"eb\">Realidad</div><div class=\"num\">18.442</div><div class=\"gap\"></div><div class=\"m\">estudiantes que habían dejado el colegio volvieron a clases en 2025.</div><div class=\"gap\"></div><div class=\"s\">Mineduc, octubre de 2025.</div>"
+     },
+     {
+      "c": "cream",
+      "h": "<div class=\"m\">Pero cada año, cerca de 40 mil terminan el año escolar y no vuelven al siguiente.</div><div class=\"gap\"></div><div class=\"s\">Mineduc, 2025; La Tercera, diciembre de 2026.</div>"
+     },
+     {
+      "c": "white",
+      "h": "<div class=\"k\">Casi nunca es flojera.</div><div class=\"gap\"></div><div class=\"m\">Es tener que trabajar, cuidar a alguien en la casa o un colegio donde lo pasaron mal.</div>"
+     },
+     {
+      "c": "orange",
+      "h": "<div class=\"eb\">Haz esto hoy</div><div class=\"m\">¿Conoces a un joven que dejó el colegio? Cuéntale que hay escuelas de reingreso gratuitas.</div>"
+     },
+     {
+      "c": "blue",
+      "h": "<div class=\"k\">Volver es posible cuando alguien abre la puerta.</div><div class=\"gap\"></div><div class=\"m o\">Escuelas y tutorías que reciben voluntarios: link en la bio.</div>"
+     }
+    ],
+    "cap": "Mito: «si dejó el colegio, ya no vuelve».\n\nRealidad: 18.442 estudiantes que habían dejado el colegio volvieron a clases en 2025 (Mineduc). Pero cada año, cerca de 40 mil terminan el año escolar y no vuelven al siguiente (Mineduc, 2025; La Tercera, diciembre de 2026).\n\nCasi nunca es flojera. Es tener que trabajar, cuidar a alguien en la casa o un colegio donde lo pasaron mal.\n\nHaz esto hoy: si conoces a un joven que dejó el colegio, cuéntale que hay escuelas de reingreso gratuitas.\n\nVolver es posible cuando alguien abre la puerta. Escuelas y tutorías que reciben voluntarios, en el link de la bio.\n\n#educacion #desercionescolar #reingreso #MásUno"
+   },
+   {
+    "tipo": "Quién lo está haciendo",
+    "slides": [
+     {
+      "c": "photo",
+      "img": "https://images.pexels.com/photos/37827738/pexels-photo-37827738.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "pos": "40% 35%",
+      "tint": 1,
+      "h": "<div class=\"eb\">Quién lo está haciendo</div><div class=\"k\">Una escuela donde, si faltas, te van a buscar.</div><div class=\"swipe\">→</div>"
+     },
+     {
+      "c": "cream",
+      "h": "<div class=\"m\">Fundación Súmate, del Hogar de Cristo, tiene escuelas de reingreso para jóvenes de 14 a 21 años que se atrasaron o dejaron de estudiar.</div>"
+     },
+     {
+      "c": "ink",
+      "h": "<div class=\"num\">1.142</div><div class=\"gap\"></div><div class=\"m\">jóvenes podían volver a clases en marzo de 2026 en sus tres escuelas de Maipú, Renca y La Granja.</div><div class=\"gap\"></div><div class=\"s\">Hogar de Cristo, 2026.</div>"
+     },
+     {
+      "c": "white",
+      "h": "<div class=\"qt\">«Si un estudiante falta, el foco no está en sancionarlo, sino en entender por qué no vino».</div><div class=\"gap\"></div><div class=\"s\">Carola Gana, directora ejecutiva de Súmate.</div>"
+     },
+     {
+      "c": "cream",
+      "h": "<div class=\"k\">Terminan cuarto medio y aprenden un oficio.</div><div class=\"gap\"></div><div class=\"m\">Todo es gratis.</div>"
+     },
+     {
+      "c": "orange",
+      "h": "<div class=\"eb\">Cómo sumarte</div><div class=\"m\">Hazte socio. Financia útiles para un año de clases. O avísale a un joven que hay matrícula.</div>"
+     },
+     {
+      "c": "blue",
+      "h": "<div class=\"k\">Un joven de tu barrio puede estar esperando esa puerta.</div><div class=\"gap\"></div><div class=\"m o\">Cómo apoyar a Súmate y a otras escuelas: link en la bio.</div>"
+     }
+    ],
+    "cap": "Una escuela donde, si faltas, te van a buscar.\n\nFundación Súmate, del Hogar de Cristo, tiene escuelas de reingreso para jóvenes de 14 a 21 años que se atrasaron o dejaron de estudiar. En marzo de 2026, 1.142 jóvenes podían volver a clases en sus tres escuelas de Maipú, Renca y La Granja (Hogar de Cristo, 2026).\n\n«Si un estudiante falta, el foco no está en sancionarlo, sino en entender por qué no vino», dice Carola Gana, su directora ejecutiva. Ahí terminan cuarto medio y aprenden un oficio. Todo es gratis.\n\nCómo sumarte: hazte socio, financia útiles para un año de clases o avísale a un joven que hay matrícula.\n\nUn joven de tu barrio puede estar esperando esa puerta. Cómo apoyar a Súmate y a otras escuelas, en el link de la bio.\n\n#educacion #reingreso #segundasoportunidades #MásUno"
+   },
+   {
+    "tipo": "Una historia",
+    "slides": [
+     {
+      "c": "photo",
+      "img": "https://images.pexels.com/photos/37707013/pexels-photo-37707013.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "pos": "50% 30%",
+      "tint": 1,
+      "h": "<div class=\"eb\">Una historia</div><div class=\"qt\">«Me han pasado muchas cosas hermosas».</div><div class=\"gap\"></div><div class=\"s\">Lisseth Inga, 27 años.</div><div class=\"swipe\">→</div>"
+     },
+     {
+      "c": "cream",
+      "h": "<div class=\"m\">Lisseth tuvo que pelear para no dejar los estudios.</div><div class=\"gap\"></div><div class=\"k\">Terminó cuarto medio en el Colegio Betania, una escuela de reingreso de La Granja.</div>"
+     },
+     {
+      "c": "ink",
+      "h": "<div class=\"m\">Después no se fue.</div><div class=\"gap\"></div><div class=\"k\">Se quedó como voluntaria en la red de egresados. Llegó a presidirla.</div>"
+     },
+     {
+      "c": "white",
+      "h": "<div class=\"eb\">2026</div><div class=\"k\">Se tituló de Técnico en Turismo.</div><div class=\"gap\"></div><div class=\"m\">Y viajó a Ginebra, a la ONU, a hablar del derecho a la educación.</div><div class=\"gap\"></div><div class=\"s\">Hogar de Cristo, agosto de 2026.</div>"
+     },
+     {
+      "c": "cream",
+      "h": "<div class=\"m\">Fue su primer viaje en avión a Europa.</div><div class=\"gap\"></div><div class=\"k\">Llevó la voz de los jóvenes que todavía esperan una oportunidad.</div>"
+     },
+     {
+      "c": "blue",
+      "h": "<div class=\"k\">Detrás de cada joven que vuelve hay alguien que no lo dio por perdido.</div><div class=\"gap\"></div><div class=\"m o\">Dónde ser ese alguien: link en la bio.</div>"
+     }
+    ],
+    "cap": "«Me han pasado muchas cosas hermosas».\n\nLisseth Inga tuvo que pelear para no dejar los estudios. Terminó cuarto medio en el Colegio Betania, una escuela de reingreso de Fundación Súmate en La Granja. Después no se fue: se quedó como voluntaria en la red de egresados y llegó a presidirla.\n\nEn 2026 se tituló de Técnico en Turismo y viajó a Ginebra, a Naciones Unidas, a hablar del derecho a la educación en nombre de Fe y Alegría. Fue su primer viaje en avión a Europa (Hogar de Cristo, agosto de 2026).\n\nDetrás de cada joven que vuelve hay alguien que no lo dio por perdido. Dónde ser ese alguien, en el link de la bio.\n\n#historias #educacion #reingreso #MásUno"
+   }
+  ],
+  "stories": [
+   {
+    "c": "ink",
+    "note": "Encuesta. Sin juzgar a nadie.",
+    "h": "<div class=\"k\">¿Conoces a alguien que dejó el colegio?</div><div class=\"gap\"></div><div class=\"m\">Sí / No</div>"
+   },
+   {
+    "c": "cream",
+    "light": 1,
+    "note": "Caja de preguntas; repostear respuestas con permiso.",
+    "h": "<div class=\"k\">¿Quién te sostuvo para no dejar de estudiar?</div><div class=\"gap\"></div><div class=\"m\">Cuéntanos…</div>"
+   },
+   {
+    "c": "orange",
+    "note": "Sticker de enlace a la historia en la web (Educación → Que ningún niño deje la escuela).",
+    "h": "<div class=\"k\">La puerta de vuelta al colegio</div><div class=\"gap\"></div><div class=\"m\">🔗 Escuelas de reingreso y tutorías</div>"
+   }
+  ]
+ },
+ {
+  "id": "reconstruccion-penco-2026-12-10",
+  "fecha": "2026-12-10",
+  "dia": "Jue 10 dic",
+  "hl": "Vivienda",
+  "titulo": "Después del fuego, la espera",
+  "sub": "El Mercurio, Cuerpo C, pág. 1, «“Es un proyecto país”: Piden que ministro Rolando avance en reconstrucción de zonas incendiadas», 10 de diciembre de 2026",
+  "tema": "medio-ambiente",
+  "subtema": "incendios-y-emergencias",
+  "publicar": true,
+  "posts": [
+   {
+    "tipo": "La noticia",
+    "slides": [
+     {
+      "c": "photo",
+      "img": "https://images.pexels.com/photos/32381697/pexels-photo-32381697.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "pos": "50% 50%",
+      "tint": 1,
+      "h": "<div class=\"num\" style=\"font-size:24cqw\">4.000</div><div class=\"swipe\">→</div>"
+     },
+     {
+      "c": "cream",
+      "h": "<div class=\"m\">personas perdieron su casa en un solo barrio de Penco, Ríos de Chile, en el incendio de enero de 2026.</div><div class=\"gap\"></div><div class=\"s\">El Mercurio, diciembre de 2026.</div>"
+     },
+     {
+      "c": "ink",
+      "h": "<div class=\"m\">Once meses después, sus dirigentes piden que por fin se ponga la primera piedra.</div><div class=\"gap\"></div><div class=\"k\">Las noticias se fueron. La espera, no.</div>"
+     },
+     {
+      "c": "white",
+      "h": "<div class=\"qt\">«Es muy importante estar presente, en terreno, trabajando con la gente».</div><div class=\"gap\"></div><div class=\"s\">Alexandra Acuña, dirigenta de Ríos de Chile.</div>"
+     },
+     {
+      "c": "orange",
+      "h": "<div class=\"eb\">Haz esto hoy</div><div class=\"m\">Inscríbete como voluntario para construir viviendas de emergencia este verano.</div>"
+     },
+     {
+      "c": "blue",
+      "h": "<div class=\"k\">Reconstruir toma años, no una semana.</div><div class=\"gap\"></div><div class=\"m o\">Quiénes siguen en terreno en Penco: link en la bio.</div>"
+     }
+    ],
+    "cap": "4.000.\n\nEs la cantidad de personas que perdieron su casa en un solo barrio de Penco, Ríos de Chile, en el incendio de enero de 2026 (El Mercurio, diciembre de 2026). Once meses después, sus dirigentes piden que por fin se ponga la primera piedra.\n\n«Es muy importante estar presente, en terreno, trabajando con la gente», dice Alexandra Acuña, dirigenta de Ríos de Chile.\n\nLas noticias se fueron. La espera, no.\n\nHaz esto hoy: inscríbete como voluntario para construir viviendas de emergencia este verano.\n\nReconstruir toma años, no una semana. Quiénes siguen en terreno en Penco, en el link de la bio.\n\n#incendios #reconstruccion #Penco #MásUno"
+   },
+   {
+    "tipo": "Ideas",
+    "slides": [
+     {
+      "c": "photo",
+      "img": "https://images.pexels.com/photos/8830256/pexels-photo-8830256.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "pos": "55% 40%",
+      "tint": 1,
+      "h": "<div class=\"k\">Piensa en tu casa.</div><div class=\"gap\"></div><div class=\"m\">Tienes cinco minutos para salir. ¿Qué te llevas?</div><div class=\"swipe\">→</div>"
+     },
+     {
+      "c": "ink",
+      "h": "<div class=\"m\">En Penco y Lirquén, muchas familias no alcanzaron a sacar nada.</div><div class=\"gap\"></div><div class=\"k\">Y lo que se pierde en una tarde no se repone en un año.</div>"
+     },
+     {
+      "c": "cream",
+      "h": "<div class=\"num\">1</div><div class=\"k\">Pregunta qué falta hoy.</div><div class=\"gap\"></div><div class=\"m\">No lo que faltaba en enero.</div>"
+     },
+     {
+      "c": "white",
+      "h": "<div class=\"num\">2</div><div class=\"k\">Dona todos los meses.</div><div class=\"gap\"></div><div class=\"m\">La reconstrucción dura años. La ayuda de una sola vez se acaba.</div>"
+     },
+     {
+      "c": "orange",
+      "h": "<div class=\"num\">3</div><div class=\"k\">Construye.</div><div class=\"gap\"></div><div class=\"m\">Hay voluntariados para levantar viviendas de emergencia junto a las familias.</div>"
+     },
+     {
+      "c": "cream",
+      "h": "<div class=\"num\">4</div><div class=\"k\">Prepara tu propia cuadra.</div><div class=\"gap\"></div><div class=\"m\">Conoce la ruta de evacuación y quién vive solo cerca tuyo.</div>"
+     },
+     {
+      "c": "blue",
+      "h": "<div class=\"k\">Lo que el fuego quema en una tarde, se levanta entre muchos.</div><div class=\"gap\"></div><div class=\"m o\">Dónde sumarte: link en la bio.</div>"
+     }
+    ],
+    "cap": "Piensa en tu casa. Tienes cinco minutos para salir. ¿Qué te llevas?\n\nEn Penco y Lirquén, muchas familias no alcanzaron a sacar nada. Y lo que se pierde en una tarde no se repone en un año.\n\n1. Pregunta qué falta hoy, no lo que faltaba en enero.\n2. Dona todos los meses. La reconstrucción dura años; la ayuda de una sola vez se acaba.\n3. Construye: hay voluntariados para levantar viviendas de emergencia junto a las familias.\n4. Prepara tu propia cuadra: conoce la ruta de evacuación y quién vive solo cerca tuyo.\n\nLo que el fuego quema en una tarde, se levanta entre muchos. Dónde sumarte, en el link de la bio.\n\n#incendios #reconstruccion #voluntariado #MásUno"
+   },
+   {
+    "tipo": "Una historia",
+    "slides": [
+     {
+      "c": "photo",
+      "img": "https://images.pexels.com/photos/8865442/pexels-photo-8865442.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "pos": "50% 30%",
+      "tint": 1,
+      "h": "<div class=\"eb\">Una historia</div><div class=\"qt\">«Aquí viví lo más maravilloso de mi vida».</div><div class=\"gap\"></div><div class=\"s\">Pamela Beltrán, Lirquén.</div><div class=\"swipe\">→</div>"
+     },
+     {
+      "c": "cream",
+      "h": "<div class=\"m\">Pamela vivió 27 años en el block 46.</div><div class=\"gap\"></div><div class=\"k\">Ahí crió a su hijo.</div>"
+     },
+     {
+      "c": "ink",
+      "h": "<div class=\"m\">El incendio de enero de 2026 se lo llevó.</div><div class=\"gap\"></div><div class=\"k\">Hoy vive en una casa que le arriendan sus hijos.</div>"
+     },
+     {
+      "c": "photo",
+      "img": "https://images.pexels.com/photos/32881356/pexels-photo-32881356.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "pos": "50% 40%",
+      "tint": 1,
+      "h": "<div class=\"num\">135</div><div class=\"m\">estudiantes llegaron a Lirquén en marzo a construir 12 viviendas de emergencia.</div><div class=\"gap\"></div><div class=\"s\">UC, marzo de 2026.</div>"
+     },
+     {
+      "c": "white",
+      "h": "<div class=\"qt\">«Estos jóvenes son amor. Vienen a ayudarnos a nosotros que no tenemos nada y a darnos un abrazo».</div><div class=\"gap\"></div><div class=\"s\">Pamela Beltrán.</div>"
+     },
+     {
+      "c": "blue",
+      "h": "<div class=\"k\">Una casa se levanta con madera. Las ganas de seguir, con gente.</div><div class=\"gap\"></div><div class=\"m o\">Tu verano puede ser el abrazo de alguien: link en la bio.</div>"
+     }
+    ],
+    "cap": "«Aquí viví lo más maravilloso de mi vida».\n\nPamela Beltrán vivió 27 años en el block 46 de Lirquén, en Penco. Ahí crió a su hijo. El incendio de enero de 2026 se lo llevó, y hoy vive en una casa que le arriendan sus hijos.\n\nEn marzo, 135 estudiantes de la UC llegaron a Lirquén a construir 12 viviendas de emergencia junto a Techo (UC, marzo de 2026). «Estos jóvenes son amor. Vienen a ayudarnos a nosotros que no tenemos nada y a darnos un abrazo», dijo Pamela.\n\nUna casa se levanta con madera. Las ganas de seguir, con gente. Tu verano puede ser el abrazo de alguien: en el link de la bio.\n\n#historias #Penco #reconstruccion #MásUno"
+   }
+  ],
+  "stories": [
+   {
+    "c": "ink",
+    "note": "Caja de preguntas.",
+    "h": "<div class=\"k\">Si tuvieras cinco minutos para salir de tu casa, ¿qué te llevas?</div><div class=\"gap\"></div><div class=\"m\">Cuéntanos…</div>"
+   },
+   {
+    "c": "cream",
+    "light": 1,
+    "note": "Encuesta.",
+    "h": "<div class=\"k\">¿Has hecho voluntariado de construcción?</div><div class=\"gap\"></div><div class=\"m\">Sí / Quiero hacerlo</div>"
+   },
+   {
+    "c": "orange",
+    "note": "Sticker de enlace a la historia en la web (Medio ambiente → Incendios y emergencias).",
+    "h": "<div class=\"k\">Después del fuego, la espera</div><div class=\"gap\"></div><div class=\"m\">🔗 Quiénes siguen en terreno en Penco</div>"
+   }
+  ]
  }
 ];
 const ICONS = `<svg viewBox="0 0 24 24"><path d="M12 21s-7.5-4.6-9.3-9.2C1.4 8.3 3.6 5 7 5c2 0 3.4 1.1 5 3 1.6-1.9 3-3 5-3 3.4 0 5.6 3.3 4.3 6.8C19.5 16.4 12 21 12 21z"/></svg><svg viewBox="0 0 24 24"><path d="M20.5 12a8.5 8.5 0 1 1-3.6-7l3.6-1-1 3.6A8.4 8.4 0 0 1 20.5 12z"/></svg><svg viewBox="0 0 24 24"><path d="M21 3 10 14M21 3l-7 18-4-7-7-4 18-7z"/></svg><svg class="save" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-5-6 5z"/></svg>`;

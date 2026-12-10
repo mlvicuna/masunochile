@@ -1,6 +1,534 @@
-window.MU_EXTRA={"areas": {"ninez": {"img": "https://images.unsplash.com/photo-1604823981611-de758faeee43?w=1200&q=75&auto=format&fit=crop", "frase": "Que cada niño crezca con un adulto que esté ahí.", "acc": [{"t": "hoy", "x": "Averigua cómo se postula para ser familia de acogida y compártelo con alguien que podría."}, {"t": "mes", "x": "Junta ropa, útiles o un regalo de Navidad para una residencia, a través de una fundación."}, {"t": "semana", "x": "Acompaña como voluntario, siempre al mismo niño, en un programa serio de mentoría."}, {"t": "oficio", "x": "Postula para ser familia de acogida."}]}, "mayores": {"img": "https://images.unsplash.com/photo-1764173039543-f9f197744e1b?w=1200&q=75&auto=format&fit=crop", "frase": "Contra la soledad, más encuentros.", "acc": [{"t": "hoy", "x": "Llama a una persona mayor que vive sola. Una conversación cambia el día."}, {"t": "mes", "x": "Visita un club de adulto mayor o una residencia de tu comuna con una actividad."}, {"t": "semana", "x": "Hazte voluntario de acompañamiento telefónico o presencial."}, {"t": "oficio", "x": "Enseña a usar el celular o internet a un grupo de personas mayores."}]}, "discapacidad": {"img": "https://images.unsplash.com/photo-1569937703691-0f9b8cf21a25?w=1200&q=75&auto=format&fit=crop", "frase": "Un país donde todos caben.", "acc": [{"t": "hoy", "x": "Revisa si tu negocio, tu edificio o tu evento es accesible para alguien en silla de ruedas."}, {"t": "mes", "x": "Participa en una actividad deportiva o cultural inclusiva como voluntario."}, {"t": "semana", "x": "Acompaña a una familia que cuida a una persona con discapacidad."}, {"t": "oficio", "x": "Abre una práctica o un puesto de trabajo a una persona con discapacidad."}]}, "salud": {"img": "https://images.unsplash.com/photo-1573497620053-ea5300f94f21?w=1200&q=75&auto=format&fit=crop", "frase": "Acompañar a quien lo está pasando mal.", "acc": [{"t": "hoy", "x": "Escríbele a alguien que sabes que lo está pasando mal. Solo pregunta cómo está."}, {"t": "mes", "x": "Dona sangre en el banco de sangre más cercano."}, {"t": "semana", "x": "Fórmate en primeros auxilios psicológicos y súmate a una línea de acompañamiento."}, {"t": "oficio", "x": "Ofrece horas profesionales a una fundación de salud mental o de rehabilitación."}]}, "educacion": {"img": "https://images.unsplash.com/photo-1758525861586-1c8c8e424dc8?w=1200&q=75&auto=format&fit=crop", "frase": "Leer, aprender y no dejar la escuela.", "acc": [{"t": "hoy", "x": "Lee un cuento en voz alta con un niño cercano."}, {"t": "mes", "x": "Dona libros en buen estado a una biblioteca comunitaria o escolar."}, {"t": "semana", "x": "Hazte tutor voluntario de lectura o matemáticas."}, {"t": "oficio", "x": "Comparte tu profesión en una charla de orientación vocacional en un liceo."}]}, "mujeres": {"img": "https://images.unsplash.com/photo-1765307639918-a99f7f3d9f75?w=1200&q=75&auto=format&fit=crop", "frase": "Autonomía, liderazgo y vidas libres de violencia.", "acc": [{"t": "hoy", "x": "Guarda y comparte el Fono 1455, de orientación en violencia contra la mujer."}, {"t": "mes", "x": "Apoya a una emprendedora de tu barrio comprando y recomendando."}, {"t": "semana", "x": "Hazte mentora de una mujer que vuelve a trabajar."}, {"t": "oficio", "x": "Ofrece orientación legal o psicológica a través de una fundación."}]}, "pobreza": {"img": "https://images.unsplash.com/photo-1781785273371-a959f34bfab0?w=1200&q=75&auto=format&fit=crop", "frase": "Barrios, campamentos, agua y comunidades rurales.", "acc": [{"t": "hoy", "x": "Compra directo a un productor o emprendedor de tu barrio o de una zona rural de tu región."}, {"t": "mes", "x": "Súmate a una construcción, una colecta o una jornada de trabajo con una organización de vivienda."}, {"t": "semana", "x": "Hazte voluntario estable en un comedor, un campamento o un programa de barrio."}, {"t": "oficio", "x": "Ofrece tu profesión: asesoría legal, arquitectura, contabilidad o salud para comités y juntas de vecinos."}]}, "trabajo": {"img": "https://images.unsplash.com/photo-1687422810663-c316494f725a?w=1200&q=75&auto=format&fit=crop", "frase": "Oficios, emprendimiento e inclusión laboral.", "acc": [{"t": "hoy", "x": "Comparte una oferta de trabajo con alguien que lo está buscando."}, {"t": "mes", "x": "Compra a un microemprendedor de tu barrio y recomiéndalo."}, {"t": "semana", "x": "Hazte mentor de un emprendedor con un programa de voluntariado profesional."}, {"t": "oficio", "x": "Enseña tu oficio en un taller de capacitación."}]}, "migrantes": {"img": "https://images.unsplash.com/photo-1770982699171-4422e81f4f02?w=1200&q=75&auto=format&fit=crop", "frase": "Acoger, integrar, convivir.", "acc": [{"t": "hoy", "x": "Saluda por su nombre a un vecino migrante y pregúntale de dónde viene."}, {"t": "mes", "x": "Dona ropa de abrigo o útiles a una organización que recibe migrantes."}, {"t": "semana", "x": "Hazte voluntario en clases de español o en orientación de trámites."}, {"t": "oficio", "x": "Ofrece asesoría legal, laboral o de salud a familias migrantes."}]}, "adicciones": {"img": "https://images.unsplash.com/photo-1565340419825-cd1ac212cbce?w=1200&q=75&auto=format&fit=crop", "frase": "Acompañar la recuperación, sin juicio.", "acc": [{"t": "hoy", "x": "Escríbele a alguien que sabes que lo está pasando mal. Solo pregunta cómo está."}, {"t": "mes", "x": "Dona sangre en el banco de sangre más cercano."}, {"t": "semana", "x": "Fórmate en primeros auxilios psicológicos y súmate a una línea de acompañamiento."}, {"t": "oficio", "x": "Ofrece horas profesionales a una fundación de salud mental o de rehabilitación."}]}, "ambiente": {"img": "https://images.unsplash.com/photo-1772171838855-96e0e49438fc?w=1200&q=75&auto=format&fit=crop", "frase": "Agua, naturaleza y emergencias.", "acc": [{"t": "hoy", "x": "Despeja 2 metros alrededor de tu casa: hojas secas, leña y bidones lejos de las paredes."}, {"t": "mes", "x": "Súmate a una limpieza de playa, cerro o río."}, {"t": "semana", "x": "Participa en una huerta comunitaria o un punto limpio de tu comuna."}, {"t": "oficio", "x": "Ayuda a organizar a tu junta de vecinos para prevenir incendios."}]}, "reinsercion": {"img": "https://images.unsplash.com/photo-1586726370832-3440a511e479?w=1200&q=75&auto=format&fit=crop", "frase": "Segundas oportunidades y apoyo a víctimas.", "acc": [{"t": "hoy", "x": "Infórmate de cómo funciona la reinserción en Chile. Los prejuicios también cierran puertas."}, {"t": "mes", "x": "Dona libros a una biblioteca penitenciaria a través de una fundación."}, {"t": "semana", "x": "Hazte voluntario en un programa de acompañamiento a personas que salen de la cárcel."}, {"t": "oficio", "x": "Contrata o capacita a una persona en proceso de reinserción."}]}}, "tiempos": [{"k": "hoy", "t": "Hoy, en 5 minutos"}, {"k": "mes", "t": "Una vez al mes"}, {"k": "semana", "t": "Todas las semanas"}, {"k": "oficio", "t": "Con mi profesión"}], "hoy": {"residencias": "Averigua cómo se postula para ser familia de acogida. Aunque no sea para ti, compártelo con alguien que podría.", "sala-cuna": "Pregunta en tu trabajo, tu curso o tu edificio quién tiene hijos chicos y con quién los deja. Puede que alguien necesite una mano.", "pobreza-territorial": "Compra algo hecho por un productor o artesano de una zona rural de tu región, directo y sin intermediarios. Y pregúntale cómo se vive allá.", "redes-sociales": "Esta noche, pregúntale a un niño o adolescente cercano qué es lo que más le gusta y lo que menos le gusta de las redes. Y escucha, sin retar."}, "foco": {"1789441011641-62a633902cea": "50% 85%", "1695556746253-ab635cedac50": "50% 15%", "1670251684279-67cc41b1758c": "60% 25%", "1778098678756-e761c9df9938": "62% 40%", "1616286608358-0e1b143f7d2f": "55% 30%", "1761839257647-df30867afd54": "50% 35%", "1758270704763-22072a90d3b6": "50% 45%", "1573496546038-82f9c39f6365": "50% 45%", "1765648684555-de2d0f6af467": "60% 40%", "1603129473525-4cd6f36fe057": "50% 25%", "1505685679686-2490cab6217d": "75% 30%", "1592381499682-33cee994fedd": "50% 55%", "1759852692971-a2abc6799cbd": "35% 15%", "1581726707445-75cbe4efc586": "55% 40%", "1486887396153-fa416526c108": "50% 55%", "1791318554903-cc1ef4931528": "50% 35%", "1577896850561-dc005e5b5689": "50% 35%", "1600104197373-c07cc35e4f61": "90% 55%", "1753164597612-5e71b83fda91": "40% 40%", "1687293233471-187c8df1beef": "55% 35%", "1491841550275-ad7854e35ca6": "30% 55%", "1758691031958-29541f3207a5": "55% 30%", "1532789339108-2ebc484efbf1": "50% 40%", "1638776156474-9b989930d62d": "50% 70%", "1759272548449-7b689a81c8fb": "45% 35%", "1507537362848-9c7e70b7b5c1": "50% 40%", "1597056161974-458b172dac56": "72% 85%", "1520127877998-122c33e8eb38": "50% 35%", "1761839262867-af53d08b0eb5": "50% 45%", "1770564512417-2b903f44ab93": "50% 40%", "1578645096265-51bee68d32c1": "50% 50%", "1648221350871-e3ae3c8d0f58": "50% 45%", "1756982477661-107a1c72c8fd": "50% 40%", "1763478868195-1c61e84a6949": "60% 22%", "1667318993180-edfa9748fe42": "45% 22%", "1641867943064-51eb03c560b8": "50% 40%", "1604823981611-de758faeee43": "50% 30%", "1764173039543-f9f197744e1b": "50% 35%", "1569937703691-0f9b8cf21a25": "50% 35%", "1573497620053-ea5300f94f21": "50% 35%", "1758525861586-1c8c8e424dc8": "50% 30%", "1765307639918-a99f7f3d9f75": "50% 35%", "1687422810663-c316494f725a": "55% 40%", "1758599668429-121d54188b9c": "70% 30%", "1790008882005-6ea2c9b7e75a": "60% 45%", "1758274252296-a63b1d7d4bb8": "50% 40%", "1607748862156-7c548e7e98f4": "50% 30%", "1758599668178-d9716bbda9d5": "50% 30%", "1761839256545-4268b03606c0": "65% 35%", "1544928938-6852c1925194": "50% 22%", "1770096679916-2cd9c720d400": "40% 40%", "1772249541673-237a516d5c5e": "50% 65%", "1776267034802-0f5c5a0b1807": "50% 75%", "1626073738443-f69ddf7cf8fb": "50% 50%", "1614338577197-5812cb856df7": "50% 60%", "1660796334912-8ce8e9c2cff0": "45% 50%", "1758525226653-490405551ce9": "60% 50%", "1556488450-afb93ae98ac6": "50% 25%", "1758685733897-80154016629f": "15% 95%", "1600101829065-d91f0d9c200b": "50% 85%", "1769353086138-19ee65291a04": "40% 40%", "1758525747620-00284612bffc": "50% 20%", "1759354848721-e23a7f51305d": "50% 30%", "1777846880906-7fed39eef24f": "40% 5%", "1563062067-7700e1d9ae1d": "75% 40%", "1730127730383-ace76bc55d16": "60% 45%", "1559061542-7f9ef5f51b62": "30% 40%", "1787281587844-4a4d5f03d4de": "40% 40%", "1745265797426-8db5c22cf9e3": "50% 30%", "19894924": "50% 55%", "19894926": "50% 55%", "37276554": "45% 40%", "1778098682395-72ef2bcd0f50": "50% 55%", "1778098684640-4d5d959acbe2": "50% 60%", "13465573": "40% 75%", "18075662": "50% 50%", "41001189": "50% 45%", "8342278": "60% 40%", "20459084": "50% 40%", "1778098684034-67f3437781d4": "50% 60%", "1778098681471-ec432e0cf4db": "60% 60%", "6957113": "50% 30%", "7659543": "50% 35%", "7176137": "50% 40%", "10029828": "50% 35%", "7516571": "60% 30%", "10029310": "50% 35%", "34185205": "40% 35%", "34185235": "35% 30%", "11839979": "50% 35%", "6334769": "40% 30%", "6334779": "55% 40%", "5889956": "50% 45%", "7282773": "50% 30%", "38240025": "50% 40%", "37827733": "40% 30%", "37829293": "50% 25%", "37810243": "50% 40%", "40490251": "45% 35%", "3428295": "35% 40%", "19610879": "45% 25%", "2179721": "50% 40%", "33317471": "60% 25%", "6129113": "35% 35%", "19034027": "40% 30%", "29765590": "50% 45%", "33940741": "45% 40%", "35703821": "55% 35%", "37852096": "50% 45%", "4226216": "55% 30%", "7705912": "50% 50%", "40316548": "45% 35%", "6382654": "50% 30%", "8430307": "50% 35%", "3760284": "55% 30%", "3775160": "55% 30%", "7803785": "45% 55%", "5710527": "55% 35%", "7983578": "50% 35%", "8441791": "55% 40%", "19832604": "35% 30%", "19832610": "50% 40%", "6547472": "60% 28%", "7495965": "35% 30%", "6248948": "45% 30%", "7495226": "50% 35%", "3791665": "45% 40%", "7551629": "60% 35%", "7983563": "60% 35%", "7156144": "70% 25%", "19014374": "50% 35%", "37810245": "45% 30%", "37739905": "40% 30%", "37827709": "55% 30%", "5029929": "50% 18%", "37809797": "62% 40%", "13834214": "45% 30%", "3775093": "50% 30%", "8865442": "50% 35%", "6874470": "45% 30%", "3021973": "60% 30%", "6972731": "35% 35%", "14318650": "50% 40%", "7927339": "45% 30%", "6624305": "55% 25%", "31335985": "50% 35%", "9987366": "45% 35%", "5585289": "40% 35%", "6838549": "55% 30%", "6670097": "50% 35%", "6874550": "70% 30%", "8871546": "50% 50%", "39190888": "50% 55%", "771317": "60% 35%", "8197535": "30% 35%"}};
+window.MU_EXTRA={"areas": {"ninez": {"img": "https://images.unsplash.com/photo-1604823981611-de758faeee43?w=1200&q=75&auto=format&fit=crop", "frase": "Que cada niño crezca con un adulto que esté ahí.", "acc": [{"t": "hoy", "x": "Averigua cómo se postula para ser familia de acogida y compártelo con alguien que podría."}, {"t": "mes", "x": "Junta ropa, útiles o un regalo de Navidad para una residencia, a través de una fundación."}, {"t": "semana", "x": "Acompaña como voluntario, siempre al mismo niño, en un programa serio de mentoría."}, {"t": "oficio", "x": "Postula para ser familia de acogida."}]}, "mayores": {"img": "https://images.unsplash.com/photo-1764173039543-f9f197744e1b?w=1200&q=75&auto=format&fit=crop", "frase": "Contra la soledad, más encuentros.", "acc": [{"t": "hoy", "x": "Llama a una persona mayor que vive sola. Una conversación cambia el día."}, {"t": "mes", "x": "Visita un club de adulto mayor o una residencia de tu comuna con una actividad."}, {"t": "semana", "x": "Hazte voluntario de acompañamiento telefónico o presencial."}, {"t": "oficio", "x": "Enseña a usar el celular o internet a un grupo de personas mayores."}]}, "discapacidad": {"img": "https://images.unsplash.com/photo-1569937703691-0f9b8cf21a25?w=1200&q=75&auto=format&fit=crop", "frase": "Un país donde todos caben.", "acc": [{"t": "hoy", "x": "Revisa si tu negocio, tu edificio o tu evento es accesible para alguien en silla de ruedas."}, {"t": "mes", "x": "Participa en una actividad deportiva o cultural inclusiva como voluntario."}, {"t": "semana", "x": "Acompaña a una familia que cuida a una persona con discapacidad."}, {"t": "oficio", "x": "Abre una práctica o un puesto de trabajo a una persona con discapacidad."}]}, "salud": {"img": "https://images.unsplash.com/photo-1573497620053-ea5300f94f21?w=1200&q=75&auto=format&fit=crop", "frase": "Acompañar a quien lo está pasando mal.", "acc": [{"t": "hoy", "x": "Escríbele a alguien que sabes que lo está pasando mal. Solo pregunta cómo está."}, {"t": "mes", "x": "Dona sangre en el banco de sangre más cercano."}, {"t": "semana", "x": "Fórmate en primeros auxilios psicológicos y súmate a una línea de acompañamiento."}, {"t": "oficio", "x": "Ofrece horas profesionales a una fundación de salud mental o de rehabilitación."}]}, "educacion": {"img": "https://images.unsplash.com/photo-1758525861586-1c8c8e424dc8?w=1200&q=75&auto=format&fit=crop", "frase": "Leer, aprender y no dejar la escuela.", "acc": [{"t": "hoy", "x": "Lee un cuento en voz alta con un niño cercano."}, {"t": "mes", "x": "Dona libros en buen estado a una biblioteca comunitaria o escolar."}, {"t": "semana", "x": "Hazte tutor voluntario de lectura o matemáticas."}, {"t": "oficio", "x": "Comparte tu profesión en una charla de orientación vocacional en un liceo."}]}, "mujeres": {"img": "https://images.unsplash.com/photo-1765307639918-a99f7f3d9f75?w=1200&q=75&auto=format&fit=crop", "frase": "Autonomía, liderazgo y vidas libres de violencia.", "acc": [{"t": "hoy", "x": "Guarda y comparte el Fono 1455, de orientación en violencia contra la mujer."}, {"t": "mes", "x": "Apoya a una emprendedora de tu barrio comprando y recomendando."}, {"t": "semana", "x": "Hazte mentora de una mujer que vuelve a trabajar."}, {"t": "oficio", "x": "Ofrece orientación legal o psicológica a través de una fundación."}]}, "pobreza": {"img": "https://images.unsplash.com/photo-1781785273371-a959f34bfab0?w=1200&q=75&auto=format&fit=crop", "frase": "Barrios, campamentos, agua y comunidades rurales.", "acc": [{"t": "hoy", "x": "Compra directo a un productor o emprendedor de tu barrio o de una zona rural de tu región."}, {"t": "mes", "x": "Súmate a una construcción, una colecta o una jornada de trabajo con una organización de vivienda."}, {"t": "semana", "x": "Hazte voluntario estable en un comedor, un campamento o un programa de barrio."}, {"t": "oficio", "x": "Ofrece tu profesión: asesoría legal, arquitectura, contabilidad o salud para comités y juntas de vecinos."}]}, "trabajo": {"img": "https://images.unsplash.com/photo-1687422810663-c316494f725a?w=1200&q=75&auto=format&fit=crop", "frase": "Oficios, emprendimiento e inclusión laboral.", "acc": [{"t": "hoy", "x": "Comparte una oferta de trabajo con alguien que lo está buscando."}, {"t": "mes", "x": "Compra a un microemprendedor de tu barrio y recomiéndalo."}, {"t": "semana", "x": "Hazte mentor de un emprendedor con un programa de voluntariado profesional."}, {"t": "oficio", "x": "Enseña tu oficio en un taller de capacitación."}]}, "migrantes": {"img": "https://images.unsplash.com/photo-1770982699171-4422e81f4f02?w=1200&q=75&auto=format&fit=crop", "frase": "Acoger, integrar, convivir.", "acc": [{"t": "hoy", "x": "Saluda por su nombre a un vecino migrante y pregúntale de dónde viene."}, {"t": "mes", "x": "Dona ropa de abrigo o útiles a una organización que recibe migrantes."}, {"t": "semana", "x": "Hazte voluntario en clases de español o en orientación de trámites."}, {"t": "oficio", "x": "Ofrece asesoría legal, laboral o de salud a familias migrantes."}]}, "adicciones": {"img": "https://images.unsplash.com/photo-1565340419825-cd1ac212cbce?w=1200&q=75&auto=format&fit=crop", "frase": "Acompañar la recuperación, sin juicio.", "acc": [{"t": "hoy", "x": "Escríbele a alguien que sabes que lo está pasando mal. Solo pregunta cómo está."}, {"t": "mes", "x": "Dona sangre en el banco de sangre más cercano."}, {"t": "semana", "x": "Fórmate en primeros auxilios psicológicos y súmate a una línea de acompañamiento."}, {"t": "oficio", "x": "Ofrece horas profesionales a una fundación de salud mental o de rehabilitación."}]}, "ambiente": {"img": "https://images.unsplash.com/photo-1772171838855-96e0e49438fc?w=1200&q=75&auto=format&fit=crop", "frase": "Agua, naturaleza y emergencias.", "acc": [{"t": "hoy", "x": "Despeja 2 metros alrededor de tu casa: hojas secas, leña y bidones lejos de las paredes."}, {"t": "mes", "x": "Súmate a una limpieza de playa, cerro o río."}, {"t": "semana", "x": "Participa en una huerta comunitaria o un punto limpio de tu comuna."}, {"t": "oficio", "x": "Ayuda a organizar a tu junta de vecinos para prevenir incendios."}]}, "reinsercion": {"img": "https://images.unsplash.com/photo-1586726370832-3440a511e479?w=1200&q=75&auto=format&fit=crop", "frase": "Segundas oportunidades y apoyo a víctimas.", "acc": [{"t": "hoy", "x": "Infórmate de cómo funciona la reinserción en Chile. Los prejuicios también cierran puertas."}, {"t": "mes", "x": "Dona libros a una biblioteca penitenciaria a través de una fundación."}, {"t": "semana", "x": "Hazte voluntario en un programa de acompañamiento a personas que salen de la cárcel."}, {"t": "oficio", "x": "Contrata o capacita a una persona en proceso de reinserción."}]}}, "tiempos": [{"k": "hoy", "t": "Hoy, en 5 minutos"}, {"k": "mes", "t": "Una vez al mes"}, {"k": "semana", "t": "Todas las semanas"}, {"k": "oficio", "t": "Con mi profesión"}], "hoy": {"residencias": "Averigua cómo se postula para ser familia de acogida. Aunque no sea para ti, compártelo con alguien que podría.", "sala-cuna": "Pregunta en tu trabajo, tu curso o tu edificio quién tiene hijos chicos y con quién los deja. Puede que alguien necesite una mano.", "pobreza-territorial": "Compra algo hecho por un productor o artesano de una zona rural de tu región, directo y sin intermediarios. Y pregúntale cómo se vive allá.", "redes-sociales": "Esta noche, pregúntale a un niño o adolescente cercano qué es lo que más le gusta y lo que menos le gusta de las redes. Y escucha, sin retar."}, "foco": {"1789441011641-62a633902cea": "50% 85%", "1695556746253-ab635cedac50": "50% 15%", "1670251684279-67cc41b1758c": "60% 25%", "1778098678756-e761c9df9938": "62% 40%", "1616286608358-0e1b143f7d2f": "55% 30%", "1761839257647-df30867afd54": "50% 35%", "1758270704763-22072a90d3b6": "50% 45%", "1573496546038-82f9c39f6365": "50% 45%", "1765648684555-de2d0f6af467": "60% 40%", "1603129473525-4cd6f36fe057": "50% 25%", "1505685679686-2490cab6217d": "75% 30%", "1592381499682-33cee994fedd": "50% 55%", "1759852692971-a2abc6799cbd": "35% 15%", "1581726707445-75cbe4efc586": "55% 40%", "1486887396153-fa416526c108": "50% 55%", "1791318554903-cc1ef4931528": "50% 35%", "1577896850561-dc005e5b5689": "50% 35%", "1600104197373-c07cc35e4f61": "90% 55%", "1753164597612-5e71b83fda91": "40% 40%", "1687293233471-187c8df1beef": "55% 35%", "1491841550275-ad7854e35ca6": "30% 55%", "1758691031958-29541f3207a5": "55% 30%", "1532789339108-2ebc484efbf1": "50% 40%", "1638776156474-9b989930d62d": "50% 70%", "1759272548449-7b689a81c8fb": "45% 35%", "1507537362848-9c7e70b7b5c1": "50% 40%", "1597056161974-458b172dac56": "72% 85%", "1520127877998-122c33e8eb38": "50% 35%", "1761839262867-af53d08b0eb5": "50% 45%", "1770564512417-2b903f44ab93": "50% 40%", "1578645096265-51bee68d32c1": "50% 50%", "1648221350871-e3ae3c8d0f58": "50% 45%", "1756982477661-107a1c72c8fd": "50% 40%", "1763478868195-1c61e84a6949": "60% 22%", "1667318993180-edfa9748fe42": "45% 22%", "1641867943064-51eb03c560b8": "50% 40%", "1604823981611-de758faeee43": "50% 30%", "1764173039543-f9f197744e1b": "50% 35%", "1569937703691-0f9b8cf21a25": "50% 35%", "1573497620053-ea5300f94f21": "50% 35%", "1758525861586-1c8c8e424dc8": "50% 30%", "1765307639918-a99f7f3d9f75": "50% 35%", "1687422810663-c316494f725a": "55% 40%", "1758599668429-121d54188b9c": "70% 30%", "1790008882005-6ea2c9b7e75a": "60% 45%", "1758274252296-a63b1d7d4bb8": "50% 40%", "1607748862156-7c548e7e98f4": "50% 30%", "1758599668178-d9716bbda9d5": "50% 30%", "1761839256545-4268b03606c0": "65% 35%", "1544928938-6852c1925194": "50% 22%", "1770096679916-2cd9c720d400": "40% 40%", "1772249541673-237a516d5c5e": "50% 65%", "1776267034802-0f5c5a0b1807": "50% 75%", "1626073738443-f69ddf7cf8fb": "50% 50%", "1614338577197-5812cb856df7": "50% 60%", "1660796334912-8ce8e9c2cff0": "45% 50%", "1758525226653-490405551ce9": "60% 50%", "1556488450-afb93ae98ac6": "50% 25%", "1758685733897-80154016629f": "15% 95%", "1600101829065-d91f0d9c200b": "50% 85%", "1769353086138-19ee65291a04": "40% 40%", "1758525747620-00284612bffc": "50% 20%", "1759354848721-e23a7f51305d": "50% 30%", "1777846880906-7fed39eef24f": "40% 5%", "1563062067-7700e1d9ae1d": "75% 40%", "1730127730383-ace76bc55d16": "60% 45%", "1559061542-7f9ef5f51b62": "30% 40%", "1787281587844-4a4d5f03d4de": "40% 40%", "1745265797426-8db5c22cf9e3": "50% 30%", "19894924": "50% 55%", "19894926": "50% 55%", "37276554": "45% 40%", "1778098682395-72ef2bcd0f50": "50% 55%", "1778098684640-4d5d959acbe2": "50% 60%", "13465573": "40% 75%", "18075662": "50% 50%", "41001189": "50% 45%", "8342278": "60% 40%", "20459084": "50% 40%", "1778098684034-67f3437781d4": "50% 60%", "1778098681471-ec432e0cf4db": "60% 60%", "6957113": "50% 30%", "7659543": "50% 35%", "7176137": "50% 40%", "10029828": "50% 35%", "7516571": "60% 30%", "10029310": "50% 35%", "34185205": "40% 35%", "34185235": "35% 30%", "11839979": "50% 35%", "6334769": "40% 30%", "6334779": "55% 40%", "5889956": "50% 45%", "7282773": "50% 30%", "38240025": "50% 40%", "37827733": "40% 30%", "37829293": "50% 25%", "37810243": "50% 40%", "40490251": "45% 35%", "3428295": "35% 40%", "19610879": "45% 25%", "2179721": "50% 40%", "33317471": "60% 25%", "6129113": "35% 35%", "19034027": "40% 30%", "29765590": "50% 45%", "33940741": "45% 40%", "35703821": "55% 35%", "37852096": "50% 45%", "4226216": "55% 30%", "7705912": "50% 50%", "40316548": "45% 35%", "6382654": "50% 30%", "8430307": "50% 35%", "3760284": "55% 30%", "3775160": "55% 30%", "7803785": "45% 55%", "5710527": "55% 35%", "7983578": "50% 35%", "8441791": "55% 40%", "19832604": "35% 30%", "19832610": "50% 40%", "6547472": "60% 28%", "7495965": "35% 30%", "6248948": "45% 30%", "7495226": "50% 35%", "3791665": "45% 40%", "7551629": "60% 35%", "7983563": "60% 35%", "7156144": "70% 25%", "19014374": "50% 35%", "37810245": "45% 30%", "37739905": "40% 30%", "37827709": "55% 30%", "5029929": "50% 18%", "37809797": "62% 40%", "13834214": "45% 30%", "3775093": "50% 30%", "8865442": "50% 30%", "6874470": "45% 30%", "3021973": "60% 30%", "6972731": "35% 35%", "14318650": "50% 40%", "7927339": "45% 30%", "6624305": "55% 25%", "31335985": "50% 35%", "9987366": "45% 35%", "5585289": "40% 35%", "6838549": "55% 30%", "6670097": "50% 35%", "6874550": "70% 30%", "8871546": "50% 50%", "39190888": "50% 55%", "771317": "60% 35%", "8197535": "30% 35%", "37707013": "50% 25%", "37827738": "40% 30%", "5212350": "60% 30%", "32881356": "45% 35%", "8821536": "50% 35%"}};
 /* Noticias de la semana (18 y 19 nov 2026): informes, desarrollos web y posts. Generado por build_content.py. */
 window.MU_NEWS=[
+{
+"id": "desercion-escolar",
+"post": "desercion-escolar-2026-12-10",
+"fecha": "Jueves 10 de diciembre",
+"doc": "261210 Desercion escolar",
+"area": "educacion",
+"areas": [
+"educacion",
+"ninez",
+"pobreza"
+],
+"kw": [
+"reingreso",
+"deserción",
+"educación",
+"escuela",
+"liceo",
+"tutor",
+"jóvenes",
+"apoyo escolar"
+],
+"titulo": "La puerta de vuelta al colegio",
+"img": "https://images.pexels.com/photos/37707013/pexels-photo-37707013.jpeg?auto=compress&cs=tinysrgb&w=1600",
+"img2": "https://images.pexels.com/photos/37827738/pexels-photo-37827738.jpeg?auto=compress&cs=tinysrgb&w=1600",
+"img3": "https://images.pexels.com/photos/5212350/pexels-photo-5212350.jpeg?auto=compress&cs=tinysrgb&w=1600",
+"orgs": [
+{
+"n": "Fundación Súmate",
+"d": "Del Hogar de Cristo. Escuelas y aulas de reingreso para jóvenes de 14 a 21 años que se atrasaron o dejaron de estudiar: terminan cuarto medio, aprenden un oficio y tienen apoyo psicosocial. Todo es gratuito. Recibe socios, donaciones y derivación de jóvenes. Maipú, Renca, La Granja y otras regiones.",
+"w": "https://www.hogardecristo.cl/sumate/"
+},
+{
+"n": "Conectado Aprendo",
+"d": "Tutorías en línea y personalizadas de matemáticas y lenguaje para niños de 1° a 8° básico de colegios públicos, con tutores universitarios, corporativos y voluntarios. Más de 430 colegios en 165 comunas. Recibe tutores voluntarios y socios. Nacional, en línea.",
+"w": "https://www.conectadoaprendo.cl"
+},
+{
+"n": "Enseña Chile",
+"d": "Forma profesores para escuelas vulnerables y tiene un Programa de Tutorías que busca voluntarios para hacer reforzamiento en colegios de su red. Recibe voluntarios y donaciones. Nacional.",
+"w": "https://ensenachile.cl/programa-de-tutorias/"
+}
+],
+"bajada": "Volver a estudiar después de haberse ido no es retomar donde se quedó. El colegio del que salió no lo esperaba, y para muchos la vuelta solo es posible en otra escuela, pensada para ellos. Qué son las escuelas de reingreso, cómo trabajan, qué ha mostrado la evidencia sobre las segundas oportunidades y qué falta para que en Chile la puerta de vuelta esté abierta para todos.",
+"noticia": "La puerta de vuelta al colegio: cerca de 40 mil estudiantes dejan la escuela cada año, y miles vuelven cuando alguien les abre la puerta",
+"blocks": [
+{
+"k": "p",
+"h": "En diciembre de 2026, La Tercera pidió en su editorial que combatir la deserción escolar sea una tarea nacional y que se apruebe pronto la subvención para la modalidad de reingreso. Cada año, cerca de 40 mil estudiantes terminan el año escolar en Chile y no vuelven al siguiente; pero cada año, también, miles regresan: en 2025 fueron 18.442. La pregunta de fondo ya no es solo por qué se van, sino qué necesita un joven para volver y quedarse.",
+"src": "La Tercera, editorial «La sociedad frente a la deserción escolar», 9 de diciembre de 2026: https://www.latercera.com/opinion/noticia/la-sociedad-frente-a-la-desercion-escolar/ · Centro de Estudios Mineduc, 28 de octubre de 2025: https://www.mineduc.cl/desvinculacion-alcanza-su-minimo-historico-2024-es-el-ano-con-menos-estudiantes-que-abandonan-el-sistema-escolar-desde-que-existen-registros/"
+},
+{
+"k": "p",
+"h": "18.442: estudiantes que se habían desvinculado del sistema escolar y volvieron a las aulas en 2025, 14% más que el año anterior.",
+"src": "Centro de Estudios Mineduc, 2025 (mismo enlace)."
+},
+{
+"k": "h",
+"h": "De dónde viene la idea de una segunda oportunidad"
+},
+{
+"k": "p",
+"h": "Durante buena parte del siglo XX, quien dejaba el colegio quedaba afuera para siempre o tenía que esperar a ser adulto para terminar en la educación de adultos. Con el tiempo se vio que había un grupo que no cabía en ninguna de las dos: adolescentes y jóvenes de 14, 16 o 19 años, muy atrasados, que ya no encajaban en un curso regular y todavía no eran adultos. Para ellos nacieron, en distintos países, las escuelas de segunda oportunidad.",
+"src": "Russell W. Rumberger, «Dropping Out», Harvard University Press, 2011: https://openlibrary.org/works/OL15936765W"
+},
+{
+"k": "p",
+"h": "En Chile, la sociedad civil llegó antes que la ley. Fundación Súmate, del Hogar de Cristo, abrió escuelas de reingreso hace décadas, y el Ministerio de Educación reconoció la modalidad de reingreso recién en 2021. El proyecto que crea una subvención especial para estas escuelas todavía se discutía en el Congreso a fines de 2026.",
+"src": "Hogar de Cristo, «¡Aún hay matrícula en Súmate!», 2026: https://www.hogardecristo.cl/sumate/aun-hay-matricula-en-sumate-segundas-oportunidades-que-necesitan-apoyo/ · La Tercera, editorial, 9 de diciembre de 2026."
+},
+{
+"k": "h",
+"h": "Qué es una escuela de reingreso"
+},
+{
+"k": "p",
+"h": "Es un colegio para jóvenes que tienen uno o más años de retraso o que dejaron de estudiar. En las escuelas de Súmate reciben a jóvenes de 14 a 21 años, pueden cursar dos niveles en un año (por ejemplo, tercero y cuarto medio juntos), aprenden un oficio y cuentan con equipos psicosociales. Todo es gratuito. En marzo de 2026, sus tres escuelas de Santiago, en Maipú, Renca y La Granja, podían recibir a 1.142 estudiantes.",
+"src": "Hogar de Cristo, 2026 (mismo enlace) · Hogar de Cristo, «Kevin volvió a estudiar, terminó la media y abrió su futuro»: https://www.hogardecristo.cl/sumate/kevin-volvio-a-estudiar-termino-la-media-y-abrio-su-futuro/"
+},
+{
+"k": "p",
+"h": "La diferencia no está solo en el plan de estudios, sino en el trato. Si un estudiante falta, se activa una alerta, alguien lo llama, se hace una visita a la casa. La pregunta no es «por qué no cumpliste», sino «qué te pasó».",
+"src": "Hogar de Cristo, 2026 (mismo enlace)."
+},
+{
+"k": "p",
+"h": "«Si un estudiante falta, el foco no está en sancionarlo, sino en entender por qué no vino».",
+"src": "Carola Gana, directora ejecutiva de Fundación Súmate, en Hogar de Cristo, 2026."
+},
+{
+"k": "h",
+"h": "Por qué hace falta otra escuela"
+},
+{
+"k": "p",
+"h": "Para muchos jóvenes, el colegio regular fue parte del problema. Valeria, de 17 años, estudia en la escuela de reingreso Padre Hurtado de Renca. Cuenta que sufrió bullying desde kínder y que repitió tres veces en su colegio anterior. En la escuela nueva, dice, entiende ramos que antes se le hacían muy difíciles. Kevin Barros, egresado de la misma escuela, había pasado por escuelas especiales y ningún liceo lo quería recibir para terminar la media.",
+"src": "Hogar de Cristo, «Kevin volvió a estudiar…» (enlace citado)."
+},
+{
+"k": "p",
+"h": "Detrás de la mayoría de los casos hay causas que no se resuelven solo con más clases: pobreza, la necesidad de trabajar o de cuidar a alguien en la casa, experiencias escolares traumáticas. Por eso las escuelas de reingreso suman al profesor un equipo que trabaja con la familia y con lo emocional.",
+"src": "Hogar de Cristo, 2026 (enlace citado) · La Tercera, editorial, 9 de diciembre de 2026."
+},
+{
+"k": "h",
+"h": "Qué produce volver"
+},
+{
+"k": "p",
+"h": "Terminar cuarto medio cambia lo que viene después. Kevin, con su licencia de enseñanza media, sacó la licencia de conducir y trabaja como chofer en el Hospital Félix Bulnes mientras estudia electromovilidad en Inacap. Javiera Torres, egresada del Colegio Betania en La Granja, estudia Pedagogía en Educación Física con gratuidad y será la primera profesional de su familia.",
+"src": "Hogar de Cristo, «Kevin volvió a estudiar…» (enlace citado) · Hogar de Cristo, 2026 (enlace citado)."
+},
+{
+"k": "p",
+"h": "Y a veces produce algo más: alguien que ahora abre la puerta a otros. Lisseth Inga terminó la media en Betania, presidió la red de egresados de Súmate y en 2026, ya titulada de Técnico en Turismo, habló en Naciones Unidas, en Ginebra, sobre el derecho a la educación.",
+"src": "Hogar de Cristo, «De una escuela de reingreso a la ONU», 11 de agosto de 2026: https://www.hogardecristo.cl/noticias/de-una-escuela-de-reingreso-a-la-onu-en-ginebra/"
+},
+{
+"k": "p",
+"h": "«Desde que terminé mis estudios de enseñanza media en el colegio Betania, me han pasado muchas cosas hermosas».",
+"src": "Lisseth Inga, en Hogar de Cristo, agosto de 2026."
+},
+{
+"k": "h",
+"h": "Por qué la situación actual no alcanza"
+},
+{
+"k": "p",
+"h": "Hogar de Cristo estima que cerca de 124 mil niños, niñas y jóvenes están fuera del sistema escolar en Chile, y las escuelas y aulas de reingreso atienden a una fracción de ellos. Mientras no exista una subvención propia para el reingreso, muchas dependen de donaciones y de fondos que cambian año a año.",
+"src": "Hogar de Cristo, 2026 (enlace citado) · La Tercera, editorial, 9 de diciembre de 2026."
+},
+{
+"k": "p",
+"h": "Además, muchos jóvenes que dejaron el colegio no saben que existe un lugar así, gratis y cerca. El mismo Hogar de Cristo pide a vecinos y familiares que, si conocen a un joven que dejó de estudiar, lo orienten hacia estas escuelas.",
+"src": "Hogar de Cristo, 2026 (enlace citado)."
+},
+{
+"k": "h",
+"h": "La evidencia: qué se sabe de las segundas oportunidades"
+},
+{
+"k": "p",
+"h": "Uno de los estudios más rigurosos sobre programas de segunda oportunidad es la evaluación de YouthBuild en Estados Unidos, un programa para jóvenes de 16 a 24 años que no terminaron la secundaria, que combina estudios, aprendizaje de un oficio de la construcción, consejería y servicio a la comunidad. Entre 2011 y 2013, casi 4 mil jóvenes de 75 programas fueron asignados al azar a participar o no. Cuatro años después, los participantes habían obtenido más certificados equivalentes a la secundaria y se habían matriculado más en la educación superior, aunque muy pocos habían terminado una carrera y los efectos en el empleo fueron modestos.",
+"src": "Cynthia Miller y otros, «Laying a Foundation: Four-Year Results from the National YouthBuild Evaluation», MDRC, 2018: https://www.mdrc.org/work/publications/laying-foundation"
+},
+{
+"k": "p",
+"h": "La lección es doble: volver a estudiar sí abre caminos, pero una segunda oportunidad no es un trámite de un año. Los jóvenes necesitan acompañamiento también después de egresar, cuando llegan a un instituto o a un primer trabajo.",
+"src": "MDRC, 2018 (mismo enlace)."
+},
+{
+"k": "h",
+"h": "Lo que se ha comprobado a largo plazo"
+},
+{
+"k": "p",
+"h": "Las experiencias chilenas muestran algo que los números todavía no capturan bien: lo que sostiene a un joven después de volver es la red que encontró. Súmate mantiene una red de egresados, donde exalumnos como Lisseth Inga participan como voluntarios y acompañan a los que vienen. Las escuelas, además, llevan a sus estudiantes a conocer institutos y universidades: a Kevin lo llevaron tres veces a Inacap antes de que eligiera su carrera.",
+"src": "Hogar de Cristo, agosto de 2026 · Hogar de Cristo, «Kevin volvió a estudiar…» (enlaces citados)."
+},
+{
+"k": "h",
+"h": "Qué marca la diferencia"
+},
+{
+"k": "p",
+"h": "No es un destino haber dejado el colegio. Lo que marca la diferencia es que alguien le cuente al joven que puede volver, que encuentre una escuela donde lo reciban sin juzgarlo, que tenga útiles y pasajes para sostener el año, y que alguien lo acompañe en el paso siguiente. Varias de esas cosas no dependen de la escuela: dependen de los vecinos, de las familias y de quienes deciden apoyar.",
+"src": "Hogar de Cristo, 2026 (enlace citado)."
+},
+{
+"k": "h",
+"h": "Qué significa para Chile hoy"
+},
+{
+"k": "p",
+"h": "El ordenamiento de colegios que publicó el Ministerio de Educación en diciembre de 2026 mostró retrocesos en la enseñanza media, que la ministra María Paz Arzola atribuyó en parte a los años de colegios cerrados y al mal uso de la tecnología. El editorial de La Tercera pidió aprobar la subvención para el reingreso y sumar a la sociedad civil con voluntariados y tutorías. Chile ya mostró que puede bajar la deserción; el desafío ahora es que cada joven que se fue encuentre una puerta abierta.",
+"src": "El Mercurio, Cuerpo C, pág. 7, 10 de diciembre de 2026 · La Tercera, editorial, 9 de diciembre de 2026."
+}
+],
+"mas": [
+{
+"tipo": "Video",
+"t": "Vanessa MacAuliffe y Lisseth Inga conversan sobre las aulas de reingreso",
+"a": "— Hogar de Cristo",
+"y": "2024, 58 min, en español",
+"d": "La experta de Súmate y la protagonista de esta historia conversan sobre los jóvenes que quedaron fuera del colegio y sobre qué son las aulas de reingreso; se escucha a Lisseth contar su camino.",
+"u": "https://www.youtube.com/watch?v=iZAQze7K6ww"
+},
+{
+"tipo": "Video",
+"t": "Hogar de Cristo: Fundación Súmate abre matrículas para escuelas de reingreso",
+"a": "— 24 Horas, TVN",
+"y": "2025, 13 min, en español",
+"d": "Un reportaje sobre la matrícula en las escuelas de reingreso; muestra la puerta de vuelta en la práctica.",
+"u": "https://www.youtube.com/watch?v=jl9QFRKrgfs"
+},
+{
+"tipo": "Video",
+"t": "Académica ante deserción escolar: Estamos pidiendo demasiado a las escuelas",
+"a": "— 24 Horas, TVN",
+"y": "2022, 13 min, en español",
+"d": "Ruth Arce, de la Universidad Diego Portales, analiza el alza de la deserción tras la pandemia; ayuda a entender por qué la escuela sola no alcanza.",
+"u": "https://www.youtube.com/watch?v=fWsaWlzm5Tc"
+},
+{
+"tipo": "Video",
+"t": "La importancia de las Escuelas de Reingreso",
+"a": "— Hogar de Cristo",
+"y": "2019, 4 min, en español",
+"d": "Explica en pocos minutos para qué existen las escuelas de reingreso y a quiénes reciben.",
+"u": "https://www.youtube.com/watch?v=fq7RILpeb58"
+},
+{
+"tipo": "Libro",
+"t": "Dropping Out",
+"a": "— Russell W. Rumberger",
+"y": "2011",
+"d": "La obra de referencia sobre por qué los jóvenes dejan el colegio y qué funciona, incluidas las segundas oportunidades.",
+"u": "https://openlibrary.org/works/OL15936765W"
+},
+{
+"tipo": "Estudio",
+"t": "Laying a Foundation: Four-Year Results from the National YouthBuild Evaluation",
+"a": "— Cynthia Miller y otros, MDRC",
+"y": "2018",
+"d": "La evaluación experimental de un programa de segunda oportunidad con casi 4 mil jóvenes: más certificados y más estudios, con efectos modestos en el empleo.",
+"u": "https://www.mdrc.org/work/publications/laying-foundation"
+},
+{
+"tipo": "Informe",
+"t": "Desvinculación alcanza su mínimo histórico",
+"a": "— Centro de Estudios Mineduc",
+"y": "2025",
+"d": "Las cifras oficiales de desvinculación y revinculación escolar en Chile.",
+"u": "https://www.mineduc.cl/desvinculacion-alcanza-su-minimo-historico-2024-es-el-ano-con-menos-estudiantes-que-abandonan-el-sistema-escolar-desde-que-existen-registros/"
+},
+{
+"tipo": "Informe",
+"t": "Reporte de gestión 2025",
+"a": "— Fundación Súmate del Hogar de Cristo",
+"y": "2026",
+"d": "Qué hacen sus escuelas y programas de reingreso y con cuántos estudiantes.",
+"u": "https://www.hogardecristo.cl/wp-content/uploads/2026/05/Reporte-gestion-2025-Sumate.pdf.pdf"
+}
+],
+"tags": [
+"#educacion",
+"#desercionescolar",
+"#reingreso",
+"#segundasoportunidades",
+"#historias",
+"#escuelasdereingreso",
+"#tutorias",
+"#jovenes",
+"#Sumate",
+"#volveraestudiar"
+],
+"historia": {
+"p": [
+"Lisseth Inga, de 27 años, enfrentó desafíos que casi la llevan a dejar los estudios y terminó su enseñanza media en el Colegio Betania, la escuela de reingreso de Fundación Súmate del Hogar de Cristo en La Granja. Al egresar se sumó como voluntaria a la red de egresados de Súmate y llegó a presidirla. En 2026 se tituló de Técnico en Turismo en Inacap Puente Alto y fue elegida por Fe y Alegría Internacional para representar a los jóvenes en una sesión de Naciones Unidas en Ginebra, entre el 31 de agosto y el 2 de septiembre de 2026, sobre el derecho a la educación pública y gratuita. Fue su primer viaje en avión a Europa. «Desde que terminé mis estudios de enseñanza media en el colegio Betania, me han pasado muchas cosas hermosas», contó."
+],
+"src": "Hogar de Cristo, «De una escuela de reingreso a la ONU», 11 de agosto de 2026: https://www.hogardecristo.cl/noticias/de-una-escuela-de-reingreso-a-la-onu-en-ginebra/",
+"extra": ""
+},
+"ideas": [
+"Cuéntale a un joven que puede volver.",
+"Ofrécete como tutor en línea de un escolar.",
+"Financia útiles para un estudiante de reingreso.",
+"Hazte socio de una escuela de reingreso."
+],
+"quePaso": [
+"La Tercera dedicó su editorial del 9 de diciembre de 2026 a la deserción escolar. Recuerda que Chile fue, entre los países de la OCDE, el que tuvo más tiempo cerrados sus colegios en la pandemia, y que la desvinculación (estudiantes que terminan un año escolar y no vuelven al siguiente) llegó a 50.529 en 2022 y a más de 50.800 en 2023, para bajar a 40.063 y luego a «poco más de 39.900». Advierte que el abandono golpea más a los grupos más pobres, se concentra en el paso de octavo básico a primero medio, y que a las niñas les cuesta más retomar. Cita a Acción Educar: en el primer semestre de 2026, 273 mil estudiantes tuvieron una asistencia menor a 75%, más de un mes de clases perdido. Y pide que combatir la deserción sea «una tarea nacional», que sume la subvención para la modalidad de reingreso que tramita el Ministerio y el aporte de la sociedad civil: «voluntariados, tutorías o desarrollo de espacios para la sana recreación».",
+"El mismo día, El Mercurio informó que el Ministerio de Educación volvió a ordenar los colegios por desempeño después de siete años. En enseñanza media bajaron los colegios en la categoría Insuficiente (de 169 a 122), pero también los de desempeño Alto (de 374 a 276, del 13% al 9%). La ministra María Paz Arzola atribuyó parte de la caída al cierre de colegios en la pandemia y al «mal uso de la tecnología». Los colegios que siguen cuatro años en Insuficiente reciben apoyo prioritario y, en último término, podrían perder el reconocimiento oficial."
+],
+"origen": "La Tercera, editorial «La sociedad frente a la deserción escolar», 9 de diciembre de 2026: https://www.latercera.com/opinion/noticia/la-sociedad-frente-a-la-desercion-escolar/ · El Mercurio, Cuerpo C, pág. 7, «Ordenan colegios por desempeño: Educación media tiene mayores desafíos por “mal uso de tecnología”», Javiera Herrera, 10 de diciembre de 2026, y portada (pág. 1).",
+"iso": "2026-12-10"
+},
+{
+"id": "reconstruccion-en-penco",
+"post": "reconstruccion-penco-2026-12-10",
+"fecha": "Jueves 10 de diciembre",
+"doc": "261210 Reconstruccion en Penco",
+"area": "pobreza",
+"areas": [
+"pobreza",
+"ambiente",
+"mayores"
+],
+"kw": [
+"vivienda",
+"emergencia",
+"incendio",
+"reconstru",
+"campamento",
+"barrio",
+"damnificad",
+"voluntari"
+],
+"titulo": "Después del fuego, la espera",
+"img": "https://images.pexels.com/photos/32881356/pexels-photo-32881356.jpeg?auto=compress&cs=tinysrgb&w=1600",
+"img2": "https://images.pexels.com/photos/8865442/pexels-photo-8865442.jpeg?auto=compress&cs=tinysrgb&w=1600",
+"img3": "https://images.pexels.com/photos/8821536/pexels-photo-8821536.jpeg?auto=compress&cs=tinysrgb&w=1600",
+"orgs": [
+{
+"n": "Techo Chile",
+"d": "Construye viviendas de emergencia junto a las familias y trabaja en campamentos todo el año con voluntarios; en 2026 firmó un convenio con Penco para cerca de 120 viviendas de emergencia. Recibe voluntarios, socios y donaciones. Nacional.",
+"w": "https://cl.techo.org/involucrate/"
+},
+{
+"n": "Desafío Levantemos Chile",
+"d": "Responde a emergencias con remoción de escombros, kits de ayuda y viviendas. Llegó a Penco el 17 de enero de 2026 y en agosto entregó 14 viviendas definitivas en Lirquén. Recibe donaciones y voluntariado corporativo. Nacional.",
+"w": "https://desafiolevantemoschile.org/donacion/"
+}
+],
+"bajada": "Después de un incendio, las cámaras se quedan una semana. La reconstrucción dura años. Qué pasa con las personas en ese tiempo de espera, qué mostró la investigación sobre los barrios que se levantan antes y por qué los vínculos entre vecinos pesan tanto como los ladrillos.",
+"noticia": "Después del fuego, la espera: once meses después del incendio, las familias de Penco siguen esperando su casa",
+"blocks": [
+{
+"k": "p",
+"h": "En enero de 2026, el fuego arrasó la población Ríos de Chile, en Penco, y buena parte de Lirquén. Solo en Ríos de Chile, más de 4 mil personas perdieron su hogar. En diciembre, once meses después, sus dirigentes pedían al nuevo ministro de Vivienda que por fin se pusiera la primera piedra de su nuevo barrio. La pregunta de fondo no es solo cuánto demora una casa, sino qué necesita una comunidad para volver a ponerse de pie, y qué parte de eso depende de todos.",
+"src": "El Mercurio, Cuerpo C, pág. 1, «“Es un proyecto país”: Piden que ministro Rolando avance en reconstrucción de zonas incendiadas», 10 de diciembre de 2026."
+},
+{
+"k": "p",
+"h": "Más de 4.000: personas que perdieron su hogar en la población Ríos de Chile, en Penco, en el incendio de enero de 2026.",
+"src": "El Mercurio, Cuerpo C, pág. 1, 10 de diciembre de 2026."
+},
+{
+"k": "h",
+"h": "Cómo se descubrió: lo que separa a los barrios que se levantan"
+},
+{
+"k": "p",
+"h": "Durante décadas se pensó que la velocidad de una reconstrucción dependía sobre todo de la plata: cuánto daño hubo y cuánta ayuda llegó. El politólogo Daniel Aldrich quiso comprobarlo. Comparó barrios golpeados por el terremoto de Tokio de 1923, el de Kobe en 1995, el tsunami de 2004 en el sur de India y el huracán Katrina en Nueva Orleans en 2005. Encontró que barrios con daños y ayudas parecidas se recuperaban a ritmos muy distintos, y que lo que mejor explicaba la diferencia era la fuerza de los lazos entre vecinos.",
+"src": "Daniel P. Aldrich, «Building Resilience: Social Capital in Post-Disaster Recovery», University of Chicago Press, 2012: https://openlibrary.org/works/OL16416118W"
+},
+{
+"k": "p",
+"h": "La escritora Rebecca Solnit llegó a una conclusión parecida desde otro lado. Revisando desastres, desde el terremoto de San Francisco en 1906 hasta Katrina, mostró que lo más común después de una catástrofe no es el caos ni el saqueo, sino comunidades que se organizan para cuidarse: ollas comunes, refugios improvisados, vecinos que reparten lo que tienen.",
+"src": "Rebecca Solnit, «A Paradise Built in Hell», 2009: https://openlibrary.org/works/OL15273775W"
+},
+{
+"k": "h",
+"h": "Qué es: emergencia, transición, vivienda definitiva"
+},
+{
+"k": "p",
+"h": "Una reconstrucción tiene etapas. Primero la emergencia: sacar escombros, dar abrigo y comida. Después la transición: viviendas de emergencia o transitorias para pasar el invierno mientras se diseña lo definitivo. Al final, la vivienda y el barrio definitivos, que en Chile suelen tardar años porque hay que demoler, regularizar terrenos, diseñar con las familias, licitar y construir.",
+"src": "El Mercurio, Cuerpo C, pág. 1, 10 de diciembre de 2026 · 24 Horas, TVN, entrevista a Nicolás Birrell, enero de 2026: https://www.youtube.com/watch?v=2N0gouMjhew"
+},
+{
+"k": "p",
+"h": "En Penco se vieron las tres. En febrero de 2026 la municipalidad firmó un convenio con Techo para instalar cerca de 120 viviendas de emergencia. En julio, las familias de Ríos de Chile votaron el proyecto de su nuevo barrio, con un plazo estimado de unos dos años de construcción.",
+"src": "Diario Concepción, 27 de febrero de 2026: https://www.diarioconcepcion.cl/ciudad/2026/02/27/penco-lirquen-concreta-alianza-con-techo-para-levantar-mas-de-cien-viviendas-de-emergencia.html · Minvu, 13 de julio de 2026: https://www.minvu.gob.cl/noticia/ministro-poduje-anuncia-detalles-del-proyecto-elegido-por-las-familias-de-rios-de-chile-para-su-nuevo-conjunto-habitacional/"
+},
+{
+"k": "h",
+"h": "Qué produce perderlo todo"
+},
+{
+"k": "p",
+"h": "Perder la casa no es solo perder un techo. Es perder las fotos, los objetos de una vida, la rutina, a los vecinos de siempre. Pamela Beltrán vivió 27 años en el block 46 de Lirquén y ahí crió a su hijo. Después del incendio, vive en una casa que le arriendan sus hijos. Lo que se perdió, dice, fue el lugar donde vivió lo más importante de su vida.",
+"src": "Pontificia Universidad Católica de Chile, «Reconstruir con sentido», marzo de 2026: https://www.uc.cl/noticias/reconstruir-con-sentido-voluntariado-uc-acompano-a-familias-en-biobio/"
+},
+{
+"k": "p",
+"h": "«Aquí se crió mi hijo, aquí viví lo más maravilloso de mi vida».",
+"src": "Pamela Beltrán, en UC, marzo de 2026."
+},
+{
+"k": "p",
+"h": "Los especialistas en salud mental insisten en que la contención emocional es tan urgente como la material: el duelo por las personas, por la casa y por el barrio se vive al mismo tiempo, y la incertidumbre de la espera lo hace más largo.",
+"src": "Francisca Lam, ACHS, en ADN Chile, enero de 2026: https://www.youtube.com/watch?v=mgv39LurnnI"
+},
+{
+"k": "h",
+"h": "Por qué la situación actual no alcanza"
+},
+{
+"k": "p",
+"h": "Chile es bueno para la emergencia: llegan bomberos, brigadas, donaciones y voluntarios en pocos días. Lo difícil es lo que viene después. Yasna Palmeiro, investigadora de la UC y coautora del informe regional de The Lancet Countdown, lo resume así: el país está preparado para una emergencia, pero no para la adaptación de largo plazo. Y las amenazas crecen: Chile tuvo el mayor aumento de América Latina en días con peligro de incendios forestales, 29,1% más entre 2016 y 2025 que en la década anterior.",
+"src": "El Mercurio, Cuerpo A, pág. 10, «Muertes por calor extremo se han duplicado en Latinoamérica en los últimos años», 10 de diciembre de 2026."
+},
+{
+"k": "p",
+"h": "«Chile está bien preparado para una emergencia, pero no para integrar un concepto de adaptación o un proceso de adaptación que sea de largo plazo».",
+"src": "Yasna Palmeiro, UC, en El Mercurio, 10 de diciembre de 2026."
+},
+{
+"k": "p",
+"h": "La experiencia de Valparaíso lo confirma: casi tres años después de los incendios de febrero de 2024, su reconstrucción sigue figurando entre los temas pendientes del Ministerio de Vivienda, según el decano Uwe Rohwedder, de la U. Central. En Tomé, el alcalde Ítalo Cáceres habla de avances, pero también de dificultades con la ejecución de viviendas, la regularización de terrenos y el financiamiento.",
+"src": "El Mercurio, Cuerpo C, pág. 1, 10 de diciembre de 2026."
+},
+{
+"k": "h",
+"h": "La evidencia más fuerte: la ayuda que llega con personas"
+},
+{
+"k": "p",
+"h": "El trabajo de Aldrich muestra un mecanismo concreto. En los barrios con más vínculos, la gente comparte información sobre ayudas y trámites, se presiona en conjunto para que las autoridades respondan, se cuidan los niños y los mayores entre todos, y, sobre todo, se queda: la decisión de volver a reconstruir depende mucho de saber que los vecinos también volverán. Donde esos lazos son débiles, las familias se dispersan y el barrio no se recupera aunque lleguen los recursos.",
+"src": "Aldrich, 2012 (enlace citado)."
+},
+{
+"k": "p",
+"h": "Por eso los voluntariados de construcción importan más de lo que parece. En marzo de 2026, 135 estudiantes de la UC llegaron a Lirquén con Techo a levantar 12 viviendas de emergencia. Para Pamela Beltrán, lo que trajeron fue más que madera: «Vienen a ayudarnos a nosotros que no tenemos nada y a darnos un abrazo».",
+"src": "UC, marzo de 2026 (enlace citado) · Visión Universitaria UC, 11 de marzo de 2026: https://visionuniversitaria.uc.cl/vida-pastoral/estudiantes-uc-trabajos-emergencia-biobio-incendios-2026/"
+},
+{
+"k": "h",
+"h": "Lo que se ha comprobado a largo plazo"
+},
+{
+"k": "p",
+"h": "Las comunidades que participan en el diseño de su propia reconstrucción tienden a sentir el nuevo barrio como suyo. En Ríos de Chile, las familias votaron entre varias propuestas y eligieron una que suma parques, rutas de evacuación y un anillo de protección contra el fuego. Que eso se cumpla, y a tiempo, es lo que hoy piden sus dirigentes: confianza, presencia en terreno y fiscalización de la calidad de las viviendas.",
+"src": "Minvu, 13 de julio de 2026 (enlace citado) · El Mercurio, Cuerpo C, pág. 1, 10 de diciembre de 2026."
+},
+{
+"k": "h",
+"h": "Qué marca la diferencia"
+},
+{
+"k": "p",
+"h": "Lo que ayuda a una comunidad a levantarse no se acaba cuando termina la noticia. Ayuda que alguien pregunte qué falta ahora, y no lo que faltaba en enero; que las donaciones sean constantes, porque la reconstrucción se mide en años; que haya manos para construir las viviendas de emergencia; y que el resto del país se prepare, porque el próximo incendio puede ser en otra cuadra.",
+"src": "24 Horas, TVN, entrevista a Nicolás Birrell, enero de 2026 (enlace citado) · Aldrich, 2012."
+},
+{
+"k": "h",
+"h": "Qué significa para Chile hoy"
+},
+{
+"k": "p",
+"h": "En diciembre de 2026 asumió un nuevo ministro de Vivienda, Guillermo Rolando, que integró el equipo de reconstrucción después del terremoto de 2010. Los alcaldes de Penco y Tomé le pidieron continuidad, y la dirigenta Alexandra Acuña, de Ríos de Chile, que esté en terreno con la gente. El alcalde Rodrigo Vera lo resumió en una frase: la reconstrucción es un proyecto país.",
+"src": "El Mercurio, Cuerpo C, pág. 1, 10 de diciembre de 2026."
+},
+{
+"k": "p",
+"h": "Un proyecto país no es solo del Estado. Es también de quienes, desde lejos, deciden no olvidar a las familias que siguen esperando."
+}
+],
+"mas": [
+{
+"tipo": "Video",
+"t": "Ha sido muy violento: Familias afectadas hablaron tras incendios en Penco",
+"a": "— CHV Noticias",
+"y": "2026, 13 min, en español",
+"d": "Familias de Penco cuentan, días después del fuego, cómo perdieron sus casas y a seres queridos; es el punto de partida de la espera de esta historia.",
+"u": "https://www.youtube.com/watch?v=PouTWUIsoUc"
+},
+{
+"tipo": "Video",
+"t": "Donde Chile Nos Necesita: Emergencia Ñuble y Biobío",
+"a": "— TECHO-Chile",
+"y": "2026, 2 min, en español",
+"d": "Techo muestra cómo levantó viviendas de emergencia con voluntarios y empresas tras los incendios; una forma concreta de sumarse.",
+"u": "https://www.youtube.com/watch?v=k0we4PZbhCM"
+},
+{
+"tipo": "Video",
+"t": "Desafío Levantemos Chile lanzó campaña para ir en ayuda de damnificados por incendios forestales",
+"a": "— 24 Horas, TVN",
+"y": "2026, 17 min, en español",
+"d": "Nicolás Birrell explica las etapas de la ayuda después de un incendio, de los escombros a la vivienda.",
+"u": "https://www.youtube.com/watch?v=2N0gouMjhew"
+},
+{
+"tipo": "Video",
+"t": "Más allá de los escombros: La contención emocional tras las pérdidas en un incendio",
+"a": "— ADN Chile",
+"y": "2026, 12 min, en español",
+"d": "Francisca Lam, de la ACHS, habla de la salud mental de quienes lo pierden todo; el lado de la reconstrucción que no se ve.",
+"u": "https://www.youtube.com/watch?v=mgv39LurnnI"
+},
+{
+"tipo": "Libro",
+"t": "Building Resilience: Social Capital in Post-Disaster Recovery",
+"a": "— Daniel P. Aldrich",
+"y": "2012",
+"d": "Muestra que los barrios con vecinos más unidos se recuperan antes después de una catástrofe.",
+"u": "https://openlibrary.org/works/OL16416118W"
+},
+{
+"tipo": "Libro",
+"t": "A Paradise Built in Hell",
+"a": "— Rebecca Solnit",
+"y": "2009; en español, «Un paraíso en el infierno»",
+"d": "Sobre las comunidades solidarias que nacen después de los desastres.",
+"u": "https://openlibrary.org/works/OL15273775W"
+},
+{
+"tipo": "Lectura",
+"t": "Ministro Poduje anuncia detalles del proyecto elegido por las familias de Ríos de Chile",
+"a": "— Minvu",
+"y": "2026",
+"d": "Cómo las familias votaron su nuevo barrio y qué plazos se fijaron.",
+"u": "https://www.minvu.gob.cl/noticia/ministro-poduje-anuncia-detalles-del-proyecto-elegido-por-las-familias-de-rios-de-chile-para-su-nuevo-conjunto-habitacional/"
+}
+],
+"tags": [
+"#incendios",
+"#reconstruccion",
+"#Penco",
+"#voluntariado",
+"#historias",
+"#Lirquen",
+"#vivienda",
+"#emergencias",
+"#Biobio",
+"#capitalsocial",
+"#vecinos"
+],
+"historia": {
+"p": [
+"Pamela Beltrán vivió 27 años en el block 46 de Lirquén, en la comuna de Penco, donde crió a su hijo: «Aquí se crió mi hijo, aquí viví lo más maravilloso de mi vida». El incendio de enero de 2026 la dejó sin casa y hoy vive en una casa que le arriendan sus hijos. En marzo de 2026, 135 estudiantes de la UC (FEUC, Pastoral UC y Techo) viajaron a Lirquén a construir 12 viviendas de emergencia. Pamela dijo de ellos: «Estos jóvenes son amor, estos jóvenes son alegría. Vienen a ayudarnos a nosotros que no tenemos nada y a darnos un abrazo». Y agregó: «Sí vale la pena esta vida»."
+],
+"src": "Pontificia Universidad Católica de Chile, «Reconstruir con sentido: voluntariado UC acompaña a familias en Biobío», marzo de 2026: https://www.uc.cl/noticias/reconstruir-con-sentido-voluntariado-uc-acompano-a-familias-en-biobio/ · Visión Universitaria UC, 11 de marzo de 2026: https://visionuniversitaria.uc.cl/vida-pastoral/estudiantes-uc-trabajos-emergencia-biobio-incendios-2026/",
+"extra": ""
+},
+"ideas": [
+"Pregunta qué falta hoy, no en enero.",
+"Dona todos los meses a la reconstrucción.",
+"Construye en un voluntariado de verano.",
+"Prepara a tu cuadra para una emergencia."
+],
+"quePaso": [
+"El Mercurio informó que dirigentes, alcaldes y académicos pidieron al nuevo ministro de Vivienda, Guillermo Rolando, que asumió en reemplazo de Iván Poduje, que no pierda el ritmo de la reconstrucción de las zonas arrasadas por los incendios de Valparaíso (2024) y del Biobío (enero de 2026). En la población Ríos de Chile, en Penco, más de 4 mil personas perdieron sus hogares, entre ellos 720 departamentos. Su dirigenta, Alexandra Acuña, dijo que el principal desafío del ministro es ganarse la confianza de los vecinos: «Es muy importante estar presente, en terreno, trabajando con la gente». Esperan que en diciembre se ponga la primera piedra del nuevo conjunto y piden fiscalizar la calidad de las viviendas. El alcalde de Penco, Rodrigo Vera, dijo que la demolición de Ríos de Chile está confirmada entre Navidad y Año Nuevo y que «la reconstrucción es un proyecto país».",
+"El alcalde de Tomé, Ítalo Cáceres, reconoció avances, pero dijo que persisten dificultades en la ejecución de viviendas, la regularización de terrenos y el financiamiento. Uwe Rohwedder, decano de Ingeniería y Arquitectura de la U. Central, pidió no perder el trabajo en terreno con los comités de damnificados y recordó que sigue pendiente la reconstrucción de la Región de Valparaíso por los incendios de 2024."
+],
+"origen": "El Mercurio, Cuerpo C, pág. 1, «“Es un proyecto país”: Piden que ministro Rolando avance en reconstrucción de zonas incendiadas», Felipe González y Javiera Herrera, 10 de diciembre de 2026.",
+"iso": "2026-12-10"
+},
 {
 "id": "duelo-por-un-hijo",
 "post": "duelo-hijo-2026-12-09",

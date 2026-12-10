@@ -5,6 +5,20 @@
    faq   = 3 o 4 preguntas propias de esta historia, con los temores y dudas de quien la lee; respuesta en 2 o 3 frases, directa y seria.
    La mantiene la tarea diaria (paso 9). Ver INSTRUCCIONES.md. */
 window.MU_ACCION={
+'desercion-escolar':{resumen:"Cada año, cerca de 40 mil estudiantes terminan el año escolar en Chile y no vuelven al siguiente (Mineduc, 2025). Casi nunca es flojera: es tener que trabajar, cuidar a alguien o un colegio donde lo pasaron mal. Importa porque terminar cuarto medio abre casi todas las puertas, y miles vuelven cuando alguien les muestra el camino.",
+ hoy:"Si conoces a un joven que dejó el colegio, cuéntale que hay escuelas de reingreso gratuitas.",
+ ideas:["Cuéntale a un joven que puede volver","Sé tutor en línea de un escolar","Financia útiles para un estudiante","Hazte socio de una escuela de reingreso"],
+ faq:[["¿Qué es una escuela de reingreso?","Es un colegio pensado para jóvenes que se atrasaron o dejaron de estudiar. Permite, por ejemplo, cursar dos niveles en un año, y tiene equipos que acompañan también lo emocional y lo familiar. Las de Fundación Súmate son gratuitas y reciben a jóvenes de 14 a 21 años."],
+  ["¿No es responsabilidad del Estado?","El Estado financia y regula, y el Ministerio de Educación tramita una subvención para el reingreso. Pero lo que más ayuda a un joven a volver es que alguien cercano le muestre que puede, y eso no lo hace ninguna ley."],
+  ["¿Puedo ser tutor si no soy profesor?","Sí. Organizaciones como Conectado Aprendo y Enseña Chile buscan voluntarios para tutorías, con preparación previa. La evidencia muestra que las tutorías frecuentes de voluntarios bien preparados mejoran el aprendizaje."],
+  ["¿Cómo le hablo a un joven que dejó el colegio sin que se sienta juzgado?","Pregúntale qué pasó y escucha, sin sermones. Cuéntale que hay escuelas donde, si faltas, te preguntan por qué en vez de castigarte, y ofrécete a acompañarlo a averiguar."]]},
+'reconstruccion-en-penco':{resumen:"En enero de 2026, el incendio de Penco dejó a más de 4 mil personas sin casa solo en la población Ríos de Chile (El Mercurio, diciembre de 2026). Once meses después, las familias siguen esperando que se ponga la primera piedra de su nuevo barrio. Importa porque la reconstrucción dura años, y las comunidades que no quedan solas se levantan antes.",
+ hoy:"Inscríbete como voluntario para construir viviendas de emergencia este verano.",
+ ideas:["Pregunta qué falta hoy","Dona todos los meses","Construye en un voluntariado","Prepara a tu cuadra"],
+ faq:[["¿Todavía se necesita ayuda, casi un año después?","Sí. La emergencia pasó, pero muchas familias viven en viviendas transitorias o arrendadas y el barrio definitivo tardará unos dos años en construirse. La ayuda constante sirve más que la de una sola vez."],
+  ["Vivo lejos del Biobío. ¿Qué puedo hacer?","Donar de forma mensual a organizaciones que siguen en terreno, sumarte a un voluntariado de construcción en tu región y preparar a tu propia cuadra para una emergencia."],
+  ["¿Se necesita saber construir para ser voluntario?","No. Organizaciones como Techo capacitan antes de construir y arman equipos con personas de todas las profesiones."],
+  ["¿Por qué importa tanto la compañía, si lo que falta son casas?","Porque los estudios muestran que los barrios con vecinos más unidos se recuperan antes: comparten información, se cuidan y deciden quedarse. Un voluntario también trae ánimo para seguir."]]},
 'duelo-por-un-hijo':{resumen:"Cuando muere un hijo, la ley da 10 días de permiso, pero el duelo dura años y muchas madres y padres lo viven en silencio. En diciembre de 2026, cinco madres en duelo defendieron en El Mercurio que se hable de la muerte en voz alta, porque escuchar a otros las sostuvo. Importa porque lo que más ayuda a quien pierde a un hijo es que los demás no se alejen.",
  hoy:"Escríbele a alguien que perdió a un hijo y nombra a su hijo por su nombre.",
  ideas:["Nombra a su hijo al conversar","Lleva comida o haz un trámite","Anota el cumpleaños y escribe ese día","Acompaña a un grupo de padres en duelo"],

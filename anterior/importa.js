@@ -7,6 +7,18 @@
    compromiso = el paso grande, para quien quiere comprometerse en serio: t título, x qué implica, o organización (nombre igual que en orgs).
    Pedido de la usuaria, 28 nov 2026: menos «entenderlo», más relevancia, más interpelación, frases cortas. La mantiene la tarea diaria. */
 window.MU_IMPORTA={
+'desercion-escolar':{gancho:"Ningún joven debería quedarse sin la llave del cuarto medio.",
+ cifras:[["40 mil","estudiantes terminaron 2024 y no volvieron al colegio en 2025.","Mineduc, 2025"],["18.442","estudiantes que se habían ido volvieron a las aulas en 2025.","Mineduc, 2025"],["273 mil","estudiantes perdieron más de un mes de clases en el primer semestre de 2026.","Acción Educar, en La Tercera, 2026"]],
+ chile:"Cada joven que deja el colegio es talento que el país pierde y una familia que se queda más cerca de la pobreza.",
+ golpe:"A los jóvenes de los hogares más pobres, a los que trabajan o cuidan a alguien, y a las niñas, a quienes les cuesta más volver.",
+ tu:"Para muchos, la puerta de vuelta se abre cuando alguien cercano les dice que pueden. Ese alguien puedes ser tú.",
+ compromiso:{t:"Apoya una escuela de reingreso",x:"Hazte socio de las escuelas que reciben a jóvenes que dejaron el colegio.",o:"Fundación Súmate"}},
+'reconstruccion-en-penco':{gancho:"Las noticias se fueron. Las familias de Penco siguen esperando.",
+ cifras:[["4 mil","personas perdieron su casa en la población Ríos de Chile, en Penco.","El Mercurio, 2026"],["21","personas murieron en los incendios de Penco y Lirquén de enero de 2026.","La Tercera, 2026"],["+29%","aumentaron en Chile los días con peligro de incendio forestal, el mayor alza de la región.","The Lancet Countdown, 2026"]],
+ chile:"Con más días de peligro de incendio cada año, saber reconstruir y prepararse es una tarea de todo el país.",
+ golpe:"A las familias de menos recursos, que no tienen seguro ni ahorros para empezar de nuevo.",
+ tu:"La reconstrucción se mide en años. Que nadie la viva solo depende de quienes no se olvidan.",
+ compromiso:{t:"Construye con Techo",x:"Súmate como voluntario para levantar viviendas de emergencia junto a las familias.",o:"Techo Chile"}},
 'duelo-por-un-hijo':{gancho:"Nadie debería atravesar la muerte de un hijo en silencio.",
  cifras:[["10 días","de permiso da la ley por la muerte de un hijo. El duelo dura años.","Código del Trabajo, art. 66"],["5,8 por mil","es la mortalidad infantil en Chile; en 1993 era 13,1. Hoy pocos saben cómo acompañar esta pérdida.","INE, 2026"],["1993","desde ese año, Renacer reúne gratis a madres y padres en duelo, solo con voluntarios.","Renacer"]],
  chile:"Un país que no sabe acompañar el duelo deja a muchas familias enfermando en silencio, lejos del trabajo y de su comunidad.",
