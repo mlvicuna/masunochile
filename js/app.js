@@ -1,4 +1,4 @@
-/* +1 la minga social · web-minga
+/* Minga Social · web-minga
    Una sola página con rutas por hash, para que funcione abierta con doble clic y en GitHub Pages.
    #/                inicio
    #/temas           todas las áreas y temas
@@ -115,7 +115,7 @@
     LISTA.forEach(function(t){ if (listo(t.id) && orden.indexOf(t.id) < 0) orden.push(t.id); });
     return orden.slice(0, 3);
   }
-  /* portada: fotos de la web anterior, con el +1 saliendo del pulgar */
+  /* portada: fotos de la web anterior, con una frase junto al pulgar */
   var HERO = [
     {id:'1721245446685-89c2c80b8b95', w:1000, h:667, cara:[.58,.42], mano:[.545,.25], txt:'Ellos ya se sumaron.', alt:'Una mujer y un hombre sonríen con el pulgar arriba en el campo, con cerros detrás'},
     {id:'1634089916298-9fa27180526c', w:1000, h:667, cara:[.48,.3], mano:[.64,.2], txt:'Ella ya se sumó.', alt:'Una mujer mayor sonríe con los dos pulgares arriba'},
@@ -133,79 +133,47 @@
     return orden;
   }
   function vistaInicio(){
-    var t = tema(destacados()[0]), a = t && D[t.id].hoy[0];
     var ns = NOTICIAS.slice().sort(function(x,y){ return x.iso < y.iso ? 1 : -1; }).slice(0, 3);
-    return '<section class="ih" aria-labelledby="ih-t"><div class="ih-media" id="ihMedia">' +
-        HERO.map(function(f, i){ return '<img class="ih-img' + (i ? '' : ' on') + '" data-i="' + i + '"' + (i ? ' data-src="' + srcHero(f, 2000) + '" aria-hidden="true"' : ' src="' + srcHero(f, 2000) + '" fetchpriority="high"') + ' alt="' + esc(f.alt) + '">'; }).join('') +
-        '<span class="ih-like" id="ihLike" aria-hidden="true"><b>+1</b><em></em></span></div>' +
-      '<div class="envoltura ih-in"><div class="ih-txt">' +
-        '<h1 class="portada-titulo" id="ih-t"><span class="l1">Chile necesita una minga.</span> <span class="l2">Chile te necesita.</span></h1>' +
-        '<p class="ih-lede">Muy cerca de ti hay niños, jóvenes y personas mayores que hoy lo están pasando mal. Lo que viven es enorme, y por eso necesita a muchos. Todo empieza con un primer paso, y el tuyo importa.</p>' +
-        '<div class="ih-cta"><a class="pildora llena" href="#areas">Dónde puedes ayudar</a><a class="pildora" href="#/noticias">Lo que está pasando</a></div>' +
-      '</div></div><div class="ih-puntos" id="ihPuntos">' + HERO.map(function(f, i){ return '<button type="button" aria-label="Foto ' + (i+1) + ' de ' + HERO.length + '"' + (i ? '' : ' class="on"') + '></button>'; }).join('') + '</div></section>' +
-      '<section class="minga" aria-labelledby="minga-t"><div class="envoltura">' +
-        '<div class="minga-cab"><h2 id="minga-t"><span>Lo que solos no podemos,</span> <span>lo movemos entre todos.</span></h2>' +
-        '</div>' +
-        '<figure class="minga-foto"><div><img src="img/minga.webp" alt="Vista desde arriba de una minga en Chiloé: cientos de personas rodean una casa blanca que llevan hacia el mar" loading="lazy"><p class="minga-frase">Esto es una minga.</p></div>' +
-        '<figcaption>Una minga en Chiloé: los vecinos acompañan el traslado de una casa hasta el mar.</figcaption></figure>' +
-        '<div class="minga-in"><p class="minga-cierre">No hacen falta héroes. Hace falta uno más. Y ese puedes ser tú.</p></div>' +
-        '<ol class="minga-pasos"><li><b>Alguien lo necesita.</b><span>Cada desafío te muestra quién.</span></li><li><b>Pones una mano.</b><span>Una llamada, una hora, un libro, una visita.</span></li><li><b>Se devuelve la mano.</b><span>Hoy ayudas tú; mañana, otro.</span></li><li><b>Se termina en una mesa.</b><span>No es ayuda de uno a otro: es entre todos.</span></li></ol>' +
-      '</div></section>' +
-      '<section class="bloque envoltura" id="areas" aria-labelledby="areas-t"><div class="bloque-cab"><h2 class="titulo-2" id="areas-t">Dónde puedes ayudar</h2></div>' +
-        '<div class="areas-fotos">' + AREAS.map(tarjetaArea).join('') + '</div></section>' +
-      '<section class="bloque envoltura"><div class="bloque-cab"><h2 class="titulo-2">Lo que está pasando</h2><p>Cada noticia te lleva a un desafío y a lo que puedes hacer.</p></div>' +
-        '<div class="noticias">' + ns.map(tarjetaNoticia).join('') + '</div>' +
-        '<p style="margin-top:34px"><a class="pildora" href="#/noticias">Todas las noticias</a></p></section>';
+    var nts = '<div class="i2-nts">' + ns.map(function(n){
+      var t = tema(n.temas[0]);
+      return '<a class="i2-nt" href="#/noticia/' + n.id + '"><img src="' + esc(n.img) + '" alt="" loading="lazy"><p class="i2-f">' + fecha(n.iso) + '</p><h3>' + esc(n.t) + '</h3><p>' + esc(n.gancho) + '</p>' + (t ? '<p class="i2-d">Desafío: ' + esc(t.n) + '</p>' : '') + '</a>';
+    }).join('') + '</div><p class="i2-todas"><a href="#/noticias">Todas las noticias</a></p>';
+    return window.INICIO_HTML.replace('<!--NOTICIAS-->', nts);
   }
   function activarInicio(){
-    var box = document.getElementById('ihMedia'), like = document.getElementById('ihLike'), puntos = document.getElementById('ihPuntos');
-    if (!box) return;
-    var imgs = [].slice.call(box.querySelectorAll('.ih-img')), dots = [].slice.call(puntos.querySelectorAll('button')), i = 0;
+    var box = document.getElementById('smMedia'); if (!box) return;
+    var like = document.getElementById('smLike'), imgs = [].slice.call(box.querySelectorAll('.i2-sm-img')), dots = [].slice.call(document.querySelectorAll('#smPuntos button')), i = Math.floor(Math.random() * imgs.length);
+    imgs.forEach(function(im, k){ im.classList.toggle('i2-on', k === i); if (k === i) im.loading = 'eager'; });
+    dots.forEach(function(d, k){ d.classList.toggle('i2-on', k === i); });
     function ubicar(){
-      var cw = box.clientWidth, ch = box.clientHeight, movil = cw < 760;
-      imgs.forEach(function(img, k){
-        var F = HERO[k], r = F.w / F.h, w, h, left, top;
-        if (!movil && r < 1){ h = ch * 1.08; w = h * r; left = cw - w; top = Math.min(0, Math.max(ch - h, .5 * ch - F.cara[1] * h)); }
-        else {
-          w = movil ? Math.max(cw, ch * r) * 1.2 : Math.max(cw * .95, ch * r * 1.02); h = w / r;
-          var tx = movil ? .5 : .72, ty = movil ? .55 : .5, maxL = movil ? 0 : cw * .3;
-          left = Math.min(maxL, Math.max(cw - w, tx * cw - F.cara[0] * w)); top = Math.min(0, Math.max(ch - h, ty * ch - F.cara[1] * h));
-        }
-        img.classList.toggle('funde', left > 0);
-        img.style.width = w + 'px'; img.style.height = h + 'px'; img.style.left = left + 'px'; img.style.top = top + 'px';
-        img.dataset.geo = JSON.stringify([left, top, w, h]);
-      });
-      var g = JSON.parse(imgs[i].dataset.geo), F = HERO[i], x = g[0] + F.mano[0] * g[2];
-      like.style.left = Math.min(cw - 90, x) + 'px';
-      like.style.top = Math.max(movil ? 110 : 170, g[1] + F.mano[1] * g[3]) + 'px';
-      like.querySelector('em').textContent = F.txt;
-      like.classList.remove('izq');
-      if (x + 14 + like.scrollWidth > cw - 8) like.classList.add('izq');
-      if (like.classList.contains('izq')) like.style.left = Math.max(Math.min(cw - 90, x), like.scrollWidth - 80) + 'px';
+      var im = imgs[i], W = box.clientWidth, H = box.clientHeight, w = +im.dataset.w, h = +im.dataset.h;
+      var c = im.dataset.cara.split(',').map(Number), m = im.dataset.mano.split(',').map(Number);
+      var sc = Math.max(W / w, H / h), rw = w * sc, rh = h * sc, ox = (W - rw) * c[0], oy = (H - rh) * c[1];
+      var x = ox + m[0] * rw, y = oy + m[1] * rh;
+      like.querySelector('em').textContent = im.dataset.txt;
+      like.classList.toggle('i2-izq', x + like.offsetWidth + 40 > W);
+      like.style.left = x + 'px'; like.style.top = Math.max(like.offsetHeight + 30, y) + 'px';
     }
     function ir(n){
-      like.classList.remove('on');
+      like.classList.remove('i2-on');
       setTimeout(function(){
-        imgs[i].classList.remove('on'); i = (n + imgs.length) % imgs.length;
-        var im = imgs[i]; if (!im.getAttribute('src')) im.src = im.dataset.src;
-        im.classList.add('on'); ubicar();
-        dots.forEach(function(d, j){ d.classList.toggle('on', j === i); });
-        setTimeout(function(){ like.classList.add('on'); }, 600);
+        imgs[i].classList.remove('i2-on'); i = (n + imgs.length) % imgs.length; imgs[i].classList.add('i2-on');
+        dots.forEach(function(d, j){ d.classList.toggle('i2-on', j === i); }); ubicar();
+        setTimeout(function(){ like.classList.add('i2-on'); }, 600);
       }, 300);
     }
     dots.forEach(function(d, j){ d.onclick = function(){ ir(j); reiniciar(); }; });
-    ubicar(); setTimeout(function(){ like.classList.add('on'); }, 500);
     var quieto = matchMedia('(prefers-reduced-motion: reduce)').matches;
     function reiniciar(){
-      clearInterval(window.__heroT);
-      if (!quieto) window.__heroT = setInterval(function(){
-        if (!document.getElementById('ihMedia')) { clearInterval(window.__heroT); return; }
+      clearInterval(window.__smT);
+      if (!quieto) window.__smT = setInterval(function(){
+        if (!document.getElementById('smMedia')) { clearInterval(window.__smT); return; }
         if (!document.hidden) ir(i + 1);
       }, 6000);
     }
-    reiniciar();
-    setTimeout(function(){ var n = imgs[1]; if (n && !n.getAttribute('src')) n.src = n.dataset.src; }, 2500);
-    if (!window.__heroRZ){ window.__heroRZ = true; addEventListener('resize', function(){ if (document.getElementById('ihMedia')) ubicar(); }, {passive:true}); }
+    ubicar(); setTimeout(function(){ like.classList.add('i2-on'); }, 500); reiniciar();
+    window.__smU = ubicar;
+    if (!window.__smRZ){ window.__smRZ = true; addEventListener('resize', function(){ if (document.getElementById('smMedia') && window.__smU) window.__smU(); }, {passive:true}); }
   }
   function panelHoy(id){
     var t = tema(id); if (!t) return '';
@@ -331,7 +299,7 @@
         }).join('') + '</div>';
       }).join('') + '</div></div></section>';
 
-    var orgs = d.orgs ? '<section class="seccion" id="organizaciones"><div class="envoltura"><div class="seccion-cab"><h2 class="titulo-2">Organizaciones que ya trabajan en esto</h2><p>+1 no intermedia: entra directo a su sitio para sumarte o informarte.</p></div><div class="orgs">' +
+    var orgs = d.orgs ? '<section class="seccion" id="organizaciones"><div class="envoltura"><div class="seccion-cab"><h2 class="titulo-2">Organizaciones que ya trabajan en esto</h2><p>Minga Social no intermedia: entra directo a su sitio para sumarte o informarte.</p></div><div class="orgs">' +
       d.orgs.map(function(o){ return '<a class="org" href="' + esc(o.url) + '" target="_blank" rel="noopener">' + logoOrg(o) + '<div><h3>' + esc(o.n) + '</h3><p>' + esc(o.d) + '</p><span class="org-url">' + esc(dominio(o.url)) + '</span></div></a>'; }).join('') +
       '</div></div></section>' : '';
 
@@ -343,7 +311,7 @@
     var dudas = '<section class="seccion dudas" id="dudas"><div class="envoltura"><h2 class="titulo-2">Dudas frecuentes</h2><div class="faq">' +
       d.faq.map(function(f){ return '<details><summary>' + esc(f.q) + '</summary><p>' + esc(f.a) + '</p></details>'; }).join('') + '</div></div></section>';
 
-    var rel = ns.length ? '<section class="seccion relacionadas" id="noticias"><div class="envoltura"><div class="seccion-cab"><h2 class="titulo-2">Noticias relacionadas</h2><p>Todas las noticias de +1 que tocan este desafío, de la más reciente a la más antigua.</p></div><div class="noticias">' + ns.map(tarjetaNoticia).join('') + '</div></div></section>' : '';
+    var rel = ns.length ? '<section class="seccion relacionadas" id="noticias"><div class="envoltura"><div class="seccion-cab"><h2 class="titulo-2">Noticias relacionadas</h2><p>Todas las noticias de Minga Social que tocan este desafío, de la más reciente a la más antigua.</p></div><div class="noticias">' + ns.map(tarjetaNoticia).join('') + '</div></div></section>' : '';
 
     var fuentes = '<section class="fuentes envoltura"><details><summary>Fuentes de este desafío (' + d.fuentes.length + ')</summary><ol>' +
       d.fuentes.map(function(f){ return '<li><a href="' + esc(f.url) + '" target="_blank" rel="noopener">' + esc(f.t) + '</a></li>'; }).join('') +
@@ -481,7 +449,7 @@
     main.innerHTML = html;
     document.querySelectorAll('[data-nav]').forEach(function(a){ if (a.dataset.nav === nav) a.setAttribute('aria-current','page'); else a.removeAttribute('aria-current'); });
     var t = sec === 'tema' && tema(r.p[1]);
-    document.title = (t ? t.n + ' · ' : '') + '+1 la minga social';
+    document.title = (t ? t.n + ' · ' : '') + 'Minga Social';
     window.scrollTo(0,0);
     main.focus({preventScroll:true});
     if (sec === 'tema' && D[r.p[1]]) activarTema(r.p[1]);
@@ -489,6 +457,7 @@
     if (!sec) activarInicio();
     var btn = document.getElementById('btnHoy');
     btn.setAttribute('href', sec === 'tema' && D[r.p[1]] ? '#hoy' : '#areas');
+    btn.hidden = !sec;
   }
 
   function activarTema(id){

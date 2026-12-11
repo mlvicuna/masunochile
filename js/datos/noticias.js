@@ -1,4 +1,4 @@
-/* Noticias de +1. Cada noticia puede ir en varios temas (campo temas). Origen: web-temas/noticias.js, 4 dic 2026. */
+/* Noticias de Minga Social. Cada noticia puede ir en varios temas (campo temas). Origen: web-temas/noticias.js, 4 dic 2026. */
 window.NOTICIAS=[
 {
 "id": "bomberos-voluntarios",

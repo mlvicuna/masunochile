@@ -1,4 +1,4 @@
-/* +1 la minga social · áreas y temas.
+/* Minga Social · áreas y temas.
    Base: doc «Minga Social — Áreas y temas» (2 dic 2026) + Salud mental en jóvenes.
    Un tema puede estar en más de un área (campo areas). El primer área es la principal.
    listo: true cuando el tema ya tiene su página en js/temas/<id>.js */
