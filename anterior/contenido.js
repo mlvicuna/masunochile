@@ -1,6 +1,712 @@
-window.MU_EXTRA={"areas": {"ninez": {"img": "https://images.unsplash.com/photo-1604823981611-de758faeee43?w=1200&q=75&auto=format&fit=crop", "frase": "Que cada niño crezca con un adulto que esté ahí.", "acc": [{"t": "hoy", "x": "Averigua cómo se postula para ser familia de acogida y compártelo con alguien que podría."}, {"t": "mes", "x": "Junta ropa, útiles o un regalo de Navidad para una residencia, a través de una fundación."}, {"t": "semana", "x": "Acompaña como voluntario, siempre al mismo niño, en un programa serio de mentoría."}, {"t": "oficio", "x": "Postula para ser familia de acogida."}]}, "mayores": {"img": "https://images.unsplash.com/photo-1764173039543-f9f197744e1b?w=1200&q=75&auto=format&fit=crop", "frase": "Contra la soledad, más encuentros.", "acc": [{"t": "hoy", "x": "Llama a una persona mayor que vive sola. Una conversación cambia el día."}, {"t": "mes", "x": "Visita un club de adulto mayor o una residencia de tu comuna con una actividad."}, {"t": "semana", "x": "Hazte voluntario de acompañamiento telefónico o presencial."}, {"t": "oficio", "x": "Enseña a usar el celular o internet a un grupo de personas mayores."}]}, "discapacidad": {"img": "https://images.unsplash.com/photo-1569937703691-0f9b8cf21a25?w=1200&q=75&auto=format&fit=crop", "frase": "Un país donde todos caben.", "acc": [{"t": "hoy", "x": "Revisa si tu negocio, tu edificio o tu evento es accesible para alguien en silla de ruedas."}, {"t": "mes", "x": "Participa en una actividad deportiva o cultural inclusiva como voluntario."}, {"t": "semana", "x": "Acompaña a una familia que cuida a una persona con discapacidad."}, {"t": "oficio", "x": "Abre una práctica o un puesto de trabajo a una persona con discapacidad."}]}, "salud": {"img": "https://images.unsplash.com/photo-1573497620053-ea5300f94f21?w=1200&q=75&auto=format&fit=crop", "frase": "Acompañar a quien lo está pasando mal.", "acc": [{"t": "hoy", "x": "Escríbele a alguien que sabes que lo está pasando mal. Solo pregunta cómo está."}, {"t": "mes", "x": "Dona sangre en el banco de sangre más cercano."}, {"t": "semana", "x": "Fórmate en primeros auxilios psicológicos y súmate a una línea de acompañamiento."}, {"t": "oficio", "x": "Ofrece horas profesionales a una fundación de salud mental o de rehabilitación."}]}, "educacion": {"img": "https://images.unsplash.com/photo-1758525861586-1c8c8e424dc8?w=1200&q=75&auto=format&fit=crop", "frase": "Leer, aprender y no dejar la escuela.", "acc": [{"t": "hoy", "x": "Lee un cuento en voz alta con un niño cercano."}, {"t": "mes", "x": "Dona libros en buen estado a una biblioteca comunitaria o escolar."}, {"t": "semana", "x": "Hazte tutor voluntario de lectura o matemáticas."}, {"t": "oficio", "x": "Comparte tu profesión en una charla de orientación vocacional en un liceo."}]}, "mujeres": {"img": "https://images.unsplash.com/photo-1765307639918-a99f7f3d9f75?w=1200&q=75&auto=format&fit=crop", "frase": "Autonomía, liderazgo y vidas libres de violencia.", "acc": [{"t": "hoy", "x": "Guarda y comparte el Fono 1455, de orientación en violencia contra la mujer."}, {"t": "mes", "x": "Apoya a una emprendedora de tu barrio comprando y recomendando."}, {"t": "semana", "x": "Hazte mentora de una mujer que vuelve a trabajar."}, {"t": "oficio", "x": "Ofrece orientación legal o psicológica a través de una fundación."}]}, "pobreza": {"img": "https://images.unsplash.com/photo-1781785273371-a959f34bfab0?w=1200&q=75&auto=format&fit=crop", "frase": "Barrios, campamentos, agua y comunidades rurales.", "acc": [{"t": "hoy", "x": "Compra directo a un productor o emprendedor de tu barrio o de una zona rural de tu región."}, {"t": "mes", "x": "Súmate a una construcción, una colecta o una jornada de trabajo con una organización de vivienda."}, {"t": "semana", "x": "Hazte voluntario estable en un comedor, un campamento o un programa de barrio."}, {"t": "oficio", "x": "Ofrece tu profesión: asesoría legal, arquitectura, contabilidad o salud para comités y juntas de vecinos."}]}, "trabajo": {"img": "https://images.unsplash.com/photo-1687422810663-c316494f725a?w=1200&q=75&auto=format&fit=crop", "frase": "Oficios, emprendimiento e inclusión laboral.", "acc": [{"t": "hoy", "x": "Comparte una oferta de trabajo con alguien que lo está buscando."}, {"t": "mes", "x": "Compra a un microemprendedor de tu barrio y recomiéndalo."}, {"t": "semana", "x": "Hazte mentor de un emprendedor con un programa de voluntariado profesional."}, {"t": "oficio", "x": "Enseña tu oficio en un taller de capacitación."}]}, "migrantes": {"img": "https://images.unsplash.com/photo-1770982699171-4422e81f4f02?w=1200&q=75&auto=format&fit=crop", "frase": "Acoger, integrar, convivir.", "acc": [{"t": "hoy", "x": "Saluda por su nombre a un vecino migrante y pregúntale de dónde viene."}, {"t": "mes", "x": "Dona ropa de abrigo o útiles a una organización que recibe migrantes."}, {"t": "semana", "x": "Hazte voluntario en clases de español o en orientación de trámites."}, {"t": "oficio", "x": "Ofrece asesoría legal, laboral o de salud a familias migrantes."}]}, "adicciones": {"img": "https://images.unsplash.com/photo-1565340419825-cd1ac212cbce?w=1200&q=75&auto=format&fit=crop", "frase": "Acompañar la recuperación, sin juicio.", "acc": [{"t": "hoy", "x": "Escríbele a alguien que sabes que lo está pasando mal. Solo pregunta cómo está."}, {"t": "mes", "x": "Dona sangre en el banco de sangre más cercano."}, {"t": "semana", "x": "Fórmate en primeros auxilios psicológicos y súmate a una línea de acompañamiento."}, {"t": "oficio", "x": "Ofrece horas profesionales a una fundación de salud mental o de rehabilitación."}]}, "ambiente": {"img": "https://images.unsplash.com/photo-1772171838855-96e0e49438fc?w=1200&q=75&auto=format&fit=crop", "frase": "Agua, naturaleza y emergencias.", "acc": [{"t": "hoy", "x": "Despeja 2 metros alrededor de tu casa: hojas secas, leña y bidones lejos de las paredes."}, {"t": "mes", "x": "Súmate a una limpieza de playa, cerro o río."}, {"t": "semana", "x": "Participa en una huerta comunitaria o un punto limpio de tu comuna."}, {"t": "oficio", "x": "Ayuda a organizar a tu junta de vecinos para prevenir incendios."}]}, "reinsercion": {"img": "https://images.unsplash.com/photo-1586726370832-3440a511e479?w=1200&q=75&auto=format&fit=crop", "frase": "Segundas oportunidades y apoyo a víctimas.", "acc": [{"t": "hoy", "x": "Infórmate de cómo funciona la reinserción en Chile. Los prejuicios también cierran puertas."}, {"t": "mes", "x": "Dona libros a una biblioteca penitenciaria a través de una fundación."}, {"t": "semana", "x": "Hazte voluntario en un programa de acompañamiento a personas que salen de la cárcel."}, {"t": "oficio", "x": "Contrata o capacita a una persona en proceso de reinserción."}]}}, "tiempos": [{"k": "hoy", "t": "Hoy, en 5 minutos"}, {"k": "mes", "t": "Una vez al mes"}, {"k": "semana", "t": "Todas las semanas"}, {"k": "oficio", "t": "Con mi profesión"}], "hoy": {"residencias": "Averigua cómo se postula para ser familia de acogida. Aunque no sea para ti, compártelo con alguien que podría.", "sala-cuna": "Pregunta en tu trabajo, tu curso o tu edificio quién tiene hijos chicos y con quién los deja. Puede que alguien necesite una mano.", "pobreza-territorial": "Compra algo hecho por un productor o artesano de una zona rural de tu región, directo y sin intermediarios. Y pregúntale cómo se vive allá.", "redes-sociales": "Esta noche, pregúntale a un niño o adolescente cercano qué es lo que más le gusta y lo que menos le gusta de las redes. Y escucha, sin retar."}, "foco": {"1789441011641-62a633902cea": "50% 85%", "1695556746253-ab635cedac50": "50% 15%", "1670251684279-67cc41b1758c": "60% 25%", "1778098678756-e761c9df9938": "62% 40%", "1616286608358-0e1b143f7d2f": "55% 30%", "1761839257647-df30867afd54": "50% 35%", "1758270704763-22072a90d3b6": "50% 45%", "1573496546038-82f9c39f6365": "50% 45%", "1765648684555-de2d0f6af467": "60% 40%", "1603129473525-4cd6f36fe057": "50% 25%", "1505685679686-2490cab6217d": "75% 30%", "1592381499682-33cee994fedd": "50% 55%", "1759852692971-a2abc6799cbd": "35% 15%", "1581726707445-75cbe4efc586": "55% 40%", "1486887396153-fa416526c108": "50% 55%", "1791318554903-cc1ef4931528": "50% 35%", "1577896850561-dc005e5b5689": "50% 35%", "1600104197373-c07cc35e4f61": "90% 55%", "1753164597612-5e71b83fda91": "40% 40%", "1687293233471-187c8df1beef": "55% 35%", "1491841550275-ad7854e35ca6": "30% 55%", "1758691031958-29541f3207a5": "55% 30%", "1532789339108-2ebc484efbf1": "50% 40%", "1638776156474-9b989930d62d": "50% 70%", "1759272548449-7b689a81c8fb": "45% 35%", "1507537362848-9c7e70b7b5c1": "50% 40%", "1597056161974-458b172dac56": "72% 85%", "1520127877998-122c33e8eb38": "50% 35%", "1761839262867-af53d08b0eb5": "50% 45%", "1770564512417-2b903f44ab93": "50% 40%", "1578645096265-51bee68d32c1": "50% 50%", "1648221350871-e3ae3c8d0f58": "50% 45%", "1756982477661-107a1c72c8fd": "50% 40%", "1763478868195-1c61e84a6949": "60% 22%", "1667318993180-edfa9748fe42": "45% 22%", "1641867943064-51eb03c560b8": "50% 40%", "1604823981611-de758faeee43": "50% 30%", "1764173039543-f9f197744e1b": "50% 35%", "1569937703691-0f9b8cf21a25": "50% 35%", "1573497620053-ea5300f94f21": "50% 35%", "1758525861586-1c8c8e424dc8": "50% 30%", "1765307639918-a99f7f3d9f75": "50% 35%", "1687422810663-c316494f725a": "55% 40%", "1758599668429-121d54188b9c": "70% 30%", "1790008882005-6ea2c9b7e75a": "60% 45%", "1758274252296-a63b1d7d4bb8": "50% 40%", "1607748862156-7c548e7e98f4": "50% 30%", "1758599668178-d9716bbda9d5": "50% 30%", "1761839256545-4268b03606c0": "65% 35%", "1544928938-6852c1925194": "50% 22%", "1770096679916-2cd9c720d400": "40% 40%", "1772249541673-237a516d5c5e": "50% 65%", "1776267034802-0f5c5a0b1807": "50% 75%", "1626073738443-f69ddf7cf8fb": "50% 50%", "1614338577197-5812cb856df7": "50% 60%", "1660796334912-8ce8e9c2cff0": "45% 50%", "1758525226653-490405551ce9": "60% 50%", "1556488450-afb93ae98ac6": "50% 25%", "1758685733897-80154016629f": "15% 95%", "1600101829065-d91f0d9c200b": "50% 85%", "1769353086138-19ee65291a04": "40% 40%", "1758525747620-00284612bffc": "50% 20%", "1759354848721-e23a7f51305d": "50% 30%", "1777846880906-7fed39eef24f": "40% 5%", "1563062067-7700e1d9ae1d": "75% 40%", "1730127730383-ace76bc55d16": "60% 45%", "1559061542-7f9ef5f51b62": "30% 40%", "1787281587844-4a4d5f03d4de": "40% 40%", "1745265797426-8db5c22cf9e3": "50% 30%", "19894924": "50% 55%", "19894926": "50% 55%", "37276554": "45% 40%", "1778098682395-72ef2bcd0f50": "50% 55%", "1778098684640-4d5d959acbe2": "50% 60%", "13465573": "40% 75%", "18075662": "50% 50%", "41001189": "50% 45%", "8342278": "60% 40%", "20459084": "50% 40%", "1778098684034-67f3437781d4": "50% 60%", "1778098681471-ec432e0cf4db": "60% 60%", "6957113": "50% 30%", "7659543": "50% 35%", "7176137": "50% 40%", "10029828": "50% 35%", "7516571": "60% 30%", "10029310": "50% 35%", "34185205": "40% 35%", "34185235": "35% 30%", "11839979": "50% 35%", "6334769": "40% 30%", "6334779": "55% 40%", "5889956": "50% 45%", "7282773": "50% 30%", "38240025": "50% 40%", "37827733": "40% 30%", "37829293": "50% 25%", "37810243": "50% 40%", "40490251": "45% 35%", "3428295": "35% 40%", "19610879": "45% 25%", "2179721": "50% 40%", "33317471": "60% 25%", "6129113": "35% 35%", "19034027": "40% 30%", "29765590": "50% 45%", "33940741": "45% 40%", "35703821": "55% 35%", "37852096": "50% 45%", "4226216": "55% 30%", "7705912": "50% 50%", "40316548": "45% 35%", "6382654": "50% 30%", "8430307": "50% 35%", "3760284": "55% 30%", "3775160": "55% 30%", "7803785": "45% 55%", "5710527": "55% 35%", "7983578": "50% 35%", "8441791": "55% 40%", "19832604": "35% 30%", "19832610": "50% 40%", "6547472": "60% 28%", "7495965": "35% 30%", "6248948": "45% 30%", "7495226": "50% 35%", "3791665": "45% 40%", "7551629": "60% 35%", "7983563": "60% 35%", "7156144": "70% 25%", "19014374": "50% 35%", "37810245": "45% 30%", "37739905": "40% 30%", "37827709": "55% 30%", "5029929": "50% 18%", "37809797": "62% 40%", "13834214": "45% 30%", "3775093": "50% 30%", "8865442": "50% 30%", "6874470": "45% 30%", "3021973": "60% 30%", "6972731": "35% 35%", "14318650": "50% 40%", "7927339": "45% 30%", "6624305": "55% 25%", "31335985": "50% 35%", "9987366": "45% 35%", "5585289": "40% 35%", "6838549": "55% 30%", "6670097": "50% 35%", "6874550": "70% 30%", "8871546": "50% 50%", "39190888": "50% 55%", "771317": "60% 35%", "8197535": "30% 35%", "37707013": "50% 25%", "37827738": "40% 30%", "5212350": "60% 30%", "32881356": "45% 35%", "8821536": "50% 35%"}};
+window.MU_EXTRA={"areas": {"ninez": {"img": "https://images.unsplash.com/photo-1604823981611-de758faeee43?w=1200&q=75&auto=format&fit=crop", "frase": "Que cada niño crezca con un adulto que esté ahí.", "acc": [{"t": "hoy", "x": "Averigua cómo se postula para ser familia de acogida y compártelo con alguien que podría."}, {"t": "mes", "x": "Junta ropa, útiles o un regalo de Navidad para una residencia, a través de una fundación."}, {"t": "semana", "x": "Acompaña como voluntario, siempre al mismo niño, en un programa serio de mentoría."}, {"t": "oficio", "x": "Postula para ser familia de acogida."}]}, "mayores": {"img": "https://images.unsplash.com/photo-1764173039543-f9f197744e1b?w=1200&q=75&auto=format&fit=crop", "frase": "Contra la soledad, más encuentros.", "acc": [{"t": "hoy", "x": "Llama a una persona mayor que vive sola. Una conversación cambia el día."}, {"t": "mes", "x": "Visita un club de adulto mayor o una residencia de tu comuna con una actividad."}, {"t": "semana", "x": "Hazte voluntario de acompañamiento telefónico o presencial."}, {"t": "oficio", "x": "Enseña a usar el celular o internet a un grupo de personas mayores."}]}, "discapacidad": {"img": "https://images.unsplash.com/photo-1569937703691-0f9b8cf21a25?w=1200&q=75&auto=format&fit=crop", "frase": "Un país donde todos caben.", "acc": [{"t": "hoy", "x": "Revisa si tu negocio, tu edificio o tu evento es accesible para alguien en silla de ruedas."}, {"t": "mes", "x": "Participa en una actividad deportiva o cultural inclusiva como voluntario."}, {"t": "semana", "x": "Acompaña a una familia que cuida a una persona con discapacidad."}, {"t": "oficio", "x": "Abre una práctica o un puesto de trabajo a una persona con discapacidad."}]}, "salud": {"img": "https://images.unsplash.com/photo-1573497620053-ea5300f94f21?w=1200&q=75&auto=format&fit=crop", "frase": "Acompañar a quien lo está pasando mal.", "acc": [{"t": "hoy", "x": "Escríbele a alguien que sabes que lo está pasando mal. Solo pregunta cómo está."}, {"t": "mes", "x": "Dona sangre en el banco de sangre más cercano."}, {"t": "semana", "x": "Fórmate en primeros auxilios psicológicos y súmate a una línea de acompañamiento."}, {"t": "oficio", "x": "Ofrece horas profesionales a una fundación de salud mental o de rehabilitación."}]}, "educacion": {"img": "https://images.unsplash.com/photo-1758525861586-1c8c8e424dc8?w=1200&q=75&auto=format&fit=crop", "frase": "Leer, aprender y no dejar la escuela.", "acc": [{"t": "hoy", "x": "Lee un cuento en voz alta con un niño cercano."}, {"t": "mes", "x": "Dona libros en buen estado a una biblioteca comunitaria o escolar."}, {"t": "semana", "x": "Hazte tutor voluntario de lectura o matemáticas."}, {"t": "oficio", "x": "Comparte tu profesión en una charla de orientación vocacional en un liceo."}]}, "mujeres": {"img": "https://images.unsplash.com/photo-1765307639918-a99f7f3d9f75?w=1200&q=75&auto=format&fit=crop", "frase": "Autonomía, liderazgo y vidas libres de violencia.", "acc": [{"t": "hoy", "x": "Guarda y comparte el Fono 1455, de orientación en violencia contra la mujer."}, {"t": "mes", "x": "Apoya a una emprendedora de tu barrio comprando y recomendando."}, {"t": "semana", "x": "Hazte mentora de una mujer que vuelve a trabajar."}, {"t": "oficio", "x": "Ofrece orientación legal o psicológica a través de una fundación."}]}, "pobreza": {"img": "https://images.unsplash.com/photo-1781785273371-a959f34bfab0?w=1200&q=75&auto=format&fit=crop", "frase": "Barrios, campamentos, agua y comunidades rurales.", "acc": [{"t": "hoy", "x": "Compra directo a un productor o emprendedor de tu barrio o de una zona rural de tu región."}, {"t": "mes", "x": "Súmate a una construcción, una colecta o una jornada de trabajo con una organización de vivienda."}, {"t": "semana", "x": "Hazte voluntario estable en un comedor, un campamento o un programa de barrio."}, {"t": "oficio", "x": "Ofrece tu profesión: asesoría legal, arquitectura, contabilidad o salud para comités y juntas de vecinos."}]}, "trabajo": {"img": "https://images.unsplash.com/photo-1687422810663-c316494f725a?w=1200&q=75&auto=format&fit=crop", "frase": "Oficios, emprendimiento e inclusión laboral.", "acc": [{"t": "hoy", "x": "Comparte una oferta de trabajo con alguien que lo está buscando."}, {"t": "mes", "x": "Compra a un microemprendedor de tu barrio y recomiéndalo."}, {"t": "semana", "x": "Hazte mentor de un emprendedor con un programa de voluntariado profesional."}, {"t": "oficio", "x": "Enseña tu oficio en un taller de capacitación."}]}, "migrantes": {"img": "https://images.unsplash.com/photo-1770982699171-4422e81f4f02?w=1200&q=75&auto=format&fit=crop", "frase": "Acoger, integrar, convivir.", "acc": [{"t": "hoy", "x": "Saluda por su nombre a un vecino migrante y pregúntale de dónde viene."}, {"t": "mes", "x": "Dona ropa de abrigo o útiles a una organización que recibe migrantes."}, {"t": "semana", "x": "Hazte voluntario en clases de español o en orientación de trámites."}, {"t": "oficio", "x": "Ofrece asesoría legal, laboral o de salud a familias migrantes."}]}, "adicciones": {"img": "https://images.unsplash.com/photo-1565340419825-cd1ac212cbce?w=1200&q=75&auto=format&fit=crop", "frase": "Acompañar la recuperación, sin juicio.", "acc": [{"t": "hoy", "x": "Escríbele a alguien que sabes que lo está pasando mal. Solo pregunta cómo está."}, {"t": "mes", "x": "Dona sangre en el banco de sangre más cercano."}, {"t": "semana", "x": "Fórmate en primeros auxilios psicológicos y súmate a una línea de acompañamiento."}, {"t": "oficio", "x": "Ofrece horas profesionales a una fundación de salud mental o de rehabilitación."}]}, "ambiente": {"img": "https://images.unsplash.com/photo-1772171838855-96e0e49438fc?w=1200&q=75&auto=format&fit=crop", "frase": "Agua, naturaleza y emergencias.", "acc": [{"t": "hoy", "x": "Despeja 2 metros alrededor de tu casa: hojas secas, leña y bidones lejos de las paredes."}, {"t": "mes", "x": "Súmate a una limpieza de playa, cerro o río."}, {"t": "semana", "x": "Participa en una huerta comunitaria o un punto limpio de tu comuna."}, {"t": "oficio", "x": "Ayuda a organizar a tu junta de vecinos para prevenir incendios."}]}, "reinsercion": {"img": "https://images.unsplash.com/photo-1586726370832-3440a511e479?w=1200&q=75&auto=format&fit=crop", "frase": "Segundas oportunidades y apoyo a víctimas.", "acc": [{"t": "hoy", "x": "Infórmate de cómo funciona la reinserción en Chile. Los prejuicios también cierran puertas."}, {"t": "mes", "x": "Dona libros a una biblioteca penitenciaria a través de una fundación."}, {"t": "semana", "x": "Hazte voluntario en un programa de acompañamiento a personas que salen de la cárcel."}, {"t": "oficio", "x": "Contrata o capacita a una persona en proceso de reinserción."}]}}, "tiempos": [{"k": "hoy", "t": "Hoy, en 5 minutos"}, {"k": "mes", "t": "Una vez al mes"}, {"k": "semana", "t": "Todas las semanas"}, {"k": "oficio", "t": "Con mi profesión"}], "hoy": {"residencias": "Averigua cómo se postula para ser familia de acogida. Aunque no sea para ti, compártelo con alguien que podría.", "sala-cuna": "Pregunta en tu trabajo, tu curso o tu edificio quién tiene hijos chicos y con quién los deja. Puede que alguien necesite una mano.", "pobreza-territorial": "Compra algo hecho por un productor o artesano de una zona rural de tu región, directo y sin intermediarios. Y pregúntale cómo se vive allá.", "redes-sociales": "Esta noche, pregúntale a un niño o adolescente cercano qué es lo que más le gusta y lo que menos le gusta de las redes. Y escucha, sin retar."}, "foco": {"1789441011641-62a633902cea": "50% 85%", "1695556746253-ab635cedac50": "50% 15%", "1670251684279-67cc41b1758c": "60% 25%", "1778098678756-e761c9df9938": "62% 40%", "1616286608358-0e1b143f7d2f": "55% 30%", "1761839257647-df30867afd54": "50% 35%", "1758270704763-22072a90d3b6": "50% 45%", "1573496546038-82f9c39f6365": "50% 45%", "1765648684555-de2d0f6af467": "60% 40%", "1603129473525-4cd6f36fe057": "50% 25%", "1505685679686-2490cab6217d": "75% 30%", "1592381499682-33cee994fedd": "50% 55%", "1759852692971-a2abc6799cbd": "35% 15%", "1581726707445-75cbe4efc586": "55% 40%", "1486887396153-fa416526c108": "50% 55%", "1791318554903-cc1ef4931528": "50% 35%", "1577896850561-dc005e5b5689": "50% 35%", "1600104197373-c07cc35e4f61": "90% 55%", "1753164597612-5e71b83fda91": "40% 40%", "1687293233471-187c8df1beef": "55% 35%", "1491841550275-ad7854e35ca6": "30% 55%", "1758691031958-29541f3207a5": "55% 30%", "1532789339108-2ebc484efbf1": "50% 40%", "1638776156474-9b989930d62d": "50% 70%", "1759272548449-7b689a81c8fb": "45% 35%", "1507537362848-9c7e70b7b5c1": "50% 40%", "1597056161974-458b172dac56": "72% 85%", "1520127877998-122c33e8eb38": "50% 35%", "1761839262867-af53d08b0eb5": "50% 45%", "1770564512417-2b903f44ab93": "50% 40%", "1578645096265-51bee68d32c1": "50% 50%", "1648221350871-e3ae3c8d0f58": "50% 45%", "1756982477661-107a1c72c8fd": "50% 40%", "1763478868195-1c61e84a6949": "60% 22%", "1667318993180-edfa9748fe42": "45% 22%", "1641867943064-51eb03c560b8": "50% 40%", "1604823981611-de758faeee43": "50% 30%", "1764173039543-f9f197744e1b": "50% 35%", "1569937703691-0f9b8cf21a25": "50% 35%", "1573497620053-ea5300f94f21": "50% 35%", "1758525861586-1c8c8e424dc8": "50% 30%", "1765307639918-a99f7f3d9f75": "50% 35%", "1687422810663-c316494f725a": "55% 40%", "1758599668429-121d54188b9c": "70% 30%", "1790008882005-6ea2c9b7e75a": "60% 45%", "1758274252296-a63b1d7d4bb8": "50% 40%", "1607748862156-7c548e7e98f4": "50% 30%", "1758599668178-d9716bbda9d5": "50% 30%", "1761839256545-4268b03606c0": "65% 35%", "1544928938-6852c1925194": "50% 22%", "1770096679916-2cd9c720d400": "40% 40%", "1772249541673-237a516d5c5e": "50% 65%", "1776267034802-0f5c5a0b1807": "50% 75%", "1626073738443-f69ddf7cf8fb": "50% 50%", "1614338577197-5812cb856df7": "50% 60%", "1660796334912-8ce8e9c2cff0": "45% 50%", "1758525226653-490405551ce9": "60% 50%", "1556488450-afb93ae98ac6": "50% 25%", "1758685733897-80154016629f": "15% 95%", "1600101829065-d91f0d9c200b": "50% 85%", "1769353086138-19ee65291a04": "40% 40%", "1758525747620-00284612bffc": "50% 20%", "1759354848721-e23a7f51305d": "50% 30%", "1777846880906-7fed39eef24f": "40% 5%", "1563062067-7700e1d9ae1d": "75% 40%", "1730127730383-ace76bc55d16": "60% 45%", "1559061542-7f9ef5f51b62": "30% 40%", "1787281587844-4a4d5f03d4de": "40% 40%", "1745265797426-8db5c22cf9e3": "50% 30%", "19894924": "50% 55%", "19894926": "50% 55%", "37276554": "45% 40%", "1778098682395-72ef2bcd0f50": "50% 55%", "1778098684640-4d5d959acbe2": "50% 60%", "13465573": "40% 75%", "18075662": "50% 50%", "41001189": "50% 45%", "8342278": "60% 40%", "20459084": "50% 40%", "1778098684034-67f3437781d4": "50% 60%", "1778098681471-ec432e0cf4db": "60% 60%", "6957113": "50% 30%", "7659543": "50% 35%", "7176137": "50% 40%", "10029828": "50% 35%", "7516571": "60% 30%", "10029310": "50% 35%", "34185205": "40% 35%", "34185235": "35% 30%", "11839979": "50% 35%", "6334769": "40% 30%", "6334779": "55% 40%", "5889956": "50% 45%", "7282773": "50% 30%", "38240025": "50% 40%", "37827733": "40% 30%", "37829293": "50% 25%", "37810243": "50% 40%", "40490251": "45% 35%", "3428295": "35% 40%", "19610879": "45% 25%", "2179721": "50% 40%", "33317471": "60% 25%", "6129113": "35% 35%", "19034027": "40% 30%", "29765590": "50% 45%", "33940741": "45% 40%", "35703821": "55% 35%", "37852096": "50% 45%", "4226216": "55% 30%", "7705912": "50% 50%", "40316548": "45% 35%", "6382654": "50% 30%", "8430307": "50% 35%", "3760284": "55% 30%", "3775160": "55% 30%", "7803785": "45% 55%", "5710527": "55% 35%", "7983578": "50% 35%", "8441791": "55% 40%", "19832604": "35% 30%", "19832610": "50% 40%", "6547472": "60% 28%", "7495965": "35% 30%", "6248948": "45% 30%", "7495226": "50% 35%", "3791665": "45% 40%", "7551629": "60% 35%", "7983563": "60% 35%", "7156144": "70% 25%", "19014374": "50% 35%", "37810245": "45% 30%", "37739905": "40% 30%", "37827709": "55% 30%", "5029929": "50% 18%", "37809797": "62% 40%", "13834214": "45% 30%", "3775093": "50% 30%", "8865442": "50% 30%", "6874470": "45% 30%", "3021973": "60% 30%", "6972731": "35% 35%", "14318650": "50% 40%", "7927339": "45% 30%", "6624305": "55% 25%", "31335985": "50% 35%", "9987366": "45% 35%", "5585289": "40% 35%", "6838549": "55% 30%", "6670097": "50% 35%", "6874550": "70% 30%", "8871546": "50% 50%", "39190888": "50% 55%", "771317": "60% 35%", "8197535": "30% 35%", "37707013": "50% 25%", "37827738": "40% 30%", "5212350": "60% 30%", "32881356": "45% 35%", "8821536": "50% 35%", "5880082": "50% 60%", "33958749": "50% 75%", "28296063": "50% 60%", "39244327": "60% 35%", "18197018": "50% 40%", "8385467": "50% 50%", "16107753": "70% 35%", "11581663": "40% 35%", "17315935": "50% 40%"}};
 /* Noticias de la semana (18 y 19 nov 2026): informes, desarrollos web y posts. Generado por build_content.py. */
 window.MU_NEWS=[
+{
+"id": "calle-con-gente",
+"post": "calle-con-gente-2026-12-11",
+"fecha": "Viernes 11 de diciembre",
+"doc": "261211 Calle con gente",
+"area": "pobreza",
+"areas": [
+"pobreza",
+"ninez"
+],
+"kw": [
+"barrio",
+"vecin",
+"plaza",
+"espacio público",
+"comunidad",
+"jóvenes",
+"seguridad",
+"áreas verdes"
+],
+"titulo": "La calle es de quienes la caminan",
+"img": "https://images.pexels.com/photos/28296063/pexels-photo-28296063.jpeg?auto=compress&cs=tinysrgb&w=1600",
+"img2": "https://images.pexels.com/photos/33958749/pexels-photo-33958749.jpeg?auto=compress&cs=tinysrgb&w=1600",
+"img3": "https://images.pexels.com/photos/5880082/pexels-photo-5880082.jpeg?auto=compress&cs=tinysrgb&w=1600",
+"orgs": [
+{
+"n": "Fundación Mi Parque",
+"d": "Recupera plazas y patios escolares junto a los vecinos en barrios vulnerables: más de 400 proyectos en 16 regiones. Recibe voluntarios (difusión puerta a puerta, jornadas de construcción de viernes o sábado, murales), socios, donaciones y postulaciones de comunidades que quieren recuperar su plaza. Nacional.",
+"w": "https://www.miparque.cl/voluntariado/",
+"e": "contacto@miparque.cl"
+}
+],
+"bajada": "El miedo al delito no solo depende de cuántos delitos hay. También depende de cuánto nos conocemos y de cuánto usamos la calle. Qué es la eficacia colectiva, por qué una plaza viva protege más que una reja y qué ha mostrado la evidencia sobre barrios que se recuperan juntos.",
+"noticia": "La calle es de quienes la caminan: el 62% de las personas en Chile evita salir de noche, y los jóvenes de la UC se niegan a encerrarse",
+"blocks": [
+{
+"k": "p",
+"h": "El 11 de diciembre de 2026, los presidentes de la FEUC y del Centro de Alumnos de Derecho UC escribieron a El Mercurio después de perder a un compañero. No pidieron quedarse en la casa: pidieron poder salir y volver. Recordaron que el 62% de las personas en Chile evita salir de noche por temor a un delito, y advirtieron que el miedo nos va empujando a encerrarnos. La pregunta de fondo es qué protege de verdad a un barrio, y qué parte de esa protección está en manos de los vecinos.",
+"src": "El Mercurio, Cuerpo A, pág. 2, carta «¿Esto es ser joven en Chile?», Florencia Yáñez y Fernando Ramírez, 11 de diciembre de 2026."
+},
+{
+"k": "dato",
+"d": "62%",
+"h": "de las personas en Chile evita salir de noche por temor a ser víctima de un delito.",
+"src": "PNUD, «El miedo al delito en Chile», noviembre de 2026 (datos de 2025)."
+},
+{
+"k": "h",
+"h": "De dónde viene la idea"
+},
+{
+"k": "p",
+"h": "En 1961, la periodista Jane Jacobs escribió que una calle segura es una calle con «ojos»: gente que vive, compra, conversa y camina, y que sin proponérselo vigila lo que pasa. Para ella, la seguridad de una ciudad no la sostiene principalmente la policía, sino una red casi invisible de controles entre vecinos y transeúntes. Fue una intuición que muchos urbanistas despreciaron durante décadas.",
+"src": "Jane Jacobs, «The Death and Life of Great American Cities», 1961: https://openlibrary.org/works/OL93641W"
+},
+{
+"k": "p",
+"h": "Treinta y cinco años después, el sociólogo Robert Sampson la puso a prueba en Chicago. Con su equipo encuestó a miles de vecinos de 343 barrios y les preguntó, por ejemplo, si confiaban en la gente de su cuadra y si alguien intervendría si unos niños faltaban al colegio para vagar en la esquina. A esa mezcla de confianza y disposición a actuar la llamó «eficacia colectiva».",
+"src": "Robert Sampson, Stephen Raudenbush y Felton Earls, «Neighborhoods and Violent Crime: A Multilevel Study of Collective Efficacy», Science, 1997: https://doi.org/10.1126/science.277.5328.918"
+},
+{
+"k": "h",
+"h": "Qué es la eficacia colectiva"
+},
+{
+"k": "p",
+"h": "Es la capacidad de un barrio de cuidarse a sí mismo. No es que todos sean amigos: es que los vecinos se conocen lo suficiente para saludarse, prestarse ayuda y actuar cuando algo anda mal. Un barrio con eficacia colectiva avisa, acompaña, pide luminarias, cuida la plaza y no deja solo a quien tiene un problema.",
+"src": "Robert J. Sampson, «Great American City», University of Chicago Press, 2012: https://openlibrary.org/works/OL16134490W"
+},
+{
+"k": "p",
+"h": "Sampson encontró que los barrios con más eficacia colectiva tenían menos violencia, incluso cuando eran igual de pobres que otros. Buena parte de la relación entre pobreza y violencia pasaba por ahí: la pobreza debilita los lazos, y los lazos débiles dejan al barrio más expuesto.",
+"src": "Sampson, Raudenbush y Earls, Science, 1997 (mismo enlace)."
+},
+{
+"k": "h",
+"h": "Por qué el miedo nos encierra"
+},
+{
+"k": "p",
+"h": "El miedo al delito tiene vida propia. El informe del PNUD de noviembre de 2026 muestra que en Chile la brecha entre quienes fueron víctimas y quienes creen que lo serán pasó de 9 puntos en 2010 a 31 en 2025: el temor crece más rápido que el delito. Y el temor cambia la vida: el 68% evita usar el celular en público y el 62% evita salir de noche.",
+"src": "PNUD, «El miedo al delito en Chile», 2026, en Emol, 5 de noviembre de 2026: https://www.emol.com/noticias/Nacional/2026/11/05/1216196/miedo-delito-chile-elevado-pnud.html · Natalia Silva Gutiérrez, CIPER, 2026: https://www.ciperchile.cl/?p=201907"
+},
+{
+"k": "p",
+"h": "Ahí está el círculo vicioso. Cuando la gente deja de salir, la calle se vacía; una calle vacía tiene menos ojos y da más miedo; y con más miedo, sale menos gente. Ya en 1998 el PNUD advertía que el temor al delincuente concentraba otras inseguridades, entre ellas «el debilitamiento del vínculo social, del sentimiento de comunidad».",
+"src": "Natalia Silva Gutiérrez, «Lo que el temor al delito dice del Estado chileno», CIPER, 2026 (mismo enlace)."
+},
+{
+"k": "h",
+"h": "A quién le pesa más"
+},
+{
+"k": "p",
+"h": "El miedo no se reparte igual. Según el análisis del PNUD sobre la Encuesta Nacional Urbana de Seguridad Ciudadana 2025, quienes más restringen su vida cotidiana son las mujeres y las personas de ingresos bajos y medios, mientras los sectores altos pueden comprar seguridad privada. «El miedo en Chile tiene rostro de mujer pobre», escribe la socióloga Natalia Silva Gutiérrez. Los estudiantes de la UC lo dicen a su manera: la inseguridad se vive con mayor crudeza en los barrios más vulnerables.",
+"src": "CIPER, 2026 (mismo enlace) · El Mercurio, carta FEUC, 11 de diciembre de 2026."
+},
+{
+"k": "q",
+"h": "El miedo en Chile tiene rostro de mujer pobre",
+"who": "Natalia Silva Gutiérrez, socióloga, en CIPER, 2026"
+},
+{
+"k": "h",
+"h": "La evidencia más fuerte: cambiar el lugar cambia la violencia"
+},
+{
+"k": "p",
+"h": "En Filadelfia, el médico y epidemiólogo Charles Branas y su equipo hicieron un experimento con más de 500 sitios eriazos abandonados. Los sortearon en tres grupos: a unos los limpiaron, plantaron pasto y árboles y les pusieron una reja baja; a otros solo les sacaron la basura; y a otros no les hicieron nada. En los barrios bajo la línea de la pobreza, donde se recuperaron los sitios, la violencia con armas de fuego bajó 29%. Los vecinos, además, dijeron tener menos miedo.",
+"src": "Charles Branas y otros, «Citywide cluster randomized trial to restore blighted vacant land and its effects on violence, crime, and fear», PNAS, 2018: https://doi.org/10.1073/pnas.1718503115"
+},
+{
+"k": "dato",
+"d": "29%",
+"h": "bajó la violencia con armas de fuego en los barrios pobres de Filadelfia donde se recuperaron sitios abandonados.",
+"src": "Branas y otros, PNAS, 2018 (mismo enlace)."
+},
+{
+"k": "p",
+"h": "Lo notable es el costo: recuperar cada sitio costaba poco, y el efecto fue mayor justo donde más falta hacía. Un espacio cuidado le dice a todos que alguien está mirando y que ese lugar le importa a alguien.",
+"src": "Branas y otros, PNAS, 2018 (mismo enlace)."
+},
+{
+"k": "h",
+"h": "Lo que se ha comprobado a largo plazo"
+},
+{
+"k": "p",
+"h": "Sampson siguió a los barrios de Chicago durante más de una década. Encontró que la eficacia colectiva no es un rasgo fijo: se construye y se pierde, y las organizaciones locales, desde juntas de vecinos hasta clubes y parroquias, ayudan a sostenerla en el tiempo. Los barrios que mantienen esas redes resisten mejor las crisis.",
+"src": "Robert J. Sampson, «Great American City», 2012 (mismo enlace)."
+},
+{
+"k": "p",
+"h": "En Chile, Fundación Mi Parque lleva más de 400 plazas y patios recuperados junto a los vecinos en 16 regiones. Su método parte de talleres con la comunidad para decidir qué plaza quieren, y termina con una jornada de construcción en la que vecinos y voluntarios plantan, pintan y arman juntos. La idea es que el espacio quede en manos de quienes lo van a usar.",
+"src": "Fundación Mi Parque, 2026: https://www.miparque.cl"
+},
+{
+"k": "h",
+"h": "Qué marca la diferencia"
+},
+{
+"k": "p",
+"h": "No es un destino vivir con miedo. Lo que marca la diferencia es que los vecinos se conozcan, que los espacios comunes se usen y se cuiden, y que haya organizaciones que sostengan ese trabajo. Nada de eso reemplaza a la policía ni a la justicia, pero llega a lugares donde ellas no llegan: la conversación en la esquina, el aviso a tiempo, la plaza que vuelve a tener niños.",
+"src": "Sampson, 2012; Branas y otros, 2018 (enlaces citados)."
+},
+{
+"k": "h",
+"h": "Qué significa para Chile hoy"
+},
+{
+"k": "p",
+"h": "El Índice de Paz Ciudadana de 2026 mostró que el temor alto bajó por tercer año consecutivo, pero que el 95% de los chilenos sigue cambiando algún hábito por miedo a la delincuencia. El informe del PNUD propone mirar el miedo como un problema propio, con políticas que no se limiten a perseguir delitos. Los estudiantes de la UC piden algo parecido: trabajo serio y de largo plazo, y espacio para participar. Cada barrio que recupera su plaza, cada cuadra que vuelve a saludarse, es una forma de responderles.",
+"src": "Radio Universidad de Chile, 8 de octubre de 2026: https://radio.uchile.cl/2026/10/08/pese-a-la-caida-del-temor-al-delito-95-de-los-chilenos-cambia-sus-habitos-por-miedo-a-la-delincuencia/ · PNUD, 2026 · El Mercurio, carta FEUC, 11 de diciembre de 2026."
+}
+],
+"mas": [
+{
+"tipo": "Video",
+"t": "Chile tiene niveles muy elevados de miedo al delito",
+"a": "— Radio Infinita",
+"y": "2026, 14 min, en español",
+"d": "Maya Zilveti, coordinadora de investigación del PNUD en Chile, explica los hallazgos del informe del que sale la cifra del 62%; ayuda a entender que el miedo cambia la forma en que usamos la ciudad.",
+"u": "https://www.youtube.com/watch?v=G96nv2a7tYo"
+},
+{
+"tipo": "Video",
+"t": "El miedo al delito aumenta en Chile pese a que la criminalidad no crece",
+"a": "— BioBioChile",
+"y": "2026, 3 min, en español",
+"d": "Las cifras principales del informe del PNUD en una nota breve; es la puerta de entrada más rápida al tema.",
+"u": "https://www.youtube.com/watch?v=XMfj5MmZd_Q"
+},
+{
+"tipo": "Video",
+"t": "Fundación Mi Parque: recuperar áreas verdes y crear comunidad",
+"a": "— Mi Parque",
+"y": "2016, 10 min, en español",
+"d": "Muestra paso a paso cómo se recupera una plaza con los vecinos; es la versión concreta de lo que propone esta historia.",
+"u": "https://www.youtube.com/watch?v=04g4RbMCx28"
+},
+{
+"tipo": "Video",
+"t": "Poor Neighborhoods: Robert Sampson",
+"a": "— Stanford Center on Poverty and Inequality",
+"y": "2016, 5 min, en inglés",
+"d": "El sociólogo de la eficacia colectiva explica por qué el barrio marca tanto la vida de las personas.",
+"u": "https://www.youtube.com/watch?v=G-w6vi4Q0oM"
+},
+{
+"tipo": "Libro",
+"t": "Great American City",
+"a": "— Robert J. Sampson",
+"y": "2012",
+"d": "Veinte años de investigación sobre cómo la confianza y la acción entre vecinos protegen a un barrio.",
+"u": "https://openlibrary.org/works/OL16134490W"
+},
+{
+"tipo": "Libro",
+"t": "The Death and Life of Great American Cities",
+"a": "— Jane Jacobs",
+"y": "1961",
+"d": "El clásico de los «ojos en la calle»: una calle usada es una calle más segura.",
+"u": "https://openlibrary.org/works/OL93641W"
+},
+{
+"tipo": "Estudio",
+"t": "Neighborhoods and Violent Crime: A Multilevel Study of Collective Efficacy",
+"a": "— Robert Sampson y otros",
+"y": "1997",
+"d": "El estudio de 343 barrios de Chicago que mostró que la eficacia colectiva se asocia a menos violencia.",
+"u": "https://doi.org/10.1126/science.277.5328.918"
+},
+{
+"tipo": "Estudio",
+"t": "Citywide cluster randomized trial to restore blighted vacant land",
+"a": "— Charles Branas y otros",
+"y": "2018",
+"d": "El experimento de Filadelfia en que recuperar sitios abandonados bajó la violencia con armas en los barrios pobres.",
+"u": "https://doi.org/10.1073/pnas.1718503115"
+}
+],
+"tags": [
+"#barrios",
+"#comunidad",
+"#espaciopublico",
+"#plazas",
+"#vecinos",
+"#jovenes",
+"#historias",
+"#miedoaldelito",
+"#eficaciacolectiva",
+"#seguridad",
+"#ciudad"
+],
+"historia": {
+"p": [
+"Florencia Isabel Yáñez Quiroz, presidenta de la FEUC, y Fernando Ramírez, presidente del Centro de Alumnos de Derecho UC, respondieron a la muerte de su compañero con una carta pública en la que se niegan a encerrarse y piden participar en las soluciones: «Salir es cultivar la confianza y la humanidad, es generar vida universitaria, conocer lugares y encontrarse con otros». Cuentan que en el funeral el padre de Maximiliano dijo que no se arrepentía de haberlo criado con ganas de conocer Santiago, y que ellos comparten esa convicción. «No queremos una comunidad aislada y dividida.»",
+"La historia es reciente y dolorosa: en el post no se nombra a la víctima ni se dan detalles del crimen. Antes de publicar el post 3, avisar a la FEUC."
+],
+"src": "El Mercurio, Cuerpo A, pág. 2, carta «¿Esto es ser joven en Chile?», 11 de diciembre de 2026.",
+"extra": ""
+},
+"ideas": [
+"Saluda a tus vecinos por su nombre.",
+"Armen un grupo de la cuadra.",
+"Organiza una once en la plaza.",
+"Postula tu plaza para recuperarla con los vecinos."
+],
+"quePaso": [
+"El Mercurio publicó el 11 de diciembre de 2026 la carta «¿Esto es ser joven en Chile?», firmada por Florencia Isabel Yáñez Quiroz, presidenta de la Federación de Estudiantes de la Universidad Católica (FEUC), y Fernando Ramírez, presidente del Centro de Alumnos de Derecho UC. Escriben a raíz de la muerte de Maximiliano Rosas, estudiante de Derecho de 22 años, a quien junto a dos compañeros drogaron y asaltaron en el barrio Bellavista después de celebrar la aprobación de un ramo. Recuerdan que, según un informe reciente del PNUD, el 62% de las personas en Chile evita salir de noche por temor a ser víctima de un delito, y advierten que «la violencia y la desconfianza van obligándonos a replegarnos al ámbito privado». Defienden que «salir es cultivar la confianza y la humanidad» y que la ciudad «es de quienes la recorren», reconocen que la inseguridad «se vive con mayor crudeza en los barrios más vulnerables» y piden ser parte de las instancias para buscar soluciones: «a lo que no estamos dispuestos es a renunciar a ser jóvenes».",
+"En la misma página hay otras dos cartas sobre el caso: Josefina Sutil Servoin («Prontuarios») pregunta quién fiscaliza a fiscales y jueces que dejaron libres a los imputados, y Carmen Buttazzoni Delpiano («Duro aprendizaje») lamenta que haya tenido que morir un joven para que las policías actuaran coordinadamente. En el Cuerpo C, págs. 1 y 2, El Mercurio informa que los tres imputados serían formalizados el 11 de diciembre de 2026 y que la Fiscalía Supraterritorial indaga otros casos y otras bandas que operan con la misma modalidad en el sector."
+],
+"origen": "El Mercurio, Cuerpo A, pág. 2, cartas «¿Esto es ser joven en Chile?» (Florencia Yáñez y Fernando Ramírez), «Prontuarios» (Josefina Sutil) y «Duro aprendizaje» (Carmen Buttazzoni), 11 de diciembre de 2026 · El Mercurio, Cuerpo C, págs. 1 y 2, «Tercer detenido sería, según la PDI, quien proporcionó medicamentos para drogar a universitarios» y «Evalúan incorporar imputaciones de otros casos en formalización de hoy», Sebastián Cornejo, 11 de diciembre de 2026.",
+"iso": "2026-12-11"
+},
+{
+"id": "despues-del-cancer",
+"post": "cancer-infantil-2026-12-11",
+"fecha": "Viernes 11 de diciembre",
+"doc": "261211 Cancer infantil",
+"area": "salud",
+"areas": [
+"salud",
+"ninez",
+"discapacidad"
+],
+"kw": [
+"cáncer",
+"oncológ",
+"niños",
+"hospital",
+"enfermedad",
+"rehabilitación",
+"acogida",
+"salud"
+],
+"titulo": "Después del cáncer, una vida entera",
+"img": "https://images.pexels.com/photos/39244327/pexels-photo-39244327.jpeg?auto=compress&cs=tinysrgb&w=1600",
+"img2": "https://images.pexels.com/photos/18197018/pexels-photo-18197018.jpeg?auto=compress&cs=tinysrgb&w=1600",
+"img3": "https://images.pexels.com/photos/8385467/pexels-photo-8385467.jpeg?auto=compress&cs=tinysrgb&w=1600",
+"orgs": [
+{
+"n": "Fundación Nuestros Hijos",
+"d": "Desde 1991 apoya a niños, niñas y jóvenes con cáncer de escasos recursos y a sus familias: casas de acogida para quienes llegan de regiones, centro de rehabilitación oncológica, colegios hospitalarios y apoyo psicológico y social. Recibe socios, donaciones y voluntarios. Santiago, con alcance nacional.",
+"w": "https://www.fnh.cl"
+},
+{
+"n": "Casa Familia",
+"d": "Casa de acogida para niños con cáncer que vienen de regiones y sus familias durante el tratamiento en Santiago. Recibe socios, donaciones y colaboradores.",
+"w": "https://www.casafamilia.cl"
+}
+],
+"bajada": "Hoy la mayoría de los niños con cáncer en Chile sobrevive. Eso cambió la pregunta: ya no es solo cómo salvarlos, sino cómo van a vivir después. Qué son las secuelas tardías, por qué la fertilidad quedó tanto tiempo fuera de la conversación y qué ayuda a un sobreviviente a recuperar su vida entera.",
+"noticia": "Después del cáncer, una vida entera: 8 de cada 10 niños con cáncer sobreviven en Chile, y un avance abre la puerta a que puedan tener hijos",
+"blocks": [
+{
+"k": "p",
+"h": "El 11 de diciembre de 2026, El Mercurio contó que en Bélgica un joven que a los 10 años congeló tejido testicular antes de su quimioterapia volvió a formar espermatozoides tras reimplantarlo. Es la primera prueba de que se puede proteger la fertilidad de un niño que aún no llega a la pubertad. Pero la noticia deja una pregunta más grande: qué pasa con los miles de niños que sobreviven al cáncer y viven, desde entonces, con lo que el tratamiento les dejó.",
+"src": "El Mercurio, Cuerpo A, pág. 10, «Trasplante pionero abre esperanza de fertilidad para niños sometidos a quimioterapia», 11 de diciembre de 2026 · Goossens y otros, Human Reproduction Open, 2026: https://doi.org/10.1093/hropen/hoag098"
+},
+{
+"k": "dato",
+"d": "80%",
+"h": "de los niños con cáncer en Chile sobrevive, en promedio.",
+"src": "Fundación Nuestros Hijos con datos del Registro Nacional de Cáncer Infantil, en El Mostrador, 15 de febrero de 2026: https://www.elmostrador.cl/agenda-pais/vida-en-linea/2026/02/15/cancer-infantil-chile-alcanza-80-de-sobrevida-pero-sigue-brecha-de-rehabilitacion-en-regiones/"
+},
+{
+"k": "h",
+"h": "Cómo se llegó a salvar a la mayoría"
+},
+{
+"k": "p",
+"h": "A mediados del siglo XX, casi ningún niño con leucemia sobrevivía. El cambio vino de la combinación de varios medicamentos, de protocolos compartidos entre hospitales y de ensayos clínicos que se fueron corrigiendo durante décadas. El oncólogo Siddhartha Mukherjee cuenta esa historia en «El emperador de todas las enfermedades»: la leucemia infantil fue uno de los primeros cánceres en que la medicina pasó de perder casi siempre a ganar casi siempre.",
+"src": "Siddhartha Mukherjee, «The Emperor of All Maladies», 2010: https://openlibrary.org/works/OL15540668W"
+},
+{
+"k": "p",
+"h": "En Chile, ese camino tiene nombre: el Programa Infantil Nacional de Drogas Antineoplásicas (PINDA), creado en 1988, que unificó los tratamientos de los principales cánceres infantiles en el sistema público y los financia. Desde entonces la sobrevida subió hasta acercarse al 80%.",
+"src": "Revista Panamericana de Salud Pública, «Childhood and adolescent cancer in Chile», 2024 · El Mostrador, 2026 (mismo enlace)."
+},
+{
+"k": "h",
+"h": "Qué son las secuelas tardías"
+},
+{
+"k": "p",
+"h": "La quimioterapia, la radioterapia y las cirugías que salvan la vida también dañan tejidos sanos que todavía están creciendo. Por eso muchos sobrevivientes tienen, años después, problemas del corazón, de las hormonas, del crecimiento, de la audición, de la memoria o del ánimo. Se llaman secuelas tardías porque a veces aparecen cuando el niño ya es adulto y el cáncer parece cosa del pasado.",
+"src": "Kevin Oeffinger y otros, «Chronic Health Conditions in Adult Survivors of Childhood Cancer», New England Journal of Medicine, 2006: https://doi.org/10.1056/NEJMsa060185"
+},
+{
+"k": "p",
+"h": "La fertilidad es una de las más silenciosas. Algunos tratamientos dañan los ovarios o los testículos, y cerca de un tercio de los sobrevivientes hombres desarrolla problemas en la función testicular. A un adulto se le ofrece congelar óvulos o espermatozoides antes del tratamiento; a un niño que no ha llegado a la pubertad no había nada que ofrecerle, porque todavía no produce esas células.",
+"src": "Goossens y otros, Human Reproduction Open, 2026 (mismo enlace)."
+},
+{
+"k": "h",
+"h": "La evidencia más fuerte"
+},
+{
+"k": "p",
+"h": "El Childhood Cancer Survivor Study, en Estados Unidos, siguió a más de 10 mil personas que tuvieron cáncer de niños entre 1970 y 1986, y las comparó con sus hermanos. Treinta años después del diagnóstico, casi dos de cada tres sobrevivientes tenían al menos una enfermedad crónica, y más de uno de cada cuatro tenía una grave o que ponía en riesgo su vida. El estudio cambió la forma de mirar el cáncer infantil: la curación no termina el día del alta.",
+"src": "Oeffinger y otros, NEJM, 2006 (mismo enlace)."
+},
+{
+"k": "q",
+"h": "La medicina ha aprendido a salvar vidas, pero aún no se hace cargo de cómo vamos a vivir después de que nos salvan",
+"who": "Marcela Zubieta, presidenta de Fundación Nuestros Hijos, en Portal Innova, 2026"
+},
+{
+"k": "h",
+"h": "Lo nuevo: proteger la fertilidad antes de la pubertad"
+},
+{
+"k": "p",
+"h": "El equipo de la Vrije Universiteit Brussel lleva más de 20 años congelando tejido testicular de niños antes de tratamientos que pueden dejarlos estériles. En el caso publicado en 2026, el paciente tenía 10 años cuando lo congelaron y unos 26 cuando se lo reimplantaron. Un año después, el tejido estaba vivo, irrigado y mostraba formación de espermatozoides en algunos focos. Es una prueba de concepto: falta demostrar que esas células pueden fecundar y que la técnica sirve para más pacientes.",
+"src": "Goossens y otros, Human Reproduction Open, 2026 (mismo enlace) · El Mercurio, 11 de diciembre de 2026."
+},
+{
+"k": "p",
+"h": "En niñas el camino está más avanzado: se congela corteza ovárica y luego se reimplanta. En Chile, la Clínica de Reproducción Humana de la Universidad de Valparaíso ha preservado tejido de 24 niñas menores de 12 años, aunque aún no ha hecho reimplantes.",
+"src": "El Mercurio, 11 de diciembre de 2026 (Aníbal Scarella, Universidad de Valparaíso)."
+},
+{
+"k": "h",
+"h": "Lo que se ha comprobado a largo plazo"
+},
+{
+"k": "p",
+"h": "Las secuelas no son solo físicas. Karla Inostroza, sobreviviente de un cáncer de ovario a los 9 años, cuenta que nadie le habló de preservar su fertilidad: «Era 2007. Querían salvarnos la vida, pero nadie pensaba en nuestra vida después del cáncer». Hoy es ingeniera en informática y estudia un magíster, pero no puede ser madre biológica. Otros sobrevivientes describen el miedo a una recaída, los años de colegio perdidos y las cicatrices invisibles en la familia.",
+"src": "Portal Innova, «Fertilidad post cáncer: una urgencia silenciada en la atención oncológica pediátrica», 2026: https://portalinnova.cl/fertilidad-post-cancer-una-urgencia-silenciada-en-la-atencion-oncologica-pediatrica/ · CNN Chile, «Sobrevivientes de cáncer infantil que transformaron la adversidad en fuerza», 2025."
+},
+{
+"k": "h",
+"h": "Qué marca la diferencia"
+},
+{
+"k": "p",
+"h": "Un diagnóstico de cáncer no tiene por qué decidir toda la vida de un niño. Marca la diferencia que la familia no tenga que elegir entre el tratamiento y su casa en regiones; que el niño siga estudiando mientras se trata, como en los colegios hospitalarios; que haya rehabilitación para las secuelas y seguimiento cuando ya es adulto; y que alguien le hable de su futuro, incluida la posibilidad de tener hijos, antes de empezar.",
+"src": "Fundación Nuestros Hijos, 2026: https://www.fnh.cl · Radio Agricultura, 26 de febrero de 2026."
+},
+{
+"k": "h",
+"h": "Qué significa para Chile hoy"
+},
+{
+"k": "p",
+"h": "Chile diagnostica entre 500 y 600 casos de cáncer infantil al año y salva a cerca de ocho de cada diez. Pero la rehabilitación especializada sigue concentrada en Santiago, y la salud reproductiva no forma parte de los protocolos públicos de cáncer infantil. Fundación Nuestros Hijos pide incluirla: «no es un lujo, es un derecho». Cada año, cientos de niños terminan su tratamiento; lo que el país haga con su vida después también es parte de la cura.",
+"src": "El Mostrador, 15 de febrero de 2026 · Portal Innova, 2026 (enlaces citados)."
+}
+],
+"mas": [
+{
+"tipo": "Video",
+"t": "Historia de una sobreviviente de cáncer infantil, Karla Inostroza",
+"a": "— Fundación Nuestros Hijos",
+"y": "2022, 3 min, en español",
+"d": "La protagonista de esta historia cuenta en primera persona cómo vivió el cáncer desde niña y cómo la acompañó la fundación.",
+"u": "https://www.youtube.com/watch?v=g5XldLoyFxY"
+},
+{
+"tipo": "Video",
+"t": "Sobrevivientes de cáncer infantil que transformaron la adversidad en fuerza",
+"a": "— CNN Chile",
+"y": "2025, 11 min, en español",
+"d": "Karla Inostroza y Camilo Aguilera hablan del miedo, las cicatrices visibles e invisibles y el acompañamiento después del cáncer.",
+"u": "https://www.youtube.com/watch?v=ygJrw7pIZI0"
+},
+{
+"tipo": "Video",
+"t": "Fundación Nuestros Hijos: Transformó su dolor para ayudar a niños con cáncer",
+"a": "— Teletrece",
+"y": "2021, 3 min, en español",
+"d": "Cómo nació la fundación que acoge a niños de regiones y a sus familias.",
+"u": "https://www.youtube.com/watch?v=nxIFz6bwv2Y"
+},
+{
+"tipo": "Libro",
+"t": "The Emperor of All Maladies",
+"a": "— Siddhartha Mukherjee",
+"y": "2010",
+"d": "La biografía del cáncer; sus capítulos sobre la leucemia infantil cuentan cómo se llegó a salvar a la mayoría.",
+"u": "https://openlibrary.org/works/OL15540668W"
+},
+{
+"tipo": "Estudio",
+"t": "Chronic Health Conditions in Adult Survivors of Childhood Cancer",
+"a": "— Kevin Oeffinger y otros",
+"y": "2006",
+"d": "El seguimiento de más de 10 mil sobrevivientes que mostró que la mayoría vive con alguna secuela.",
+"u": "https://doi.org/10.1056/NEJMsa060185"
+},
+{
+"tipo": "Estudio",
+"t": "First transplant of human immature testicular tissue after gonadotoxic therapy during childhood",
+"a": "— Ellen Goossens y otros",
+"y": "2026",
+"d": "El estudio original del avance belga que reporta El Mercurio.",
+"u": "https://doi.org/10.1093/hropen/hoag098"
+},
+{
+"tipo": "Reportaje",
+"t": "Fertilidad post cáncer: una urgencia silenciada en la atención oncológica pediátrica",
+"a": "— Portal Innova",
+"y": "2026",
+"d": "El testimonio de Karla Inostroza y el llamado a incluir la fertilidad en los protocolos.",
+"u": "https://portalinnova.cl/fertilidad-post-cancer-una-urgencia-silenciada-en-la-atencion-oncologica-pediatrica/"
+}
+],
+"tags": [
+"#cancerinfantil",
+"#infancia",
+"#donasangre",
+"#colegioshospitalarios",
+"#historias",
+"#sobrevivientes",
+"#fertilidad",
+"#secuelas",
+"#rehabilitacion",
+"#NuestrosHijos"
+],
+"historia": {
+"p": [
+"Karla Inostroza tenía 9 años cuando le diagnosticaron un teratoma ovárico agresivo con metástasis pulmonar. Era de San Fernando, en Colchagua, y su familia no tenía redes ni recursos para alojarse en Santiago durante el tratamiento; la acogió Fundación Nuestros Hijos. La desahuciaron dos veces. Hoy tiene 27 años, es ingeniera en informática, diplomada en ciberseguridad y estudiante de magíster. Pero le extirparon ambos ovarios y nadie habló entonces de preservar su fertilidad. «Era 2007. Querían salvarnos la vida, pero nadie pensaba en nuestra vida después del cáncer», cuenta. «Salvarnos no basta. También merecemos que nos devuelvan el futuro.»"
+],
+"src": "Portal Innova, «Fertilidad post cáncer: una urgencia silenciada en la atención oncológica pediátrica», 2026: https://portalinnova.cl/fertilidad-post-cancer-una-urgencia-silenciada-en-la-atencion-oncologica-pediatrica/ · Fundación Nuestros Hijos, video de 2022: https://www.youtube.com/watch?v=g5XldLoyFxY",
+"extra": ""
+},
+"ideas": [
+"Dona sangre en tu hospital más cercano.",
+"Comparte las señales de alerta del cáncer infantil.",
+"Hazte socio de una fundación de cáncer infantil.",
+"Sé voluntario en una casa de acogida."
+],
+"quePaso": [
+"El Mercurio informó el 11 de diciembre de 2026 que médicos del Hospital Universitario de Bruselas (UZ Brussel) lograron por primera vez que un hombre volviera a producir espermatozoides a partir de tejido testicular congelado antes de la pubertad. Israel Mutonji tenía 10 años cuando debió someterse a quimioterapia; para proteger su fertilidad le extrajeron y congelaron tejido. A fines de 2024, con 26 años, se lo reimplantaron, y un año después comprobaron que se habían formado espermatozoides. «Por fin tenemos la prueba de que funciona aquello en lo que llevamos trabajando más de 20 años», dijo Herman Tournaye, director del centro de fertilidad. Los resultados se publicaron en la revista Human Reproduction Open; el artículo describe que el tejido sobrevivió, se vascularizó y mostró formación de espermatozoides en algunos focos, con un espermatozoide identificado, por lo que es una prueba de concepto y no todavía un tratamiento.",
+"Especialistas chilenos destacan el avance, pero advierten que falta demostrar que esos espermatozoides puedan fecundar. Hasta ahora, los niños que no han llegado a la pubertad eran el único grupo sin una técnica para preservar su fertilidad. En niñas se congela corteza ovárica: la Clínica de Reproducción Humana de la Universidad de Valparaíso ha preservado tejido de 24 menores de 12 años (la más pequeña tenía tres), aunque todavía no ha hecho reimplantes. «Estamos esperando con mucha ansiedad poder hacerlo, ya que ello significaría que una paciente superó el cáncer y ahora desea convertirse en madre», dijo su director, Aníbal Scarella."
+],
+"origen": "El Mercurio, Cuerpo A, pág. 10, «Trasplante pionero abre esperanza de fertilidad para niños sometidos a quimioterapia», Alexis Ibarra O., 11 de diciembre de 2026 · Goossens y otros, «First transplant of human immature testicular tissue after gonadotoxic therapy during childhood», Human Reproduction Open, 2026: https://doi.org/10.1093/hropen/hoag098",
+"iso": "2026-12-11"
+},
+{
+"id": "mujeres-migrantes",
+"post": "mujeres-migrantes-2026-12-11",
+"fecha": "Viernes 11 de diciembre",
+"doc": "261211 Mujeres migrantes",
+"area": "migrantes",
+"areas": [
+"migrantes",
+"mujeres",
+"trabajo",
+"pobreza"
+],
+"kw": [
+"migra",
+"extranjer",
+"mujer",
+"empleo",
+"trabajo",
+"emprend",
+"refugi",
+"inclusión"
+],
+"titulo": "Ellas también buscan trabajo",
+"img": "https://images.pexels.com/photos/16107753/pexels-photo-16107753.jpeg?auto=compress&cs=tinysrgb&w=1600",
+"img2": "https://images.pexels.com/photos/11581663/pexels-photo-11581663.jpeg?auto=compress&cs=tinysrgb&w=1600",
+"img3": "https://images.pexels.com/photos/17315935/pexels-photo-17315935.jpeg?auto=compress&cs=tinysrgb&w=1600",
+"orgs": [
+{
+"n": "Servicio Jesuita a Migrantes",
+"d": "Orientación migratoria y atención social a personas migrantes; en 2025 atendió a más de 11.700 usuarios. Tiene la aplicación MigrApp con orientación confiable. Recibe socios y donaciones. Arica, Tarapacá, Santiago y Concepción.",
+"w": "https://sjmchile.org/dona-aqui/",
+"e": "santiago@sjmchile.org"
+},
+{
+"n": "Fondo Esperanza",
+"d": "Microcréditos, capacitación y bancos comunales para emprendedores de sectores vulnerables, en su mayoría mujeres, también migrantes. Se le puede derivar a una emprendedora que necesita apoyo. Nacional.",
+"w": "https://www.fondoesperanza.cl"
+},
+{
+"n": "INCAMI",
+"d": "Instituto Católico Chileno de Migración: desde 1955 da asesoría migratoria y legal presencial a personas migrantes y capacita a empresas e instituciones. Santiago.",
+"w": "https://www.incami.cl"
+}
+],
+"bajada": "Cuando la economía se frena, no todos pierden igual. Las mujeres que llegaron a Chile a empezar de cero suelen trabajar en los sectores que caen primero, cuidan sin redes y buscan trabajo sin contactos. Qué dicen las cifras, por qué los empleos llegan por conocidos y qué ayuda a una recién llegada a sostenerse.",
+"noticia": "Ellas también buscan trabajo: el desempleo de las mujeres extranjeras llegó a 10%, mientras el de los hombres extranjeros bajó a 5,4%",
+"blocks": [
+{
+"k": "p",
+"h": "El 11 de diciembre de 2026, El Mercurio mostró con datos del INE que el desempleo de las mujeres extranjeras subió de 8,2% a 10% en un año, mientras el de los hombres extranjeros bajó de 6% a 5,4%. En un país con 10% de desempleo, la crisis no se reparte igual. La pregunta es por qué les pega más fuerte a ellas y qué puede hacer cualquiera para que una mujer que llegó a empezar de cero no se quede afuera.",
+"src": "El Mercurio, Cuerpo B, pág. 2, «El desempleo de los extranjeros crece más en mujeres que hombres», 11 de diciembre de 2026."
+},
+{
+"k": "dato",
+"d": "10%",
+"h": "de desempleo tenían las mujeres extranjeras en Chile en agosto-octubre de 2026; los hombres extranjeros, 5,4%.",
+"src": "INE, en El Mercurio, 11 de diciembre de 2026."
+},
+{
+"k": "h",
+"h": "De dónde viene"
+},
+{
+"k": "p",
+"h": "Chile pasó en pocos años de ser un país de emigrantes a recibir a más de un millón y medio de personas: según el Censo 2024 viven en el país 1.608.650 migrantes. Las mujeres son cerca de la mitad. Muchas llegaron solas o con hijos, con estudios que aquí no se reconocen, y entraron a trabajar donde había espacio: el comercio, los servicios, el cuidado de niños y de personas mayores, el trabajo en casas particulares.",
+"src": "Servicio Jesuita a Migrantes, cifras del Censo 2024: https://sjmchile.org · 24 Horas, «INE y situación de mujeres migrantes», 2023: https://www.youtube.com/watch?v=b3hiLIw1_T4"
+},
+{
+"k": "p",
+"h": "La socióloga Arlie Russell Hochschild llamó a este fenómeno «cadenas globales de cuidado»: mujeres que migran para cuidar a las familias de otros países, mientras sus propios hijos quedan al cuidado de otras mujeres en el país de origen. Es un trabajo indispensable y, al mismo tiempo, de los más frágiles.",
+"src": "Barbara Ehrenreich y Arlie Russell Hochschild, «Global Woman», 2003: https://openlibrary.org/works/OL16612114W"
+},
+{
+"k": "h",
+"h": "Por qué las golpea más"
+},
+{
+"k": "p",
+"h": "Primero, por dónde trabajan. Ricardo Ruiz de Viñaspre, de la Universidad Finis Terrae, explica que el alza de la cesantía femenina viene de la caída del comercio, que concentra a muchas mujeres y es lo primero que se resiente cuando la gente compra menos. Además, más mujeres salieron a buscar trabajo en el mismo período.",
+"src": "El Mercurio, 11 de diciembre de 2026."
+},
+{
+"k": "p",
+"h": "Segundo, por los cuidados. En Chile las mujeres trabajan en total 54 horas a la semana, 36 de ellas sin pago; los hombres, 50, de las cuales 20 no son pagadas. Una migrante que no tiene abuela ni hermana cerca carga sola con el cuidado de sus hijos, y eso limita los horarios y los lugares donde puede trabajar.",
+"src": "CEPAL/ONU Mujeres, 2026, citado por Cristina Vio en La Tercera, 10 de diciembre de 2026: https://www.latercera.com/opinion/noticia/no-es-tendencia-no-esta-superada/"
+},
+{
+"k": "q",
+"h": "Donde hay cuidados, hay brechas",
+"who": "Cristina Vio, directora ejecutiva de ComunidadMujer, en La Tercera, 2026"
+},
+{
+"k": "h",
+"h": "Cómo se consigue un trabajo: la fuerza de los lazos débiles"
+},
+{
+"k": "p",
+"h": "En 1973, el sociólogo Mark Granovetter entrevistó a profesionales de un suburbio de Boston para saber cómo habían conseguido su empleo. Descubrió que muchos no lo encontraron por avisos ni por amigos íntimos, sino por conocidos lejanos: un excompañero, el amigo de un vecino. Esos «lazos débiles» conectan con mundos que el círculo cercano no conoce. Llamó a su estudio «La fuerza de los lazos débiles».",
+"src": "Mark Granovetter, «The Strength of Weak Ties», American Journal of Sociology, 1973: https://doi.org/10.1086/225469"
+},
+{
+"k": "p",
+"h": "Quien migra pierde justamente esa red. Llega sin excompañeros, sin vecinos de toda la vida, sin nadie que la recomiende. Por eso un dato de trabajo, una recomendación con nombre y apellido o un currículum bien presentado pesan tanto: le prestan, por un momento, la red que no tiene.",
+"src": "Granovetter, 1973 (mismo enlace)."
+},
+{
+"k": "h",
+"h": "A quién golpea más"
+},
+{
+"k": "p",
+"h": "La pobreza en Chile ya era más alta entre las mujeres: según la Casen 2024 alcanza al 18,6% de ellas y al 16,0% de los hombres, y la brecha se abre entre los 18 y los 44 años, cuando se juntan el trabajo y la crianza. Se profundiza en la población migrante y en los hogares con jefatura femenina, donde la pobreza llega a 20,8%, frente a 13,8% cuando el jefe es hombre.",
+"src": "Casen 2024, análisis de Abufhele, 2026, citado por Cristina Vio en La Tercera, 10 de diciembre de 2026 (mismo enlace)."
+},
+{
+"k": "dato",
+"d": "20,8%",
+"h": "de los hogares con jefatura femenina vive en pobreza por ingresos, cerca de 50% más que los de jefatura masculina.",
+"src": "Casen 2024, en La Tercera, 2026."
+},
+{
+"k": "h",
+"h": "Qué marca la diferencia"
+},
+{
+"k": "p",
+"h": "Las redes entre las propias migrantes son una de las respuestas más poderosas. Josely Leañez, profesora venezolana que llegó a Chile a los 42 años, fortaleció su negocio de costura en un banco comunal de Fondo Esperanza, donde la invitó una compañera; después, con otras mujeres migrantes, abrió un taller gratuito de costura para quienes recién llegan. «Es muy difícil cuando no tienes a alguien que te apoye», dice.",
+"src": "Fondo Esperanza, en G5noticias, 6 de agosto de 2026: https://g5noticias.cl/?p=890652"
+},
+{
+"k": "p",
+"h": "También marca la diferencia tener los papeles en regla, porque sin regularización no hay contrato formal; poder dejar a los hijos en una sala cuna o con alguien de confianza; y que alguien traduzca la experiencia de otro país a cómo se dice en Chile. Organizaciones como el Servicio Jesuita a Migrantes orientan en lo legal y lo social, y en 2025 atendieron a más de 11.700 personas.",
+"src": "Servicio Jesuita a Migrantes, Balance 2025: https://sjmchile.org"
+},
+{
+"k": "h",
+"h": "Qué significa para Chile hoy"
+},
+{
+"k": "p",
+"h": "Chile vive su desempleo más alto desde 2021, y las mujeres extranjeras absorbieron casi todo el deterioro del empleo migrante en el último año. El debate público sobre subsidios al empleo y medidas para las pymes es necesario, pero no llega a todo: hay ayudas que no pasan por el Estado, sino por quien sabe de una vacante, quien recomienda o quien le compra a la emprendedora del barrio. Una red prestada a tiempo puede ser la diferencia entre empezar de cero y empezar de nuevo.",
+"src": "El Mercurio, Cuerpo B, pág. 2, 11 de diciembre de 2026."
+}
+],
+"mas": [
+{
+"tipo": "Video",
+"t": "INE y situación de mujeres migrantes: Tienen una menor inserción en el mercado laboral",
+"a": "— 24 Horas, TVN",
+"y": "2023, 9 min, en español",
+"d": "Luis Eduardo Thayer, entonces director del Servicio Nacional de Migraciones, analiza las cifras de las más de 700 mil mujeres migrantes en Chile.",
+"u": "https://www.youtube.com/watch?v=b3hiLIw1_T4"
+},
+{
+"tipo": "Video",
+"t": "Mujeres migrantes en Chile | Nosotras contamos",
+"a": "— Red de Periodistas Migrantes",
+"y": "2026, 17 min, en español",
+"d": "Mujeres migrantes y refugiadas cuentan cómo el género y el origen se suman en la precariedad laboral; pone rostro a las cifras.",
+"u": "https://www.youtube.com/watch?v=qu4pPCzgQpA"
+},
+{
+"tipo": "Video",
+"t": "Testimonios de emprendedoras apoyadas por Fondo Esperanza (2022)",
+"a": "— Fundación Microfinanzas BBVA",
+"y": "2022, 3 min, en español",
+"d": "Emprendedoras cuentan cómo los bancos comunales las ayudaron; es el camino que recorrió Josely Leañez.",
+"u": "https://www.youtube.com/watch?v=eO88fndcD7g"
+},
+{
+"tipo": "Libro",
+"t": "Global Woman",
+"a": "— Barbara Ehrenreich y Arlie Russell Hochschild",
+"y": "2003",
+"d": "Ensayos sobre las mujeres que migran para cuidar en otros países y las cadenas globales de cuidado.",
+"u": "https://openlibrary.org/works/OL16612114W"
+},
+{
+"tipo": "Estudio",
+"t": "The Strength of Weak Ties",
+"a": "— Mark Granovetter",
+"y": "1973",
+"d": "El estudio clásico que mostró que los trabajos llegan por conocidos lejanos.",
+"u": "https://doi.org/10.1086/225469"
+},
+{
+"tipo": "Columna",
+"t": "No es tendencia, no está superada",
+"a": "— Cristina Vio, La Tercera",
+"y": "2026",
+"d": "Los datos de pobreza femenina, jefatura de hogar y cuidados que acompañan esta historia.",
+"u": "https://www.latercera.com/opinion/noticia/no-es-tendencia-no-esta-superada/"
+}
+],
+"tags": [
+"#migrantes",
+"#mujeres",
+"#trabajo",
+"#emprendimiento",
+"#historias",
+"#desempleo",
+"#cuidados",
+"#redes",
+"#pobrezafemenina",
+"#inclusionlaboral"
+],
+"historia": {
+"p": [
+"Josely Leañez era profesora en Maracay, Venezuela. Llegó a Chile hace ocho años, a los 42, a trabajar en los oficios que siempre la acompañaron: la costura y la repostería. En agosto de 2024 una compañera de la Cooperativa Red Inmigrar la invitó al Banco Comunal Águilas de Cordillera, de Fondo Esperanza; desde entonces su negocio creció y, con otras emprendedoras migrantes, abrió con apoyo de AIEP un taller gratuito de costura para personas migrantes. «Queremos que más personas tengan la posibilidad de crecer y emprender, porque es muy difícil cuando no tienes a alguien que te apoye», dice. «Cuando uno es migrante, apoyarse de migrante a migrante, ser empático y solidario, hace una gran diferencia.»"
+],
+"src": "Fondo Esperanza, en G5noticias, «Fondo Esperanza impulsa alianzas para fortalecer el emprendimiento y la integración de personas migrantes en Chile», 6 de agosto de 2026: https://g5noticias.cl/?p=890652",
+"extra": ""
+},
+"ideas": [
+"Comparte ofertas de trabajo en grupos de migrantes.",
+"Recomienda a una trabajadora migrante.",
+"Revisa el currículum de una recién llegada.",
+"Compra tus regalos a emprendedoras migrantes."
+],
+"quePaso": [
+"El Mercurio informó el 11 de diciembre de 2026, con datos del INE para el trimestre agosto-octubre de 2026, que la tasa de desempleo de la población extranjera llegó a 7,6%, por debajo del 10% nacional pero más alta que el 7% de hace un año. El deterioro se concentra en las mujeres: el desempleo de las extranjeras subió de 8,2% a 10% en doce meses, mientras el de los hombres extranjeros bajó de 6% a 5,4%. Entre los chilenos, el desempleo de las mujeres subió de 8,9% a 10,8% y el de los hombres, de 8,4% a 9,9%. Ricardo Ruiz de Viñaspre, director de Ingeniería Comercial de la Universidad Finis Terrae y exdirector del Sence, lo atribuye a la caída del comercio, donde se concentran muchas mujeres, y a que más mujeres salieron a buscar trabajo.",
+"La víspera, en La Tercera, Cristina Vio, directora ejecutiva de ComunidadMujer, recordó en la columna «No es tendencia, no está superada» que según la Casen 2024 la pobreza por ingresos alcanza al 18,6% de las mujeres y al 16,0% de los hombres, que la brecha se abre entre los 18 y los 44 años, cuando se concentran el trabajo y la crianza, y que se profundiza en la población migrante y en los hogares con jefatura femenina (20,8% de pobreza frente a 13,8% cuando el jefe es hombre). «Donde hay cuidados, hay brechas», escribe."
+],
+"origen": "El Mercurio, Cuerpo B, pág. 2, «El desempleo de los extranjeros crece más en mujeres que hombres», J. Aguilera, 11 de diciembre de 2026 (y portada, Cuerpo A, pág. 1) · La Tercera, columna «No es tendencia, no está superada», Cristina Vio, 10 de diciembre de 2026: https://www.latercera.com/opinion/noticia/no-es-tendencia-no-esta-superada/",
+"iso": "2026-12-11"
+},
 {
 "id": "desercion-escolar",
 "post": "desercion-escolar-2026-12-10",

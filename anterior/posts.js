@@ -5474,7 +5474,391 @@ Cada vez que le compras a alguien como Elizabeth, ese sueño queda más cerca. �
     "h": "<div class=\"k\">Después del fuego, la espera</div><div class=\"gap\"></div><div class=\"m\">🔗 Quiénes siguen en terreno en Penco</div>"
    }
   ]
- }
+ },
+
+/* ===== Viernes 11 de diciembre de 2026 ===== */
+{
+ "id": "calle-con-gente-2026-12-11",
+ "fecha": "2026-12-11",
+ "dia": "Vie 11 dic",
+ "hl": "Barrios",
+ "titulo": "La calle es de quienes la caminan",
+ "sub": "El Mercurio, Cuerpo A, pág. 2, carta «¿Esto es ser joven en Chile?», Florencia Yáñez (FEUC) y Fernando Ramírez (CAA Derecho UC), 11 de diciembre de 2026",
+ "tema": "seguridad-y-justicia",
+ "subtema": "barrios-seguros-y-prevencion",
+ "publicar": true,
+ "posts": [
+  {
+   "tipo": "La noticia",
+   "slides": [
+    {
+     "c": "photo",
+     "img": "https://images.pexels.com/photos/5880082/pexels-photo-5880082.jpeg?auto=compress&cs=tinysrgb&w=1200",
+     "pos": "50% 60%",
+     "tint": 1,
+     "h": "<div class=\"k\">Piensa en la última vez que volviste a pie de noche.</div><div class=\"gap\"></div><div class=\"m\">¿Ibas mirando hacia atrás?</div><div class=\"swipe\">→</div>"
+    },
+    {
+     "c": "ink",
+     "h": "<div class=\"num\">62%</div><div class=\"gap\"></div><div class=\"m\">de las personas en Chile evita salir de noche por temor a un delito.</div><div class=\"gap\"></div><div class=\"s\">PNUD, «El miedo al delito en Chile», 2026.</div>"
+    },
+    {
+     "c": "cream",
+     "h": "<div class=\"m\">El miedo nos encierra.</div><div class=\"gap\"></div><div class=\"k\">Y una calle vacía da más miedo que una calle con gente.</div>"
+    },
+    {
+     "c": "white",
+     "h": "<div class=\"m\">Lo dicen los jóvenes de la UC en una carta a El Mercurio:</div><div class=\"gap\"></div><div class=\"qt\">«La ciudad es de quienes la recorren».</div>"
+    },
+    {
+     "c": "orange",
+     "h": "<div class=\"eb\">Haz esto hoy</div><div class=\"m\">Saluda a un vecino que no conoces y pídele su número para el grupo de la cuadra.</div>"
+    },
+    {
+     "c": "blue",
+     "h": "<div class=\"k\">Una cuadra donde los vecinos se conocen cuida más que una reja.</div><div class=\"gap\"></div><div class=\"m o\">Quiénes recuperan plazas con sus vecinos: link en la bio.</div>"
+    }
+   ],
+   "cap": "Piensa en la última vez que volviste a pie de noche. ¿Ibas mirando hacia atrás?\n\nEl 62% de las personas en Chile evita salir de noche por temor a un delito (PNUD, «El miedo al delito en Chile», 2026). El miedo nos encierra, y una calle vacía da más miedo que una calle con gente.\n\nLo escribieron los estudiantes de la UC en una carta a El Mercurio: «la ciudad es de quienes la recorren».\n\nHaz esto hoy: saluda a un vecino que no conoces y pídele su número para el grupo de la cuadra.\n\nUna cuadra donde los vecinos se conocen cuida más que una reja. Quiénes recuperan plazas con sus vecinos, en el link de la bio.\n\n#barrios #comunidad #espaciopublico #MásUno"
+  },
+  {
+   "tipo": "Ideas",
+   "slides": [
+    {
+     "c": "photo",
+     "img": "https://images.pexels.com/photos/33958749/pexels-photo-33958749.jpeg?auto=compress&cs=tinysrgb&w=1200",
+     "pos": "50% 70%",
+     "tint": 1,
+     "h": "<div class=\"eb\">Ideas</div><div class=\"k\">3 formas de devolverle la vida a tu cuadra.</div><div class=\"swipe\">→</div>"
+    },
+    {
+     "c": "cream",
+     "h": "<div class=\"num\">1</div><div class=\"gap\"></div><div class=\"k\">Conoce a tus vecinos por su nombre.</div><div class=\"gap\"></div><div class=\"m\">Un grupo de la cuadra sirve para avisar, pedir ayuda y acompañarse.</div>"
+    },
+    {
+     "c": "ink",
+     "h": "<div class=\"num\">2</div><div class=\"gap\"></div><div class=\"k\">Usen la plaza.</div><div class=\"gap\"></div><div class=\"m\">Una once, una pichanga, una tarde de juegos. Un espacio usado se cuida solo.</div>"
+    },
+    {
+     "c": "white",
+     "h": "<div class=\"num\">3</div><div class=\"gap\"></div><div class=\"k\">Recupérenla juntos.</div><div class=\"gap\"></div><div class=\"m\">Pintar, plantar, poner luz. Hay fundaciones que ayudan a hacerlo con los vecinos.</div>"
+    },
+    {
+     "c": "blue",
+     "h": "<div class=\"k\">La seguridad también se construye entre vecinos.</div><div class=\"gap\"></div><div class=\"m o\">Dónde sumarte como voluntario o postular tu plaza: link en la bio.</div>"
+    }
+   ],
+   "cap": "3 formas de devolverle la vida a tu cuadra.\n\n1. Conoce a tus vecinos por su nombre. Un grupo de la cuadra sirve para avisar, pedir ayuda y acompañarse.\n2. Usen la plaza: una once, una pichanga, una tarde de juegos. Un espacio usado se cuida solo.\n3. Recupérenla juntos: pintar, plantar, poner luz. Hay fundaciones que ayudan a hacerlo con los vecinos.\n\nLa seguridad también se construye entre vecinos. Dónde sumarte como voluntario o postular tu plaza, en el link de la bio.\n\n#barrios #plazas #vecinos #MásUno"
+  },
+  {
+   "tipo": "Una historia",
+   "slides": [
+    {
+     "c": "photo",
+     "img": "https://images.pexels.com/photos/28296063/pexels-photo-28296063.jpeg?auto=compress&cs=tinysrgb&w=1200",
+     "pos": "50% 60%",
+     "tint": 1,
+     "h": "<div class=\"eb\">Una historia</div><div class=\"qt\">«No estamos dispuestos a renunciar a ser jóvenes».</div><div class=\"gap\"></div><div class=\"s\">Estudiantes de la UC, diciembre de 2026.</div><div class=\"swipe\">→</div>"
+    },
+    {
+     "c": "cream",
+     "h": "<div class=\"m\">Perdieron a un compañero después de una noche de celebración.</div><div class=\"gap\"></div><div class=\"k\">Podían encerrarse. Escribieron una carta.</div>"
+    },
+    {
+     "c": "ink",
+     "h": "<div class=\"qt\">«Salir es cultivar la confianza y la humanidad».</div><div class=\"gap\"></div><div class=\"s\">Florencia Yáñez, presidenta FEUC, y Fernando Ramírez, Centro de Alumnos de Derecho UC.</div>"
+    },
+    {
+     "c": "white",
+     "h": "<div class=\"k\">Recuerdan que la inseguridad golpea más fuerte en los barrios más vulnerables.</div><div class=\"gap\"></div><div class=\"m\">Y piden ser parte de las soluciones.</div>"
+    },
+    {
+     "c": "cream",
+     "h": "<div class=\"m\">No piden quedarse en la casa.</div><div class=\"gap\"></div><div class=\"k\">Piden poder salir y volver.</div>"
+    },
+    {
+     "c": "blue",
+     "h": "<div class=\"k\">Una ciudad viva se hace entre muchos. ¿Qué parte de la tuya vas a volver a caminar?</div><div class=\"gap\"></div><div class=\"m o\">Organizaciones que recuperan barrios: link en la bio.</div>"
+    }
+   ],
+   "cap": "«No estamos dispuestos a renunciar a ser jóvenes».\n\nLos estudiantes de la UC perdieron a un compañero después de una noche de celebración. Podían encerrarse. Escribieron una carta a El Mercurio, firmada por Florencia Yáñez, presidenta de la FEUC, y Fernando Ramírez, presidente del Centro de Alumnos de Derecho UC: «Salir es cultivar la confianza y la humanidad».\n\nRecuerdan que la inseguridad golpea más fuerte en los barrios más vulnerables, y piden ser parte de las soluciones. No piden quedarse en la casa: piden poder salir y volver.\n\nUna ciudad viva se hace entre muchos. ¿Qué parte de la tuya vas a volver a caminar? Organizaciones que recuperan barrios, en el link de la bio.\n\n#historias #jovenes #barrios #MásUno"
+  }
+ ],
+ "stories": [
+  {
+   "c": "ink",
+   "note": "Encuesta.",
+   "h": "<div class=\"k\">¿Sabes el nombre de tu vecino de al lado?</div><div class=\"gap\"></div><div class=\"m\">Sí / No</div>"
+  },
+  {
+   "c": "cream",
+   "light": 1,
+   "note": "Caja de preguntas; repostear respuestas con permiso.",
+   "h": "<div class=\"k\">¿Qué lugar de tu barrio te gustaría volver a usar?</div><div class=\"gap\"></div><div class=\"m\">Cuéntanos…</div>"
+  },
+  {
+   "c": "orange",
+   "note": "Sticker de enlace a la historia en la web (Seguridad y justicia → Barrios seguros y prevención).",
+   "h": "<div class=\"k\">La calle es de quienes la caminan</div><div class=\"gap\"></div><div class=\"m\">🔗 Plazas y barrios que se recuperan juntos</div>"
+  }
+ ]
+},
+{
+ "id": "cancer-infantil-2026-12-11",
+ "fecha": "2026-12-11",
+ "dia": "Vie 11 dic",
+ "hl": "Infancia",
+ "titulo": "Después del cáncer, una vida entera",
+ "sub": "El Mercurio, Cuerpo A, pág. 10, «Trasplante pionero abre esperanza de fertilidad para niños sometidos a quimioterapia», Alexis Ibarra O., 11 de diciembre de 2026",
+ "tema": "infancia",
+ "subtema": "ninos-con-cancer",
+ "publicar": true,
+ "posts": [
+  {
+   "tipo": "La noticia",
+   "slides": [
+    {
+     "c": "ink",
+     "h": "<div class=\"num\">8 de 10</div><div class=\"swipe\">→</div>"
+    },
+    {
+     "c": "photo",
+     "img": "https://images.pexels.com/photos/18197018/pexels-photo-18197018.jpeg?auto=compress&cs=tinysrgb&w=1200",
+     "pos": "50% 40%",
+     "tint": 1,
+     "h": "<div class=\"m\">niños con cáncer en Chile hoy sobreviven.</div><div class=\"gap\"></div><div class=\"s\">Fundación Nuestros Hijos con datos del Registro Nacional de Cáncer Infantil, 2026.</div>"
+    },
+    {
+     "c": "cream",
+     "h": "<div class=\"k\">Pero salir del hospital no es el final.</div><div class=\"gap\"></div><div class=\"m\">Muchos viven con secuelas: en el cuerpo, en el colegio, en el ánimo, en la posibilidad de tener hijos.</div>"
+    },
+    {
+     "c": "white",
+     "h": "<div class=\"m\">En Bélgica, el tejido que un joven congeló a los 10 años, antes de la quimioterapia, volvió a formar espermatozoides. Es un primer paso.</div><div class=\"gap\"></div><div class=\"s\">El Mercurio, 11 de diciembre de 2026.</div>"
+    },
+    {
+     "c": "orange",
+     "h": "<div class=\"eb\">Haz esto hoy</div><div class=\"m\">Agenda una donación de sangre. Los niños en quimioterapia suelen necesitar transfusiones.</div>"
+    },
+    {
+     "c": "blue",
+     "h": "<div class=\"k\">Sobrevivir es el comienzo. Vivir bien después también se acompaña.</div><div class=\"gap\"></div><div class=\"m o\">Fundaciones que acompañan a niños con cáncer: link en la bio.</div>"
+    }
+   ],
+   "cap": "8 de cada 10 niños con cáncer en Chile hoy sobreviven (Fundación Nuestros Hijos, con datos del Registro Nacional de Cáncer Infantil).\n\nPero salir del hospital no es el final. Muchos viven con secuelas: en el cuerpo, en el colegio, en el ánimo, en la posibilidad de tener hijos.\n\nEn Bélgica, el tejido que un joven congeló a los 10 años, antes de la quimioterapia, volvió a formar espermatozoides (El Mercurio, 11 de diciembre de 2026). Es un primer paso y una esperanza para los niños que hoy están en tratamiento.\n\nHaz esto hoy: agenda una donación de sangre. Los niños en quimioterapia suelen necesitar transfusiones.\n\nSobrevivir es el comienzo. Vivir bien después también se acompaña. Fundaciones que acompañan a niños con cáncer, en el link de la bio.\n\n#cancerinfantil #infancia #donasangre #MásUno"
+  },
+  {
+   "tipo": "Quién lo está haciendo",
+   "slides": [
+    {
+     "c": "photo",
+     "img": "https://images.pexels.com/photos/8385467/pexels-photo-8385467.jpeg?auto=compress&cs=tinysrgb&w=1200",
+     "pos": "50% 50%",
+     "tint": 1,
+     "h": "<div class=\"eb\">Quién lo está haciendo</div><div class=\"k\">Una casa para que ningún niño enfrente el cáncer lejos de todo.</div><div class=\"swipe\">→</div>"
+    },
+    {
+     "c": "cream",
+     "h": "<div class=\"m\">Fundación Nuestros Hijos acompaña desde 1991 a niños y jóvenes con cáncer de familias con pocos recursos, y a sus familias.</div>"
+    },
+    {
+     "c": "ink",
+     "h": "<div class=\"k\">Acogida para quienes llegan de regiones. Rehabilitación de las secuelas. Apoyo psicológico.</div>"
+    },
+    {
+     "c": "white",
+     "h": "<div class=\"num\">85</div><div class=\"gap\"></div><div class=\"m\">estudiantes con cáncer siguen sus clases en sus colegios hospitalarios.</div><div class=\"gap\"></div><div class=\"s\">Campaña «¡Mi vuelta a clases es contigo!», 2026.</div>"
+    },
+    {
+     "c": "orange",
+     "h": "<div class=\"eb\">Cómo sumarte</div><div class=\"m\">Hazte socio. Dona para un año de clases. O pregunta por su voluntariado.</div>"
+    },
+    {
+     "c": "blue",
+     "h": "<div class=\"k\">Que el cáncer no le quite a un niño su colegio, su familia ni su futuro.</div><div class=\"gap\"></div><div class=\"m o\">Cómo apoyar a la fundación: link en la bio.</div>"
+    }
+   ],
+   "cap": "Una casa para que ningún niño enfrente el cáncer lejos de todo.\n\nFundación Nuestros Hijos acompaña desde 1991 a niños y jóvenes con cáncer de familias con pocos recursos, y a sus familias: acogida para quienes llegan de regiones, rehabilitación de las secuelas y apoyo psicológico.\n\nEn sus colegios hospitalarios, 85 estudiantes con cáncer siguen sus clases (campaña «¡Mi vuelta a clases es contigo!», 2026).\n\nCómo sumarte: hazte socio, dona para un año de clases o pregunta por su voluntariado.\n\nQue el cáncer no le quite a un niño su colegio, su familia ni su futuro. Cómo apoyar a la fundación, en el link de la bio.\n\n#cancerinfantil #colegioshospitalarios #infancia #MásUno"
+  },
+  {
+   "tipo": "Una historia",
+   "slides": [
+    {
+     "c": "photo",
+     "img": "https://images.pexels.com/photos/39244327/pexels-photo-39244327.jpeg?auto=compress&cs=tinysrgb&w=1200",
+     "pos": "55% 40%",
+     "tint": 1,
+     "h": "<div class=\"eb\">Una historia</div><div class=\"qt\">«Salvarnos no basta. También merecemos que nos devuelvan el futuro».</div><div class=\"gap\"></div><div class=\"s\">Karla Inostroza, 27 años.</div><div class=\"swipe\">→</div>"
+    },
+    {
+     "c": "cream",
+     "h": "<div class=\"m\">A los 9 años le diagnosticaron un cáncer agresivo.</div><div class=\"gap\"></div><div class=\"k\">Venía de San Fernando, sin redes ni recursos para quedarse en Santiago.</div>"
+    },
+    {
+     "c": "ink",
+     "h": "<div class=\"k\">Fundación Nuestros Hijos la recibió.</div><div class=\"gap\"></div><div class=\"m\">La desahuciaron dos veces. Salió adelante.</div>"
+    },
+    {
+     "c": "white",
+     "h": "<div class=\"m\">Hoy es ingeniera en informática y estudia un magíster.</div><div class=\"gap\"></div><div class=\"k\">Pero el cáncer le quitó la posibilidad de ser madre biológica.</div>"
+    },
+    {
+     "c": "cream",
+     "h": "<div class=\"qt\">«Era 2007. Querían salvarnos la vida, pero nadie pensaba en nuestra vida después del cáncer».</div><div class=\"gap\"></div><div class=\"s\">Portal Innova, 2026.</div>"
+    },
+    {
+     "c": "blue",
+     "h": "<div class=\"k\">Detrás de cada niño que sobrevive hay una vida entera por delante.</div><div class=\"gap\"></div><div class=\"m o\">Cómo acompañarla: link en la bio.</div>"
+    }
+   ],
+   "cap": "«Salvarnos no basta. También merecemos que nos devuelvan el futuro».\n\nA Karla Inostroza le diagnosticaron un cáncer agresivo a los 9 años. Venía de San Fernando, sin redes ni recursos para quedarse en Santiago, y Fundación Nuestros Hijos la recibió. La desahuciaron dos veces. Salió adelante.\n\nHoy tiene 27 años, es ingeniera en informática y estudia un magíster. Pero el cáncer le quitó la posibilidad de ser madre biológica: nadie habló entonces de preservar su fertilidad. «Era 2007. Querían salvarnos la vida, pero nadie pensaba en nuestra vida después del cáncer» (Portal Innova, 2026).\n\nDetrás de cada niño que sobrevive hay una vida entera por delante. Cómo acompañarla, en el link de la bio.\n\n#historias #cancerinfantil #sobrevivientes #MásUno"
+  }
+ ],
+ "stories": [
+  {
+   "c": "ink",
+   "note": "Encuesta.",
+   "h": "<div class=\"k\">¿Has donado sangre alguna vez?</div><div class=\"gap\"></div><div class=\"m\">Sí / Todavía no</div>"
+  },
+  {
+   "c": "cream",
+   "light": 1,
+   "note": "Caja de preguntas; repostear respuestas con permiso.",
+   "h": "<div class=\"k\">¿Quién te acompañó cuando estuviste enfermo de niño?</div><div class=\"gap\"></div><div class=\"m\">Cuéntanos…</div>"
+  },
+  {
+   "c": "orange",
+   "note": "Sticker de enlace a la historia en la web (Infancia → Niños con cáncer).",
+   "h": "<div class=\"k\">Después del cáncer, una vida entera</div><div class=\"gap\"></div><div class=\"m\">🔗 Fundaciones que acompañan a niños con cáncer</div>"
+  }
+ ]
+},
+{
+ "id": "mujeres-migrantes-2026-12-11",
+ "fecha": "2026-12-11",
+ "dia": "Vie 11 dic",
+ "hl": "Migrantes",
+ "titulo": "Ellas también buscan trabajo",
+ "sub": "El Mercurio, Cuerpo B, pág. 2, «El desempleo de los extranjeros crece más en mujeres que hombres», J. Aguilera, 11 de diciembre de 2026; La Tercera, columna «No es tendencia, no está superada», Cristina Vio (ComunidadMujer), 10 de diciembre de 2026",
+ "tema": "migrantes",
+ "subtema": "acogida-e-integracion",
+ "publicar": false,
+ "posts": [
+  {
+   "tipo": "La noticia",
+   "slides": [
+    {
+     "c": "ink",
+     "h": "<div class=\"eb\">Hombres extranjeros</div><div class=\"num\">5,4%</div><div class=\"gap\"></div><div class=\"m\">de desempleo.</div><div class=\"swipe\">→</div>"
+    },
+    {
+     "c": "cream",
+     "h": "<div class=\"eb\">Mujeres extranjeras</div><div class=\"num\">10%</div><div class=\"gap\"></div><div class=\"m\">de desempleo. Hace un año era 8,2%.</div><div class=\"gap\"></div><div class=\"s\">INE, agosto-octubre de 2026, en El Mercurio.</div>"
+    },
+    {
+     "c": "photo",
+     "img": "https://images.pexels.com/photos/16107753/pexels-photo-16107753.jpeg?auto=compress&cs=tinysrgb&w=1200",
+     "pos": "60% 40%",
+     "tint": 1,
+     "h": "<div class=\"k\">Llegaron a empezar de cero.</div><div class=\"gap\"></div><div class=\"m\">Muchas trabajaban en el comercio, lo primero que cae cuando se compra menos.</div>"
+    },
+    {
+     "c": "white",
+     "h": "<div class=\"m\">Y casi nunca buscan trabajo solas:</div><div class=\"gap\"></div><div class=\"k\">cuidan hijos, sin abuelas cerca y sin redes que las recomienden.</div>"
+    },
+    {
+     "c": "orange",
+     "h": "<div class=\"eb\">Haz esto hoy</div><div class=\"m\">¿Sabes de un trabajo? Compártelo en un grupo de migrantes de tu comuna.</div>"
+    },
+    {
+     "c": "blue",
+     "h": "<div class=\"k\">Muchos trabajos se consiguen por un dato de alguien. Tú puedes ser ese dato.</div><div class=\"gap\"></div><div class=\"m o\">Organizaciones que acompañan a mujeres migrantes: link en la bio.</div>"
+    }
+   ],
+   "cap": "Hombres extranjeros: 5,4% de desempleo. Mujeres extranjeras: 10%, cuando hace un año era 8,2% (INE, agosto-octubre de 2026, en El Mercurio).\n\nLlegaron a empezar de cero. Muchas trabajaban en el comercio, lo primero que cae cuando se compra menos. Y casi nunca buscan trabajo solas: cuidan hijos, sin abuelas cerca y sin redes que las recomienden.\n\nHaz esto hoy: si sabes de un trabajo, compártelo en un grupo de migrantes de tu comuna.\n\nMuchos trabajos se consiguen por un dato de alguien. Tú puedes ser ese dato. Organizaciones que acompañan a mujeres migrantes, en el link de la bio.\n\n#migrantes #mujeres #trabajo #MásUno"
+  },
+  {
+   "tipo": "Ideas",
+   "slides": [
+    {
+     "c": "photo",
+     "img": "https://images.pexels.com/photos/11581663/pexels-photo-11581663.jpeg?auto=compress&cs=tinysrgb&w=1200",
+     "pos": "40% 40%",
+     "tint": 1,
+     "h": "<div class=\"eb\">Ideas</div><div class=\"k\">Una red no se hereda. Se presta.</div><div class=\"swipe\">→</div>"
+    },
+    {
+     "c": "cream",
+     "h": "<div class=\"eb\">Idea 1</div><div class=\"k\">Recomienda.</div><div class=\"gap\"></div><div class=\"m\">Una mujer migrante que hizo bien un trabajo en tu casa o tu oficina merece que la recomiendes con nombre y apellido.</div>"
+    },
+    {
+     "c": "white",
+     "h": "<div class=\"eb\">Idea 2</div><div class=\"k\">Revisa un currículum.</div><div class=\"gap\"></div><div class=\"m\">Media hora para traducir su experiencia a cómo se dice en Chile.</div>"
+    },
+    {
+     "c": "ink",
+     "h": "<div class=\"eb\">Idea 3</div><div class=\"k\">Compra cerca.</div><div class=\"gap\"></div><div class=\"m\">Esta Navidad, el regalo puede ser de una emprendedora migrante de tu barrio.</div>"
+    },
+    {
+     "c": "blue",
+     "h": "<div class=\"k\">Nadie empieza de cero si alguien le presta su red.</div><div class=\"gap\"></div><div class=\"m o\">Dónde ayudar y a quién recomendar: link en la bio.</div>"
+    }
+   ],
+   "cap": "Una red no se hereda. Se presta.\n\nIdea 1: recomienda. Una mujer migrante que hizo bien un trabajo en tu casa o tu oficina merece que la recomiendes con nombre y apellido.\nIdea 2: revisa un currículum. Media hora para traducir su experiencia a cómo se dice en Chile.\nIdea 3: compra cerca. Esta Navidad, el regalo puede ser de una emprendedora migrante de tu barrio.\n\nNadie empieza de cero si alguien le presta su red. Dónde ayudar y a quién recomendar, en el link de la bio.\n\n#migrantes #mujeres #emprendimiento #MásUno"
+  },
+  {
+   "tipo": "Una historia",
+   "slides": [
+    {
+     "c": "photo",
+     "img": "https://images.pexels.com/photos/9492596/pexels-photo-9492596.jpeg?auto=compress&cs=tinysrgb&w=1200",
+     "pos": "50% 35%",
+     "tint": 1,
+     "h": "<div class=\"eb\">Una historia</div><div class=\"qt\">«Es muy difícil cuando no tienes a alguien que te apoye».</div><div class=\"gap\"></div><div class=\"s\">Josely Leañez.</div><div class=\"swipe\">→</div>"
+    },
+    {
+     "c": "cream",
+     "h": "<div class=\"m\">Era profesora en Maracay, Venezuela.</div><div class=\"gap\"></div><div class=\"k\">Llegó a Chile hace ocho años, a los 42, y empezó de cero.</div>"
+    },
+    {
+     "c": "ink",
+     "h": "<div class=\"k\">Costura y repostería: los oficios que siempre la acompañaron.</div><div class=\"gap\"></div><div class=\"m\">En 2024 una compañera la invitó a un banco comunal de Fondo Esperanza.</div>"
+    },
+    {
+     "c": "white",
+     "h": "<div class=\"m\">Su negocio creció.</div><div class=\"gap\"></div><div class=\"k\">Y con otras mujeres migrantes abrió un taller gratuito de costura para quienes recién llegan.</div>"
+    },
+    {
+     "c": "cream",
+     "h": "<div class=\"qt\">«Apoyarse de migrante a migrante, ser empático y solidario, hace una gran diferencia».</div><div class=\"gap\"></div><div class=\"s\">Fondo Esperanza, agosto de 2026.</div>"
+    },
+    {
+     "c": "blue",
+     "h": "<div class=\"k\">A Josely la invitó una compañera. ¿A quién podrías invitar tú?</div><div class=\"gap\"></div><div class=\"m o\">Organizaciones que acompañan a migrantes: link en la bio.</div>"
+    }
+   ],
+   "cap": "«Es muy difícil cuando no tienes a alguien que te apoye».\n\nJosely Leañez era profesora en Maracay, Venezuela. Llegó a Chile hace ocho años, a los 42, y empezó de cero con los oficios que siempre la acompañaron: la costura y la repostería. En 2024 una compañera la invitó a un banco comunal de Fondo Esperanza.\n\nSu negocio creció, y con otras mujeres migrantes abrió un taller gratuito de costura para quienes recién llegan. «Apoyarse de migrante a migrante, ser empático y solidario, hace una gran diferencia» (Fondo Esperanza, agosto de 2026).\n\nA Josely la invitó una compañera. ¿A quién podrías invitar tú? Organizaciones que acompañan a migrantes, en el link de la bio.\n\n#historias #migrantes #mujeres #MásUno"
+  }
+ ],
+ "stories": [
+  {
+   "c": "ink",
+   "note": "Encuesta.",
+   "h": "<div class=\"k\">¿Conseguiste tu último trabajo por un conocido?</div><div class=\"gap\"></div><div class=\"m\">Sí / No</div>"
+  },
+  {
+   "c": "cream",
+   "light": 1,
+   "note": "Caja de preguntas; repostear respuestas con permiso.",
+   "h": "<div class=\"k\">¿Quién te abrió una puerta cuando llegaste a un lugar nuevo?</div><div class=\"gap\"></div><div class=\"m\">Cuéntanos…</div>"
+  },
+  {
+   "c": "orange",
+   "note": "Sticker de enlace a la historia en la web (Migrantes → Acogida e integración).",
+   "h": "<div class=\"k\">Ellas también buscan trabajo</div><div class=\"gap\"></div><div class=\"m\">🔗 Organizaciones que acompañan a mujeres migrantes</div>"
+  }
+ ]
+}
 ];
 const ICONS = `<svg viewBox="0 0 24 24"><path d="M12 21s-7.5-4.6-9.3-9.2C1.4 8.3 3.6 5 7 5c2 0 3.4 1.1 5 3 1.6-1.9 3-3 5-3 3.4 0 5.6 3.3 4.3 6.8C19.5 16.4 12 21 12 21z"/></svg><svg viewBox="0 0 24 24"><path d="M20.5 12a8.5 8.5 0 1 1-3.6-7l3.6-1-1 3.6A8.4 8.4 0 0 1 20.5 12z"/></svg><svg viewBox="0 0 24 24"><path d="M21 3 10 14M21 3l-7 18-4-7-7-4 18-7z"/></svg><svg class="save" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-5-6 5z"/></svg>`;
 function grad(s){
