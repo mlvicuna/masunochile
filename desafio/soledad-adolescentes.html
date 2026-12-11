@@ -40,7 +40,7 @@ h3{font:700 21px/1.3 var(--f-ui); letter-spacing:-.01em; margin:40px 0 10px}
 p{margin:0 0 22px}
 sup a{font:700 12px/1 var(--f-ui); color:var(--coral-txt); text-decoration:none; padding:0 1px}
 .grafico{margin:34px 0 34px; padding:24px 0; border-top:1px solid var(--linea); border-bottom:1px solid var(--linea)}
-.grafico h4{font:700 16px/1.35 var(--f-ui); margin:0 0 18px}
+.grafico h3{font:700 16px/1.35 var(--f-ui); margin:0 0 18px}
 .barras{display:grid; grid-template-columns:repeat(4,1fr); gap:18px; align-items:end; height:190px}
 .barras div{display:flex; flex-direction:column; justify-content:flex-end; height:100%}
 .barras span{display:block; background:var(--coral); opacity:.45}
@@ -58,7 +58,7 @@ blockquote footer{font:500 14px/1.45 var(--f-ui); color:var(--gris)}
 .tuyo p{color:#eef2ee}
 .tuyo blockquote{border-left-color:var(--helecho)}
 .tuyo blockquote p{color:#fff}
-.tuyo blockquote footer{color:#c9d6cc}
+.tuyo blockquote footer{color:#fff}
 .tuyo sup a{color:var(--helecho)}
 .preguntas{list-style:none; margin:40px 0 0; padding:0; border-top:1px solid rgba(255,255,255,.2)}
 .preguntas li{font:600 clamp(22px,2.4vw,27px)/1.35 var(--f-ui); letter-spacing:-.01em; padding:22px 0; border-bottom:1px solid rgba(255,255,255,.2)}
@@ -84,15 +84,15 @@ blockquote footer{font:500 14px/1.45 var(--f-ui); color:var(--gris)}
 .recurso{padding:24px 0; border-bottom:1px solid var(--linea)}
 .recurso:first-of-type{border-top:2px solid var(--negro)}
 .recurso .tipo{font:600 14px/1.4 var(--f-ui); color:var(--gris); margin:0 0 6px}
-.recurso h4{font:700 20px/1.3 var(--f-ui); letter-spacing:-.01em; margin:0 0 4px}
-.recurso h4 a{text-decoration:none} .recurso h4 a:hover{text-decoration:underline}
+.recurso h3{font:700 20px/1.3 var(--f-ui); letter-spacing:-.01em; margin:0 0 4px}
+.recurso h3 a{text-decoration:none} .recurso h3 a:hover{text-decoration:underline}
 .recurso .autor{font:500 15px/1.4 var(--f-ui); margin:0 0 10px}
 .recurso p.r{font-size:18px; margin:0}
 .orgs{margin-top:8px}
 .orgs a{display:flex; gap:18px; align-items:flex-start; padding:22px 0; border-bottom:1px solid var(--linea); text-decoration:none}
 .orgs a:first-child{border-top:2px solid var(--negro)}
 .orgs img{width:44px; height:44px; border-radius:50%; background:#fff; border:1px solid var(--linea); padding:8px; flex:none}
-.orgs h4{font:700 20px/1.3 var(--f-ui); margin:0 0 4px}
+.orgs h3{font:700 20px/1.3 var(--f-ui); margin:0 0 4px}
 .orgs p{font-size:18px; margin:0 0 6px}
 .orgs span{font:600 14px/1 var(--f-ui); color:var(--coral-txt)}
 .orgs a:hover h4{text-decoration:underline}
@@ -141,7 +141,7 @@ blockquote footer{font:500 14px/1.45 var(--f-ui); color:var(--gris)}
     <h3>En el colegio</h3>
     <p>En la prueba PISA de 2022, el 27% de los estudiantes chilenos de 15 años dijo sentirse solo en el colegio. En el promedio de los países de la OCDE fue el 16%. Chile quedó entre los países con las cifras más altas del mundo, junto a El Salvador, Filipinas y Turquía.<sup><a href="#n1">1</a></sup> Un 26% dijo además sentirse como un extraño o fuera de lugar en su colegio.<sup><a href="#n1">1</a></sup></p>
     <div class="grafico" role="img" aria-label="Estudiantes de 15 años que se sienten solos en el colegio: Chile 22% en 2018 y 27% en 2022; promedio OCDE 16% en 2022">
-      <h4>Estudiantes de 15 años que dicen sentirse solos en el colegio</h4>
+      <h3>Estudiantes de 15 años que dicen sentirse solos en el colegio</h3>
       <div class="barras tres">
         <div><b>16%</b><span style="height:32%"></span><i>OCDE, 2022</i></div>
         <div><b>22%</b><span style="height:44%"></span><i>Chile, 2018</i></div>
@@ -162,7 +162,7 @@ blockquote footer{font:500 14px/1.45 var(--f-ui); color:var(--gris)}
     <h3>Después del colegio</h3>
     <p>Al salir del colegio la soledad no se va. En el Termómetro de la Salud Mental Achs-UC de 2026, el 21,9% de los adultos de las ciudades chilenas tenía un nivel alto de soledad, la cifra más alta desde 2021. Entre los menores de 29 años llegó al 28,5%, más que en cualquier otro grupo de edad. Un año antes, ese mismo grupo marcaba 20,9%.<sup><a href="#n9">9</a></sup></p>
     <div class="grafico" role="img" aria-label="Adultos con soledad alta en 2026: hombres 17,5%, mujeres 26,2%, menores de 29 años 28,5%">
-      <h4>Adultos con un nivel alto de soledad, 2026</h4>
+      <h3>Adultos con un nivel alto de soledad, 2026</h3>
       <div class="barras tres">
         <div><b>17,5%</b><span style="height:35%"></span><i>Hombres</i></div>
         <div><b>26,2%</b><span style="height:52%"></span><i>Mujeres</i></div>
@@ -270,25 +270,25 @@ blockquote footer{font:500 14px/1.45 var(--f-ui); color:var(--gris)}
   <section class="parte profundizar" id="p6">
     <h2>Para profundizar</h2>
     <h3 class="sub">Videos y charlas</h3>
-    <div class="recurso"><div class="video"><iframe src="https://www.youtube-nocookie.com/embed/yhuc5owPjtw" title="Video" loading="lazy" allow="autoplay; fullscreen; encrypted-media; picture-in-picture" allowfullscreen></iframe></div><p class="tipo">Entrevista · YouTube · Escuela de Psicología UC</p><h4><a href="https://www.youtube.com/watch?v=yhuc5owPjtw">Los jóvenes son el grupo más afectado por la soledad según la Encuesta Bicentenario UC</a></h4><p class="autor">Escuela de Psicología UC</p><p class="r">Especialistas de la Universidad Católica comentan por qué los jóvenes chilenos aparecen como el grupo que más se siente solo y qué factores lo explican.</p></div>
-    <div class="recurso"><div class="video"><iframe src="https://www.youtube-nocookie.com/embed/UYCtuDEdTGc" title="Video" loading="lazy" allow="autoplay; fullscreen; encrypted-media; picture-in-picture" allowfullscreen></iframe></div><p class="tipo">Nota · YouTube · ADN Chile</p><h4><a href="https://www.youtube.com/watch?v=UYCtuDEdTGc">Una de cada cuatro personas entre 30 y 39 años en Chile se siente sola</a></h4><p class="autor">ADN Chile</p><p class="r">Una nota sobre el Termómetro de la Salud Mental Achs-UC. Sirve para entender cómo se mide la soledad en Chile y por qué afecta tanto a los adultos jóvenes.</p></div>
-    <div class="recurso"><div class="video"><iframe src="https://embed.ted.com/talks/lang/es/gerine_lodder_what_you_don_t_know_about_adolescent_loneliness" title="Charla TED" loading="lazy" allow="autoplay; fullscreen; encrypted-media" allowfullscreen></iframe></div><p class="tipo">Charla · TEDx · en inglés</p><h4><a href="https://www.ted.com/talks/gerine_lodder_what_you_don_t_know_about_adolescent_loneliness?language=es">Lo que no sabes sobre la soledad adolescente</a></h4><p class="autor">Gerine Lodder</p><p class="r">Una investigadora que estudia la soledad en la adolescencia explica por qué no existe una solución única y qué sirve para acompañar a un joven que se siente solo.</p></div>
-    <div class="recurso"><div class="video"><iframe src="https://embed.ted.com/talks/lang/es/jonny_sun_you_are_not_alone_in_your_loneliness" title="Charla TED" loading="lazy" allow="autoplay; fullscreen; encrypted-media" allowfullscreen></iframe></div><p class="tipo">Charla · TED · subtítulos en español</p><h4><a href="https://www.ted.com/talks/jonny_sun_you_are_not_alone_in_your_loneliness?language=es">No estamos solos en nuestra soledad</a></h4><p class="autor">Jonny Sun</p><p class="r">Un escritor e ilustrador cuenta su propia experiencia con la soledad y cómo mostrarse vulnerable le permitió conectar con otros. Útil para conversar con un adolescente.</p></div>
+    <div class="recurso"><div class="video"><iframe src="https://www.youtube-nocookie.com/embed/yhuc5owPjtw" title="Video" loading="lazy" allow="autoplay; fullscreen; encrypted-media; picture-in-picture" allowfullscreen></iframe></div><p class="tipo">Entrevista · YouTube · Escuela de Psicología UC</p><h3><a href="https://www.youtube.com/watch?v=yhuc5owPjtw">Los jóvenes son el grupo más afectado por la soledad según la Encuesta Bicentenario UC</a></h3><p class="autor">Escuela de Psicología UC</p><p class="r">Especialistas de la Universidad Católica comentan por qué los jóvenes chilenos aparecen como el grupo que más se siente solo y qué factores lo explican.</p></div>
+    <div class="recurso"><div class="video"><iframe src="https://www.youtube-nocookie.com/embed/UYCtuDEdTGc" title="Video" loading="lazy" allow="autoplay; fullscreen; encrypted-media; picture-in-picture" allowfullscreen></iframe></div><p class="tipo">Nota · YouTube · ADN Chile</p><h3><a href="https://www.youtube.com/watch?v=UYCtuDEdTGc">Una de cada cuatro personas entre 30 y 39 años en Chile se siente sola</a></h3><p class="autor">ADN Chile</p><p class="r">Una nota sobre el Termómetro de la Salud Mental Achs-UC. Sirve para entender cómo se mide la soledad en Chile y por qué afecta tanto a los adultos jóvenes.</p></div>
+    <div class="recurso"><div class="video"><iframe src="https://embed.ted.com/talks/lang/es/gerine_lodder_what_you_don_t_know_about_adolescent_loneliness" title="Charla TED" loading="lazy" allow="autoplay; fullscreen; encrypted-media" allowfullscreen></iframe></div><p class="tipo">Charla · TEDx · en inglés</p><h3><a href="https://www.ted.com/talks/gerine_lodder_what_you_don_t_know_about_adolescent_loneliness?language=es">Lo que no sabes sobre la soledad adolescente</a></h3><p class="autor">Gerine Lodder</p><p class="r">Una investigadora que estudia la soledad en la adolescencia explica por qué no existe una solución única y qué sirve para acompañar a un joven que se siente solo.</p></div>
+    <div class="recurso"><div class="video"><iframe src="https://embed.ted.com/talks/lang/es/jonny_sun_you_are_not_alone_in_your_loneliness" title="Charla TED" loading="lazy" allow="autoplay; fullscreen; encrypted-media" allowfullscreen></iframe></div><p class="tipo">Charla · TED · subtítulos en español</p><h3><a href="https://www.ted.com/talks/jonny_sun_you_are_not_alone_in_your_loneliness?language=es">No estamos solos en nuestra soledad</a></h3><p class="autor">Jonny Sun</p><p class="r">Un escritor e ilustrador cuenta su propia experiencia con la soledad y cómo mostrarse vulnerable le permitió conectar con otros. Útil para conversar con un adolescente.</p></div>
     <h3 class="sub">Estudios e informes</h3>
-    <div class="recurso lectura"><a class="mini tipo-txt" style="background:#123F2B" href="https://observatorio.defensorianinez.cl/wp-content/uploads/2025/04/Diagnostico-2025-Defensoria-Ninez-03-04-2025.pdf">Defensoría<small>2025</small></a><div><p class="tipo">Informe · 2025</p><h4><a href="https://observatorio.defensorianinez.cl/wp-content/uploads/2025/04/Diagnostico-2025-Defensoria-Ninez-03-04-2025.pdf">Diagnóstico sobre la situación de los derechos de niños, niñas y adolescentes</a></h4><p class="autor">Defensoría de la Niñez</p><p class="r">Incluye los resultados del estudio de opinión con escolares de 1° básico a IV medio, con los cambios en la sensación de soledad entre 2019 y 2024.</p></div></div>
-    <div class="recurso lectura"><a class="mini tipo-txt" style="background:#2459C4" href="https://www.oecd.org/en/publications/pisa-2022-results-volume-i-and-ii-country-notes_ed6fbcc5-en/chile_d038b73d-en.html">OCDE<small>2023</small></a><div><p class="tipo">Nota de país · en inglés</p><h4><a href="https://www.oecd.org/en/publications/pisa-2022-results-volume-i-and-ii-country-notes_ed6fbcc5-en/chile_d038b73d-en.html">PISA 2022: resultados de Chile</a></h4><p class="autor">OCDE</p><p class="r">Resume los resultados de los estudiantes chilenos, incluido su sentido de pertenencia y la soledad en el colegio, comparados con el resto de los países.</p></div></div>
-    <div class="recurso lectura"><a class="mini tipo-txt" style="background:#B8321D" href="https://www.who.int/groups/commission-on-social-connection">OMS<small>2025</small></a><div><p class="tipo">Informe · 2025 · en inglés</p><h4><a href="https://www.who.int/groups/commission-on-social-connection">From loneliness to social connection</a></h4><p class="autor">Comisión sobre Conexión Social, Organización Mundial de la Salud</p><p class="r">El informe mundial más completo sobre soledad y aislamiento, con datos por edad y una hoja de ruta para enfrentarlos.</p></div></div>
-    <div class="recurso lectura"><a class="mini tipo-txt" style="background:#151515" href="https://doi.org/10.1016/j.adolescence.2021.06.006">Journal of Adolescence<small>2021</small></a><div><p class="tipo">Artículo académico · 2021 · en inglés</p><h4><a href="https://doi.org/10.1016/j.adolescence.2021.06.006">Worldwide increases in adolescent loneliness</a></h4><p class="autor">Jean Twenge, Jonathan Haidt y otros</p><p class="r">El estudio que mostró el alza de la soledad escolar en casi todos los países de PISA entre 2012 y 2018, Chile incluido.</p></div></div>
+    <div class="recurso lectura"><a class="mini tipo-txt" style="background:#123F2B" href="https://observatorio.defensorianinez.cl/wp-content/uploads/2025/04/Diagnostico-2025-Defensoria-Ninez-03-04-2025.pdf">Defensoría<small>2025</small></a><div><p class="tipo">Informe · 2025</p><h3><a href="https://observatorio.defensorianinez.cl/wp-content/uploads/2025/04/Diagnostico-2025-Defensoria-Ninez-03-04-2025.pdf">Diagnóstico sobre la situación de los derechos de niños, niñas y adolescentes</a></h3><p class="autor">Defensoría de la Niñez</p><p class="r">Incluye los resultados del estudio de opinión con escolares de 1° básico a IV medio, con los cambios en la sensación de soledad entre 2019 y 2024.</p></div></div>
+    <div class="recurso lectura"><a class="mini tipo-txt" style="background:#2459C4" href="https://www.oecd.org/en/publications/pisa-2022-results-volume-i-and-ii-country-notes_ed6fbcc5-en/chile_d038b73d-en.html">OCDE<small>2023</small></a><div><p class="tipo">Nota de país · en inglés</p><h3><a href="https://www.oecd.org/en/publications/pisa-2022-results-volume-i-and-ii-country-notes_ed6fbcc5-en/chile_d038b73d-en.html">PISA 2022: resultados de Chile</a></h3><p class="autor">OCDE</p><p class="r">Resume los resultados de los estudiantes chilenos, incluido su sentido de pertenencia y la soledad en el colegio, comparados con el resto de los países.</p></div></div>
+    <div class="recurso lectura"><a class="mini tipo-txt" style="background:#B8321D" href="https://www.who.int/groups/commission-on-social-connection">OMS<small>2025</small></a><div><p class="tipo">Informe · 2025 · en inglés</p><h3><a href="https://www.who.int/groups/commission-on-social-connection">From loneliness to social connection</a></h3><p class="autor">Comisión sobre Conexión Social, Organización Mundial de la Salud</p><p class="r">El informe mundial más completo sobre soledad y aislamiento, con datos por edad y una hoja de ruta para enfrentarlos.</p></div></div>
+    <div class="recurso lectura"><a class="mini tipo-txt" style="background:#151515" href="https://doi.org/10.1016/j.adolescence.2021.06.006">Journal of Adolescence<small>2021</small></a><div><p class="tipo">Artículo académico · 2021 · en inglés</p><h3><a href="https://doi.org/10.1016/j.adolescence.2021.06.006">Worldwide increases in adolescent loneliness</a></h3><p class="autor">Jean Twenge, Jonathan Haidt y otros</p><p class="r">El estudio que mostró el alza de la soledad escolar en casi todos los países de PISA entre 2012 y 2018, Chile incluido.</p></div></div>
   </section>
 
   <section class="parte" id="p7">
     <h2>Organizaciones que trabajan en esto</h2>
     <p>Hay personas que ya están trabajando en esto. Conoce lo que hacen y, si quieres hacer más, súmate.</p>
     <div class="orgs">
-      <a href="https://www.paralaconfianza.org"><img src="https://www.google.com/s2/favicons?domain=paralaconfianza.org&sz=64" alt=""><div><h4>Fundación para la Confianza</h4><p>Opera Línea Libre, un canal de apoyo psicológico por teléfono y chat para niños, niñas y jóvenes.</p><span>paralaconfianza.org</span></div></a>
-      <a href="https://www.fundacionjoseignacio.org"><img src="https://www.google.com/s2/favicons?domain=fundacionjoseignacio.org&sz=64" alt=""><div><h4>Fundación José Ignacio</h4><p>Prevención del suicidio y promoción de la salud mental en jóvenes, con talleres para colegios y familias.</p><span>fundacionjoseignacio.org</span></div></a>
-      <a href="https://www.guiasyscoutschile.cl"><img src="https://www.google.com/s2/favicons?domain=guiasyscoutschile.cl&sz=64" alt=""><div><h4>Asociación de Guías y Scouts de Chile</h4><p>Grupos para niños y jóvenes en todo el país, que buscan dirigentes adultos voluntarios.</p><span>guiasyscoutschile.cl</span></div></a>
-      <a href="https://www.injuv.gob.cl"><img src="https://www.google.com/s2/favicons?domain=injuv.gob.cl&sz=64" alt=""><div><h4>Instituto Nacional de la Juventud</h4><p>Programas de voluntariado y participación para jóvenes de 15 a 29 años.</p><span>injuv.gob.cl</span></div></a>
+      <a href="https://www.paralaconfianza.org"><img src="https://www.google.com/s2/favicons?domain=paralaconfianza.org&sz=64" alt=""><div><h3>Fundación para la Confianza</h3><p>Opera Línea Libre, un canal de apoyo psicológico por teléfono y chat para niños, niñas y jóvenes.</p><span>paralaconfianza.org</span></div></a>
+      <a href="https://www.fundacionjoseignacio.org"><img src="https://www.google.com/s2/favicons?domain=fundacionjoseignacio.org&sz=64" alt=""><div><h3>Fundación José Ignacio</h3><p>Prevención del suicidio y promoción de la salud mental en jóvenes, con talleres para colegios y familias.</p><span>fundacionjoseignacio.org</span></div></a>
+      <a href="https://www.guiasyscoutschile.cl"><img src="https://www.google.com/s2/favicons?domain=guiasyscoutschile.cl&sz=64" alt=""><div><h3>Asociación de Guías y Scouts de Chile</h3><p>Grupos para niños y jóvenes en todo el país, que buscan dirigentes adultos voluntarios.</p><span>guiasyscoutschile.cl</span></div></a>
+      <a href="https://www.injuv.gob.cl"><img src="https://www.google.com/s2/favicons?domain=injuv.gob.cl&sz=64" alt=""><div><h3>Instituto Nacional de la Juventud</h3><p>Programas de voluntariado y participación para jóvenes de 15 a 29 años.</p><span>injuv.gob.cl</span></div></a>
     </div>
   </section>
 
