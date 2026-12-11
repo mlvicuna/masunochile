@@ -1,0 +1,371 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Edadismo · Minga Social</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@500;600;700;800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+<style>
+:root{--coral:#F0503A; --oscuro:#123F2B; --negro:#151515; --crema:#FBF6EC; --lila:#B8A4F2; --helecho:#70B865; --gris:#5b5750; --coral-txt:#B8321D; --linea:#e4dccb;
+  --f-ui:'Archivo',system-ui,sans-serif; --f-texto:'Source Serif 4',Georgia,serif}
+*{box-sizing:border-box}
+body{margin:0; background:var(--crema); color:var(--negro); font:400 20px/1.65 var(--f-texto); -webkit-font-smoothing:antialiased}
+a{color:inherit}
+.barra{display:flex; align-items:center; justify-content:space-between; padding:18px clamp(20px,4vw,48px); border-bottom:1px solid var(--linea)}
+.marca{font:400 24px/1 'Anton',sans-serif; color:var(--coral); letter-spacing:.02em; text-transform:uppercase; text-decoration:none}
+.nav{display:flex; gap:24px; font:600 15px/1 var(--f-ui)}
+.nav a{text-decoration:none}
+.col{max-width:680px; margin:0 auto; padding:0 22px}
+.cab{padding:clamp(48px,7vw,96px) 0 36px}
+.ruta{font:600 14px/1.4 var(--f-ui); color:var(--gris); margin:0 0 22px}
+.ruta a{text-decoration:none; color:var(--oscuro)}
+h1{font:800 clamp(38px,5.2vw,60px)/1.05 var(--f-ui); letter-spacing:-.025em; margin:0 0 26px; text-wrap:balance}
+.entrada{font:400 clamp(21px,2vw,24px)/1.5 var(--f-texto); color:#2b2824; margin:0 0 28px}
+.meta{font:500 14px/1.5 var(--f-ui); color:var(--gris); margin:0; padding-top:18px; border-top:1px solid var(--linea)}
+figure.foto{margin:0 auto 12px; max-width:1100px; padding:0 22px}
+figure.foto img{width:100%; aspect-ratio:16/8; object-fit:cover; display:block}
+figure.foto figcaption{font:500 14px/1.5 var(--f-ui); color:var(--gris); margin-top:10px}
+.indice{margin:56px 0 8px; padding:22px 0; border-top:2px solid var(--negro); border-bottom:1px solid var(--linea); font:600 16px/1.5 var(--f-ui)}
+.indice p{margin:0 0 10px; font:italic 400 18px/1.2 var(--f-texto); color:var(--gris)}
+.indice ol{margin:0; padding-left:22px}
+.indice a{text-decoration:none}
+.indice a:hover{text-decoration:underline}
+section.parte{padding-top:64px}
+h2{font:700 clamp(27px,3vw,34px)/1.15 var(--f-ui); letter-spacing:-.02em; margin:0 0 22px; text-wrap:balance}
+h2:has(.n){display:flex; align-items:center; gap:.42em; font-size:clamp(30px,3.6vw,42px); line-height:1.08}
+h2 .n{flex:none; font:400 1.5em/1 'Anton',Impact,sans-serif; color:var(--coral); letter-spacing:0; padding-right:.36em; border-right:3px solid currentColor}
+h3{font:700 21px/1.3 var(--f-ui); letter-spacing:-.01em; margin:40px 0 10px}
+p{margin:0 0 22px}
+sup a{font:700 12px/1 var(--f-ui); color:var(--coral-txt); text-decoration:none; padding:0 1px}
+.grafico{margin:34px 0 34px; padding:24px 0; border-top:1px solid var(--linea); border-bottom:1px solid var(--linea)}
+.grafico h4{font:700 16px/1.35 var(--f-ui); margin:0 0 18px}
+.barras{display:grid; grid-template-columns:repeat(4,1fr); gap:18px; align-items:end; height:190px}
+.barras div{display:flex; flex-direction:column; justify-content:flex-end; height:100%}
+.barras span{display:block; background:var(--coral); opacity:.45}
+.barras div:last-child span{opacity:1}
+.barras.dos{grid-template-columns:repeat(2,1fr); max-width:460px}
+.barras b{font:700 26px/1 var(--f-ui); margin-bottom:8px}
+.barras i{font:500 14px/1 var(--f-ui); font-style:normal; color:var(--gris); margin-top:8px}
+.grafico small{display:block; font:500 13px/1.45 var(--f-ui); color:var(--gris); margin-top:16px}
+blockquote{margin:40px 0; padding:0 0 0 24px; border-left:3px solid var(--coral)}
+blockquote p{font:400 italic 24px/1.45 var(--f-texto); margin:0 0 12px}
+blockquote footer{font:500 14px/1.45 var(--f-ui); color:var(--gris)}
+.tuyo{background:var(--oscuro); color:#fff; margin-top:72px; padding:clamp(56px,7vw,88px) 0}
+.tuyo h2 .n{color:var(--helecho)}
+.tuyo p{color:#eef2ee}
+.tuyo blockquote{border-left-color:var(--helecho)}
+.tuyo blockquote p{color:#fff}
+.tuyo blockquote footer{color:#c9d6cc}
+.tuyo sup a{color:var(--helecho)}
+.preguntas{list-style:none; margin:40px 0 0; padding:0; border-top:1px solid rgba(255,255,255,.2)}
+.preguntas li{font:600 clamp(22px,2.4vw,27px)/1.35 var(--f-ui); letter-spacing:-.01em; padding:22px 0; border-bottom:1px solid rgba(255,255,255,.2)}
+.circulos{margin-top:8px}
+.circulos{position:relative}
+.circulos{--col:64px}
+.circulo{position:relative; display:grid; grid-template-columns:var(--col) 1fr; column-gap:22px; padding:0 0 40px}
+.circulo>*{grid-column:2}
+.circulo::before{content:""; grid-column:1; grid-row:1 / span 9; justify-self:center; align-self:start; margin-top:2px; width:var(--d,16px); height:var(--d,16px); border-radius:50%; border:2px solid var(--coral); background:var(--crema); position:relative; z-index:1}
+.circulo:not(:last-child)::after{content:""; position:absolute; left:calc(var(--col) / 2 - 1px); top:calc(var(--d,16px) + 4px); bottom:0; width:2px; background:var(--linea)}
+.circulo:nth-child(1){--d:14px}.circulo:nth-child(2){--d:22px}.circulo:nth-child(3){--d:30px}.circulo:nth-child(4){--d:38px}.circulo:nth-child(5){--d:46px}.circulo:nth-child(6){--d:54px}.circulo:nth-child(n+7){--d:60px}
+.circulo:last-child::before{background:var(--coral)}
+@media (max-width:600px){.circulos{--col:40px}.circulo{column-gap:12px}.circulo:nth-child(n+4){--d:34px}}
+.circulo .donde{font:italic 400 18px/1.2 var(--f-texto); color:var(--coral-txt); margin:0 0 6px}
+.circulo h3{margin:0 0 10px; font-size:24px}
+.circulo p:last-child{margin-bottom:0}
+.org{display:flex; gap:10px; flex-wrap:wrap; margin-top:16px}
+.org a{font:600 15px/1 var(--f-ui); border:1.5px solid var(--negro); border-radius:999px; padding:10px 16px; text-decoration:none}
+.nosabe{background:#f3ecdd; padding:30px 28px; margin-top:28px}
+.nosabe p:last-child{margin:0}
+.profundizar{margin-top:72px}
+.profundizar h3.sub{font:italic 400 22px/1.2 var(--f-texto); color:var(--negro); margin:44px 0 4px; padding-bottom:10px; border-bottom:1px solid var(--linea)}
+.recurso{padding:24px 0; border-bottom:1px solid var(--linea)}
+.recurso:first-of-type{border-top:2px solid var(--negro)}
+.recurso .tipo{font:600 14px/1.4 var(--f-ui); color:var(--gris); margin:0 0 6px}
+.recurso h4{font:700 20px/1.3 var(--f-ui); letter-spacing:-.01em; margin:0 0 4px}
+.recurso h4 a{text-decoration:none} .recurso h4 a:hover{text-decoration:underline}
+.recurso .autor{font:500 15px/1.4 var(--f-ui); margin:0 0 10px}
+.recurso p.r{font-size:18px; margin:0}
+.orgs{margin-top:8px}
+.orgs a{display:flex; gap:18px; align-items:flex-start; padding:22px 0; border-bottom:1px solid var(--linea); text-decoration:none}
+.orgs a:first-child{border-top:2px solid var(--negro)}
+.orgs img{width:44px; height:44px; border-radius:50%; background:#fff; border:1px solid var(--linea); padding:8px; flex:none}
+.orgs h4{font:700 20px/1.3 var(--f-ui); margin:0 0 4px}
+.orgs p{font-size:18px; margin:0 0 6px}
+.orgs span{font:600 14px/1 var(--f-ui); color:var(--coral-txt)}
+.orgs a:hover h4{text-decoration:underline}
+.video{position:relative; aspect-ratio:16/9; background:#000; margin:0 0 16px}
+.video iframe{position:absolute; inset:0; width:100%; height:100%; border:0}
+.recurso.lectura{display:flex; gap:20px; align-items:flex-start}
+.mini{flex:none; width:120px; height:90px; object-fit:cover; border:1px solid var(--linea); background:#fff; display:block}
+.mini.tipo-txt{display:flex; flex-direction:column; justify-content:space-between; padding:10px; font:700 13px/1.2 var(--f-ui); color:#fff; text-decoration:none}
+.mini.tipo-txt small{font:600 11px/1.2 var(--f-ui); opacity:.85}
+@media (max-width:640px){.mini{width:88px; height:68px}}
+.ayuda{font:500 16px/1.5 var(--f-ui); border-top:2px solid var(--negro); padding-top:20px; margin-top:64px}
+.ayuda b{font-weight:700}
+.ayuda p{margin:0 0 8px}
+.notas{font:400 15px/1.55 var(--f-ui); color:#3a3631; margin-top:56px; padding:28px 0 96px; border-top:1px solid var(--linea)}
+.notas h2{font-size:20px; margin-bottom:16px}
+.notas ol{padding-left:22px; margin:0}
+.notas li{margin-bottom:8px}
+@media (max-width:640px){body{font-size:18px} .nav{gap:16px; font-size:14px} .nav .nb{display:none} figure.foto{padding:0} figure.foto figcaption{padding:0 22px} .barras{height:150px}}
+</style>
+</head>
+<body>
+<header class="barra"><a class="marca" href="../#/">Minga Social</a><nav class="nav"><a href="../#/temas">Desafíos</a><a href="../#/noticias">Noticias</a><a class="nb" href="../#/buscar">Buscar</a></nav></header>
+
+<main>
+<div class="col cab">
+  <p class="ruta"><a href="../#/area/mayores">Personas mayores</a> · Desafío</p>
+  <h1>Edadismo: la imagen que tenemos de la vejez</h1>
+  <p class="entrada">La mayoría de los chilenos cree que las personas mayores no pueden valerse por sí mismas, aunque casi ocho de cada diez son totalmente autovalentes. Esa imagen equivocada pesa en el trato diario, en el trabajo y en la salud, tanto de quienes la reciben como de quienes la cargan sin saberlo.</p>
+</div>
+
+<figure class="foto"><img src="https://images.pexels.com/photos/5710527/pexels-photo-5710527.jpeg?auto=compress&cs=tinysrgb&w=1800" style="object-position:55% 35%" alt="Hombre mayor en su casa"><figcaption>El 78% de las personas mayores en Chile se vale completamente por sí misma.</figcaption></figure>
+
+<div class="col">
+  <nav class="indice" aria-label="En este desafío"><p>En este desafío</p><ol>
+    <li><a href="#p1">Lo que está pasando</a></li>
+    <li><a href="#p2">Lo que muestra la evidencia</a></li>
+    <li><a href="#p3">Por qué también es asunto tuyo</a></li>
+    <li><a href="#p4">Cómo hacerse cargo</a></li>
+    <li><a href="#p5">Lo que todavía no sabemos</a></li>
+    <li><a href="#p6">Para profundizar</a></li>
+    <li><a href="#p7">Organizaciones que trabajan en esto</a></li>
+  </ol></nav>
+
+  <section class="parte" id="p1">
+    <h2><span class="n">1</span>Lo que está pasando</h2>
+    <h3>Qué es el edadismo</h3>
+    <p>La Organización Mundial de la Salud llama edadismo a lo que ocurre «cuando la edad se utiliza para categorizar y dividir a las personas provocando daños, desventajas e injusticias». Tiene tres caras: lo que pensamos de alguien por su edad, lo que sentimos y cómo actuamos. En el mundo, una de cada dos personas tiene actitudes edadistas.<sup><a href="#n1">1</a></sup></p>
+    <p>Aparece en tres lugares. En las reglas, cuando un trámite, un seguro o un trabajo pone un tope de edad sin razón. En el trato entre personas. Y dentro de cada uno, cuando una persona mayor termina creyendo lo que los demás piensan de ella. En Chile también se le dice «viejismo».<sup><a href="#n2">2</a></sup></p>
+    <h3>Lo que creemos y lo que es</h3>
+    <p>En Chile se mide desde 2008 con la Encuesta de Inclusión y Exclusión Social de las Personas Mayores, de SENAMA y la Universidad de Chile, que le pregunta a toda la población qué piensa de la vejez. Su última ronda muestra una distancia grande entre lo que creemos y lo que es.<sup><a href="#n3">3</a></sup></p>
+    <div class="grafico" role="img" aria-label="41,3% cree que las personas mayores pueden valerse por sí mismas; 78% de ellas es totalmente autovalente">
+      <h4>Personas mayores que pueden valerse por sí mismas</h4>
+      <div class="barras dos">
+        <div><b>41%</b><span style="height:41.3%"></span><i>Lo que cree la población</i></div>
+        <div><b>78%</b><span style="height:78%"></span><i>Lo que muestran los datos</i></div>
+      </div>
+      <small>Encuesta de Inclusión y Exclusión Social de las Personas Mayores, 2025.<sup><a href="#n3">3</a></sup></small>
+    </div>
+    <p>La distancia es mayor entre los más jóvenes: el 71,7% de quienes tienen entre 18 y 25 años cree que la mayoría de las personas mayores no puede valerse por sí misma.<sup><a href="#n4">4</a></sup> La idea ha retrocedido algo, porque en 2017 la compartía el 68% de toda la población, pero sigue siendo mayoritaria.<sup><a href="#n3">3</a></sup> Los datos dicen otra cosa: el 85,8% de las personas mayores no tiene ninguna dependencia, y solo el 4,3% tiene dependencia severa.<sup><a href="#n5">5</a></sup></p>
+    <p>Comparado con otros países, el prejuicio chileno es alto. En la Encuesta Mundial de Valores, el 18% de los chilenos dijo que las personas mayores son una carga para la sociedad, frente al 8% en Estados Unidos y el 9% en Brasil, y el 28% dijo que es poco probable que se las vea como competentes, la cifra más alta de los siete países comparados.<sup><a href="#n2">2</a></sup></p>
+    <h3>Una vejez que se anticipa con miedo</h3>
+    <p>El miedo es la emoción más mencionada al pensar en la propia vejez (35,3%), y llega al 42,5% entre quienes tienen 26 a 39 años. Entre las personas de 60 años o más, en cambio, predomina la tranquilidad (42,7%), y el miedo baja a 21,7%. Quienes todavía no son mayores temen más a la vejez que quienes ya la viven.<sup><a href="#n4">4</a></sup></p>
+    <p>El 72,3% cree que la satisfacción con la vida disminuye con los años. La tranquilidad también depende de la plata: la siente el 38,3% de quienes dicen que su ingreso les alcanza y el 23,3% de quienes tienen dificultades.<sup><a href="#n4">4</a></sup></p>
+    <h3>Dónde se vive</h3>
+    <p>El 84,4% de los chilenos cree que las personas mayores están algo o muy marginadas. Lo ven distinto según la edad: entre las personas de 60 años o más, el 53% las ve muy marginadas; entre los más jóvenes, el 21%.<sup><a href="#n3">3</a></sup></p>
+    <p>Las propias personas mayores cuentan dónde lo sienten. En 2019, el 33% dijo haber recibido un trato injusto por su edad en consultorios, hospitales o centros de salud; el 24%, en servicios públicos o municipios; el 17%, en su barrio, y el 12%, en su propia familia. Desde 2010 la proporción subió siete puntos. Entre las personas de 80 años o más, un tercio dice que otros toman por ellas las decisiones importantes de su vida, y esa pérdida de autonomía es mayor entre quienes tienen menos estudios.<sup><a href="#n2">2</a></sup> De las personas de 60 a 69 años que se han sentido discriminadas, el 35,5% lo atribuye a su edad; entre las mujeres mayores, el 46,9%.<sup><a href="#n6">6</a></sup></p>
+    <h3>En el trabajo</h3>
+    <p>El 31,5% de las personas de 60 años o más trabaja: el 44,6% de los hombres y el 20,9% de las mujeres. Su desempleo es bajo, 5% frente al 16% de los jóvenes, pero cuando pierden el trabajo tardan en promedio 9,7 meses en volver a encontrar uno, y las mujeres, 12,6 meses. Casi la mitad de las que trabajan lo hace en la informalidad (45,8%).<sup><a href="#n7">7</a></sup></p>
+    <p>Lo saben quienes están cerca de jubilar. Entre las personas de 55 a 74 años, el 76% cree que hoy es difícil para una persona mayor encontrar trabajo, y el 70%, que las empresas prefieren contratar jóvenes.<sup><a href="#n8">8</a></sup> El desempleo bajo no muestra que no haya discriminación: muchas personas mayores simplemente dejan de buscar un trabajo formal o vuelven a trabajar por su cuenta.</p>
+    <h3>En la pantalla</h3>
+    <p>En 2019, el 57% de las personas de 60 años o más decía que en la televisión no aparecen personas de su edad; en 2008 lo decía el 43%.<sup><a href="#n9">9</a></sup> Son, sin embargo, su público principal: las personas de más de 50 años son el 65% de la audiencia de la televisión abierta y la ven más de cuatro horas y media al día.<sup><a href="#n10">10</a></sup> Durante la pandemia, cuando dominaron las imágenes de fragilidad y riesgo, la proporción de personas mayores que percibía una mala imagen de la vejez en los medios subió de 35% a 69%.<sup><a href="#n11">11</a></sup></p>
+    <h3>En lo digital</h3>
+    <p>Solo el 42% de las personas mayores usa internet: el 58% entre los 60 y 69 años y el 13% desde los 80. El 89% tiene celular, pero solo la mitad tiene un teléfono inteligente. Entre quienes tienen más estudios, cerca del 80% usa internet; entre quienes solo tienen educación básica, el 21%.<sup><a href="#n12">12</a></sup> Siete de cada diez hogares sin internet tienen como jefe a una persona mayor, y la razón más frecuente para no tenerlo es no saber usarlo.<sup><a href="#n13">13</a></sup></p>
+  </section>
+
+  <section class="parte" id="p2">
+    <h2><span class="n">2</span>Lo que muestra la evidencia</h2>
+    <h3>Lo que le hace a la salud</h3>
+    <p>La imagen que tenemos de la vejez no se queda en una opinión. En un estudio que siguió durante hasta 23 años a 660 personas de 50 años o más en Ohio, quienes tenían una visión más positiva de su propio envejecimiento vivieron en promedio 7,5 años más, aun considerando su edad, su salud, su nivel socioeconómico y si se sentían solos.<sup><a href="#n14">14</a></sup> La OMS estima que el edadismo explica 6,3 millones de casos de depresión en el mundo.<sup><a href="#n1">1</a></sup></p>
+    <p>La OMS describe tres vías por las que el prejuicio enferma. Los estereotipos negativos aumentan el estrés. Una imagen negativa de la propia edad lleva a cuidarse menos, por ejemplo a no seguir las indicaciones de los remedios. Y esas imágenes se asocian, décadas después, a cambios en el cerebro.<sup><a href="#n1">1</a></sup> El prejuicio también llega a la consulta: en el 85% de 149 estudios revisados en el mundo, la edad determinaba quién recibía ciertos tratamientos o procedimientos médicos.<sup><a href="#n15">15</a></sup> En Chile, durante la pandemia, el 65% de las personas mayores que se sintieron tratadas como vulnerables solo por su edad dijo estar insatisfecha con su vida.<sup><a href="#n2">2</a></sup></p>
+    <h3>Cuando el prejuicio se vuelve propio</h3>
+    <p>El mecanismo es conocido: los estereotipos que aprendemos de jóvenes se vuelven contra nosotros cuando envejecemos. En Chile se ve en las respuestas de las propias personas mayores. El 65% está de acuerdo con que la mayoría de las personas de su edad «comienza a tener un considerable deterioro de su memoria», el 54% cree que tienen discapacidades que las hacen depender de los demás y otro 54%, que se aíslan de su entorno. Esa visión es más fuerte entre las de más edad y las que tienen menos estudios.<sup><a href="#n16">16</a></sup></p>
+    <blockquote><p>Cuando eres joven y tienes un concepto de lo que es la vejez que está poblado de prejuicios y de imágenes erróneas, cuando llegas a esa etapa de la vida y arrastras esas imágenes y representaciones, se produce el fenómeno de la profecía autocumplida.</p><footer>Susana González, gerontopsiquiatra, Universidad Católica<sup><a href="#n2">2</a></sup></footer></blockquote>
+    <h3>La ayuda que resta</h3>
+    <p>Muchas veces el edadismo llega con buenas intenciones. Los estudios sobre la brecha digital lo describen en una frase que casi todos hemos dicho alguna vez: «no puede hacerlo, se lo hago yo». Esa ayuda, repetida, termina convenciendo a la persona mayor de que no puede, y la brecha crece por los dos lados: por la sobreprotección de los demás y por la autoexclusión.<sup><a href="#n12">12</a></sup> Por eso la brecha ya no es de acceso, porque casi nueve de cada diez hogares tienen internet, sino de práctica y de confianza.<sup><a href="#n12">12</a></sup></p>
+    <blockquote><p>Detrás de todas las acciones edadistas o bien de la discriminación por edad, hay una imagen fija de un sujeto, en este caso de la persona mayor, y muchos prejuicios.</p><footer>Paulina Osorio, antropóloga, Universidad de Chile<sup><a href="#n2">2</a></sup></footer></blockquote>
+    <h3>Lo que lo reduce</h3>
+    <p>La evidencia también dice qué funciona. Una revisión de 63 estudios concluyó que lo que más cambia las actitudes es combinar información con contacto real entre generaciones.<sup><a href="#n17">17</a></sup> La OMS llega a la misma conclusión: junto con la educación, las actividades intergeneracionales están entre las pocas estrategias con evidencia contra el edadismo.<sup><a href="#n1">1</a></sup> En Chile, experiencias locales de encuentros entre universitarios o escolares y personas mayores han mostrado cambios en los estereotipos de los jóvenes, aunque son estudios pequeños y no evaluaciones nacionales.<sup><a href="#n18">18</a></sup> «La mejor manera de combatir los prejuicios es a través de la experiencia», resume Susana González.<sup><a href="#n2">2</a></sup></p>
+  </section>
+</div>
+
+<section class="parte tuyo" id="p3">
+  <div class="col">
+    <h2><span class="n">3</span>Por qué también es asunto tuyo</h2>
+    <p>El edadismo es la única forma de discriminación que, con suerte, todos vamos a vivir desde el otro lado. La esperanza de vida en Chile pasó de 74,6 años en 1992 a 81,8 en 2026, y se proyecta en 86,1 para 2050.<sup><a href="#n19">19</a></sup> Chile está además entre los países de América Latina donde más años se vive después de los 60.<sup><a href="#n20">20</a></sup> La imagen de la vejez que cargamos hoy es la que vamos a tener de nosotros mismos dentro de unas décadas, y por lo que muestran los estudios, también va a influir en cuánto y cómo vivamos.</p>
+    <p>Mientras tanto, nos perdemos mucho. El 68,5% de los chilenos cree que los aportes de las personas mayores se aprovechan poco o nada.<sup><a href="#n3">3</a></sup> Ese aporte existe aunque no se vea: el trabajo no pagado de las personas mayores, sobre todo cuidar nietos, parejas y padres, equivale al 4,5% del PIB ampliado, más que el transporte o los servicios financieros. Las mujeres mayores aportan el 70% de ese valor.<sup><a href="#n21">21</a></sup> Más de un tercio de los hogares chilenos (36,3%) tiene a una persona mayor como jefa de hogar, y en la pandemia los hogares donde convivían varias generaciones con una persona mayor fueron los que menos problemas tuvieron para alimentarse.<sup><a href="#n2">2</a></sup></p>
+    <p>Y lo sabemos. El 84% de los chilenos cree que el país está poco o nada preparado para el envejecimiento de su población; en 2008 lo pensaba el 59,5%. La mitad (50,8%) espera que las próximas generaciones tengan cada vez menos apoyo de sus familias.<sup><a href="#n3">3</a></sup> Es una preocupación compartida por casi todos, y también una pregunta sobre lo que cada uno está dispuesto a cambiar.</p>
+    <h3>Una vida más larga que todavía no se ve</h3>
+    <p>Las personas de 50 años o más ya son el 31% de la población, unos 6,5 millones, y en 2050 serán el 42,5%.<sup><a href="#n22">22</a></sup> En Ñuble son el 37% y en Tarapacá, el 24%.<sup><a href="#n23">23</a></sup> Trabajan, consumen, emprenden y cuidan. Es lo que se ha llamado «economía plateada». Sin embargo, el 85% de las empresas chilenas no ha desarrollado productos ni servicios pensados para personas mayores,<sup><a href="#n24">24</a></sup> y el 58% de los consumidores cree que ninguna marca se preocupa por ellas.<sup><a href="#n25">25</a></sup> Es la misma imagen de la vejez, vista desde otro lado: como un gasto y no como una etapa de la vida en la que se sigue haciendo.</p>
+    <blockquote><p>Por evitar lo que no nos gusta de la vejez nos perdemos la posibilidad de conocer lo que podrían aportarnos.</p><footer>Daniela Thumala, psicogerontóloga, Universidad de Chile<sup><a href="#n26">26</a></sup></footer></blockquote>
+    <ul class="preguntas">
+      <li>¿Qué sabe hacer la persona mayor más cercana a ti que tú no sabes?</li>
+      <li>¿Cuándo fue la última vez que le pediste consejo a alguien de más de setenta años?</li>
+      <li>¿Cómo te gustaría que te hablaran, y quién decidiera por ti, cuando tengas ochenta?</li>
+    </ul>
+  </div>
+</section>
+
+<div class="col">
+  <section class="parte" id="p4">
+    <h2><span class="n">4</span>Cómo hacerse cargo</h2>
+    <p>El edadismo vive en gestos pequeños y repetidos, y por eso se combate en el mismo lugar: en cómo hablamos, en cómo ayudamos y en a quién escuchamos. Lo que más cambia la imagen de la vejez es conocer de cerca a personas mayores.</p>
+    <div class="circulos">
+      <div class="circulo">
+        <p class="donde">En tu familia</p>
+        <h3>Enseñar en vez de hacer por ella</h3>
+        <p>Antes de resolverle algo a una persona mayor, pregúntale si quiere ayuda y cuánta. Si se trata del celular, de un trámite en línea o de una aplicación, muéstrale cómo hacerlo y deja que lo haga ella, aunque tome más tiempo. Las decisiones sobre su vida, su plata o su salud, conversadas con ella y no a sus espaldas.</p>
+      </div>
+      <div class="circulo">
+        <p class="donde">En tu forma de hablar</p>
+        <h3>Fijarse en las palabras</h3>
+        <p>Llamar «abuelito» a un desconocido, hablarle más lento o más fuerte sin que lo pida, decir que alguien «está muy bien para su edad» o reírse de la memoria de los viejos son formas cotidianas del mismo prejuicio.</p>
+        <blockquote><p>Considerar que la vejez que no se nota es la buena, tiene mucho de edadismo. La vejez es la vejez y hay que aprender a lidiar con ella.</p><footer>Daniela Thumala<sup><a href="#n27">27</a></sup></footer></blockquote>
+      </div>
+      <div class="circulo">
+        <p class="donde">Entre generaciones</p>
+        <h3>Pedir que te enseñe</h3>
+        <p>Una receta, un oficio, cómo era el barrio, cómo resolvió algo difícil. El contacto real entre generaciones es lo que más reduce el prejuicio, y funciona en los dos sentidos: quien enseña se siente útil y quien aprende ve a la persona detrás de la edad. «La gente joven rompe muchos prejuicios en relación a la vejez cuando está cerca de personas mayores», dice Daniela Thumala.<sup><a href="#n28">28</a></sup></p>
+      </div>
+      <div class="circulo">
+        <p class="donde">En tu trabajo</p>
+        <h3>Mirar la experiencia, no la fecha de nacimiento</h3>
+        <p>Si te toca contratar, formar equipos o elegir a quién capacitar, revisa si la edad está pesando sin que lo digas. Una persona mayor que pierde su empleo tarda casi diez meses en volver a trabajar. Equipos con personas de distintas edades permiten que la experiencia circule. Y si diseñas productos, servicios o atención de público, pregúntate si alguien de ochenta años podría usarlos sin ayuda.</p>
+      </div>
+      <div class="circulo">
+        <p class="donde">Con otros</p>
+        <h3>Sumarte a espacios entre generaciones</h3>
+        <p>Fundación Amanoz acompaña a personas mayores con voluntarios de distintas edades, y Fundación Las Rosas recibe voluntarios para compartir con quienes viven en sus residencias. Son lugares donde el prejuicio se desarma conversando.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="parte" id="p5">
+    <h2><span class="n">5</span>Lo que todavía no sabemos</h2>
+    <p>Las cifras más recientes sobre trato injusto que viven las personas mayores son de 2019: la encuesta de 2022 no repitió esas preguntas.<sup><a href="#n16">16</a></sup> El dato de dependencia real, que muestra que el 85,8% de las personas mayores no tiene ninguna, es de 2017.<sup><a href="#n5">5</a></sup> La comparación con otros países viene de una encuesta de 2014, y tampoco hay una escala estandarizada que permita medir el edadismo en Chile igual que en otros lugares.<sup><a href="#n2">2</a></sup></p>
+    <p>No hay estudios chilenos sobre si la edad pesa al decidir tratamientos médicos, ni una medición nacional de cuánto se relacionan las generaciones entre sí. Se ha publicado que solo el 21% de las personas mayores participa en actividades con personas más jóvenes, pero no se pudo confirmar en la fuente original. Y no existe una medición oficial del tamaño de la economía plateada.</p>
+    <p>Tampoco existe una estimación de cuánto cuesta el edadismo en salud en Chile. En Estados Unidos se calculó en 63.000 millones de dólares en un año, uno de cada siete dólares gastados en las ocho enfermedades más costosas de las personas mayores, con solo tres preguntas: si se sienten tratadas con menos respeto, si creen que olvidar es normal por la edad y si se sienten más inútiles al envejecer.<sup><a href="#n29">29</a></sup> Son preguntas simples que podrían sumarse a las encuestas chilenas.</p>
+    <div class="nosabe"><p>Desde junio de 2026, la Ley 21.822 reconoce el derecho a la «igualdad y no discriminación arbitraria por razones de edad en la vejez», y la discriminación por edad puede denunciarse por la vía de la Ley Zamudio. Es muy reciente, y todavía no hay datos sobre cuántas veces se ha usado.<sup><a href="#n30">30</a></sup></p></div>
+  </section>
+
+  <section class="parte profundizar" id="p6">
+    <h2>Para profundizar</h2>
+    <h3 class="sub">Charlas</h3>
+    <div class="recurso"><div class="video"><iframe src="https://embed.ted.com/talks/lang/es/ashton_applewhite_let_s_end_ageism" title="Charla TED" loading="lazy" allow="autoplay; fullscreen; encrypted-media" allowfullscreen></iframe></div><p class="tipo">TED · 11 min · subtítulos en español</p><h4><a href="https://www.ted.com/talks/ashton_applewhite_let_s_end_ageism">Acabemos con el edadismo</a></h4><p class="autor">Ashton Applewhite</p><p class="r">Una escritora muestra, con humor y datos, que la mayoría de lo que creemos sobre la vejez es falso, y que el edadismo nos afecta a todos porque todos envejecemos. Una buena entrada al tema.</p></div>
+    <div class="recurso"><div class="video"><iframe src="https://embed.ted.com/talks/lang/es/laura_carstensen_older_people_are_happier" title="Charla TED" loading="lazy" allow="autoplay; fullscreen; encrypted-media" allowfullscreen></iframe></div><p class="tipo">TED · 11 min · subtítulos en español</p><h4><a href="https://www.ted.com/talks/laura_carstensen_older_people_are_happier">Las personas mayores son más felices</a></h4><p class="autor">Laura Carstensen</p><p class="r">La directora del Centro de Longevidad de Stanford presenta investigación que contradice la idea de la vejez triste: con los años, las personas tienden a sentirse más satisfechas y a enfocarse en lo que importa. Calza con el dato chileno de que los mayores viven su edad con más tranquilidad que miedo.</p></div>
+    <h3 class="sub">Estudios e informes</h3>
+    <div class="recurso lectura"><a href="https://www.who.int/publications/i/item/9789240016866"><img class="mini" src="https://cdn.who.int/media/images/default-source/campaigns---global-campaign-to-combat-ageism/global-campaign-to-combat-ageism/ageism-report-thumb4e191f01-95bf-49ee-9749-32cc5807959d.tmb-1200v.png?sfvrsn=2295663c_3" alt="" loading="lazy"></a><div><p class="tipo">Informe · 2021 · en español</p><h4><a href="https://www.who.int/publications/i/item/9789240016866">Informe mundial sobre el edadismo</a></h4><p class="autor">OMS, ACNUDH, DAES y UNFPA</p><p class="r">El marco de referencia: qué es el edadismo, cuánto daña la salud y qué estrategias tienen evidencia. Tiene una versión resumida.</p></div></div>
+    <div class="recurso lectura"><a class="mini tipo-txt" style="background:#123F2B" href="https://observatorioenvejecimiento.uc.cl/wp-content/uploads/2021/07/Reporte-Observatorio-Edadismo.pdf">Observatorio del Envejecimiento UC<small>2021</small></a><div><p class="tipo">Reporte · 2021</p><h4><a href="https://observatorioenvejecimiento.uc.cl/wp-content/uploads/2021/07/Reporte-Observatorio-Edadismo.pdf">Imagen social de la vejez y discriminación por edad</a></h4><p class="autor">Observatorio del Envejecimiento UC-Confuturo</p><p class="r">Reúne los datos chilenos de estereotipos y discriminación, con entrevistas a especialistas. Breve y fácil de leer.</p></div></div>
+    <div class="recurso lectura"><a class="mini tipo-txt" style="background:#2459C4" href="https://pubmed.ncbi.nlm.nih.gov/12150226/">J. of Personality and Social Psychology<small>2002</small></a><div><p class="tipo">Artículo académico · 2002 · en inglés</p><h4><a href="https://pubmed.ncbi.nlm.nih.gov/12150226/">Longevity increased by positive self-perceptions of aging</a></h4><p class="autor">Becca Levy, Martin Slade, Suzanne Kunkel y Stanislav Kasl</p><p class="r">El estudio de los 7,5 años de vida. Muestra que la forma en que pensamos nuestra propia vejez tiene efectos medibles en la salud.</p></div></div>
+    <div class="recurso lectura"><a class="mini tipo-txt" style="background:#B8321D" href="https://doi.org/10.2105/AJPH.2019.305123">American Journal of Public Health<small>2019</small></a><div><p class="tipo">Revisión sistemática · 2019 · en inglés</p><h4><a href="https://doi.org/10.2105/AJPH.2019.305123">Interventions to reduce ageism against older adults: a systematic review and meta-analysis</a></h4><p class="autor">David Burnes y otros</p><p class="r">Compara 63 estudios sobre cómo reducir el edadismo y concluye que juntar información con contacto entre generaciones es lo que más funciona.</p></div></div>
+  </section>
+
+  <section class="parte" id="p7">
+    <h2>Organizaciones que trabajan en esto</h2>
+    <p>Hay personas que ya están trabajando en esto. Conoce lo que hacen y, si quieres hacer más, súmate.</p>
+    <div class="orgs">
+      <a href="https://amanoz.cl"><img src="https://www.google.com/s2/favicons?domain=amanoz.cl&sz=64" alt=""><div><h4>Fundación Amanoz</h4><p>Acompañamiento a personas mayores con voluntarios de distintas edades.</p><span>amanoz.cl</span></div></a>
+      <a href="https://www.fundacionlasrosas.cl"><img src="https://www.google.com/s2/favicons?domain=fundacionlasrosas.cl&sz=64" alt=""><div><h4>Fundación Las Rosas</h4><p>Residencias para personas mayores, con voluntariado para acompañar y compartir.</p><span>fundacionlasrosas.cl</span></div></a>
+      <a href="https://observatorioenvejecimiento.uc.cl"><img src="https://www.google.com/s2/favicons?domain=observatorioenvejecimiento.uc.cl&sz=64" alt=""><div><h4>Observatorio del Envejecimiento UC-Confuturo</h4><p>Publica reportes breves y claros sobre vejez, edadismo, trabajo y brecha digital.</p><span>observatorioenvejecimiento.uc.cl</span></div></a>
+      <a href="https://www.senama.gob.cl"><img src="https://www.google.com/s2/favicons?domain=senama.gob.cl&sz=64" alt=""><div><h4>SENAMA</h4><p>Servicio Nacional del Adulto Mayor. Coautor de la Encuesta de Inclusión y Exclusión Social y orienta sobre programas para personas mayores.</p><span>senama.gob.cl</span></div></a>
+    </div>
+  </section>
+
+  <div class="ayuda">
+    <p><b>Si una persona mayor sufre maltrato o abandono:</b> Fono Mayor de SENAMA, 800 400 035 (gratis). Emergencias, 133.</p>
+  </div>
+
+  <section class="notas" id="notas">
+    <h2>Notas y fuentes</h2>
+    <ol>
+      <li id="n1">OMS, ACNUDH, DAES y UNFPA, <i>Informe mundial sobre el edadismo</i> (2021).</li>
+      <li id="n2">Observatorio del Envejecimiento UC-Confuturo, «Imagen social de la vejez y discriminación por edad» (julio de 2021), con datos de la Encuesta Calidad de Vida en la Vejez 2019 y de la Encuesta Mundial de Valores 2014.</li>
+      <li id="n3">SENAMA y Universidad de Chile, 8ª Encuesta Nacional de Inclusión y Exclusión Social de las Personas Mayores (2025).</li>
+      <li id="n4"><i>La Tercera</i> y Radio Universidad de Chile (2025 y 2026), con datos de la 8ª Encuesta de Inclusión y Exclusión Social.</li>
+      <li id="n5">CASEN 2017, procesada por el Observatorio del Envejecimiento UC-Confuturo (2021).</li>
+      <li id="n6">CIPEM, Universidad del Desarrollo, «Buen trato a las personas mayores» (2023), con datos de la Encuesta Nacional de Discriminación 2022.</li>
+      <li id="n7">CIPEM de la Universidad del Desarrollo y Caja Los Héroes, con datos de la Encuesta Nacional de Empleo del INE (noviembre de 2025 a enero de 2026).</li>
+      <li id="n8">Centro UC Estudios de Vejez y Envejecimiento, encuesta a personas de 55 a 74 años (2018), citada por el Observatorio del Envejecimiento UC-Confuturo.</li>
+      <li id="n9">Consejo Nacional de Televisión, estudio sobre personas mayores y televisión (2019).</li>
+      <li id="n10">Consejo Nacional de Televisión, Anuario 2025 (abril de 2026).</li>
+      <li id="n11">Centro UC Estudios de Vejez y Envejecimiento (2021); Encuesta Calidad de Vida en la Vejez 2019.</li>
+      <li id="n12">Observatorio del Envejecimiento UC-Confuturo, reportes sobre uso de internet (2022 y 2024), con datos de la CASEN 2022.</li>
+      <li id="n13">Fundación País Digital (2024), con datos de la CASEN 2013-2022.</li>
+      <li id="n14">Levy, Slade, Kunkel y Kasl, «Longevity increased by positive self-perceptions of aging», <i>Journal of Personality and Social Psychology</i> (2002).</li>
+      <li id="n15">Chang, Kannoth, Levy, Wang, Lee y Levy, «Global reach of ageism on older persons’ health», <i>PLOS ONE</i> (2020).</li>
+      <li id="n16">Universidad Católica y Caja Los Andes, VI Encuesta Nacional Calidad de Vida en la Vejez (2023), con datos de 2022.</li>
+      <li id="n17">Burnes y otros, «Interventions to reduce ageism against older adults», <i>American Journal of Public Health</i> (2019).</li>
+      <li id="n18"><i>Revista Chilena de Fonoaudiología</i> 21(2) (2022); revista <i>Perspectivas</i>, Universidad Católica Silva Henríquez.</li>
+      <li id="n19">INE, estadísticas vitales y proyecciones de población con base en el Censo 2024 (2026).</li>
+      <li id="n20">OCDE, <i>Panorama de la Salud: América Latina y el Caribe 2026</i>, esperanza de vida a los 60 años.</li>
+      <li id="n21">Proyecto NODO, Sistema de Naciones Unidas en Chile y SENAMA, «Personas mayores y trabajo no remunerado en Chile» (2021), con datos de 2019.</li>
+      <li id="n22">Comisión para el Mercado Financiero, «Un enfoque financiero de la economía plateada en Chile», Nota Técnica 03/26 (marzo de 2026).</li>
+      <li id="n23">CIPEM, Universidad del Desarrollo, estudio «Chile Plateado», citado en <i>El Dínamo</i> (septiembre de 2026).</li>
+      <li id="n24">Sello Mayor, Primera Encuesta Empresarial de Economía Plateada, citada por la Universidad de Chile (2026).</li>
+      <li id="n25">Cadem, citado en <i>Diario Financiero</i>.</li>
+      <li id="n26">Daniela Thumala, entrevista en <i>La Tercera</i> (2020).</li>
+      <li id="n27">Daniela Thumala, entrevista en <i>El Dínamo</i> (junio de 2022), reproducida por Hogar de Cristo.</li>
+      <li id="n28">Daniela Thumala, programa <i>Sana Mente</i>, CNN Chile.</li>
+      <li id="n29">Levy y otros, «Ageism amplifies cost and prevalence of health conditions», <i>The Gerontologist</i> (2020).</li>
+      <li id="n30">Ley 21.822, Ley Integral de las Personas Mayores (junio de 2026).</li>
+    </ol>
+  </section>
+</div>
+</main>
+<style id="guia-css">
+.guia{position:fixed; z-index:20; font-family:var(--f-ui); opacity:0; pointer-events:none; transition:opacity .2s}
+.guia.ver{opacity:1; pointer-events:auto}
+.guia ol{list-style:none; margin:0; padding:0}
+.guia a{display:flex; gap:10px; align-items:baseline; text-decoration:none; color:var(--gris); font:500 14px/1.3 var(--f-ui); padding:7px 0 7px 14px; border-left:3px solid var(--linea)}
+.guia a b{font:400 16px/1 'Anton',Impact,sans-serif; color:inherit; min-width:.8em}
+.guia a:hover{color:var(--negro)}
+.guia a.activo{color:var(--negro); font-weight:700; border-left-color:var(--coral)}
+.guia a.activo b{color:var(--coral)}
+.guia .g-tit{font:italic 400 15px/1.2 var(--f-texto); color:var(--gris); margin:0 0 10px}
+.guia-fila{display:none}
+@media (min-width:1180px){
+  .guia{top:110px; left:max(24px, calc(50% - 340px - 250px)); width:210px; background:var(--crema); padding:16px 16px 12px; border:1px solid var(--linea)}
+}
+@media (max-width:1179px){
+  .guia{top:0; left:0; right:0; background:var(--crema); border-bottom:1px solid var(--linea); box-shadow:0 2px 10px rgba(0,0,0,.06)}
+  .guia .g-tit{display:none}
+  .guia-fila{display:flex; align-items:center; gap:4px; padding:0 8px 0 18px; height:52px}
+  .guia-btn{display:flex; align-items:center; gap:10px; flex:1; min-width:0; background:none; border:0; padding:0; font:700 15px/1.2 var(--f-ui); color:var(--negro); text-align:left; cursor:pointer}
+  .guia-btn b{font:400 20px/1 'Anton',Impact,sans-serif; color:var(--coral)}
+  .guia-btn span{overflow:hidden; text-overflow:ellipsis; white-space:nowrap}
+  .guia-btn i{font-style:normal; color:var(--gris); margin-left:auto; transition:transform .2s}
+  .guia.abierta .guia-btn i{transform:rotate(180deg)}
+  .guia-flecha{flex:none; width:40px; height:40px; border:0; background:none; font:700 20px/1 var(--f-ui); color:var(--negro); cursor:pointer}
+  .guia-flecha:disabled{color:var(--linea); cursor:default}
+  .guia ol{display:none; padding:4px 18px 14px}
+  .guia.abierta ol{display:block}
+}
+.parte{scroll-margin-top:72px}
+@media (prefers-reduced-motion:reduce){.guia{transition:none}}
+</style>
+<script>
+(function(){
+  var links=[].slice.call(document.querySelectorAll('.indice ol a'));
+  if(!links.length) return;
+  var items=links.map(function(a,i){return {id:a.getAttribute('href').slice(1), txt:a.textContent, n:i+1}});
+  var nav=document.createElement('nav'); nav.className='guia'; nav.setAttribute('aria-label','Capítulos de este desafío');
+  nav.innerHTML='<div class="guia-fila"><button class="guia-flecha" data-d="-1" aria-label="Capítulo anterior">‹</button><button class="guia-btn" aria-expanded="false"><b></b><span></span><i>▾</i></button><button class="guia-flecha" data-d="1" aria-label="Capítulo siguiente">›</button></div><p class="g-tit">En este desafío</p><ol>'+
+    items.map(function(it){return '<li><a href="#'+it.id+'"><b>'+it.n+'</b>'+it.txt+'</a></li>'}).join('')+'</ol>';
+  document.body.appendChild(nav);
+  var as=[].slice.call(nav.querySelectorAll('ol a')), btn=nav.querySelector('.guia-btn'), actual=0;
+  function ir(i){var el=document.getElementById(items[i].id); if(el) el.scrollIntoView({behavior: matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'}); nav.classList.remove('abierta'); btn.setAttribute('aria-expanded','false');}
+  as.forEach(function(a,i){a.addEventListener('click',function(e){e.preventDefault(); ir(i);})});
+  btn.addEventListener('click',function(){var ab=nav.classList.toggle('abierta'); btn.setAttribute('aria-expanded',ab)});
+  [].forEach.call(nav.querySelectorAll('.guia-flecha'),function(f){f.addEventListener('click',function(){var j=actual+ +f.dataset.d; if(j>=0&&j<items.length) ir(j);})});
+  var indice=document.querySelector('.indice');
+  function marcar(){
+    var y=innerHeight*0.3, k=0;
+    items.forEach(function(it,i){var el=document.getElementById(it.id); if(el && el.getBoundingClientRect().top<=y) k=i;});
+    actual=k;
+    as.forEach(function(a,i){a.classList.toggle('activo',i===k); if(i===k) a.setAttribute('aria-current','true'); else a.removeAttribute('aria-current');});
+    btn.querySelector('b').textContent=items[k].n; btn.querySelector('span').textContent=items[k].txt;
+    var fl=nav.querySelectorAll('.guia-flecha'); fl[0].disabled=k===0; fl[1].disabled=k===items.length-1;
+    var r=indice.getBoundingClientRect(); var notas=document.getElementById('notas');
+    var fin=notas && notas.getBoundingClientRect().top<innerHeight*0.5;
+    nav.classList.toggle('ver', r.bottom<0 && !fin);
+    if(!nav.classList.contains('ver')) nav.classList.remove('abierta');
+  }
+  addEventListener('scroll',marcar,{passive:true}); addEventListener('resize',marcar); marcar();
+})();
+</script>
+</body>
+</html>

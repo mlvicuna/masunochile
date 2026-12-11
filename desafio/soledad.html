@@ -1,0 +1,353 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Soledad en personas mayores · Minga Social</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@500;600;700;800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+<style>
+:root{--coral:#F0503A; --oscuro:#123F2B; --negro:#151515; --crema:#FBF6EC; --lila:#B8A4F2; --helecho:#70B865; --gris:#5b5750; --coral-txt:#B8321D; --linea:#e4dccb;
+  --f-ui:'Archivo',system-ui,sans-serif; --f-texto:'Source Serif 4',Georgia,serif}
+*{box-sizing:border-box}
+body{margin:0; background:var(--crema); color:var(--negro); font:400 20px/1.65 var(--f-texto); -webkit-font-smoothing:antialiased}
+a{color:inherit}
+.barra{display:flex; align-items:center; justify-content:space-between; padding:18px clamp(20px,4vw,48px); border-bottom:1px solid var(--linea)}
+.marca{font:400 24px/1 'Anton',sans-serif; color:var(--coral); letter-spacing:.02em; text-transform:uppercase; text-decoration:none}
+.nav{display:flex; gap:24px; font:600 15px/1 var(--f-ui)}
+.nav a{text-decoration:none}
+.col{max-width:680px; margin:0 auto; padding:0 22px}
+.cab{padding:clamp(48px,7vw,96px) 0 36px}
+.ruta{font:600 14px/1.4 var(--f-ui); color:var(--gris); margin:0 0 22px}
+.ruta a{text-decoration:none; color:var(--oscuro)}
+h1{font:800 clamp(38px,5.2vw,60px)/1.05 var(--f-ui); letter-spacing:-.025em; margin:0 0 26px; text-wrap:balance}
+.entrada{font:400 clamp(21px,2vw,24px)/1.5 var(--f-texto); color:#2b2824; margin:0 0 28px}
+.meta{font:500 14px/1.5 var(--f-ui); color:var(--gris); margin:0; padding-top:18px; border-top:1px solid var(--linea)}
+figure.foto{margin:0 auto 12px; max-width:1100px; padding:0 22px}
+figure.foto img{width:100%; aspect-ratio:16/8; object-fit:cover; display:block}
+figure.foto figcaption{font:500 14px/1.5 var(--f-ui); color:var(--gris); margin-top:10px}
+.indice{margin:56px 0 8px; padding:22px 0; border-top:2px solid var(--negro); border-bottom:1px solid var(--linea); font:600 16px/1.5 var(--f-ui)}
+.indice p{margin:0 0 10px; font:italic 400 18px/1.2 var(--f-texto); color:var(--gris)}
+.indice ol{margin:0; padding-left:22px}
+.indice a{text-decoration:none}
+.indice a:hover{text-decoration:underline}
+section.parte{padding-top:64px}
+h2{font:700 clamp(27px,3vw,34px)/1.15 var(--f-ui); letter-spacing:-.02em; margin:0 0 22px; text-wrap:balance}
+h2:has(.n){display:flex; align-items:center; gap:.42em; font-size:clamp(30px,3.6vw,42px); line-height:1.08}
+h2 .n{flex:none; font:400 1.5em/1 'Anton',Impact,sans-serif; color:var(--coral); letter-spacing:0; padding-right:.36em; border-right:3px solid currentColor}
+h3{font:700 21px/1.3 var(--f-ui); letter-spacing:-.01em; margin:40px 0 10px}
+p{margin:0 0 22px}
+sup a{font:700 12px/1 var(--f-ui); color:var(--coral-txt); text-decoration:none; padding:0 1px}
+.grafico{margin:34px 0 34px; padding:24px 0; border-top:1px solid var(--linea); border-bottom:1px solid var(--linea)}
+.grafico h4{font:700 16px/1.35 var(--f-ui); margin:0 0 18px}
+.barras{display:grid; grid-template-columns:repeat(4,1fr); gap:18px; align-items:end; height:190px}
+.barras div{display:flex; flex-direction:column; justify-content:flex-end; height:100%}
+.barras span{display:block; background:var(--coral); opacity:.45}
+.barras div:last-child span{opacity:1}
+.barras b{font:700 26px/1 var(--f-ui); margin-bottom:8px}
+.barras i{font:500 14px/1 var(--f-ui); font-style:normal; color:var(--gris); margin-top:8px}
+.grafico small{display:block; font:500 13px/1.45 var(--f-ui); color:var(--gris); margin-top:16px}
+blockquote{margin:40px 0; padding:0 0 0 24px; border-left:3px solid var(--coral)}
+blockquote p{font:400 italic 24px/1.45 var(--f-texto); margin:0 0 12px}
+blockquote footer{font:500 14px/1.45 var(--f-ui); color:var(--gris)}
+.tuyo{background:var(--oscuro); color:#fff; margin-top:72px; padding:clamp(56px,7vw,88px) 0}
+.tuyo h2 .n{color:var(--helecho)}
+.tuyo p{color:#eef2ee}
+.tuyo blockquote{border-left-color:var(--helecho)}
+.tuyo blockquote p{color:#fff}
+.tuyo blockquote footer{color:#c9d6cc}
+.tuyo sup a{color:var(--helecho)}
+.preguntas{list-style:none; margin:40px 0 0; padding:0; border-top:1px solid rgba(255,255,255,.2)}
+.preguntas li{font:600 clamp(22px,2.4vw,27px)/1.35 var(--f-ui); letter-spacing:-.01em; padding:22px 0; border-bottom:1px solid rgba(255,255,255,.2)}
+.circulos{margin-top:8px}
+.circulos{position:relative}
+.circulos{--col:64px}
+.circulo{position:relative; display:grid; grid-template-columns:var(--col) 1fr; column-gap:22px; padding:0 0 40px}
+.circulo>*{grid-column:2}
+.circulo::before{content:""; grid-column:1; grid-row:1 / span 9; justify-self:center; align-self:start; margin-top:2px; width:var(--d,16px); height:var(--d,16px); border-radius:50%; border:2px solid var(--coral); background:var(--crema); position:relative; z-index:1}
+.circulo:not(:last-child)::after{content:""; position:absolute; left:calc(var(--col) / 2 - 1px); top:calc(var(--d,16px) + 4px); bottom:0; width:2px; background:var(--linea)}
+.circulo:nth-child(1){--d:14px}.circulo:nth-child(2){--d:22px}.circulo:nth-child(3){--d:30px}.circulo:nth-child(4){--d:38px}.circulo:nth-child(5){--d:46px}.circulo:nth-child(6){--d:54px}.circulo:nth-child(n+7){--d:60px}
+.circulo:last-child::before{background:var(--coral)}
+@media (max-width:600px){.circulos{--col:40px}.circulo{column-gap:12px}.circulo:nth-child(n+4){--d:34px}}
+.circulo .donde{font:italic 400 18px/1.2 var(--f-texto); color:var(--coral-txt); margin:0 0 6px}
+.circulo h3{margin:0 0 10px; font-size:24px}
+.circulo p:last-child{margin-bottom:0}
+.org{display:flex; gap:10px; flex-wrap:wrap; margin-top:16px}
+.org a{font:600 15px/1 var(--f-ui); border:1.5px solid var(--negro); border-radius:999px; padding:10px 16px; text-decoration:none}
+.nosabe{background:#f3ecdd; padding:30px 28px; margin-top:28px}
+.nosabe p:last-child{margin:0}
+.profundizar{margin-top:72px}
+.profundizar h3.sub{font:italic 400 22px/1.2 var(--f-texto); color:var(--negro); margin:44px 0 4px; padding-bottom:10px; border-bottom:1px solid var(--linea)}
+.recurso{padding:24px 0; border-bottom:1px solid var(--linea)}
+.recurso:first-of-type{border-top:2px solid var(--negro)}
+.recurso .tipo{font:600 14px/1.4 var(--f-ui); color:var(--gris); margin:0 0 6px}
+.recurso h4{font:700 20px/1.3 var(--f-ui); letter-spacing:-.01em; margin:0 0 4px}
+.recurso h4 a{text-decoration:none} .recurso h4 a:hover{text-decoration:underline}
+.recurso .autor{font:500 15px/1.4 var(--f-ui); margin:0 0 10px}
+.recurso p.r{font-size:18px; margin:0}
+.orgs{margin-top:8px}
+.orgs a{display:flex; gap:18px; align-items:flex-start; padding:22px 0; border-bottom:1px solid var(--linea); text-decoration:none}
+.orgs a:first-child{border-top:2px solid var(--negro)}
+.orgs img{width:44px; height:44px; border-radius:50%; background:#fff; border:1px solid var(--linea); padding:8px; flex:none}
+.orgs h4{font:700 20px/1.3 var(--f-ui); margin:0 0 4px}
+.orgs p{font-size:18px; margin:0 0 6px}
+.orgs span{font:600 14px/1 var(--f-ui); color:var(--coral-txt)}
+.orgs a:hover h4{text-decoration:underline}
+.video{position:relative; aspect-ratio:16/9; background:#000; margin:0 0 16px}
+.video iframe{position:absolute; inset:0; width:100%; height:100%; border:0}
+.recurso.lectura{display:flex; gap:20px; align-items:flex-start}
+.mini{flex:none; width:120px; height:90px; object-fit:cover; border:1px solid var(--linea); background:#fff; display:block}
+.mini.tipo-txt{display:flex; flex-direction:column; justify-content:space-between; padding:10px; font:700 13px/1.2 var(--f-ui); color:#fff; text-decoration:none}
+.mini.tipo-txt small{font:600 11px/1.2 var(--f-ui); opacity:.85}
+@media (max-width:640px){.mini{width:88px; height:68px}}
+.ayuda{font:500 16px/1.5 var(--f-ui); border-top:2px solid var(--negro); padding-top:20px; margin-top:64px}
+.ayuda b{font-weight:700}
+.ayuda p{margin:0 0 8px}
+.notas{font:400 15px/1.55 var(--f-ui); color:#3a3631; margin-top:56px; padding:28px 0 96px; border-top:1px solid var(--linea)}
+.notas h2{font-size:20px; margin-bottom:16px}
+.notas ol{padding-left:22px; margin:0}
+.notas li{margin-bottom:8px}
+@media (max-width:640px){body{font-size:18px} .nav{gap:16px; font-size:14px} .nav .nb{display:none} figure.foto{padding:0} figure.foto figcaption{padding:0 22px} .barras{height:150px}}
+</style>
+</head>
+<body>
+<header class="barra"><a class="marca" href="../#/">Minga Social</a><nav class="nav"><a href="../#/temas">Desafíos</a><a href="../#/noticias">Noticias</a><a class="nb" href="../#/buscar">Buscar</a></nav></header>
+
+<main>
+<div class="col cab">
+  <p class="ruta"><a href="../#/area/mayores">Personas mayores</a> · Desafío</p>
+  <h1>Soledad en personas mayores</h1>
+  <p class="entrada">Casi la mitad de las personas mayores en Chile se siente sola, y la proporción sube desde hace una década. Más que vivir sin compañía, lo que pesa es la falta de vínculos que escuchen. Esa parte depende de quienes están alrededor.</p>
+</div>
+
+<figure class="foto"><img src="https://images.unsplash.com/photo-1670251684279-67cc41b1758c?w=1800&q=72&auto=format&fit=crop" style="object-position:60% 25%" alt="Mujer mayor mira por la ventana de su casa"><figcaption>La soledad no deseada no se ve desde afuera: puede convivir con una familia cercana.</figcaption></figure>
+
+<div class="col">
+  <nav class="indice" aria-label="En este desafío"><p>En este desafío</p><ol>
+    <li><a href="#p1">Lo que está pasando</a></li>
+    <li><a href="#p2">Lo que muestra la evidencia</a></li>
+    <li><a href="#p3">Por qué también es asunto tuyo</a></li>
+    <li><a href="#p4">Cómo hacerse cargo</a></li>
+    <li><a href="#p5">Lo que todavía no sabemos</a></li>
+    <li><a href="#p6">Para profundizar</a></li>
+    <li><a href="#p7">Organizaciones que trabajan en esto</a></li>
+  </ol></nav>
+
+  <section class="parte" id="p1">
+    <h2><span class="n">1</span>Lo que está pasando</h2>
+    <h3>Un país que envejece rápido</h3>
+    <p>Chile envejece más rápido de lo que solemos pensar. El Censo 2024 contó 3.665.028 personas de 60 años o más, el 19,8% de la población. En 1992 eran el 9,7%. Por primera vez hay más personas mayores que menores de 15 años: 112 por cada 100, cuando hace tres décadas eran 33. Las de 80 años o más se triplicaron con creces en ese tiempo, de 174.255 a 593.010.<sup><a href="#n1">1</a></sup></p>
+    <p>La tendencia seguirá. Las personas mayores serán el 26,4% de la población en 2035, el 36,5% en 2050 y la mitad del país en 2070, cuando las de 80 años o más superarán los tres millones.<sup><a href="#n2">2</a></sup> La vejez es además mayoritariamente femenina: hay 2.036.940 mujeres y 1.628.088 hombres de 60 años o más, y después de los 80 quedan solo 60 hombres por cada 100 mujeres.<sup><a href="#n1">1</a></sup></p>
+    <h3>Cada vez más personas viven solas</h3>
+    <p>Los hogares de una sola persona pasaron del 8,3% al 21,8% del total entre 1992 y 2024, y la proporción más alta está entre quienes tienen 80 años o más.<sup><a href="#n3">3</a></sup> Hoy unas 600 mil personas mayores viven solas, otro 27,5% vive solo con personas de su misma edad, y en total el 44% no convive con nadie de una generación más joven.<sup><a href="#n1">1</a></sup></p>
+    <p>Vivir solo no es lo mismo que sentirse solo, pero aumenta el riesgo. Entre los hombres mayores que viven solos, el 65% se siente solo; entre los que viven acompañados, el 38%. En las mujeres la diferencia es menor: 61% frente a 50%.<sup><a href="#n4">4</a></sup></p>
+    <h3>Cuánta soledad hay</h3>
+    <p>La Encuesta Calidad de Vida en la Vejez, de la Universidad Católica y Caja Los Andes, mide la soledad con la misma escala desde 2013. Es la única serie larga que existe en Chile.<sup><a href="#n5">5</a></sup></p>
+    <div class="grafico" role="img" aria-label="Personas de 60 años o más que se sienten solas: 42% en 2013, 40% en 2016, 44% en 2019 y 49% en 2022">
+      <h4>Personas de 60 años o más que se sienten solas</h4>
+      <div class="barras">
+        <div><b>42%</b><span style="height:42%"></span><i>2013</i></div>
+        <div><b>40%</b><span style="height:40%"></span><i>2016</i></div>
+        <div><b>44%</b><span style="height:44%"></span><i>2019</i></div>
+        <div><b>49%</b><span style="height:49%"></span><i>2022</i></div>
+      </div>
+      <small>Escala UCLA-3. En el mismo periodo, el aislamiento social se mantuvo cerca del 55%. 2022 es la medición más reciente publicada.<sup><a href="#n5">5</a></sup></small>
+    </div>
+    <p>Aplicado a la población actual, el 49% equivale a alrededor de 1,8 millones de personas. Es un orden de magnitud, no una cifra exacta: la encuesta es de 2022 y el Censo, de 2024. Esa cifra incluye cualquier grado de soledad. La que se vive de forma permanente es menor: el 9,3% de los adultos chilenos dice sentirse solo siempre o casi siempre, y el grupo más afectado no son los mayores, sino las personas de 45 a 59 años, con 10,7%.<sup><a href="#n6">6</a></sup></p>
+    <p>Las redes también se achican. El 28% de las personas mayores tiene solo una o dos personas cercanas,<sup><a href="#n4">4</a></sup> y las amistades son lo que más falta: a los 60 años, una de cada cuatro personas no tiene amigos, y con la edad esa proporción puede llegar a la mitad.<sup><a href="#n7">7</a></sup></p>
+    <h3>Quiénes la sienten más</h3>
+    <p>Perder a la pareja golpea más a los hombres: el 65,5% de los que no tienen pareja se siente solo, frente al 33% de los que sí. En las mujeres, 58,5% frente a 45,3%.<sup><a href="#n4">4</a></sup> Las mujeres mayores, en conjunto, reportan más soledad que los hombres, pero no por ser mujeres: viven más años sin pareja, con peor salud y, en esta generación, con menos años de estudio.<sup><a href="#n5">5</a></sup></p>
+    <p>La educación marca la diferencia más grande. El 46% de las personas mayores con educación básica no tiene un amigo al que llamar si necesita ayuda; con educación superior, el 21%.<sup><a href="#n5">5</a></sup> Y el aislamiento crece con la edad: entre los mayores de 80 años es 14 puntos más alto que entre quienes tienen de 60 a 69.<sup><a href="#n4">4</a></sup></p>
+    <p>La dependencia se suma. El 22,2% de las personas mayores, unas 798 mil, necesita ayuda para actividades de la vida diaria, y 288 mil tienen dependencia severa. Es más frecuente en las mujeres (26,4%) que en los hombres (16,9%), y en los hogares de menos ingresos (26,7%) que en los de más (14,2%).<sup><a href="#n8">8</a></sup></p>
+    <h3>En las residencias</h3>
+    <p>Hay 993 residencias para personas mayores autorizadas, con unas 20 mil plazas.<sup><a href="#n9">9</a></sup> Frente a las 288 mil personas con dependencia severa, eso significa que la gran mayoría se cuida en su casa, con su familia. El 97% de las residencias son privadas y el 87% se financia con lo que pagan las familias. El 59% de los residentes tiene 80 años o más.<sup><a href="#n10">10</a></sup></p>
+    <p>En las residencias públicas, la falta de familia es justamente lo que permite entrar: no tener redes de apoyo pesa un 40% en el puntaje de postulación. A comienzos de 2025, el 61% de quienes esperaban un cupo había sido derivado por un tribunal después de sufrir maltrato o violencia.<sup><a href="#n11">11</a></sup></p>
+    <p>Nadie mide cuántas personas reciben visitas. En las residencias de Fundación Las Rosas, que acoge a más de 2.200 personas, se estima que solo el 15% recibe visitas con relativa frecuencia.<sup><a href="#n12">12</a></sup> Los informes de visita del Comité para la Prevención de la Tortura muestran realidades muy distintas: en una residencia de Valparaíso el 60% recibe alguna visita; en una de Antofagasta, solo unos seis residentes tienen familiares presentes; en una de Loncoche, 12 de 27 reciben visitas y «hay un grupo no menor de residentes que no es nunca visitado».<sup><a href="#n13">13</a></sup> A veces la familia vive lejos y no puede viajar, y la residencia no tiene cómo hacer videollamadas.</p>
+  </section>
+
+  <section class="parte" id="p2">
+    <h2><span class="n">2</span>Lo que muestra la evidencia</h2>
+    <h3>Estar solo y sentirse solo</h3>
+    <p>Los especialistas distinguen dos cosas que solemos confundir. El aislamiento es objetivo: tener pocos contactos con familia, amigos o vecinos. La soledad es subjetiva: sentirse solo, aunque haya gente alrededor. No siempre van juntas. El 55,5% de las personas mayores está aislada, el 49% se siente sola y el 30,7% vive las dos cosas a la vez.<sup><a href="#n4">4</a></sup> Sus efectos también difieren: la soledad se asocia más a la salud mental y al ánimo; el aislamiento, a consecuencias físicas y a la pérdida de autonomía.<sup><a href="#n4">4</a></sup></p>
+    <p>La distinción explica lo más llamativo de los datos chilenos: las personas mayores no tienen menos contactos que antes, pero se sienten más solas. Durante la pandemia el aislamiento incluso bajó, porque las familias llamaban más, y aun así la soledad subió.<sup><a href="#n14">14</a></sup> Una persona puede tener hijos, nietos y vecinos, recibir mensajes todos los días, y sentirse sola.</p>
+    <blockquote><p>La sensación de soledad depende más de la percepción de calidad de los lazos familiares que de las características objetivas de la red.</p><footer>María Soledad Herrera, directora del Centro UC Estudios de Vejez y Envejecimiento<sup><a href="#n5">5</a></sup></footer></blockquote>
+    <h3>Qué la explica</h3>
+    <p>Los análisis de la encuesta apuntan en la misma dirección. La soledad crece con un clima familiar percibido como peor, con la sensación de no contar con apoyo y con necesidades de afecto que no se satisfacen. Entre las personas mayores con esas necesidades insatisfechas, o con una relación familiar muy dañada, la soledad supera el 80%. La edad por sí sola no la explica: pesa en la medida en que trae viudez y peor salud.<sup><a href="#n5">5</a></sup></p>
+    <blockquote><p>En esta encuesta es primera vez que vemos debilitamiento a nivel de las familias, mucha dependencia, a tener que depender de los hijos e hijas, menor percepción de que disponen de apoyo de las familias.</p><footer>María Soledad Herrera<sup><a href="#n15">15</a></sup></footer></blockquote>
+    <p>Que las nuevas generaciones de personas mayores tengan más años de estudio no ha frenado el alza, aunque la educación protege a cada persona.<sup><a href="#n5">5</a></sup> Algunas cosas cotidianas sí aparecen asociadas a menos soledad: el 69% de las personas mayores tiene una mascota, y quienes la tienen están más satisfechos con su vida y se sienten menos solos. Es una asociación; no prueba que la mascota sea la causa.<sup><a href="#n5">5</a></sup></p>
+    <h3>Lo que le hace al cuerpo</h3>
+    <p>La soledad sostenida tampoco es solo un malestar. Una revisión de 148 estudios con más de 300 mil personas, seguidas en promedio siete años y medio, encontró que tener relaciones sociales fuertes aumenta en 50% la probabilidad de seguir con vida, un efecto comparable al de dejar de fumar.<sup><a href="#n16">16</a></sup> En personas mayores, el aislamiento y la soledad se asocian a un riesgo 50% mayor de demencia y 30% mayor de enfermedad coronaria o accidente cerebrovascular.<sup><a href="#n17">17</a></sup></p>
+    <p>En el mundo, una de cada seis personas se ve afectada por la soledad, que se asocia a unas 871 mil muertes al año, cien por hora.<sup><a href="#n18">18</a></sup> En Chile la relación va en los dos sentidos: entre los hombres mayores que califican su salud como buena, el 34,5% se siente solo; entre los que la califican como regular o mala, más del 59%. En las mujeres, 43,5% frente a 62,3%.<sup><a href="#n4">4</a></sup></p>
+  </section>
+</div>
+
+<section class="parte tuyo" id="p3">
+  <div class="col">
+    <h2><span class="n">3</span>Por qué también es asunto tuyo</h2>
+    <p>Es fácil leer estas cifras como el problema de otros. Pero la soledad en la vejez rara vez llega de golpe. Es el resultado de años de contactos que se fueron cortando sin que nadie lo decidiera, en familias que se quieren y en edificios donde los vecinos se saludan. Tiene que ver con cómo vivimos todos.</p>
+    <blockquote><p>Las personas pasan menos tiempo en su casa, los ritmos de vida son tremendamente acelerados, los espacios son más pequeños. Todo eso hace que para una persona mayor hoy sea más difícil contar con una red afectiva cercana.</p><footer>Daniela Thumala, psicogerontóloga, Universidad de Chile<sup><a href="#n19">19</a></sup></footer></blockquote>
+    <p>La red que sostiene a la mayoría de las personas mayores no es una institución. Por cada plaza en una residencia hay más de catorce personas mayores con dependencia severa, y casi todas viven en una casa, cuidadas por su familia y conocidas por sus vecinos. Esa red somos nosotros, y se debilita o se fortalece con lo que cada uno hace.</p>
+    <p>También es una pregunta sobre nosotros mismos. La red que encontremos cuando seamos mayores es la que estamos construyendo ahora, con la forma en que tratamos a las personas mayores que tenemos cerca. Tocqueville lo llamó el interés bien entendido: ocuparse del otro es también la manera más lúcida de cuidar lo propio.</p>
+    <ul class="preguntas">
+      <li>¿Cuándo fue la última vez que una persona mayor te contó algo de su vida y tú solo escuchaste?</li>
+      <li>Si tu vecino mayor no saliera de su casa en tres días, ¿quién se daría cuenta?</li>
+      <li>Cuando tengas ochenta años, ¿quién quieres que te llame?</li>
+    </ul>
+  </div>
+</section>
+
+<div class="col">
+  <section class="parte" id="p4">
+    <h2><span class="n">4</span>Cómo hacerse cargo</h2>
+    <p>La evidencia apunta a una sola cosa: una presencia que se repite. Una visita aislada alivia una tarde; una llamada que llega todas las semanas cambia cómo una persona vive su vejez. Hay distintas formas de sostener esa presencia, desde la propia familia hasta una organización.</p>
+    <div class="circulos">
+      <div class="circulo">
+        <p class="donde">En tu familia</p>
+        <h3>Llamar siempre el mismo día</h3>
+        <p>Elige a una persona mayor de tu familia y llámala con regularidad, en lo posible el mismo día cada semana, y deja que ella elija de qué hablar. En un ensayo clínico en Texas, llamadas breves varias veces por semana durante cuatro semanas bajaron la soledad, la ansiedad y la depresión. Lo que marcó la diferencia fue la regularidad, más que la duración.<sup><a href="#n20">20</a></sup> Si es un hombre que vive solo, pon más atención: es quien más lo siente y quien menos lo dice.</p>
+        <p>La forma también importa. Para una persona joven, conversar por WhatsApp todo el día puede sentirse cercano; para una persona mayor, muchas veces no, advierte Macarena Rojas, del Centro UC Estudios de Vejez y Envejecimiento. Las interacciones por un medio virtual no logran satisfacer sus necesidades de compañía y afecto, explica María Soledad Herrera.<sup><a href="#n19">19</a></sup> Una llamada de voz o una visita corta llegan más lejos que muchos mensajes.</p>
+      </div>
+      <div class="circulo">
+        <p class="donde">En tu edificio o tu cuadra</p>
+        <h3>Saber quién vive solo</h3>
+        <p>Un vecino que sabe a quién avisar, y que tiene a quién avisar, es la primera red de una persona mayor. Intercambiar números es el comienzo. Con la junta de vecinos o la comunidad del edificio se puede ir más lejos: una lista de las personas mayores que viven solas y de quién las llama cada semana.</p>
+      </div>
+      <div class="circulo">
+        <p class="donde">Con quienes cuidan</p>
+        <h3>Dar un respiro</h3>
+        <p>La gran mayoría de las personas mayores con dependencia se cuida en su casa, y el 96,3% de quienes cuidan a una persona mayor con dependencia severa son mujeres.<sup><a href="#n21">21</a></sup> Quedarse una tarde para que quien cuida pueda salir también es acompañar: a la persona mayor y a ella.</p>
+      </div>
+      <div class="circulo">
+        <p class="donde">Con otros</p>
+        <h3>Acompañar a alguien que no conoces</h3>
+        <p>En Fundación Amanoz, los voluntarios llaman en general dos veces por semana a una persona mayor que vive sola, después de una capacitación a distancia. Las Rosas y Hogar de Cristo reciben voluntarios para acompañar en residencias y en las casas, donde muchas personas no tienen a nadie que las visite.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="parte" id="p5">
+    <h2><span class="n">5</span>Lo que todavía no sabemos</h2>
+    <p>La medición más reciente de la soledad en personas mayores es de 2022; la cifra de 2025 es un nuevo análisis de esos mismos datos. No hay datos por región, y las dos encuestas que existen no se pueden comparar entre sí: una mide cualquier grado de soledad y la otra solo la que se siente siempre o casi siempre.<sup><a href="#n6">6</a></sup></p>
+    <p>Tampoco existe un dato nacional sobre cuántas personas en residencias reciben visitas. El único catastro oficial completo de residencias es de 2012, y las cifras posteriores vienen de fuentes y métodos distintos. Ni las propias residencias registran de forma sistemática las redes de sus residentes: el 64% no tiene información completa sobre su situación.<sup><a href="#n10">10</a></sup></p>
+    <p>Otros países han decidido medir la soledad todos los años. En el Reino Unido, el gobierno nombró en 2018 a una ministra a cargo del tema y publicó una estrategia con informes anuales de seguimiento. Japón, el país más envejecido del mundo, designó en 2021 un ministro para la soledad y el aislamiento, y desde abril de 2024 tiene una ley que obliga a estudiar la situación de forma periódica. Su encuesta nacional, aplicada cada año a más de 11.000 personas de 16 años o más, encontró en 2024 que el 39,3% se siente solo al menos de vez en cuando. Esa cifra usa otra escala y otra población, así que no se compara con la chilena.<sup><a href="#n22">22</a></sup></p>
+    <p>No hay un registro de personas mayores abandonadas. La mejor aproximación es otra cifra: entre 2018 y comienzos de 2025, al menos 11.771 pacientes, en su mayoría personas mayores, se quedaron en hospitales públicos con el alta médica porque nadie los fue a buscar o no tenían dónde ir. En diciembre de 2024 había 983 en esa situación.<sup><a href="#n23">23</a></sup></p>
+    <div class="nosabe"><p>Desde junio de 2026, la Ley 21.822 reconoce el «abandono social»: la situación de una persona mayor que queda sin redes efectivas de apoyo, cuidado o acompañamiento, aunque no haya agresión. Que exista la figura no dice cuántas personas están en esa situación. Esa cifra, por ahora, no la tiene nadie.<sup><a href="#n24">24</a></sup></p></div>
+  </section>
+
+  <section class="parte profundizar" id="p6">
+    <h2>Para profundizar</h2>
+    <h3 class="sub">Charlas</h3>
+    <div class="recurso"><div class="video"><iframe src="https://embed.ted.com/talks/lang/es/robert_waldinger_what_makes_a_good_life_lessons_from_the_longest_study_on_happiness" title="Charla TED" loading="lazy" allow="autoplay; fullscreen; encrypted-media" allowfullscreen></iframe></div><p class="tipo">TED · 13 min · subtítulos en español</p><h4><a href="https://www.ted.com/talks/robert_waldinger_what_makes_a_good_life_lessons_from_the_longest_study_on_happiness">Qué hace que una vida sea buena: lecciones del estudio más largo sobre la felicidad</a></h4><p class="autor">Robert Waldinger</p><p class="r">El director de un estudio que siguió a cientos de hombres durante más de 75 años cuenta su conclusión principal: las buenas relaciones nos mantienen más sanos y felices, y lo que importa es su calidad. Ayuda a entender por qué una llamada cuenta.</p></div>
+    <div class="recurso"><div class="video"><iframe src="https://embed.ted.com/talks/lang/es/susan_pinker_the_secret_to_living_longer_may_be_your_social_life" title="Charla TED" loading="lazy" allow="autoplay; fullscreen; encrypted-media" allowfullscreen></iframe></div><p class="tipo">TED · 16 min · subtítulos en español</p><h4><a href="https://www.ted.com/talks/susan_pinker_the_secret_to_living_longer_may_be_your_social_life">El secreto para vivir más puede ser tu vida social</a></h4><p class="autor">Susan Pinker</p><p class="r">Una psicóloga viaja a un pueblo de Cerdeña donde la gente vive más que en casi cualquier lugar y encuentra que la clave está en el contacto cara a cara de todos los días. Muestra que los pequeños encuentros también son salud.</p></div>
+    <h3 class="sub">Estudios e informes</h3>
+    <div class="recurso lectura"><a href="https://doi.org/10.1371/journal.pmed.1000316"><img class="mini" src="https://journals.plos.org/plosmedicine/article/figure/image?id=10.1371/journal.pmed.1000316.g006&amp;size=inline" alt="" loading="lazy"></a><div><p class="tipo">Artículo académico · <i>PLoS Medicine</i>, 2010 · en inglés, acceso libre</p><h4><a href="https://doi.org/10.1371/journal.pmed.1000316">Social relationships and mortality risk: a meta-analytic review</a></h4><p class="autor">Julianne Holt-Lunstad, Timothy Smith y J. Bradley Layton</p><p class="r">La revisión que puso la soledad en la agenda de salud. Compara el efecto de las relaciones sociales sobre la mortalidad con el de fumar o la obesidad.</p></div></div>
+    <div class="recurso lectura"><a class="mini tipo-txt" style="background:#2459C4" href="https://doi.org/10.1001/jamapsychiatry.2021.0113">JAMA Psychiatry<small>2021</small></a><div><p class="tipo">Ensayo aleatorizado · <i>JAMA Psychiatry</i>, 2021 · en inglés</p><h4><a href="https://doi.org/10.1001/jamapsychiatry.2021.0113">Effect of layperson-delivered, empathy-focused program of telephone calls on loneliness, depression, and anxiety</a></h4><p class="autor">Maninder Kahlon y otros</p><p class="r">Muestra que personas sin formación clínica, con una hora de capacitación, pueden bajar la soledad de personas mayores con llamadas breves y regulares.</p></div></div>
+    <div class="recurso lectura"><a class="mini tipo-txt" style="background:#123F2B" href="https://encuestacalidaddevidaenlavejez.uc.cl/sociabilidad-aislamiento-y-soledad/">Calidad de Vida en la Vejez UC<small>2023</small></a><div><p class="tipo">Resultados de encuesta · 2023</p><h4><a href="https://encuestacalidaddevidaenlavejez.uc.cl/sociabilidad-aislamiento-y-soledad/">Sociabilidad, aislamiento y soledad</a></h4><p class="autor">Encuesta Calidad de Vida en la Vejez UC-Caja Los Andes</p><p class="r">Los datos chilenos de soledad y aislamiento por sexo, edad y nivel educativo. Permite ver quiénes están más expuestos.</p></div></div>
+    <div class="recurso lectura"><a href="https://www.who.int/groups/commission-on-social-connection"><img class="mini" src="https://cdn.who.int/media/images/default-source/groups/who-commission-on-social-connection/who-csc-card.tmb-1200v.jpg?sfvrsn=cc0969e_2" alt="" loading="lazy"></a><div><p class="tipo">Informe · 2025</p><h4><a href="https://www.who.int/groups/commission-on-social-connection">De la soledad a la conexión social</a></h4><p class="autor">Comisión sobre Conexión Social, Organización Mundial de la Salud</p><p class="r">El primer informe mundial sobre la soledad, con cifras de su efecto en la salud y de lo que funciona para reducirla, desde lo personal hasta lo comunitario.</p></div></div>
+  </section>
+
+  <section class="parte" id="p7">
+    <h2>Organizaciones que trabajan en esto</h2>
+    <p>Hay personas que ya están trabajando en esto. Conoce lo que hacen y, si quieres hacer más, súmate.</p>
+    <div class="orgs"><a href="https://amanoz.cl/voluntariado/"><img src="https://www.google.com/s2/favicons?domain=amanoz.cl&sz=64" alt=""><div><h4>Fundación Amanoz</h4><p>Acompañamiento telefónico y presencial a personas mayores que viven solas, con voluntarios capacitados a distancia.</p><span>amanoz.cl</span></div></a><a href="https://www.fundacionlasrosas.cl/voluntariados/"><img src="https://www.google.com/s2/favicons?domain=fundacionlasrosas.cl&sz=64" alt=""><div><h4>Fundación Las Rosas</h4><p>Residencias para personas mayores vulnerables, con voluntariado para visitar y acompañar a quienes viven en ellas.</p><span>fundacionlasrosas.cl</span></div></a><a href="https://www.hogardecristo.cl"><img src="https://www.google.com/s2/favicons?domain=hogardecristo.cl&sz=64" alt=""><div><h4>Hogar de Cristo</h4><p>Programas para personas mayores en situación de pobreza y aislamiento, en residencias y en sus propias casas.</p><span>hogardecristo.cl</span></div></a><a href="https://www.senama.gob.cl"><img src="https://www.google.com/s2/favicons?domain=senama.gob.cl&sz=64" alt=""><div><h4>SENAMA</h4><p>Servicio Nacional del Adulto Mayor. Orienta sobre programas y residencias, y recibe casos de maltrato o abandono.</p><span>senama.gob.cl</span></div></a></div>
+  </section>
+
+  <div class="ayuda">
+    <p><b>Si una persona mayor necesita ayuda ahora:</b> Fono Mayor de SENAMA, 800 400 035 (gratis). Emergencias, 133. Línea de prevención del suicidio, *4141 (24 horas).</p>
+  </div>
+
+  <section class="notas" id="notas">
+    <h2>Notas y fuentes</h2>
+    <ol>
+      <li id="n1">INE y SENAMA, <i>Envejecimiento y situación de las personas mayores según el Censo 2024</i> (septiembre de 2026).</li>
+      <li id="n2">INE, proyecciones de población con base en el Censo 2024 (2026).</li>
+      <li id="n3">Ministerio de Desarrollo Social y Familia, Observatorio Social, <i>Hogares unipersonales en Chile</i> (junio de 2026).</li>
+      <li id="n4">Observatorio del Envejecimiento UC-Confuturo, «Soledad no deseada y aislamiento social en la vejez» (junio de 2025).</li>
+      <li id="n5">Universidad Católica y Caja Los Andes, VI Encuesta Nacional Calidad de Vida en la Vejez (2023), con datos de 2022.</li>
+      <li id="n6">Ministerio de Desarrollo Social y Familia, Encuesta de Bienestar Social 2023 (personas de 18 años o más).</li>
+      <li id="n7">María Soledad Herrera, Instituto de Sociología UC (2024), con datos de la Encuesta Calidad de Vida en la Vejez 2022.</li>
+      <li id="n8">Ministerio de Desarrollo Social y Familia, SENAMA y SENADIS, Encuesta Nacional de Discapacidad y Dependencia (ENDIDE) 2022.</li>
+      <li id="n9">Catastro de residencias informado por <i>La Tercera</i> (15 de septiembre de 2026); SENAMA ante la Comisión de Adulto Mayor del Senado (septiembre de 2026).</li>
+      <li id="n10">Universidad Gabriela Mistral, Red ELEAM y SENAMA, II Encuesta de Caracterización de Establecimientos de Larga Estadía (2025), 286 residencias.</li>
+      <li id="n11">CIPER, con datos de SENAMA a febrero de 2025 (mayo de 2025).</li>
+      <li id="n12">Edgardo Fuenzalida, Fundación Las Rosas, en el Observatorio del Envejecimiento UC-Confuturo (diciembre de 2023). Es una estimación de la fundación, no un dato nacional.</li>
+      <li id="n13">Comité para la Prevención de la Tortura, informes de visita a residencias de Valparaíso (2024), Antofagasta (2025) y Loncoche (2026).</li>
+      <li id="n14">Herrera y otros (2021), con datos de la Encuesta Calidad de Vida en la Vejez.</li>
+      <li id="n15">María Soledad Herrera en <i>Cooperativa Ciencia</i> (25 de agosto de 2023).</li>
+      <li id="n16">Holt-Lunstad, Smith y Layton, «Social relationships and mortality risk», <i>PLoS Medicine</i> (2010).</li>
+      <li id="n17">National Academies of Sciences, Engineering, and Medicine, <i>Social Isolation and Loneliness in Older Adults</i> (2020).</li>
+      <li id="n18">Comisión de la Organización Mundial de la Salud sobre Conexión Social (junio de 2025).</li>
+      <li id="n19">«Una vejez solitaria», <i>Palabra Pública</i>, Universidad de Chile.</li>
+      <li id="n20">Kahlon y otros, <i>JAMA Psychiatry</i> (2021).</li>
+      <li id="n21">SENAMA ante la Comisión de Adulto Mayor del Senado (septiembre de 2026); ENDIDE 2022.</li>
+      <li id="n22">Gobierno del Reino Unido, <i>A connected society: a strategy for tackling loneliness</i> (2018). Oficina del Gabinete de Japón, Encuesta Nacional sobre Soledad y Aislamiento (año fiscal 2024), citada por el Institute for Social Vision Design (mayo de 2026) y Kyodo.</li>
+      <li id="n23"><i>The Clinic</i>, con datos obtenidos por Transparencia (abril de 2025).</li>
+      <li id="n24">Ley 21.822 (junio de 2026); Carolina Riveros, Universidad de Talca (mayo de 2026).</li>
+    </ol>
+  </section>
+</div>
+</main>
+<style id="guia-css">
+.guia{position:fixed; z-index:20; font-family:var(--f-ui); opacity:0; pointer-events:none; transition:opacity .2s}
+.guia.ver{opacity:1; pointer-events:auto}
+.guia ol{list-style:none; margin:0; padding:0}
+.guia a{display:flex; gap:10px; align-items:baseline; text-decoration:none; color:var(--gris); font:500 14px/1.3 var(--f-ui); padding:7px 0 7px 14px; border-left:3px solid var(--linea)}
+.guia a b{font:400 16px/1 'Anton',Impact,sans-serif; color:inherit; min-width:.8em}
+.guia a:hover{color:var(--negro)}
+.guia a.activo{color:var(--negro); font-weight:700; border-left-color:var(--coral)}
+.guia a.activo b{color:var(--coral)}
+.guia .g-tit{font:italic 400 15px/1.2 var(--f-texto); color:var(--gris); margin:0 0 10px}
+.guia-fila{display:none}
+@media (min-width:1180px){
+  .guia{top:110px; left:max(24px, calc(50% - 340px - 250px)); width:210px; background:var(--crema); padding:16px 16px 12px; border:1px solid var(--linea)}
+}
+@media (max-width:1179px){
+  .guia{top:0; left:0; right:0; background:var(--crema); border-bottom:1px solid var(--linea); box-shadow:0 2px 10px rgba(0,0,0,.06)}
+  .guia .g-tit{display:none}
+  .guia-fila{display:flex; align-items:center; gap:4px; padding:0 8px 0 18px; height:52px}
+  .guia-btn{display:flex; align-items:center; gap:10px; flex:1; min-width:0; background:none; border:0; padding:0; font:700 15px/1.2 var(--f-ui); color:var(--negro); text-align:left; cursor:pointer}
+  .guia-btn b{font:400 20px/1 'Anton',Impact,sans-serif; color:var(--coral)}
+  .guia-btn span{overflow:hidden; text-overflow:ellipsis; white-space:nowrap}
+  .guia-btn i{font-style:normal; color:var(--gris); margin-left:auto; transition:transform .2s}
+  .guia.abierta .guia-btn i{transform:rotate(180deg)}
+  .guia-flecha{flex:none; width:40px; height:40px; border:0; background:none; font:700 20px/1 var(--f-ui); color:var(--negro); cursor:pointer}
+  .guia-flecha:disabled{color:var(--linea); cursor:default}
+  .guia ol{display:none; padding:4px 18px 14px}
+  .guia.abierta ol{display:block}
+}
+.parte{scroll-margin-top:72px}
+@media (prefers-reduced-motion:reduce){.guia{transition:none}}
+</style>
+<script>
+(function(){
+  var links=[].slice.call(document.querySelectorAll('.indice ol a'));
+  if(!links.length) return;
+  var items=links.map(function(a,i){return {id:a.getAttribute('href').slice(1), txt:a.textContent, n:i+1}});
+  var nav=document.createElement('nav'); nav.className='guia'; nav.setAttribute('aria-label','Capítulos de este desafío');
+  nav.innerHTML='<div class="guia-fila"><button class="guia-flecha" data-d="-1" aria-label="Capítulo anterior">‹</button><button class="guia-btn" aria-expanded="false"><b></b><span></span><i>▾</i></button><button class="guia-flecha" data-d="1" aria-label="Capítulo siguiente">›</button></div><p class="g-tit">En este desafío</p><ol>'+
+    items.map(function(it){return '<li><a href="#'+it.id+'"><b>'+it.n+'</b>'+it.txt+'</a></li>'}).join('')+'</ol>';
+  document.body.appendChild(nav);
+  var as=[].slice.call(nav.querySelectorAll('ol a')), btn=nav.querySelector('.guia-btn'), actual=0;
+  function ir(i){var el=document.getElementById(items[i].id); if(el) el.scrollIntoView({behavior: matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'}); nav.classList.remove('abierta'); btn.setAttribute('aria-expanded','false');}
+  as.forEach(function(a,i){a.addEventListener('click',function(e){e.preventDefault(); ir(i);})});
+  btn.addEventListener('click',function(){var ab=nav.classList.toggle('abierta'); btn.setAttribute('aria-expanded',ab)});
+  [].forEach.call(nav.querySelectorAll('.guia-flecha'),function(f){f.addEventListener('click',function(){var j=actual+ +f.dataset.d; if(j>=0&&j<items.length) ir(j);})});
+  var indice=document.querySelector('.indice');
+  function marcar(){
+    var y=innerHeight*0.3, k=0;
+    items.forEach(function(it,i){var el=document.getElementById(it.id); if(el && el.getBoundingClientRect().top<=y) k=i;});
+    actual=k;
+    as.forEach(function(a,i){a.classList.toggle('activo',i===k); if(i===k) a.setAttribute('aria-current','true'); else a.removeAttribute('aria-current');});
+    btn.querySelector('b').textContent=items[k].n; btn.querySelector('span').textContent=items[k].txt;
+    var fl=nav.querySelectorAll('.guia-flecha'); fl[0].disabled=k===0; fl[1].disabled=k===items.length-1;
+    var r=indice.getBoundingClientRect(); var notas=document.getElementById('notas');
+    var fin=notas && notas.getBoundingClientRect().top<innerHeight*0.5;
+    nav.classList.toggle('ver', r.bottom<0 && !fin);
+    if(!nav.classList.contains('ver')) nav.classList.remove('abierta');
+  }
+  addEventListener('scroll',marcar,{passive:true}); addEventListener('resize',marcar); marcar();
+})();
+</script>
+</body>
+</html>

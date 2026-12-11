@@ -1,0 +1,361 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Salud mental de los jóvenes · Minga Social</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@500;600;700;800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+<style>
+:root{--coral:#F0503A; --oscuro:#123F2B; --negro:#151515; --crema:#FBF6EC; --lila:#B8A4F2; --helecho:#70B865; --gris:#5b5750; --coral-txt:#B8321D; --linea:#e4dccb;
+  --f-ui:'Archivo',system-ui,sans-serif; --f-texto:'Source Serif 4',Georgia,serif}
+*{box-sizing:border-box}
+body{margin:0; background:var(--crema); color:var(--negro); font:400 20px/1.65 var(--f-texto); -webkit-font-smoothing:antialiased}
+a{color:inherit}
+.barra{display:flex; align-items:center; justify-content:space-between; padding:18px clamp(20px,4vw,48px); border-bottom:1px solid var(--linea)}
+.marca{font:400 24px/1 'Anton',sans-serif; color:var(--coral); letter-spacing:.02em; text-transform:uppercase; text-decoration:none}
+.nav{display:flex; gap:24px; font:600 15px/1 var(--f-ui)}
+.nav a{text-decoration:none}
+.col{max-width:680px; margin:0 auto; padding:0 22px}
+.cab{padding:clamp(48px,7vw,96px) 0 36px}
+.ruta{font:600 14px/1.4 var(--f-ui); color:var(--gris); margin:0 0 22px}
+.ruta a{text-decoration:none; color:var(--oscuro)}
+h1{font:800 clamp(38px,5.2vw,60px)/1.05 var(--f-ui); letter-spacing:-.025em; margin:0 0 26px; text-wrap:balance}
+.entrada{font:400 clamp(21px,2vw,24px)/1.5 var(--f-texto); color:#2b2824; margin:0 0 28px}
+.meta{font:500 14px/1.5 var(--f-ui); color:var(--gris); margin:0; padding-top:18px; border-top:1px solid var(--linea)}
+figure.foto{margin:0 auto 12px; max-width:1100px; padding:0 22px}
+figure.foto img{width:100%; aspect-ratio:16/8; object-fit:cover; display:block}
+figure.foto figcaption{font:500 14px/1.5 var(--f-ui); color:var(--gris); margin-top:10px}
+.indice{margin:56px 0 8px; padding:22px 0; border-top:2px solid var(--negro); border-bottom:1px solid var(--linea); font:600 16px/1.5 var(--f-ui)}
+.indice p{margin:0 0 10px; font:italic 400 18px/1.2 var(--f-texto); color:var(--gris)}
+.indice ol{margin:0; padding-left:22px}
+.indice a{text-decoration:none}
+.indice a:hover{text-decoration:underline}
+section.parte{padding-top:64px}
+h2{font:700 clamp(27px,3vw,34px)/1.15 var(--f-ui); letter-spacing:-.02em; margin:0 0 22px; text-wrap:balance}
+h2:has(.n){display:flex; align-items:center; gap:.42em; font-size:clamp(30px,3.6vw,42px); line-height:1.08}
+h2 .n{flex:none; font:400 1.5em/1 'Anton',Impact,sans-serif; color:var(--coral); letter-spacing:0; padding-right:.36em; border-right:3px solid currentColor}
+h3{font:700 21px/1.3 var(--f-ui); letter-spacing:-.01em; margin:40px 0 10px}
+p{margin:0 0 22px}
+sup a{font:700 12px/1 var(--f-ui); color:var(--coral-txt); text-decoration:none; padding:0 1px}
+.grafico{margin:34px 0 34px; padding:24px 0; border-top:1px solid var(--linea); border-bottom:1px solid var(--linea)}
+.grafico h4{font:700 16px/1.35 var(--f-ui); margin:0 0 18px}
+.barras{display:grid; grid-template-columns:repeat(4,1fr); gap:18px; align-items:end; height:190px}
+.barras div{display:flex; flex-direction:column; justify-content:flex-end; height:100%}
+.barras span{display:block; background:var(--coral); opacity:.45}
+.barras div:last-child span{opacity:1}
+.barras.dos{grid-template-columns:repeat(2,1fr); max-width:460px}
+.barras b{font:700 26px/1 var(--f-ui); margin-bottom:8px}
+.barras i{font:500 14px/1 var(--f-ui); font-style:normal; color:var(--gris); margin-top:8px}
+.grafico small{display:block; font:500 13px/1.45 var(--f-ui); color:var(--gris); margin-top:16px}
+blockquote{margin:40px 0; padding:0 0 0 24px; border-left:3px solid var(--coral)}
+blockquote p{font:400 italic 24px/1.45 var(--f-texto); margin:0 0 12px}
+blockquote footer{font:500 14px/1.45 var(--f-ui); color:var(--gris)}
+.tuyo{background:var(--oscuro); color:#fff; margin-top:72px; padding:clamp(56px,7vw,88px) 0}
+.tuyo h2 .n{color:var(--helecho)}
+.tuyo p{color:#eef2ee}
+.tuyo blockquote{border-left-color:var(--helecho)}
+.tuyo blockquote p{color:#fff}
+.tuyo blockquote footer{color:#c9d6cc}
+.tuyo sup a{color:var(--helecho)}
+.preguntas{list-style:none; margin:40px 0 0; padding:0; border-top:1px solid rgba(255,255,255,.2)}
+.preguntas li{font:600 clamp(22px,2.4vw,27px)/1.35 var(--f-ui); letter-spacing:-.01em; padding:22px 0; border-bottom:1px solid rgba(255,255,255,.2)}
+.circulos{margin-top:8px}
+.circulos{position:relative}
+.circulos{--col:64px}
+.circulo{position:relative; display:grid; grid-template-columns:var(--col) 1fr; column-gap:22px; padding:0 0 40px}
+.circulo>*{grid-column:2}
+.circulo::before{content:""; grid-column:1; grid-row:1 / span 9; justify-self:center; align-self:start; margin-top:2px; width:var(--d,16px); height:var(--d,16px); border-radius:50%; border:2px solid var(--coral); background:var(--crema); position:relative; z-index:1}
+.circulo:not(:last-child)::after{content:""; position:absolute; left:calc(var(--col) / 2 - 1px); top:calc(var(--d,16px) + 4px); bottom:0; width:2px; background:var(--linea)}
+.circulo:nth-child(1){--d:14px}.circulo:nth-child(2){--d:22px}.circulo:nth-child(3){--d:30px}.circulo:nth-child(4){--d:38px}.circulo:nth-child(5){--d:46px}.circulo:nth-child(6){--d:54px}.circulo:nth-child(n+7){--d:60px}
+.circulo:last-child::before{background:var(--coral)}
+@media (max-width:600px){.circulos{--col:40px}.circulo{column-gap:12px}.circulo:nth-child(n+4){--d:34px}}
+.circulo .donde{font:italic 400 18px/1.2 var(--f-texto); color:var(--coral-txt); margin:0 0 6px}
+.circulo h3{margin:0 0 10px; font-size:24px}
+.circulo p:last-child{margin-bottom:0}
+.org{display:flex; gap:10px; flex-wrap:wrap; margin-top:16px}
+.org a{font:600 15px/1 var(--f-ui); border:1.5px solid var(--negro); border-radius:999px; padding:10px 16px; text-decoration:none}
+.nosabe{background:#f3ecdd; padding:30px 28px; margin-top:28px}
+.nosabe p:last-child{margin:0}
+.profundizar{margin-top:72px}
+.profundizar h3.sub{font:italic 400 22px/1.2 var(--f-texto); color:var(--negro); margin:44px 0 4px; padding-bottom:10px; border-bottom:1px solid var(--linea)}
+.recurso{padding:24px 0; border-bottom:1px solid var(--linea)}
+.recurso:first-of-type{border-top:2px solid var(--negro)}
+.recurso .tipo{font:600 14px/1.4 var(--f-ui); color:var(--gris); margin:0 0 6px}
+.recurso h4{font:700 20px/1.3 var(--f-ui); letter-spacing:-.01em; margin:0 0 4px}
+.recurso h4 a{text-decoration:none} .recurso h4 a:hover{text-decoration:underline}
+.recurso .autor{font:500 15px/1.4 var(--f-ui); margin:0 0 10px}
+.recurso p.r{font-size:18px; margin:0}
+.orgs{margin-top:8px}
+.orgs a{display:flex; gap:18px; align-items:flex-start; padding:22px 0; border-bottom:1px solid var(--linea); text-decoration:none}
+.orgs a:first-child{border-top:2px solid var(--negro)}
+.orgs img{width:44px; height:44px; border-radius:50%; background:#fff; border:1px solid var(--linea); padding:8px; flex:none}
+.orgs h4{font:700 20px/1.3 var(--f-ui); margin:0 0 4px}
+.orgs p{font-size:18px; margin:0 0 6px}
+.orgs span{font:600 14px/1 var(--f-ui); color:var(--coral-txt)}
+.orgs a:hover h4{text-decoration:underline}
+.video{position:relative; aspect-ratio:16/9; background:#000; margin:0 0 16px}
+.video iframe{position:absolute; inset:0; width:100%; height:100%; border:0}
+.recurso.lectura{display:flex; gap:20px; align-items:flex-start}
+.mini{flex:none; width:120px; height:90px; object-fit:cover; border:1px solid var(--linea); background:#fff; display:block}
+.mini.tipo-txt{display:flex; flex-direction:column; justify-content:space-between; padding:10px; font:700 13px/1.2 var(--f-ui); color:#fff; text-decoration:none}
+.mini.tipo-txt small{font:600 11px/1.2 var(--f-ui); opacity:.85}
+@media (max-width:640px){.mini{width:88px; height:68px}}
+.ayuda{font:500 16px/1.5 var(--f-ui); border-top:2px solid var(--negro); padding-top:20px; margin-top:64px}
+.ayuda b{font-weight:700}
+.ayuda p{margin:0 0 8px}
+.notas{font:400 15px/1.55 var(--f-ui); color:#3a3631; margin-top:56px; padding:28px 0 96px; border-top:1px solid var(--linea)}
+.notas h2{font-size:20px; margin-bottom:16px}
+.notas ol{padding-left:22px; margin:0}
+.notas li{margin-bottom:8px}
+@media (max-width:640px){body{font-size:18px} .nav{gap:16px; font-size:14px} .nav .nb{display:none} figure.foto{padding:0} figure.foto figcaption{padding:0 22px} .barras{height:150px}}
+</style>
+</head>
+<body>
+<header class="barra"><a class="marca" href="../#/">Minga Social</a><nav class="nav"><a href="../#/temas">Desafíos</a><a href="../#/noticias">Noticias</a><a class="nb" href="../#/buscar">Buscar</a></nav></header>
+
+<main>
+<div class="col cab">
+  <p class="ruta"><a href="../#/area/salud">Salud y salud mental</a> · Desafío</p>
+  <h1>Salud mental de los jóvenes</h1>
+  <p class="entrada">Uno de cada cuatro jóvenes en Chile tiene síntomas moderados o severos de ansiedad o depresión, el doble que los adultos. La mayoría no recibe tratamiento y muchos no se lo cuentan a nadie. Por eso lo que pasa a su alrededor, en la casa, en el colegio y entre amigos, pesa tanto.</p>
+</div>
+
+<figure class="foto"><img src="https://images.unsplash.com/photo-1553013605-04db0a7a7cb3?w=1800&q=72&auto=format&fit=crop" style="object-position:50% 30%" alt="Joven pensativa, apoyada en un muro"><figcaption>Las adolescentes tienen casi el doble de síntomas que los adolescentes hombres.</figcaption></figure>
+
+<div class="col">
+  <nav class="indice" aria-label="En este desafío"><p>En este desafío</p><ol>
+    <li><a href="#p1">Lo que está pasando</a></li>
+    <li><a href="#p2">Lo que muestra la evidencia</a></li>
+    <li><a href="#p3">Por qué también es asunto tuyo</a></li>
+    <li><a href="#p4">Cómo hacerse cargo</a></li>
+    <li><a href="#p5">Lo que todavía no sabemos</a></li>
+    <li><a href="#p6">Para profundizar</a></li>
+    <li><a href="#p7">Organizaciones que trabajan en esto</a></li>
+  </ol></nav>
+
+  <section class="parte" id="p1">
+    <h2><span class="n">1</span>Lo que está pasando</h2>
+    <h3>Uno de cada cuatro</h3>
+    <p>En 2024, la Encuesta Longitudinal de Primera Infancia entrevistó a 10.003 adolescentes de 14 a 18 años a los que venía siguiendo desde que eran niños. Tres de cada cuatro tenían algún síntoma de ansiedad o depresión: el 48% síntomas leves, el 18% moderados y el 9% severos.<sup><a href="#n1">1</a></sup> La Encuesta Nacional de Juventudes llegó en 2025 al mismo número para los jóvenes de 15 a 29 años: el 26,5% tiene síntomas moderados o severos, frente al 15,7% de los adultos de 30 a 59.<sup><a href="#n2">2</a></sup></p>
+    <div class="grafico" role="img" aria-label="Síntomas moderados o severos de ansiedad o depresión: adultos de 30 a 59 años 16%, jóvenes de 15 a 29 años 27%, adolescentes hombres 20%, adolescentes mujeres 34%">
+      <h4>Síntomas moderados o severos de ansiedad o depresión</h4>
+      <div class="barras">
+        <div><b>16%</b><span style="height:15.7%"></span><i>Adultos, 30 a 59</i></div>
+        <div><b>27%</b><span style="height:26.5%"></span><i>Jóvenes, 15 a 29</i></div>
+        <div><b>20%</b><span style="height:19.5%"></span><i>Adolescentes hombres, 14 a 18</i></div>
+        <div><b>34%</b><span style="height:33.9%"></span><i>Adolescentes mujeres, 14 a 18</i></div>
+      </div>
+      <small>Encuesta Longitudinal de Primera Infancia 2024 y 11ª Encuesta Nacional de Juventudes 2025.<sup><a href="#n1">1</a>, <a href="#n2">2</a></sup></small>
+    </div>
+
+    <p>La tercera fuente que sigue el tema, el Termómetro de la Salud Mental, mide depresión en mayores de 18 años. En su última ronda, el 23% de los menores de 30 tenía síntomas depresivos moderados o severos, la cifra más alta de todas las edades. En el país, la depresión llegó al 16,2%, su nivel más alto en cuatro años.<sup><a href="#n3">3</a></sup> El 18% de los jóvenes dice haber recibido alguna vez un diagnóstico de salud mental, sobre todo de ansiedad y depresión.<sup><a href="#n2">2</a></sup></p>
+    <h3>Mujeres y hombres</h3>
+    <p>La diferencia entre mujeres y hombres aparece en todas las mediciones: entre los adolescentes, 33,9% frente a 19,5%.<sup><a href="#n1">1</a></sup> Las adolescentes también están menos satisfechas consigo mismas (4,8 en una escala de 1 a 7, frente a 5,4 de los hombres), y el aspecto de su vida que peor evalúan es su propio cuerpo.<sup><a href="#n1">1</a></sup></p>
+    <p>En los hombres el malestar suele verse de otra forma. El 37% de los jóvenes hombres se expuso el último año a alguna situación de riesgo, como manejar después de tomar, frente al 28,3% de las mujeres, y ellos concentran el mayor consumo de alcohol y marihuana.<sup><a href="#n2">2</a></sup> Ese malestar, que se expresa en conductas más que en palabras, es más difícil de ver. Y está creciendo: en un año, los hombres con síntomas depresivos subieron 5,6 puntos, su nivel más alto en ocho mediciones.<sup><a href="#n3">3</a></sup></p>
+    <h3>Lo que llega al hospital</h3>
+    <p>Las encuestas muestran un nivel alto y estable desde 2022. Los registros de los casos más graves muestran un alza. Las hospitalizaciones de niños y adolescentes por lesiones autoinfligidas crecieron al menos 137% entre 2014 y 2025, con 2.518 solo en 2025.<sup><a href="#n4">4</a></sup> Las hospitalizaciones por trastornos de la conducta alimentaria aumentaron 118% entre 2017 y 2022, y las atenciones ambulatorias se duplicaron entre 2018 y 2024.<sup><a href="#n5">5</a></sup> En ambos casos, el alza empezó antes de la pandemia. Estos registros dependen menos de cuánto se atreve cada uno a contar, y por eso son la señal más clara de que el problema crece.</p>
+    <h3>El cuerpo</h3>
+    <p>Los trastornos alimentarios empiezan cada vez más temprano. Las hospitalizaciones por anorexia son más frecuentes entre los 10 y los 14 años que en cualquier otra edad,<sup><a href="#n6">6</a></sup> y tres de cada cuatro personas que consultan por un trastorno alimentario tienen entre 10 y 25 años.<sup><a href="#n7">7</a></sup> Los estudios en colegios chilenos han encontrado que entre el 7,4% y el 12% de los escolares está en riesgo, sobre todo las mujeres.<sup><a href="#n7">7</a></sup> Afectan también a hombres y a adolescentes con sobrepeso, por lo que no corresponden a un solo perfil.<sup><a href="#n5">5</a></sup></p>
+    <h3>En las pantallas</h3>
+    <p>El 54% de los adolescentes usa redes sociales más de tres horas al día, y el 42,7% mira el celular todos los días después de acostarse.<sup><a href="#n1">1</a></sup> El 15,1% sufrió ciberacoso el último año, más las mujeres (16,9%) que los hombres (13,3%).<sup><a href="#n1">1</a></sup> La violencia también está fuera de las pantallas: el 38,1% de los jóvenes ha sufrido violencia física alguna vez; en 2015 era el 29,8%.<sup><a href="#n2">2</a></sup></p>
+    <h3>Solos, aunque acompañados</h3>
+    <p>El 20,9% de los menores de 29 años dice sentirse solo.<sup><a href="#n8">8</a></sup> Al mismo tiempo, la participación de los jóvenes en organizaciones llegó a su nivel más alto: 69,8% en 2025, frente a 54,4% en 2022. El club deportivo es la más común.<sup><a href="#n2">2</a></sup> Pertenecer a algo no basta si en ese lugar nadie escucha de verdad.</p>
+  </section>
+
+  <section class="parte" id="p2">
+    <h2><span class="n">2</span>Lo que muestra la evidencia</h2>
+    <h3>Pocos piden ayuda</h3>
+    <p>La mayoría de quienes lo pasan mal no consulta. Entre los adultos con síntomas depresivos, el 45,9% no sintió necesidad de hacerlo, el 9,2% la sintió pero no logró atenderse y solo el 31,5% está en tratamiento. Quienes sí se tratan dicen, en su gran mayoría (73,8%), que mejoraron.<sup><a href="#n3">3</a></sup></p>
+    <p>Entre los jóvenes, pedir ayuda se ha vuelto más común: los que reciben tratamiento psicológico o con remedios pasaron de 5,7% en 2015 a 11,9% en 2022.<sup><a href="#n9">9</a></sup> Pero en 2018 solo el 14,4% de los que tenían síntomas depresivos altos estaba en tratamiento, y el 43,7% creía que no podría pagar una consulta.<sup><a href="#n10">10</a></sup> El silencio también pesa: el 87,4% de los jóvenes cree que quienes tienen un problema de salud mental lo esconden por miedo a ser discriminados, y el 59% dice que en su entorno casi nunca se habla del tema.<sup><a href="#n11">11</a></sup></p>
+    <h3>Lo que protege</h3>
+    <p>Lo que más protege está cerca. La depresión es cuatro veces más frecuente entre quienes tienen poco apoyo de otros (43,5%) que entre quienes tienen mucho (10,7%), y también entre quienes se sienten solos (40,3%) frente a quienes no (9,5%).<sup><a href="#n3">3</a></sup> Son datos de adultos, pero la relación se repite en todas las edades. En la familia hay una base: el 96,6% de los adolescentes comparte comidas con los suyos.<sup><a href="#n1">1</a></sup> En Europa, sin embargo, la proporción de niñas que siente apoyo de su familia bajó de 72% a 64% entre 2018 y 2022, una señal de que ese apoyo también puede debilitarse.<sup><a href="#n12">12</a></sup></p>
+    <blockquote><p>La desconexión social, la falta de red de apoyo, son factores de riesgo para problemas tanto de salud mental como de salud física.</p><footer>Vania Martínez, psiquiatra infantil y del adolescente, Núcleo Milenio Imhay<sup><a href="#n13">13</a></sup></footer></blockquote>
+    <p>El movimiento también ayuda: los síntomas depresivos son más frecuentes en personas sedentarias (21,7%) que en activas (13,9%).<sup><a href="#n3">3</a></sup></p>
+    <h3>El sueño y las redes</h3>
+    <p>Entre quienes duermen mal, más de la mitad (56,8%) tiene síntomas depresivos moderados o severos.<sup><a href="#n3">3</a></sup> Por eso pesa tanto el celular de noche. Sobre las redes, la evidencia pide cuidado: su efecto sobre el sueño, el ciberacoso y la comparación con otros cuerpos está bien documentado, pero los datos no permiten decir que sean la causa principal. Un adolescente que lo pasa mal también puede usar más el celular. Otros factores, como la violencia, las deudas de la familia o la presión por rendir, muestran relaciones igual de fuertes.<sup><a href="#n3">3</a></sup></p>
+    <h3>La presión por rendir</h3>
+    <p>En el SIMCE 2025, el 48% de los estudiantes de 4° básico dijo que le cuesta concentrarse en las pruebas porque se pone muy nervioso, y el 58% de los de 2° medio teme que las pruebas sean demasiado difíciles. Los colegios que logran bajar esa ansiedad muestran diferencias de hasta 23 puntos en Matemática.<sup><a href="#n14">14</a></sup> Cuidar el ánimo de los alumnos no compite con que aprendan.</p>
+    <h3>Cuando los problemas se juntan</h3>
+    <p>Los problemas rara vez vienen solos. En un estudio con 2.022 estudiantes de 1° a 3° medio del norte de Santiago, el 35,2% dio positivo en la detección de depresión, el 25,9% en ansiedad y el 28,2% en riesgo de consumo problemático de alcohol o drogas, y muchos tenían más de uno a la vez.<sup><a href="#n15">15</a></sup> En otro estudio con estudiantes de 1° medio de Santiago, seis de cada diez de quienes se habían hecho daño a sí mismos tenían síntomas depresivos importantes.<sup><a href="#n16">16</a></sup> Detrás de una conducta que preocupa suele haber tristeza o angustia que nadie ha visto.</p>
+  </section>
+</div>
+
+<section class="parte tuyo" id="p3">
+  <div class="col">
+    <h2><span class="n">3</span>Por qué también es asunto tuyo</h2>
+    <p>Uno de cada cuatro es mucho. En un curso de treinta alumnos son siete u ocho. En un grupo de amigos, en una familia grande o en un equipo de trabajo con gente joven, hay alguien que lo está pasando mal, y es probable que no se note.</p>
+    <p>Cuando un joven necesita un especialista, la espera puede ser larga. En la red pública, cerca de 14.000 personas esperaban una primera consulta de psiquiatría infantil y de la adolescencia, y la mitad esperó más de 306 días.<sup><a href="#n17">17</a></sup> En Chile hay 613 psiquiatras de niños y adolescentes, unos tres por cada 100.000 habitantes.<sup><a href="#n17">17</a></sup> Lo que pasa mientras tanto depende en buena parte de quienes están cerca: si alguien pregunta, si alguien acompaña, si alguien se da cuenta de que algo cambió.</p>
+    <blockquote><p>Diez meses entre la derivación y la primera evaluación, en una etapa donde 10 meses no son un trámite: son un año escolar, una crisis familiar.</p><footer>Cristián Rebolledo Díaz, investigador en salud mental infanto-adolescente<sup><a href="#n18">18</a></sup></footer></blockquote>
+    <p>El malestar no se queda en la adolescencia. Los trastornos mentales fueron en 2025 la primera causa de licencias médicas en Chile: 2,17 millones, casi un tercio del total.<sup><a href="#n19">19</a></sup> Muchos de esos adultos fueron alguna vez un adolescente al que nadie le preguntó cómo estaba. Lo que se hace a los quince años se nota a los treinta y cinco, en una familia, en un trabajo y en un país.</p>
+    <ul class="preguntas">
+      <li>¿Sabes con quién habla tu hijo, tu sobrina o tu alumno cuando lo pasa mal?</li>
+      <li>¿Te sentirías capaz de preguntarle a alguien, directamente, si ha pensado en hacerse daño?</li>
+      <li>¿Qué hacen los adultos de tu casa con el celular a la hora de dormir?</li>
+    </ul>
+  </div>
+</section>
+
+<div class="col">
+  <section class="parte" id="p4">
+    <h2><span class="n">4</span>Cómo hacerse cargo</h2>
+    <p>La mayor parte del cuidado de la salud mental de los jóvenes no ocurre en una consulta. Ocurre en conversaciones, en rutinas y en la forma en que los adultos y los amigos reaccionan cuando algo no anda bien.</p>
+    <div class="circulos">
+      <div class="circulo">
+        <p class="donde">En tu casa</p>
+        <h3>Tiempo juntos y noches sin pantallas</h3>
+        <p>Comer juntos es de lo poco que casi todas las familias todavía hacen: el 96,6% de los adolescentes comparte comidas con su familia.<sup><a href="#n1">1</a></sup> Es un buen momento para conversar sin interrogar. Acordar que los celulares duerman fuera de la pieza funciona mejor si la regla es para todos, adultos incluidos.</p>
+      </div>
+      <div class="circulo">
+        <p class="donde">Con el cuerpo</p>
+        <h3>Dejar de comentar el cuerpo</h3>
+        <p>El peso, la figura y lo que alguien come o deja de comer no se comentan, ni de los hijos ni de otros, ni en broma. Los ambientes donde el cuerpo no se juzga y las comidas en familia son de los pocos factores con evidencia de protección frente a los trastornos alimentarios, que suelen empezar entre los 10 y los 14 años.<sup><a href="#n6">6</a></sup></p>
+      </div>
+      <div class="circulo">
+        <p class="donde">Cuando notas algo</p>
+        <h3>Preguntar directo y acompañar</h3>
+        <p>Si alguien se aísla, duerme mal, deja lo que le gustaba o habla de no querer estar, pregúntale cómo está, y si ha pensado en hacerse daño. Muchos adultos temen que preguntar ponga la idea en la cabeza. La evidencia dice que no.<sup><a href="#n20">20</a></sup> Después, escuchar sin minimizar y acompañar a pedir ayuda. Los cursos de primeros auxilios en salud mental enseñan cómo hacerlo, y aumentan la confianza de quienes los toman para ayudar.<sup><a href="#n21">21</a></sup></p>
+      </div>
+      <div class="circulo">
+        <p class="donde">Entre amigos</p>
+        <h3>No guardar un secreto que pone en riesgo</h3>
+        <p>Muchas veces el primero en saber es un amigo. Si eres joven y alguien te cuenta que quiere hacerse daño, escúchalo y no lo dejes solo con eso: díselo a un adulto de confianza, aunque te pida que no. Cuidar a un amigo también es eso.</p>
+      </div>
+      <div class="circulo">
+        <p class="donde">Con otros</p>
+        <h3>Llevar la conversación al colegio y al barrio</h3>
+        <p>En el centro de padres, en el club deportivo o en la parroquia se puede organizar una charla o un taller. La Fundación José Ignacio forma a apoderados, profesores y estudiantes como agentes de prevención, y Todo Mejora trabaja con colegios en prevención del acoso y del suicidio.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="parte" id="p5">
+    <h2><span class="n">5</span>Lo que todavía no sabemos</h2>
+    <p>Chile no sabe cuántos adolescentes tienen un trastorno mental diagnosticado. El único estudio nacional con entrevista diagnóstica se hizo con datos de hace más de quince años, y estimó que el 22,5% de los niños y adolescentes tenía algún trastorno, más en las niñas (25,8%) que en los niños (19,3%).<sup><a href="#n22">22</a></sup> Las encuestas actuales miden síntomas, que no son lo mismo. Tampoco existe una medición comparable de antes y después de la pandemia con el mismo instrumento, así que no se puede decir con precisión cuánto empeoró.</p>
+    <p>Faltan cifras nacionales recientes de autolesiones y de trastornos alimentarios: los estudios de riesgo en colegios tienen más de diez años, y lo que se sabe del alza viene de los casos que llegan a un hospital.<sup><a href="#n7">7</a></sup> El último dato nacional sobre peleas entre escolares es de 2013.</p>
+    <p>Las fuentes tampoco coinciden en todo. Entre los adultos, la depresión es el doble en los hogares de menores ingresos (22%) que en los de mayores ingresos (11%).<sup><a href="#n3">3</a></sup> Entre los jóvenes esa diferencia no aparece, y los de nivel alto muestran cifras parecidas o algo mayores.<sup><a href="#n2">2</a></sup> Una explicación posible, que nadie ha comprobado, es que en algunos hogares se reconocen y se nombran más los síntomas. Se sabe que en las ciudades hay más síntomas que en el campo (27,1% frente a 19,8%), pero no hay datos publicados por región.<sup><a href="#n2">2</a></sup></p>
+    <p>Lo que se sabe del mundo apunta en la misma dirección. El estudio HBSC, que sigue a 280.000 adolescentes de 44 países de Europa, Asia central y Canadá, muestra que el bienestar empezó a caer en 2018, antes de la pandemia, y que la caída es más fuerte en las niñas.<sup><a href="#n12">12</a></sup></p>
+    <div class="nosabe"><p>Chile no participa en el estudio HBSC y no repite desde 2013 la Encuesta Mundial de Salud Escolar, así que no puede comparar a sus escolares con los de otros países. Tampoco hay datos que permitan separar cuánto del alza se explica por las redes sociales y cuánto por otros factores.</p></div>
+  </section>
+
+  <section class="parte profundizar" id="p6">
+    <h2>Para profundizar</h2>
+    <h3 class="sub">Charlas</h3>
+    <div class="recurso"><div class="video"><iframe src="https://embed.ted.com/talks/lang/es/andrew_solomon_depression_the_secret_we_share" title="Charla TED" loading="lazy" allow="autoplay; fullscreen; encrypted-media" allowfullscreen></iframe></div><p class="tipo">TED · 29 min · subtítulos en español</p><h4><a href="https://www.ted.com/talks/andrew_solomon_depression_the_secret_we_share">La depresión, el secreto que compartimos</a></h4><p class="autor">Andrew Solomon</p><p class="r">Un escritor habla de su propia depresión con una honestidad poco común. Ayuda a entender qué siente alguien deprimido y por qué darle ánimo no basta.</p></div>
+    <div class="recurso"><div class="video"><iframe src="https://embed.ted.com/talks/lang/es/kevin_briggs_the_bridge_between_suicide_and_life" title="Charla TED" loading="lazy" allow="autoplay; fullscreen; encrypted-media" allowfullscreen></iframe></div><p class="tipo">TED · 14 min · subtítulos en español</p><h4><a href="https://www.ted.com/talks/kevin_briggs_the_bridge_between_suicide_and_life">El puente entre el suicidio y la vida</a></h4><p class="autor">Kevin Briggs</p><p class="r">Un policía que trabajó años en el puente Golden Gate cuenta cómo conversaba con personas que pensaban quitarse la vida. Su lección es preguntar y escuchar de verdad.</p></div>
+    <div class="recurso"><div class="video"><iframe src="https://embed.ted.com/talks/lang/es/vikram_patel_mental_health_for_all_by_involving_all" title="Charla TED" loading="lazy" allow="autoplay; fullscreen; encrypted-media" allowfullscreen></iframe></div><p class="tipo">TED · 13 min · subtítulos en español</p><h4><a href="https://www.ted.com/talks/vikram_patel_mental_health_for_all_by_involving_all">Salud mental para todos, con la participación de todos</a></h4><p class="autor">Vikram Patel</p><p class="r">Un psiquiatra muestra cómo personas sin formación médica, bien preparadas, pueden dar un apoyo efectivo en salud mental. Es la idea detrás de los primeros auxilios psicológicos.</p></div>
+    <h3 class="sub">Estudios e informes</h3>
+    <div class="recurso lectura"><a class="mini tipo-txt" style="background:#123F2B" href="https://www.hbsc.org/new-who-hbsc-international-report-a-focus-on-adolescent-mental-health-and-well-being/">OMS Europa · HBSC<small>2023</small></a><div><p class="tipo">Informe internacional · 2023 · en inglés</p><h4><a href="https://www.hbsc.org/new-who-hbsc-international-report-a-focus-on-adolescent-mental-health-and-well-being/">A focus on adolescent mental health and well-being</a></h4><p class="autor">OMS Europa</p><p class="r">Datos de 280.000 adolescentes de 44 países: el deterioro empezó antes de la pandemia y afecta más a las niñas. Chile parece seguir un patrón parecido.</p></div></div>
+    <div class="recurso lectura"><a class="mini tipo-txt" style="background:#2459C4" href="https://doi.org/10.1017/S0033291714001299">Psychological Medicine<small>2014</small></a><div><p class="tipo">Revisión sistemática · 2014 · en inglés</p><h4><a href="https://doi.org/10.1017/S0033291714001299">Does asking about suicide and related behaviours induce suicidal ideation?</a></h4><p class="autor">T. Dazzi, R. Gribble, S. Wessely y N. Fear</p><p class="r">Responde la duda que más frena a los adultos: preguntar no pone la idea en la cabeza. Breve y clara.</p></div></div>
+    <div class="recurso lectura"><a href="https://doi.org/10.1371/journal.pone.0197102"><img class="mini" src="https://journals.plos.org/plosone/article/figure/image?id=10.1371/journal.pone.0197102.g003&size=inline" alt="" loading="lazy"></a><div><p class="tipo">Metaanálisis · 2018 · en inglés · acceso libre</p><h4><a href="https://doi.org/10.1371/journal.pone.0197102">Systematic review and meta-analysis of Mental Health First Aid training</a></h4><p class="autor">Amy Morgan, Anna Ross y Nicola Reavley</p><p class="r">Resume qué logran los cursos de primeros auxilios en salud mental en personas comunes: más conocimiento, menos estigma y más confianza para ayudar.</p></div></div>
+    <div class="recurso lectura"><a class="mini tipo-txt" style="background:#B8321D" href="https://opinion.cooperativa.cl/opinion/salud/salud-mental-infanto-adolescente-desigualdad-que-el-promedio-no-deja-ver/2026-09-04/082036.html">Cooperativa · Opinión<small>2026</small></a><div><p class="tipo">Columna · 2026</p><h4><a href="https://opinion.cooperativa.cl/opinion/salud/salud-mental-infanto-adolescente-desigualdad-que-el-promedio-no-deja-ver/2026-09-04/082036.html">Salud mental infanto-adolescente: desigualdad que el promedio no deja ver</a></h4><p class="autor">Cristián Rebolledo Díaz</p><p class="r">Explica con datos la espera para psiquiatría infantil y por qué es más larga en unas regiones que en otras. Ayuda a dimensionar el tiempo que un joven puede pasar sin atención especializada.</p></div></div>
+  </section>
+
+  <section class="parte" id="p7">
+    <h2>Organizaciones que trabajan en esto</h2>
+    <p>Hay personas que ya están trabajando en esto. Conoce lo que hacen y, si quieres hacer más, súmate.</p>
+    <div class="orgs">
+      <a href="https://www.fundacionjoseignacio.org"><img src="https://www.google.com/s2/favicons?domain=fundacionjoseignacio.org&sz=64" alt=""><div><h4>Fundación José Ignacio</h4><p>Prevención del suicidio infantojuvenil: talleres para colegios, acompañamiento y formación de agentes de prevención.</p><span>fundacionjoseignacio.org</span></div></a>
+      <a href="https://www.todomejora.org"><img src="https://www.google.com/s2/favicons?domain=todomejora.org&sz=64" alt=""><div><h4>Fundación Todo Mejora</h4><p>Apoyo y prevención del suicidio y el acoso en niños y jóvenes, con foco en diversidad.</p><span>todomejora.org</span></div></a>
+      <a href="https://hablemosdetodo.injuv.gob.cl"><img src="https://www.google.com/s2/favicons?domain=injuv.gob.cl&sz=64" alt=""><div><h4>Hablemos de Todo, INJUV</h4><p>Chat de atención psicosocial para jóvenes, gratuito y confidencial.</p><span>hablemosdetodo.injuv.gob.cl</span></div></a>
+      <a href="https://www.imhay.org"><img src="https://www.google.com/s2/favicons?domain=imhay.org&sz=64" alt=""><div><h4>Núcleo Milenio Imhay</h4><p>Investigación sobre salud mental de adolescentes y jóvenes, con materiales para familias y colegios.</p><span>imhay.org</span></div></a>
+    </div>
+  </section>
+
+  <div class="ayuda">
+    <p><b>Si tú o alguien cercano está en riesgo:</b> línea de prevención del suicidio *4141 (gratis, confidencial, 24 horas). Chat de Hablemos de Todo en hablemosdetodo.injuv.gob.cl. Salud Responde, 600 360 7777. Si alguien está en peligro ahora, SAMU 131.</p>
+  </div>
+
+  <section class="notas" id="notas">
+    <h2>Notas y fuentes</h2>
+    <ol>
+      <li id="n1">Ministerio de Desarrollo Social y Familia, Encuesta Longitudinal de Primera Infancia, resultados ronda 2024 (noviembre de 2025).</li>
+      <li id="n2">INJUV, 11ª Encuesta Nacional de Juventudes (2025).</li>
+      <li id="n3">Termómetro de la Salud Mental ACHS-UC, ronda 12 (noviembre de 2026). Población urbana de 18 años o más.</li>
+      <li id="n4">Defensoría de la Niñez, Diagnóstico 2026 (abril de 2026).</li>
+      <li id="n5">DEIS, Ministerio de Salud, con análisis de la Facultad de Medicina de la Universidad Diego Portales (noviembre de 2026).</li>
+      <li id="n6">Análisis de hospitalizaciones por anorexia nerviosa 2021-2024, <i>Revista de Estudiantes de Medicina del Sur</i>, Universidad de La Frontera (2025).</li>
+      <li id="n7">Pontificia Universidad Católica de Chile, «Trastornos alimentarios aumentaron un 30% entre adolescentes chilenos»; <i>Revista Chilena de Nutrición</i> (2011); <i>La Tercera</i>, sobre un estudio de la Escuela de Medicina UC.</li>
+      <li id="n8">Termómetro de la Salud Mental ACHS-UC, ronda 11 (2025).</li>
+      <li id="n9">INJUV, 10ª Encuesta Nacional de Juventudes (2022).</li>
+      <li id="n10">INJUV, «Problemáticas y desafíos de las juventudes en Chile» (2021), con datos de la 9ª Encuesta Nacional de Juventudes (2018).</li>
+      <li id="n11">INJUV, Sondeo Salud Mental (septiembre de 2019).</li>
+      <li id="n12">OMS Europa, informes HBSC 2021/2022 (2023 y 2024).</li>
+      <li id="n13">Vania Martínez, en el sitio del Núcleo Milenio Imhay.</li>
+      <li id="n14">Agencia de Calidad de la Educación, resultados SIMCE 2025 (marzo de 2026).</li>
+      <li id="n15">«Depresión, ansiedad generalizada y riesgo de consumo problemático en adolescentes», <i>Andes Pediatrica</i> 94(2) (2023).</li>
+      <li id="n16">«Ideas autolíticas, violencia autoinfligida y síntomas depresivos en escolares chilenos», <i>Revista Médica de Chile</i>, con datos de 2009.</li>
+      <li id="n17">Calletti Godoy y Rebolledo Díaz, «Brecha de psiquiatras infantiles y de la adolescencia», <i>Medwave</i> 26(07) (agosto de 2026).</li>
+      <li id="n18">Cristián Rebolledo Díaz, columna en Cooperativa (septiembre de 2026).</li>
+      <li id="n19">Superintendencia de Seguridad Social, informe anual de licencias médicas 2025.</li>
+      <li id="n20">Dazzi, Gribble, Wessely y Fear, «Does asking about suicide and related behaviours induce suicidal ideation?», <i>Psychological Medicine</i> (2014).</li>
+      <li id="n21">Morgan, Ross y Reavley, «Systematic review and meta-analysis of Mental Health First Aid training», <i>PLoS One</i> (2018).</li>
+      <li id="n22">Vicente y otros, «Prevalence of child and adolescent mental disorders in Chile», <i>Journal of Child Psychology and Psychiatry</i> (2012).</li>
+    </ol>
+  </section>
+</div>
+</main>
+<style id="guia-css">
+.guia{position:fixed; z-index:20; font-family:var(--f-ui); opacity:0; pointer-events:none; transition:opacity .2s}
+.guia.ver{opacity:1; pointer-events:auto}
+.guia ol{list-style:none; margin:0; padding:0}
+.guia a{display:flex; gap:10px; align-items:baseline; text-decoration:none; color:var(--gris); font:500 14px/1.3 var(--f-ui); padding:7px 0 7px 14px; border-left:3px solid var(--linea)}
+.guia a b{font:400 16px/1 'Anton',Impact,sans-serif; color:inherit; min-width:.8em}
+.guia a:hover{color:var(--negro)}
+.guia a.activo{color:var(--negro); font-weight:700; border-left-color:var(--coral)}
+.guia a.activo b{color:var(--coral)}
+.guia .g-tit{font:italic 400 15px/1.2 var(--f-texto); color:var(--gris); margin:0 0 10px}
+.guia-fila{display:none}
+@media (min-width:1180px){
+  .guia{top:110px; left:max(24px, calc(50% - 340px - 250px)); width:210px; background:var(--crema); padding:16px 16px 12px; border:1px solid var(--linea)}
+}
+@media (max-width:1179px){
+  .guia{top:0; left:0; right:0; background:var(--crema); border-bottom:1px solid var(--linea); box-shadow:0 2px 10px rgba(0,0,0,.06)}
+  .guia .g-tit{display:none}
+  .guia-fila{display:flex; align-items:center; gap:4px; padding:0 8px 0 18px; height:52px}
+  .guia-btn{display:flex; align-items:center; gap:10px; flex:1; min-width:0; background:none; border:0; padding:0; font:700 15px/1.2 var(--f-ui); color:var(--negro); text-align:left; cursor:pointer}
+  .guia-btn b{font:400 20px/1 'Anton',Impact,sans-serif; color:var(--coral)}
+  .guia-btn span{overflow:hidden; text-overflow:ellipsis; white-space:nowrap}
+  .guia-btn i{font-style:normal; color:var(--gris); margin-left:auto; transition:transform .2s}
+  .guia.abierta .guia-btn i{transform:rotate(180deg)}
+  .guia-flecha{flex:none; width:40px; height:40px; border:0; background:none; font:700 20px/1 var(--f-ui); color:var(--negro); cursor:pointer}
+  .guia-flecha:disabled{color:var(--linea); cursor:default}
+  .guia ol{display:none; padding:4px 18px 14px}
+  .guia.abierta ol{display:block}
+}
+.parte{scroll-margin-top:72px}
+@media (prefers-reduced-motion:reduce){.guia{transition:none}}
+</style>
+<script>
+(function(){
+  var links=[].slice.call(document.querySelectorAll('.indice ol a'));
+  if(!links.length) return;
+  var items=links.map(function(a,i){return {id:a.getAttribute('href').slice(1), txt:a.textContent, n:i+1}});
+  var nav=document.createElement('nav'); nav.className='guia'; nav.setAttribute('aria-label','Capítulos de este desafío');
+  nav.innerHTML='<div class="guia-fila"><button class="guia-flecha" data-d="-1" aria-label="Capítulo anterior">‹</button><button class="guia-btn" aria-expanded="false"><b></b><span></span><i>▾</i></button><button class="guia-flecha" data-d="1" aria-label="Capítulo siguiente">›</button></div><p class="g-tit">En este desafío</p><ol>'+
+    items.map(function(it){return '<li><a href="#'+it.id+'"><b>'+it.n+'</b>'+it.txt+'</a></li>'}).join('')+'</ol>';
+  document.body.appendChild(nav);
+  var as=[].slice.call(nav.querySelectorAll('ol a')), btn=nav.querySelector('.guia-btn'), actual=0;
+  function ir(i){var el=document.getElementById(items[i].id); if(el) el.scrollIntoView({behavior: matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'}); nav.classList.remove('abierta'); btn.setAttribute('aria-expanded','false');}
+  as.forEach(function(a,i){a.addEventListener('click',function(e){e.preventDefault(); ir(i);})});
+  btn.addEventListener('click',function(){var ab=nav.classList.toggle('abierta'); btn.setAttribute('aria-expanded',ab)});
+  [].forEach.call(nav.querySelectorAll('.guia-flecha'),function(f){f.addEventListener('click',function(){var j=actual+ +f.dataset.d; if(j>=0&&j<items.length) ir(j);})});
+  var indice=document.querySelector('.indice');
+  function marcar(){
+    var y=innerHeight*0.3, k=0;
+    items.forEach(function(it,i){var el=document.getElementById(it.id); if(el && el.getBoundingClientRect().top<=y) k=i;});
+    actual=k;
+    as.forEach(function(a,i){a.classList.toggle('activo',i===k); if(i===k) a.setAttribute('aria-current','true'); else a.removeAttribute('aria-current');});
+    btn.querySelector('b').textContent=items[k].n; btn.querySelector('span').textContent=items[k].txt;
+    var fl=nav.querySelectorAll('.guia-flecha'); fl[0].disabled=k===0; fl[1].disabled=k===items.length-1;
+    var r=indice.getBoundingClientRect(); var notas=document.getElementById('notas');
+    var fin=notas && notas.getBoundingClientRect().top<innerHeight*0.5;
+    nav.classList.toggle('ver', r.bottom<0 && !fin);
+    if(!nav.classList.contains('ver')) nav.classList.remove('abierta');
+  }
+  addEventListener('scroll',marcar,{passive:true}); addEventListener('resize',marcar); marcar();
+})();
+</script>
+</body>
+</html>

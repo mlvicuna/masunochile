@@ -1,0 +1,381 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pantallas y redes en la niñez · Minga Social</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@500;600;700;800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+<style>
+:root{--coral:#F0503A; --oscuro:#123F2B; --negro:#151515; --crema:#FBF6EC; --lila:#B8A4F2; --helecho:#70B865; --gris:#5b5750; --coral-txt:#B8321D; --linea:#e4dccb;
+  --f-ui:'Archivo',system-ui,sans-serif; --f-texto:'Source Serif 4',Georgia,serif}
+*{box-sizing:border-box}
+body{margin:0; background:var(--crema); color:var(--negro); font:400 20px/1.65 var(--f-texto); -webkit-font-smoothing:antialiased}
+a{color:inherit}
+.barra{display:flex; align-items:center; justify-content:space-between; padding:18px clamp(20px,4vw,48px); border-bottom:1px solid var(--linea)}
+.marca{font:400 24px/1 'Anton',sans-serif; color:var(--coral); letter-spacing:.02em; text-transform:uppercase; text-decoration:none}
+.nav{display:flex; gap:24px; font:600 15px/1 var(--f-ui)}
+.nav a{text-decoration:none}
+.col{max-width:680px; margin:0 auto; padding:0 22px}
+.cab{padding:clamp(48px,7vw,96px) 0 36px}
+.ruta{font:600 14px/1.4 var(--f-ui); color:var(--gris); margin:0 0 22px}
+.ruta a{text-decoration:none; color:var(--oscuro)}
+h1{font:800 clamp(38px,5.2vw,60px)/1.05 var(--f-ui); letter-spacing:-.025em; margin:0 0 26px; text-wrap:balance}
+.entrada{font:400 clamp(21px,2vw,24px)/1.5 var(--f-texto); color:#2b2824; margin:0 0 28px}
+.meta{font:500 14px/1.5 var(--f-ui); color:var(--gris); margin:0; padding-top:18px; border-top:1px solid var(--linea)}
+figure.foto{margin:0 auto 12px; max-width:1100px; padding:0 22px}
+figure.foto img{width:100%; aspect-ratio:16/8; object-fit:cover; display:block}
+figure.foto figcaption{font:500 14px/1.5 var(--f-ui); color:var(--gris); margin-top:10px}
+.indice{margin:56px 0 8px; padding:22px 0; border-top:2px solid var(--negro); border-bottom:1px solid var(--linea); font:600 16px/1.5 var(--f-ui)}
+.indice p{margin:0 0 10px; font:italic 400 18px/1.2 var(--f-texto); color:var(--gris)}
+.indice ol{margin:0; padding-left:22px}
+.indice a{text-decoration:none}
+.indice a:hover{text-decoration:underline}
+section.parte{padding-top:64px}
+h2{font:700 clamp(27px,3vw,34px)/1.15 var(--f-ui); letter-spacing:-.02em; margin:0 0 22px; text-wrap:balance}
+h2:has(.n){display:flex; align-items:center; gap:.42em; font-size:clamp(30px,3.6vw,42px); line-height:1.08}
+h2 .n{flex:none; font:400 1.5em/1 'Anton',Impact,sans-serif; color:var(--coral); letter-spacing:0; padding-right:.36em; border-right:3px solid currentColor}
+h3{font:700 21px/1.3 var(--f-ui); letter-spacing:-.01em; margin:40px 0 10px}
+p{margin:0 0 22px}
+sup a{font:700 12px/1 var(--f-ui); color:var(--coral-txt); text-decoration:none; padding:0 1px}
+.grafico{margin:34px 0 34px; padding:24px 0; border-top:1px solid var(--linea); border-bottom:1px solid var(--linea)}
+.grafico h4{font:700 16px/1.35 var(--f-ui); margin:0 0 18px}
+.barras{display:grid; grid-template-columns:repeat(4,1fr); gap:18px; align-items:end; height:190px}
+.barras div{display:flex; flex-direction:column; justify-content:flex-end; height:100%}
+.barras span{display:block; background:var(--coral); opacity:.45}
+.barras div:last-child span{opacity:1}
+.barras.tres{grid-template-columns:repeat(3,1fr); max-width:560px}
+.barras.dos{grid-template-columns:repeat(2,1fr); max-width:460px}
+.barras b{font:700 26px/1 var(--f-ui); margin-bottom:8px}
+.barras i{font:500 14px/1 var(--f-ui); font-style:normal; color:var(--gris); margin-top:8px}
+.grafico small{display:block; font:500 13px/1.45 var(--f-ui); color:var(--gris); margin-top:16px}
+blockquote{margin:40px 0; padding:0 0 0 24px; border-left:3px solid var(--coral)}
+blockquote p{font:400 italic 24px/1.45 var(--f-texto); margin:0 0 12px}
+blockquote footer{font:500 14px/1.45 var(--f-ui); color:var(--gris)}
+.tuyo{background:var(--oscuro); color:#fff; margin-top:72px; padding:clamp(56px,7vw,88px) 0}
+.tuyo h2 .n{color:var(--helecho)}
+.tuyo p{color:#eef2ee}
+.tuyo blockquote{border-left-color:var(--helecho)}
+.tuyo blockquote p{color:#fff}
+.tuyo blockquote footer{color:#c9d6cc}
+.tuyo sup a{color:var(--helecho)}
+.preguntas{list-style:none; margin:40px 0 0; padding:0; border-top:1px solid rgba(255,255,255,.2)}
+.preguntas li{font:600 clamp(22px,2.4vw,27px)/1.35 var(--f-ui); letter-spacing:-.01em; padding:22px 0; border-bottom:1px solid rgba(255,255,255,.2)}
+.circulos{margin-top:8px}
+.circulos{position:relative}
+.circulos{--col:64px}
+.circulo{position:relative; display:grid; grid-template-columns:var(--col) 1fr; column-gap:22px; padding:0 0 40px}
+.circulo>*{grid-column:2}
+.circulo::before{content:""; grid-column:1; grid-row:1 / span 9; justify-self:center; align-self:start; margin-top:2px; width:var(--d,16px); height:var(--d,16px); border-radius:50%; border:2px solid var(--coral); background:var(--crema); position:relative; z-index:1}
+.circulo:not(:last-child)::after{content:""; position:absolute; left:calc(var(--col) / 2 - 1px); top:calc(var(--d,16px) + 4px); bottom:0; width:2px; background:var(--linea)}
+.circulo:nth-child(1){--d:14px}.circulo:nth-child(2){--d:22px}.circulo:nth-child(3){--d:30px}.circulo:nth-child(4){--d:38px}.circulo:nth-child(5){--d:46px}.circulo:nth-child(6){--d:54px}.circulo:nth-child(n+7){--d:60px}
+.circulo:last-child::before{background:var(--coral)}
+@media (max-width:600px){.circulos{--col:40px}.circulo{column-gap:12px}.circulo:nth-child(n+4){--d:34px}}
+.circulo .donde{font:italic 400 18px/1.2 var(--f-texto); color:var(--coral-txt); margin:0 0 6px}
+.circulo h3{margin:0 0 10px; font-size:24px}
+.circulo p:last-child{margin-bottom:0}
+.org{display:flex; gap:10px; flex-wrap:wrap; margin-top:16px}
+.org a{font:600 15px/1 var(--f-ui); border:1.5px solid var(--negro); border-radius:999px; padding:10px 16px; text-decoration:none}
+.nosabe{background:#f3ecdd; padding:30px 28px; margin-top:28px}
+.nosabe p:last-child{margin:0}
+.profundizar{margin-top:72px}
+.profundizar h3.sub{font:italic 400 22px/1.2 var(--f-texto); color:var(--negro); margin:44px 0 4px; padding-bottom:10px; border-bottom:1px solid var(--linea)}
+.recurso{padding:24px 0; border-bottom:1px solid var(--linea)}
+.recurso:first-of-type{border-top:2px solid var(--negro)}
+.recurso .tipo{font:600 14px/1.4 var(--f-ui); color:var(--gris); margin:0 0 6px}
+.recurso h4{font:700 20px/1.3 var(--f-ui); letter-spacing:-.01em; margin:0 0 4px}
+.recurso h4 a{text-decoration:none} .recurso h4 a:hover{text-decoration:underline}
+.recurso .autor{font:500 15px/1.4 var(--f-ui); margin:0 0 10px}
+.recurso p.r{font-size:18px; margin:0}
+.orgs{margin-top:8px}
+.orgs a{display:flex; gap:18px; align-items:flex-start; padding:22px 0; border-bottom:1px solid var(--linea); text-decoration:none}
+.orgs a:first-child{border-top:2px solid var(--negro)}
+.orgs img{width:44px; height:44px; border-radius:50%; background:#fff; border:1px solid var(--linea); padding:8px; flex:none}
+.orgs h4{font:700 20px/1.3 var(--f-ui); margin:0 0 4px}
+.orgs p{font-size:18px; margin:0 0 6px}
+.orgs span{font:600 14px/1 var(--f-ui); color:var(--coral-txt)}
+.orgs a:hover h4{text-decoration:underline}
+.video{position:relative; aspect-ratio:16/9; background:#000; margin:0 0 16px}
+.video iframe{position:absolute; inset:0; width:100%; height:100%; border:0}
+.recurso.lectura{display:flex; gap:20px; align-items:flex-start}
+.mini{flex:none; width:120px; height:90px; object-fit:cover; border:1px solid var(--linea); background:#fff; display:block}
+.mini.tipo-txt{display:flex; flex-direction:column; justify-content:space-between; padding:10px; font:700 13px/1.2 var(--f-ui); color:#fff; text-decoration:none}
+.mini.tipo-txt small{font:600 11px/1.2 var(--f-ui); opacity:.85}
+@media (max-width:640px){.mini{width:88px; height:68px}}
+.ayuda{font:500 16px/1.5 var(--f-ui); border-top:2px solid var(--negro); padding-top:20px; margin-top:64px}
+.ayuda b{font-weight:700}
+.ayuda p{margin:0 0 8px}
+.notas{font:400 15px/1.55 var(--f-ui); color:#3a3631; margin-top:56px; padding:28px 0 96px; border-top:1px solid var(--linea)}
+.notas h2{font-size:20px; margin-bottom:16px}
+.notas ol{padding-left:22px; margin:0}
+.notas li{margin-bottom:8px}
+@media (max-width:640px){body{font-size:18px} .nav{gap:16px; font-size:14px} .nav .nb{display:none} figure.foto{padding:0} figure.foto figcaption{padding:0 22px} .barras{height:150px}}
+</style>
+</head>
+<body>
+<header class="barra"><a class="marca" href="../#/">Minga Social</a><nav class="nav"><a href="../#/temas">Desafíos</a><a href="../#/noticias">Noticias</a><a class="nb" href="../#/buscar">Buscar</a></nav></header>
+
+<main>
+<div class="col cab">
+  <p class="ruta"><a href="../#/area/ninez">Niñez y juventud</a> · Desafío</p>
+  <h1>Pantallas y redes en la niñez</h1>
+  <p class="entrada">Los niños chilenos reciben su primer celular cada vez más chicos, y muchas familias lo entregan antes de lo que querían porque el resto del curso ya tiene uno. Esa presión se vive en cada casa, pero nace entre todos. Por eso también se puede enfrentar entre varios: con otras familias, en el curso y en el barrio.</p>
+</div>
+
+<figure class="foto"><img src="https://images.unsplash.com/photo-1776612913327-7a009f9a3e3b?w=1800&q=72&auto=format&fit=crop" style="object-position:50% 60%" alt="Dos niños sentados en una grada miran juntos un celular"><figcaption>El 58% de los niños chilenos tuvo un celular con internet antes de cumplir 10 años.</figcaption></figure>
+
+<div class="col">
+  <nav class="indice" aria-label="En este desafío"><p>En este desafío</p><ol>
+    <li><a href="#p1">Lo que está pasando</a></li>
+    <li><a href="#p2">Lo que muestra la evidencia</a></li>
+    <li><a href="#p3">Por qué también es asunto tuyo</a></li>
+    <li><a href="#p4">Cómo hacerse cargo</a></li>
+    <li><a href="#p5">Lo que todavía no sabemos</a></li>
+    <li><a href="#p6">Para profundizar</a></li>
+    <li><a href="#p7">Organizaciones que trabajan en esto</a></li>
+  </ol></nav>
+
+  <section class="parte" id="p1">
+    <h2><span class="n">1</span>Lo que está pasando</h2>
+    <h3>Un celular cada vez antes</h3>
+    <p>En 2016, un niño chileno recibía su primer celular con internet a los 11 años, en promedio. En 2022 la edad había bajado a 8,9 años, y el 58% lo tuvo antes de cumplir 10. Hoy el 87% de los niños y adolescentes de 9 a 17 años tiene un celular propio, y entre los de 6 a 9 años, el acceso a internet pasó de 30% a 49% en esos seis años.<sup><a href="#n1">1</a></sup></p>
+    <p>La conexión ya no es una barrera. El 96,5% de los hogares del país tiene internet, y entre los hogares con niños la cifra llega a 99,4%.<sup><a href="#n2">2</a></sup> Lo que antes separaba a unas familias de otras era tener o no tener acceso; hoy la diferencia está en cuántas horas, a qué edad y con qué compañía.</p>
+    <h3>Redes sociales antes de la edad mínima</h3>
+    <p>Las principales redes sociales piden 13 años para abrir una cuenta. Sin embargo, según los cuestionarios del Simce 2024, el 85,5% de los estudiantes de 4° básico y el 92% de los de 6° básico ya las usa. Muchos pasan varias horas al día en ellas.<sup><a href="#n3">3</a></sup></p>
+    <div class="grafico" role="img" aria-label="Estudiantes que usan redes sociales tres horas o más en un día de semana: 4° básico 21,9%, 6° básico 33,7%">
+      <h4>Estudiantes que usan redes sociales tres horas o más en un día de semana</h4>
+      <div class="barras dos">
+        <div><b>21,9%</b><span style="height:55%"></span><i>4° básico</i></div>
+        <div><b>33,7%</b><span style="height:84%"></span><i>6° básico</i></div>
+      </div>
+      <small>Agencia de Calidad de la Educación, con cuestionarios Simce 2024.<sup><a href="#n3">3</a></sup></small>
+    </div>
+    <p>En 6° básico, el 16,5% las usa más de cinco horas en un día de clases. La cifra cambia según el colegio: es 10,9% en los particulares pagados y llega a 19% en los subvencionados y públicos. En cambio, no hay diferencias entre niñas y niños ni entre zonas urbanas y rurales en el tiempo que pasan conectados.<sup><a href="#n3">3</a></sup></p>
+    <h3>En la adolescencia</h3>
+    <p>Entre los 14 y los 18 años, el 54% usa redes sociales tres horas o más en un día de semana. El 42,7% mira el celular todos los días después de acostarse, y a los 18 años la proporción llega a 48%.<sup><a href="#n4">4</a></sup></p>
+    <p>Lo que hacen en las redes es, sobre todo, estar con otros. Entre los estudiantes de II medio, el uso más mencionado es conversar (38,2%), seguido de ver contenido (27,1%), buscar información (20,8%) y compartir publicaciones (18,8%).<sup><a href="#n3">3</a></sup> Para un adolescente, el chat del curso es parte de la vida social del curso, y quedar fuera de él se siente como quedar fuera del grupo.</p>
+    <h3>Chile frente a otros países</h3>
+    <p>Un informe de la OCDE publicado en 2026, con datos de estudiantes de 15 años, ubica a Chile entre los países donde más horas se pasa en redes sociales: más de 45 horas a la semana, frente a cerca de 35 en el promedio de la OCDE. El número exacto hay que tomarlo con cuidado, porque el método suma actividades que ocurren al mismo tiempo. Lo firme es la posición relativa de Chile.<sup><a href="#n5">5</a></sup></p>
+    <p>El mismo informe muestra diferencias claras. Las adolescentes chilenas pasan más tiempo en redes sociales que los hombres (37,2 horas semanales frente a 31,8), mientras ellos dedican casi el doble a los videojuegos (20 horas frente a 11). Y los estudiantes del cuarto de hogares con menos recursos pasan más horas conectados que los del cuarto con más: ocho horas más a la semana en el caso de las niñas y cinco en el de los hombres.<sup><a href="#n5">5</a></sup></p>
+    <h3>Lo que ven y con quién hablan</h3>
+    <p>Más tiempo en línea también significa más exposición. En 2022, el 54% de los niños y adolescentes dijo haber visto o vivido algo en internet que lo hizo sentir mal; en 2016 era el 41%. Entre los de 11 a 17 años, el 32% vio contenido sobre cómo ponerse extremadamente delgado, con mucha más frecuencia en las niñas (40%) que en los hombres (21%), y el 28% vio contenido sobre formas de hacerse daño.<sup><a href="#n1">1</a></sup></p>
+    <p>El cambio más grande está en el contacto con desconocidos.</p>
+    <div class="grafico" role="img" aria-label="Niños y adolescentes de 9 a 17 años que tuvieron contacto en línea con desconocidos: 19% en 2016 y 42% en 2022">
+      <h4>Niños y adolescentes de 9 a 17 años que tuvieron contacto en línea con alguien que no conocían</h4>
+      <div class="barras dos">
+        <div><b>19%</b><span style="height:38%"></span><i>2016</i></div>
+        <div><b>42%</b><span style="height:84%"></span><i>2022</i></div>
+      </div>
+      <small>Kids Online Chile, según la Defensoría de la Niñez.<sup><a href="#n6">6</a></sup></small>
+    </div>
+    <p>Entre los niños de 9 y 10 años, la proporción subió de 6% a 24%.<sup><a href="#n6">6</a></sup> El 28% de las niñas y adolescentes mujeres ha sufrido acoso sexual por internet, frente al 15% de los hombres, y la Fiscalía registró un alza de 40% en los ingresos por violencia sexual digital en el primer semestre de 2025.<sup><a href="#n7">7</a></sup></p>
+    <blockquote><p>La vida digital de los niños, niñas y adolescentes del país se ha adelantado y expandido en los últimos años, y es fundamental el rol de mediación de los adultos significativos.</p><footer>Magdalena Claro y Patricio Cabello, investigadores de Kids Online Chile<sup><a href="#n1">1</a></sup></footer></blockquote>
+  </section>
+
+  <section class="parte" id="p2">
+    <h2><span class="n">2</span>Lo que muestra la evidencia</h2>
+    <h3>El sueño, el efecto más claro</h3>
+    <p>De todo lo que se ha estudiado sobre pantallas, el efecto mejor documentado es el más simple: el celular en la noche quita horas de sueño. Un adolescente que contesta mensajes o mira videos en la cama se duerme más tarde y duerme peor, y la falta de sueño está muy ligada al ánimo, a la concentración y a la salud mental. Con casi la mitad de los adolescentes chilenos mirando el celular cada noche después de acostarse,<sup><a href="#n4">4</a></sup> este es el riesgo más extendido. También es el más fácil de corregir: basta con que el celular duerma fuera de la pieza.</p>
+    <h3>La atención en la sala</h3>
+    <p>En PISA 2025, el 48% de los estudiantes chilenos dijo que sus compañeros se distraen con dispositivos en la mayoría de las clases de ciencias, frente al 28% en el promedio de la OCDE.<sup><a href="#n8">8</a></sup> Los directores lo ven del mismo modo: alrededor del 81% cree que el celular aumenta la distracción en clases y una proporción parecida lo asocia a más ansiedad (81,8%) y a más ciberacoso (83,4%). La propia Agencia de Calidad advierte que esas percepciones todavía no tienen respaldo en evidencia concluyente.<sup><a href="#n3">3</a></sup></p>
+    <p>La relación con el aprendizaje tampoco es lineal. La OCDE encontró un patrón que llamó «de Ricitos de Oro»: los estudiantes que usan dispositivos por entretención entre una y tres horas al día obtienen mejores resultados en matemáticas que quienes no los usan nunca y que quienes los usan muchas horas.<sup><a href="#n5">5</a></sup> La cantidad importa, pero el punto de daño está en el exceso, no en cualquier uso.</p>
+    <h3>Los más chicos</h3>
+    <p>En los primeros años, la evidencia es más consistente. Un estudio que siguió a 669 niños chilenos encontró que más exposición a pantallas se asociaba a más problemas emocionales y de conducta cerca de los tres años.<sup><a href="#n9">9</a></sup> La explicación más aceptada es lo que la pantalla reemplaza: a esa edad el desarrollo depende de la conversación, el juego y el movimiento con otras personas.</p>
+    <p>Por eso la Organización Mundial de la Salud recomienda que los menores de 2 años no pasen tiempo frente a pantallas y que entre los 2 y los 4 años sea como máximo una hora al día. La Sociedad Chilena de Pediatría sugiere evitarlas antes de los 18 meses, salvo las videollamadas con familiares, y que después se usen acompañados por un adulto que converse sobre lo que ven.<sup><a href="#n10">10</a></sup></p>
+    <h3>Redes y salud mental: un debate abierto</h3>
+    <p>La pregunta más discutida es si las redes sociales son la causa principal del aumento de la ansiedad y la depresión en adolescentes desde 2012. El psicólogo Jonathan Haidt lo sostiene en «La generación ansiosa», que propone cuatro normas: nada de smartphone antes de la enseñanza media, nada de redes antes de los 16, colegios sin celulares y más juego libre sin supervisión.<sup><a href="#n11">11</a></sup></p>
+    <p>Otros investigadores responden que los mejores estudios encuentran efectos promedio pequeños. Un análisis de tres grandes bases de datos, con más de 300 mil adolescentes, concluyó que el uso de tecnología explica como máximo el 0,4% de la variación en su bienestar.<sup><a href="#n12">12</a></sup> La psicóloga Candice Odgers escribió en Nature que la idea de que estas tecnologías están «reconfigurando» el cerebro de los niños no tiene respaldo suficiente, y que la investigación ha encontrado asociaciones nulas, pequeñas o mixtas.<sup><a href="#n13">13</a></sup></p>
+    <p>Ambos lados coinciden en más de lo que parece. Los promedios esconden a grupos más vulnerables, sobre todo niñas y adolescentes que ya lo están pasando mal, para quienes las redes pueden amplificar lo que sienten. Y el sueño, el acoso, el contacto con desconocidos y los diseños pensados para que nadie deje de mirar son riesgos reales, se resuelva o no el debate de fondo.</p>
+    <h3>Lo que hacen las reglas</h3>
+    <p>Un estudio en Inglaterra comparó a estudiantes de colegios que prohíben el celular durante toda la jornada con otros de colegios más permisivos, y no encontró diferencias en su bienestar ni en su sueño. Lo que sí se asoció a peor bienestar fue el tiempo total de uso del celular y de redes sociales, dentro y fuera del colegio.<sup><a href="#n14">14</a></sup> Una regla en el colegio puede ordenar la clase; lo que pasa en la casa y en la noche queda fuera de su alcance.</p>
+    <p>Australia, el primer país en fijar una edad mínima de 16 años para las redes sociales, desde diciembre de 2025, eliminó 4,7 millones de cuentas. Entre los niños de 10 a 15 años, la proporción con cuenta propia bajó de 52,4% a 42,1%, pero la que sigue usando las plataformas de alguna forma solo bajó de 85,9% a 81,5%.<sup><a href="#n15">15</a></sup> Las reglas cambian algo; el resto depende de los acuerdos entre familias y de la conversación en cada casa.</p>
+  </section>
+</div>
+
+<section class="parte tuyo" id="p3">
+  <div class="col">
+    <h2><span class="n">3</span>Por qué también es asunto tuyo</h2>
+    <p>Muchos padres entregan el celular antes de lo que querían, y la razón que más se repite es que todos los demás ya lo tienen. Un estudio con universitarios encontró que una gran parte de los usuarios de TikTok e Instagram preferiría que esas redes no existieran para nadie: siguen ahí porque sus amigos están ahí.<sup><a href="#n16">16</a></sup> Lo que parece una decisión de cada familia es, en realidad, una decisión que se toma en grupo aunque nadie lo haya conversado.</p>
+    <p>Por eso cada familia que decide esperar hace más fácil la decisión de las otras. Si en un curso diez familias se ponen de acuerdo en postergar el primer smartphone o las redes sociales, ningún niño queda solo por no tenerlos. Esa conversación la puede empezar cualquier apoderado.</p>
+    <p>Tampoco es un asunto solo de padres. Los niños aprenden de lo que ven en los adultos que los rodean: el tío que no suelta el celular en el almuerzo, la profesora que pide atención, el entrenador que conversa con ellos después del partido. Y el uso más intensivo se concentra en barrios donde, después del colegio, no hay un adulto disponible ni otro lugar seguro donde estar. Un taller, una cancha o una biblioteca abiertos a esa hora cambian lo que hace un niño con su tarde.</p>
+    <p>Lo mismo pasa con los riesgos. Cuando un desconocido contacta a un niño, lo que más lo protege es tener a un adulto al que le pueda contar lo que pasó sin miedo a que le quiten el celular. Ese adulto puede ser un padre, pero también una abuela, un profesor o el papá de un amigo.</p>
+    <blockquote><p>La atención es la forma más rara y más pura de la generosidad.</p><footer>Simone Weil, filósofa</footer></blockquote>
+    <ul class="preguntas">
+      <li>¿Has conversado con otras familias del curso sobre cuándo dar el primer celular o abrir redes sociales?</li>
+      <li>¿Sabes con quién conversa o juega en línea el niño más cercano a ti?</li>
+      <li>¿Dónde duerme tu propio celular, y qué ven los niños de tu casa cuando te miran a ti?</li>
+    </ul>
+  </div>
+</section>
+
+<div class="col">
+  <section class="parte" id="p4">
+    <h2><span class="n">4</span>Cómo hacerse cargo</h2>
+    <p>Cuidar a los niños en la vida digital parte por la casa: el sueño, la conversación y el ejemplo. Y crece cuando varias familias, un curso o un barrio se ponen de acuerdo.</p>
+    <div class="circulos">
+      <div class="circulo">
+        <p class="donde">En la noche</p>
+        <h3>Que los celulares duerman fuera de la pieza</h3>
+        <p>Deja un cargador en el living y que todos los celulares de la casa duerman ahí, incluido el tuyo. Es la medida más simple frente al efecto mejor documentado de las pantallas, la pérdida de sueño. Las comidas sin celular en la mesa funcionan igual: valen más si los adultos también las cumplen.</p>
+      </div>
+      <div class="circulo">
+        <p class="donde">En la conversación</p>
+        <h3>Preguntar con quién hablan en línea</h3>
+        <p>Pregúntale a tu hijo con quién conversa o juega en internet, igual que le preguntas por sus amigos del colegio. Acuerden qué hacer si un desconocido le pide fotos, datos o encontrarse, y prométele que contarlo nunca tendrá castigo. Muchos niños callan por miedo a perder el celular.</p>
+      </div>
+      <div class="circulo">
+        <p class="donde">En la configuración</p>
+        <h3>Revisar juntos la privacidad</h3>
+        <p>Siéntense juntos, no a escondidas, a ver quién puede escribirle, quién ve sus fotos y si su ubicación es pública. La Academia Americana de Pediatría tiene una herramienta gratuita en español, el <a href="https://www.healthychildren.org/Spanish/fmp/Paginas/MediaPlan.aspx">plan de medios familiar</a>, para acordar horarios, lugares sin pantallas y reglas según la edad de cada hijo.</p>
+      </div>
+      <div class="circulo">
+        <p class="donde">Con los más chicos</p>
+        <h3>Cambiar la pantalla por conversación</h3>
+        <p>Para los menores de 2 años, evita las pantallas salvo las videollamadas con familiares. Después, cuando las usen, acompáñalos y conversen sobre lo que ven. A esa edad, lo que más necesitan es lo que la pantalla reemplaza: alguien que les hable, juegue y les responda.</p>
+      </div>
+      <div class="circulo">
+        <p class="donde">Con otras familias</p>
+        <h3>Postergar juntos el primer smartphone</h3>
+        <p>Propón en el grupo de apoderados un acuerdo para esperar juntos el primer smartphone o las redes sociales. Movimientos como Wait Until 8th, en Estados Unidos, piden a los padres comprometerse a no dar smartphone antes de cierta edad, y el compromiso se activa cuando otras familias del mismo curso firman. Mientras tanto, un teléfono sin internet permite llamar y estar ubicable.</p>
+      </div>
+      <div class="circulo">
+        <p class="donde">En el colegio</p>
+        <h3>Llevar el tema al consejo de curso</h3>
+        <p>Lleva al centro de padres una propuesta de acuerdo colectivo o una charla sobre convivencia digital para estudiantes, apoderados y profesores. Organizaciones como Convivencia Digital hacen talleres sobre uso responsable de internet, ciberacoso y riesgos en línea.</p>
+      </div>
+      <div class="circulo">
+        <p class="donde">En el barrio</p>
+        <h3>Abrir un espacio sin pantallas</h3>
+        <p>Ofrece en tu junta de vecinos, parroquia o club un lugar para que los niños estén después del colegio: un taller, una cancha, una biblioteca, un juego en la plaza. Muchos niños pasan horas con el celular porque no tienen otro lugar seguro donde estar ni otra cosa que hacer.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="parte" id="p5">
+    <h2><span class="n">5</span>Lo que todavía no sabemos</h2>
+    <p>Las cifras de horas frente a pantallas dependen mucho de cómo se pregunta. El Simce pregunta por un día de clases típico, la ELPI por otras edades y con otras categorías, y la OCDE suma actividades que ocurren al mismo tiempo y asigna ocho horas a quien responde «más de siete». Por eso las cifras de distintas fuentes no se pueden comparar directamente, y ninguna mide con exactitud cuánto tiempo pasa realmente un niño conectado.<sup><a href="#n5">5</a></sup></p>
+    <p>La medición más completa sobre los riesgos en línea, Kids Online Chile, es de 2022. Desde entonces aparecieron nuevas aplicaciones, juegos y herramientas de inteligencia artificial que los niños usan a diario, y no hay datos nacionales recientes sobre el contacto con desconocidos ni sobre el acoso por internet.</p>
+    <p>Tampoco se sabe todavía qué efecto tendrá la Ley 21.801, que desde el año escolar 2026 prohíbe usar el celular durante las clases.<sup><a href="#n17">17</a></sup> En los datos de PISA, la distracción con dispositivos en Chile no aparece asociada a peores resultados,<sup><a href="#n8">8</a></sup> y un estudio en Inglaterra no encontró que prohibir el celular en el colegio mejore el bienestar de los estudiantes.<sup><a href="#n14">14</a></sup> En el Congreso se discute además un proyecto que fijaría en 14 años la edad mínima para tener redes sociales; aún no es ley.<sup><a href="#n18">18</a></sup></p>
+    <p>Y en Chile hay pocos estudios que sigan a los mismos niños durante años, que es la única forma de distinguir si las pantallas causan un problema o si los niños que ya lo están pasando mal se refugian más en ellas.</p>
+    <div class="nosabe"><p>El debate sobre si las redes sociales causan la crisis de salud mental adolescente puede tardar años en resolverse. Lo que ya tiene respaldo no depende de ese debate: el sueño, el contacto con desconocidos y el acoso. Cuidar esos tres frentes en la casa, el curso y el barrio es algo que se puede empezar hoy.</p></div>
+  </section>
+
+  <section class="parte profundizar" id="p6">
+    <h2>Para profundizar</h2>
+    <h3 class="sub">Videos y charlas</h3>
+    <div class="recurso"><div class="video"><iframe src="https://www.youtube-nocookie.com/embed/9GgbcgRph5w" title="Video" loading="lazy" allow="autoplay; fullscreen; encrypted-media; picture-in-picture" allowfullscreen></iframe></div><p class="tipo">Entrevista · YouTube · 24 Horas, TVN</p><h4><a href="https://www.youtube.com/watch?v=9GgbcgRph5w">«Vamos aceptando que los teléfonos son parte de la vida de los niños»</a></h4><p class="autor">Patricio Cabello, investigador de Kids Online Chile</p><p class="r">Uno de los autores del estudio chileno de referencia explica por qué el celular llega cada vez antes y por qué el papel de los adultos cercanos sigue siendo decisivo.</p></div>
+    <div class="recurso"><div class="video"><iframe src="https://www.youtube-nocookie.com/embed/l4L1vL0VxmM" title="Video" loading="lazy" allow="autoplay; fullscreen; encrypted-media; picture-in-picture" allowfullscreen></iframe></div><p class="tipo">Reportaje · YouTube · Meganoticias</p><h4><a href="https://www.youtube.com/watch?v=l4L1vL0VxmM">Niños con celular a los 8 años: ¿cómo les afecta entrar antes al mundo digital?</a></h4><p class="autor">Meganoticias</p><p class="r">Un reportaje chileno sobre lo que significa entregar el primer celular tan temprano, a partir de los resultados de Kids Online Chile.</p></div>
+    <div class="recurso"><div class="video"><iframe src="https://www.youtube-nocookie.com/embed/AkDXBiwlU1U" title="Video" loading="lazy" allow="autoplay; fullscreen; encrypted-media; picture-in-picture" allowfullscreen></iframe></div><p class="tipo">Reportaje · YouTube · CHV Noticias · 4 min</p><h4><a href="https://www.youtube.com/watch?v=AkDXBiwlU1U">Uso de pantallas retrasa el desarrollo del lenguaje en niños</a></h4><p class="autor">CHV Noticias</p><p class="r">Una nota breve sobre cómo el exceso de pantallas en los primeros años se relaciona con retrasos en el lenguaje, y por qué los especialistas llaman a reemplazarlas por conversación y juego.</p></div>
+    <div class="recurso"><div class="video"><iframe src="https://embed.ted.com/talks/lang/es/jonathan_haidt_how_screens_stole_childhood_and_how_to_get_it_back" title="Charla TED" loading="lazy" allow="autoplay; fullscreen; encrypted-media" allowfullscreen></iframe></div><p class="tipo">Charla · TED · 2026 · subtítulos en español</p><h4><a href="https://www.ted.com/talks/jonathan_haidt_how_screens_stole_childhood_and_how_to_get_it_back?language=es">Por qué deberías adoptar una actitud tecno-escéptica</a></h4><p class="autor">Jonathan Haidt</p><p class="r">El autor de «La generación ansiosa» resume su tesis y explica por qué propone acuerdos colectivos entre familias y colegios en vez de decisiones aisladas.</p></div>
+    <div class="recurso"><div class="video"><iframe src="https://embed.ted.com/talks/lang/es/candice_odgers_what_we_re_getting_wrong_about_teens_and_tech" title="Charla TED" loading="lazy" allow="autoplay; fullscreen; encrypted-media" allowfullscreen></iframe></div><p class="tipo">Charla · TED · 2026 · subtítulos en español</p><h4><a href="https://www.ted.com/talks/candice_odgers_what_we_re_getting_wrong_about_teens_and_tech?language=es">Lo que estamos entendiendo mal sobre los adolescentes y la tecnología</a></h4><p class="autor">Candice Odgers</p><p class="r">La psicóloga que más ha cuestionado a Haidt explica qué dice la evidencia y por qué propone poner la atención en los adolescentes que ya lo están pasando mal. Conviene verla junto a la anterior.</p></div>
+    <h3 class="sub">Estudios e informes</h3>
+    <div class="recurso lectura"><a class="mini tipo-txt" style="background:#2459C4" href="https://ciae.uchile.cl/noticia/se-adelanta-a-los-8-9-anos-el-acceso-al-celular-con-internet-y-crece-su-uso-para-tareas-escolares-y-aprender-cosas-que-les-gustan">Kids Online Chile<small>2022</small></a><div><p class="tipo">Estudio · 2022</p><h4><a href="https://ciae.uchile.cl/noticia/se-adelanta-a-los-8-9-anos-el-acceso-al-celular-con-internet-y-crece-su-uso-para-tareas-escolares-y-aprender-cosas-que-les-gustan">Kids Online Chile: el acceso al celular con internet se adelanta a los 8,9 años</a></h4><p class="autor">CEPPE UC, CIAE Universidad de Chile, Mineduc y UNICEF</p><p class="r">El estudio de referencia sobre la vida digital de los niños chilenos: edad del primer celular, para qué usan internet, qué riesgos enfrentan y cómo los acompañan los adultos.</p></div></div>
+    <div class="recurso lectura"><a class="mini tipo-txt" style="background:#123F2B" href="https://www.oecd.org/en/publications/growing-up-in-the-social-media-age_a1132839-en/full-report/component-3.html">OCDE<small>2026</small></a><div><p class="tipo">Informe · 2026 · en inglés</p><h4><a href="https://www.oecd.org/en/publications/growing-up-in-the-social-media-age_a1132839-en/full-report/component-3.html">Growing up in the social media age</a></h4><p class="autor">Organización para la Cooperación y el Desarrollo Económicos</p><p class="r">Compara el uso de redes sociales de adolescentes de decenas de países, incluido Chile, y sus diferencias por género y nivel socioeconómico.</p></div></div>
+    <div class="recurso lectura"><a class="mini tipo-txt" style="background:#B8321D" href="https://doi.org/10.1038/d41586-024-00902-2">Nature<small>2024</small></a><div><p class="tipo">Reseña crítica · 2024 · en inglés</p><h4><a href="https://doi.org/10.1038/d41586-024-00902-2">The great rewiring: is social media really behind an epidemic of teenage mental illness?</a></h4><p class="autor">Candice Odgers</p><p class="r">La crítica más citada a «La generación ansiosa». Útil para entender por qué los investigadores no están de acuerdo y qué sí se sabe.</p></div></div>
+    <div class="recurso lectura"><a class="mini tipo-txt" style="background:#151515" href="https://www.nber.org/papers/w31771">NBER<small>2023</small></a><div><p class="tipo">Documento de trabajo · 2023 · en inglés</p><h4><a href="https://www.nber.org/papers/w31771">When product markets become collective traps: the case of social media</a></h4><p class="autor">Leonardo Bursztyn y otros</p><p class="r">Muestra que muchos usuarios preferirían que nadie usara ciertas redes, pero no las dejan porque los demás siguen ahí. Es el argumento de fondo para los acuerdos entre familias.</p></div></div>
+  </section>
+
+  <section class="parte" id="p7">
+    <h2>Organizaciones que trabajan en esto</h2>
+    <p>Hay personas que ya están trabajando en esto. Conoce lo que hacen y, si quieres hacer más, súmate.</p>
+    <div class="orgs">
+      <a href="https://www.convivenciadigital.cl"><img src="https://www.google.com/s2/favicons?domain=convivenciadigital.cl&sz=64" alt=""><div><h4>Convivencia Digital</h4><p>Talleres y materiales sobre uso seguro de internet para colegios, estudiantes y familias.</p><span>convivenciadigital.cl</span></div></a>
+      <a href="https://www.paralaconfianza.org"><img src="https://www.google.com/s2/favicons?domain=paralaconfianza.org&sz=64" alt=""><div><h4>Fundación para la Confianza</h4><p>Prevención del abuso sexual infantil, incluido el abuso y el acoso en línea.</p><span>paralaconfianza.org</span></div></a>
+      <a href="https://ciae.uchile.cl"><img src="https://www.google.com/s2/favicons?domain=ciae.uchile.cl&sz=64" alt=""><div><h4>CIAE, Universidad de Chile</h4><p>Coautor de Kids Online Chile, el estudio de referencia sobre la vida digital de niños y adolescentes.</p><span>ciae.uchile.cl</span></div></a>
+      <a href="https://www.defensorianinez.cl"><img src="https://www.google.com/s2/favicons?domain=defensorianinez.cl&sz=64" alt=""><div><h4>Defensoría de la Niñez</h4><p>Publica estudios sobre los derechos de los niños en entornos digitales y recibe consultas.</p><span>defensorianinez.cl</span></div></a>
+    </div>
+  </section>
+
+  <div class="ayuda">
+    <p><b>Si un desconocido contactó a un niño o le pidió fotos:</b> no lo castigues, guarda capturas de pantalla, no borres la conversación y denuncia a la Policía de Investigaciones (134), a Carabineros o a la Fiscalía. <b>Para pedir orientación:</b> Fono Niños de Carabineros, 147 (gratis, confidencial, 24 horas). Si necesitas apoyo en la crianza: Fono Infancia, 800 200 818.</p>
+  </div>
+
+  <section class="notas" id="notas">
+    <h2>Notas y fuentes</h2>
+    <ol>
+      <li id="n1">CEPPE UC, CIAE Universidad de Chile, Mineduc y UNICEF, Kids Online Chile 2022, presentación de resultados (mayo de 2023), según el <a href="https://ciae.uchile.cl/noticia/se-adelanta-a-los-8-9-anos-el-acceso-al-celular-con-internet-y-crece-su-uso-para-tareas-escolares-y-aprender-cosas-que-les-gustan">CIAE de la Universidad de Chile</a>.</li>
+      <li id="n2">Subsecretaría de Telecomunicaciones, encuesta nacional de acceso y usos de internet.</li>
+      <li id="n3">Agencia de Calidad de la Educación, Policy Brief (enero de 2026), con los cuestionarios de estudiantes y directores del Simce 2024.</li>
+      <li id="n4">Encuesta Longitudinal de Primera Infancia (ELPI) 2024, según <a href="https://www.cooperativaciencia.cl/tecnologia/2025/11/12/mas-de-la-mitad-de-los-adolescentes-chilenos-usa-redes-sociales-mas-de-tres-horas-al-dia/">Cooperativa Ciencia</a> (noviembre de 2025).</li>
+      <li id="n5">OCDE, <a href="https://www.oecd.org/en/publications/growing-up-in-the-social-media-age_a1132839-en/full-report/component-3.html">Growing up in the social media age</a> (2026), con datos de PISA 2022.</li>
+      <li id="n6">Defensoría de la Niñez, con datos de Kids Online Chile, citado por <a href="https://www.cnnchile.com/pais/contacto-de-ninos-ninas-y-adolescentes-con-desconocidos-en-internet-paso-de-19-a-42-segun-estudio-de-la-defensoria-de-la-ninez/">CNN Chile</a>, y <a href="https://www.defensorianinez.cl/wp-content/uploads/2026/05/2026-Resumen-Ejecutivo-Estudio-entornos-digitales-NNA.pdf">estudio sobre entornos digitales</a> (2026).</li>
+      <li id="n7">Defensoría de la Niñez, presentación ante la Cámara de Diputadas y Diputados (2025), con datos del Ministerio Público.</li>
+      <li id="n8">OCDE, resultados de PISA 2025 para Chile.</li>
+      <li id="n9">Soto-Ramírez y otros (2025), estudio con 669 niños chilenos, según la <a href="https://www.uc.cl/noticias/como-afectan-las-pantallas-al-aprendizaje-y-el-desarrollo-en-la-infancia/">Pontificia Universidad Católica</a>.</li>
+      <li id="n10">Organización Mundial de la Salud, Directrices sobre actividad física, comportamiento sedentario y sueño para menores de 5 años (2019), y recomendaciones de la Sociedad Chilena de Pediatría.</li>
+      <li id="n11">Jonathan Haidt, <a href="https://www.anxiousgeneration.com">La generación ansiosa</a> (2024).</li>
+      <li id="n12">Amy Orben y Andrew Przybylski, «<a href="https://doi.org/10.1038/s41562-018-0506-1">The association between adolescent well-being and digital technology use</a>», Nature Human Behaviour (2019).</li>
+      <li id="n13">Candice Odgers, «<a href="https://doi.org/10.1038/d41586-024-00902-2">The great rewiring</a>», Nature (marzo de 2024).</li>
+      <li id="n14">Goodyear y otros, estudio SMART Schools, The Lancet Regional Health – Europe (2025).</li>
+      <li id="n15">Comisionado de Seguridad Electrónica de Australia (eSafety), primera evaluación de la edad mínima para redes sociales (2026).</li>
+      <li id="n16">Leonardo Bursztyn y otros, «<a href="https://www.nber.org/papers/w31771">When product markets become collective traps: the case of social media</a>», NBER (2023).</li>
+      <li id="n17"><a href="https://www.mineduc.cl/mineduc-presento-orientaciones-para-regular-el-uso-de-dispositivos-moviles-en-establecimientos-educativos/">Mineduc, orientaciones para regular el uso de dispositivos móviles</a> (Ley 21.801).</li>
+      <li id="n18">Cámara de Diputadas y Diputados, proyecto de ley sobre entornos digitales seguros, despachado al Senado en noviembre de 2026.</li>
+    </ol>
+  </section>
+</div>
+</main>
+<style id="guia-css">
+.guia{position:fixed; z-index:20; font-family:var(--f-ui); opacity:0; pointer-events:none; transition:opacity .2s}
+.guia.ver{opacity:1; pointer-events:auto}
+.guia ol{list-style:none; margin:0; padding:0}
+.guia a{display:flex; gap:10px; align-items:baseline; text-decoration:none; color:var(--gris); font:500 14px/1.3 var(--f-ui); padding:7px 0 7px 14px; border-left:3px solid var(--linea)}
+.guia a b{font:400 16px/1 'Anton',Impact,sans-serif; color:inherit; min-width:.8em}
+.guia a:hover{color:var(--negro)}
+.guia a.activo{color:var(--negro); font-weight:700; border-left-color:var(--coral)}
+.guia a.activo b{color:var(--coral)}
+.guia .g-tit{font:italic 400 15px/1.2 var(--f-texto); color:var(--gris); margin:0 0 10px}
+.guia-fila{display:none}
+@media (min-width:1180px){
+  .guia{top:110px; left:max(24px, calc(50% - 340px - 250px)); width:210px; background:var(--crema); padding:16px 16px 12px; border:1px solid var(--linea)}
+}
+@media (max-width:1179px){
+  .guia{top:0; left:0; right:0; background:var(--crema); border-bottom:1px solid var(--linea); box-shadow:0 2px 10px rgba(0,0,0,.06)}
+  .guia .g-tit{display:none}
+  .guia-fila{display:flex; align-items:center; gap:4px; padding:0 8px 0 18px; height:52px}
+  .guia-btn{display:flex; align-items:center; gap:10px; flex:1; min-width:0; background:none; border:0; padding:0; font:700 15px/1.2 var(--f-ui); color:var(--negro); text-align:left; cursor:pointer}
+  .guia-btn b{font:400 20px/1 'Anton',Impact,sans-serif; color:var(--coral)}
+  .guia-btn span{overflow:hidden; text-overflow:ellipsis; white-space:nowrap}
+  .guia-btn i{font-style:normal; color:var(--gris); margin-left:auto; transition:transform .2s}
+  .guia.abierta .guia-btn i{transform:rotate(180deg)}
+  .guia-flecha{flex:none; width:40px; height:40px; border:0; background:none; font:700 20px/1 var(--f-ui); color:var(--negro); cursor:pointer}
+  .guia-flecha:disabled{color:var(--linea); cursor:default}
+  .guia ol{display:none; padding:4px 18px 14px}
+  .guia.abierta ol{display:block}
+}
+.parte{scroll-margin-top:72px}
+@media (prefers-reduced-motion:reduce){.guia{transition:none}}
+</style>
+<script>
+(function(){
+  var links=[].slice.call(document.querySelectorAll('.indice ol a'));
+  if(!links.length) return;
+  var items=links.map(function(a,i){return {id:a.getAttribute('href').slice(1), txt:a.textContent, n:i+1}});
+  var nav=document.createElement('nav'); nav.className='guia'; nav.setAttribute('aria-label','Capítulos de este desafío');
+  nav.innerHTML='<div class="guia-fila"><button class="guia-flecha" data-d="-1" aria-label="Capítulo anterior">‹</button><button class="guia-btn" aria-expanded="false"><b></b><span></span><i>▾</i></button><button class="guia-flecha" data-d="1" aria-label="Capítulo siguiente">›</button></div><p class="g-tit">En este desafío</p><ol>'+
+    items.map(function(it){return '<li><a href="#'+it.id+'"><b>'+it.n+'</b>'+it.txt+'</a></li>'}).join('')+'</ol>';
+  document.body.appendChild(nav);
+  var as=[].slice.call(nav.querySelectorAll('ol a')), btn=nav.querySelector('.guia-btn'), actual=0;
+  function ir(i){var el=document.getElementById(items[i].id); if(el) el.scrollIntoView({behavior: matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'}); nav.classList.remove('abierta'); btn.setAttribute('aria-expanded','false');}
+  as.forEach(function(a,i){a.addEventListener('click',function(e){e.preventDefault(); ir(i);})});
+  btn.addEventListener('click',function(){var ab=nav.classList.toggle('abierta'); btn.setAttribute('aria-expanded',ab)});
+  [].forEach.call(nav.querySelectorAll('.guia-flecha'),function(f){f.addEventListener('click',function(){var j=actual+ +f.dataset.d; if(j>=0&&j<items.length) ir(j);})});
+  var indice=document.querySelector('.indice');
+  function marcar(){
+    var y=innerHeight*0.3, k=0;
+    items.forEach(function(it,i){var el=document.getElementById(it.id); if(el && el.getBoundingClientRect().top<=y) k=i;});
+    actual=k;
+    as.forEach(function(a,i){a.classList.toggle('activo',i===k); if(i===k) a.setAttribute('aria-current','true'); else a.removeAttribute('aria-current');});
+    btn.querySelector('b').textContent=items[k].n; btn.querySelector('span').textContent=items[k].txt;
+    var fl=nav.querySelectorAll('.guia-flecha'); fl[0].disabled=k===0; fl[1].disabled=k===items.length-1;
+    var r=indice.getBoundingClientRect(); var notas=document.getElementById('notas');
+    var fin=notas && notas.getBoundingClientRect().top<innerHeight*0.5;
+    nav.classList.toggle('ver', r.bottom<0 && !fin);
+    if(!nav.classList.contains('ver')) nav.classList.remove('abierta');
+  }
+  addEventListener('scroll',marcar,{passive:true}); addEventListener('resize',marcar); marcar();
+})();
+</script>
+</body>
+</html>

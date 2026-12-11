@@ -24,7 +24,9 @@
   function fecha(iso){ var p = iso.split('-'); return (+p[2]) + ' de ' + MESES[+p[1]-1] + ' de ' + p[0]; }
   function area(id){ return AREAS.find(function(a){ return a.id === id; }); }
   function tema(id){ return LISTA.find(function(t){ return t.id === id; }); }
-  function listo(id){ return !!D[id]; }
+  /* desafíos reescritos como artículo: se abren en desafio/<archivo>.html (11 dic 2026) */
+  var PAGINAS = {'soledad-mayores':'soledad','edadismo':'edadismo','salud-mental-jovenes':'salud-mental-jovenes','primera-infancia':'primera-infancia','proteccion-infancia':'proteccion-infancia','pantallas':'pantallas','convivencia-escolar':'convivencia-escolar','proyecto-de-vida':'proyecto-de-vida','soledad-adolescentes':'soledad-adolescentes'};
+  function listo(id){ return !!D[id] || !!PAGINAS[id]; }
   function colorTema(id){ var d = D[id]; if (d && d.color) return d.color; var t = tema(id); return t ? area(t.areas[0]).c : 'coral'; }
   function noticiasDe(id){ return NOTICIAS.filter(function(n){ return n.temas.indexOf(id) > -1; }); }
   function dominio(u){ try { return new URL(u).hostname.replace(/^www\./,''); } catch(e){ return u; } }
@@ -440,6 +442,7 @@
     var html, sec = r.p[0] || '', nav = '';
     if (!sec) html = vistaInicio();
     else if (sec === 'temas'){ html = vistaTemas(); nav = 'temas'; }
+    else if (sec === 'tema' && PAGINAS[r.p[1]]) { location.replace('desafio/' + PAGINAS[r.p[1]] + '.html'); return; }
     else if (sec === 'tema') { html = vistaTema(r.p[1]); nav = 'temas'; }
     else if (sec === 'area') { html = vistaArea(r.p[1]); nav = 'temas'; }
     else if (sec === 'noticias'){ html = vistaNoticias(r.q); nav = 'noticias'; }

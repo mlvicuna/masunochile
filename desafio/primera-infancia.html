@@ -1,0 +1,385 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Primera infancia y crianza · Minga Social</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@500;600;700;800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+<style>
+:root{--coral:#F0503A; --oscuro:#123F2B; --negro:#151515; --crema:#FBF6EC; --lila:#B8A4F2; --helecho:#70B865; --gris:#5b5750; --coral-txt:#B8321D; --linea:#e4dccb;
+  --f-ui:'Archivo',system-ui,sans-serif; --f-texto:'Source Serif 4',Georgia,serif}
+*{box-sizing:border-box}
+body{margin:0; background:var(--crema); color:var(--negro); font:400 20px/1.65 var(--f-texto); -webkit-font-smoothing:antialiased}
+a{color:inherit}
+.barra{display:flex; align-items:center; justify-content:space-between; padding:18px clamp(20px,4vw,48px); border-bottom:1px solid var(--linea)}
+.marca{font:400 24px/1 'Anton',sans-serif; color:var(--coral); letter-spacing:.02em; text-transform:uppercase; text-decoration:none}
+.nav{display:flex; gap:24px; font:600 15px/1 var(--f-ui)}
+.nav a{text-decoration:none}
+.col{max-width:680px; margin:0 auto; padding:0 22px}
+.cab{padding:clamp(48px,7vw,96px) 0 36px}
+.ruta{font:600 14px/1.4 var(--f-ui); color:var(--gris); margin:0 0 22px}
+.ruta a{text-decoration:none; color:var(--oscuro)}
+h1{font:800 clamp(38px,5.2vw,60px)/1.05 var(--f-ui); letter-spacing:-.025em; margin:0 0 26px; text-wrap:balance}
+.entrada{font:400 clamp(21px,2vw,24px)/1.5 var(--f-texto); color:#2b2824; margin:0 0 28px}
+.meta{font:500 14px/1.5 var(--f-ui); color:var(--gris); margin:0; padding-top:18px; border-top:1px solid var(--linea)}
+figure.foto{margin:0 auto 12px; max-width:1100px; padding:0 22px}
+figure.foto img{width:100%; aspect-ratio:16/8; object-fit:cover; display:block}
+figure.foto figcaption{font:500 14px/1.5 var(--f-ui); color:var(--gris); margin-top:10px}
+.indice{margin:56px 0 8px; padding:22px 0; border-top:2px solid var(--negro); border-bottom:1px solid var(--linea); font:600 16px/1.5 var(--f-ui)}
+.indice p{margin:0 0 10px; font:italic 400 18px/1.2 var(--f-texto); color:var(--gris)}
+.indice ol{margin:0; padding-left:22px}
+.indice a{text-decoration:none}
+.indice a:hover{text-decoration:underline}
+section.parte{padding-top:64px}
+h2{font:700 clamp(27px,3vw,34px)/1.15 var(--f-ui); letter-spacing:-.02em; margin:0 0 22px; text-wrap:balance}
+h2:has(.n){display:flex; align-items:center; gap:.42em; font-size:clamp(30px,3.6vw,42px); line-height:1.08}
+h2 .n{flex:none; font:400 1.5em/1 'Anton',Impact,sans-serif; color:var(--coral); letter-spacing:0; padding-right:.36em; border-right:3px solid currentColor}
+h3{font:700 21px/1.3 var(--f-ui); letter-spacing:-.01em; margin:40px 0 10px}
+p{margin:0 0 22px}
+sup a{font:700 12px/1 var(--f-ui); color:var(--coral-txt); text-decoration:none; padding:0 1px}
+.grafico{margin:34px 0 34px; padding:24px 0; border-top:1px solid var(--linea); border-bottom:1px solid var(--linea)}
+.grafico h4{font:700 16px/1.35 var(--f-ui); margin:0 0 18px}
+.barras{display:grid; grid-template-columns:repeat(4,1fr); gap:18px; align-items:end; height:190px}
+.barras div{display:flex; flex-direction:column; justify-content:flex-end; height:100%}
+.barras span{display:block; background:var(--coral); opacity:.45}
+.barras div:last-child span{opacity:1}
+.barras.tres{grid-template-columns:repeat(3,1fr); max-width:560px}
+.barras.dos{grid-template-columns:repeat(2,1fr); max-width:460px}
+.barras b{font:700 26px/1 var(--f-ui); margin-bottom:8px}
+.barras i{font:500 14px/1 var(--f-ui); font-style:normal; color:var(--gris); margin-top:8px}
+.grafico small{display:block; font:500 13px/1.45 var(--f-ui); color:var(--gris); margin-top:16px}
+blockquote{margin:40px 0; padding:0 0 0 24px; border-left:3px solid var(--coral)}
+blockquote p{font:400 italic 24px/1.45 var(--f-texto); margin:0 0 12px}
+blockquote footer{font:500 14px/1.45 var(--f-ui); color:var(--gris)}
+.tuyo{background:var(--oscuro); color:#fff; margin-top:72px; padding:clamp(56px,7vw,88px) 0}
+.tuyo h2 .n{color:var(--helecho)}
+.tuyo p{color:#eef2ee}
+.tuyo blockquote{border-left-color:var(--helecho)}
+.tuyo blockquote p{color:#fff}
+.tuyo blockquote footer{color:#c9d6cc}
+.tuyo sup a{color:var(--helecho)}
+.preguntas{list-style:none; margin:40px 0 0; padding:0; border-top:1px solid rgba(255,255,255,.2)}
+.preguntas li{font:600 clamp(22px,2.4vw,27px)/1.35 var(--f-ui); letter-spacing:-.01em; padding:22px 0; border-bottom:1px solid rgba(255,255,255,.2)}
+.circulos{margin-top:8px}
+.circulos{position:relative}
+.circulos{--col:64px}
+.circulo{position:relative; display:grid; grid-template-columns:var(--col) 1fr; column-gap:22px; padding:0 0 40px}
+.circulo>*{grid-column:2}
+.circulo::before{content:""; grid-column:1; grid-row:1 / span 9; justify-self:center; align-self:start; margin-top:2px; width:var(--d,16px); height:var(--d,16px); border-radius:50%; border:2px solid var(--coral); background:var(--crema); position:relative; z-index:1}
+.circulo:not(:last-child)::after{content:""; position:absolute; left:calc(var(--col) / 2 - 1px); top:calc(var(--d,16px) + 4px); bottom:0; width:2px; background:var(--linea)}
+.circulo:nth-child(1){--d:14px}.circulo:nth-child(2){--d:22px}.circulo:nth-child(3){--d:30px}.circulo:nth-child(4){--d:38px}.circulo:nth-child(5){--d:46px}.circulo:nth-child(6){--d:54px}.circulo:nth-child(n+7){--d:60px}
+.circulo:last-child::before{background:var(--coral)}
+@media (max-width:600px){.circulos{--col:40px}.circulo{column-gap:12px}.circulo:nth-child(n+4){--d:34px}}
+.circulo .donde{font:italic 400 18px/1.2 var(--f-texto); color:var(--coral-txt); margin:0 0 6px}
+.circulo h3{margin:0 0 10px; font-size:24px}
+.circulo p:last-child{margin-bottom:0}
+.org{display:flex; gap:10px; flex-wrap:wrap; margin-top:16px}
+.org a{font:600 15px/1 var(--f-ui); border:1.5px solid var(--negro); border-radius:999px; padding:10px 16px; text-decoration:none}
+.nosabe{background:#f3ecdd; padding:30px 28px; margin-top:28px}
+.nosabe p:last-child{margin:0}
+.profundizar{margin-top:72px}
+.profundizar h3.sub{font:italic 400 22px/1.2 var(--f-texto); color:var(--negro); margin:44px 0 4px; padding-bottom:10px; border-bottom:1px solid var(--linea)}
+.recurso{padding:24px 0; border-bottom:1px solid var(--linea)}
+.recurso:first-of-type{border-top:2px solid var(--negro)}
+.recurso .tipo{font:600 14px/1.4 var(--f-ui); color:var(--gris); margin:0 0 6px}
+.recurso h4{font:700 20px/1.3 var(--f-ui); letter-spacing:-.01em; margin:0 0 4px}
+.recurso h4 a{text-decoration:none} .recurso h4 a:hover{text-decoration:underline}
+.recurso .autor{font:500 15px/1.4 var(--f-ui); margin:0 0 10px}
+.recurso p.r{font-size:18px; margin:0}
+.orgs{margin-top:8px}
+.orgs a{display:flex; gap:18px; align-items:flex-start; padding:22px 0; border-bottom:1px solid var(--linea); text-decoration:none}
+.orgs a:first-child{border-top:2px solid var(--negro)}
+.orgs img{width:44px; height:44px; border-radius:50%; background:#fff; border:1px solid var(--linea); padding:8px; flex:none}
+.orgs h4{font:700 20px/1.3 var(--f-ui); margin:0 0 4px}
+.orgs p{font-size:18px; margin:0 0 6px}
+.orgs span{font:600 14px/1 var(--f-ui); color:var(--coral-txt)}
+.orgs a:hover h4{text-decoration:underline}
+.video{position:relative; aspect-ratio:16/9; background:#000; margin:0 0 16px}
+.video iframe{position:absolute; inset:0; width:100%; height:100%; border:0}
+.recurso.lectura{display:flex; gap:20px; align-items:flex-start}
+.mini{flex:none; width:120px; height:90px; object-fit:cover; border:1px solid var(--linea); background:#fff; display:block}
+.mini.tipo-txt{display:flex; flex-direction:column; justify-content:space-between; padding:10px; font:700 13px/1.2 var(--f-ui); color:#fff; text-decoration:none}
+.mini.tipo-txt small{font:600 11px/1.2 var(--f-ui); opacity:.85}
+@media (max-width:640px){.mini{width:88px; height:68px}}
+.ayuda{font:500 16px/1.5 var(--f-ui); border-top:2px solid var(--negro); padding-top:20px; margin-top:64px}
+.ayuda b{font-weight:700}
+.ayuda p{margin:0 0 8px}
+.notas{font:400 15px/1.55 var(--f-ui); color:#3a3631; margin-top:56px; padding:28px 0 96px; border-top:1px solid var(--linea)}
+.notas h2{font-size:20px; margin-bottom:16px}
+.notas ol{padding-left:22px; margin:0}
+.notas li{margin-bottom:8px}
+@media (max-width:640px){body{font-size:18px} .nav{gap:16px; font-size:14px} .nav .nb{display:none} figure.foto{padding:0} figure.foto figcaption{padding:0 22px} .barras{height:150px}}
+</style>
+</head>
+<body>
+<header class="barra"><a class="marca" href="../#/">Minga Social</a><nav class="nav"><a href="../#/temas">Desafíos</a><a href="../#/noticias">Noticias</a><a class="nb" href="../#/buscar">Buscar</a></nav></header>
+
+<main>
+<div class="col cab">
+  <p class="ruta"><a href="../#/area/ninez">Niñez y juventud</a> · Desafío</p>
+  <h1>Primera infancia y crianza</h1>
+  <p class="entrada">Lo que vive un niño en sus primeros seis años marca cómo aprende, cómo se relaciona y cómo enfrenta las dificultades el resto de su vida. En Chile, la mayor parte de esa crianza recae en las madres, muchas veces con poca ayuda. Una familia que cría acompañada cría mejor, y esa compañía puede venir de muchos lados.</p>
+</div>
+
+<figure class="foto"><img src="https://images.unsplash.com/photo-1641867943064-51eb03c560b8?w=1800&q=72&auto=format&fit=crop" style="object-position:50% 40%" alt="Una madre mira de frente a su guagua"><figcaption>Las conversaciones de ida y vuelta con un adulto son las que más ayudan al desarrollo de una guagua.</figcaption></figure>
+
+<div class="col">
+  <nav class="indice" aria-label="En este desafío"><p>En este desafío</p><ol>
+    <li><a href="#p1">Lo que está pasando</a></li>
+    <li><a href="#p2">Lo que muestra la evidencia</a></li>
+    <li><a href="#p3">Por qué también es asunto tuyo</a></li>
+    <li><a href="#p4">Cómo hacerse cargo</a></li>
+    <li><a href="#p5">Lo que todavía no sabemos</a></li>
+    <li><a href="#p6">Para profundizar</a></li>
+    <li><a href="#p7">Organizaciones que trabajan en esto</a></li>
+  </ol></nav>
+
+  <section class="parte" id="p1">
+    <h2><span class="n">1</span>Lo que está pasando</h2>
+    <h3>Cada vez menos niños</h3>
+    <p>En Chile nacen cada vez menos niños. En 2025 hubo 146.446 nacimientos, casi la mitad que en 1993, y la fecundidad bajó por primera vez de un hijo por mujer: 0,99. En casi la mitad de las comunas (45,1%) ya muere más gente de la que nace.<sup><a href="#n1">1</a></sup> Los niños que nacen hoy crecen en hogares más pequeños, con padres mayores (la edad promedio de las madres pasó de 27 a 30 años), y uno de cada cinco tiene una madre extranjera; en 2017 era uno de cada quince.<sup><a href="#n1">1</a></sup></p>
+    <h3>Los primeros años, los más pobres</h3>
+    <p>Menos hijos no significa que criar sea más fácil. Uno de cada cuatro niños de 0 a 3 años vive en pobreza por ingresos (25,7%), una proporción más alta que la del resto de la población (17,3%). La pobreza severa llega al 10% en ese tramo, frente al 6,1% del país.<sup><a href="#n2">2</a></sup> En los hogares donde una mujer cría sola, la pobreza llega al 39,8%, el doble que en los hogares con dos adultos,<sup><a href="#n3">3</a></sup> y sigue siendo la más alta incluso cuando ella tiene un trabajo formal.<sup><a href="#n4">4</a></sup></p>
+    <h3>Quién cría</h3>
+    <p>La crianza diaria recae sobre todo en las mujeres. Ellas dedican 4 horas y 57 minutos al día al trabajo doméstico y de cuidados sin pago; los hombres, 2 horas y 52 minutos. Entre los 25 y los 44 años, la edad en que más se cría, la diferencia es de dos horas y media. Sumando el trabajo pagado y el no pagado, una mujer con empleo trabaja casi 11 horas al día. La brecha se ha achicado: desde 2015, las mujeres redujeron en casi una hora su tiempo de trabajo no pagado.<sup><a href="#n5">5</a></sup></p>
+    <p>Desde 2011 la madre puede traspasar al padre hasta seis semanas del permiso postnatal. En 2024 lo usaron 175 padres, el 0,23% de los permisos, la misma proporción que en la primera década de la ley.<sup><a href="#n6">6</a></sup></p>
+    <h3>Las madres</h3>
+    <p>Alrededor de una de cada cinco madres tiene síntomas de depresión después del parto, y muchas no reciben tratamiento.<sup><a href="#n7">7</a></sup> Es más frecuente en los hogares con menos recursos.<sup><a href="#n8">8</a></sup> En los centros de salud públicos se aplica un cuestionario a las ocho semanas del parto para detectarla, pero una detección no siempre termina en una atención.<sup><a href="#n9">9</a></sup></p>
+    <h3>El desarrollo</h3>
+    <p>En los controles de salud públicos, a todos los niños se les evalúa el desarrollo a los 8, 18 y 36 meses. Entre 2017 y 2024, los niños derivados a apoyo por alteraciones del desarrollo pasaron de 46% a 56%. Parte de ese aumento puede deberse a que hoy se detecta mejor.<sup><a href="#n10">10</a></sup> Las brechas, en cambio, no se mueven: en vocabulario, el 34,1% de los niños más pobres tenía resultados sobre el promedio, frente al 56,4% de los más ricos, una diferencia que se mantuvo casi igual entre 2010 y 2024.<sup><a href="#n11">11</a></sup></p>
+    <h3>La forma de corregir</h3>
+    <p>La forma de corregir a los niños sigue siendo dura. La última medición, de 2017, mostró que la mayoría de los niños de 5 a 12 años recibía algún tipo de disciplina violenta en su casa.<sup><a href="#n12">12</a></sup> Los más pequeños reciben más castigo físico: 35,5% entre los 5 y los 8 años, frente a 28,6% entre los 9 y los 12.<sup><a href="#n13">13</a></sup></p>
+    <div class="grafico" role="img" aria-label="Niños de 5 a 12 años según disciplina recibida: castigo físico 32,5%, agresión psicológica 56,9%, algún método violento 62,5%">
+      <h4>Niños de 5 a 12 años que reciben disciplina violenta en su casa</h4>
+      <div class="barras tres">
+        <div><b>33%</b><span style="height:45.5%"></span><i>Castigo físico</i></div>
+        <div><b>57%</b><span style="height:79.7%"></span><i>Agresión psicológica (gritos, insultos)</i></div>
+        <div><b>63%</b><span style="height:87.5%"></span><i>Algún método violento</i></div>
+      </div>
+      <small>Encuesta Longitudinal de Primera Infancia 2017.<sup><a href="#n12">12</a></sup></small>
+    </div>
+    <p>Los métodos más frecuentes son los gritos (53,9%), las palmadas (26,4%) y los insultos (18,9%). Solo un tercio de los niños (31,7%) recibe únicamente formas de corregir sin violencia.<sup><a href="#n14">14</a></sup> No es falta de cariño. Casi la mitad de los padres y madres (47%) cree que al menos una práctica violenta sirve para educar,<sup><a href="#n15">15</a></sup> y un estudio de UNICEF concluyó que muchos cuidadores no conocen otras formas de poner límites que funcionen.<sup><a href="#n16">16</a></sup></p>
+    <p>El entorno también pesa. El 31,4% de los hogares con niños se siente inseguro en su barrio.<sup><a href="#n17">17</a></sup> Criar con miedo a lo que pasa afuera también cansa.</p>
+  </section>
+
+  <section class="parte" id="p2">
+    <h2><span class="n">2</span>Lo que muestra la evidencia</h2>
+    <h3>Servir y devolver</h3>
+    <p>Los primeros años son el período en que el cerebro cambia más rápido. El Centro sobre el Niño en Desarrollo de la Universidad de Harvard llama «servir y devolver» a lo que más lo ayuda a formarse: la guagua balbucea, mira o apunta, y un adulto responde, nombra lo que ve y mira lo mismo.<sup><a href="#n18">18</a></sup> Un estudio con niños de 4 a 6 años encontró que lo que más se asocia al desarrollo del lenguaje no es la cantidad de palabras que escuchan, sino los turnos de conversación.<sup><a href="#n19">19</a></sup> Y en un ensayo en Estados Unidos, enseñar a los padres a conversar con sus guaguas aumentó esas conversaciones y mejoró el lenguaje de los niños meses después.<sup><a href="#n20">20</a></sup></p>
+    <p>Leer también ayuda, sobre todo si se conversa sobre el libro: preguntar qué pasa, dejar que el niño cuente, ampliar lo que dice. Los estudios muestran mejoras en el vocabulario de los niños pequeños,<sup><a href="#n21">21</a></sup> aunque más modestas que lo que se creía,<sup><a href="#n22">22</a></sup> y que dependen de hacerlo seguido y bien. En Chile, un programa que formó a educadoras de prekínder y kínder mejoró el clima de las salas, pero no alcanzó a cambiar el lenguaje de los niños.<sup><a href="#n23">23</a></sup></p>
+    <h3>El estrés que se acompaña</h3>
+    <p>Cuando un niño vive estrés fuerte y prolongado, como violencia, abandono o la depresión grave de quien lo cuida, sin un adulto que lo contenga, el estrés puede alterar su desarrollo. El mismo estrés se vuelve tolerable cuando hay alguien que acompaña.<sup><a href="#n24">24</a></sup> En Chile, los niños cuyas madres viven con más estrés muestran menor desarrollo, y los que reciben más estímulo en su casa, uno mejor.<sup><a href="#n25">25</a></sup> Una revisión de 75 estudios con más de 160 mil niños asoció las palmadas con 13 resultados negativos, como más agresividad y peor relación con los padres, y con ninguno positivo.<sup><a href="#n26">26</a></sup></p>
+    <h3>El vínculo</h3>
+    <p>El apego es la confianza de un niño en que un adulto estará ahí cuando tenga miedo, hambre o pena. Esa confianza le permite explorar, calmarse y pedir ayuda. Se forma con miles de respuestas diarias, sensibles y más o menos constantes, que no necesitan ser perfectas. Seis estudios chilenos encontraron apego seguro en entre el 51% y el 70% de los niños de familias comunes, y en menos de la mitad de los que vivían en cuidado alternativo o en situaciones de alto riesgo.<sup><a href="#n27">27</a></sup></p>
+    <p>Los estudios que han seguido a niños durante décadas muestran que lo que pasa en esos años pesa después. En Nueva Zelanda, el autocontrol de los niños predijo su salud, sus finanzas y sus problemas con la justicia a los 32 años, aun considerando su nivel socioeconómico.<sup><a href="#n28">28</a></sup> Son estudios que muestran asociaciones; la prueba de que cambiar la crianza cambia los resultados viene de los experimentos.</p>
+    <h3>La crianza se aprende</h3>
+    <p>Chile tiene pruebas de eso. El taller «Nadie es Perfecto», que se hace gratis en los centros de salud, se evaluó con un experimento en 162 centros. Tres años después, los hijos de las familias que asistieron tenían mejor vocabulario y mejor desarrollo socioemocional, y los padres usaban menos castigo. El efecto fue mayor en las familias con menos años de estudio.<sup><a href="#n29">29</a></sup></p>
+    <blockquote><p>El taller mejora las habilidades, reduce la violencia hacia los hijos como práctica de crianza y mejora el desarrollo del lenguaje.</p><footer>Paula Bedregal, Escuela de Salud Pública, Universidad Católica<sup><a href="#n29">29</a></sup></footer></blockquote>
+    <p>Otras experiencias apuntan a lo mismo. Filmar a un padre jugando con su hijo y mostrarle después los momentos en que respondió bien mejoró la sensibilidad de los cuidadores en doce ensayos.<sup><a href="#n30">30</a></sup> En un programa de diez visitas a familias en riesgo, el 52% de los niños terminó con apego seguro, frente al 33% de los que no participaron.<sup><a href="#n31">31</a></sup></p>
+    <h3>Cuidar a quien cría</h3>
+    <p>En un ensayo en Canadá, madres con alto riesgo de depresión posparto recibieron llamadas de otras madres voluntarias, capacitadas, que habían pasado por lo mismo. A las 12 semanas tenían síntomas de depresión el 14%, frente al 25% de las que no recibieron llamadas.<sup><a href="#n32">32</a></sup> En Pakistán, mujeres de la comunidad sin formación especializada acompañaron a madres deprimidas, y la depresión a los seis meses bajó de 53% a 23%.<sup><a href="#n33">33</a></sup> Acompañar a una madre no requiere ser psicólogo.</p>
+  </section>
+</div>
+
+<section class="parte tuyo" id="p3">
+  <div class="col">
+    <h2><span class="n">3</span>Por qué también es asunto tuyo</h2>
+    <p>Un niño no se cría solo en su casa. Lo crían también los abuelos, los tíos, la vecina que lo cuida un rato, la educadora del jardín, los compañeros de trabajo de sus padres que entienden o no que hay que salir temprano. Cada uno de esos adultos puede conversar con él, contenerlo o hacerle la vida más fácil a quien lo cría.</p>
+    <p>Hoy muchos crían con poca red. Hay menos hermanos, menos primos y familias más lejos, y en cuatro de cada diez hogares con una madre sola el dinero no alcanza. Lo que falta en esos años, a veces, es simplemente otro adulto: alguien que lleve comida, que se quede una hora con la guagua para que la mamá duerma, que pregunte cómo está ella.</p>
+    <p>Y lo que pasa en esos años nos toca a todos. En Jamaica, un programa que en los años ochenta enseñó a madres a jugar y conversar con sus guaguas se siguió durante veinte años: esos niños, ya adultos, ganaban un 25% más que los que no participaron.<sup><a href="#n34">34</a></sup> En Rumania, los niños que pasaron de una institución a una familia antes de los dos años desarrollaron más apego seguro y un mejor desarrollo que los que siguieron internados.<sup><a href="#n35">35</a></sup> Un niño que crece acompañado es, después, un compañero de curso, un vecino y un trabajador distinto.</p>
+    <blockquote><p>La prevención de la violencia no puede recaer exclusivamente en las familias.</p><footer>Violet Speek-Warnery, representante de UNICEF en Chile<sup><a href="#n17">17</a></sup></footer></blockquote>
+    <ul class="preguntas">
+      <li>¿Conoces a alguien que acaba de tener una guagua? ¿Le has preguntado cómo está ella, y no solo la guagua?</li>
+      <li>¿Cuántos minutos al día conversas con un niño pequeño sin un celular entre ustedes?</li>
+      <li>¿Qué haces tú cuando un niño se porta mal y estás cansado?</li>
+    </ul>
+  </div>
+</section>
+
+<div class="col">
+  <section class="parte" id="p4">
+    <h2><span class="n">4</span>Cómo hacerse cargo</h2>
+    <p>Lo que más ayuda a un niño pequeño son interacciones simples y repetidas con adultos que lo miran, le responden y lo contienen. Y lo que más ayuda a esos adultos es no estar solos.</p>
+    <div class="circulos">
+      <div class="circulo">
+        <p class="donde">Con un niño pequeño</p>
+        <h3>Conversar por turnos y leer conversando</h3>
+        <p>Responde a sus balbuceos y miradas, nombra lo que ve, espera su respuesta y vuelve a responder. Al leer un cuento, haz preguntas y deja que él cuente lo que ve en las imágenes. Antes de los dos años, la pantalla no reemplaza a una persona que conversa.</p>
+      </div>
+      <div class="circulo">
+        <p class="donde">Al poner límites</p>
+        <h3>Corregir sin gritos ni palmadas</h3>
+        <p>Los límites son necesarios, y se pueden poner con calma: anticipar, explicar, ofrecer alternativas y, si hace falta, alejarse un momento para no reaccionar con rabia. Los talleres gratuitos de crianza de los centros de salud, como «Nadie es Perfecto» o Triple P, enseñan cómo hacerlo, y el Fono Infancia orienta por teléfono.</p>
+      </div>
+      <div class="circulo">
+        <p class="donde">En la pareja</p>
+        <h3>Repartir de verdad el cuidado</h3>
+        <p>Bañar, dormir, llevar al control, quedarse en casa cuando está enfermo. Repartir las tareas de cuidado alivia a quien carga más, y la presencia de ambos padres le hace bien al niño. Si eres padre, el postnatal se puede compartir.</p>
+      </div>
+      <div class="circulo">
+        <p class="donde">Con quien acaba de ser madre o padre</p>
+        <h3>Acompañar las primeras semanas</h3>
+        <p>Llevar comida, cuidar a los hermanos un rato, preguntar cómo duerme y cómo se siente quien cría. Si notas tristeza que no pasa, angustia o desinterés, anímala a contarlo en el control de salud: la depresión posparto es frecuente y tiene tratamiento.</p>
+      </div>
+      <div class="circulo">
+        <p class="donde">En tu trabajo</p>
+        <h3>Hacer espacio a quienes crían</h3>
+        <p>Facilitar que un compañero vaya al control de su hijo, que salga a la hora o que use su permiso sin que le cueste en el equipo. Algunas empresas en Chile ya dan permisos exclusivos para los padres, más allá de lo que exige la ley.<sup><a href="#n36">36</a></sup></p>
+      </div>
+      <div class="circulo">
+        <p class="donde">Con otros</p>
+        <h3>Acompañar a niños que están solos</h3>
+        <p>Fundación Abrázame forma voluntarios para acompañar a guaguas y niños que viven en residencias o están hospitalizados sin su familia. La Escuela de Cuentacuentos de Fundación Mustakis forma gratis a adultos para leer a niños.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="parte" id="p5">
+    <h2><span class="n">5</span>Lo que todavía no sabemos</h2>
+    <p>Chile no sabe hoy cómo está el desarrollo de los niños de 0 a 6 años. La Encuesta Longitudinal de Primera Infancia siguió a los mismos niños desde 2010, y en 2024 ya eran adolescentes. Los datos más recientes de desarrollo socioemocional y de disciplina en niños pequeños son de 2017,<sup><a href="#n10">10</a></sup> y la última medición nacional de rezago, de la misma época, encontró que el 28,2% de los niños de 7 meses a 4 años tenía algún rezago o retraso.<sup><a href="#n37">37</a></sup></p>
+    <p>No existe una medición nacional del apego: las cifras vienen de estudios con grupos específicos.<sup><a href="#n27">27</a></sup> Las de depresión posparto van de 14% a 41% según el estudio, el momento y la forma de medir, y no hay datos sobre la depresión de los padres hombres.<sup><a href="#n38">38</a></sup> Tampoco se sabe cuánto tiempo de calidad, como leer, jugar o conversar, pasan los padres con sus hijos pequeños.</p>
+    <p>Las cifras sobre castigo también se contradicen. Cuando se pregunta por conductas concretas, un tercio de los niños recibe castigo físico; cuando se pregunta a los padres por sus actitudes, casi ninguno dice haber golpeado a su hijo.<sup><a href="#n15">15</a></sup> La forma de preguntar, y lo difícil que es reconocerlo, explican buena parte de la diferencia.</p>
+    <div class="nosabe"><p>Muchas prácticas populares de crianza no tienen evaluación. Las que sí la tienen, como los talleres estructurados, el entrenamiento para conversar con las guaguas o el apoyo entre madres, muestran que lo que más cambia los resultados es practicar con algún acompañamiento, más que recibir un consejo.</p></div>
+  </section>
+
+  <section class="parte profundizar" id="p6">
+    <h2>Para profundizar</h2>
+    <h3 class="sub">Charlas</h3>
+    <div class="recurso"><div class="video"><iframe src="https://embed.ted.com/talks/lang/es/molly_wright_how_every_child_can_thrive_by_five" title="Charla TED" loading="lazy" allow="autoplay; fullscreen; encrypted-media" allowfullscreen></iframe></div><p class="tipo">TED · 8 min · subtítulos en español</p><h4><a href="https://www.ted.com/talks/molly_wright_how_every_child_can_thrive_by_five">Cómo cada niño puede desarrollarse plenamente antes de los cinco años</a></h4><p class="autor">Molly Wright</p><p class="r">Una niña de siete años explica cinco gestos simples que cualquier adulto puede hacer con un niño pequeño: conectar, conversar, jugar, turnarse y nombrar. Breve y fácil de compartir.</p></div>
+    <div class="recurso"><div class="video"><iframe src="https://embed.ted.com/talks/lang/es/patricia_kuhl_the_linguistic_genius_of_babies" title="Charla TED" loading="lazy" allow="autoplay; fullscreen; encrypted-media" allowfullscreen></iframe></div><p class="tipo">TED · 10 min · subtítulos en español</p><h4><a href="https://www.ted.com/talks/patricia_kuhl_the_linguistic_genius_of_babies">El genio lingüístico de los bebés</a></h4><p class="autor">Patricia Kuhl</p><p class="r">Una neurocientífica muestra cómo las guaguas aprenden los sonidos de su idioma, y por qué una persona real hablándoles enseña lo que una pantalla no.</p></div>
+    <h3 class="sub">Libros</h3>
+    <div class="recurso lectura"><span class="mini tipo-txt" style="background:#123F2B">B de Books<small>2016</small></span><div><p class="tipo">Libro · 2016</p><h4>AMAR: hacia un cuidado respetuoso de apego en la infancia</h4><p class="autor">Felipe Lecannelier</p><p class="r">Un psicólogo chileno explica qué es el apego y cómo cuidar a un niño pequeño con respeto, sin fórmulas rígidas. Escrito para padres y educadoras.</p></div></div>
+    <div class="recurso lectura"><span class="mini tipo-txt" style="background:#151515">Alba Editorial<small>2012</small></span><div><p class="tipo">Libro · 2012</p><h4>El cerebro del niño</h4><p class="autor">Daniel J. Siegel y Tina Payne Bryson</p><p class="r">Estrategias concretas para acompañar las emociones de los niños, explicadas a partir de cómo se desarrolla su cerebro. Muy práctico para el día a día.</p></div></div>
+    <h3 class="sub">Estudios y guías</h3>
+    <div class="recurso lectura"><a class="mini tipo-txt" style="background:#B8321D" href="https://developingchild.harvard.edu/science/key-concepts/serve-and-return/">Harvard · Niño en Desarrollo</a><div><p class="tipo">Guía · en inglés</p><h4><a href="https://developingchild.harvard.edu/science/key-concepts/serve-and-return/">Servir y devolver</a></h4><p class="autor">Centro sobre el Niño en Desarrollo, Universidad de Harvard</p><p class="r">Explica con un video corto y cinco pasos cómo las interacciones de ida y vuelta construyen el cerebro de un niño. Útil para padres, abuelos y educadoras.</p></div></div>
+    <div class="recurso lectura"><a class="mini tipo-txt" style="background:#2459C4" href="https://docs.iza.org/dp12506.pdf">IZA · Evaluación<small>2019</small></a><div><p class="tipo">Ensayo aleatorizado · 2019 · en inglés</p><h4><a href="https://docs.iza.org/dp12506.pdf">Evaluación del taller «Nadie es Perfecto»</a></h4><p class="autor">Pedro Carneiro, Emanuela Galasso, Italo López García, Paula Bedregal y Miguel Cordero</p><p class="r">El experimento chileno en 162 centros de salud que mostró que un taller de crianza mejora el lenguaje y el desarrollo socioemocional de los niños tres años después.</p></div></div>
+    <div class="recurso lectura"><a class="mini tipo-txt" style="background:#123F2B" href="https://leerparahablar.cl/download/Manual_Leer_para_hablar.pdf">Leer para hablar · UC</a><div><p class="tipo">Manual · gratuito</p><h4><a href="https://leerparahablar.cl/download/Manual_Leer_para_hablar.pdf">Manual Leer para hablar</a></h4><p class="autor">Katherine Strasser y Daniela Vergara</p><p class="r">Estrategias concretas para leer cuentos conversando y desarrollar el lenguaje de niños de 4 a 6 años. Pensado para educadoras, sirve igual en casa.</p></div></div>
+    <div class="recurso lectura"><a href="https://heckmanequation.org"><img class="mini" src="https://heckmanequation.org/wp-content/uploads/2016/11/Heckman_logo.jpg" alt="" loading="lazy"></a><div><p class="tipo">Sitio con resúmenes de investigación · en inglés</p><h4><a href="https://heckmanequation.org">The Heckman Equation</a></h4><p class="autor">James Heckman, premio Nobel de Economía</p><p class="r">Resume con gráficos claros por qué lo que se invierte en los primeros años rinde más que en cualquier otra etapa de la vida.</p></div></div>
+  </section>
+
+  <section class="parte" id="p7">
+    <h2>Organizaciones que trabajan en esto</h2>
+    <p>Hay personas que ya están trabajando en esto. Conoce lo que hacen y, si quieres hacer más, súmate.</p>
+    <div class="orgs">
+      <a href="https://www.abrazame.cl"><img src="https://www.google.com/s2/favicons?domain=abrazame.cl&sz=64" alt=""><div><h4>Fundación Abrázame</h4><p>Voluntariado para acompañar a guaguas y niños que están solos en residencias y hospitales.</p><span>abrazame.cl</span></div></a>
+      <a href="https://www.fundacionmustakis.org"><img src="https://www.google.com/s2/favicons?domain=fundacionmustakis.org&sz=64" alt=""><div><h4>Fundación Mustakis</h4><p>Desarrollo integral de la infancia. Su Escuela de Cuentacuentos forma gratis a adultos para leer a niños.</p><span>fundacionmustakis.org</span></div></a>
+      <a href="https://leerparahablar.cl"><img src="https://www.google.com/s2/favicons?domain=leerparahablar.cl&sz=64" alt=""><div><h4>Leer para hablar</h4><p>Programa de la Universidad Católica que enseña a leer cuentos conversando para ampliar el lenguaje de los niños.</p><span>leerparahablar.cl</span></div></a>
+      <a href="https://www.integra.cl"><img src="https://www.google.com/s2/favicons?domain=integra.cl&sz=64" alt=""><div><h4>Fundación Integra</h4><p>Salas cuna y jardines infantiles gratuitos en todo el país. Opera el Fono Infancia.</p><span>integra.cl</span></div></a>
+      <a href="https://www.crececontigo.gob.cl"><img src="https://www.google.com/s2/favicons?domain=crececontigo.gob.cl&sz=64" alt=""><div><h4>Chile Crece Más</h4><p>Acompaña a las familias desde el embarazo, con controles, talleres de crianza como «Nadie es Perfecto» y apoyo al desarrollo infantil.</p><span>crececontigo.gob.cl</span></div></a>
+    </div>
+  </section>
+
+  <div class="ayuda">
+    <p><b>Si necesitas orientación en la crianza:</b> Fono Infancia, 800 200 818 (gratis, atendido por psicólogos). Si tú o alguien cercano tiene síntomas de depresión después del parto, Salud Responde, 600 360 7777, o consulta en tu centro de salud.</p>
+  </div>
+
+  <section class="notas" id="notas">
+    <h2>Notas y fuentes</h2>
+    <ol>
+      <li id="n1">INE, Estadísticas Vitales, cifras provisionales 2025 (mayo de 2026).</li>
+      <li id="n2">Ministerio de Desarrollo Social y Familia, Casen 2024, citada por la Universidad Católica.</li>
+      <li id="n3">Izquierdo, Araya y Ugarte, Centro de Estudios Públicos, con datos de la Casen 2024.</li>
+      <li id="n4">PNUD, «Reducción de la pobreza y fragilidad estructural en Chile» (2026).</li>
+      <li id="n5">INE, II Encuesta Nacional sobre Uso del Tiempo 2023, síntesis de resultados (enero de 2025).</li>
+      <li id="n6">Superintendencia de Seguridad Social, subsidios maternales 2024; CIEDESS, sobre la primera década del postnatal parental.</li>
+      <li id="n7">Ministerio de Salud, Guía Perinatal; Instituto Milenio MIDAP (2024).</li>
+      <li id="n8">Ministerio de Salud, «Protocolo de detección de la depresión durante el embarazo y posparto» (2014).</li>
+      <li id="n9">Rojas y otros, «Depresión posparto: tamizaje, uso de servicios y barreras», <i>Revista Médica de Chile</i> 146(9) (2018).</li>
+      <li id="n10">Defensoría de la Niñez, Diagnóstico 2026, derecho a un desarrollo integral, con datos de Chile Crece Contigo.</li>
+      <li id="n11">Ministerio de Desarrollo Social y Familia, Encuesta Longitudinal de Primera Infancia, resultados ronda 2024 (noviembre de 2025).</li>
+      <li id="n12">Ministerio de Desarrollo Social y Familia, Encuesta Longitudinal de Primera Infancia 2017, módulo de disciplina, citada por UNICEF Chile.</li>
+      <li id="n13">Consejo Consultivo de la Defensoría de la Niñez, con datos de la Encuesta Longitudinal de Primera Infancia 2017.</li>
+      <li id="n14">UNICEF Chile, comunicado sobre los resultados de disciplina de la Encuesta Longitudinal de Primera Infancia (marzo de 2019).</li>
+      <li id="n15">UNICEF Chile, Centro de Estudios Justicia y Sociedad y DESUC-UC, «Violencia contra la niñez y la adolescencia en Chile» (abril de 2022).</li>
+      <li id="n16">UNICEF Chile, citado por <i>El Dínamo</i> (enero de 2022).</li>
+      <li id="n17">UNICEF Chile, comunicado por el Día Internacional de la Lucha contra el Maltrato Infantil (abril de 2026), con datos de la Casen 2024.</li>
+      <li id="n18">Center on the Developing Child, Universidad de Harvard, «Serve and return».</li>
+      <li id="n19">Romeo y otros, «Beyond the 30-million-word gap», <i>Psychological Science</i> (2018).</li>
+      <li id="n20">Ferjan Ramírez, Lytle y Kuhl, «Parent coaching increases conversational turns and advances infant language development», <i>PNAS</i> (2020).</li>
+      <li id="n21">Mol, Bus, de Jong y Smeets, «Added value of dialogic parent-child book readings: a meta-analysis», <i>Early Education and Development</i> (2008).</li>
+      <li id="n22">Noble y otros, «The impact of shared book reading on children’s language skills: a meta-analysis», <i>Educational Research Review</i> (2019).</li>
+      <li id="n23">Yoshikawa y otros, evaluación de Un Buen Comienzo, Fundación Educacional Oportunidad (2015).</li>
+      <li id="n24">Shonkoff y Garner, «The lifelong effects of early childhood adversity and toxic stress», <i>Pediatrics</i> (2012).</li>
+      <li id="n25">Encuesta Longitudinal de Primera Infancia, resumen ejecutivo de las primeras rondas, publicado por UNICEF Chile.</li>
+      <li id="n26">Gershoff y Grogan-Kaylor, «Spanking and child outcomes», <i>Journal of Family Psychology</i> (2016).</li>
+      <li id="n27">Lecannelier, Monje y Guajardo, «Patrones de apego en la infancia temprana en muestras normativas, sistemas de cuidado alternativo e infantes de alto riesgo», <i>Revista Chilena de Pediatría</i> (2019).</li>
+      <li id="n28">Moffitt y otros, «A gradient of childhood self-control predicts health, wealth, and public safety», <i>PNAS</i> (2011).</li>
+      <li id="n29">Carneiro, Galasso, López García, Bedregal y Cordero, IZA Discussion Paper 12506 (2019); Escuela de Medicina UC.</li>
+      <li id="n30">Juffer y Bakermans-Kranenburg, «Working with Video-feedback Intervention to promote Positive Parenting and Sensitive Discipline» (2018).</li>
+      <li id="n31">Bernard y otros, «Enhancing attachment organization among maltreated children», <i>Child Development</i> (2012).</li>
+      <li id="n32">Dennis y otros, «Effect of peer support on prevention of postnatal depression», <i>BMJ</i> (2009).</li>
+      <li id="n33">Rahman y otros, «Cognitive behaviour therapy-based intervention by community health workers for mothers with depression», <i>The Lancet</i> (2008).</li>
+      <li id="n34">Gertler y otros, «Labor market returns to an early childhood stimulation intervention in Jamaica», <i>Science</i> (2014).</li>
+      <li id="n35">Smyke y otros, «Placement in foster care enhances quality of attachment among young institutionalized children», <i>Child Development</i> (2010).</li>
+      <li id="n36"><i>Emol</i>, «Menos del 1% de los hombres en Chile usa el postnatal parental» (junio de 2025).</li>
+      <li id="n37">Ministerio de Salud, Encuesta Nacional de Salud 2016–2017, módulo de desarrollo infantil.</li>
+      <li id="n38"><i>Andes Pediatrica</i> 92(5) (2021); <i>Revista Chilena de Obstetricia y Ginecología</i> (2024).</li>
+    </ol>
+  </section>
+</div>
+</main>
+<style id="guia-css">
+.guia{position:fixed; z-index:20; font-family:var(--f-ui); opacity:0; pointer-events:none; transition:opacity .2s}
+.guia.ver{opacity:1; pointer-events:auto}
+.guia ol{list-style:none; margin:0; padding:0}
+.guia a{display:flex; gap:10px; align-items:baseline; text-decoration:none; color:var(--gris); font:500 14px/1.3 var(--f-ui); padding:7px 0 7px 14px; border-left:3px solid var(--linea)}
+.guia a b{font:400 16px/1 'Anton',Impact,sans-serif; color:inherit; min-width:.8em}
+.guia a:hover{color:var(--negro)}
+.guia a.activo{color:var(--negro); font-weight:700; border-left-color:var(--coral)}
+.guia a.activo b{color:var(--coral)}
+.guia .g-tit{font:italic 400 15px/1.2 var(--f-texto); color:var(--gris); margin:0 0 10px}
+.guia-fila{display:none}
+@media (min-width:1180px){
+  .guia{top:110px; left:max(24px, calc(50% - 340px - 250px)); width:210px; background:var(--crema); padding:16px 16px 12px; border:1px solid var(--linea)}
+}
+@media (max-width:1179px){
+  .guia{top:0; left:0; right:0; background:var(--crema); border-bottom:1px solid var(--linea); box-shadow:0 2px 10px rgba(0,0,0,.06)}
+  .guia .g-tit{display:none}
+  .guia-fila{display:flex; align-items:center; gap:4px; padding:0 8px 0 18px; height:52px}
+  .guia-btn{display:flex; align-items:center; gap:10px; flex:1; min-width:0; background:none; border:0; padding:0; font:700 15px/1.2 var(--f-ui); color:var(--negro); text-align:left; cursor:pointer}
+  .guia-btn b{font:400 20px/1 'Anton',Impact,sans-serif; color:var(--coral)}
+  .guia-btn span{overflow:hidden; text-overflow:ellipsis; white-space:nowrap}
+  .guia-btn i{font-style:normal; color:var(--gris); margin-left:auto; transition:transform .2s}
+  .guia.abierta .guia-btn i{transform:rotate(180deg)}
+  .guia-flecha{flex:none; width:40px; height:40px; border:0; background:none; font:700 20px/1 var(--f-ui); color:var(--negro); cursor:pointer}
+  .guia-flecha:disabled{color:var(--linea); cursor:default}
+  .guia ol{display:none; padding:4px 18px 14px}
+  .guia.abierta ol{display:block}
+}
+.parte{scroll-margin-top:72px}
+@media (prefers-reduced-motion:reduce){.guia{transition:none}}
+</style>
+<script>
+(function(){
+  var links=[].slice.call(document.querySelectorAll('.indice ol a'));
+  if(!links.length) return;
+  var items=links.map(function(a,i){return {id:a.getAttribute('href').slice(1), txt:a.textContent, n:i+1}});
+  var nav=document.createElement('nav'); nav.className='guia'; nav.setAttribute('aria-label','Capítulos de este desafío');
+  nav.innerHTML='<div class="guia-fila"><button class="guia-flecha" data-d="-1" aria-label="Capítulo anterior">‹</button><button class="guia-btn" aria-expanded="false"><b></b><span></span><i>▾</i></button><button class="guia-flecha" data-d="1" aria-label="Capítulo siguiente">›</button></div><p class="g-tit">En este desafío</p><ol>'+
+    items.map(function(it){return '<li><a href="#'+it.id+'"><b>'+it.n+'</b>'+it.txt+'</a></li>'}).join('')+'</ol>';
+  document.body.appendChild(nav);
+  var as=[].slice.call(nav.querySelectorAll('ol a')), btn=nav.querySelector('.guia-btn'), actual=0;
+  function ir(i){var el=document.getElementById(items[i].id); if(el) el.scrollIntoView({behavior: matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'}); nav.classList.remove('abierta'); btn.setAttribute('aria-expanded','false');}
+  as.forEach(function(a,i){a.addEventListener('click',function(e){e.preventDefault(); ir(i);})});
+  btn.addEventListener('click',function(){var ab=nav.classList.toggle('abierta'); btn.setAttribute('aria-expanded',ab)});
+  [].forEach.call(nav.querySelectorAll('.guia-flecha'),function(f){f.addEventListener('click',function(){var j=actual+ +f.dataset.d; if(j>=0&&j<items.length) ir(j);})});
+  var indice=document.querySelector('.indice');
+  function marcar(){
+    var y=innerHeight*0.3, k=0;
+    items.forEach(function(it,i){var el=document.getElementById(it.id); if(el && el.getBoundingClientRect().top<=y) k=i;});
+    actual=k;
+    as.forEach(function(a,i){a.classList.toggle('activo',i===k); if(i===k) a.setAttribute('aria-current','true'); else a.removeAttribute('aria-current');});
+    btn.querySelector('b').textContent=items[k].n; btn.querySelector('span').textContent=items[k].txt;
+    var fl=nav.querySelectorAll('.guia-flecha'); fl[0].disabled=k===0; fl[1].disabled=k===items.length-1;
+    var r=indice.getBoundingClientRect(); var notas=document.getElementById('notas');
+    var fin=notas && notas.getBoundingClientRect().top<innerHeight*0.5;
+    nav.classList.toggle('ver', r.bottom<0 && !fin);
+    if(!nav.classList.contains('ver')) nav.classList.remove('abierta');
+  }
+  addEventListener('scroll',marcar,{passive:true}); addEventListener('resize',marcar); marcar();
+})();
+</script>
+</body>
+</html>

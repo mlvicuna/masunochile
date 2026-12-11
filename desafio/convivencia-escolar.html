@@ -1,0 +1,364 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Convivencia escolar y bullying · Minga Social</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@500;600;700;800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+<style>
+:root{--coral:#F0503A; --oscuro:#123F2B; --negro:#151515; --crema:#FBF6EC; --lila:#B8A4F2; --helecho:#70B865; --gris:#5b5750; --coral-txt:#B8321D; --linea:#e4dccb;
+  --f-ui:'Archivo',system-ui,sans-serif; --f-texto:'Source Serif 4',Georgia,serif}
+*{box-sizing:border-box}
+body{margin:0; background:var(--crema); color:var(--negro); font:400 20px/1.65 var(--f-texto); -webkit-font-smoothing:antialiased}
+a{color:inherit}
+.barra{display:flex; align-items:center; justify-content:space-between; padding:18px clamp(20px,4vw,48px); border-bottom:1px solid var(--linea)}
+.marca{font:400 24px/1 'Anton',sans-serif; color:var(--coral); letter-spacing:.02em; text-transform:uppercase; text-decoration:none}
+.nav{display:flex; gap:24px; font:600 15px/1 var(--f-ui)}
+.nav a{text-decoration:none}
+.col{max-width:680px; margin:0 auto; padding:0 22px}
+.cab{padding:clamp(48px,7vw,96px) 0 36px}
+.ruta{font:600 14px/1.4 var(--f-ui); color:var(--gris); margin:0 0 22px}
+.ruta a{text-decoration:none; color:var(--oscuro)}
+h1{font:800 clamp(38px,5.2vw,60px)/1.05 var(--f-ui); letter-spacing:-.025em; margin:0 0 26px; text-wrap:balance}
+.entrada{font:400 clamp(21px,2vw,24px)/1.5 var(--f-texto); color:#2b2824; margin:0 0 28px}
+.meta{font:500 14px/1.5 var(--f-ui); color:var(--gris); margin:0; padding-top:18px; border-top:1px solid var(--linea)}
+figure.foto{margin:0 auto 12px; max-width:1100px; padding:0 22px}
+figure.foto img{width:100%; aspect-ratio:16/8; object-fit:cover; display:block}
+figure.foto figcaption{font:500 14px/1.5 var(--f-ui); color:var(--gris); margin-top:10px}
+.indice{margin:56px 0 8px; padding:22px 0; border-top:2px solid var(--negro); border-bottom:1px solid var(--linea); font:600 16px/1.5 var(--f-ui)}
+.indice p{margin:0 0 10px; font:italic 400 18px/1.2 var(--f-texto); color:var(--gris)}
+.indice ol{margin:0; padding-left:22px}
+.indice a{text-decoration:none}
+.indice a:hover{text-decoration:underline}
+section.parte{padding-top:64px}
+h2{font:700 clamp(27px,3vw,34px)/1.15 var(--f-ui); letter-spacing:-.02em; margin:0 0 22px; text-wrap:balance}
+h2:has(.n){display:flex; align-items:center; gap:.42em; font-size:clamp(30px,3.6vw,42px); line-height:1.08}
+h2 .n{flex:none; font:400 1.5em/1 'Anton',Impact,sans-serif; color:var(--coral); letter-spacing:0; padding-right:.36em; border-right:3px solid currentColor}
+h3{font:700 21px/1.3 var(--f-ui); letter-spacing:-.01em; margin:40px 0 10px}
+p{margin:0 0 22px}
+sup a{font:700 12px/1 var(--f-ui); color:var(--coral-txt); text-decoration:none; padding:0 1px}
+.grafico{margin:34px 0 34px; padding:24px 0; border-top:1px solid var(--linea); border-bottom:1px solid var(--linea)}
+.grafico h4{font:700 16px/1.35 var(--f-ui); margin:0 0 18px}
+.barras{display:grid; grid-template-columns:repeat(4,1fr); gap:18px; align-items:end; height:190px}
+.barras div{display:flex; flex-direction:column; justify-content:flex-end; height:100%}
+.barras span{display:block; background:var(--coral); opacity:.45}
+.barras div:last-child span{opacity:1}
+.barras.tres{grid-template-columns:repeat(3,1fr); max-width:560px}
+.barras.dos{grid-template-columns:repeat(2,1fr); max-width:460px}
+.barras b{font:700 26px/1 var(--f-ui); margin-bottom:8px}
+.barras i{font:500 14px/1 var(--f-ui); font-style:normal; color:var(--gris); margin-top:8px}
+.grafico small{display:block; font:500 13px/1.45 var(--f-ui); color:var(--gris); margin-top:16px}
+blockquote{margin:40px 0; padding:0 0 0 24px; border-left:3px solid var(--coral)}
+blockquote p{font:400 italic 24px/1.45 var(--f-texto); margin:0 0 12px}
+blockquote footer{font:500 14px/1.45 var(--f-ui); color:var(--gris)}
+.tuyo{background:var(--oscuro); color:#fff; margin-top:72px; padding:clamp(56px,7vw,88px) 0}
+.tuyo h2 .n{color:var(--helecho)}
+.tuyo p{color:#eef2ee}
+.tuyo blockquote{border-left-color:var(--helecho)}
+.tuyo blockquote p{color:#fff}
+.tuyo blockquote footer{color:#c9d6cc}
+.tuyo sup a{color:var(--helecho)}
+.preguntas{list-style:none; margin:40px 0 0; padding:0; border-top:1px solid rgba(255,255,255,.2)}
+.preguntas li{font:600 clamp(22px,2.4vw,27px)/1.35 var(--f-ui); letter-spacing:-.01em; padding:22px 0; border-bottom:1px solid rgba(255,255,255,.2)}
+.circulos{margin-top:8px}
+.circulos{position:relative}
+.circulos{--col:64px}
+.circulo{position:relative; display:grid; grid-template-columns:var(--col) 1fr; column-gap:22px; padding:0 0 40px}
+.circulo>*{grid-column:2}
+.circulo::before{content:""; grid-column:1; grid-row:1 / span 9; justify-self:center; align-self:start; margin-top:2px; width:var(--d,16px); height:var(--d,16px); border-radius:50%; border:2px solid var(--coral); background:var(--crema); position:relative; z-index:1}
+.circulo:not(:last-child)::after{content:""; position:absolute; left:calc(var(--col) / 2 - 1px); top:calc(var(--d,16px) + 4px); bottom:0; width:2px; background:var(--linea)}
+.circulo:nth-child(1){--d:14px}.circulo:nth-child(2){--d:22px}.circulo:nth-child(3){--d:30px}.circulo:nth-child(4){--d:38px}.circulo:nth-child(5){--d:46px}.circulo:nth-child(6){--d:54px}.circulo:nth-child(n+7){--d:60px}
+.circulo:last-child::before{background:var(--coral)}
+@media (max-width:600px){.circulos{--col:40px}.circulo{column-gap:12px}.circulo:nth-child(n+4){--d:34px}}
+.circulo .donde{font:italic 400 18px/1.2 var(--f-texto); color:var(--coral-txt); margin:0 0 6px}
+.circulo h3{margin:0 0 10px; font-size:24px}
+.circulo p:last-child{margin-bottom:0}
+.org{display:flex; gap:10px; flex-wrap:wrap; margin-top:16px}
+.org a{font:600 15px/1 var(--f-ui); border:1.5px solid var(--negro); border-radius:999px; padding:10px 16px; text-decoration:none}
+.nosabe{background:#f3ecdd; padding:30px 28px; margin-top:28px}
+.nosabe p:last-child{margin:0}
+.profundizar{margin-top:72px}
+.profundizar h3.sub{font:italic 400 22px/1.2 var(--f-texto); color:var(--negro); margin:44px 0 4px; padding-bottom:10px; border-bottom:1px solid var(--linea)}
+.recurso{padding:24px 0; border-bottom:1px solid var(--linea)}
+.recurso:first-of-type{border-top:2px solid var(--negro)}
+.recurso .tipo{font:600 14px/1.4 var(--f-ui); color:var(--gris); margin:0 0 6px}
+.recurso h4{font:700 20px/1.3 var(--f-ui); letter-spacing:-.01em; margin:0 0 4px}
+.recurso h4 a{text-decoration:none} .recurso h4 a:hover{text-decoration:underline}
+.recurso .autor{font:500 15px/1.4 var(--f-ui); margin:0 0 10px}
+.recurso p.r{font-size:18px; margin:0}
+.orgs{margin-top:8px}
+.orgs a{display:flex; gap:18px; align-items:flex-start; padding:22px 0; border-bottom:1px solid var(--linea); text-decoration:none}
+.orgs a:first-child{border-top:2px solid var(--negro)}
+.orgs img{width:44px; height:44px; border-radius:50%; background:#fff; border:1px solid var(--linea); padding:8px; flex:none}
+.orgs h4{font:700 20px/1.3 var(--f-ui); margin:0 0 4px}
+.orgs p{font-size:18px; margin:0 0 6px}
+.orgs span{font:600 14px/1 var(--f-ui); color:var(--coral-txt)}
+.orgs a:hover h4{text-decoration:underline}
+.video{position:relative; aspect-ratio:16/9; background:#000; margin:0 0 16px}
+.video iframe{position:absolute; inset:0; width:100%; height:100%; border:0}
+.recurso.lectura{display:flex; gap:20px; align-items:flex-start}
+.mini{flex:none; width:120px; height:90px; object-fit:cover; border:1px solid var(--linea); background:#fff; display:block}
+.mini.tipo-txt{display:flex; flex-direction:column; justify-content:space-between; padding:10px; font:700 13px/1.2 var(--f-ui); color:#fff; text-decoration:none}
+.mini.tipo-txt small{font:600 11px/1.2 var(--f-ui); opacity:.85}
+@media (max-width:640px){.mini{width:88px; height:68px}}
+.ayuda{font:500 16px/1.5 var(--f-ui); border-top:2px solid var(--negro); padding-top:20px; margin-top:64px}
+.ayuda b{font-weight:700}
+.ayuda p{margin:0 0 8px}
+.notas{font:400 15px/1.55 var(--f-ui); color:#3a3631; margin-top:56px; padding:28px 0 96px; border-top:1px solid var(--linea)}
+.notas h2{font-size:20px; margin-bottom:16px}
+.notas ol{padding-left:22px; margin:0}
+.notas li{margin-bottom:8px}
+@media (max-width:640px){body{font-size:18px} .nav{gap:16px; font-size:14px} .nav .nb{display:none} figure.foto{padding:0} figure.foto figcaption{padding:0 22px} .barras{height:150px}}
+</style>
+</head>
+<body>
+<header class="barra"><a class="marca" href="../#/">Minga Social</a><nav class="nav"><a href="../#/temas">Desafíos</a><a href="../#/noticias">Noticias</a><a class="nb" href="../#/buscar">Buscar</a></nav></header>
+
+<main>
+<div class="col cab">
+  <p class="ruta"><a href="../#/area/educacion">Educación</a> · Desafío</p>
+  <h1>Convivencia escolar y bullying</h1>
+  <p class="entrada">Casi uno de cada cinco estudiantes de segundo medio sufre bullying: agresiones de sus compañeros que se repiten, y más de la mitad ha visto malos tratos en redes sociales. Lo que pasa en la sala se aprende y se corrige en muchos lugares a la vez: en la casa, en el chat del curso, en la reunión de apoderados y en el recreo.</p>
+</div>
+
+<figure class="foto"><img src="https://images.pexels.com/photos/17061221/pexels-photo-17061221.jpeg?auto=compress&cs=tinysrgb&w=1800" style="object-position:50% 40%" alt="Niña pensativa en su sala de clases"><figcaption>El 27% de los estudiantes chilenos de 15 años se siente solo en el colegio.</figcaption></figure>
+
+<div class="col">
+  <nav class="indice" aria-label="En este desafío"><p>En este desafío</p><ol>
+    <li><a href="#p1">Lo que está pasando</a></li>
+    <li><a href="#p2">Lo que muestra la evidencia</a></li>
+    <li><a href="#p3">Por qué también es asunto tuyo</a></li>
+    <li><a href="#p4">Cómo hacerse cargo</a></li>
+    <li><a href="#p5">Lo que todavía no sabemos</a></li>
+    <li><a href="#p6">Para profundizar</a></li>
+    <li><a href="#p7">Organizaciones que trabajan en esto</a></li>
+  </ol></nav>
+
+  <section class="parte" id="p1">
+    <h2><span class="n">1</span>Lo que está pasando</h2>
+    <p>No todo conflicto entre compañeros es bullying. Una pelea o una burla aislada son parte de aprender a convivir. El bullying, que la ley chilena llama acoso escolar, tiene tres rasgos: la agresión se repite en el tiempo, quien agrede se aprovecha de estar en una posición de fuerza o de que el otro no puede defenderse, y le provoca maltrato, humillación o miedo. Puede ser físico, verbal o social, como dejar a alguien sistemáticamente fuera del grupo, y puede ocurrir dentro o fuera del colegio, también por internet.<sup><a href="#n1">1</a></sup></p>
+    <p>Todos los años, los estudiantes que rinden el SIMCE responden un cuestionario sobre cómo se sienten en su colegio. Un análisis del Centro de Estudios Públicos de esas respuestas en segundo medio muestra cómo ha cambiado la experiencia de ser agredido por los compañeros al menos un par de veces al mes.<sup><a href="#n2">2</a></sup></p>
+    <div class="grafico" role="img" aria-label="Estudiantes de segundo medio que sufren bullying: 11% en 2012, 14% en 2018 y 19% en 2022">
+      <h4>Estudiantes de 2° medio que sufren bullying (agresiones frecuentes de sus compañeros)</h4>
+      <div class="barras tres">
+        <div><b>11%</b><span style="height:44%"></span><i>2012</i></div>
+        <div><b>14%</b><span style="height:56%"></span><i>2018</i></div>
+        <div><b>19%</b><span style="height:76%"></span><i>2022</i></div>
+      </div>
+      <small>Centro de Estudios Públicos, con datos de los cuestionarios SIMCE.<sup><a href="#n2">2</a></sup></small>
+    </div>
+    <p>Las agresiones más comunes son las verbales y las sociales, como excluir a alguien o hablar mal de él, y la social es la que más creció. El aumento fue mayor en las mujeres (93%) que en los hombres (52%).<sup><a href="#n2">2</a></sup> En cuarto básico, un poco más del 40% de los estudiantes dijo en 2025 haber sido víctima de maltrato de sus compañeros.<sup><a href="#n3">3</a></sup> Y las denuncias por maltrato entre estudiantes siguen subiendo: entre enero y septiembre de 2026 llegaron 3.870 a la Superintendencia de Educación, 9% más que el año anterior.<sup><a href="#n4">4</a></sup></p>
+    <h3>Fuera de la sala</h3>
+    <p>La parte que más se ha deteriorado ocurre fuera de la sala. En 2025, más de la mitad de los estudiantes de segundo medio había visto malos tratos o violencia en internet o en redes sociales, una situación que empeoró 12 puntos desde 2023.<sup><a href="#n3">3</a></sup> Las niñas sufren más agresiones digitales: 27% frente a 14% de los niños, según la última medición nacional.<sup><a href="#n5">5</a></sup> El ciberbullying casi nunca va solo. En un estudio de la Universidad de Chile, cerca de uno de cada cuatro niños acosados lo era a la vez en el colegio y por internet: el acoso ya no se termina al salir de clases.<sup><a href="#n6">6</a></sup></p>
+    <h3>En todo el país</h3>
+    <p>Las denuncias ante la Superintendencia de Educación siguen la misma dirección. En 2025 llegaron 17.076 por convivencia, 122% más que en 2015,<sup><a href="#n7">7</a></sup> y la convivencia ya explica tres de cada cuatro denuncias.<sup><a href="#n8">8</a></sup> El aumento se da en todos los tipos de colegio y en todas las regiones, aunque cambia de forma: la violencia más grave pesa más en los contextos vulnerables, y el mayor aumento de victimización se vio en colegios de nivel socioeconómico medio-alto y alto.<sup><a href="#n2">2</a>, <a href="#n7">7</a></sup> Los colegios particulares pagados son los que tienen más denuncias por estudiante, y la Región Metropolitana la que tiene más denuncias en total; en proporción a sus estudiantes, las regiones con más denuncias son Coquimbo, La Araucanía, Atacama, Los Lagos y Biobío.<sup><a href="#n7">7</a></sup></p>
+    <p>El problema también se ve en la forma en que terminan algunos conflictos. Las expulsiones y cancelaciones de matrícula se triplicaron entre 2016 y 2024, de 741 a 2.423, y la causa más frecuente fue una agresión física a otro estudiante. Quienes fueron sancionados ya tenían, en general, dificultades previas: bajo rendimiento, inasistencia o repitencia.<sup><a href="#n9">9</a></sup></p>
+    <h3>También entre los adultos</h3>
+    <p>La convivencia escolar incluye a los profesores. En una encuesta a más de 1.200 docentes, cuatro de cada diez dijeron haber sido agredidos alguna vez por un estudiante, uno de cada cuatro no se siente seguro en su colegio y dos de cada tres declararon algún problema de salud mental. Es una muestra en línea, que no representa a todos los profesores del país, pero el tono coincide con las denuncias: en 2025 hubo 125 por agresiones de estudiantes a docentes, la cifra más alta desde 2017.<sup><a href="#n10">10</a>, <a href="#n11">11</a></sup></p>
+    <h3>Una sala más diversa</h3>
+    <p>El colegio de hoy reúne a niños más distintos que antes. El 13,4% de los estudiantes participa en el Programa de Integración Escolar por tener necesidades educativas especiales, y el 8,3% es extranjero: uno de cada doce.<sup><a href="#n12">12</a></sup> Los dos grupos crecieron mientras la matrícula total bajaba. Los estudiantes con necesidades permanentes, como una discapacidad o autismo, casi se duplicaron entre 2016 y 2025, hasta 132.884,<sup><a href="#n12">12</a></sup> y los extranjeros aumentaron 82% en seis años.<sup><a href="#n13">13</a></sup> Más de la mitad de ellos estudia en colegios públicos.<sup><a href="#n12">12</a></sup> Las denuncias por discriminación subieron 40,5% en 2025, sobre todo por casos relacionados con discapacidad y necesidades educativas especiales.<sup><a href="#n8">8</a></sup> Parte de ese aumento refleja familias que conocen mejor sus derechos, en especial desde la Ley TEA de 2023, pero detrás hay conflictos reales: jornadas reducidas a estudiantes autistas, sanciones a alumnos con necesidades especiales y falta de cupos en el programa de integración.<sup><a href="#n14">14</a></sup></p>
+    <p>Los estudiantes migrantes sienten que pertenecen a su colegio tanto o más que los chilenos (75,0% frente a 72,4%) y perciben más apoyo de sus profesores, pero les cuesta más hacer amigos.<sup><a href="#n15">15</a></sup> Los estudios en las salas documentan discriminación por el color de la piel, sobre todo hacia niños haitianos y colombianos,<sup><a href="#n16">16</a></sup> y en un estudio en Arica, los escolares migrantes percibían tres veces más discriminación por su origen que sus compañeros chilenos (11,8% frente a 3,8%).<sup><a href="#n17">17</a></sup> Aun así, hasta septiembre de 2025 solo llegaron 24 denuncias por nacionalidad u origen.<sup><a href="#n18">18</a></sup> Casi con seguridad, la mayoría de esos casos no se denuncia.</p>
+  </section>
+
+  <section class="parte" id="p2">
+    <h2><span class="n">2</span>Lo que muestra la evidencia</h2>
+    <h3>La huella</h3>
+    <p>El bullying deja huella. Ser agredido con frecuencia en el colegio se asocia con más abandono escolar, más síntomas de depresión y ansiedad y peor rendimiento.<sup><a href="#n2">2</a></sup> Y en Chile hay muchos estudiantes que no se sienten en casa en su colegio: el 27% de los de 15 años se siente solo ahí, frente al 16% en el promedio de los países de la OCDE, y el 10% no se siente seguro en su sala. El 72% siente que pertenece a su colegio, menos que en 2018.<sup><a href="#n19">19</a></sup> Entre 2012 y 2022, los estudiantes de segundo medio dijeron sentirse menos parte de su colegio y participaron menos en sus actividades, mientras crecía el temor dentro de él.<sup><a href="#n2">2</a></sup></p>
+    <h3>Lo que no se cuenta</h3>
+    <p>Un niño acosado muchas veces no lo cuenta, por vergüenza, por miedo a que empeore o porque cree que los adultos no van a hacer nada. Las señales suelen ser indirectas: no querer ir al colegio, dolores de cabeza o de estómago antes de clases, cosas que se pierden o se rompen, quedarse sin amigos, cambios de ánimo o de sueño, o evitar el celular. Y quien agrede también necesita ayuda: muchas veces está repitiendo algo que vive en otro lugar, y sin intervención tiende a seguir haciéndolo.</p>
+    <h3>Dos miradas sobre la misma sala</h3>
+    <p>Los adultos y los estudiantes no ven lo mismo. Entre 2023 y 2025, los estudiantes de segundo medio que se sienten seguros en su colegio bajaron 7 puntos, hasta 58,6%. En el mismo período, los directores y docentes de esos cursos dijeron que la situación había mejorado. En cuarto básico, el 90,7% de los profesores cree que sus clases son ordenadas; solo el 52,6% de sus alumnos piensa lo mismo.<sup><a href="#n3">3</a></sup></p>
+    <p>La confianza también se desgasta con los años. En cuarto básico, el 85,9% de los estudiantes siente apoyo y buen trato de sus profesores; en segundo medio, el 78%. La confianza de los profesores en sus alumnos baja de 96% a 85,7% en el mismo tramo.<sup><a href="#n3">3</a></sup> Hay un origen identificado: el cierre de los colegios en 2020 y 2021 cortó de golpe los vínculos diarios, y muchos estudiantes tuvieron que volver a aprender a estar con otros.<sup><a href="#n3">3</a></sup></p>
+    <p>Las niñas y los niños tampoco viven lo mismo. Ellos reportan más violencia física directa; ellas, más agresiones verbales, sociales y digitales, que son las que más crecieron. Por eso las niñas pueden sentirse más seguras en su colegio y, al mismo tiempo, ser las más afectadas por el aumento del acoso.<sup><a href="#n2">2</a>, <a href="#n3">3</a></sup></p>
+    <blockquote><p>La convivencia no es solo un medio para aprender, sino un objetivo en sí misma: a convivir se aprende.</p><footer>Verónica López, psicóloga, Pontificia Universidad Católica de Valparaíso<sup><a href="#n20">20</a></sup></footer></blockquote>
+    <h3>Lo que funciona</h3>
+    <p>Lo que más funciona contra el acoso son los programas que involucran a toda la comunidad, en especial a los testigos. Una revisión de cien evaluaciones encontró que, en promedio, reducen el acoso, aunque con efectos moderados.<sup><a href="#n21">21</a></sup> El programa finlandés KiVa, que trabaja sobre todo con los compañeros que miran, se probó en escuelas de Santiago: redujo un poco la victimización y el número de estudiantes que presenciaban acoso, pero menos que en Europa, y solo en la versión sin juego en línea.<sup><a href="#n22">22</a></sup> Un programa no basta si no hay tiempo, equipos estables y adultos que sostengan el clima del colegio.</p>
+    <p>La llegada de estudiantes migrantes no empeoró los resultados de los chilenos en el SIMCE, y en los colegios con más inmigrantes los estudiantes locales declaraban incluso menos victimización.<sup><a href="#n23">23</a></sup></p>
+  </section>
+</div>
+
+<section class="parte tuyo" id="p3">
+  <div class="col">
+    <h2><span class="n">3</span>Por qué también es asunto tuyo</h2>
+    <p>El acoso casi nunca ocurre a solas. Hay un agresor, una víctima y muchos que miran, se ríen, comparten o callan. Más de la mitad de los estudiantes de segundo medio ha sido testigo de violencia en redes. Los niños aprenden qué hacer frente a eso mirando a los adultos: cómo hablamos de otras familias, cómo reaccionamos en el chat de apoderados y cómo tratamos a los profesores.</p>
+    <p>La relación entre las familias y el colegio también pesa. La gran mayoría de los apoderados confía en los profesores (88% en segundo medio) y valora bien el trato que recibe. Pero solo el 31,8% de los apoderados de segundo medio evalúa bien la participación de las familias en el colegio.<sup><a href="#n3">3</a></sup> Y cuando los conflictos no se conversan, escalan: en 2025 hubo 121 denuncias por agresiones de apoderados contra funcionarios de colegios.<sup><a href="#n11">11</a></sup> Ocurre también al revés: el maltrato de funcionarios hacia apoderados es la queja más frecuente entre adultos.<sup><a href="#n24">24</a></sup></p>
+    <p>Un profesor agotado y sin respaldo tiene menos fuerza para cuidar el clima de una sala. Solo uno de cada cinco docentes siente que su dirección lo respalda lo suficiente.<sup><a href="#n10">10</a></sup> Lo que pase en un colegio depende de muchos adultos a la vez, y cada familia es uno de ellos.</p>
+    <blockquote><p>El ambiente educativo se ha vuelto menos acogedor y seguro para los estudiantes.</p><footer>Gabriel Ugarte y Sebastián Izquierdo, Centro de Estudios Públicos<sup><a href="#n2">2</a></sup></footer></blockquote>
+    <ul class="preguntas">
+      <li>¿Qué haces cuando en un chat alguien se burla de otra persona?</li>
+      <li>¿Tu hijo sabe que puede contarte si ve que molestan a un compañero, aunque no sea a él?</li>
+      <li>¿Cómo hablas de los profesores y de las otras familias delante de los niños?</li>
+    </ul>
+  </div>
+</section>
+
+<div class="col">
+  <section class="parte" id="p4">
+    <h2><span class="n">4</span>Cómo hacerse cargo</h2>
+    <p>La convivencia de un curso la construyen los estudiantes, los profesores y las familias al mismo tiempo. Cada uno tiene una parte que nadie más puede hacer.</p>
+    <div class="circulos">
+      <div class="circulo">
+        <p class="donde">En tu casa</p>
+        <h3>Preguntar por los recreos, no solo por las notas</h3>
+        <p>Con quién almuerza, con quién juega, si hay alguien que lo molesta o alguien a quien molestan. Los cambios de ánimo, no querer ir al colegio o dolores frecuentes antes de clases pueden ser señales. Si te cuenta algo, escúchalo primero y acuerden juntos qué hacer, antes de ir al colegio.</p>
+      </div>
+      <div class="circulo">
+        <p class="donde">Como testigo</p>
+        <h3>Enseñar a no mirar para el lado</h3>
+        <p>La mayoría de los niños no agrede ni es agredido: mira. Conversa con tus hijos sobre lo que pueden hacer cuando ven que molestan a alguien: no reírse, no compartir, acercarse a quien quedó solo y contarle a un adulto. Es la base de los programas que mejor funcionan.</p>
+      </div>
+      <div class="circulo">
+        <p class="donde">Si tu hijo es quien molesta</p>
+        <h3>No defenderlo de entrada</h3>
+        <p>Cuesta escuchar que un hijo hace daño a otro. Antes de negarlo o de culpar al colegio, escucha qué pasó, conversa con él sobre lo que siente el otro niño y acuerden cómo reparar el daño: pedir disculpas de verdad y cambiar la conducta. Busca también qué puede estar pasándole a él. Trabajar junto al colegio, y no en su contra, es lo que más ayuda a los dos niños.</p>
+      </div>
+      <div class="circulo">
+        <p class="donde">En los chats</p>
+        <h3>Cuidar el chat del curso y el de apoderados</h3>
+        <p>No reenviar fotos, audios ni capturas que expongan a un niño o a un profesor. Si en el chat de apoderados un conflicto se pone tenso, llevarlo a una conversación en persona con quien corresponde. Los niños aprenden de cómo escribimos los adultos.</p>
+      </div>
+      <div class="circulo">
+        <p class="donde">Con el colegio</p>
+        <h3>Participar antes de que haya un problema</h3>
+        <p>Ir a las reuniones, conocer al encargado de convivencia y sumarse al centro de padres hace que, cuando aparece un conflicto, ya exista una relación de confianza. Ante un problema, hablar primero con el profesor jefe o con el encargado de convivencia, con calma y por escrito si hace falta.</p>
+      </div>
+      <div class="circulo">
+        <p class="donde">Con quien llega</p>
+        <h3>Abrir la casa a los compañeros nuevos</h3>
+        <p>A los estudiantes migrantes y a los que tienen necesidades educativas especiales les suele costar más hacer amigos. Invitar a un compañero nuevo a la casa, a un cumpleaños o a una actividad del fin de semana cambia mucho su lugar en el curso, y les enseña a tus hijos a hacer lo mismo.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="parte" id="p5">
+    <h2><span class="n">5</span>Lo que todavía no sabemos</h2>
+    <p>Chile no tiene una encuesta nacional vigente de violencia escolar: la última se hizo en 2014. Las mediciones actuales mezclan distintos tipos de agresión en un solo indicador o miden sobre todo percepciones. No hay datos nacionales de acoso según origen, orientación sexual, identidad de género o discapacidad, y las cifras más recientes de ciberacoso vienen de encuestas de empresas.<sup><a href="#n2">2</a></sup> Las mediciones académicas sobre acoso por internet son de 2016 y 2017.<sup><a href="#n6">6</a>, <a href="#n5">5</a></sup></p>
+    <p>La discriminación hacia estudiantes migrantes casi no aparece en las denuncias, pero sí en los estudios hechos dentro de las salas. Mientras no haya una medición nacional por origen, no se puede saber cuántos niños la viven. Tampoco hay cifras nacionales confiables sobre el desgaste de los profesores: las encuestas disponibles son voluntarias o en línea.<sup><a href="#n10">10</a></sup></p>
+    <p>Tampoco se sabe cuánto del aumento de denuncias refleja más violencia y cuánto, más familias que conocen sus derechos y los canales para reclamar. Las encuestas a estudiantes, que no dependen de las denuncias, indican que el deterioro es real.<sup><a href="#n3">3</a></sup></p>
+    <div class="nosabe"><p>Desde julio de 2026 rige la Ley 21.809 de Convivencia, Buen Trato y Bienestar, que crea un sistema nacional de monitoreo de la convivencia y obliga a los adultos del colegio a informar casos de acoso, violencia o discriminación.<sup><a href="#n25">25</a></sup> Su efecto recién se podrá medir con los datos de 2027.</p></div>
+  </section>
+
+  <section class="parte profundizar" id="p6">
+    <h2>Para profundizar</h2>
+    <h3 class="sub">Charlas</h3>
+    <div class="recurso"><div class="video"><iframe src="https://embed.ted.com/talks/lang/es/monica_lewinsky_the_price_of_shame" title="Charla TED" loading="lazy" allow="autoplay; fullscreen; encrypted-media" allowfullscreen></iframe></div><p class="tipo">TED · 22 min · subtítulos en español</p><h4><a href="https://www.ted.com/talks/monica_lewinsky_the_price_of_shame">El precio de la vergüenza</a></h4><p class="autor">Monica Lewinsky</p><p class="r">Una de las primeras personas humilladas masivamente por internet habla de lo que se siente y de cómo quien mira, comparte o calla también participa. Sirve para conversar con adolescentes sobre lo que pasa en los chats.</p></div>
+    <div class="recurso lectura"><a class="mini tipo-txt" style="background:#B8321D" href="https://www.ted.com/talks/lizzie_velasquez_how_do_you_define_yourself">TEDx Austin Women<small>13 min</small></a><div><p class="tipo">TEDx · 13 min · subtítulos en español</p><h4><a href="https://www.ted.com/talks/lizzie_velasquez_how_do_you_define_yourself">¿Cómo te defines a ti mismo?</a></h4><p class="autor">Lizzie Velásquez</p><p class="r">Una joven con una enfermedad poco común cuenta cómo descubrió un video en internet que la llamaba «la mujer más fea del mundo», y cómo decidió que eso no la iba a definir. Una charla cercana para ver con niños y adolescentes.</p></div></div>
+    <h3 class="sub">Estudios e informes</h3>
+    <div class="recurso lectura"><a class="mini tipo-txt" style="background:#123F2B" href="https://static.cepchile.cl/uploads/cepchile/2024/11/29-171352_5w23_pder715_ugarte_izquierdo.pdf">Centro de Estudios Públicos<small>2024</small></a><div><p class="tipo">Estudio · 2024</p><h4><a href="https://static.cepchile.cl/uploads/cepchile/2024/11/29-171352_5w23_pder715_ugarte_izquierdo.pdf">Bullying y clima escolar en la última década en Chile</a></h4><p class="autor">Gabriel Ugarte y Sebastián Izquierdo</p><p class="r">La serie más sólida sobre victimización escolar en Chile, por tipo de agresión, sexo y nivel socioeconómico. Breve y con gráficos claros.</p></div></div>
+    <div class="recurso lectura"><a class="mini tipo-txt" style="background:#151515" href="https://www.unicef.org/chile/media/13176/file/SITAN%202025.pdf">UNICEF Chile<small>2025</small></a><div><p class="tipo">Informe · 2025</p><h4><a href="https://www.unicef.org/chile/media/13176/file/SITAN%202025.pdf">Análisis de la situación de la niñez y adolescencia en Chile</a></h4><p class="autor">UNICEF Chile</p><p class="r">Incluye el análisis de pertenencia escolar de estudiantes migrantes y chilenos, con datos de PISA. Ayuda a desarmar prejuicios sobre la integración.</p></div></div>
+    <div class="recurso lectura"><a class="mini tipo-txt" style="background:#2459C4" href="https://link.springer.com/article/10.1007/s11121-022-01379-z">Prevention Science<small>2022</small></a><div><p class="tipo">Ensayo aleatorizado · 2022 · en inglés</p><h4><a href="https://link.springer.com/article/10.1007/s11121-022-01379-z">Effectiveness of the KiVa antibullying program with and without the online game in Chile</a></h4><p class="autor">Jorge Gaete y otros</p><p class="r">La prueba chilena del programa KiVa. Muestra qué funcionó y qué no en escuelas vulnerables de Santiago.</p></div></div>
+    <div class="recurso lectura"><a class="mini tipo-txt" style="background:#B8321D" href="https://doi.org/10.1016/j.avb.2018.07.001">Aggression and Violent Behavior<small>2019</small></a><div><p class="tipo">Metaanálisis · 2019 · en inglés</p><h4><a href="https://doi.org/10.1016/j.avb.2018.07.001">Evaluating the effectiveness of school-bullying prevention programs</a></h4><p class="autor">Hannah Gaffney, Maria Ttofi y David Farrington</p><p class="r">Reúne cien evaluaciones de programas contra el acoso. Sirve para saber cuánto se puede esperar de ellos y qué tipo de programas rinden más.</p></div></div>
+  </section>
+
+  <section class="parte" id="p7">
+    <h2>Organizaciones que trabajan en esto</h2>
+    <p>Hay personas que ya están trabajando en esto. Conoce lo que hacen y, si quieres hacer más, súmate.</p>
+    <div class="orgs">
+      <a href="https://www.kivaprogram.net"><img src="https://www.google.com/s2/favicons?domain=kivaprogram.net&sz=64" alt=""><div><h4>Programa KiVa</h4><p>Programa finlandés contra el acoso escolar, basado en el trabajo con los testigos. Tiene materiales para familias.</p><span>kivaprogram.net</span></div></a>
+      <a href="https://www.convivenciadigital.cl"><img src="https://www.google.com/s2/favicons?domain=convivenciadigital.cl&sz=64" alt=""><div><h4>Convivencia Digital</h4><p>Talleres para colegios y familias sobre ciberacoso y uso seguro de internet.</p><span>convivenciadigital.cl</span></div></a>
+      <a href="https://www.todomejora.org"><img src="https://www.google.com/s2/favicons?domain=todomejora.org&sz=64" alt=""><div><h4>Fundación Todo Mejora</h4><p>Apoyo y prevención del acoso escolar y el suicidio en niños y jóvenes, con foco en diversidad.</p><span>todomejora.org</span></div></a>
+      <a href="https://www.supereduc.cl"><img src="https://www.google.com/s2/favicons?domain=supereduc.cl&sz=64" alt=""><div><h4>Superintendencia de Educación</h4><p>Recibe denuncias de maltrato, acoso y discriminación en colegios y orienta sobre los derechos de estudiantes y familias.</p><span>supereduc.cl</span></div></a>
+    </div>
+  </section>
+
+  <div class="ayuda">
+    <p><b>Si un niño sufre acoso y el colegio no responde:</b> puedes hacer una denuncia en supereduc.cl. Si su vida está en riesgo, línea de prevención del suicidio *4141 (gratis, 24 horas).</p>
+  </div>
+
+  <section class="notas" id="notas">
+    <h2>Notas y fuentes</h2>
+    <ol>
+      <li id="n1">Ley 20.536 sobre Violencia Escolar (2011), que define el acoso escolar.</li>
+      <li id="n2">Gabriel Ugarte y Sebastián Izquierdo, «Bullying y clima escolar en la última década en Chile», Centro de Estudios Públicos (noviembre de 2024).</li>
+      <li id="n3">Agencia de Calidad de la Educación, Monitoreo de la Convivencia Educativa 2025 (2026).</li>
+      <li id="n4">Superintendencia de Educación, denuncias de enero a septiembre de 2026, citadas por BioBioChile (octubre de 2026).</li>
+      <li id="n5">Subsecretaría de Prevención del Delito, Encuesta Nacional de Polivictimización (2017), citada por el Centro de Estudios del Mineduc (2018).</li>
+      <li id="n6">Patricio Cabello y otros, Instituto de Estudios Avanzados en Educación de la Universidad de Chile, con datos de la Encuesta Global Kids Online Chile (2016).</li>
+      <li id="n7">Acción Educar, «Radiografía de la Convivencia Escolar» (julio de 2026), con datos de la Superintendencia de Educación.</li>
+      <li id="n8">Superintendencia de Educación, Informe de Denuncias Ciudadanas 2022–2025 (febrero de 2026).</li>
+      <li id="n9">Superintendencia de Educación, «Caracterización de las medidas de expulsión y cancelación de matrícula (2016–2024)» (febrero de 2026).</li>
+      <li id="n10">Universidad San Sebastián, Universidad del Desarrollo, Elige Educar y Fundación Santillana, Índice Nacional de Bienestar Docente 2025.</li>
+      <li id="n11">Superintendencia de Educación, citada por <i>Emol</i> (31 de marzo de 2026).</li>
+      <li id="n12">Centro de Estudios del Mineduc, «Análisis de la matrícula escolar en Chile año 2025», Apuntes 97 (octubre de 2025).</li>
+      <li id="n13">Faro UDD, Universidad del Desarrollo, sobre alumnos extranjeros en el sistema escolar (mayo de 2026).</li>
+      <li id="n14">Ley 21.545 (2023); Superintendencia de Educación; Ley 21.809 (2026), que prohíbe sanciones basadas en necesidades educativas especiales.</li>
+      <li id="n15">UNICEF Chile, Análisis de la situación de la niñez y adolescencia en Chile (SITAN 2025), con datos de PISA 2022.</li>
+      <li id="n16">Agencia de Calidad de la Educación, «Orientaciones para la inclusión de estudiantes migrantes», estudio en establecimientos de Antofagasta y Santiago.</li>
+      <li id="n17">«Discriminación percibida en escolares migrantes en el Norte de Chile», <i>Terapia Psicológica</i> (2019).</li>
+      <li id="n18">Superintendencia de Educación, citada por <i>El Mercurio</i> (octubre de 2025).</li>
+      <li id="n19">Agencia de Calidad de la Educación, Informe Nacional PISA 2022; OCDE, PISA 2022, nota de país.</li>
+      <li id="n20">Verónica López, a propósito del X Congreso Mundial sobre Convivencia y Violencia en la Escuela (septiembre de 2025).</li>
+      <li id="n21">Gaffney, Ttofi y Farrington, «Evaluating the effectiveness of school-bullying prevention programs», <i>Aggression and Violent Behavior</i> (2019).</li>
+      <li id="n22">Gaete y otros, «Effectiveness of the KiVa antibullying program with and without the online game in Chile», <i>Prevention Science</i> (2022).</li>
+      <li id="n23">Eyzaguirre, Aguirre y Blanco, Centro de Estudios Públicos (2019), sintetizado en 2024.</li>
+      <li id="n24">Superintendencia de Educación, denuncias por maltrato entre adultos de la comunidad educativa (2022–2025).</li>
+      <li id="n25">Ley 21.809 de Convivencia, Buen Trato y Bienestar en las comunidades educativas (vigente desde el 1 de julio de 2026).</li>
+    </ol>
+  </section>
+</div>
+</main>
+<style id="guia-css">
+.guia{position:fixed; z-index:20; font-family:var(--f-ui); opacity:0; pointer-events:none; transition:opacity .2s}
+.guia.ver{opacity:1; pointer-events:auto}
+.guia ol{list-style:none; margin:0; padding:0}
+.guia a{display:flex; gap:10px; align-items:baseline; text-decoration:none; color:var(--gris); font:500 14px/1.3 var(--f-ui); padding:7px 0 7px 14px; border-left:3px solid var(--linea)}
+.guia a b{font:400 16px/1 'Anton',Impact,sans-serif; color:inherit; min-width:.8em}
+.guia a:hover{color:var(--negro)}
+.guia a.activo{color:var(--negro); font-weight:700; border-left-color:var(--coral)}
+.guia a.activo b{color:var(--coral)}
+.guia .g-tit{font:italic 400 15px/1.2 var(--f-texto); color:var(--gris); margin:0 0 10px}
+.guia-fila{display:none}
+@media (min-width:1180px){
+  .guia{top:110px; left:max(24px, calc(50% - 340px - 250px)); width:210px; background:var(--crema); padding:16px 16px 12px; border:1px solid var(--linea)}
+}
+@media (max-width:1179px){
+  .guia{top:0; left:0; right:0; background:var(--crema); border-bottom:1px solid var(--linea); box-shadow:0 2px 10px rgba(0,0,0,.06)}
+  .guia .g-tit{display:none}
+  .guia-fila{display:flex; align-items:center; gap:4px; padding:0 8px 0 18px; height:52px}
+  .guia-btn{display:flex; align-items:center; gap:10px; flex:1; min-width:0; background:none; border:0; padding:0; font:700 15px/1.2 var(--f-ui); color:var(--negro); text-align:left; cursor:pointer}
+  .guia-btn b{font:400 20px/1 'Anton',Impact,sans-serif; color:var(--coral)}
+  .guia-btn span{overflow:hidden; text-overflow:ellipsis; white-space:nowrap}
+  .guia-btn i{font-style:normal; color:var(--gris); margin-left:auto; transition:transform .2s}
+  .guia.abierta .guia-btn i{transform:rotate(180deg)}
+  .guia-flecha{flex:none; width:40px; height:40px; border:0; background:none; font:700 20px/1 var(--f-ui); color:var(--negro); cursor:pointer}
+  .guia-flecha:disabled{color:var(--linea); cursor:default}
+  .guia ol{display:none; padding:4px 18px 14px}
+  .guia.abierta ol{display:block}
+}
+.parte{scroll-margin-top:72px}
+@media (prefers-reduced-motion:reduce){.guia{transition:none}}
+</style>
+<script>
+(function(){
+  var links=[].slice.call(document.querySelectorAll('.indice ol a'));
+  if(!links.length) return;
+  var items=links.map(function(a,i){return {id:a.getAttribute('href').slice(1), txt:a.textContent, n:i+1}});
+  var nav=document.createElement('nav'); nav.className='guia'; nav.setAttribute('aria-label','Capítulos de este desafío');
+  nav.innerHTML='<div class="guia-fila"><button class="guia-flecha" data-d="-1" aria-label="Capítulo anterior">‹</button><button class="guia-btn" aria-expanded="false"><b></b><span></span><i>▾</i></button><button class="guia-flecha" data-d="1" aria-label="Capítulo siguiente">›</button></div><p class="g-tit">En este desafío</p><ol>'+
+    items.map(function(it){return '<li><a href="#'+it.id+'"><b>'+it.n+'</b>'+it.txt+'</a></li>'}).join('')+'</ol>';
+  document.body.appendChild(nav);
+  var as=[].slice.call(nav.querySelectorAll('ol a')), btn=nav.querySelector('.guia-btn'), actual=0;
+  function ir(i){var el=document.getElementById(items[i].id); if(el) el.scrollIntoView({behavior: matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'}); nav.classList.remove('abierta'); btn.setAttribute('aria-expanded','false');}
+  as.forEach(function(a,i){a.addEventListener('click',function(e){e.preventDefault(); ir(i);})});
+  btn.addEventListener('click',function(){var ab=nav.classList.toggle('abierta'); btn.setAttribute('aria-expanded',ab)});
+  [].forEach.call(nav.querySelectorAll('.guia-flecha'),function(f){f.addEventListener('click',function(){var j=actual+ +f.dataset.d; if(j>=0&&j<items.length) ir(j);})});
+  var indice=document.querySelector('.indice');
+  function marcar(){
+    var y=innerHeight*0.3, k=0;
+    items.forEach(function(it,i){var el=document.getElementById(it.id); if(el && el.getBoundingClientRect().top<=y) k=i;});
+    actual=k;
+    as.forEach(function(a,i){a.classList.toggle('activo',i===k); if(i===k) a.setAttribute('aria-current','true'); else a.removeAttribute('aria-current');});
+    btn.querySelector('b').textContent=items[k].n; btn.querySelector('span').textContent=items[k].txt;
+    var fl=nav.querySelectorAll('.guia-flecha'); fl[0].disabled=k===0; fl[1].disabled=k===items.length-1;
+    var r=indice.getBoundingClientRect(); var notas=document.getElementById('notas');
+    var fin=notas && notas.getBoundingClientRect().top<innerHeight*0.5;
+    nav.classList.toggle('ver', r.bottom<0 && !fin);
+    if(!nav.classList.contains('ver')) nav.classList.remove('abierta');
+  }
+  addEventListener('scroll',marcar,{passive:true}); addEventListener('resize',marcar); marcar();
+})();
+</script>
+</body>
+</html>

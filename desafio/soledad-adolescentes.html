@@ -1,0 +1,389 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Soledad en adolescentes · Minga Social</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@500;600;700;800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+<style>
+:root{--coral:#F0503A; --oscuro:#123F2B; --negro:#151515; --crema:#FBF6EC; --lila:#B8A4F2; --helecho:#70B865; --gris:#5b5750; --coral-txt:#B8321D; --linea:#e4dccb;
+  --f-ui:'Archivo',system-ui,sans-serif; --f-texto:'Source Serif 4',Georgia,serif}
+*{box-sizing:border-box}
+body{margin:0; background:var(--crema); color:var(--negro); font:400 20px/1.65 var(--f-texto); -webkit-font-smoothing:antialiased}
+a{color:inherit}
+.barra{display:flex; align-items:center; justify-content:space-between; padding:18px clamp(20px,4vw,48px); border-bottom:1px solid var(--linea)}
+.marca{font:400 24px/1 'Anton',sans-serif; color:var(--coral); letter-spacing:.02em; text-transform:uppercase; text-decoration:none}
+.nav{display:flex; gap:24px; font:600 15px/1 var(--f-ui)}
+.nav a{text-decoration:none}
+.col{max-width:680px; margin:0 auto; padding:0 22px}
+.cab{padding:clamp(48px,7vw,96px) 0 36px}
+.ruta{font:600 14px/1.4 var(--f-ui); color:var(--gris); margin:0 0 22px}
+.ruta a{text-decoration:none; color:var(--oscuro)}
+h1{font:800 clamp(38px,5.2vw,60px)/1.05 var(--f-ui); letter-spacing:-.025em; margin:0 0 26px; text-wrap:balance}
+.entrada{font:400 clamp(21px,2vw,24px)/1.5 var(--f-texto); color:#2b2824; margin:0 0 28px}
+.meta{font:500 14px/1.5 var(--f-ui); color:var(--gris); margin:0; padding-top:18px; border-top:1px solid var(--linea)}
+figure.foto{margin:0 auto 12px; max-width:1100px; padding:0 22px}
+figure.foto img{width:100%; aspect-ratio:16/8; object-fit:cover; display:block}
+figure.foto figcaption{font:500 14px/1.5 var(--f-ui); color:var(--gris); margin-top:10px}
+.indice{margin:56px 0 8px; padding:22px 0; border-top:2px solid var(--negro); border-bottom:1px solid var(--linea); font:600 16px/1.5 var(--f-ui)}
+.indice p{margin:0 0 10px; font:italic 400 18px/1.2 var(--f-texto); color:var(--gris)}
+.indice ol{margin:0; padding-left:22px}
+.indice a{text-decoration:none}
+.indice a:hover{text-decoration:underline}
+section.parte{padding-top:64px}
+h2{font:700 clamp(27px,3vw,34px)/1.15 var(--f-ui); letter-spacing:-.02em; margin:0 0 22px; text-wrap:balance}
+h2:has(.n){display:flex; align-items:center; gap:.42em; font-size:clamp(30px,3.6vw,42px); line-height:1.08}
+h2 .n{flex:none; font:400 1.5em/1 'Anton',Impact,sans-serif; color:var(--coral); letter-spacing:0; padding-right:.36em; border-right:3px solid currentColor}
+h3{font:700 21px/1.3 var(--f-ui); letter-spacing:-.01em; margin:40px 0 10px}
+p{margin:0 0 22px}
+sup a{font:700 12px/1 var(--f-ui); color:var(--coral-txt); text-decoration:none; padding:0 1px}
+.grafico{margin:34px 0 34px; padding:24px 0; border-top:1px solid var(--linea); border-bottom:1px solid var(--linea)}
+.grafico h4{font:700 16px/1.35 var(--f-ui); margin:0 0 18px}
+.barras{display:grid; grid-template-columns:repeat(4,1fr); gap:18px; align-items:end; height:190px}
+.barras div{display:flex; flex-direction:column; justify-content:flex-end; height:100%}
+.barras span{display:block; background:var(--coral); opacity:.45}
+.barras div:last-child span{opacity:1}
+.barras.tres{grid-template-columns:repeat(3,1fr); max-width:560px}
+.barras.dos{grid-template-columns:repeat(2,1fr); max-width:460px}
+.barras b{font:700 26px/1 var(--f-ui); margin-bottom:8px}
+.barras i{font:500 14px/1 var(--f-ui); font-style:normal; color:var(--gris); margin-top:8px}
+.grafico small{display:block; font:500 13px/1.45 var(--f-ui); color:var(--gris); margin-top:16px}
+blockquote{margin:40px 0; padding:0 0 0 24px; border-left:3px solid var(--coral)}
+blockquote p{font:400 italic 24px/1.45 var(--f-texto); margin:0 0 12px}
+blockquote footer{font:500 14px/1.45 var(--f-ui); color:var(--gris)}
+.tuyo{background:var(--oscuro); color:#fff; margin-top:72px; padding:clamp(56px,7vw,88px) 0}
+.tuyo h2 .n{color:var(--helecho)}
+.tuyo p{color:#eef2ee}
+.tuyo blockquote{border-left-color:var(--helecho)}
+.tuyo blockquote p{color:#fff}
+.tuyo blockquote footer{color:#c9d6cc}
+.tuyo sup a{color:var(--helecho)}
+.preguntas{list-style:none; margin:40px 0 0; padding:0; border-top:1px solid rgba(255,255,255,.2)}
+.preguntas li{font:600 clamp(22px,2.4vw,27px)/1.35 var(--f-ui); letter-spacing:-.01em; padding:22px 0; border-bottom:1px solid rgba(255,255,255,.2)}
+.circulos{margin-top:8px}
+.circulos{position:relative}
+.circulos{--col:64px}
+.circulo{position:relative; display:grid; grid-template-columns:var(--col) 1fr; column-gap:22px; padding:0 0 40px}
+.circulo>*{grid-column:2}
+.circulo::before{content:""; grid-column:1; grid-row:1 / span 9; justify-self:center; align-self:start; margin-top:2px; width:var(--d,16px); height:var(--d,16px); border-radius:50%; border:2px solid var(--coral); background:var(--crema); position:relative; z-index:1}
+.circulo:not(:last-child)::after{content:""; position:absolute; left:calc(var(--col) / 2 - 1px); top:calc(var(--d,16px) + 4px); bottom:0; width:2px; background:var(--linea)}
+.circulo:nth-child(1){--d:14px}.circulo:nth-child(2){--d:22px}.circulo:nth-child(3){--d:30px}.circulo:nth-child(4){--d:38px}.circulo:nth-child(5){--d:46px}.circulo:nth-child(6){--d:54px}.circulo:nth-child(n+7){--d:60px}
+.circulo:last-child::before{background:var(--coral)}
+@media (max-width:600px){.circulos{--col:40px}.circulo{column-gap:12px}.circulo:nth-child(n+4){--d:34px}}
+.circulo .donde{font:italic 400 18px/1.2 var(--f-texto); color:var(--coral-txt); margin:0 0 6px}
+.circulo h3{margin:0 0 10px; font-size:24px}
+.circulo p:last-child{margin-bottom:0}
+.org{display:flex; gap:10px; flex-wrap:wrap; margin-top:16px}
+.org a{font:600 15px/1 var(--f-ui); border:1.5px solid var(--negro); border-radius:999px; padding:10px 16px; text-decoration:none}
+.nosabe{background:#f3ecdd; padding:30px 28px; margin-top:28px}
+.nosabe p:last-child{margin:0}
+.profundizar{margin-top:72px}
+.profundizar h3.sub{font:italic 400 22px/1.2 var(--f-texto); color:var(--negro); margin:44px 0 4px; padding-bottom:10px; border-bottom:1px solid var(--linea)}
+.recurso{padding:24px 0; border-bottom:1px solid var(--linea)}
+.recurso:first-of-type{border-top:2px solid var(--negro)}
+.recurso .tipo{font:600 14px/1.4 var(--f-ui); color:var(--gris); margin:0 0 6px}
+.recurso h4{font:700 20px/1.3 var(--f-ui); letter-spacing:-.01em; margin:0 0 4px}
+.recurso h4 a{text-decoration:none} .recurso h4 a:hover{text-decoration:underline}
+.recurso .autor{font:500 15px/1.4 var(--f-ui); margin:0 0 10px}
+.recurso p.r{font-size:18px; margin:0}
+.orgs{margin-top:8px}
+.orgs a{display:flex; gap:18px; align-items:flex-start; padding:22px 0; border-bottom:1px solid var(--linea); text-decoration:none}
+.orgs a:first-child{border-top:2px solid var(--negro)}
+.orgs img{width:44px; height:44px; border-radius:50%; background:#fff; border:1px solid var(--linea); padding:8px; flex:none}
+.orgs h4{font:700 20px/1.3 var(--f-ui); margin:0 0 4px}
+.orgs p{font-size:18px; margin:0 0 6px}
+.orgs span{font:600 14px/1 var(--f-ui); color:var(--coral-txt)}
+.orgs a:hover h4{text-decoration:underline}
+.video{position:relative; aspect-ratio:16/9; background:#000; margin:0 0 16px}
+.video iframe{position:absolute; inset:0; width:100%; height:100%; border:0}
+.recurso.lectura{display:flex; gap:20px; align-items:flex-start}
+.mini{flex:none; width:120px; height:90px; object-fit:cover; border:1px solid var(--linea); background:#fff; display:block}
+.mini.tipo-txt{display:flex; flex-direction:column; justify-content:space-between; padding:10px; font:700 13px/1.2 var(--f-ui); color:#fff; text-decoration:none}
+.mini.tipo-txt small{font:600 11px/1.2 var(--f-ui); opacity:.85}
+@media (max-width:640px){.mini{width:88px; height:68px}}
+.ayuda{font:500 16px/1.5 var(--f-ui); border-top:2px solid var(--negro); padding-top:20px; margin-top:64px}
+.ayuda b{font-weight:700}
+.ayuda p{margin:0 0 8px}
+.notas{font:400 15px/1.55 var(--f-ui); color:#3a3631; margin-top:56px; padding:28px 0 96px; border-top:1px solid var(--linea)}
+.notas h2{font-size:20px; margin-bottom:16px}
+.notas ol{padding-left:22px; margin:0}
+.notas li{margin-bottom:8px}
+@media (max-width:640px){body{font-size:18px} .nav{gap:16px; font-size:14px} .nav .nb{display:none} figure.foto{padding:0} figure.foto figcaption{padding:0 22px} .barras{height:150px}}
+</style>
+</head>
+<body>
+<header class="barra"><a class="marca" href="../#/">Minga Social</a><nav class="nav"><a href="../#/temas">Desafíos</a><a href="../#/noticias">Noticias</a><a class="nb" href="../#/buscar">Buscar</a></nav></header>
+
+<main>
+<div class="col cab">
+  <p class="ruta"><a href="../#/area/ninez">Niñez y juventud</a> · Desafío</p>
+  <h1>Soledad en adolescentes</h1>
+  <p class="entrada">Uno de cada cuatro escolares chilenos de 15 años se siente solo en el colegio, bastante más que en el resto de los países de la OCDE. Muchos tienen amigos, chat de curso y familia en la casa, y aun así sienten que nadie los ve. Lo que más ayuda es que algún adulto cercano lo note.</p>
+</div>
+
+<figure class="foto"><img src="https://images.unsplash.com/photo-1521350824636-331a0cb1ce6d?w=1800&q=72&auto=format&fit=crop" style="object-position:50% 40%" alt="Una adolescente sentada sola, abrazada a sus rodillas, mira a la cámara"><figcaption>En 2024, el 12,3% de los escolares encuestados por la Defensoría de la Niñez dijo sentirse siempre solo.</figcaption></figure>
+
+<div class="col">
+  <nav class="indice" aria-label="En este desafío"><p>En este desafío</p><ol>
+    <li><a href="#p1">Lo que está pasando</a></li>
+    <li><a href="#p2">Lo que muestra la evidencia</a></li>
+    <li><a href="#p3">Por qué también es asunto tuyo</a></li>
+    <li><a href="#p4">Cómo hacerse cargo</a></li>
+    <li><a href="#p5">Lo que todavía no sabemos</a></li>
+    <li><a href="#p6">Para profundizar</a></li>
+    <li><a href="#p7">Organizaciones que trabajan en esto</a></li>
+  </ol></nav>
+
+  <section class="parte" id="p1">
+    <h2><span class="n">1</span>Lo que está pasando</h2>
+    <h3>En el colegio</h3>
+    <p>En la prueba PISA de 2022, el 27% de los estudiantes chilenos de 15 años dijo sentirse solo en el colegio. En el promedio de los países de la OCDE fue el 16%. Chile quedó entre los países con las cifras más altas del mundo, junto a El Salvador, Filipinas y Turquía.<sup><a href="#n1">1</a></sup> Un 26% dijo además sentirse como un extraño o fuera de lugar en su colegio.<sup><a href="#n1">1</a></sup></p>
+    <div class="grafico" role="img" aria-label="Estudiantes de 15 años que se sienten solos en el colegio: Chile 22% en 2018 y 27% en 2022; promedio OCDE 16% en 2022">
+      <h4>Estudiantes de 15 años que dicen sentirse solos en el colegio</h4>
+      <div class="barras tres">
+        <div><b>16%</b><span style="height:32%"></span><i>OCDE, 2022</i></div>
+        <div><b>22%</b><span style="height:44%"></span><i>Chile, 2018</i></div>
+        <div><b>27%</b><span style="height:54%"></span><i>Chile, 2022</i></div>
+      </div>
+      <small>OCDE, PISA 2018 y PISA 2022.<sup><a href="#n2">2</a></sup></small>
+    </div>
+    <p>La cifra viene subiendo desde antes de la pandemia. Con un índice que combina seis preguntas sobre la vida en el colegio, la proporción de estudiantes chilenos con soledad escolar elevada pasó de 13,6% en 2012 a 31% en 2018. Con la misma forma de medir, el investigador Harald Beyer estimó un 34,3% para 2022: uno de cada tres.<sup><a href="#n3">3</a></sup></p>
+    <p>Los resultados de PISA 2025 muestran una leve mejora en el sentido de pertenencia: el 76,8% de los estudiantes chilenos siente que pertenece a su colegio, casi igual que el promedio de la OCDE. Pero solo el 74,1% dice hacer amigos con facilidad, frente al 80% en la OCDE, y Chile está entre los países donde menos estudiantes lo logran.<sup><a href="#n4">4</a></sup></p>
+    <h3>Desde primero básico</h3>
+    <p>La soledad no empieza en la adolescencia. La Defensoría de la Niñez preguntó a más de 7 mil estudiantes de 1° básico a IV medio cómo se sienten, y comparó las respuestas con las de 2019. La sensación de soledad aumentó en todos los cursos de 1° a 4° básico; el mayor aumento fue en 1° básico, donde los niños que dicen sentirse siempre solos subieron 10 puntos.<sup><a href="#n5">5</a></sup></p>
+    <p>Entre los más grandes el cambio también es claro. En IV medio, quienes dicen sentirse solos aumentaron 10,7 puntos, y quienes nunca se han sentido solos bajaron 20,2 puntos. En 8° básico, los que nunca se sintieron solos cayeron 17,1 puntos.<sup><a href="#n5">5</a></sup> En 2024, el 12,3% de los estudiantes encuestados dijo sentirse siempre solo.<sup><a href="#n6">6</a></sup></p>
+    <h3>Solos en la casa</h3>
+    <p>La gran mayoría de los niños se siente segura en su casa (90,5%). Entre los que no, la razón que más se repite en 2024 es que «suelen estar solos»: la menciona el 39,4%. En 2019 esa razón estaba en tercer lugar.<sup><a href="#n5">5</a></sup> La Encuesta Nacional de Polivictimización de 2023 encontró que el 18% de los adolescentes de 12 a 17 años se siente solo.<sup><a href="#n5">5</a></sup></p>
+    <h3>Niñas, niños y adolescentes</h3>
+    <p>En la adolescencia, la soledad afecta más a las mujeres. En el estudio internacional que siguió los datos de PISA entre 2012 y 2018, el aumento fue mayor en las niñas que en los niños.<sup><a href="#n7">7</a></sup> En Europa, a los 15 años el 28% de las niñas y el 13% de los niños dicen haberse sentido solos la mayor parte del tiempo en el último año.<sup><a href="#n8">8</a></sup></p>
+    <p>En los primeros años de básico el patrón se invierte: según la Defensoría, entre 1° y 4° básico los niños reportan más soledad que las niñas. Las niñas, en cambio, son las que menos se declaran felices: su proporción cayó de 65% a 48% entre 2019 y 2024. Los estudiantes extranjeros reportan 6,6 puntos más de soledad que en 2019.<sup><a href="#n5">5</a></sup></p>
+    <h3>Después del colegio</h3>
+    <p>Al salir del colegio la soledad no se va. En el Termómetro de la Salud Mental Achs-UC de 2026, el 21,9% de los adultos de las ciudades chilenas tenía un nivel alto de soledad, la cifra más alta desde 2021. Entre los menores de 29 años llegó al 28,5%, más que en cualquier otro grupo de edad. Un año antes, ese mismo grupo marcaba 20,9%.<sup><a href="#n9">9</a></sup></p>
+    <div class="grafico" role="img" aria-label="Adultos con soledad alta en 2026: hombres 17,5%, mujeres 26,2%, menores de 29 años 28,5%">
+      <h4>Adultos con un nivel alto de soledad, 2026</h4>
+      <div class="barras tres">
+        <div><b>17,5%</b><span style="height:35%"></span><i>Hombres</i></div>
+        <div><b>26,2%</b><span style="height:52%"></span><i>Mujeres</i></div>
+        <div><b>28,5%</b><span style="height:57%"></span><i>Menores de 29</i></div>
+      </div>
+      <small>Termómetro de la Salud Mental Achs-UC, 12ª ronda, según la prensa.<sup><a href="#n9">9</a></sup></small>
+    </div>
+    <p>En el norte del país las cifras son más altas: en la macrozona que va de Arica a Coquimbo, el 40,7% de los jóvenes de 18 a 29 años tenía soledad alta.<sup><a href="#n10">10</a></sup></p>
+    <h3>Rodeados de gente</h3>
+    <p>Sentirse solo no es lo mismo que estar solo. La Organización Mundial de la Salud define la soledad como la experiencia dolorosa de tener menos vínculos, o vínculos menos cercanos, de los que uno quisiera; el aislamiento, en cambio, es tener pocos contactos.<sup><a href="#n11">11</a></sup> Un estudio con casi 77 mil escolares de 25 países de América Latina y el Caribe encontró que ambas cosas no siempre coinciden: muchos adolescentes que se sienten solos tienen amigos, y muchos sin amigos cercanos no se sienten solos.<sup><a href="#n12">12</a></sup></p>
+    <p>Por eso la soledad de un adolescente puede pasar inadvertida. Va al colegio, está en el grupo de WhatsApp del curso, almuerza con su familia. Lo que le falta no se ve desde afuera: alguien con quien hablar de lo que de verdad le pasa.</p>
+  </section>
+
+  <section class="parte" id="p2">
+    <h2><span class="n">2</span>Lo que muestra la evidencia</h2>
+    <h3>Lo que hace la soledad</h3>
+    <p>La soledad que dura en el tiempo daña la salud. Según la Comisión sobre Conexión Social de la Organización Mundial de la Salud, entre el 17% y el 21% de las personas de 13 a 29 años se siente sola, con las tasas más altas en la adolescencia, y la soledad se asocia a unas 871 mil muertes al año en el mundo.<sup><a href="#n11">11</a></sup> Un metaanálisis con más de 300 mil personas encontró que tener relaciones sociales sólidas aumenta en 50% la probabilidad de sobrevivir en el periodo estudiado, un efecto comparable al de dejar de fumar.<sup><a href="#n13">13</a></sup></p>
+    <p>En los adolescentes, la soledad se asocia a depresión, menor satisfacción con la vida y peor rendimiento.<sup><a href="#n7">7</a></sup> La Encuesta Mundial de Salud Escolar aplicada en Chile encontró que la ideación suicida era más frecuente entre quienes se sentían solos, junto con los síntomas depresivos y el acoso.<sup><a href="#n14">14</a></sup></p>
+    <h3>La mirada que cambia</h3>
+    <p>La soledad también cambia la forma de ver a los demás. Las investigaciones muestran que las personas que se sienten solas tienden a estar más alertas ante el rechazo: interpretan un mensaje sin respuesta o una mirada como una señal de que no las quieren, y eso las lleva a retraerse más.<sup><a href="#n15">15</a></sup> En un adolescente, ese círculo puede cerrarse rápido.</p>
+    <p>Esto explica por qué decirle a un joven que «salga más» o que «se junte con gente» rara vez basta. Lo que más ayuda es que alguien lo invite de manera concreta, una y otra vez, sin tomarse como algo personal que al principio diga que no.</p>
+    <h3>El colegio pesa</h3>
+    <p>Un análisis de los datos de PISA 2018, con casi 119 mil estudiantes de más de 4.800 colegios europeos, encontró que el acoso es uno de los factores más ligados a la soledad: en los colegios con más acoso, la soledad de los estudiantes más que se duplica. Las diferencias entre colegios explicaban cerca de un 20% de las diferencias en soledad entre estudiantes.<sup><a href="#n16">16</a></sup> Dicho de otra forma, el clima de un colegio cambia cuántos de sus alumnos se sienten solos.</p>
+    <p>En Chile, el 10% de los estudiantes de 15 años dice no sentirse seguro en su sala de clases, frente al 7% en la OCDE.<sup><a href="#n17">17</a></sup> El desafío <a href="convivencia-escolar.html">Convivencia escolar</a> profundiza en lo que se puede hacer frente al acoso.</p>
+    <h3>Pertenecer protege</h3>
+    <p>Sentirse parte del colegio tiene efectos que duran. Un estudio que siguió a miles de adolescentes de Estados Unidos hasta la adultez encontró que quienes se sentían conectados con su colegio y con su familia tenían, años después, entre 48% y 66% menos riesgo de angustia emocional, ideas suicidas, consumo problemático de drogas y conductas sexuales de riesgo.<sup><a href="#n18">18</a></sup></p>
+    <p>A escala global, PISA muestra que los estudiantes con mayor sentido de pertenencia obtienen mejores puntajes en matemática y lectura. La OCDE reporta además que en los sistemas donde la pertenencia mejoró, los estudiantes se sintieron más seguros y menos expuestos al acoso.<sup><a href="#n1">1</a></sup></p>
+    <h3>Lo que funciona</h3>
+    <p>Las intervenciones contra la soledad juvenil tienen efectos reales, aunque modestos. Una revisión de 39 estudios encontró una reducción pequeña pero significativa de la soledad en niños y jóvenes. Los programas que trabajan cómo el joven interpreta las situaciones sociales, y no solo cuántas oportunidades tiene de encontrarse con otros, mostraron mejores resultados.<sup><a href="#n19">19</a></sup> Un metaanálisis anterior con adultos y jóvenes había llegado a la misma conclusión.<sup><a href="#n15">15</a></sup></p>
+    <p>La investigadora holandesa Gerine Lodder, que estudia la soledad adolescente, insiste en que no hay una receta única: a algunos les falta un amigo cercano, a otros un grupo, a otros alguien que los escuche en la casa.<sup><a href="#n20">20</a></sup> Por eso sirve más preguntar qué le falta a ese joven en particular que aplicar una solución general.</p>
+    <h3>Las pantallas: ¿causa o refugio?</h3>
+    <p>La soledad escolar subió entre 2012 y 2018 en 36 de 37 países analizados, y subió más donde el acceso a teléfonos inteligentes e internet era mayor. Los autores advierten que no se puede probar que una cosa cause la otra.<sup><a href="#n7">7</a></sup> El psicólogo chileno Jorge Varela plantea que el uso excesivo del celular es más bien un síntoma: los adolescentes se refugian en la pantalla cuando se sienten solos.<sup><a href="#n21">21</a></sup> El desafío <a href="pantallas.html">Pantallas y redes en la niñez</a> revisa esa evidencia en detalle.</p>
+    <blockquote><p>Lo que preocupa es el incremento de esta cifra en adolescentes de nuestro sistema escolar.</p><footer>Jorge Varela, Instituto de Bienestar Socioemocional, Universidad del Desarrollo<sup><a href="#n21">21</a></sup></footer></blockquote>
+    <h3>La pandemia</h3>
+    <p>El encierro de 2020 y 2021 profundizó un problema que ya venía creciendo. En PISA 2022, el 53% de los estudiantes chilenos dijo que su colegio estuvo cerrado más de tres meses, y durante las clases a distancia el 37% tuvo problemas al menos una vez por semana para encontrar a alguien que lo ayudara con las tareas, frente al 24% en la OCDE.<sup><a href="#n1">1</a></sup> El regreso a clases no deshizo el problema: la soledad de los adultos jóvenes en 2026 volvió a los niveles de la pandemia.<sup><a href="#n9">9</a></sup></p>
+  </section>
+</div>
+
+<section class="parte tuyo" id="p3">
+  <div class="col">
+    <h2><span class="n">3</span>Por qué también es asunto tuyo</h2>
+    <p>Un adolescente solo casi nunca lo dice. Lo que se ve es otra cosa: que pasa más horas encerrado en su pieza, que dejó de nombrar a sus amigos, que en el recreo come solo, que contesta «nada» cuando le preguntan cómo le fue. Quienes más pueden notarlo son los adultos que lo ven seguido: sus padres, un tío, el profesor jefe, el entrenador, la mamá de un compañero.</p>
+    <p>La soledad se alivia con gestos chicos y repetidos. Una pregunta que va más allá de las notas, una invitación a la casa, un adulto que sabe el nombre del joven y pregunta por él cuando falta. Nada de eso exige ser psicólogo. Exige mirar con atención a los adolescentes que ya están cerca.</p>
+    <p>Y también tiene un lado colectivo. Un curso donde los apoderados se conocen, un colegio donde nadie almuerza solo, un club de barrio que recibe al que llega sin conocer a nadie: cada uno de esos espacios reduce la soledad de varios jóvenes a la vez.</p>
+    <blockquote><p>Ningún hombre es una isla, completo en sí mismo.</p><footer>John Donne, «Devociones para circunstancias emergentes» (1624)</footer></blockquote>
+    <ul class="preguntas">
+      <li>¿Sabes con quién se junta en el recreo el adolescente que tienes más cerca?</li>
+      <li>¿Hay algún compañero de curso de tus hijos o sobrinos que nunca aparece en los cumpleaños?</li>
+      <li>¿Cuándo fue la última vez que un joven te contó algo que le preocupaba de verdad?</li>
+    </ul>
+  </div>
+</section>
+
+<div class="col">
+  <section class="parte" id="p4">
+    <h2><span class="n">4</span>Cómo hacerse cargo</h2>
+    <p>Lo que más protege a un adolescente de la soledad es sentir que alguien lo ve y que tiene un lugar al que pertenece. Las dos cosas se pueden construir desde la casa, el curso y el barrio.</p>
+    <div class="circulos">
+      <div class="circulo">
+        <p class="donde">En la casa</p>
+        <h3>Preguntar por las personas, no solo por las notas</h3>
+        <p>En la comida o en el auto, pregunta con quién se sentó en el recreo, quién le cae bien en el curso, con quién habla más. Escucha sin corregir ni dar consejos de inmediato. Si dice que está solo, no lo minimices con un «es la edad»: pregúntale qué le gustaría que fuera distinto.</p>
+      </div>
+      <div class="circulo">
+        <p class="donde">Con un adolescente que conoces</p>
+        <h3>Invitar de forma concreta</h3>
+        <p>En vez de «cuando quieras ven», propón algo con día y hora: acompañarte a un partido, cocinar juntos, ir a comprar algo. Si dice que no, vuelve a invitar otra semana. La constancia le muestra que la invitación es en serio.</p>
+      </div>
+      <div class="circulo">
+        <p class="donde">Como apoderado</p>
+        <h3>Abrir la casa a los compañeros</h3>
+        <p>Invita a tu casa al compañero que llegó este año, al que no aparece en los cumpleaños o al que tu hijo menciona poco. Para un adolescente que se siente solo, que lo inviten una vez puede cambiar cómo se ve a sí mismo en el curso.</p>
+      </div>
+      <div class="circulo">
+        <p class="donde">Fuera del colegio</p>
+        <h3>Ayudarlo a encontrar su grupo</h3>
+        <p>Un taller, un club deportivo, un grupo de guías y scouts, un coro o una pastoral juvenil le dan un lugar con personas que comparten algo con él. Acompáñalo la primera vez: es la parte más difícil.</p>
+      </div>
+      <div class="circulo">
+        <p class="donde">Si trabajas con jóvenes</p>
+        <h3>Notar al que falta</h3>
+        <p>Si eres profesor, entrenador o monitor, aprende los nombres, saluda a cada uno y pregunta cuando alguien falta o cambia. Un adulto que nota la ausencia es, para muchos adolescentes, la prueba de que importan.</p>
+      </div>
+      <div class="circulo">
+        <p class="donde">En el curso</p>
+        <h3>Proponer que nadie quede afuera</h3>
+        <p>En la reunión de apoderados o el consejo de curso, propón actividades que mezclen a los estudiantes: trabajos en grupos que roten, un recreo con juegos organizados, una salida de curso. Cuida que el chat de apoderados no deje fuera a ninguna familia.</p>
+      </div>
+      <div class="circulo">
+        <p class="donde">Si ves señales de riesgo</p>
+        <h3>Pedir ayuda a tiempo</h3>
+        <p>Si un adolescente habla de que nadie lo echaría de menos, deja de comer o de dormir, o se aísla por completo, no lo dejes pasar. Pregúntale directamente cómo está y busca apoyo: Línea Libre (1515) atiende a niños y jóvenes, y la línea de prevención del suicidio es *4141.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="parte" id="p5">
+    <h2><span class="n">5</span>Lo que todavía no sabemos</h2>
+    <p>Chile no tiene una medición oficial, periódica y comparable de la soledad en niños y adolescentes. Cada fuente pregunta distinto: PISA mide si un estudiante de 15 años se siente solo en el colegio; la Defensoría de la Niñez pregunta con qué frecuencia se sienten solos los escolares; el Termómetro Achs-UC usa una escala validada, pero solo con mayores de 18 años de zonas urbanas. Sus cifras no se pueden sumar ni comparar directamente.</p>
+    <p>Hay vacíos concretos. No se ha publicado la cifra chilena de PISA 2025 para la pregunta sobre sentirse solo en el colegio. La Defensoría informa sobre todo cambios entre 2019 y 2024, y no los niveles completos por curso ni por sexo en adolescentes; tampoco está claro a qué cursos corresponde el 12,3% que se siente siempre solo. La cifra de 28,5% entre los menores de 29 años del Termómetro viene de la prensa y no se pudo revisar en el informe original.</p>
+    <p>Tampoco hay datos chilenos sobre soledad infantil según nivel socioeconómico o tipo de colegio, ni evaluaciones de programas chilenos diseñados para reducirla. Y PISA deja fuera a los jóvenes de 15 años que no están en el colegio, que podrían ser los más solos.</p>
+    <div class="nosabe"><p>Aunque las mediciones no sean perfectas, todas apuntan en la misma dirección: más niños y adolescentes chilenos se sienten solos que hace diez años, y la pertenencia a un grupo y la cercanía de un adulto los protegen. Para actuar no hace falta esperar a tener mejores datos.</p></div>
+  </section>
+
+  <section class="parte profundizar" id="p6">
+    <h2>Para profundizar</h2>
+    <h3 class="sub">Videos y charlas</h3>
+    <div class="recurso"><div class="video"><iframe src="https://www.youtube-nocookie.com/embed/yhuc5owPjtw" title="Video" loading="lazy" allow="autoplay; fullscreen; encrypted-media; picture-in-picture" allowfullscreen></iframe></div><p class="tipo">Entrevista · YouTube · Escuela de Psicología UC</p><h4><a href="https://www.youtube.com/watch?v=yhuc5owPjtw">Los jóvenes son el grupo más afectado por la soledad según la Encuesta Bicentenario UC</a></h4><p class="autor">Escuela de Psicología UC</p><p class="r">Especialistas de la Universidad Católica comentan por qué los jóvenes chilenos aparecen como el grupo que más se siente solo y qué factores lo explican.</p></div>
+    <div class="recurso"><div class="video"><iframe src="https://www.youtube-nocookie.com/embed/UYCtuDEdTGc" title="Video" loading="lazy" allow="autoplay; fullscreen; encrypted-media; picture-in-picture" allowfullscreen></iframe></div><p class="tipo">Nota · YouTube · ADN Chile</p><h4><a href="https://www.youtube.com/watch?v=UYCtuDEdTGc">Una de cada cuatro personas entre 30 y 39 años en Chile se siente sola</a></h4><p class="autor">ADN Chile</p><p class="r">Una nota sobre el Termómetro de la Salud Mental Achs-UC. Sirve para entender cómo se mide la soledad en Chile y por qué afecta tanto a los adultos jóvenes.</p></div>
+    <div class="recurso"><div class="video"><iframe src="https://embed.ted.com/talks/lang/es/gerine_lodder_what_you_don_t_know_about_adolescent_loneliness" title="Charla TED" loading="lazy" allow="autoplay; fullscreen; encrypted-media" allowfullscreen></iframe></div><p class="tipo">Charla · TEDx · en inglés</p><h4><a href="https://www.ted.com/talks/gerine_lodder_what_you_don_t_know_about_adolescent_loneliness?language=es">Lo que no sabes sobre la soledad adolescente</a></h4><p class="autor">Gerine Lodder</p><p class="r">Una investigadora que estudia la soledad en la adolescencia explica por qué no existe una solución única y qué sirve para acompañar a un joven que se siente solo.</p></div>
+    <div class="recurso"><div class="video"><iframe src="https://embed.ted.com/talks/lang/es/jonny_sun_you_are_not_alone_in_your_loneliness" title="Charla TED" loading="lazy" allow="autoplay; fullscreen; encrypted-media" allowfullscreen></iframe></div><p class="tipo">Charla · TED · subtítulos en español</p><h4><a href="https://www.ted.com/talks/jonny_sun_you_are_not_alone_in_your_loneliness?language=es">No estamos solos en nuestra soledad</a></h4><p class="autor">Jonny Sun</p><p class="r">Un escritor e ilustrador cuenta su propia experiencia con la soledad y cómo mostrarse vulnerable le permitió conectar con otros. Útil para conversar con un adolescente.</p></div>
+    <h3 class="sub">Estudios e informes</h3>
+    <div class="recurso lectura"><a class="mini tipo-txt" style="background:#123F2B" href="https://observatorio.defensorianinez.cl/wp-content/uploads/2025/04/Diagnostico-2025-Defensoria-Ninez-03-04-2025.pdf">Defensoría<small>2025</small></a><div><p class="tipo">Informe · 2025</p><h4><a href="https://observatorio.defensorianinez.cl/wp-content/uploads/2025/04/Diagnostico-2025-Defensoria-Ninez-03-04-2025.pdf">Diagnóstico sobre la situación de los derechos de niños, niñas y adolescentes</a></h4><p class="autor">Defensoría de la Niñez</p><p class="r">Incluye los resultados del estudio de opinión con escolares de 1° básico a IV medio, con los cambios en la sensación de soledad entre 2019 y 2024.</p></div></div>
+    <div class="recurso lectura"><a class="mini tipo-txt" style="background:#2459C4" href="https://www.oecd.org/en/publications/pisa-2022-results-volume-i-and-ii-country-notes_ed6fbcc5-en/chile_d038b73d-en.html">OCDE<small>2023</small></a><div><p class="tipo">Nota de país · en inglés</p><h4><a href="https://www.oecd.org/en/publications/pisa-2022-results-volume-i-and-ii-country-notes_ed6fbcc5-en/chile_d038b73d-en.html">PISA 2022: resultados de Chile</a></h4><p class="autor">OCDE</p><p class="r">Resume los resultados de los estudiantes chilenos, incluido su sentido de pertenencia y la soledad en el colegio, comparados con el resto de los países.</p></div></div>
+    <div class="recurso lectura"><a class="mini tipo-txt" style="background:#B8321D" href="https://www.who.int/groups/commission-on-social-connection">OMS<small>2025</small></a><div><p class="tipo">Informe · 2025 · en inglés</p><h4><a href="https://www.who.int/groups/commission-on-social-connection">From loneliness to social connection</a></h4><p class="autor">Comisión sobre Conexión Social, Organización Mundial de la Salud</p><p class="r">El informe mundial más completo sobre soledad y aislamiento, con datos por edad y una hoja de ruta para enfrentarlos.</p></div></div>
+    <div class="recurso lectura"><a class="mini tipo-txt" style="background:#151515" href="https://doi.org/10.1016/j.adolescence.2021.06.006">Journal of Adolescence<small>2021</small></a><div><p class="tipo">Artículo académico · 2021 · en inglés</p><h4><a href="https://doi.org/10.1016/j.adolescence.2021.06.006">Worldwide increases in adolescent loneliness</a></h4><p class="autor">Jean Twenge, Jonathan Haidt y otros</p><p class="r">El estudio que mostró el alza de la soledad escolar en casi todos los países de PISA entre 2012 y 2018, Chile incluido.</p></div></div>
+  </section>
+
+  <section class="parte" id="p7">
+    <h2>Organizaciones que trabajan en esto</h2>
+    <p>Hay personas que ya están trabajando en esto. Conoce lo que hacen y, si quieres hacer más, súmate.</p>
+    <div class="orgs">
+      <a href="https://www.paralaconfianza.org"><img src="https://www.google.com/s2/favicons?domain=paralaconfianza.org&sz=64" alt=""><div><h4>Fundación para la Confianza</h4><p>Opera Línea Libre, un canal de apoyo psicológico por teléfono y chat para niños, niñas y jóvenes.</p><span>paralaconfianza.org</span></div></a>
+      <a href="https://www.fundacionjoseignacio.org"><img src="https://www.google.com/s2/favicons?domain=fundacionjoseignacio.org&sz=64" alt=""><div><h4>Fundación José Ignacio</h4><p>Prevención del suicidio y promoción de la salud mental en jóvenes, con talleres para colegios y familias.</p><span>fundacionjoseignacio.org</span></div></a>
+      <a href="https://www.guiasyscoutschile.cl"><img src="https://www.google.com/s2/favicons?domain=guiasyscoutschile.cl&sz=64" alt=""><div><h4>Asociación de Guías y Scouts de Chile</h4><p>Grupos para niños y jóvenes en todo el país, que buscan dirigentes adultos voluntarios.</p><span>guiasyscoutschile.cl</span></div></a>
+      <a href="https://www.injuv.gob.cl"><img src="https://www.google.com/s2/favicons?domain=injuv.gob.cl&sz=64" alt=""><div><h4>Instituto Nacional de la Juventud</h4><p>Programas de voluntariado y participación para jóvenes de 15 a 29 años.</p><span>injuv.gob.cl</span></div></a>
+    </div>
+  </section>
+
+  <div class="ayuda">
+    <p><b>Si un niño o joven necesita hablar con alguien:</b> Línea Libre, 1515 (teléfono y chat, Fundación para la Confianza). <b>Si hay riesgo de suicidio:</b> línea de prevención del suicidio, *4141, gratis y las 24 horas. <b>Para orientación en salud:</b> Salud Responde, 600 360 7777.</p>
+  </div>
+
+  <section class="notas" id="notas">
+    <h2>Notas y fuentes</h2>
+    <ol>
+      <li id="n1">OCDE, <a href="https://www.oecd.org/en/publications/pisa-2022-results-volume-i-and-ii-country-notes_ed6fbcc5-en/chile_d038b73d-en.html">PISA 2022, nota de país de Chile</a> (2023).</li>
+      <li id="n2">OCDE, <a href="https://www.oecd.org/content/dam/oecd/en/about/programmes/edu/pisa/publications/national-reports/pisa-2018/featured-country-specific-overviews/PISA2018_CN_CHL.pdf">PISA 2018, nota de país de Chile</a>, y PISA 2022.</li>
+      <li id="n3">Twenge y otros (2021) para 2012 y 2018; estimación de Harald Beyer para 2022, según <a href="https://www.latribuna.cl/salud/2024/09/09/estudio-revela-que-tres-de-cada-10-estudiantes-de-15-anos-se-sienten-solos-en-el-colegio.html">La Tribuna</a> (septiembre de 2024).</li>
+      <li id="n4">OCDE, <a href="https://gpseducation.oecd.org/CountryProfile?primaryCountry=CHL&amp;topic=PI">Education GPS, perfil de Chile en PISA 2025</a> (2026).</li>
+      <li id="n5">Defensoría de la Niñez, <a href="https://observatorio.defensorianinez.cl/wp-content/uploads/2025/04/Diagnostico-2025-Defensoria-Ninez-03-04-2025.pdf">Diagnóstico 2025</a>, con el Estudio de Opinión de Niños, Niñas y Adolescentes 2024. Los cambios se expresan en puntos porcentuales.</li>
+      <li id="n6">Defensoría de la Niñez, comunicado sobre el Estudio de Opinión 2024 (octubre de 2025).</li>
+      <li id="n7">Jean Twenge, Jonathan Haidt y otros, «<a href="https://doi.org/10.1016/j.adolescence.2021.06.006">Worldwide increases in adolescent loneliness</a>», Journal of Adolescence (2021).</li>
+      <li id="n8">Organización Mundial de la Salud, Oficina Regional para Europa, <a href="https://data-browser.hbsc.org/topics/mental-health/">estudio HBSC 2021/22</a>.</li>
+      <li id="n9">Termómetro de la Salud Mental Achs-UC, 12ª ronda (2026), según <a href="https://www.t13.cl/noticia/nacional/termometro-salud-mental-21-9-chilenos-dice-sentir-altos-niveles-soledad-5-10-2026">T13</a> y <a href="https://www.latercera.com/nacional/noticia/la-epoca-de-los-jovenes-solitarios/">La Tercera</a>; 11ª ronda (2025), <a href="https://www.achs.cl/termometro-salud-mental">Achs</a>.</li>
+      <li id="n10">Termómetro de la Salud Mental Achs-UC, 12ª ronda, según <a href="https://www.region2.cl/soledad-percibida-en-el-norte-sube-a-265-y-alcanza-su-nivel-mas-alto-desde-2021/">Región 2</a>.</li>
+      <li id="n11">Organización Mundial de la Salud, Comisión sobre Conexión Social, <a href="https://www.who.int/groups/commission-on-social-connection">From loneliness to social connection</a> (junio de 2025).</li>
+      <li id="n12">Sauter, Kim y Jacobsen, «<a href="https://pubmed.ncbi.nlm.nih.gov/32285635/">Loneliness and friendlessness among adolescents in 25 countries in Latin America and the Caribbean</a>», Child and Adolescent Mental Health (2020).</li>
+      <li id="n13">Julianne Holt-Lunstad, Timothy Smith y Bradley Layton, «Social relationships and mortality risk: a meta-analytic review», PLOS Medicine (2010).</li>
+      <li id="n14">Encuesta Mundial de Salud Escolar, Chile 2004. Es un dato antiguo; se cita como antecedente.</li>
+      <li id="n15">Christopher Masi y otros, «A meta-analysis of interventions to reduce loneliness», Personality and Social Psychology Review (2011).</li>
+      <li id="n16">Sylke Schnepf, Mariana Boldrini y Zsuzsa Blaskó, análisis multinivel de PISA 2018, BMC Public Health (2023).</li>
+      <li id="n17">Agencia de Calidad de la Educación, <a href="https://s3.amazonaws.com/archivos.agenciaeducacion.cl/Informe+Nacional+PISA+2022.pdf">Informe Nacional PISA 2022</a>.</li>
+      <li id="n18">Riley Steiner y otros, «Adolescent connectedness and adult health outcomes», Pediatrics (2019).</li>
+      <li id="n19">Alice Eccles y Pamela Qualter, «Review: Alleviating loneliness in young people, a meta-analysis of interventions», Child and Adolescent Mental Health (2021).</li>
+      <li id="n20">Gerine Lodder, Universidad de Tilburg, en su <a href="https://www.ted.com/talks/gerine_lodder_what_you_don_t_know_about_adolescent_loneliness">charla TEDx</a>.</li>
+      <li id="n21">Jorge Varela, Instituto de Bienestar Socioemocional de la Universidad del Desarrollo, en <a href="https://psicologia.udd.cl/ibem/2024/09/12/jorge-varela-aumento-soledad-adolescentes-chilenos/">La Tribuna</a> (septiembre de 2024).</li>
+    </ol>
+  </section>
+</div>
+</main>
+<style id="guia-css">
+.guia{position:fixed; z-index:20; font-family:var(--f-ui); opacity:0; pointer-events:none; transition:opacity .2s}
+.guia.ver{opacity:1; pointer-events:auto}
+.guia ol{list-style:none; margin:0; padding:0}
+.guia a{display:flex; gap:10px; align-items:baseline; text-decoration:none; color:var(--gris); font:500 14px/1.3 var(--f-ui); padding:7px 0 7px 14px; border-left:3px solid var(--linea)}
+.guia a b{font:400 16px/1 'Anton',Impact,sans-serif; color:inherit; min-width:.8em}
+.guia a:hover{color:var(--negro)}
+.guia a.activo{color:var(--negro); font-weight:700; border-left-color:var(--coral)}
+.guia a.activo b{color:var(--coral)}
+.guia .g-tit{font:italic 400 15px/1.2 var(--f-texto); color:var(--gris); margin:0 0 10px}
+.guia-fila{display:none}
+@media (min-width:1180px){
+  .guia{top:110px; left:max(24px, calc(50% - 340px - 250px)); width:210px; background:var(--crema); padding:16px 16px 12px; border:1px solid var(--linea)}
+}
+@media (max-width:1179px){
+  .guia{top:0; left:0; right:0; background:var(--crema); border-bottom:1px solid var(--linea); box-shadow:0 2px 10px rgba(0,0,0,.06)}
+  .guia .g-tit{display:none}
+  .guia-fila{display:flex; align-items:center; gap:4px; padding:0 8px 0 18px; height:52px}
+  .guia-btn{display:flex; align-items:center; gap:10px; flex:1; min-width:0; background:none; border:0; padding:0; font:700 15px/1.2 var(--f-ui); color:var(--negro); text-align:left; cursor:pointer}
+  .guia-btn b{font:400 20px/1 'Anton',Impact,sans-serif; color:var(--coral)}
+  .guia-btn span{overflow:hidden; text-overflow:ellipsis; white-space:nowrap}
+  .guia-btn i{font-style:normal; color:var(--gris); margin-left:auto; transition:transform .2s}
+  .guia.abierta .guia-btn i{transform:rotate(180deg)}
+  .guia-flecha{flex:none; width:40px; height:40px; border:0; background:none; font:700 20px/1 var(--f-ui); color:var(--negro); cursor:pointer}
+  .guia-flecha:disabled{color:var(--linea); cursor:default}
+  .guia ol{display:none; padding:4px 18px 14px}
+  .guia.abierta ol{display:block}
+}
+.parte{scroll-margin-top:72px}
+@media (prefers-reduced-motion:reduce){.guia{transition:none}}
+</style>
+<script>
+(function(){
+  var links=[].slice.call(document.querySelectorAll('.indice ol a'));
+  if(!links.length) return;
+  var items=links.map(function(a,i){return {id:a.getAttribute('href').slice(1), txt:a.textContent, n:i+1}});
+  var nav=document.createElement('nav'); nav.className='guia'; nav.setAttribute('aria-label','Capítulos de este desafío');
+  nav.innerHTML='<div class="guia-fila"><button class="guia-flecha" data-d="-1" aria-label="Capítulo anterior">‹</button><button class="guia-btn" aria-expanded="false"><b></b><span></span><i>▾</i></button><button class="guia-flecha" data-d="1" aria-label="Capítulo siguiente">›</button></div><p class="g-tit">En este desafío</p><ol>'+
+    items.map(function(it){return '<li><a href="#'+it.id+'"><b>'+it.n+'</b>'+it.txt+'</a></li>'}).join('')+'</ol>';
+  document.body.appendChild(nav);
+  var as=[].slice.call(nav.querySelectorAll('ol a')), btn=nav.querySelector('.guia-btn'), actual=0;
+  function ir(i){var el=document.getElementById(items[i].id); if(el) el.scrollIntoView({behavior: matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'}); nav.classList.remove('abierta'); btn.setAttribute('aria-expanded','false');}
+  as.forEach(function(a,i){a.addEventListener('click',function(e){e.preventDefault(); ir(i);})});
+  btn.addEventListener('click',function(){var ab=nav.classList.toggle('abierta'); btn.setAttribute('aria-expanded',ab)});
+  [].forEach.call(nav.querySelectorAll('.guia-flecha'),function(f){f.addEventListener('click',function(){var j=actual+ +f.dataset.d; if(j>=0&&j<items.length) ir(j);})});
+  var indice=document.querySelector('.indice');
+  function marcar(){
+    var y=innerHeight*0.3, k=0;
+    items.forEach(function(it,i){var el=document.getElementById(it.id); if(el && el.getBoundingClientRect().top<=y) k=i;});
+    actual=k;
+    as.forEach(function(a,i){a.classList.toggle('activo',i===k); if(i===k) a.setAttribute('aria-current','true'); else a.removeAttribute('aria-current');});
+    btn.querySelector('b').textContent=items[k].n; btn.querySelector('span').textContent=items[k].txt;
+    var fl=nav.querySelectorAll('.guia-flecha'); fl[0].disabled=k===0; fl[1].disabled=k===items.length-1;
+    var r=indice.getBoundingClientRect(); var notas=document.getElementById('notas');
+    var fin=notas && notas.getBoundingClientRect().top<innerHeight*0.5;
+    nav.classList.toggle('ver', r.bottom<0 && !fin);
+    if(!nav.classList.contains('ver')) nav.classList.remove('abierta');
+  }
+  addEventListener('scroll',marcar,{passive:true}); addEventListener('resize',marcar); marcar();
+})();
+</script>
+</body>
+</html>
