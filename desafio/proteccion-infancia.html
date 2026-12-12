@@ -102,6 +102,13 @@ blockquote footer{font:500 14px/1.45 var(--f-ui); color:var(--gris)}
 .orgs a:hover h4{text-decoration:underline}
 .orgs a:focus-visible{outline:3px solid var(--coral); outline-offset:2px}
 @media (max-width:560px){.orgs{grid-template-columns:1fr}}
+.buscar-orgs{display:flex; align-items:center; justify-content:space-between; gap:18px; margin-top:16px; padding:22px 24px; background:var(--oscuro); color:#fff; text-decoration:none}
+.buscar-orgs b{display:block; font:700 20px/1.25 var(--f-ui); margin-bottom:4px}
+.buscar-orgs span{display:block; font:500 16px/1.4 var(--f-ui); color:#d9e6dc}
+.buscar-orgs i{font:700 26px/1 var(--f-ui); font-style:normal; flex:none}
+.buscar-orgs:hover b{text-decoration:underline}
+.buscar-orgs:focus-visible{outline:3px solid var(--coral); outline-offset:2px}
+
 .video{position:relative; aspect-ratio:16/9; background:#000; margin:0 0 16px}
 .video iframe{position:absolute; inset:0; width:100%; height:100%; border:0}
 .recurso.lectura{display:flex; gap:20px; align-items:flex-start}
@@ -145,8 +152,9 @@ blockquote footer{font:500 14px/1.45 var(--f-ui); color:var(--gris)}
 
   <section class="parte" id="p1">
     <h2><span class="n">1</span>Lo que está pasando</h2>
-    <p>En un almuerzo familiar, un niño de nueve años le dice a su tía que no quiere ir más los fines de semana a la casa de un tío. Lo dice una sola vez, mirando el plato. Alguien le contesta que no sea mal agradecido, y la conversación sigue.</p>
-    <p>Muchos niños piden ayuda así, a medias y en voz baja, a un adulto que tienen cerca. La violencia contra los niños casi nunca ocurre lejos. Ocurre en casas, colegios y barrios donde hay adultos alrededor que, muchas veces, no saben qué mirar ni qué hacer.</p>
+    <p>Pocas cosas le cuestan tanto a un niño como contar que un adulto le hace daño. Cuando lo intenta, casi siempre lo hace a medias, con alguien que tiene cerca: una frase dicha una sola vez, el no querer ir a cierta casa, un cambio brusco de conducta. Cuando nadie entiende la señal, o la respuesta es un reto, el niño aprende que contar no sirve y puede pasar años sin volver a intentarlo.</p>
+    <p>Mientras tanto, lo que vive se expresa de otras formas: pesadillas, rabia, peleas en el colegio, notas que bajan y que se castigan sin preguntar por qué. Las anotaciones se acumulan, y el niño termina siendo visto como el problema.</p>
+    <p>La violencia contra los niños casi nunca ocurre lejos. Ocurre en casas, colegios y barrios donde hay adultos alrededor, y muchas veces la ejerce alguien de confianza.</p>
     <h3>Lo que cuentan los propios niños</h3>
     <p>En 2023 se preguntó directamente a estudiantes de 12 a 17 años de todo el país qué violencia habían vivido. El 39% dijo haber sufrido maltrato de sus padres o cuidadores en el último año, y entre las niñas la cifra llegó al 52%.<sup><a href="#n1">1</a></sup> Casi la mitad (48%) se había sentido mal por insultos de los adultos con quienes vive.<sup><a href="#n2">2</a></sup> Solo el 6,4% no había vivido ninguna forma de violencia en su vida.<sup><a href="#n3">3</a></sup></p>
     <p>Entre los adultos, la primera encuesta nacional sobre el tema estimó que el 18% de las personas de 18 a 65 años sufrió abuso sexual antes de cumplir 18: el 28% de las mujeres y el 8% de los hombres. La mitad de los casos ocurrió entre los 6 y los 12 años, y casi siempre el agresor era alguien cercano.<sup><a href="#n4">4</a></sup> Es probable que, entre las personas que conoces, haya alguien que lo vivió y nunca lo contó.</p>
@@ -243,6 +251,7 @@ blockquote footer{font:500 14px/1.45 var(--f-ui); color:var(--gris)}
       <a href="https://www.fundacionportas.cl"><img src="https://www.google.com/s2/favicons?domain=fundacionportas.cl&sz=64" alt=""><div><h3>Fundación Portas</h3><p>Acompaña a jóvenes en la educación superior hasta su primer trabajo, incluidos jóvenes que vienen de residencias.</p><span>fundacionportas.cl</span></div></a>
       <a href="https://www.chileatiende.gob.cl/fichas/42116-inscripcion-en-el-programa-familia-de-acogida"><img src="https://www.google.com/s2/favicons?domain=servicioproteccion.gob.cl&sz=64" alt=""><div><h3>Servicio de Protección Especializada</h3><p>Recibe todo el año las postulaciones de familias de acogida y las acompaña mientras un niño vive con ellas.</p><span>chileatiende.gob.cl</span></div></a>
     </div>
+    <a class="buscar-orgs" href="../organizaciones.html?area=ninez&amp;desde=proteccion-infancia"><div><b>Busca organizaciones cerca de ti</b><span>Más de 17 mil organizaciones de todo Chile, por región, comuna y área.</span></div><i aria-hidden="true">›</i></a>
   </section>
 
   <div class="ayuda">

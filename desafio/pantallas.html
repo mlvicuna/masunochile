@@ -102,6 +102,13 @@ blockquote footer{font:500 14px/1.45 var(--f-ui); color:var(--gris)}
 .orgs a:hover h4{text-decoration:underline}
 .orgs a:focus-visible{outline:3px solid var(--coral); outline-offset:2px}
 @media (max-width:560px){.orgs{grid-template-columns:1fr}}
+.buscar-orgs{display:flex; align-items:center; justify-content:space-between; gap:18px; margin-top:16px; padding:22px 24px; background:var(--oscuro); color:#fff; text-decoration:none}
+.buscar-orgs b{display:block; font:700 20px/1.25 var(--f-ui); margin-bottom:4px}
+.buscar-orgs span{display:block; font:500 16px/1.4 var(--f-ui); color:#d9e6dc}
+.buscar-orgs i{font:700 26px/1 var(--f-ui); font-style:normal; flex:none}
+.buscar-orgs:hover b{text-decoration:underline}
+.buscar-orgs:focus-visible{outline:3px solid var(--coral); outline-offset:2px}
+
 .video{position:relative; aspect-ratio:16/9; background:#000; margin:0 0 16px}
 .video iframe{position:absolute; inset:0; width:100%; height:100%; border:0}
 .recurso.lectura{display:flex; gap:20px; align-items:flex-start}
@@ -145,8 +152,9 @@ blockquote footer{font:500 14px/1.45 var(--f-ui); color:var(--gris)}
 
   <section class="parte" id="p1">
     <h2><span class="n">1</span>Lo que está pasando</h2>
-    <p>Son las once y media de un martes. La casa está en silencio y los papás creen que su hijo de quince años duerme. En su pieza, bajo la frazada, la pantalla sigue encendida: el chat del curso no se ha callado y un video lleva al siguiente. Entre los jóvenes chilenos de 14 a 18 años, casi la mitad (42,7%) mira el celular todas las noches después de acostarse.<sup><a href="#n4">4</a></sup></p>
-    <p>En pocos años, una parte grande de la infancia se trasladó a un lugar donde los adultos casi no estamos. Ahí los niños se juntan, se ríen, se pelean, se comparan y a veces se sienten muy solos, como en cualquier patio de colegio. La diferencia es que en este patio no hay nadie mirando.</p>
+    <p>En pocos años, una parte grande de la infancia se trasladó a un lugar donde los adultos casi no estamos. Ahí los niños se juntan, se ríen, se pelean y se comparan, como en cualquier patio de colegio, con la diferencia de que en este patio no hay nadie mirando.</p>
+    <p>Lo que pasa ahí no se queda ahí. Una noche de pantalla hasta tarde se paga con un día de cansancio y mal genio, y ese cansancio empuja de vuelta a la pantalla, donde es más fácil estar. La comparación constante con otros va dejando la sensación de no estar a la altura. Y un desconocido amable puede ganarse en pocas semanas una confianza que ningún adulto cercano alcanzó a tener, sin que nadie en la casa se entere.</p>
+    <p>Casi la mitad (42,7%) de los jóvenes chilenos de 14 a 18 años mira el celular todas las noches después de acostarse.<sup><a href="#n4">4</a></sup> En un curso de treinta, son casi trece.</p>
     <h3>Un celular cada vez antes</h3>
     <p>En 2016, un niño chileno recibía su primer celular con internet a los 11 años, en promedio. En 2022 lo recibía a los 8,9, y el 58% lo tuvo antes de cumplir 10.<sup><a href="#n1">1</a></sup> Es la edad en que todavía no lo dejaríamos ir solo al centro, y ya lleva en el bolsillo una ventana abierta a cualquier lugar y a cualquier persona. El 87% de los niños y adolescentes de 9 a 17 años tiene un celular propio.<sup><a href="#n1">1</a></sup></p>
     <p>Casi todos los hogares con niños tienen internet (99,4%),<sup><a href="#n2">2</a></sup> así que la pregunta ya no es quién tiene acceso. Lo que pesa es cuántas horas pasan conectados y si hay alguien cerca mientras tanto.</p>
@@ -176,7 +184,7 @@ blockquote footer{font:500 14px/1.45 var(--f-ui); color:var(--gris)}
     </div>
     <p>Entre los niños de 9 y 10 años, la proporción se cuadruplicó: de 6% a 24%.<sup><a href="#n6">6</a></sup> El 28% de las niñas y adolescentes mujeres ha sufrido acoso sexual por internet, frente al 15% de los hombres, y la Fiscalía registró un alza de 40% en los ingresos por violencia sexual digital en el primer semestre de 2025.<sup><a href="#n7">7</a></sup></p>
     <blockquote><p>La vida digital de los niños, niñas y adolescentes del país se ha adelantado y expandido en los últimos años, y es fundamental el rol de mediación de los adultos significativos.</p><footer>Magdalena Claro y Patricio Cabello, investigadores de Kids Online Chile<sup><a href="#n1">1</a></sup></footer></blockquote>
-    <p>Nada de esto ocurre lejos. Son los niños de tu familia y los de tu cuadra. Y la pantalla que a ellos les cuesta soltar es la misma que a los adultos nos cuesta soltar. Lo que pasa en esa pieza a las once y media de la noche depende, más de lo que parece, de lo que hacemos los adultos que estamos alrededor, tengamos hijos o no.</p>
+    <p>Nada de esto ocurre lejos. Son los niños de tu familia y los de tu cuadra. Y la pantalla que a ellos les cuesta soltar es la misma que a los adultos nos cuesta soltar. Lo que pasa en ese patio sin adultos depende, más de lo que parece, de lo que hacemos los adultos que estamos alrededor, tengamos hijos o no.</p>
   </section>
 </div>
 
@@ -249,6 +257,7 @@ blockquote footer{font:500 14px/1.45 var(--f-ui); color:var(--gris)}
       <a href="https://ciae.uchile.cl"><img src="https://www.google.com/s2/favicons?domain=ciae.uchile.cl&sz=64" alt=""><div><h3>CIAE, Universidad de Chile</h3><p>Coautor de Kids Online Chile, el estudio de referencia sobre la vida digital de niños y adolescentes.</p><span>ciae.uchile.cl</span></div></a>
       <a href="https://www.defensorianinez.cl"><img src="https://www.google.com/s2/favicons?domain=defensorianinez.cl&sz=64" alt=""><div><h3>Defensoría de la Niñez</h3><p>Publica estudios sobre los derechos de los niños en entornos digitales y recibe consultas.</p><span>defensorianinez.cl</span></div></a>
     </div>
+    <a class="buscar-orgs" href="../organizaciones.html?area=ninez&amp;desde=pantallas"><div><b>Busca organizaciones cerca de ti</b><span>Más de 17 mil organizaciones de todo Chile, por región, comuna y área.</span></div><i aria-hidden="true">›</i></a>
   </section>
 
   <div class="ayuda">

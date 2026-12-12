@@ -100,6 +100,13 @@ blockquote footer{font:500 14px/1.45 var(--f-ui); color:var(--gris)}
 .orgs a:hover h4{text-decoration:underline}
 .orgs a:focus-visible{outline:3px solid var(--coral); outline-offset:2px}
 @media (max-width:560px){.orgs{grid-template-columns:1fr}}
+.buscar-orgs{display:flex; align-items:center; justify-content:space-between; gap:18px; margin-top:16px; padding:22px 24px; background:var(--oscuro); color:#fff; text-decoration:none}
+.buscar-orgs b{display:block; font:700 20px/1.25 var(--f-ui); margin-bottom:4px}
+.buscar-orgs span{display:block; font:500 16px/1.4 var(--f-ui); color:#d9e6dc}
+.buscar-orgs i{font:700 26px/1 var(--f-ui); font-style:normal; flex:none}
+.buscar-orgs:hover b{text-decoration:underline}
+.buscar-orgs:focus-visible{outline:3px solid var(--coral); outline-offset:2px}
+
 .video{position:relative; aspect-ratio:16/9; background:#000; margin:0 0 16px}
 .video iframe{position:absolute; inset:0; width:100%; height:100%; border:0}
 .recurso.lectura{display:flex; gap:20px; align-items:flex-start}
@@ -143,8 +150,9 @@ blockquote footer{font:500 14px/1.45 var(--f-ui); color:var(--gris)}
 
   <section class="parte" id="p1">
     <h2><span class="n">1</span>Lo que está pasando</h2>
-    <p>Es domingo en la tarde. En un departamento de Santiago, una mujer de 82 años deja la radio encendida para que la casa no quede en silencio. El teléfono no ha sonado desde el jueves. Tiene comida y un techo. Lo que no tiene es alguien que le pregunte cómo está y se quede a escuchar la respuesta.</p>
-    <p>Casi la mitad de las personas mayores de Chile se siente sola, y la proporción sube desde hace una década. La soledad no se ve: no aparece en las urgencias ni en las noticias, y quien la vive rara vez lo dice en voz alta. Se instala de a poco, cuando los amigos se van muriendo y los días empiezan a parecerse unos a otros.</p>
+    <p>Hay departamentos en Chile donde la radio queda prendida todo el día para que no se sienta el silencio, y teléfonos que pasan la semana sin sonar. Esa soledad se fue armando con pérdidas que se suman: la pareja que muere, los amigos que se van, el oído que ya no alcanza para seguir una conversación en el club, el miedo a caerse que hace salir menos. Cada pérdida hace más difícil la salida siguiente, y el mundo se va achicando hasta caber en un departamento.</p>
+    <p>Quien la vive rara vez lo dice en voz alta. A los hijos se les contesta que todo está bien, para no preocuparlos, y pueden pasar semanas sin hablar con nadie. No aparece en las urgencias ni en las noticias, y por eso es fácil no verla.</p>
+    <p>Casi la mitad de las personas mayores de Chile se siente sola, y la proporción sube desde hace una década. Es probable que en tu edificio o en tu cuadra haya alguien así, a pocos metros de tu puerta.</p>
     <h3>Cuánta soledad hay</h3>
     <p>La Encuesta Calidad de Vida en la Vejez, de la Universidad Católica y Caja Los Andes, mide la soledad con la misma escala desde 2013, y es la única serie larga que existe en Chile.<sup><a href="#n5">5</a></sup></p>
     <div class="grafico" role="img" aria-label="Personas de 60 años o más que se sienten solas: 42% en 2013, 40% en 2016, 44% en 2019 y 49% en 2022">
@@ -168,7 +176,7 @@ blockquote footer{font:500 14px/1.45 var(--f-ui); color:var(--gris)}
     <h3>En las residencias</h3>
     <p>La gran mayoría de las personas mayores que necesita cuidado lo recibe en su casa: hay 993 residencias autorizadas, con unas 20 mil plazas,<sup><a href="#n9">9</a></sup> frente a 288 mil personas con dependencia severa. Quienes llegan a una residencia pública muchas veces llegan justamente por no tener a nadie, porque la falta de redes de apoyo pesa un 40% en el puntaje de postulación.<sup><a href="#n11">11</a></sup></p>
     <p>Nadie mide cuántos residentes reciben visitas. En Fundación Las Rosas, que acoge a más de 2.200 personas, se estima que solo el 15% las recibe con relativa frecuencia.<sup><a href="#n12">12</a></sup> En una residencia de Loncoche, el Comité para la Prevención de la Tortura anotó que «hay un grupo no menor de residentes que no es nunca visitado».<sup><a href="#n13">13</a></sup></p>
-    <p>Ninguna de estas personas vive lejos de todos. Viven en edificios, pasajes y villas donde hay vecinos, a pocas cuadras o a una llamada de distancia de alguien que podría acordarse de ellas.</p>
+    <p>Ninguna de estas personas vive lejos de todos. Viven en edificios, pasajes y barrios donde hay vecinos, a pocas cuadras o a una llamada de distancia de alguien que podría acordarse de ellas.</p>
   </section>
 </div>
 
@@ -221,6 +229,7 @@ blockquote footer{font:500 14px/1.45 var(--f-ui); color:var(--gris)}
     <h2><span class="n">4</span>Organizaciones que trabajan en esto</h2>
     <p>Hay personas que ya están trabajando en esto. Conoce lo que hacen y, si quieres hacer más, súmate.</p>
     <div class="orgs"><a href="https://amanoz.cl/voluntariado/"><img src="https://www.google.com/s2/favicons?domain=amanoz.cl&sz=64" alt=""><div><h3>Fundación Amanoz</h3><p>Acompañamiento telefónico y presencial a personas mayores que viven solas, con voluntarios capacitados a distancia.</p><span>amanoz.cl</span></div></a><a href="https://www.fundacionlasrosas.cl/voluntariados/"><img src="https://www.google.com/s2/favicons?domain=fundacionlasrosas.cl&sz=64" alt=""><div><h3>Fundación Las Rosas</h3><p>Residencias para personas mayores vulnerables, con voluntariado para visitar y acompañar a quienes viven en ellas.</p><span>fundacionlasrosas.cl</span></div></a><a href="https://www.hogardecristo.cl"><img src="https://www.google.com/s2/favicons?domain=hogardecristo.cl&sz=64" alt=""><div><h3>Hogar de Cristo</h3><p>Programas para personas mayores en situación de pobreza y aislamiento, en residencias y en sus propias casas.</p><span>hogardecristo.cl</span></div></a><a href="https://www.senama.gob.cl"><img src="https://www.google.com/s2/favicons?domain=senama.gob.cl&sz=64" alt=""><div><h3>SENAMA</h3><p>Servicio Nacional del Adulto Mayor. Orienta sobre programas y residencias, y recibe casos de maltrato o abandono.</p><span>senama.gob.cl</span></div></a></div>
+    <a class="buscar-orgs" href="../organizaciones.html?area=mayores&amp;desde=soledad"><div><b>Busca organizaciones cerca de ti</b><span>Más de 17 mil organizaciones de todo Chile, por región, comuna y área.</span></div><i aria-hidden="true">›</i></a>
   </section>
 
   <div class="ayuda">

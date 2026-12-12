@@ -101,6 +101,13 @@ blockquote footer{font:500 14px/1.45 var(--f-ui); color:var(--gris)}
 .orgs a:hover h4{text-decoration:underline}
 .orgs a:focus-visible{outline:3px solid var(--coral); outline-offset:2px}
 @media (max-width:560px){.orgs{grid-template-columns:1fr}}
+.buscar-orgs{display:flex; align-items:center; justify-content:space-between; gap:18px; margin-top:16px; padding:22px 24px; background:var(--oscuro); color:#fff; text-decoration:none}
+.buscar-orgs b{display:block; font:700 20px/1.25 var(--f-ui); margin-bottom:4px}
+.buscar-orgs span{display:block; font:500 16px/1.4 var(--f-ui); color:#d9e6dc}
+.buscar-orgs i{font:700 26px/1 var(--f-ui); font-style:normal; flex:none}
+.buscar-orgs:hover b{text-decoration:underline}
+.buscar-orgs:focus-visible{outline:3px solid var(--coral); outline-offset:2px}
+
 .video{position:relative; aspect-ratio:16/9; background:#000; margin:0 0 16px}
 .video iframe{position:absolute; inset:0; width:100%; height:100%; border:0}
 .recurso.lectura{display:flex; gap:20px; align-items:flex-start}
@@ -144,8 +151,8 @@ blockquote footer{font:500 14px/1.45 var(--f-ui); color:var(--gris)}
 
   <section class="parte" id="p1">
     <h2><span class="n">1</span>Lo que está pasando</h2>
-    <p>Una alumna de segundo medio dejó de ir a los entrenamientos de vóleibol hace un mes. En la casa dice que está cansada. En el colegio sigue sacándose buenas notas, así que nadie se preocupa. De noche, con la puerta cerrada, busca en el celular por qué se siente así.</p>
-    <p>El malestar de muchos jóvenes se ve de esa manera: callado y ordenado por fuera, difícil de notar si nadie pregunta. Pocas veces lo cuentan, y los adultos que los rodean muchas veces lo atribuyen a la edad.</p>
+    <p>Buenas notas, la pieza ordenada, un «bien» cuando le preguntan cómo le fue. Así se ve muchas veces, desde afuera, un adolescente que lo está pasando muy mal. Por dentro puede estar ocurriendo algo mucho más hondo: dormir cada vez menos, alejarse de los amigos, buscar en el celular a alguien que los entienda, hacerse daño donde nadie mira. Cada una de esas cosas alimenta a la otra, y cuando por fin un adulto lo nota, el malestar lleva meses instalado y una conversación ya no alcanza.</p>
+    <p>En Chile, uno de cada cuatro jóvenes tiene síntomas moderados o severos de ansiedad o depresión. En un curso de treinta son siete u ocho. Están en tu familia, en el equipo de tu hijo y en el lugar donde trabajas.</p>
     <h3>Uno de cada cuatro</h3>
     <p>En 2024, la Encuesta Longitudinal de Primera Infancia entrevistó a 10.003 adolescentes de 14 a 18 años a los que venía siguiendo desde que eran niños. Tres de cada cuatro tenían algún síntoma de ansiedad o depresión, y uno de cada cuatro, síntomas moderados o severos.<sup><a href="#n1">1</a></sup> La Encuesta Nacional de Juventudes llegó en 2025 al mismo número para los jóvenes de 15 a 29 años: el 26,5%, frente al 15,7% de los adultos de 30 a 59.<sup><a href="#n2">2</a></sup></p>
     <div class="grafico" role="img" aria-label="Síntomas moderados o severos de ansiedad o depresión: adultos de 30 a 59 años 16%, jóvenes de 15 a 29 años 27%, adolescentes hombres 20%, adolescentes mujeres 34%">
@@ -167,7 +174,7 @@ blockquote footer{font:500 14px/1.45 var(--f-ui); color:var(--gris)}
     <p>Los trastornos alimentarios, además, empiezan cada vez más temprano. Las hospitalizaciones por anorexia son más frecuentes entre los 10 y los 14 años que en cualquier otra edad,<sup><a href="#n6">6</a></sup> y en colegios chilenos se ha encontrado que entre el 7,4% y el 12% de los escolares está en riesgo, sobre todo las mujeres.<sup><a href="#n7">7</a></sup></p>
     <h3>Conectados y solos</h3>
     <p>El 54% de los adolescentes usa redes sociales más de tres horas al día, el 42,7% mira el celular todos los días después de acostarse y el 15,1% sufrió ciberacoso el último año.<sup><a href="#n1">1</a></sup> El 20,9% de los menores de 29 años dice sentirse solo.<sup><a href="#n8">8</a></sup> Al mismo tiempo, la participación de los jóvenes en organizaciones llegó a su nivel más alto, 69,8%, y el club deportivo es la más común.<sup><a href="#n2">2</a></sup> Pertenecer a algo no basta si en ese lugar nadie escucha de verdad.</p>
-    <p>Muchas veces, lo que permite que un joven que lo está pasando mal reciba ayuda es que alguien cercano lo note. Ese alguien casi nunca es un especialista. Suele ser un papá, una profesora, un entrenador o un amigo que pregunta dos veces.</p>
+    <p>Notarlo es solo el comienzo. Un joven en esta situación necesita adultos que no se conformen con el primer «nada», que se queden cerca durante meses y que lo ayuden a llegar a un especialista. Ese adulto puede ser un papá, una profesora, un entrenador o una tía.</p>
   </section>
 </div>
 
@@ -229,6 +236,7 @@ blockquote footer{font:500 14px/1.45 var(--f-ui); color:var(--gris)}
       <a href="https://hablemosdetodo.injuv.gob.cl"><img src="https://www.google.com/s2/favicons?domain=injuv.gob.cl&sz=64" alt=""><div><h3>Hablemos de Todo, INJUV</h3><p>Chat de atención psicosocial para jóvenes, gratuito y confidencial.</p><span>hablemosdetodo.injuv.gob.cl</span></div></a>
       <a href="https://www.imhay.org"><img src="https://www.google.com/s2/favicons?domain=imhay.org&sz=64" alt=""><div><h3>Núcleo Milenio Imhay</h3><p>Investigación sobre salud mental de adolescentes y jóvenes, con materiales para familias y colegios.</p><span>imhay.org</span></div></a>
     </div>
+    <a class="buscar-orgs" href="../organizaciones.html?area=salud&amp;desde=salud-mental-jovenes"><div><b>Busca organizaciones cerca de ti</b><span>Más de 17 mil organizaciones de todo Chile, por región, comuna y área.</span></div><i aria-hidden="true">›</i></a>
   </section>
 
   <div class="ayuda">

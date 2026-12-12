@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Organizaciones cerca de ti · Minga Social</title>
+<meta name="description" content="Busca organizaciones de todo Chile por área, región o comuna, y súmate a lo que ya están haciendo.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@500;600;700;800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+<style>
+:root{--coral:#F0503A; --oscuro:#123F2B; --negro:#151515; --crema:#FBF6EC; --lila:#B8A4F2; --helecho:#70B865; --gris:#5b5750; --coral-txt:#B8321D; --linea:#e4dccb;
+  --f-ui:'Archivo',system-ui,sans-serif; --f-texto:'Source Serif 4',Georgia,serif}
+*{box-sizing:border-box}
+body{margin:0; background:var(--crema); color:var(--negro); font:400 19px/1.6 var(--f-texto); -webkit-font-smoothing:antialiased}
+a{color:inherit}
+.barra{display:flex; align-items:center; justify-content:space-between; padding:18px clamp(20px,4vw,48px); border-bottom:1px solid var(--linea)}
+.marca{font:400 24px/1 'Anton',sans-serif; color:var(--coral); letter-spacing:.02em; text-transform:uppercase; text-decoration:none}
+.nav{display:flex; gap:24px; font:600 15px/1 var(--f-ui)}
+.nav a{text-decoration:none}
+.col{max-width:960px; margin:0 auto; padding:0 22px}
+.cab{padding:clamp(44px,6vw,80px) 0 28px}
+.ruta{font:600 14px/1.4 var(--f-ui); color:var(--gris); margin:0 0 22px}
+.ruta a{color:var(--oscuro); text-decoration:none}
+.ruta a:hover{text-decoration:underline}
+h1{font:800 clamp(38px,5.2vw,60px)/1.05 var(--f-ui); letter-spacing:-.025em; margin:0 0 20px; text-wrap:balance}
+.entrada{font:400 clamp(20px,2vw,23px)/1.5 var(--f-texto); color:#2b2824; margin:0; max-width:680px}
+.filtros{display:grid; grid-template-columns:1fr 1fr 1.4fr; gap:14px; margin:36px 0 0; padding:22px; background:#fff; border:1px solid var(--linea); border-top:3px solid var(--oscuro)}
+.filtros label{display:flex; flex-direction:column; gap:6px; font:600 14px/1.2 var(--f-ui); color:var(--gris)}
+.filtros select,.filtros input{font:500 17px/1.2 var(--f-ui); color:var(--negro); padding:12px 12px; border:1px solid #cfc6b4; background:var(--crema); border-radius:0; width:100%}
+.filtros select:focus,.filtros input:focus{outline:3px solid var(--coral); outline-offset:1px}
+.cuenta{font:600 16px/1.4 var(--f-ui); color:var(--gris); margin:28px 0 16px}
+.cuenta b{color:var(--negro)}
+.lista{display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px}
+.org{display:flex; flex-direction:column; gap:8px; padding:20px 22px; background:#fff; border:1px solid var(--linea)}
+.org .tipo{font:600 13px/1.3 var(--f-ui); color:var(--oscuro)}
+.org h2{font:700 19px/1.25 var(--f-ui); margin:0}
+.org .donde{font:500 14px/1.4 var(--f-ui); color:var(--gris)}
+.org p{font-size:16.5px; line-height:1.45; margin:0}
+.org .enlaces{display:flex; flex-wrap:wrap; gap:8px 16px; margin-top:auto; padding-top:6px}
+.org .enlaces a{font:600 14px/1.3 var(--f-ui); color:var(--coral-txt); text-underline-offset:3px}
+.org .enlaces a:hover{color:var(--negro)}
+.org .sin{font:500 14px/1.4 var(--f-ui); color:var(--gris)}
+.mas{text-align:center; margin:28px 0 0}
+.mas button{font:700 16px/1 var(--f-ui); padding:15px 24px; background:var(--negro); color:#fff; border:0; cursor:pointer}
+.mas button:hover{background:var(--oscuro)}
+.mas button:focus-visible{outline:3px solid var(--coral); outline-offset:2px}
+.nota{font:500 14px/1.55 var(--f-ui); color:var(--gris); margin:56px 0 80px; padding-top:18px; border-top:1px solid var(--linea); max-width:680px}
+@media (max-width:760px){.filtros{grid-template-columns:1fr}.lista{grid-template-columns:1fr}.nav{gap:16px}}
+</style>
+</head>
+<body>
+<header class="barra"><a class="marca" href="./#/">Minga Social</a><nav class="nav"><a href="./#/temas">Desafíos</a><a href="./#/noticias">Noticias</a><a href="./#/buscar">Buscar</a></nav></header>
+<main class="col">
+  <div class="cab">
+    <p class="ruta" id="volver"><a href="./#/temas">Desafíos</a></p>
+    <h1>Organizaciones cerca de ti</h1>
+    <p class="entrada">Fundaciones, corporaciones, agrupaciones y clubes de todo Chile que ya trabajan en estos desafíos. Busca por área, por región o por tu comuna, y súmate a lo que ya están haciendo.</p>
+  </div>
+  <form class="filtros" id="f" onsubmit="event.preventDefault()">
+    <label>Área<select name="a" id="fa"><option value="">Todas las áreas</option></select></label>
+    <label>Región<select name="r" id="fr"><option value="">Todo Chile</option></select></label>
+    <label>Comuna, ciudad o nombre<input name="q" id="fq" type="search" autocomplete="off" placeholder="Ej.: Temuco, club, Las Rosas"></label>
+  </form>
+  <div id="res" aria-live="polite"></div>
+  <p class="nota">Los datos vienen de la base nacional de organizaciones de la sociedad civil, actualizada en abril de 2025. Algunos contactos pueden haber cambiado: antes de sumarte, revisa que su web o sus redes estén al día. Primero aparecen las que tienen web, redes o correo.</p>
+</main>
+<script src="js/datos/catastro.js"></script>
+<script>
+(function(){
+  var CAT=window.MU_CAT, P=new URLSearchParams(location.search);
+  var DESAFIOS={'soledad':'Soledad en personas mayores','edadismo':'Edadismo','salud-mental-jovenes':'Salud mental de los jóvenes','primera-infancia':'Primera infancia','proteccion-infancia':'Protección de la infancia','convivencia-escolar':'Convivencia escolar','proyecto-de-vida':'Proyecto de vida de los jóvenes','soledad-adolescentes':'Soledad en adolescentes','pantallas':'Pantallas y redes sociales'};
+  function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
+  function norm(s){return String(s||'').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'')}
+  var CHICAS={de:1,del:1,la:1,las:1,los:1,el:1,y:1,e:1,en:1,para:1,por:1,con:1,a:1,al:1};
+  function nice(t){return t===t.toUpperCase()&&/[A-ZÁÉÍÓÚÑ]{4}/.test(t)?t.toLowerCase().replace(/[^\s]+/g,function(w,i){return /\w\.\w/.test(w)?w.toUpperCase():(i&&CHICAS[w])?w:w.charAt(0).toUpperCase()+w.slice(1)}):t}
+  function host(u){try{return new URL(u).hostname.replace(/^www\./,'')}catch(e){return u}}
+  var RX=/\s*;\s*|\s*,\s+(?=https?:|www\.|\+?\d|[\w.-]+@)|\s+(?=https?:\/\/)/;
+  function contacto(s){
+    var out={links:[],addr:[]}; if(!s) return out;
+    s.split(RX).map(function(x){return x.trim().replace(/^[>\s<|]+|[>\s<|]+$/g,'').replace(/^(Teléfonos?|tel)\s*:\s*/i,'').replace(/^tel:/i,'')}).filter(Boolean).forEach(function(p){
+      if(/instagram\.com/i.test(p)) out.links.push([p.indexOf('http')===0?p:'https://'+p,'Instagram']);
+      else if(/facebook\.com/i.test(p)) out.links.push([p.indexOf('http')===0?p:'https://'+p,'Facebook']);
+      else if(/^[\w.+-]+@[\w-]+(\.[\w-]+)+$/.test(p)) out.links.push(['mailto:'+p,'Correo']);
+      else if(/^(https?:\/\/|www\.)\S+$/i.test(p)||/^[\w-]+(\.[\w-]+)+(\/\S*)?$/.test(p)){var u=p.indexOf('http')===0?p:'https://'+p; out.links.push([u,host(u)]);}
+      else if(/^\+?[\d\s()-]{7,}$/.test(p)) out.links.push(['tel:'+p.replace(/[^\d+]/g,''),p]);
+      else {var em=p.match(/[\w.+-]+@[\w-]+(\.[\w-]+)+/g)||[]; em.forEach(function(e){out.links.push(['mailto:'+e.toLowerCase(),'Correo'])}); var rest=p.replace(/[\w.+-]+@[\w-]+(\.[\w-]+)+/g,'').trim(); if(/(https?:|www\.|linkedin|\.(cl|com|org)\b)/i.test(rest)){var m=rest.match(/https?:\/\/\S+/); if(m) out.links.push([m[0],host(m[0])]);} else if(rest&&/[a-z]{3}/i.test(rest)&&!/^\d+$/.test(rest)&&rest.length<90) out.addr.push(rest);}
+    });
+    var seen={}; out.links=out.links.filter(function(l){if(seen[l[0]])return false; seen[l[0]]=1; return true});
+    return out;
+  }
+  // índice de texto por fila, una vez
+  var ROWS=CAT.rows.map(function(r){var c=contacto(r[5]); return {r:r,c:c,t:norm(r[0]+' '+(CAT.acts[r[4]]||'')+' '+c.addr.join(' ')),l:c.links.length>0}});
+  var fa=document.getElementById('fa'), fr=document.getElementById('fr'), fq=document.getElementById('fq'), box=document.getElementById('res');
+  fa.innerHTML+=CAT.areas.map(function(a){return '<option value="'+a[0]+'">'+esc(a[1])+'</option>'}).join('');
+  fr.innerHTML+=CAT.regiones.map(function(r,i){return r==='Nacional'?'':'<option value="'+i+'">'+esc(r)+'</option>'}).join('');
+  var guardada=null; try{guardada=localStorage.getItem('minga-region')}catch(e){}
+  fa.value=P.get('area')||''; fr.value=P.get('region')||guardada||''; fq.value=P.get('q')||'';
+  var d=P.get('desde'); if(d&&DESAFIOS[d]) document.getElementById('volver').innerHTML='<a href="desafio/'+d+'.html#p7">‹ Volver a '+esc(DESAFIOS[d])+'</a>';
+  function tarjeta(x){
+    var r=x.r, a=CAT.areas[r[1]][1], sub=CAT.subs[r[2]], act=CAT.acts[r[4]], rr=x.regs, reg=rr.length>3?rr.length+' regiones':rr.map(function(i){return i===16?'Alcance nacional':CAT.regiones[i]}).join(', ');
+    return '<article class="org"><span class="tipo">'+esc(sub&&sub!==a?sub:a)+'</span><h2>'+esc(nice(r[0]))+'</h2>'+(reg?'<span class="donde">'+esc(reg)+(x.c.addr.length?' · '+esc(nice(x.c.addr[0])):'')+'</span>':'')+
+      (act?'<p>'+esc(act)+'</p>':'')+
+      (x.c.links.length?'<div class="enlaces">'+x.c.links.slice(0,4).map(function(l){return '<a href="'+esc(l[0])+'"'+(l[0].indexOf('http')===0?' target="_blank" rel="noopener"':'')+'>'+esc(l[1])+'</a>'}).join('')+'</div>':'<span class="sin">Sin web ni correo registrados</span>')+'</article>';
+  }
+  function buscar(){
+    var ai=fa.value?CAT.areas.findIndex(function(a){return a[0]===fa.value}):-1, rg=fr.value===''?null:+fr.value, q=norm(fq.value).trim(), qs=q?q.split(/\s+/):[];
+    var por={}, out=[];
+    ROWS.forEach(function(x){
+      var r=x.r;
+      if(ai>-1&&r[1]!==ai) return;
+      if(rg!==null&&r[3]!==rg&&r[3]!==16) return;
+      for(var i=0;i<qs.length;i++) if(x.t.indexOf(qs[i])<0) return;
+      var k=norm(r[0]).replace(/[^a-z0-9]/g,''), o=por[k];
+      if(o){ if(r[3]>=0&&o.regs.indexOf(r[3])<0) o.regs.push(r[3]); if(!o.l&&x.l){o.c=x.c;o.l=true;} return; }
+      o={r:r,c:x.c,l:x.l,regs:r[3]>=0?[r[3]]:[]}; por[k]=o; out.push(o);
+    });
+    out.sort(function(a,b){return (b.l-a.l)||((rg!==null&&a.r[3]===16)-(rg!==null&&b.r[3]===16))||a.r[0].localeCompare(b.r[0],'es')});
+    return out;
+  }
+  function pintar(){
+    try{localStorage.setItem('minga-region',fr.value)}catch(e){}
+    var u=new URLSearchParams(); if(fa.value)u.set('area',fa.value); if(fr.value)u.set('region',fr.value); if(fq.value)u.set('q',fq.value); if(d)u.set('desde',d);
+    history.replaceState(null,'',location.pathname+(u.toString()?'?'+u:''));
+    var lista=buscar(), n=0;
+    if(!lista.length){box.innerHTML='<p class="cuenta">No encontramos organizaciones con esos filtros. Prueba con otra región, otra área o sin el nombre.</p>';return;}
+    function mas(){
+      n+=24;
+      box.innerHTML='<p class="cuenta"><b>'+lista.length.toLocaleString('es-CL')+'</b> '+(lista.length===1?'organización':'organizaciones')+'</p><div class="lista">'+lista.slice(0,n).map(tarjeta).join('')+'</div>'+(lista.length>n?'<div class="mas"><button type="button">Mostrar más organizaciones</button></div>':'');
+      var b=box.querySelector('.mas button'); if(b) b.onclick=mas;
+    }
+    mas();
+  }
+  var t; fa.onchange=pintar; fr.onchange=pintar; fq.oninput=function(){clearTimeout(t); t=setTimeout(pintar,200)};
+  pintar();
+})();
+</script>
+</body>
+</html>

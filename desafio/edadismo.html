@@ -101,6 +101,13 @@ blockquote footer{font:500 14px/1.45 var(--f-ui); color:var(--gris)}
 .orgs a:hover h4{text-decoration:underline}
 .orgs a:focus-visible{outline:3px solid var(--coral); outline-offset:2px}
 @media (max-width:560px){.orgs{grid-template-columns:1fr}}
+.buscar-orgs{display:flex; align-items:center; justify-content:space-between; gap:18px; margin-top:16px; padding:22px 24px; background:var(--oscuro); color:#fff; text-decoration:none}
+.buscar-orgs b{display:block; font:700 20px/1.25 var(--f-ui); margin-bottom:4px}
+.buscar-orgs span{display:block; font:500 16px/1.4 var(--f-ui); color:#d9e6dc}
+.buscar-orgs i{font:700 26px/1 var(--f-ui); font-style:normal; flex:none}
+.buscar-orgs:hover b{text-decoration:underline}
+.buscar-orgs:focus-visible{outline:3px solid var(--coral); outline-offset:2px}
+
 .video{position:relative; aspect-ratio:16/9; background:#000; margin:0 0 16px}
 .video iframe{position:absolute; inset:0; width:100%; height:100%; border:0}
 .recurso.lectura{display:flex; gap:20px; align-items:flex-start}
@@ -144,8 +151,8 @@ blockquote footer{font:500 14px/1.45 var(--f-ui); color:var(--gris)}
 
   <section class="parte" id="p1">
     <h2><span class="n">1</span>Lo que está pasando</h2>
-    <p>Una mujer de 74 años va al banco a hacer un trámite. La ejecutiva le explica todo a la hija, que la acompaña, y al final le pregunta a ella: «¿Su mamá entiende lo que está firmando?». La mujer administró la plata de su casa durante cuarenta años. Sale del banco sin decir nada.</p>
-    <p>El edadismo casi siempre llega así, en un gesto que parece amable y que decide por otro. La Organización Mundial de la Salud lo define como lo que ocurre «cuando la edad se utiliza para categorizar y dividir a las personas provocando daños, desventajas e injusticias», y estima que una de cada dos personas en el mundo tiene actitudes edadistas.<sup><a href="#n1">1</a></sup> En Chile también se le dice «viejismo».<sup><a href="#n2">2</a></sup></p>
+    <p>¿Cuántas veces has visto a alguien hablarle a una persona mayor como si fuera un niño? Así funciona el edadismo, en gestos que parecen amables: la ejecutiva del banco que le explica el trámite a la hija y no a la madre, el médico que le habla al acompañante, la familia que decide con buena intención si conviene vender la casa o dejar de manejar. Cada gesto por separado parece menor. Juntos le van diciendo a una persona que ya no puede, y muchas terminan creyéndolo: dejan de opinar, después dejan de salir solas y se apagan antes de tiempo. Lo hacemos casi todos, sin darnos cuenta.</p>
+    <p>La Organización Mundial de la Salud lo define como lo que ocurre «cuando la edad se utiliza para categorizar y dividir a las personas provocando daños, desventajas e injusticias», y estima que una de cada dos personas en el mundo tiene actitudes edadistas.<sup><a href="#n1">1</a></sup> En Chile también se le dice «viejismo».<sup><a href="#n2">2</a></sup></p>
     <h3>Lo que creemos y lo que es</h3>
     <p>En Chile se mide desde 2008 con la Encuesta de Inclusión y Exclusión Social de las Personas Mayores, de SENAMA y la Universidad de Chile, que le pregunta a toda la población qué piensa de la vejez.<sup><a href="#n3">3</a></sup></p>
     <div class="grafico" role="img" aria-label="41,3% cree que las personas mayores pueden valerse por sí mismas; 78% de ellas es totalmente autovalente">
@@ -228,6 +235,7 @@ blockquote footer{font:500 14px/1.45 var(--f-ui); color:var(--gris)}
       <a href="https://observatorioenvejecimiento.uc.cl"><img src="https://www.google.com/s2/favicons?domain=observatorioenvejecimiento.uc.cl&sz=64" alt=""><div><h3>Observatorio del Envejecimiento UC-Confuturo</h3><p>Publica reportes breves y claros sobre vejez, edadismo, trabajo y brecha digital.</p><span>observatorioenvejecimiento.uc.cl</span></div></a>
       <a href="https://www.senama.gob.cl"><img src="https://www.google.com/s2/favicons?domain=senama.gob.cl&sz=64" alt=""><div><h3>SENAMA</h3><p>Servicio Nacional del Adulto Mayor. Coautor de la Encuesta de Inclusión y Exclusión Social y orienta sobre programas para personas mayores.</p><span>senama.gob.cl</span></div></a>
     </div>
+    <a class="buscar-orgs" href="../organizaciones.html?area=mayores&amp;desde=edadismo"><div><b>Busca organizaciones cerca de ti</b><span>Más de 17 mil organizaciones de todo Chile, por región, comuna y área.</span></div><i aria-hidden="true">›</i></a>
   </section>
 
   <div class="ayuda">

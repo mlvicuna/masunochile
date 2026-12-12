@@ -102,6 +102,13 @@ blockquote footer{font:500 14px/1.45 var(--f-ui); color:var(--gris)}
 .orgs a:hover h4{text-decoration:underline}
 .orgs a:focus-visible{outline:3px solid var(--coral); outline-offset:2px}
 @media (max-width:560px){.orgs{grid-template-columns:1fr}}
+.buscar-orgs{display:flex; align-items:center; justify-content:space-between; gap:18px; margin-top:16px; padding:22px 24px; background:var(--oscuro); color:#fff; text-decoration:none}
+.buscar-orgs b{display:block; font:700 20px/1.25 var(--f-ui); margin-bottom:4px}
+.buscar-orgs span{display:block; font:500 16px/1.4 var(--f-ui); color:#d9e6dc}
+.buscar-orgs i{font:700 26px/1 var(--f-ui); font-style:normal; flex:none}
+.buscar-orgs:hover b{text-decoration:underline}
+.buscar-orgs:focus-visible{outline:3px solid var(--coral); outline-offset:2px}
+
 .video{position:relative; aspect-ratio:16/9; background:#000; margin:0 0 16px}
 .video iframe{position:absolute; inset:0; width:100%; height:100%; border:0}
 .recurso.lectura{display:flex; gap:20px; align-items:flex-start}
@@ -145,8 +152,8 @@ blockquote footer{font:500 14px/1.45 var(--f-ui); color:var(--gris)}
 
   <section class="parte" id="p1">
     <h2><span class="n">1</span>Lo que está pasando</h2>
-    <p>Un estudiante de segundo medio sale del colegio con los audífonos puestos. En el grupo del curso hay más de doscientos mensajes sin leer, y en ninguno aparece su nombre. En la casa le preguntan cómo le fue y contesta «bien». Nadie sabe que pasó el recreo entero mirando el celular para no parecer solo.</p>
-    <p>Va al colegio, está en el grupo de WhatsApp del curso y almuerza con su familia. Lo que le falta no se ve desde afuera: alguien con quien hablar de lo que de verdad le pasa. Los adultos que lo rodean suelen pensar que es timidez, o que ya se le va a pasar.</p>
+    <p>Uno de cada cuatro escolares chilenos de 15 años se siente solo en el colegio, una de las proporciones más altas del mundo.<sup><a href="#n1">1</a></sup> Casi ninguno lo dice. Desde afuera parece timidez, o una etapa que ya va a pasar. Por dentro es un círculo: mientras más solo se siente, más se encierra, y mientras más se encierra, más difícil le resulta acercarse a otros. Pasa el recreo mirando el celular para no parecer solo, se queda despierto hasta tarde en el único lugar donde alguien lo espera, en la mañana no se puede levantar, y cada vez que vuelve al colegio se siente más fuera del curso. Algunos llegan a pensar que nadie los echaría de menos.</p>
+    <p>En el curso de tus hijos o de tus sobrinos son siete u ocho.</p>
     <h3>Uno de cada cuatro</h3>
     <p>En la prueba PISA de 2022, el 27% de los estudiantes chilenos de 15 años dijo sentirse solo en el colegio. En el promedio de los países de la OCDE fue el 16%, y Chile quedó entre los países con las cifras más altas del mundo.<sup><a href="#n1">1</a></sup></p>
     <div class="grafico" role="img" aria-label="Estudiantes de 15 años que se sienten solos en el colegio: Chile 22% en 2018 y 27% en 2022; promedio OCDE 16% en 2022">
@@ -244,6 +251,7 @@ blockquote footer{font:500 14px/1.45 var(--f-ui); color:var(--gris)}
       <a href="https://www.guiasyscoutschile.cl"><img src="https://www.google.com/s2/favicons?domain=guiasyscoutschile.cl&sz=64" alt=""><div><h3>Asociación de Guías y Scouts de Chile</h3><p>Grupos para niños y jóvenes en todo el país, que buscan dirigentes adultos voluntarios.</p><span>guiasyscoutschile.cl</span></div></a>
       <a href="https://www.injuv.gob.cl"><img src="https://www.google.com/s2/favicons?domain=injuv.gob.cl&sz=64" alt=""><div><h3>Instituto Nacional de la Juventud</h3><p>Programas de voluntariado y participación para jóvenes de 15 a 29 años.</p><span>injuv.gob.cl</span></div></a>
     </div>
+    <a class="buscar-orgs" href="../organizaciones.html?area=ninez&amp;desde=soledad-adolescentes"><div><b>Busca organizaciones cerca de ti</b><span>Más de 17 mil organizaciones de todo Chile, por región, comuna y área.</span></div><i aria-hidden="true">›</i></a>
   </section>
 
   <div class="ayuda">

@@ -102,6 +102,13 @@ blockquote footer{font:500 14px/1.45 var(--f-ui); color:var(--gris)}
 .orgs a:hover h4{text-decoration:underline}
 .orgs a:focus-visible{outline:3px solid var(--coral); outline-offset:2px}
 @media (max-width:560px){.orgs{grid-template-columns:1fr}}
+.buscar-orgs{display:flex; align-items:center; justify-content:space-between; gap:18px; margin-top:16px; padding:22px 24px; background:var(--oscuro); color:#fff; text-decoration:none}
+.buscar-orgs b{display:block; font:700 20px/1.25 var(--f-ui); margin-bottom:4px}
+.buscar-orgs span{display:block; font:500 16px/1.4 var(--f-ui); color:#d9e6dc}
+.buscar-orgs i{font:700 26px/1 var(--f-ui); font-style:normal; flex:none}
+.buscar-orgs:hover b{text-decoration:underline}
+.buscar-orgs:focus-visible{outline:3px solid var(--coral); outline-offset:2px}
+
 .video{position:relative; aspect-ratio:16/9; background:#000; margin:0 0 16px}
 .video iframe{position:absolute; inset:0; width:100%; height:100%; border:0}
 .recurso.lectura{display:flex; gap:20px; align-items:flex-start}
@@ -145,8 +152,8 @@ blockquote footer{font:500 14px/1.45 var(--f-ui); color:var(--gris)}
 
   <section class="parte" id="p1">
     <h2><span class="n">1</span>Lo que está pasando</h2>
-    <p>En el chat de un séptimo básico alguien sube una foto de una compañera comiendo sola en el recreo, con un sticker encima. En un minuto hay doce reacciones de risa. Nadie escribe nada más. Al día siguiente, la niña dice en su casa que le duele la guata y que no quiere ir al colegio.</p>
-    <p>Así se ve hoy buena parte del acoso escolar. Las agresiones más frecuentes son las burlas y la exclusión, delante de un grupo grande que mira. Ninguno de los que reaccionó con risa se siente responsable, y la niña no sabe cuántos se rieron de verdad.</p>
+    <p>«Era una broma». Es lo que suelen decir quienes participan en un acoso escolar, y casi siempre lo creen. Todo parte con una burla, un apodo, una foto en el chat del curso o un grupo que deja de guardar puesto, y por separado cada cosa parece poca cosa. Por eso pocos intervienen. Para quien lo recibe, en cambio, se va acumulando: deja de salir al patio, le duele la guata los domingos en la noche, falta, y cuando vuelve las burlas son peores. Muchas veces termina con un cambio de colegio, mientras el resto del curso sigue igual.</p>
+    <p>Las agresiones más frecuentes son las burlas y la exclusión, delante de un grupo grande que mira. Ninguno de los que se ríe se siente responsable. En el curso de tus hijos o de tus sobrinos, es probable que alguien lo esté viviendo.</p>
     <h3>Qué es y qué no es</h3>
     <p>No todo conflicto entre compañeros es bullying. Una pelea o una burla aislada son parte de aprender a convivir. El bullying, que la ley chilena llama acoso escolar, es una agresión que se repite, de alguien que se aprovecha de que el otro no puede defenderse, y que le provoca humillación o miedo. Puede ser físico, verbal o social, como dejar a alguien sistemáticamente fuera del grupo, y puede ocurrir dentro o fuera del colegio, también por internet.<sup><a href="#n1">1</a></sup></p>
     <h3>Uno de cada cinco</h3>
@@ -233,6 +240,7 @@ blockquote footer{font:500 14px/1.45 var(--f-ui); color:var(--gris)}
       <a href="https://www.todomejora.org"><img src="https://www.google.com/s2/favicons?domain=todomejora.org&sz=64" alt=""><div><h3>Fundación Todo Mejora</h3><p>Apoyo y prevención del acoso escolar y el suicidio en niños y jóvenes, con foco en diversidad.</p><span>todomejora.org</span></div></a>
       <a href="https://www.supereduc.cl"><img src="https://www.google.com/s2/favicons?domain=supereduc.cl&sz=64" alt=""><div><h3>Superintendencia de Educación</h3><p>Recibe denuncias de maltrato, acoso y discriminación en colegios y orienta sobre los derechos de estudiantes y familias.</p><span>supereduc.cl</span></div></a>
     </div>
+    <a class="buscar-orgs" href="../organizaciones.html?area=educacion&amp;desde=convivencia-escolar"><div><b>Busca organizaciones cerca de ti</b><span>Más de 17 mil organizaciones de todo Chile, por región, comuna y área.</span></div><i aria-hidden="true">›</i></a>
   </section>
 
   <div class="ayuda">

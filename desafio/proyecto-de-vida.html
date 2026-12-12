@@ -102,6 +102,13 @@ blockquote footer{font:500 14px/1.45 var(--f-ui); color:var(--gris)}
 .orgs a:hover h4{text-decoration:underline}
 .orgs a:focus-visible{outline:3px solid var(--coral); outline-offset:2px}
 @media (max-width:560px){.orgs{grid-template-columns:1fr}}
+.buscar-orgs{display:flex; align-items:center; justify-content:space-between; gap:18px; margin-top:16px; padding:22px 24px; background:var(--oscuro); color:#fff; text-decoration:none}
+.buscar-orgs b{display:block; font:700 20px/1.25 var(--f-ui); margin-bottom:4px}
+.buscar-orgs span{display:block; font:500 16px/1.4 var(--f-ui); color:#d9e6dc}
+.buscar-orgs i{font:700 26px/1 var(--f-ui); font-style:normal; flex:none}
+.buscar-orgs:hover b{text-decoration:underline}
+.buscar-orgs:focus-visible{outline:3px solid var(--coral); outline-offset:2px}
+
 .video{position:relative; aspect-ratio:16/9; background:#000; margin:0 0 16px}
 .video iframe{position:absolute; inset:0; width:100%; height:100%; border:0}
 .recurso.lectura{display:flex; gap:20px; align-items:flex-start}
@@ -145,10 +152,10 @@ blockquote footer{font:500 14px/1.45 var(--f-ui); color:var(--gris)}
 
   <section class="parte" id="p1">
     <h2><span class="n">1</span>Lo que está pasando</h2>
-    <p>En una sala de cuarto medio, un estudiante quiere estudiar ingeniería. Nadie en su familia fue a la universidad. No sabe cómo se calcula un puntaje ponderado, cuándo se postula a una beca ni a quién preguntarle. Su compañera de banco, hija de un ingeniero, ya visitó dos universidades y sabe qué ramos le van a costar.</p>
-    <p>Los dos quieren llegar igual de lejos. Ella sabe a quién preguntar; él tendrá que averiguarlo solo. Muchas veces lo que separa a dos jóvenes con el mismo sueño es esa diferencia, que nadie ve desde afuera.</p>
+    <p>Cada marzo, miles de jóvenes chilenos entran a estudiar con planes grandes, y para muchos esos planes empiezan a deshacerse antes de terminar el año. Estudian mientras trabajan para pagar la micro y los materiales, sin un lugar tranquilo donde estudiar y a veces con problemas en la casa que lo hacen todo más difícil. Un ramo se pone cuesta arriba, empiezan a faltar, los amigos que no siguieron estudiando los invitan a otra cosa, y cada semana volver cuesta un poco más. Un día dejan de ir. Se dicen que van a retomar más adelante, y cada año que pasa es más difícil.</p>
+    <p>Saben lo que quieren y saben lo que tienen que hacer. Lo que les falta es alguien que los acompañe en los meses en que todo se tambalea. Son los hijos de tus vecinos o el joven que acaba de entrar a trabajar en tu oficina.</p>
     <h3>Planes grandes</h3>
-    <p>Los escolares chilenos quieren llegar lejos, vengan del colegio que vengan. En 2023, el 63% de los estudiantes de II medio aspiraba a terminar una carrera universitaria o un posgrado, y el 16% una carrera técnica.<sup><a href="#n1">1</a></sup> Lo que les falta, muchas veces, es saber cómo llegar: en PISA 2018, el 78% de los estudiantes chilenos de 15 años con bajo desempeño aspiraba a terminar la educación superior, frente al 48% en el promedio de la OCDE.<sup><a href="#n1">1</a></sup></p>
+    <p>Los escolares chilenos quieren llegar lejos, vengan del colegio que vengan. En 2023, el 63% de los estudiantes de II medio aspiraba a terminar una carrera universitaria o un posgrado, y el 16% una carrera técnica.<sup><a href="#n1">1</a></sup> El camino, eso sí, se les hace cuesta arriba: en PISA 2018, el 78% de los estudiantes chilenos de 15 años con bajo desempeño aspiraba a terminar la educación superior, frente al 48% en el promedio de la OCDE.<sup><a href="#n1">1</a></sup></p>
     <blockquote><p>Muestran altas ambiciones, pero no tienen las herramientas necesarias para alcanzarlas.</p><footer>Mauricio Salgado, investigador del Centro de Estudios Públicos, sobre los escolares chilenos<sup><a href="#n1">1</a></sup></footer></blockquote>
     <p>Los propios jóvenes lo sienten. En la Encuesta Nacional de Juventudes de 2025, solo el 45,8% volvería a tomar las mismas decisiones de estudio, y a sus oportunidades de conseguir un buen trabajo les ponen, en promedio, un 4,2 de nota.<sup><a href="#n2">2</a></sup> Entre los niños que creen que cumplirán sus sueños, la razón que más dan es el apoyo de su familia (59,6%).<sup><a href="#n3">3</a></sup></p>
     <h3>Los que quedan esperando</h3>
@@ -177,9 +184,9 @@ blockquote footer{font:500 14px/1.45 var(--f-ui); color:var(--gris)}
 <section class="parte tuyo" id="p2">
   <div class="col">
     <h2><span class="n">2</span>Por qué también es asunto tuyo</h2>
-    <p>Lo que más separa a un joven con oportunidades de uno sin ellas, muchas veces, es la red. Saber a quién preguntar cómo es una carrera, conocer a alguien que te recomiende para una práctica, tener cerca a un adulto que ya pasó por una entrevista de trabajo y te cuenta cómo es. Quien creció con esa red rara vez se da cuenta de que la tiene.</p>
-    <p>Esa red no se gasta al prestarla. Si tienes un trabajo, sabes cosas que un joven de 17 años no sabe y que nadie le va a enseñar en el colegio: cómo se escribe un correo para pedir una práctica, qué preguntan en una entrevista, qué estudiar para llegar a donde tú llegaste. Contarlo no exige ser experto ni tener mucho tiempo. Exige estar, y seguir estando unos meses después.</p>
-    <p>Tampoco se trata solo de los propios. El sobrino ya tiene a su familia; el joven de la villa vecina, el hijo de la señora que trabaja en tu edificio o la practicante que llegó a tu oficina quizás no tienen a nadie que les abra esa puerta. Cuando más jóvenes encuentran su camino, lo nota el barrio entero. Y quien acompaña a un joven suele descubrir que su propio trabajo tiene más sentido del que creía.</p>
+    <p>Lo que más separa a un joven que sigue adelante de uno que se queda en el camino, muchas veces, es el apoyo. Un adulto que pregunta cómo va cuando un ramo se pone difícil, que ayuda a ordenar el tiempo entre el trabajo y el estudio, que sabe de un lugar tranquilo para estudiar, que está ahí cuando en la casa hay problemas o cuando los amigos tiran para otro lado. Quien creció con ese apoyo rara vez se da cuenta de que lo tuvo.</p>
+    <p>Ese apoyo no exige ser experto ni tener mucho tiempo. Exige estar, y seguir estando unos meses después: una conversación cada dos semanas, un mensaje antes de una prueba, una recomendación cuando llega el momento de buscar práctica o trabajo. Para un joven que va contra la corriente, saber que alguien cuenta con él puede ser lo que lo hace volver a clases el lunes.</p>
+    <p>Tampoco se trata solo de los propios. El sobrino ya tiene a su familia; el joven del barrio de al lado, el hijo de la señora que trabaja en tu edificio o la practicante que llegó a tu oficina quizás no tienen a nadie que los acompañe así. Cuando más jóvenes encuentran su camino, lo nota el barrio entero. Y quien acompaña a un joven suele descubrir que su propio trabajo tiene más sentido del que creía.</p>
     <blockquote><p>Quien tiene un porqué para vivir puede soportar casi cualquier cómo.</p><footer>Friedrich Nietzsche, citado por Viktor Frankl en «El hombre en busca de sentido»</footer></blockquote>
     <ul class="preguntas">
       <li>¿Qué sabes hoy de tu trabajo que a ti nadie te contó cuando tenías 17 años?</li>
@@ -243,6 +250,7 @@ blockquote footer{font:500 14px/1.45 var(--f-ui); color:var(--gris)}
       <a href="https://www.fsancarlos.cl"><img src="https://www.google.com/s2/favicons?domain=fsancarlos.cl&sz=64" alt=""><div><h3>Fundación San Carlos de Maipo</h3><p>Prevención de la violencia y del consumo de drogas con niños y adolescentes en riesgo.</p><span>fsancarlos.cl</span></div></a>
       <a href="https://www.proyectob.cl"><img src="https://www.google.com/s2/favicons?domain=proyectob.cl&sz=64" alt=""><div><h3>Proyecto B</h3><p>Acompaña a jóvenes que egresan de residencias de protección hacia la vida independiente.</p><span>proyectob.cl</span></div></a>
     </div>
+    <a class="buscar-orgs" href="../organizaciones.html?area=educacion&amp;desde=proyecto-de-vida"><div><b>Busca organizaciones cerca de ti</b><span>Más de 17 mil organizaciones de todo Chile, por región, comuna y área.</span></div><i aria-hidden="true">›</i></a>
   </section>
 
   <div class="ayuda">
