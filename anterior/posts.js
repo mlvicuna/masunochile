@@ -5858,6 +5858,398 @@ Cada vez que le compras a alguien como Elizabeth, ese sueño queda más cerca. �
    "h": "<div class=\"k\">Ellas también buscan trabajo</div><div class=\"gap\"></div><div class=\"m\">🔗 Organizaciones que acompañan a mujeres migrantes</div>"
   }
  ]
+},
+
+/* ===== Sábado 12 de diciembre de 2026 ===== */
+{
+ "id": "acompanar-el-final-2026-12-12",
+ "fecha": "2026-12-12",
+ "dia": "Sáb 12 dic",
+ "hl": "Cuidados",
+ "titulo": "Nadie debería despedirse solo",
+ "sub": "El Mercurio, Cuerpo A, pág. 2, carta «Hablar de la muerte es educar», Leonor Varela y Mónica Gana (Fundación Casa Familia), y revista Sábado, «Tesoro: el caballo terapeuta», 12 de diciembre de 2026",
+ "tema": "cuidados",
+ "subtema": "acompanar-a-personas-dependientes",
+ "publicar": true,
+ "posts": [
+  {
+   "tipo": "La noticia",
+   "slides": [
+    {
+     "c": "photo",
+     "img": "https://images.pexels.com/photos/7551677/pexels-photo-7551677.jpeg?auto=compress&cs=tinysrgb&w=1200",
+     "pos": "50% 55%",
+     "tint": 1,
+     "h": "<div class=\"k\">Nos preparamos años para casi todo.</div><div class=\"gap\"></div><div class=\"m\">Para acompañar a alguien al final de su vida, casi nada.</div><div class=\"swipe\">→</div>"
+    },
+    {
+     "c": "ink",
+     "h": "<div class=\"num\">43 mil</div><div class=\"gap\"></div><div class=\"m\">personas en Chile podrían necesitar cuidados paliativos por una enfermedad que no es cáncer.</div><div class=\"gap\"></div><div class=\"s\">Dipres, evaluación del programa Cuidados Paliativos Universales, 2025.</div>"
+    },
+    {
+     "c": "cream",
+     "h": "<div class=\"k\">Cuidados paliativos no es rendirse.</div><div class=\"gap\"></div><div class=\"m\">Es aliviar el dolor y acompañar a la persona y a su familia, a veces durante años.</div>"
+    },
+    {
+     "c": "white",
+     "h": "<div class=\"m\">Lo escriben Leonor Varela y Mónica Gana, de Fundación Casa Familia:</div><div class=\"gap\"></div><div class=\"qt\">«No debiésemos tener que enfrentarnos a la muerte para empezar a aprender sobre ella».</div>"
+    },
+    {
+     "c": "orange",
+     "h": "<div class=\"eb\">Haz esto hoy</div><div class=\"m\">Escríbele a alguien que está cuidando a un enfermo grave. Pregúntale qué necesita esta semana.</div>"
+    },
+    {
+     "c": "blue",
+     "h": "<div class=\"k\">Acompañar también se aprende.</div><div class=\"gap\"></div><div class=\"m o\">Dónde se forman voluntarios para estar junto a niños y familias: link en la bio.</div>"
+    }
+   ],
+   "cap": "Nos preparamos años para casi todo. Para acompañar a alguien al final de su vida, casi nada.\n\nEn Chile, unas 43 mil personas podrían necesitar cuidados paliativos por una enfermedad que no es cáncer (Dipres, 2025). Cuidados paliativos no es rendirse: es aliviar el dolor y acompañar a la persona y a su familia, a veces durante años.\n\nLo escriben Leonor Varela y Mónica Gana, de Fundación Casa Familia, en una carta a El Mercurio: «No debiésemos tener que enfrentarnos a la muerte para empezar a aprender sobre ella».\n\nHaz esto hoy: escríbele a alguien que está cuidando a un enfermo grave y pregúntale qué necesita esta semana.\n\nAcompañar también se aprende. Dónde se forman voluntarios para estar junto a niños y familias, en el link de la bio.\n\n#cuidadospaliativos #acompañar #duelo #MingaSocial"
+  },
+  {
+   "tipo": "Quién lo está haciendo",
+   "slides": [
+    {
+     "c": "photo",
+     "img": "https://images.pexels.com/photos/35697429/pexels-photo-35697429.jpeg?auto=compress&cs=tinysrgb&w=1200",
+     "pos": "50% 50%",
+     "tint": 1,
+     "h": "<div class=\"eb\">Quién lo está haciendo</div><div class=\"k\">Una casa para que el final de un niño no sea en el pasillo de un hospital.</div><div class=\"swipe\">→</div>"
+    },
+    {
+     "c": "cream",
+     "h": "<div class=\"k\">Casa de Luz abrió en 2022 en Independencia.</div><div class=\"gap\"></div><div class=\"m\">Es el primer hospice pediátrico de Sudamérica, de la Fundación Casa Familia.</div>"
+    },
+    {
+     "c": "ink",
+     "h": "<div class=\"m\">Ahí llegan niños con enfermedades que no tienen cura, junto a sus familias,</div><div class=\"gap\"></div><div class=\"k\">para recibir alivio, cuidados y contención.</div>"
+    },
+    {
+     "c": "white",
+     "h": "<div class=\"k\">Sus voluntarios acompañan a niños y padres</div><div class=\"gap\"></div><div class=\"m\">en el Hospital Calvo Mackenna, en la casa de acogida y en Casa de Luz.</div>"
+    },
+    {
+     "c": "cream",
+     "h": "<div class=\"m\">Antes de empezar, pasan una selección y un curso de acompañamiento en cuidados paliativos, muerte y duelo.</div>"
+    },
+    {
+     "c": "blue",
+     "h": "<div class=\"k\">También se ayuda con traslados, talleres, celebraciones o haciéndose socio.</div><div class=\"gap\"></div><div class=\"m o\">Cómo sumarte a Casa Familia: link en la bio.</div>"
+    }
+   ],
+   "cap": "Una casa para que el final de un niño no sea en el pasillo de un hospital.\n\nCasa de Luz abrió en 2022 en Independencia: es el primer hospice pediátrico de Sudamérica, de la Fundación Casa Familia. Ahí llegan niños con enfermedades que no tienen cura, junto a sus familias, para recibir alivio, cuidados y contención.\n\nSus voluntarios acompañan a niños y padres en el Hospital Calvo Mackenna, en la casa de acogida y en Casa de Luz. Antes de empezar, pasan una selección y un curso de acompañamiento en cuidados paliativos, muerte y duelo.\n\nTambién se ayuda con traslados, talleres, celebraciones o haciéndose socio. Cómo sumarte, en el link de la bio.\n\n#hospice #voluntariado #niños #MingaSocial"
+  },
+  {
+   "tipo": "Una historia",
+   "slides": [
+    {
+     "c": "photo",
+     "img": "https://images.pexels.com/photos/33312264/pexels-photo-33312264.jpeg?auto=compress&cs=tinysrgb&w=1200",
+     "pos": "50% 35%",
+     "tint": 1,
+     "h": "<div class=\"eb\">Una historia</div><div class=\"qt\">«Si no quieres entrar, no entramos».</div><div class=\"gap\"></div><div class=\"s\">Constanza Cuevas, a su caballo Tesoro.</div><div class=\"swipe\">→</div>"
+    },
+    {
+     "c": "cream",
+     "h": "<div class=\"k\">Tesoro es un caballo negro de 18 años.</div><div class=\"gap\"></div><div class=\"m\">Entra a hospitales, a residencias de personas mayores y a Casa de Luz.</div>"
+    },
+    {
+     "c": "ink",
+     "h": "<div class=\"m\">Constanza lo encontró olvidado y desnutrido.</div><div class=\"gap\"></div><div class=\"k\">Durante seis días solo lo acompañó: veinte minutos, sin pedirle nada.</div>"
+    },
+    {
+     "c": "white",
+     "h": "<div class=\"k\">Al sexto día, el caballo la saludó.</div><div class=\"gap\"></div><div class=\"m\">Hoy acompaña a familias que se están despidiendo de un hijo.</div>"
+    },
+    {
+     "c": "cream",
+     "h": "<div class=\"qt\">«Esto no es mágico. El poder está en cada persona».</div><div class=\"gap\"></div><div class=\"s\">Constanza Cuevas, Fundación Spirit, en la revista Sábado, 2026.</div>"
+    },
+    {
+     "c": "blue",
+     "h": "<div class=\"k\">¿Junto a quién podrías quedarte tú un rato más, sin apuro?</div><div class=\"gap\"></div><div class=\"m o\">Quienes acompañan al final de la vida: link en la bio.</div>"
+    }
+   ],
+   "cap": "«Si no quieres entrar, no entramos».\n\nTesoro es un caballo negro de 18 años. Entra a hospitales, a residencias de personas mayores y a Casa de Luz, el hospice pediátrico de la Fundación Casa Familia. Constanza Cuevas, fundadora de la Fundación Spirit, lo encontró olvidado y desnutrido. Durante seis días solo lo acompañó: veinte minutos, sin pedirle nada. Al sexto día, el caballo la saludó.\n\nHoy Tesoro acompaña a familias que se están despidiendo de un hijo. «Esto no es mágico. El poder está en cada persona» (revista Sábado, 2026).\n\nConstanza empezó estando ahí, sin apuro. ¿Junto a quién podrías quedarte tú un rato más? Quienes acompañan al final de la vida, en el link de la bio.\n\n#historias #acompañar #cuidadospaliativos #MingaSocial"
+  }
+ ],
+ "stories": [
+  {
+   "c": "ink",
+   "note": "Encuesta.",
+   "h": "<div class=\"k\">¿Sabes qué son los cuidados paliativos?</div><div class=\"gap\"></div><div class=\"m\">Sí / Más o menos</div>"
+  },
+  {
+   "c": "cream",
+   "light": 1,
+   "note": "Caja de preguntas; repostear respuestas con permiso.",
+   "h": "<div class=\"k\">¿Qué te ayudó cuando acompañaste a alguien muy enfermo?</div><div class=\"gap\"></div><div class=\"m\">Cuéntanos…</div>"
+  },
+  {
+   "c": "orange",
+   "note": "Sticker de enlace a la historia en la web (Cuidados → Acompañar a personas dependientes).",
+   "h": "<div class=\"k\">Nadie debería despedirse solo</div><div class=\"gap\"></div><div class=\"m\">🔗 Dónde formarte para acompañar</div>"
+  }
+ ]
+},
+{
+ "id": "vivir-en-la-calle-2026-12-12",
+ "fecha": "2026-12-12",
+ "dia": "Sáb 12 dic",
+ "hl": "Calle",
+ "titulo": "Nadie sale solo de la calle",
+ "sub": "El Mercurio, Cuerpo C, pág. 8, «“Rucos” en aeropuerto: concesionaria admite preocupación por “el riesgo de seguridad”», 12 de diciembre de 2026",
+ "tema": "pobreza-y-vivienda",
+ "subtema": "personas-en-situacion-de-calle",
+ "publicar": true,
+ "posts": [
+  {
+   "tipo": "La noticia",
+   "slides": [
+    {
+     "c": "ink",
+     "h": "<div class=\"num\">21.750</div><div class=\"gap\"></div><div class=\"k\">¿Qué significa este número?</div><div class=\"swipe\">→</div>"
+    },
+    {
+     "c": "photo",
+     "img": "https://images.pexels.com/photos/7291304/pexels-photo-7291304.jpeg?auto=compress&cs=tinysrgb&w=1200",
+     "pos": "50% 55%",
+     "tint": 1,
+     "h": "<div class=\"m\">Son las personas en situación de calle que contó el Censo 2024.</div><div class=\"gap\"></div><div class=\"k\">Algunas duermen en el aeropuerto de Santiago.</div>"
+    },
+    {
+     "c": "cream",
+     "h": "<div class=\"k\">Nadie nace en un ruco.</div><div class=\"gap\"></div><div class=\"m\">Antes hubo un trabajo perdido, una enfermedad, una familia que se rompió.</div>"
+    },
+    {
+     "c": "white",
+     "h": "<div class=\"num\">29,8%</div><div class=\"gap\"></div><div class=\"m\">de las personas en situación de calle tiene alguna discapacidad.</div><div class=\"gap\"></div><div class=\"s\">INE, Censo 2024.</div>"
+    },
+    {
+     "c": "orange",
+     "h": "<div class=\"eb\">Haz esto hoy</div><div class=\"m\">Cuando pases junto a alguien que vive en la calle, salúdalo y pregúntale su nombre.</div>"
+    },
+    {
+     "c": "blue",
+     "h": "<div class=\"k\">Salir de la calle es posible. Pero no se hace solo.</div><div class=\"gap\"></div><div class=\"m o\">Quiénes acompañan cada noche y abren casas: link en la bio.</div>"
+    }
+   ],
+   "cap": "21.750. ¿Qué significa este número?\n\nSon las personas en situación de calle que contó el Censo 2024 (INE). Algunas duermen en el aeropuerto de Santiago. Nadie nace en un ruco: antes hubo un trabajo perdido, una enfermedad, una familia que se rompió. El 29,8% tiene alguna discapacidad.\n\nHaz esto hoy: cuando pases junto a alguien que vive en la calle, salúdalo y pregúntale su nombre.\n\nSalir de la calle es posible, pero no se hace solo. Quiénes acompañan cada noche y abren casas, en el link de la bio.\n\n#situaciondecalle #dignidad #viviendaprimero #MingaSocial"
+  },
+  {
+   "tipo": "Ideas",
+   "slides": [
+    {
+     "c": "photo",
+     "img": "https://images.pexels.com/photos/38316693/pexels-photo-38316693.jpeg?auto=compress&cs=tinysrgb&w=1200",
+     "pos": "50% 40%",
+     "tint": 1,
+     "h": "<div class=\"eb\">Ideas</div><div class=\"k\">Ves a alguien durmiendo en la calle. ¿Qué haces?</div><div class=\"gap\"></div><div class=\"m\">Una guía en cuatro pasos.</div><div class=\"swipe\">→</div>"
+    },
+    {
+     "c": "cream",
+     "h": "<div class=\"num\">1</div><div class=\"gap\"></div><div class=\"k\">Mira a la persona.</div><div class=\"gap\"></div><div class=\"m\">La calle también es invisibilidad. Un saludo ya rompe algo.</div>"
+    },
+    {
+     "c": "white",
+     "h": "<div class=\"num\">2</div><div class=\"gap\"></div><div class=\"k\">Pregunta antes de dar.</div><div class=\"gap\"></div><div class=\"m\">«¿Necesitas algo?» vale más que suponer qué le falta.</div>"
+    },
+    {
+     "c": "ink",
+     "h": "<div class=\"num\">3</div><div class=\"gap\"></div><div class=\"k\">Si está en riesgo, avisa.</div><div class=\"gap\"></div><div class=\"m\">Fono Calle: 800 104 777, opción 0. Para frío, calor o salud.</div>"
+    },
+    {
+     "c": "cream",
+     "h": "<div class=\"num\">4</div><div class=\"gap\"></div><div class=\"k\">No te quedes en el gesto.</div><div class=\"gap\"></div><div class=\"m\">Súmate a una ruta nocturna o apoya a quienes ayudan a dejar la calle.</div>"
+    },
+    {
+     "c": "blue",
+     "h": "<div class=\"k\">Un nombre, una pregunta, una llamada a tiempo.</div><div class=\"gap\"></div><div class=\"m o\">Rutas y programas que reciben voluntarios: link en la bio.</div>"
+    }
+   ],
+   "cap": "Ves a alguien durmiendo en la calle. ¿Qué haces? Una guía en cuatro pasos.\n\n1. Mira a la persona. La calle también es invisibilidad, y un saludo ya rompe algo.\n2. Pregunta antes de dar. «¿Necesitas algo?» vale más que suponer qué le falta.\n3. Si está en riesgo, avisa: Fono Calle 800 104 777, opción 0, para frío, calor o salud.\n4. No te quedes en el gesto: súmate a una ruta nocturna o apoya a quienes ayudan a dejar la calle.\n\nRutas y programas que reciben voluntarios, en el link de la bio.\n\n#situaciondecalle #voluntariado #rutacalle #MingaSocial"
+  },
+  {
+   "tipo": "Una historia",
+   "slides": [
+    {
+     "c": "photo",
+     "img": "https://images.pexels.com/photos/32435948/pexels-photo-32435948.jpeg?auto=compress&cs=tinysrgb&w=1200",
+     "pos": "60% 45%",
+     "tint": 1,
+     "h": "<div class=\"eb\">Una historia</div><div class=\"qt\">«Esto no es un premio, es dignidad».</div><div class=\"gap\"></div><div class=\"s\">Raúl Funes, Coquimbo.</div><div class=\"swipe\">→</div>"
+    },
+    {
+     "c": "cream",
+     "h": "<div class=\"k\">En el estadio de Coquimbo lo conocen como «el viejo de los globos».</div><div class=\"gap\"></div><div class=\"m\">Vivió en la calle y después tres años en una hospedería del Hogar de Cristo.</div>"
+    },
+    {
+     "c": "ink",
+     "h": "<div class=\"qt\">«Caí de un andamio, me quebré la columna y pensé que no tenía siete vidas. Desde entonces, cambié».</div>"
+    },
+    {
+     "c": "white",
+     "h": "<div class=\"k\">Dejó el alcohol y las drogas.</div><div class=\"gap\"></div><div class=\"m\">En 2025 fue uno de los primeros veinte hombres de Vivienda Primero en su región.</div>"
+    },
+    {
+     "c": "cream",
+     "h": "<div class=\"k\">Hoy tiene 57 años y vive en un departamento con vista al mar.</div><div class=\"gap\"></div><div class=\"m\">«Vivir aquí exige disciplina», dice.</div><div class=\"gap\"></div><div class=\"s\">Diario El Día, en Meganoticias, julio de 2025.</div>"
+    },
+    {
+     "c": "blue",
+     "h": "<div class=\"k\">Nadie sale solo. ¿Qué parte de ese camino podrías sostener tú?</div><div class=\"gap\"></div><div class=\"m o\">Quiénes acompañan la salida de la calle: link en la bio.</div>"
+    }
+   ],
+   "cap": "«Esto no es un premio, es dignidad».\n\nEn el estadio de Coquimbo a Raúl Funes lo conocen como «el viejo de los globos». Vivió en la calle y después tres años en una hospedería del Hogar de Cristo. «Caí de un andamio, me quebré la columna y pensé que no tenía siete vidas. Desde entonces, cambié». Dejó el alcohol y las drogas, y en 2025 fue uno de los primeros veinte hombres de Vivienda Primero en su región.\n\nHoy tiene 57 años y vive en un departamento con vista al mar. «Vivir aquí exige disciplina», dice (diario El Día, en Meganoticias, julio de 2025).\n\nNadie sale solo de la calle. ¿Qué parte de ese camino podrías sostener tú? Quiénes acompañan la salida de la calle, en el link de la bio.\n\n#historias #situaciondecalle #viviendaprimero #MingaSocial"
+  }
+ ],
+ "stories": [
+  {
+   "c": "ink",
+   "note": "Encuesta.",
+   "h": "<div class=\"k\">¿Sabes el nombre de alguien que vive en la calle cerca tuyo?</div><div class=\"gap\"></div><div class=\"m\">Sí / No</div>"
+  },
+  {
+   "c": "cream",
+   "light": 1,
+   "note": "Sticker informativo; fijarlo en destacadas.",
+   "h": "<div class=\"k\">Fono Calle: 800 104 777</div><div class=\"gap\"></div><div class=\"m\">Opción 0. Para avisar si alguien en la calle está en riesgo.</div>"
+  },
+  {
+   "c": "orange",
+   "note": "Sticker de enlace a la historia en la web (Pobreza y vivienda → Personas en situación de calle).",
+   "h": "<div class=\"k\">Nadie sale solo de la calle</div><div class=\"gap\"></div><div class=\"m\">🔗 Rutas y programas que reciben voluntarios</div>"
+  }
+ ]
+},
+{
+ "id": "escuela-sin-muros-2026-12-12",
+ "fecha": "2026-12-12",
+ "dia": "Sáb 12 dic",
+ "hl": "Naturaleza",
+ "titulo": "Una escuela sin muros",
+ "sub": "El Mercurio, revista Sábado, «La escuela que cambia la sala de clases por la naturaleza», Antonia Domeyko, 12 de diciembre de 2026",
+ "tema": "medio-ambiente",
+ "subtema": "cuidado-del-agua-y-la-naturaleza",
+ "publicar": false,
+ "posts": [
+  {
+   "tipo": "La noticia",
+   "slides": [
+    {
+     "c": "photo",
+     "img": "https://images.pexels.com/photos/5036668/pexels-photo-5036668.jpeg?auto=compress&cs=tinysrgb&w=1200",
+     "pos": "50% 50%",
+     "tint": 1,
+     "h": "<div class=\"k\">Cuatro días sin celular, en medio de la Patagonia.</div><div class=\"gap\"></div><div class=\"m\">Lo que pasa después sorprende a sus profesores.</div><div class=\"swipe\">→</div>"
+    },
+    {
+     "c": "ink",
+     "h": "<div class=\"num\">1 de 4</div><div class=\"gap\"></div><div class=\"m\">niños y adolescentes en Chile hace actividad física de forma regular.</div><div class=\"gap\"></div><div class=\"s\">Encuesta Nacional de Actividad Física y Deporte 2024.</div>"
+    },
+    {
+     "c": "cream",
+     "h": "<div class=\"k\">En Aysén, estudiantes de liceos públicos hacen su pan, tallan madera y caminan siete horas hasta una laguna.</div>"
+    },
+    {
+     "c": "orange",
+     "h": "<div class=\"eb\">Haz esto hoy</div><div class=\"m\">Sal a caminar una hora sin el celular. Mejor si invitas a alguien joven.</div>"
+    },
+    {
+     "c": "white",
+     "h": "<div class=\"m\">Uno de los guías lo resume así:</div><div class=\"gap\"></div><div class=\"qt\">«Acá Joseph puede ser un niño».</div>"
+    },
+    {
+     "c": "blue",
+     "h": "<div class=\"k\">Hay escuelas que están saliendo al bosque.</div><div class=\"gap\"></div><div class=\"m o\">Quiénes las acompañan y cómo apoyarlas: link en la bio.</div>"
+    }
+   ],
+   "cap": "Cuatro días sin celular, en medio de la Patagonia. Lo que pasa después sorprende a sus profesores.\n\nSolo uno de cada cuatro niños y adolescentes en Chile hace actividad física de forma regular (Encuesta Nacional de Actividad Física y Deporte 2024). En Aysén, estudiantes de liceos públicos hacen su pan, tallan madera y caminan siete horas hasta una laguna.\n\nHaz esto hoy: sal a caminar una hora sin el celular, mejor si invitas a alguien joven.\n\nUno de los guías lo resume así: «Acá Joseph puede ser un niño» (revista Sábado, 2026).\n\nHay escuelas que están saliendo al bosque. Quiénes las acompañan y cómo apoyarlas, en el link de la bio.\n\n#naturaleza #educacion #aysen #MingaSocial"
+  },
+  {
+   "tipo": "Quién lo está haciendo",
+   "slides": [
+    {
+     "c": "photo",
+     "img": "https://images.pexels.com/photos/33683227/pexels-photo-33683227.jpeg?auto=compress&cs=tinysrgb&w=1200",
+     "pos": "50% 50%",
+     "tint": 1,
+     "h": "<div class=\"eb\">Quién lo está haciendo</div><div class=\"k\">Una escuela sin muros al norte de Coyhaique.</div><div class=\"swipe\">→</div>"
+    },
+    {
+     "c": "cream",
+     "h": "<div class=\"k\">Fundación Nativos trabaja desde 2015 en Aysén.</div><div class=\"gap\"></div><div class=\"m\">Su Parque Escuela Kaikén tiene 3.500 hectáreas de bosque.</div>"
+    },
+    {
+     "c": "ink",
+     "h": "<div class=\"num\">+1.500</div><div class=\"gap\"></div><div class=\"m\">estudiantes han vivido ahí una «experiencia nativa».</div><div class=\"gap\"></div><div class=\"s\">Fundación Nativos, 2026.</div>"
+    },
+    {
+     "c": "white",
+     "h": "<div class=\"k\">Cocinar, refugiarse, explorar, convivir.</div><div class=\"gap\"></div><div class=\"m\">Habilidades para el buen vivir que la sala de clases casi no enseña.</div>"
+    },
+    {
+     "c": "cream",
+     "h": "<div class=\"m\">Trabaja todo el año con cuatro escuelas y liceos públicos de Aysén, con talleres, salidas y oficios.</div>"
+    },
+    {
+     "c": "blue",
+     "h": "<div class=\"k\">Se puede apoyar como socio o llevar la experiencia a un curso o escuela.</div><div class=\"gap\"></div><div class=\"m o\">Link en la bio.</div>"
+    }
+   ],
+   "cap": "Una escuela sin muros al norte de Coyhaique.\n\nFundación Nativos trabaja desde 2015 en Aysén. Su Parque Escuela Kaikén tiene 3.500 hectáreas de bosque, y más de 1.500 estudiantes han vivido ahí una «experiencia nativa»: cocinar, refugiarse, explorar, convivir. Habilidades para el buen vivir que la sala de clases casi no enseña.\n\nTrabaja todo el año con cuatro escuelas y liceos públicos de Aysén, con talleres, salidas y oficios.\n\nSe puede apoyar como socio o llevar la experiencia a un curso o escuela. Link en la bio.\n\n#educacion #naturaleza #patagonia #MingaSocial"
+  },
+  {
+   "tipo": "Una historia",
+   "slides": [
+    {
+     "c": "photo",
+     "img": "https://images.pexels.com/photos/36652538/pexels-photo-36652538.jpeg?auto=compress&cs=tinysrgb&w=1200",
+     "pos": "50% 50%",
+     "tint": 1,
+     "h": "<div class=\"eb\">Una historia</div><div class=\"qt\">«Yo nunca he estado en silencio. El silencio me hizo pensar».</div><div class=\"gap\"></div><div class=\"s\">Un joven, después de una caminata en Aysén.</div><div class=\"swipe\">→</div>"
+    },
+    {
+     "c": "cream",
+     "h": "<div class=\"k\">Cristián Fernández tuvo crisis de pánico en el colegio.</div><div class=\"gap\"></div><div class=\"qt\">«Fue un trauma pedagógico».</div>"
+    },
+    {
+     "c": "ink",
+     "h": "<div class=\"m\">A los 21 años empezó a llevar a acampar a la Patagonia</div><div class=\"gap\"></div><div class=\"k\">a jóvenes de Quilicura que nunca habían salido de su comuna.</div>"
+    },
+    {
+     "c": "white",
+     "h": "<div class=\"k\">Hacían una caminata del silencio de dos horas.</div><div class=\"gap\"></div><div class=\"m\">Muchos, por primera vez en su vida.</div>"
+    },
+    {
+     "c": "cream",
+     "h": "<div class=\"qt\">«Hasta el día de hoy hablo con esos cabros».</div><div class=\"gap\"></div><div class=\"s\">Cristián Fernández, Fundación Nativos, en la revista Sábado, 2026.</div>"
+    },
+    {
+     "c": "blue",
+     "h": "<div class=\"k\">Cristián partió con un campamento de verano. ¿Qué lugar que tú conoces podría ser la sala de clases de alguien?</div><div class=\"gap\"></div><div class=\"m o\">Link en la bio.</div>"
+    }
+   ],
+   "cap": "«Yo nunca he estado en silencio. El silencio me hizo pensar».\n\nCristián Fernández tuvo crisis de pánico en el colegio: «Fue un trauma pedagógico». A los 21 años empezó a llevar a acampar a la Patagonia a jóvenes de Quilicura que nunca habían salido de su comuna. Hacían una caminata del silencio de dos horas; para muchos era la primera vez. «Hasta el día de hoy hablo con esos cabros» (revista Sábado, 2026).\n\nHoy su Fundación Nativos recibe a estudiantes de liceos públicos de Aysén.\n\nCristián partió con un campamento de verano. ¿Qué lugar que tú conoces podría ser la sala de clases de alguien? Link en la bio.\n\n#historias #naturaleza #jovenes #MingaSocial"
+  }
+ ],
+ "stories": [
+  {
+   "c": "ink",
+   "note": "Encuesta.",
+   "h": "<div class=\"k\">¿Cuándo fue la última vez que pasaste un día entero sin celular?</div><div class=\"gap\"></div><div class=\"m\">Este mes / Ni me acuerdo</div>"
+  },
+  {
+   "c": "cream",
+   "light": 1,
+   "note": "Caja de preguntas; repostear respuestas con permiso.",
+   "h": "<div class=\"k\">¿Qué aprendiste fuera de la sala de clases que nunca olvidaste?</div><div class=\"gap\"></div><div class=\"m\">Cuéntanos…</div>"
+  },
+  {
+   "c": "orange",
+   "note": "Sticker de enlace a la historia en la web (Medio ambiente → Cuidado del agua y la naturaleza).",
+   "h": "<div class=\"k\">Una escuela sin muros</div><div class=\"gap\"></div><div class=\"m\">🔗 Quiénes sacan la escuela al bosque</div>"
+  }
+ ]
 }
 ];
 const ICONS = `<svg viewBox="0 0 24 24"><path d="M12 21s-7.5-4.6-9.3-9.2C1.4 8.3 3.6 5 7 5c2 0 3.4 1.1 5 3 1.6-1.9 3-3 5-3 3.4 0 5.6 3.3 4.3 6.8C19.5 16.4 12 21 12 21z"/></svg><svg viewBox="0 0 24 24"><path d="M20.5 12a8.5 8.5 0 1 1-3.6-7l3.6-1-1 3.6A8.4 8.4 0 0 1 20.5 12z"/></svg><svg viewBox="0 0 24 24"><path d="M21 3 10 14M21 3l-7 18-4-7-7-4 18-7z"/></svg><svg class="save" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-5-6 5z"/></svg>`;

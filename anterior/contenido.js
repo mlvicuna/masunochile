@@ -1,6 +1,726 @@
-window.MU_EXTRA={"areas": {"ninez": {"img": "https://images.unsplash.com/photo-1604823981611-de758faeee43?w=1200&q=75&auto=format&fit=crop", "frase": "Que cada niño crezca con un adulto que esté ahí.", "acc": [{"t": "hoy", "x": "Averigua cómo se postula para ser familia de acogida y compártelo con alguien que podría."}, {"t": "mes", "x": "Junta ropa, útiles o un regalo de Navidad para una residencia, a través de una fundación."}, {"t": "semana", "x": "Acompaña como voluntario, siempre al mismo niño, en un programa serio de mentoría."}, {"t": "oficio", "x": "Postula para ser familia de acogida."}]}, "mayores": {"img": "https://images.unsplash.com/photo-1764173039543-f9f197744e1b?w=1200&q=75&auto=format&fit=crop", "frase": "Contra la soledad, más encuentros.", "acc": [{"t": "hoy", "x": "Llama a una persona mayor que vive sola. Una conversación cambia el día."}, {"t": "mes", "x": "Visita un club de adulto mayor o una residencia de tu comuna con una actividad."}, {"t": "semana", "x": "Hazte voluntario de acompañamiento telefónico o presencial."}, {"t": "oficio", "x": "Enseña a usar el celular o internet a un grupo de personas mayores."}]}, "discapacidad": {"img": "https://images.unsplash.com/photo-1569937703691-0f9b8cf21a25?w=1200&q=75&auto=format&fit=crop", "frase": "Un país donde todos caben.", "acc": [{"t": "hoy", "x": "Revisa si tu negocio, tu edificio o tu evento es accesible para alguien en silla de ruedas."}, {"t": "mes", "x": "Participa en una actividad deportiva o cultural inclusiva como voluntario."}, {"t": "semana", "x": "Acompaña a una familia que cuida a una persona con discapacidad."}, {"t": "oficio", "x": "Abre una práctica o un puesto de trabajo a una persona con discapacidad."}]}, "salud": {"img": "https://images.unsplash.com/photo-1573497620053-ea5300f94f21?w=1200&q=75&auto=format&fit=crop", "frase": "Acompañar a quien lo está pasando mal.", "acc": [{"t": "hoy", "x": "Escríbele a alguien que sabes que lo está pasando mal. Solo pregunta cómo está."}, {"t": "mes", "x": "Dona sangre en el banco de sangre más cercano."}, {"t": "semana", "x": "Fórmate en primeros auxilios psicológicos y súmate a una línea de acompañamiento."}, {"t": "oficio", "x": "Ofrece horas profesionales a una fundación de salud mental o de rehabilitación."}]}, "educacion": {"img": "https://images.unsplash.com/photo-1758525861586-1c8c8e424dc8?w=1200&q=75&auto=format&fit=crop", "frase": "Leer, aprender y no dejar la escuela.", "acc": [{"t": "hoy", "x": "Lee un cuento en voz alta con un niño cercano."}, {"t": "mes", "x": "Dona libros en buen estado a una biblioteca comunitaria o escolar."}, {"t": "semana", "x": "Hazte tutor voluntario de lectura o matemáticas."}, {"t": "oficio", "x": "Comparte tu profesión en una charla de orientación vocacional en un liceo."}]}, "mujeres": {"img": "https://images.unsplash.com/photo-1765307639918-a99f7f3d9f75?w=1200&q=75&auto=format&fit=crop", "frase": "Autonomía, liderazgo y vidas libres de violencia.", "acc": [{"t": "hoy", "x": "Guarda y comparte el Fono 1455, de orientación en violencia contra la mujer."}, {"t": "mes", "x": "Apoya a una emprendedora de tu barrio comprando y recomendando."}, {"t": "semana", "x": "Hazte mentora de una mujer que vuelve a trabajar."}, {"t": "oficio", "x": "Ofrece orientación legal o psicológica a través de una fundación."}]}, "pobreza": {"img": "https://images.unsplash.com/photo-1781785273371-a959f34bfab0?w=1200&q=75&auto=format&fit=crop", "frase": "Barrios, campamentos, agua y comunidades rurales.", "acc": [{"t": "hoy", "x": "Compra directo a un productor o emprendedor de tu barrio o de una zona rural de tu región."}, {"t": "mes", "x": "Súmate a una construcción, una colecta o una jornada de trabajo con una organización de vivienda."}, {"t": "semana", "x": "Hazte voluntario estable en un comedor, un campamento o un programa de barrio."}, {"t": "oficio", "x": "Ofrece tu profesión: asesoría legal, arquitectura, contabilidad o salud para comités y juntas de vecinos."}]}, "trabajo": {"img": "https://images.unsplash.com/photo-1687422810663-c316494f725a?w=1200&q=75&auto=format&fit=crop", "frase": "Oficios, emprendimiento e inclusión laboral.", "acc": [{"t": "hoy", "x": "Comparte una oferta de trabajo con alguien que lo está buscando."}, {"t": "mes", "x": "Compra a un microemprendedor de tu barrio y recomiéndalo."}, {"t": "semana", "x": "Hazte mentor de un emprendedor con un programa de voluntariado profesional."}, {"t": "oficio", "x": "Enseña tu oficio en un taller de capacitación."}]}, "migrantes": {"img": "https://images.unsplash.com/photo-1770982699171-4422e81f4f02?w=1200&q=75&auto=format&fit=crop", "frase": "Acoger, integrar, convivir.", "acc": [{"t": "hoy", "x": "Saluda por su nombre a un vecino migrante y pregúntale de dónde viene."}, {"t": "mes", "x": "Dona ropa de abrigo o útiles a una organización que recibe migrantes."}, {"t": "semana", "x": "Hazte voluntario en clases de español o en orientación de trámites."}, {"t": "oficio", "x": "Ofrece asesoría legal, laboral o de salud a familias migrantes."}]}, "adicciones": {"img": "https://images.unsplash.com/photo-1565340419825-cd1ac212cbce?w=1200&q=75&auto=format&fit=crop", "frase": "Acompañar la recuperación, sin juicio.", "acc": [{"t": "hoy", "x": "Escríbele a alguien que sabes que lo está pasando mal. Solo pregunta cómo está."}, {"t": "mes", "x": "Dona sangre en el banco de sangre más cercano."}, {"t": "semana", "x": "Fórmate en primeros auxilios psicológicos y súmate a una línea de acompañamiento."}, {"t": "oficio", "x": "Ofrece horas profesionales a una fundación de salud mental o de rehabilitación."}]}, "ambiente": {"img": "https://images.unsplash.com/photo-1772171838855-96e0e49438fc?w=1200&q=75&auto=format&fit=crop", "frase": "Agua, naturaleza y emergencias.", "acc": [{"t": "hoy", "x": "Despeja 2 metros alrededor de tu casa: hojas secas, leña y bidones lejos de las paredes."}, {"t": "mes", "x": "Súmate a una limpieza de playa, cerro o río."}, {"t": "semana", "x": "Participa en una huerta comunitaria o un punto limpio de tu comuna."}, {"t": "oficio", "x": "Ayuda a organizar a tu junta de vecinos para prevenir incendios."}]}, "reinsercion": {"img": "https://images.unsplash.com/photo-1586726370832-3440a511e479?w=1200&q=75&auto=format&fit=crop", "frase": "Segundas oportunidades y apoyo a víctimas.", "acc": [{"t": "hoy", "x": "Infórmate de cómo funciona la reinserción en Chile. Los prejuicios también cierran puertas."}, {"t": "mes", "x": "Dona libros a una biblioteca penitenciaria a través de una fundación."}, {"t": "semana", "x": "Hazte voluntario en un programa de acompañamiento a personas que salen de la cárcel."}, {"t": "oficio", "x": "Contrata o capacita a una persona en proceso de reinserción."}]}}, "tiempos": [{"k": "hoy", "t": "Hoy, en 5 minutos"}, {"k": "mes", "t": "Una vez al mes"}, {"k": "semana", "t": "Todas las semanas"}, {"k": "oficio", "t": "Con mi profesión"}], "hoy": {"residencias": "Averigua cómo se postula para ser familia de acogida. Aunque no sea para ti, compártelo con alguien que podría.", "sala-cuna": "Pregunta en tu trabajo, tu curso o tu edificio quién tiene hijos chicos y con quién los deja. Puede que alguien necesite una mano.", "pobreza-territorial": "Compra algo hecho por un productor o artesano de una zona rural de tu región, directo y sin intermediarios. Y pregúntale cómo se vive allá.", "redes-sociales": "Esta noche, pregúntale a un niño o adolescente cercano qué es lo que más le gusta y lo que menos le gusta de las redes. Y escucha, sin retar."}, "foco": {"1789441011641-62a633902cea": "50% 85%", "1695556746253-ab635cedac50": "50% 15%", "1670251684279-67cc41b1758c": "60% 25%", "1778098678756-e761c9df9938": "62% 40%", "1616286608358-0e1b143f7d2f": "55% 30%", "1761839257647-df30867afd54": "50% 35%", "1758270704763-22072a90d3b6": "50% 45%", "1573496546038-82f9c39f6365": "50% 45%", "1765648684555-de2d0f6af467": "60% 40%", "1603129473525-4cd6f36fe057": "50% 25%", "1505685679686-2490cab6217d": "75% 30%", "1592381499682-33cee994fedd": "50% 55%", "1759852692971-a2abc6799cbd": "35% 15%", "1581726707445-75cbe4efc586": "55% 40%", "1486887396153-fa416526c108": "50% 55%", "1791318554903-cc1ef4931528": "50% 35%", "1577896850561-dc005e5b5689": "50% 35%", "1600104197373-c07cc35e4f61": "90% 55%", "1753164597612-5e71b83fda91": "40% 40%", "1687293233471-187c8df1beef": "55% 35%", "1491841550275-ad7854e35ca6": "30% 55%", "1758691031958-29541f3207a5": "55% 30%", "1532789339108-2ebc484efbf1": "50% 40%", "1638776156474-9b989930d62d": "50% 70%", "1759272548449-7b689a81c8fb": "45% 35%", "1507537362848-9c7e70b7b5c1": "50% 40%", "1597056161974-458b172dac56": "72% 85%", "1520127877998-122c33e8eb38": "50% 35%", "1761839262867-af53d08b0eb5": "50% 45%", "1770564512417-2b903f44ab93": "50% 40%", "1578645096265-51bee68d32c1": "50% 50%", "1648221350871-e3ae3c8d0f58": "50% 45%", "1756982477661-107a1c72c8fd": "50% 40%", "1763478868195-1c61e84a6949": "60% 22%", "1667318993180-edfa9748fe42": "45% 22%", "1641867943064-51eb03c560b8": "50% 40%", "1604823981611-de758faeee43": "50% 30%", "1764173039543-f9f197744e1b": "50% 35%", "1569937703691-0f9b8cf21a25": "50% 35%", "1573497620053-ea5300f94f21": "50% 35%", "1758525861586-1c8c8e424dc8": "50% 30%", "1765307639918-a99f7f3d9f75": "50% 35%", "1687422810663-c316494f725a": "55% 40%", "1758599668429-121d54188b9c": "70% 30%", "1790008882005-6ea2c9b7e75a": "60% 45%", "1758274252296-a63b1d7d4bb8": "50% 40%", "1607748862156-7c548e7e98f4": "50% 30%", "1758599668178-d9716bbda9d5": "50% 30%", "1761839256545-4268b03606c0": "65% 35%", "1544928938-6852c1925194": "50% 22%", "1770096679916-2cd9c720d400": "40% 40%", "1772249541673-237a516d5c5e": "50% 65%", "1776267034802-0f5c5a0b1807": "50% 75%", "1626073738443-f69ddf7cf8fb": "50% 50%", "1614338577197-5812cb856df7": "50% 60%", "1660796334912-8ce8e9c2cff0": "45% 50%", "1758525226653-490405551ce9": "60% 50%", "1556488450-afb93ae98ac6": "50% 25%", "1758685733897-80154016629f": "15% 95%", "1600101829065-d91f0d9c200b": "50% 85%", "1769353086138-19ee65291a04": "40% 40%", "1758525747620-00284612bffc": "50% 20%", "1759354848721-e23a7f51305d": "50% 30%", "1777846880906-7fed39eef24f": "40% 5%", "1563062067-7700e1d9ae1d": "75% 40%", "1730127730383-ace76bc55d16": "60% 45%", "1559061542-7f9ef5f51b62": "30% 40%", "1787281587844-4a4d5f03d4de": "40% 40%", "1745265797426-8db5c22cf9e3": "50% 30%", "19894924": "50% 55%", "19894926": "50% 55%", "37276554": "45% 40%", "1778098682395-72ef2bcd0f50": "50% 55%", "1778098684640-4d5d959acbe2": "50% 60%", "13465573": "40% 75%", "18075662": "50% 50%", "41001189": "50% 45%", "8342278": "60% 40%", "20459084": "50% 40%", "1778098684034-67f3437781d4": "50% 60%", "1778098681471-ec432e0cf4db": "60% 60%", "6957113": "50% 30%", "7659543": "50% 35%", "7176137": "50% 40%", "10029828": "50% 35%", "7516571": "60% 30%", "10029310": "50% 35%", "34185205": "40% 35%", "34185235": "35% 30%", "11839979": "50% 35%", "6334769": "40% 30%", "6334779": "55% 40%", "5889956": "50% 45%", "7282773": "50% 30%", "38240025": "50% 40%", "37827733": "40% 30%", "37829293": "50% 25%", "37810243": "50% 40%", "40490251": "45% 35%", "3428295": "35% 40%", "19610879": "45% 25%", "2179721": "50% 40%", "33317471": "60% 25%", "6129113": "35% 35%", "19034027": "40% 30%", "29765590": "50% 45%", "33940741": "45% 40%", "35703821": "55% 35%", "37852096": "50% 45%", "4226216": "55% 30%", "7705912": "50% 50%", "40316548": "45% 35%", "6382654": "50% 30%", "8430307": "50% 35%", "3760284": "55% 30%", "3775160": "55% 30%", "7803785": "45% 55%", "5710527": "55% 35%", "7983578": "50% 35%", "8441791": "55% 40%", "19832604": "35% 30%", "19832610": "50% 40%", "6547472": "60% 28%", "7495965": "35% 30%", "6248948": "45% 30%", "7495226": "50% 35%", "3791665": "45% 40%", "7551629": "60% 35%", "7983563": "60% 35%", "7156144": "70% 25%", "19014374": "50% 35%", "37810245": "45% 30%", "37739905": "40% 30%", "37827709": "55% 30%", "5029929": "50% 18%", "37809797": "62% 40%", "13834214": "45% 30%", "3775093": "50% 30%", "8865442": "50% 30%", "6874470": "45% 30%", "3021973": "60% 30%", "6972731": "35% 35%", "14318650": "50% 40%", "7927339": "45% 30%", "6624305": "55% 25%", "31335985": "50% 35%", "9987366": "45% 35%", "5585289": "40% 35%", "6838549": "55% 30%", "6670097": "50% 35%", "6874550": "70% 30%", "8871546": "50% 50%", "39190888": "50% 55%", "771317": "60% 35%", "8197535": "30% 35%", "37707013": "50% 25%", "37827738": "40% 30%", "5212350": "60% 30%", "32881356": "45% 35%", "8821536": "50% 35%", "5880082": "50% 60%", "33958749": "50% 75%", "28296063": "50% 60%", "39244327": "60% 35%", "18197018": "50% 40%", "8385467": "50% 50%", "16107753": "70% 35%", "11581663": "40% 35%", "17315935": "50% 40%"}};
+window.MU_EXTRA={"areas": {"ninez": {"img": "https://images.unsplash.com/photo-1604823981611-de758faeee43?w=1200&q=75&auto=format&fit=crop", "frase": "Que cada niño crezca con un adulto que esté ahí.", "acc": [{"t": "hoy", "x": "Averigua cómo se postula para ser familia de acogida y compártelo con alguien que podría."}, {"t": "mes", "x": "Junta ropa, útiles o un regalo de Navidad para una residencia, a través de una fundación."}, {"t": "semana", "x": "Acompaña como voluntario, siempre al mismo niño, en un programa serio de mentoría."}, {"t": "oficio", "x": "Postula para ser familia de acogida."}]}, "mayores": {"img": "https://images.unsplash.com/photo-1764173039543-f9f197744e1b?w=1200&q=75&auto=format&fit=crop", "frase": "Contra la soledad, más encuentros.", "acc": [{"t": "hoy", "x": "Llama a una persona mayor que vive sola. Una conversación cambia el día."}, {"t": "mes", "x": "Visita un club de adulto mayor o una residencia de tu comuna con una actividad."}, {"t": "semana", "x": "Hazte voluntario de acompañamiento telefónico o presencial."}, {"t": "oficio", "x": "Enseña a usar el celular o internet a un grupo de personas mayores."}]}, "discapacidad": {"img": "https://images.unsplash.com/photo-1569937703691-0f9b8cf21a25?w=1200&q=75&auto=format&fit=crop", "frase": "Un país donde todos caben.", "acc": [{"t": "hoy", "x": "Revisa si tu negocio, tu edificio o tu evento es accesible para alguien en silla de ruedas."}, {"t": "mes", "x": "Participa en una actividad deportiva o cultural inclusiva como voluntario."}, {"t": "semana", "x": "Acompaña a una familia que cuida a una persona con discapacidad."}, {"t": "oficio", "x": "Abre una práctica o un puesto de trabajo a una persona con discapacidad."}]}, "salud": {"img": "https://images.unsplash.com/photo-1573497620053-ea5300f94f21?w=1200&q=75&auto=format&fit=crop", "frase": "Acompañar a quien lo está pasando mal.", "acc": [{"t": "hoy", "x": "Escríbele a alguien que sabes que lo está pasando mal. Solo pregunta cómo está."}, {"t": "mes", "x": "Dona sangre en el banco de sangre más cercano."}, {"t": "semana", "x": "Fórmate en primeros auxilios psicológicos y súmate a una línea de acompañamiento."}, {"t": "oficio", "x": "Ofrece horas profesionales a una fundación de salud mental o de rehabilitación."}]}, "educacion": {"img": "https://images.unsplash.com/photo-1758525861586-1c8c8e424dc8?w=1200&q=75&auto=format&fit=crop", "frase": "Leer, aprender y no dejar la escuela.", "acc": [{"t": "hoy", "x": "Lee un cuento en voz alta con un niño cercano."}, {"t": "mes", "x": "Dona libros en buen estado a una biblioteca comunitaria o escolar."}, {"t": "semana", "x": "Hazte tutor voluntario de lectura o matemáticas."}, {"t": "oficio", "x": "Comparte tu profesión en una charla de orientación vocacional en un liceo."}]}, "mujeres": {"img": "https://images.unsplash.com/photo-1765307639918-a99f7f3d9f75?w=1200&q=75&auto=format&fit=crop", "frase": "Autonomía, liderazgo y vidas libres de violencia.", "acc": [{"t": "hoy", "x": "Guarda y comparte el Fono 1455, de orientación en violencia contra la mujer."}, {"t": "mes", "x": "Apoya a una emprendedora de tu barrio comprando y recomendando."}, {"t": "semana", "x": "Hazte mentora de una mujer que vuelve a trabajar."}, {"t": "oficio", "x": "Ofrece orientación legal o psicológica a través de una fundación."}]}, "pobreza": {"img": "https://images.unsplash.com/photo-1781785273371-a959f34bfab0?w=1200&q=75&auto=format&fit=crop", "frase": "Barrios, campamentos, agua y comunidades rurales.", "acc": [{"t": "hoy", "x": "Compra directo a un productor o emprendedor de tu barrio o de una zona rural de tu región."}, {"t": "mes", "x": "Súmate a una construcción, una colecta o una jornada de trabajo con una organización de vivienda."}, {"t": "semana", "x": "Hazte voluntario estable en un comedor, un campamento o un programa de barrio."}, {"t": "oficio", "x": "Ofrece tu profesión: asesoría legal, arquitectura, contabilidad o salud para comités y juntas de vecinos."}]}, "trabajo": {"img": "https://images.unsplash.com/photo-1687422810663-c316494f725a?w=1200&q=75&auto=format&fit=crop", "frase": "Oficios, emprendimiento e inclusión laboral.", "acc": [{"t": "hoy", "x": "Comparte una oferta de trabajo con alguien que lo está buscando."}, {"t": "mes", "x": "Compra a un microemprendedor de tu barrio y recomiéndalo."}, {"t": "semana", "x": "Hazte mentor de un emprendedor con un programa de voluntariado profesional."}, {"t": "oficio", "x": "Enseña tu oficio en un taller de capacitación."}]}, "migrantes": {"img": "https://images.unsplash.com/photo-1770982699171-4422e81f4f02?w=1200&q=75&auto=format&fit=crop", "frase": "Acoger, integrar, convivir.", "acc": [{"t": "hoy", "x": "Saluda por su nombre a un vecino migrante y pregúntale de dónde viene."}, {"t": "mes", "x": "Dona ropa de abrigo o útiles a una organización que recibe migrantes."}, {"t": "semana", "x": "Hazte voluntario en clases de español o en orientación de trámites."}, {"t": "oficio", "x": "Ofrece asesoría legal, laboral o de salud a familias migrantes."}]}, "adicciones": {"img": "https://images.unsplash.com/photo-1565340419825-cd1ac212cbce?w=1200&q=75&auto=format&fit=crop", "frase": "Acompañar la recuperación, sin juicio.", "acc": [{"t": "hoy", "x": "Escríbele a alguien que sabes que lo está pasando mal. Solo pregunta cómo está."}, {"t": "mes", "x": "Dona sangre en el banco de sangre más cercano."}, {"t": "semana", "x": "Fórmate en primeros auxilios psicológicos y súmate a una línea de acompañamiento."}, {"t": "oficio", "x": "Ofrece horas profesionales a una fundación de salud mental o de rehabilitación."}]}, "ambiente": {"img": "https://images.unsplash.com/photo-1772171838855-96e0e49438fc?w=1200&q=75&auto=format&fit=crop", "frase": "Agua, naturaleza y emergencias.", "acc": [{"t": "hoy", "x": "Despeja 2 metros alrededor de tu casa: hojas secas, leña y bidones lejos de las paredes."}, {"t": "mes", "x": "Súmate a una limpieza de playa, cerro o río."}, {"t": "semana", "x": "Participa en una huerta comunitaria o un punto limpio de tu comuna."}, {"t": "oficio", "x": "Ayuda a organizar a tu junta de vecinos para prevenir incendios."}]}, "reinsercion": {"img": "https://images.unsplash.com/photo-1586726370832-3440a511e479?w=1200&q=75&auto=format&fit=crop", "frase": "Segundas oportunidades y apoyo a víctimas.", "acc": [{"t": "hoy", "x": "Infórmate de cómo funciona la reinserción en Chile. Los prejuicios también cierran puertas."}, {"t": "mes", "x": "Dona libros a una biblioteca penitenciaria a través de una fundación."}, {"t": "semana", "x": "Hazte voluntario en un programa de acompañamiento a personas que salen de la cárcel."}, {"t": "oficio", "x": "Contrata o capacita a una persona en proceso de reinserción."}]}}, "tiempos": [{"k": "hoy", "t": "Hoy, en 5 minutos"}, {"k": "mes", "t": "Una vez al mes"}, {"k": "semana", "t": "Todas las semanas"}, {"k": "oficio", "t": "Con mi profesión"}], "hoy": {"residencias": "Averigua cómo se postula para ser familia de acogida. Aunque no sea para ti, compártelo con alguien que podría.", "sala-cuna": "Pregunta en tu trabajo, tu curso o tu edificio quién tiene hijos chicos y con quién los deja. Puede que alguien necesite una mano.", "pobreza-territorial": "Compra algo hecho por un productor o artesano de una zona rural de tu región, directo y sin intermediarios. Y pregúntale cómo se vive allá.", "redes-sociales": "Esta noche, pregúntale a un niño o adolescente cercano qué es lo que más le gusta y lo que menos le gusta de las redes. Y escucha, sin retar."}, "foco": {"1789441011641-62a633902cea": "50% 85%", "1695556746253-ab635cedac50": "50% 15%", "1670251684279-67cc41b1758c": "60% 25%", "1778098678756-e761c9df9938": "62% 40%", "1616286608358-0e1b143f7d2f": "55% 30%", "1761839257647-df30867afd54": "50% 35%", "1758270704763-22072a90d3b6": "50% 45%", "1573496546038-82f9c39f6365": "50% 45%", "1765648684555-de2d0f6af467": "60% 40%", "1603129473525-4cd6f36fe057": "50% 25%", "1505685679686-2490cab6217d": "75% 30%", "1592381499682-33cee994fedd": "50% 55%", "1759852692971-a2abc6799cbd": "35% 15%", "1581726707445-75cbe4efc586": "55% 40%", "1486887396153-fa416526c108": "50% 55%", "1791318554903-cc1ef4931528": "50% 35%", "1577896850561-dc005e5b5689": "50% 35%", "1600104197373-c07cc35e4f61": "90% 55%", "1753164597612-5e71b83fda91": "40% 40%", "1687293233471-187c8df1beef": "55% 35%", "1491841550275-ad7854e35ca6": "30% 55%", "1758691031958-29541f3207a5": "55% 30%", "1532789339108-2ebc484efbf1": "50% 40%", "1638776156474-9b989930d62d": "50% 70%", "1759272548449-7b689a81c8fb": "45% 35%", "1507537362848-9c7e70b7b5c1": "50% 40%", "1597056161974-458b172dac56": "72% 85%", "1520127877998-122c33e8eb38": "50% 35%", "1761839262867-af53d08b0eb5": "50% 45%", "1770564512417-2b903f44ab93": "50% 40%", "1578645096265-51bee68d32c1": "50% 50%", "1648221350871-e3ae3c8d0f58": "50% 45%", "1756982477661-107a1c72c8fd": "50% 40%", "1763478868195-1c61e84a6949": "60% 22%", "1667318993180-edfa9748fe42": "45% 22%", "1641867943064-51eb03c560b8": "50% 40%", "1604823981611-de758faeee43": "50% 30%", "1764173039543-f9f197744e1b": "50% 35%", "1569937703691-0f9b8cf21a25": "50% 35%", "1573497620053-ea5300f94f21": "50% 35%", "1758525861586-1c8c8e424dc8": "50% 30%", "1765307639918-a99f7f3d9f75": "50% 35%", "1687422810663-c316494f725a": "55% 40%", "1758599668429-121d54188b9c": "70% 30%", "1790008882005-6ea2c9b7e75a": "60% 45%", "1758274252296-a63b1d7d4bb8": "50% 40%", "1607748862156-7c548e7e98f4": "50% 30%", "1758599668178-d9716bbda9d5": "50% 30%", "1761839256545-4268b03606c0": "65% 35%", "1544928938-6852c1925194": "50% 22%", "1770096679916-2cd9c720d400": "40% 40%", "1772249541673-237a516d5c5e": "50% 65%", "1776267034802-0f5c5a0b1807": "50% 75%", "1626073738443-f69ddf7cf8fb": "50% 50%", "1614338577197-5812cb856df7": "50% 60%", "1660796334912-8ce8e9c2cff0": "45% 50%", "1758525226653-490405551ce9": "60% 50%", "1556488450-afb93ae98ac6": "50% 25%", "1758685733897-80154016629f": "15% 95%", "1600101829065-d91f0d9c200b": "50% 85%", "1769353086138-19ee65291a04": "40% 40%", "1758525747620-00284612bffc": "50% 20%", "1759354848721-e23a7f51305d": "50% 30%", "1777846880906-7fed39eef24f": "40% 5%", "1563062067-7700e1d9ae1d": "75% 40%", "1730127730383-ace76bc55d16": "60% 45%", "1559061542-7f9ef5f51b62": "30% 40%", "1787281587844-4a4d5f03d4de": "40% 40%", "1745265797426-8db5c22cf9e3": "50% 30%", "19894924": "50% 55%", "19894926": "50% 55%", "37276554": "45% 40%", "1778098682395-72ef2bcd0f50": "50% 55%", "1778098684640-4d5d959acbe2": "50% 60%", "13465573": "40% 75%", "18075662": "50% 50%", "41001189": "50% 45%", "8342278": "60% 40%", "20459084": "50% 40%", "1778098684034-67f3437781d4": "50% 60%", "1778098681471-ec432e0cf4db": "60% 60%", "6957113": "50% 30%", "7659543": "50% 35%", "7176137": "50% 40%", "10029828": "50% 35%", "7516571": "60% 30%", "10029310": "50% 35%", "34185205": "40% 35%", "34185235": "35% 30%", "11839979": "50% 35%", "6334769": "40% 30%", "6334779": "55% 40%", "5889956": "50% 45%", "7282773": "50% 30%", "38240025": "50% 40%", "37827733": "40% 30%", "37829293": "50% 25%", "37810243": "50% 40%", "40490251": "45% 35%", "3428295": "35% 40%", "19610879": "45% 25%", "2179721": "50% 40%", "33317471": "60% 25%", "6129113": "35% 35%", "19034027": "40% 30%", "29765590": "50% 45%", "33940741": "45% 40%", "35703821": "55% 35%", "37852096": "50% 45%", "4226216": "55% 30%", "7705912": "50% 50%", "40316548": "45% 35%", "6382654": "50% 30%", "8430307": "50% 35%", "3760284": "55% 30%", "3775160": "55% 30%", "7803785": "45% 55%", "5710527": "55% 35%", "7983578": "50% 35%", "8441791": "55% 40%", "19832604": "35% 30%", "19832610": "50% 40%", "6547472": "60% 28%", "7495965": "35% 30%", "6248948": "45% 30%", "7495226": "50% 35%", "3791665": "45% 40%", "7551629": "60% 35%", "7983563": "60% 35%", "7156144": "70% 25%", "19014374": "50% 35%", "37810245": "45% 30%", "37739905": "40% 30%", "37827709": "55% 30%", "5029929": "50% 18%", "37809797": "62% 40%", "13834214": "45% 30%", "3775093": "50% 30%", "8865442": "50% 30%", "6874470": "45% 30%", "3021973": "60% 30%", "6972731": "35% 35%", "14318650": "50% 40%", "7927339": "45% 30%", "6624305": "55% 25%", "31335985": "50% 35%", "9987366": "45% 35%", "5585289": "40% 35%", "6838549": "55% 30%", "6670097": "50% 35%", "6874550": "70% 30%", "8871546": "50% 50%", "39190888": "50% 55%", "771317": "60% 35%", "8197535": "30% 35%", "37707013": "50% 25%", "37827738": "40% 30%", "5212350": "60% 30%", "32881356": "45% 35%", "8821536": "50% 35%", "5880082": "50% 60%", "33958749": "50% 75%", "28296063": "50% 60%", "39244327": "60% 35%", "18197018": "50% 40%", "8385467": "50% 50%", "16107753": "70% 35%", "11581663": "40% 35%", "17315935": "50% 40%", "33312264": "35% 30%", "7551677": "50% 55%", "3934328": "55% 50%", "32435948": "70% 40%", "38316693": "50% 35%", "7291304": "50% 60%", "5036668": "50% 45%", "36652538": "50% 55%", "33683227": "50% 50%"}};
 /* Noticias de la semana (18 y 19 nov 2026): informes, desarrollos web y posts. Generado por build_content.py. */
 window.MU_NEWS=[
+{
+"id": "acompanar-el-final",
+"post": "acompanar-el-final-2026-12-12",
+"fecha": "Sábado 12 de diciembre",
+"doc": "261212 Cuidados paliativos",
+"area": "salud",
+"areas": [
+"salud",
+"ninez",
+"mayores"
+],
+"kw": [
+"paliativ",
+"duelo",
+"acompañ",
+"cáncer",
+"enferm",
+"hospital",
+"cuidador",
+"familia"
+],
+"titulo": "Nadie debería despedirse solo",
+"img": "https://images.pexels.com/photos/33312264/pexels-photo-33312264.jpeg?auto=compress&cs=tinysrgb&w=1600",
+"img2": "https://images.pexels.com/photos/7551677/pexels-photo-7551677.jpeg?auto=compress&cs=tinysrgb&w=1600",
+"img3": "https://images.pexels.com/photos/3934328/pexels-photo-3934328.jpeg?auto=compress&cs=tinysrgb&w=1600",
+"orgs": [
+{
+"n": "Fundación Casa Familia",
+"d": "Casa de acogida para niños con cáncer que llegan de regiones con sus familias, y Casa de Luz, el primer hospice pediátrico de Sudamérica, en Independencia. Recibe voluntarios de acompañamiento (con selección y curso de cuidados paliativos, muerte y duelo), voluntarios profesionales de la salud, apoyo en traslados y celebraciones, socios y donaciones. Santiago, alcance nacional.",
+"w": "https://www.casafamilia.cl/voluntarias"
+},
+{
+"n": "Renacer, Padres en Duelo",
+"d": "Agrupación de madres y padres que perdieron un hijo y acompañan a otros que viven lo mismo. Todos son voluntarios y los talleres son gratuitos. Providencia, Santiago.",
+"w": "https://www.renacer.cl",
+"e": "contacto@renacer.cl"
+}
+],
+"bajada": "Durante siglos se moría en casa, rodeado de gente. Hoy la muerte se volvió un asunto de hospitales y de especialistas, y casi nadie aprende a acompañarla. Qué son los cuidados paliativos, qué ha mostrado la evidencia sobre ellos y por qué el acompañamiento de personas comunes vuelve a ser parte de la respuesta.",
+"noticia": "Nadie debería despedirse solo: aprender a acompañar el final de la vida, desde Casa de Luz hasta un caballo llamado Tesoro",
+"blocks": [
+{
+"k": "p",
+"h": "El 12 de diciembre de 2026, Leonor Varela, madre de Matteo, y Mónica Gana, directora de la Fundación Casa Familia, escribieron a El Mercurio que nos preparamos durante años para casi todo, pero muy poco para la única certeza que tenemos: la muerte. No sabemos qué son los cuidados paliativos ni cómo acompañar a alguien que está muriendo. La pregunta de fondo es esa: qué necesita una persona al final de su vida, y qué parte de esa necesidad pueden cubrir quienes no son médicos.",
+"src": "El Mercurio, Cuerpo A, pág. 2, carta «Hablar de la muerte es educar», Leonor Varela y Mónica Gana, 12 de diciembre de 2026."
+},
+{
+"k": "q",
+"h": "No debiésemos tener que enfrentarnos a la muerte para empezar a aprender sobre ella",
+"who": "Leonor Varela y Mónica Gana"
+},
+{
+"k": "p",
+"h": "La carta cerró un intercambio de cuatro días en el diario, que empezó con cinco madres en duelo que defendieron hablar de la muerte en voz alta y siguió con respuestas de la Funeraria Hogar de Cristo y de la Corporación Renacer. Todas coincidieron en algo: el silencio aísla, y acompañar se aprende.",
+"src": "El Mercurio, Cuerpo A, pág. 2, cartas del 9 y 10 de diciembre de 2026."
+},
+{
+"k": "h",
+"h": "De dónde viene la idea"
+},
+{
+"k": "p",
+"h": "Los cuidados paliativos modernos nacieron en Londres en 1967, cuando la enfermera, trabajadora social y médica Cicely Saunders abrió el St Christopher's Hospice. Saunders había visto morir a pacientes con dolor que nadie trataba, solos en salas de hospital. Propuso algo que entonces era nuevo: tratar el «dolor total», que no es solo físico, sino también emocional, social y espiritual, y cuidar también a la familia.",
+"src": "St Christopher's Hospice, «Dame Cicely Saunders»: https://www.stchristophers.org.uk/about/damecicelysaunders/"
+},
+{
+"k": "p",
+"h": "Dos años después, la psiquiatra suiza Elisabeth Kübler-Ross publicó «Sobre la muerte y los moribundos», basado en cientos de conversaciones con personas que estaban muriendo. Su mensaje central fue simple y radical para su época: hay que sentarse con ellos y escucharlos. Su fundación forma hoy, junto a Casa Familia, a los voluntarios que acompañan a niños en Chile.",
+"src": "Elisabeth Kübler-Ross, «On Death and Dying», 1969: https://openlibrary.org/works/OL2636512W · Fundación Casa Familia, Voluntariado: https://www.casafamilia.cl/voluntarias"
+},
+{
+"k": "h",
+"h": "Qué son los cuidados paliativos"
+},
+{
+"k": "p",
+"h": "Son los cuidados que mejoran la calidad de vida de personas, adultos y niños, con una enfermedad que amenaza la vida, y la de sus familias. Alivian el dolor y otros síntomas, ayudan a tomar decisiones difíciles y acompañan el sufrimiento emocional y espiritual. No son solo para los últimos días: pueden empezar al momento del diagnóstico y convivir con los tratamientos.",
+"src": "Organización Mundial de la Salud, nota descriptiva «Cuidados paliativos»: https://www.who.int/es/news-room/fact-sheets/detail/palliative-care"
+},
+{
+"k": "p",
+"h": "Un hospice es un lugar pensado para ese cuidado, fuera del hospital, donde la persona y su familia pueden estar juntas con apoyo de un equipo. En Chile, Casa de Luz, de la Fundación Casa Familia, abrió en abril de 2022 en Independencia como el primer hospice pediátrico de Sudamérica, para niños con y sin cáncer en la etapa final de su vida.",
+"src": "Radio Universidad de Chile, 28 de abril de 2022: https://radio.uchile.cl/2022/04/28/se-inaugura-en-chile-el-primer-hospice-pediatrico-de-sudamerica/"
+},
+{
+"k": "h",
+"h": "Por qué la muerte se volvió un asunto solo médico"
+},
+{
+"k": "p",
+"h": "En 2022, la Comisión de The Lancet sobre el Valor de la Muerte, un grupo internacional de médicos, cientistas sociales y líderes comunitarios, concluyó que la muerte se ha vuelto «desequilibrada»: en los países ricos se muere más en hospitales, con tratamientos que a veces solo alargan el sufrimiento, mientras en los pobres muchos mueren sin ningún alivio. Las familias y comunidades perdieron el conocimiento de cómo acompañar.",
+"src": "Libby Sallnow y otros, «Report of the Lancet Commission on the Value of Death: bringing death back into life», The Lancet, 2022: https://doi.org/10.1016/S0140-6736(21)02314-X"
+},
+{
+"k": "p",
+"h": "La Comisión propone «traer la muerte de vuelta a la vida»: que se hable de ella, que las redes de familiares, vecinos y voluntarios vuelvan a cuidar, y que el sistema de salud trabaje con esas redes. Es la idea de las «comunidades compasivas», que ya funciona en ciudades como Frome, en Inglaterra, o Sevilla, en España.",
+"src": "Sallnow y otros, The Lancet, 2022 (mismo enlace)."
+},
+{
+"k": "h",
+"h": "La evidencia más fuerte"
+},
+{
+"k": "p",
+"h": "En 2010, Jennifer Temel y su equipo del Massachusetts General Hospital hicieron un experimento con 151 personas con cáncer de pulmón avanzado. A la mitad, al azar, le sumaron cuidados paliativos desde el diagnóstico. Ese grupo tuvo mejor calidad de vida, menos síntomas de depresión y recibió menos tratamientos agresivos al final. Y, contra lo que muchos temían, vivió en promedio más, no menos.",
+"src": "Jennifer Temel y otros, «Early Palliative Care for Patients with Metastatic Non–Small-Cell Lung Cancer», New England Journal of Medicine, 2010: https://doi.org/10.1056/NEJMoa1000678"
+},
+{
+"k": "p",
+"h": "El estudio cambió la conversación: los cuidados paliativos no son «rendirse», sino una forma de cuidar mejor desde el comienzo."
+},
+{
+"k": "h",
+"h": "Por qué la situación actual no alcanza"
+},
+{
+"k": "p",
+"h": "En el mundo, solo un 14% de las personas que necesitan cuidados paliativos los recibe. En el caso de los niños, el 98% de quienes los necesitan vive en países de ingresos bajos y medianos.",
+"src": "OMS, nota descriptiva «Cuidados paliativos» (mismo enlace)."
+},
+{
+"k": "dato",
+"d": "14%",
+"h": "de quienes necesitan cuidados paliativos en el mundo los recibe.",
+"src": "OMS."
+},
+{
+"k": "p",
+"h": "Aun donde existen, los equipos no alcanzan para acompañar todo el tiempo. La enfermedad grave de un hijo o de un padre dura meses o años, y la mayor parte del cuidado ocurre en la casa, a cargo de la familia, casi siempre de una mujer. Ahí el acompañamiento de otros, una tarde libre, un traslado, una conversación, hace una diferencia que ningún equipo médico puede cubrir solo.",
+"src": "Sallnow y otros, The Lancet, 2022 (mismo enlace)."
+},
+{
+"k": "h",
+"h": "Qué marca la diferencia"
+},
+{
+"k": "p",
+"h": "La Comisión de The Lancet y los equipos de cuidados paliativos coinciden en que lo que más pide la gente al final de la vida es alivio, compañía y que se respete lo que le importa. El médico BJ Miller, que estuvo a punto de morir y luego dirigió un hospice en San Francisco, lo resume en que buena parte del sufrimiento no viene de la enfermedad, sino de cómo está diseñado el cuidado, y eso se puede cambiar.",
+"src": "BJ Miller, «What really matters at the end of life», TED, 2015: https://www.youtube.com/watch?v=apbSsILLh28"
+},
+{
+"k": "p",
+"h": "También hay formas de compañía menos esperadas. En Chile, la Fundación Spirit lleva a Tesoro, un caballo negro de 18 años, a hospitales, residencias de personas mayores y a Casa de Luz. Su fundadora, Constanza Cuevas, insiste en que «no es mágico»: lo que importa es la presencia, sin apuro y sin pedir nada a cambio.",
+"src": "El Mercurio, revista Sábado, «Tesoro: el caballo terapeuta», Josemaría Ruy-Pérez, 12 de diciembre de 2026."
+},
+{
+"k": "q",
+"h": "Esto no es mágico. […] El poder está en cada persona, la manada solo guía",
+"who": "Constanza Cuevas"
+},
+{
+"k": "h",
+"h": "Qué significa para Chile hoy"
+},
+{
+"k": "p",
+"h": "Desde 2021, la Ley 21.375 consagra el acceso universal a los cuidados paliativos para personas con enfermedades graves o terminales, no solo con cáncer, que estaba garantizado por el GES desde 2005. El Estado estima en 43.333 las personas que podrían necesitarlos por una enfermedad no oncológica; para 2025 se propuso atender a 17.334 en la atención primaria y llegar al total en 2028.",
+"src": "Ley 21.375, Biblioteca del Congreso Nacional: https://www.bcn.cl/leychile/navegar?idNorma=1166846 · Dipres, evaluación ex ante «Cuidados Paliativos Universales en la APS», presupuesto 2025: https://www.dipres.gob.cl/597/articles-341709_doc_pdf.pdf"
+},
+{
+"k": "dato",
+"d": "43.333",
+"h": "personas en Chile podrían necesitar cuidados paliativos por una enfermedad que no es cáncer.",
+"src": "Dipres, 2025."
+},
+{
+"k": "p",
+"h": "La ley ordena los derechos y los equipos. Lo que ninguna ley puede ordenar es la compañía: que una familia que cuida no esté sola, que alguien sepa qué decir en un velorio, que haya voluntarios preparados para estar junto a un niño y sus padres. Esa parte, como decían las cartas, se aprende conversando de la muerte antes de que llegue."
+}
+],
+"mas": [
+{
+"tipo": "Video",
+"t": "Casa de Luz, el primer hospice pediátrico de Sudamérica, con Mónica Gana de Fundación Casa Familia",
+"a": "— Semáforo, Radio Universidad de Chile",
+"y": "2022, 19 min, en español",
+"d": "La directora de Casa Familia, firmante de la carta, cuenta cómo nació Casa de Luz y qué reciben ahí los niños y sus familias.",
+"u": "https://www.youtube.com/watch?v=y9GN7bvYWlk"
+},
+{
+"tipo": "Video",
+"t": "Tesoro Único Caballo en Chile",
+"a": "— Spirit EcC",
+"y": "2024, 1 min, en español",
+"d": "La llegada de Tesoro a Casa de Luz, la escena que inspira la historia de esta publicación.",
+"u": "https://www.youtube.com/watch?v=gVrYzF4yIK4"
+},
+{
+"tipo": "Video",
+"t": "What really matters at the end of life",
+"a": "— BJ Miller, TED",
+"y": "2015, 19 min, en inglés con subtítulos",
+"d": "Un médico paliativista explica qué necesitan de verdad las personas al final de la vida.",
+"u": "https://www.youtube.com/watch?v=apbSsILLh28"
+},
+{
+"tipo": "Libro",
+"t": "Sobre la muerte y los moribundos",
+"a": "— Elisabeth Kübler-Ross",
+"y": "1969",
+"d": "El libro que abrió la conversación sobre escuchar a quienes están muriendo.",
+"u": "https://openlibrary.org/works/OL2636512W"
+},
+{
+"tipo": "Libro",
+"t": "Ser mortal",
+"a": "— Atul Gawande",
+"y": "2014",
+"d": "Un cirujano reflexiona sobre qué le importa a una persona al final de su vida y cómo la medicina lo olvidó.",
+"u": "https://openlibrary.org/works/OL17079567W"
+},
+{
+"tipo": "Estudio",
+"t": "Report of the Lancet Commission on the Value of Death",
+"a": "— Libby Sallnow y otros",
+"y": "2022",
+"d": "Propone devolver la muerte a las familias y comunidades.",
+"u": "https://doi.org/10.1016/S0140-6736(21)02314-X"
+},
+{
+"tipo": "Estudio",
+"t": "Early Palliative Care for Patients with Metastatic Non–Small-Cell Lung Cancer",
+"a": "— Jennifer Temel y otros",
+"y": "2010",
+"d": "El ensayo que mostró que los cuidados paliativos tempranos mejoran la calidad de vida.",
+"u": "https://doi.org/10.1056/NEJMoa1000678"
+}
+],
+"tags": [
+"#cuidadospaliativos",
+"#acompañar",
+"#duelo",
+"#hospice",
+"#voluntariado",
+"#niños",
+"#historias",
+"#muerte",
+"#cuidadoras",
+"#casadeluz",
+"#comunidadescompasivas"
+],
+"historia": {
+"p": [
+"Constanza Cuevas fue ejecutiva de inversiones durante veinte años. Sentía que su camino era otro: fue voluntaria en una fundación de terapia con perros, se formó en Chile y España y en 2021 fundó la Fundación Spirit, en Lo Barnechea, que acompaña a personas de todas las edades junto a una manada de caballos, sin montarlos. Con su familia ha sido familia de acogida de cuatro niños. Encontró a Tesoro, un caballo de equitación olvidado, con 80 a 90 kilos menos de lo que debía pesar. Durante seis días solo lo acompañó, veinte minutos, sin darle comida ni acariciarlo; al sexto día el caballo la saludó. Hoy Tesoro entra a hospitales, a residencias de personas mayores y a Casa de Luz. Al velorio de una guagua de nueve meses entró porque los padres lo pidieron: «Papi, si no quieres entrar, no entramos», le dijo ella, y Tesoro bajó la cabeza y entró. «Esto no es mágico. […] El poder está en cada persona, la manada solo guía.»",
+"Antes de publicar el post 3, avisar a Constanza Cuevas (Fundación Spirit). No mencionar a la familia de la guagua."
+],
+"src": "El Mercurio, revista Sábado, «Tesoro: el caballo terapeuta», Josemaría Ruy-Pérez, 12 de diciembre de 2026. Otra voz: Leonor Varela, madre de Matteo y firmante de la carta, ha contado su experiencia en entrevistas como «De tú a tú» (Canal 13).",
+"extra": ""
+},
+"ideas": [
+"Pregunta a quien cuida qué necesita.",
+"Ofrece una tarde libre a una cuidadora.",
+"Aprende qué son los cuidados paliativos.",
+"Fórmate como voluntario de acompañamiento."
+],
+"quePaso": [
+"El Mercurio publicó el 12 de diciembre de 2026 la carta «Hablar de la muerte es educar», firmada por la actriz y escritora Leonor Varela, embajadora de la Fundación Casa Familia y madre de Matteo, que murió en 2018 después de un diagnóstico complejo, y por Mónica Gana, directora ejecutiva de la fundación. Casa Familia es dueña de Casa de Luz, en Independencia, que ellas presentan como el único hospice pediátrico de Sudamérica. Escriben que «nos preparamos durante años para enfrentar distintos desafíos de la vida, pero muy poco para transitar una de las pocas certezas que tenemos: la muerte», que desconocemos nuestros derechos y en qué consisten los cuidados paliativos, y que «no debiésemos tener que enfrentarnos a la muerte para empezar a aprender sobre ella». Cuentan que preparan juntas un pódcast y piden que más instituciones se sumen a abrir estas conversaciones «desde el respeto, la sensibilidad y la responsabilidad».",
+"El mismo día, la revista Sábado de El Mercurio publicó «Tesoro: el caballo terapeuta», de Josemaría Ruy-Pérez, sobre Constanza Cuevas, exejecutiva de inversiones y fundadora de la Fundación Spirit, en Lo Barnechea. Tesoro, un caballo negro de 18 años que ella rescató desnutrido, visita hospitales, residencias de personas mayores y el hospice pediátrico Casa de Luz. La nota cuenta que Tesoro entró al velorio de una guagua de nueve meses que había estado en cuidados paliativos, a pedido de sus padres, y que la fundación busca financiamiento para poder llegar a más lugares."
+],
+"origen": "El Mercurio, Cuerpo A, pág. 2, carta «Hablar de la muerte es educar», Leonor Varela y Mónica Gana, 12 de diciembre de 2026 · El Mercurio, revista Sábado, «Tesoro: el caballo terapeuta», Josemaría Ruy-Pérez, 12 de diciembre de 2026.",
+"iso": "2026-12-12"
+},
+{
+"id": "vivir-en-la-calle",
+"post": "vivir-en-la-calle-2026-12-12",
+"fecha": "Sábado 12 de diciembre",
+"doc": "261212 Situacion de calle",
+"area": "pobreza",
+"areas": [
+"pobreza",
+"salud",
+"adicciones"
+],
+"kw": [
+"calle",
+"hospeder",
+"albergue",
+"vivienda",
+"ruta",
+"pobreza",
+"acompañ",
+"dignidad"
+],
+"titulo": "Nadie sale solo de la calle",
+"img": "https://images.pexels.com/photos/32435948/pexels-photo-32435948.jpeg?auto=compress&cs=tinysrgb&w=1600",
+"img2": "https://images.pexels.com/photos/38316693/pexels-photo-38316693.jpeg?auto=compress&cs=tinysrgb&w=1600",
+"img3": "https://images.pexels.com/photos/7291304/pexels-photo-7291304.jpeg?auto=compress&cs=tinysrgb&w=1600",
+"orgs": [
+{
+"n": "Hogar de Cristo",
+"d": "Hospederías, albergues, Rutas Calle nocturnas, acompañamiento psicosocial y el programa Vivienda Primero en varias regiones. Recibe voluntarios, socios y donaciones. Nacional.",
+"w": "https://www.hogardecristo.cl/voluntariado/"
+},
+{
+"n": "Moviliza",
+"d": "Corporación que desde 2006 previene y busca superar la situación de calle con residencias y casas compartidas. Recibe socios, donaciones y voluntarios profesionales mediante un formulario. Santiago.",
+"w": "https://moviliza.cl"
+},
+{
+"n": "Fundación Gente de la Calle",
+"d": "Desde 1994 trabaja con personas en situación de calle: vinculación territorial, la línea «Menstruar en Calle» y el Mausoleo Memorial Dignidad en el Cementerio General. Recibe donaciones. Santiago.",
+"w": "https://gentedelacalle.cl"
+}
+],
+"bajada": "Durante décadas se pensó que una persona en situación de calle tenía que «ganarse» una vivienda: dejar el alcohol, tener trabajo, pasar por albergues. La evidencia mostró que funciona al revés. Qué es Vivienda Primero, cómo se descubrió y qué significa para Chile, donde más de 21 mil personas viven en la calle.",
+"noticia": "Vivir en el aeropuerto: detrás de cada ruco de Pudahuel hay alguien que perdió su casa, y salir de la calle es posible",
+"blocks": [
+{
+"k": "p",
+"h": "El 12 de diciembre de 2026, El Mercurio contó que unas veinte personas duermen habitualmente en el aeropuerto de Santiago, en rucos armados entre los pasillos. La discusión pública se fue rápido a cómo sacarlas de ahí. Pero la propia concesionaria reconoció que la solución de fondo «va más allá del retiro» y pasa por las causas. La pregunta de fondo es esa: si sacar a alguien de un lugar no lo saca de la calle, ¿qué sí lo hace?",
+"src": "El Mercurio, Cuerpo C, pág. 8, «“Rucos” en aeropuerto: concesionaria admite preocupación por “el riesgo de seguridad”», 12 de diciembre de 2026."
+},
+{
+"k": "h",
+"h": "Quiénes viven en la calle en Chile"
+},
+{
+"k": "p",
+"h": "El Censo 2024 contó 21.750 personas en situación de calle: el 81,7% son hombres y la edad promedio es 43 años. Tres de cada diez tienen alguna discapacidad, el 17% pertenece a un pueblo originario y el 13,6% es inmigrante. Las organizaciones que recorren la calle cada noche creen que la cifra real es mayor, entre 40 y 50 mil, porque muchos no quieren o no pueden ser contados.",
+"src": "INE, «Censo 2024: personas en situación de calle…», 28 de agosto de 2025: https://www.ine.gob.cl/sala-de-prensa/prensa/general/noticia/2025/08/28/censo-2024-personas-en-situaci%C3%B3n-de-calle-tienen-baja-escolaridad-en-su-mayor%C3%ADa-son-hombres-y-su-edad-promedio-llega-a-los-43-a%C3%B1os · 24 Horas, Informe Especial: https://www.24horas.cl/informe-especial/data/gobierno-20-mil-personas-en-situacion-de-calle"
+},
+{
+"k": "dato",
+"d": "21.750",
+"h": "personas en situación de calle contó el Censo 2024.",
+"src": "INE."
+},
+{
+"k": "p",
+"h": "Nadie llega a la calle por una sola razón. Casi siempre se suman pérdidas: un trabajo, una pareja, la familia, la salud mental, el consumo de alcohol o drogas, una salida de la cárcel o de una residencia sin red. La calle es el final de una cadena de vínculos que se fueron cortando."
+},
+{
+"k": "h",
+"h": "De dónde viene la idea de Vivienda Primero"
+},
+{
+"k": "p",
+"h": "En 1992, el psicólogo Sam Tsemberis trabajaba en Nueva York con personas que vivían en la calle y tenían enfermedades mentales graves. El sistema les ofrecía una «escalera»: primero tratamiento y sobriedad, después un albergue, después una vivienda transitoria y, al final, si cumplían todo, una casa. Muy pocos llegaban arriba. Tsemberis hizo lo contrario: les ofreció una vivienda de inmediato, sin condiciones, y un equipo que los acompañaba en su casa.",
+"src": "Sam Tsemberis, «Housing First: The Pathways Model to End Homelessness for People with Mental Illness and Addiction», 2010: https://openlibrary.org/works/OL25165176W"
+},
+{
+"k": "q",
+"h": "La solución a la falta de vivienda es la vivienda. Los servicios son opcionales, la vivienda no",
+"who": "Sam Tsemberis, citado por el diario El Día"
+},
+{
+"k": "h",
+"h": "La evidencia más fuerte"
+},
+{
+"k": "p",
+"h": "En 2004, Tsemberis y su equipo publicaron los resultados de un ensayo aleatorio con 225 personas en situación de calle con enfermedad mental. Quienes recibieron primero la vivienda pasaron mucho más tiempo con un techo estable que quienes siguieron el modelo de escalera, y su consumo de alcohol y drogas no aumentó.",
+"src": "Sam Tsemberis, Leyla Gulcur y Maria Nakae, «Housing First, Consumer Choice, and Harm Reduction for Homeless Individuals With a Dual Diagnosis», American Journal of Public Health, 2004: https://doi.org/10.2105/AJPH.94.4.651"
+},
+{
+"k": "p",
+"h": "Después vinieron estudios más grandes. En Canadá, el proyecto At Home/Chez Soi siguió durante dos años a más de dos mil personas en cinco ciudades, y en Toronto mostró que quienes recibían Vivienda Primero pasaban mucho más tiempo en una vivienda estable que quienes recibían la atención habitual.",
+"src": "Vicky Stergiopoulos y otros, «Effect of Scattered-Site Housing Using Rent Supplements and Intensive Case Management on Housing Stability Among Homeless Adults With Mental Illness», JAMA, 2015: https://doi.org/10.1001/jama.2015.1163"
+},
+{
+"k": "p",
+"h": "Finlandia convirtió la idea en política nacional en 2008 y es hoy el único país de Europa donde la cantidad de personas en la calle viene bajando de forma sostenida.",
+"src": "Y-Foundation (Finlandia), «Housing First»: https://ysaatio.fi/en/housing-first/"
+},
+{
+"k": "h",
+"h": "Por qué la vivienda es el comienzo"
+},
+{
+"k": "p",
+"h": "Quien vive en la calle gasta cada día en sobrevivir: dónde dormir, qué comer, cómo cuidar sus cosas, cómo protegerse. Con esa urgencia es casi imposible sostener un tratamiento o buscar trabajo. Una casa da lo que la calle quita: descanso, privacidad, una dirección, un lugar donde guardar los remedios. Desde ahí recién es posible lo demás."
+},
+{
+"k": "p",
+"h": "Pero la casa sola no basta. Vivienda Primero funciona porque un equipo acompaña a cada persona: la visita, la ayuda a pagar las cuentas, a reencontrarse con su familia, a ir al médico, a conocer a los vecinos. Por eso los investigadores chilenos advierten que, sin trabajo, salud mental y redes alrededor, la vivienda puede no sostenerse en el tiempo.",
+"src": "«Vivienda Primero en Chile», Cuestión Urbana, Universidad de Buenos Aires: https://publicaciones.sociales.uba.ar/index.php/cuestionurbana/article/download/9022/7613"
+},
+{
+"k": "h",
+"h": "Qué ha pasado en Chile"
+},
+{
+"k": "p",
+"h": "Vivienda Primero comenzó en Chile en 2019, financiado por el Ministerio de Desarrollo Social y ejecutado por organizaciones como el Hogar de Cristo, con 27 cupos para personas mayores de 50 años con largos años en la calle. En noviembre de 2026 beneficiaba a casi mil personas. En 2021, el 94% de quienes entraron se mantenía en su vivienda seis meses después, según el monitoreo de la Dipres.",
+"src": "24 Horas, TVN, «Vivienda primero: la vida después de la calle», noviembre de 2026: https://www.youtube.com/watch?v=nEx8H4GoFb4 · Dipres, informe de monitoreo 2021, citado en la Revista Estado, Gobierno y Gestión Pública: https://revistaeggp.uchile.cl/index.php/REGP/article/download/78990/80949/331713"
+},
+{
+"k": "p",
+"h": "Raúl Funes, de 57 años, es uno de ellos. Vivió en la calle y luego tres años en una hospedería del Hogar de Cristo en Coquimbo. Hoy vive en un departamento frente al mar y responde a quienes creen que es un regalo: «Esto no es un premio, es dignidad. Vivir aquí exige disciplina».",
+"src": "diario El Día, en Meganoticias, 25 de julio de 2025: https://www.meganoticias.cl/nacional/493345-hombre-paso-de-vivir-en-ruco-a-departamento-vista-al-mar-gracias-programa-de-gobierno-vivienda-primero-brk-25-07-2025.html"
+},
+{
+"k": "q",
+"h": "Esto no es un premio, es dignidad",
+"who": "Raúl Funes"
+},
+{
+"k": "h",
+"h": "Qué significa para Chile hoy"
+},
+{
+"k": "p",
+"h": "Mil cupos para más de 21 mil personas muestran el tamaño de la brecha. Mientras tanto, la calle sigue siendo el lugar donde muchas personas pasan años: aeropuertos, plazas, bajo puentes. Lo que pasa en el aeropuerto de Santiago no es nuevo; aparece ahí porque es un lugar visible, con baños, calefacción y asientos.",
+"src": "El Mercurio, 12 de diciembre de 2026."
+},
+{
+"k": "p",
+"h": "La evidencia dice que lo que saca a alguien de la calle es una casa con compañía, no un desalojo. Esa compañía no la hace solo el Estado: la hacen equipos, voluntarios de rutas nocturnas que conocen a cada persona por su nombre, vecinos que avisan a tiempo y comunidades que aceptan que alguien que vivió en la calle sea su vecino."
+}
+],
+"mas": [
+{
+"tipo": "Video",
+"t": "Vivienda primero: la vida después de la calle",
+"a": "— 24 Horas, TVN",
+"y": "2026, 8 min, en español",
+"d": "Un reportaje reciente sobre cómo es empezar de nuevo después de años en la calle y cómo funciona el programa en Chile.",
+"u": "https://www.youtube.com/watch?v=nEx8H4GoFb4"
+},
+{
+"tipo": "Video",
+"t": "Testimonio de José Luis, participante del programa Vivienda Primero en Osorno",
+"a": "— Hogar de Cristo",
+"y": "2024, 4 min, en español",
+"d": "Un participante cuenta qué cambió cuando tuvo una casa.",
+"u": "https://www.youtube.com/watch?v=6zCgHfgQM00"
+},
+{
+"tipo": "Video",
+"t": "Housing First: Sam Tsemberis at TEDxMosesBrownSchool",
+"a": "— TEDx",
+"y": "2012, 11 min, en inglés",
+"d": "El creador del modelo explica por qué funciona dar primero la vivienda.",
+"u": "https://www.youtube.com/watch?v=HsFHV-McdPo"
+},
+{
+"tipo": "Libro",
+"t": "Housing First",
+"a": "— Sam Tsemberis",
+"y": "2010",
+"d": "El manual del modelo, escrito por su creador.",
+"u": "https://openlibrary.org/works/OL25165176W"
+},
+{
+"tipo": "Estudio",
+"t": "Housing First, Consumer Choice, and Harm Reduction for Homeless Individuals With a Dual Diagnosis",
+"a": "— Sam Tsemberis y otros",
+"y": "2004",
+"d": "El ensayo que mostró que dar primero la vivienda funciona mejor que el modelo de escalera.",
+"u": "https://doi.org/10.2105/AJPH.94.4.651"
+},
+{
+"tipo": "Estudio",
+"t": "Effect of Scattered-Site Housing… Among Homeless Adults With Mental Illness",
+"a": "— Vicky Stergiopoulos y otros",
+"y": "2015",
+"d": "Los resultados del gran experimento canadiense en Toronto.",
+"u": "https://doi.org/10.1001/jama.2015.1163"
+}
+],
+"tags": [
+"#situaciondecalle",
+"#dignidad",
+"#viviendaprimero",
+"#voluntariado",
+"#rutacalle",
+"#historias",
+"#housingfirst",
+"#pobreza",
+"#saludmental",
+"#vivienda"
+],
+"historia": {
+"p": [
+"Raúl Funes tiene 57 años. En la galería de Coquimbo Unido lo conocen como «el viejo de los globos». Vivió en la calle y después pasó tres años en la Hospedería del Hogar de Cristo en Coquimbo. Cuenta que una caída lo cambió: «Caí de un andamio, me quebré la columna y pensé que no tenía siete vidas. Desde entonces, cambié», y dejó el alcohol y las drogas. En 2025 fue uno de los primeros veinte hombres de Vivienda Primero en la región: hoy vive en un departamento con vista al mar en la Avenida del Mar. Sabe lo que algunos piensan: «Algunos dirán “manso premio para esos torrantes”, pero esto no es un premio, es dignidad. Vivir aquí exige disciplina»."
+],
+"src": "diario El Día, citado por Meganoticias, «Hombre pasó de vivir en ruco a departamento con vista al mar», 25 de julio de 2025: https://www.meganoticias.cl/nacional/493345-hombre-paso-de-vivir-en-ruco-a-departamento-vista-al-mar-gracias-programa-de-gobierno-vivienda-primero-brk-25-07-2025.html",
+"extra": ""
+},
+"ideas": [
+"Saluda y pregunta el nombre.",
+"Guarda el Fono Calle: 800 104 777.",
+"Súmate a una ruta nocturna.",
+"Hazte socio de un programa de vivienda."
+],
+"quePaso": [
+"El Mercurio informó el 12 de diciembre de 2026 que personas en situación de calle viven en «rucos» en distintos puntos del aeropuerto de Santiago, en Pudahuel. Según la concesionaria, hasta esa semana había 21 personas que pernoctaban habitualmente en el recinto; otras 14 fueron derivadas a instituciones o viviendas transitorias o se fueron del país, y otras 43 fueron contadas pero no volvieron a ser encontradas. Manuel Valencia, subgerente de Comunicaciones del aeropuerto, explicó que el terminal es un espacio de uso público, «equivalente a una calle o una plaza», que dormir ahí no es delito y que la permanencia de personas en situación de calle «ha ido creciendo en los últimos años»; según el relato de ellas mismas, llegaron atraídas por los baños, la calefacción y los asientos, y por los recorridos de transporte público que existen desde 2023.",
+"La concesionaria dice que hace dos años trabaja con una fundación en un «catastro dinámico» de los casos, sus perfiles e historias, para pedir soluciones de vivienda y derivaciones a salud mental y otros programas, y reconoce que «la solución de fondo para esta situación va más allá del retiro y pasa por abordar las causas de base». Al mismo tiempo pide revisar experiencias de otros países que dan más facultades a la policía para retirar a las personas, y el MOP avanza en una mesa de trabajo con la DGAC y Carabineros con ese fin."
+],
+"origen": "El Mercurio, Cuerpo C, pág. 8, «“Rucos” en aeropuerto: concesionaria admite preocupación por “el riesgo de seguridad”», Javier Piñeiro D., 12 de diciembre de 2026.",
+"iso": "2026-12-12"
+},
+{
+"id": "escuela-sin-muros",
+"post": "escuela-sin-muros-2026-12-12",
+"fecha": "Sábado 12 de diciembre",
+"doc": "261212 Escuela en la naturaleza",
+"area": "educacion",
+"areas": [
+"educacion",
+"ambiente",
+"ninez"
+],
+"kw": [
+"naturaleza",
+"educación",
+"escuela",
+"jóvenes",
+"ambiental",
+"aire libre",
+"oficio",
+"patagonia"
+],
+"titulo": "Una escuela sin muros",
+"img": "https://images.pexels.com/photos/5036668/pexels-photo-5036668.jpeg?auto=compress&cs=tinysrgb&w=1600",
+"img2": "https://images.pexels.com/photos/36652538/pexels-photo-36652538.jpeg?auto=compress&cs=tinysrgb&w=1600",
+"img3": "https://images.pexels.com/photos/33683227/pexels-photo-33683227.jpeg?auto=compress&cs=tinysrgb&w=1600",
+"orgs": [
+{
+"n": "Fundación Nativos",
+"d": "Desde 2015 en Aysén: Parque Escuela Kaikén, al norte de Coyhaique, con experiencias de dos a seis días para cursos, planes integrales para escuelas públicas y la propuesta de convertir reservas y patios en lugares de aprendizaje. Se puede llevar una experiencia a un curso o escuela, o apoyar como socio. Aysén.",
+"w": "https://www.somosnativos.cl"
+},
+{
+"n": "Fundación Kreen",
+"d": "Conserva la cuenca del río Cuervo, en el fiordo de Aysén, y trabaja con escuelas de la región en educación ambiental con el programa «Escuelas que cuidan». Aysén.",
+"w": "https://www.fundacionkreen.cl"
+}
+],
+"bajada": "Los niños pasan cada vez más horas frente a pantallas y menos al aire libre, incluso en las regiones con los paisajes más imponentes de Chile. Qué ha descubierto la ciencia sobre la naturaleza, la atención y el aprendizaje, y qué muestran las escuelas que han decidido salir de la sala.",
+"noticia": "Una escuela sin muros en Aysén: cuatro días sin celular en la Patagonia para aprender lo que la sala de clases no enseña",
+"blocks": [
+{
+"k": "p",
+"h": "El 12 de diciembre de 2026, la revista Sábado de El Mercurio contó cómo estudiantes de liceos públicos de Coyhaique pasan cuatro días sin celular en el Parque Escuela de la Fundación Nativos: hacen su pan, tallan madera y caminan siete horas hasta una laguna. Sus profesores ven cambios: un estudiante retraído que empieza a participar, jóvenes que por primera vez están en silencio. La pregunta de fondo es por qué estar en la naturaleza cambia la forma en que un niño aprende y se siente.",
+"src": "El Mercurio, revista Sábado, «La escuela que cambia la sala de clases por la naturaleza», Antonia Domeyko, 12 de diciembre de 2026."
+},
+{
+"k": "q",
+"h": "Acá Joseph puede ser un niño",
+"who": "un guía de la Fundación Nativos, sobre un estudiante de 14 años"
+},
+{
+"k": "h",
+"h": "De dónde viene la idea"
+},
+{
+"k": "p",
+"h": "La intuición de que se aprende con el cuerpo y en el mundo es antigua: está en Rousseau, en Montessori y en las escuelas al aire libre que se abrieron en Europa a comienzos del siglo XX para niños con tuberculosis. En Chile, el filósofo Gastón Soublette ha defendido por décadas la sabiduría de la vida campesina y el vínculo con la tierra; su nieto, Cristián Fernández, tomó de él ejercicios como la caminata del silencio.",
+"src": "El Mercurio, revista Sábado, 12 de diciembre de 2026 · Diario Financiero, «La Escuela Parque que impulsa el nieto de Gastón Soublette»: https://www.df.cl/df-mas/coffee-break/la-escuela-parque-que-impulsa-el-nieto-de-gaston-soublette"
+},
+{
+"k": "p",
+"h": "En 2005, el periodista estadounidense Richard Louv le puso nombre a lo que veía en las familias: «trastorno por déficit de naturaleza». No es un diagnóstico médico, sino una forma de describir lo que pierden los niños que crecen casi sin contacto con el mundo natural: menos juego libre, menos movimiento, más dificultad para concentrarse y para estar solos con sus pensamientos.",
+"src": "Richard Louv, «Last Child in the Woods», 2005: https://openlibrary.org/works/OL2110114W"
+},
+{
+"k": "h",
+"h": "Qué pasa en la mente"
+},
+{
+"k": "p",
+"h": "En los años ochenta y noventa, los psicólogos Rachel y Stephen Kaplan, de la Universidad de Míchigan, propusieron la teoría de la restauración de la atención. Distinguieron dos tipos de atención: la que exige esfuerzo, como la de una clase o una pantalla, y que se agota; y una atención suave, que despiertan el movimiento de las hojas o el agua, y que permite que la primera descanse. Por eso, decían, después de un rato en la naturaleza cuesta menos concentrarse.",
+"src": "Stephen Kaplan, «The restorative benefits of nature: Toward an integrative framework», Journal of Environmental Psychology, 1995: https://doi.org/10.1016/0272-4944(95)90001-2"
+},
+{
+"k": "p",
+"h": "A eso se suma lo que pasa con el estrés: caminar en un bosque baja la tensión, y moverse, cocinar o tallar con las manos ocupa el cuerpo de una forma que la sala de clases casi nunca permite."
+},
+{
+"k": "h",
+"h": "La evidencia más fuerte"
+},
+{
+"k": "p",
+"h": "En 2019, Ming Kuo, Matthew Barnes y Catherine Jordan, de la Universidad de Illinois, revisaron decenas de estudios sobre naturaleza y aprendizaje. Encontraron que el contacto con la naturaleza mejora la atención, reduce el estrés, aumenta la autodisciplina y la motivación, y mejora el clima entre compañeros. En varios estudios con grupos de comparación, las señales apuntaban a una relación de causa y efecto, no solo a una coincidencia.",
+"src": "Ming Kuo, Matthew Barnes y Catherine Jordan, «Do Experiences With Nature Promote Learning? Converging Evidence of a Cause-and-Effect Relationship», Frontiers in Psychology, 2019: https://doi.org/10.3389/fpsyg.2019.00305"
+},
+{
+"k": "p",
+"h": "Antes, en 1997, John Hattie, Herbert Marsh y sus colegas habían analizado 96 estudios de programas de aventura al aire libre, como Outward Bound. Encontraron efectos positivos en el autoconcepto, el liderazgo y las habilidades personales, y algo poco común en educación: esos efectos no se apagaban con el tiempo, sino que crecían en los meses siguientes.",
+"src": "John Hattie y otros, «Adventure Education and Outward Bound: Out-of-Class Experiences That Make a Lasting Difference», Review of Educational Research, 1997: https://doi.org/10.3102/00346543067001043"
+},
+{
+"k": "h",
+"h": "Por qué la situación actual no alcanza"
+},
+{
+"k": "p",
+"h": "En Chile, solo el 26,4% de los niños y adolescentes de 5 a 17 años es físicamente activo, frente al 44,9% de los adultos, y los escolares pasan en promedio más de tres horas diarias frente a una pantalla.",
+"src": "Encuesta Nacional de Actividad Física y Deporte 2024, en El Desconcierto, 21 de mayo de 2025: https://eldesconcierto.cl/2025/05/21/actividad-fisica-al-debe-en-chile · Universidad del Desarrollo, Policy Brief 26, agosto de 2025: https://educacion.udd.cl/files/2025/08/policy-brief-26.pdf"
+},
+{
+"k": "dato",
+"d": "26,4%",
+"h": "de los niños y adolescentes en Chile es físicamente activo.",
+"src": "Encuesta Nacional de Actividad Física y Deporte 2024."
+},
+{
+"k": "p",
+"h": "Vivir cerca de la naturaleza no garantiza estar en ella. En Aysén, muchos estudiantes viven lejos de sus familias en residencias para poder ir al liceo y, según el SLEP de la región, crecen con soledad y pocas oportunidades. A pocos kilómetros de bosques y lagunas, la mayoría nunca había caminado por ellos.",
+"src": "El Mercurio, revista Sábado, 12 de diciembre de 2026."
+},
+{
+"k": "h",
+"h": "Qué marca la diferencia"
+},
+{
+"k": "p",
+"h": "La evidencia y la experiencia de Nativos coinciden en algunos elementos: tiempo suficiente (no una tarde, sino varios días), desafíos reales que los jóvenes resuelven en grupo, trabajo con las manos y adultos que acompañan sin apurar. La idea no es reemplazar la escuela, sino que la escuela incluya la experiencia: Nativos trabaja con planes integrales durante todo el año en cuatro establecimientos públicos de Aysén, y la Escuela Pública de Valle Simpson incorporó los oficios y el territorio a su currículum.",
+"src": "Fundación Nativos: https://www.somosnativos.cl · El Mercurio, revista Sábado, 12 de diciembre de 2026."
+},
+{
+"k": "p",
+"h": "+1.500 estudiantes han vivido una Experiencia Nativa en el Parque Escuela Kaikén.",
+"src": "Fundación Nativos, 2026."
+},
+{
+"k": "p",
+"h": "No hace falta la Patagonia para empezar. Un patio con árboles, una plaza, un cerro cercano o un huerto escolar abren la misma puerta, si hay adultos dispuestos a salir con los niños y a dejar el celular en el bolsillo."
+},
+{
+"k": "h",
+"h": "Qué significa para Chile hoy"
+},
+{
+"k": "p",
+"h": "Chile discute cómo recuperar la asistencia escolar y la salud mental de sus estudiantes. En 2026, el 47% de los escolares tiene ausentismo crónico, y la mayoría de quienes dejan el colegio lo tuvo antes. Una escuela a la que los jóvenes quieren ir, con experiencias que los mueven, es parte de la respuesta.",
+"src": "Rebeca Molina, Fundación Presente, carta en La Tercera, 11 de diciembre de 2026: https://www.latercera.com/cartas-al-director/noticia/la-sociedad-frente-a-la-desercion-escolar/"
+},
+{
+"k": "q",
+"h": "Yo nunca he estado en silencio, el silencio me hizo pensar",
+"who": "un joven después de una caminata con Nativos, citado por Cristián Fernández"
+}
+],
+"mas": [
+{
+"tipo": "Video",
+"t": "Los Parques Escuela, un sello que está germinando en la Patagonia",
+"a": "— Cristián Fernández, Ladera Sur",
+"y": "2024, 11 min, en español",
+"d": "El fundador de Nativos explica la idea de un parque que funcione como escuela para su territorio.",
+"u": "https://www.youtube.com/watch?v=8UKpFZHT5_U"
+},
+{
+"tipo": "Video",
+"t": "Experiencias Nativas 2025",
+"a": "— Fundación Nativos",
+"y": "2025, 8 min, en español",
+"d": "El registro del año de trabajo con el SLEP de Aysén en el Parque Escuela Kaikén.",
+"u": "https://www.youtube.com/watch?v=whzkOwmgEtk"
+},
+{
+"tipo": "Video",
+"t": "Author Richard Louv Answers 5 Questions About Nature-Deficit Disorder",
+"a": "— Richard Louv",
+"y": "2021, 17 min, en inglés",
+"d": "El autor que nombró el déficit de naturaleza explica por qué los niños necesitan el mundo natural.",
+"u": "https://www.youtube.com/watch?v=jw8Loaw4g8A"
+},
+{
+"tipo": "Libro",
+"t": "Last Child in the Woods",
+"a": "— Richard Louv",
+"y": "2005",
+"d": "El libro que instaló la pregunta por una infancia sin naturaleza.",
+"u": "https://openlibrary.org/works/OL2110114W"
+},
+{
+"tipo": "Estudio",
+"t": "Do Experiences With Nature Promote Learning?",
+"a": "— Ming Kuo y otros",
+"y": "2019",
+"d": "La revisión más citada sobre naturaleza y aprendizaje.",
+"u": "https://doi.org/10.3389/fpsyg.2019.00305"
+},
+{
+"tipo": "Estudio",
+"t": "Adventure Education and Outward Bound",
+"a": "— John Hattie y otros",
+"y": "1997",
+"d": "El metaanálisis que mostró efectos duraderos de las experiencias de aventura.",
+"u": "https://doi.org/10.3102/00346543067001043"
+}
+],
+"tags": [
+"#naturaleza",
+"#educacion",
+"#aysen",
+"#patagonia",
+"#jovenes",
+"#historias",
+"#pantallas",
+"#aprendizaje",
+"#escuelapublica",
+"#oficios",
+"#saludmental"
+],
+"historia": {
+"p": [
+"Cristián Fernández Soublette se crió aprendiendo en su casa, con su madre como profesora. Cuando entró a un colegio grande y tradicional en Santiago vivió lo que llama «un trauma pedagógico»: «Pasar de 40 compañeros a 600 estudiantes. Horario, timbre, uniforme. Fue difícil, tuve crisis de pánico». A los 21 años empezó a llevar a jóvenes, hijos de mujeres de un taller contra la violencia intrafamiliar en Quilicura, a acampar dos semanas al Parque Kaikén. Hacían una caminata del silencio de dos horas; después, algunos decían: «Yo nunca he estado en silencio, el silencio me hizo pensar». «Hasta el día de hoy hablo con esos cabros», cuenta. En el reportaje aparece también Joseph (nombre cambiado), un estudiante de 14 años que llegó de Haití a los diez y aprendió a leer y escribir en Aysén; su profesora dice que al principio era «súper retraído» y hoy le va mejor en el colegio. Uno de los guías resume: «Acá Joseph puede ser un niño».",
+"Antes de publicar el post 3, avisar a Cristián Fernández (Fundación Nativos). Joseph es menor de edad y su nombre está cambiado: no usar su foto ni más detalles que los del reportaje."
+],
+"src": "El Mercurio, revista Sábado, «La escuela que cambia la sala de clases por la naturaleza», Antonia Domeyko, 12 de diciembre de 2026.",
+"extra": ""
+},
+"ideas": [
+"Sal a caminar sin el celular.",
+"Enséñale un oficio a alguien joven.",
+"Acompaña como guía en salidas escolares.",
+"Apoya becas para experiencias en la naturaleza."
+],
+"quePaso": [
+"La revista Sábado de El Mercurio publicó el 12 de diciembre de 2026 el reportaje «La escuela que cambia la sala de clases por la naturaleza», de Antonia Domeyko. Cuenta cómo estudiantes de séptimo básico a primero medio de liceos públicos de Coyhaique pasan cuatro días en el refugio del Parque Escuela de la Fundación Nativos, en el Parque Kaikén, unas 3.500 hectáreas de bosque al norte de la ciudad: sin celular ni señal, hacen su pan, cocinan, cortan leña, tallan madera, bordan, trabajan la arcilla y caminan siete horas hasta una laguna. Muchos viven en residencias familiares en Coyhaique para poder estudiar, lejos de sus familias rurales; algunos tienen autismo, discapacidad intelectual o déficit atencional, y otros han vivido violencia o consumo de drogas.",
+"Detrás está Cristián Fernández Soublette, arquitecto de 33 años y nieto de Gastón Soublette, que fundó Nativos en 2017 con Rodrigo Matus. Según el reportaje, por el parque han pasado mil quinientos niños y adolescentes, y desde hace dos años trabajan con el Servicio Local de Educación Pública (SLEP) de Aysén en cuatro establecimientos, con más de 700 estudiantes. Viviana Olivos, jefa de gabinete del SLEP, dice que los jóvenes de la región viven «con mucha soledad y falta de oportunidades». El SLEP y la fundación lanzan un proyecto en la Escuela Pública de Valle Simpson, que incorporó las experiencias en la naturaleza y los oficios al currículum."
+],
+"origen": "El Mercurio, revista Sábado, «La escuela que cambia la sala de clases por la naturaleza», Antonia Domeyko, 12 de diciembre de 2026.",
+"iso": "2026-12-12"
+},
 {
 "id": "calle-con-gente",
 "post": "calle-con-gente-2026-12-11",
