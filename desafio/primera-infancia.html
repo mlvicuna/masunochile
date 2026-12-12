@@ -22,6 +22,9 @@ a{color:inherit}
 .ruta{font:600 14px/1.4 var(--f-ui); color:var(--gris); margin:0 0 22px}
 .ruta a{text-decoration:none; color:var(--oscuro)}
 h1{font:800 clamp(38px,5.2vw,60px)/1.05 var(--f-ui); letter-spacing:-.025em; margin:0 0 26px; text-wrap:balance}
+.ir{margin:-8px 0 8px}
+.ir a{font:700 16px/1.3 var(--f-ui); color:var(--coral-txt); text-decoration:underline; text-underline-offset:4px; text-decoration-thickness:2px}
+.ir a:hover{color:var(--negro)}
 .entrada{font:400 clamp(21px,2vw,24px)/1.5 var(--f-texto); color:#2b2824; margin:0 0 28px}
 .meta{font:500 14px/1.5 var(--f-ui); color:var(--gris); margin:0; padding-top:18px; border-top:1px solid var(--linea)}
 figure.foto{margin:0 auto 12px; max-width:1100px; padding:0 22px}
@@ -88,14 +91,17 @@ blockquote footer{font:500 14px/1.45 var(--f-ui); color:var(--gris)}
 .recurso h3 a{text-decoration:none} .recurso h3 a:hover{text-decoration:underline}
 .recurso .autor{font:500 15px/1.4 var(--f-ui); margin:0 0 10px}
 .recurso p.r{font-size:18px; margin:0}
-.orgs{margin-top:8px}
-.orgs a{display:flex; gap:18px; align-items:flex-start; padding:22px 0; border-bottom:1px solid var(--linea); text-decoration:none}
-.orgs a:first-child{border-top:2px solid var(--negro)}
-.orgs img{width:44px; height:44px; border-radius:50%; background:#fff; border:1px solid var(--linea); padding:8px; flex:none}
-.orgs h3{font:700 20px/1.3 var(--f-ui); margin:0 0 4px}
-.orgs p{font-size:18px; margin:0 0 6px}
+.orgs{margin-top:20px; display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px}
+.orgs a{display:flex; flex-direction:column; gap:12px; padding:22px 22px 20px; background:#fff; border:1px solid var(--linea); border-top:3px solid var(--oscuro); text-decoration:none; color:inherit; transition:border-color .2s}
+.orgs img{width:48px; height:48px; border-radius:50%; background:#fff; border:1px solid var(--linea); padding:9px; flex:none}
+.orgs a>div{display:flex; flex-direction:column; flex:1}
+.orgs h3{font:700 19px/1.25 var(--f-ui); margin:0 0 6px}
+.orgs p{font-size:17px; line-height:1.45; margin:0 0 14px; flex:1}
 .orgs span{font:600 14px/1 var(--f-ui); color:var(--coral-txt)}
+.orgs a:hover{border-top-color:var(--coral)}
 .orgs a:hover h4{text-decoration:underline}
+.orgs a:focus-visible{outline:3px solid var(--coral); outline-offset:2px}
+@media (max-width:560px){.orgs{grid-template-columns:1fr}}
 .video{position:relative; aspect-ratio:16/9; background:#000; margin:0 0 16px}
 .video iframe{position:absolute; inset:0; width:100%; height:100%; border:0}
 .recurso.lectura{display:flex; gap:20px; align-items:flex-start}
@@ -121,6 +127,7 @@ blockquote footer{font:500 14px/1.45 var(--f-ui); color:var(--gris)}
   <p class="ruta"><a href="../#/area/ninez">Niñez y juventud</a> · Desafío</p>
   <h1>Primera infancia y crianza</h1>
   <p class="entrada">Lo que vive un niño en sus primeros seis años marca cómo aprende, cómo se relaciona y cómo enfrenta las dificultades el resto de su vida. En Chile, la mayor parte de esa crianza recae en las madres, muchas veces con poca ayuda. Una familia que cría acompañada cría mejor, y esa compañía puede venir de muchos lados.</p>
+  <p class="ir"><a href="#p3">Qué puedes hacer</a></p>
 </div>
 
 <figure class="foto"><img src="https://images.unsplash.com/photo-1641867943064-51eb03c560b8?w=1800&q=72&auto=format&fit=crop" style="object-position:50% 40%" alt="Una madre mira de frente a su guagua"><figcaption>Las conversaciones de ida y vuelta con un adulto son las que más ayudan al desarrollo de una guagua.</figcaption></figure>
@@ -128,29 +135,28 @@ blockquote footer{font:500 14px/1.45 var(--f-ui); color:var(--gris)}
 <div class="col">
   <nav class="indice" aria-label="En este desafío"><p>En este desafío</p><ol>
     <li><a href="#p1">Lo que está pasando</a></li>
-    <li><a href="#p2">Lo que muestra la evidencia</a></li>
-    <li><a href="#p3">Por qué también es asunto tuyo</a></li>
-    <li><a href="#p4">Cómo hacerse cargo</a></li>
+    <li><a href="#p2">Por qué también es asunto tuyo</a></li>
+    <li><a href="#p3">Cómo hacerse cargo</a></li>
+    <li><a href="#p7">Organizaciones que trabajan en esto</a></li>
+    <li><a href="#p4">Lo que muestra la evidencia</a></li>
     <li><a href="#p5">Lo que todavía no sabemos</a></li>
     <li><a href="#p6">Para profundizar</a></li>
-    <li><a href="#p7">Organizaciones que trabajan en esto</a></li>
   </ol></nav>
 
   <section class="parte" id="p1">
     <h2><span class="n">1</span>Lo que está pasando</h2>
-    <h3>Cada vez menos niños</h3>
-    <p>En Chile nacen cada vez menos niños. En 2025 hubo 146.446 nacimientos, casi la mitad que en 1993, y la fecundidad bajó por primera vez de un hijo por mujer: 0,99. En casi la mitad de las comunas (45,1%) ya muere más gente de la que nace.<sup><a href="#n1">1</a></sup> Los niños que nacen hoy crecen en hogares más pequeños, con padres mayores (la edad promedio de las madres pasó de 27 a 30 años), y uno de cada cinco tiene una madre extranjera; en 2017 era uno de cada quince.<sup><a href="#n1">1</a></sup></p>
-    <h3>Los primeros años, los más pobres</h3>
-    <p>Menos hijos no significa que criar sea más fácil. Uno de cada cuatro niños de 0 a 3 años vive en pobreza por ingresos (25,7%), una proporción más alta que la del resto de la población (17,3%). La pobreza severa llega al 10% en ese tramo, frente al 6,1% del país.<sup><a href="#n2">2</a></sup> En los hogares donde una mujer cría sola, la pobreza llega al 39,8%, el doble que en los hogares con dos adultos,<sup><a href="#n3">3</a></sup> y sigue siendo la más alta incluso cuando ella tiene un trabajo formal.<sup><a href="#n4">4</a></sup></p>
+    <p>Son las tres de la mañana. Una mamá camina por el living con su guagua de dos meses en brazos, por cuarta vez en la noche. El papá entra a trabajar temprano y la abuela vive en otra región. En unas horas empieza otro día igual, y no tiene a quién pedirle que se quede una hora con la guagua para poder dormir.</p>
+    <p>Los primeros años de un niño son los que más lo marcan, y muchas veces se viven con muy poca ayuda alrededor. Lo que una familia puede darle a su hijo en esos años depende, en buena parte, de cuánto la sostienen otros.</p>
     <h3>Quién cría</h3>
-    <p>La crianza diaria recae sobre todo en las mujeres. Ellas dedican 4 horas y 57 minutos al día al trabajo doméstico y de cuidados sin pago; los hombres, 2 horas y 52 minutos. Entre los 25 y los 44 años, la edad en que más se cría, la diferencia es de dos horas y media. Sumando el trabajo pagado y el no pagado, una mujer con empleo trabaja casi 11 horas al día. La brecha se ha achicado: desde 2015, las mujeres redujeron en casi una hora su tiempo de trabajo no pagado.<sup><a href="#n5">5</a></sup></p>
-    <p>Desde 2011 la madre puede traspasar al padre hasta seis semanas del permiso postnatal. En 2024 lo usaron 175 padres, el 0,23% de los permisos, la misma proporción que en la primera década de la ley.<sup><a href="#n6">6</a></sup></p>
-    <h3>Las madres</h3>
-    <p>Alrededor de una de cada cinco madres tiene síntomas de depresión después del parto, y muchas no reciben tratamiento.<sup><a href="#n7">7</a></sup> Es más frecuente en los hogares con menos recursos.<sup><a href="#n8">8</a></sup> En los centros de salud públicos se aplica un cuestionario a las ocho semanas del parto para detectarla, pero una detección no siempre termina en una atención.<sup><a href="#n9">9</a></sup></p>
-    <h3>El desarrollo</h3>
-    <p>En los controles de salud públicos, a todos los niños se les evalúa el desarrollo a los 8, 18 y 36 meses. Entre 2017 y 2024, los niños derivados a apoyo por alteraciones del desarrollo pasaron de 46% a 56%. Parte de ese aumento puede deberse a que hoy se detecta mejor.<sup><a href="#n10">10</a></sup> Las brechas, en cambio, no se mueven: en vocabulario, el 34,1% de los niños más pobres tenía resultados sobre el promedio, frente al 56,4% de los más ricos, una diferencia que se mantuvo casi igual entre 2010 y 2024.<sup><a href="#n11">11</a></sup></p>
+    <p>La crianza diaria recae sobre todo en las mujeres. Entre los 25 y los 44 años, la edad en que más se cría, ellas dedican dos horas y media más que los hombres al trabajo doméstico y de cuidados sin pago, y una mujer con empleo, sumando todo, trabaja casi 11 horas al día.<sup><a href="#n5">5</a></sup> Desde 2011 la madre puede traspasar al padre hasta seis semanas del permiso postnatal. En 2024 lo usaron 175 padres, el 0,23% de los permisos.<sup><a href="#n6">6</a></sup></p>
+    <p>Alrededor de una de cada cinco madres tiene síntomas de depresión después del parto, y muchas no reciben tratamiento.<sup><a href="#n7">7</a></sup> Es más frecuente en los hogares con menos recursos.<sup><a href="#n8">8</a></sup> Muchas veces nadie lo nota, porque todas las preguntas son sobre la guagua.</p>
+    <h3>Menos niños, y más pobres</h3>
+    <p>En Chile nacen cada vez menos niños. En 2025 hubo 146.446 nacimientos, casi la mitad que en 1993, y la fecundidad bajó por primera vez de un hijo por mujer.<sup><a href="#n1">1</a></sup> Los niños que nacen crecen en hogares más pequeños, con menos hermanos y primos cerca.</p>
+    <p>Menos hijos no significa que criar sea más fácil. Uno de cada cuatro niños de 0 a 3 años vive en pobreza por ingresos (25,7%), más que el resto de la población (17,3%).<sup><a href="#n2">2</a></sup> En los hogares donde una mujer cría sola, la pobreza llega al 39,8%, el doble que en los hogares con dos adultos.<sup><a href="#n3">3</a></sup></p>
+    <h3>Lo que se juega en esos años</h3>
+    <p>A todos los niños se les evalúa el desarrollo en los controles de salud. Entre 2017 y 2024, los derivados a apoyo por alteraciones del desarrollo pasaron de 46% a 56%, en parte porque hoy se detecta mejor.<sup><a href="#n10">10</a></sup> Lo que no se mueve son las brechas: en vocabulario, el 34,1% de los niños más pobres tenía resultados sobre el promedio, frente al 56,4% de los más ricos, casi la misma diferencia que en 2010.<sup><a href="#n11">11</a></sup> Antes de entrar al colegio, unos niños ya llevan ventaja sobre otros.</p>
     <h3>La forma de corregir</h3>
-    <p>La forma de corregir a los niños sigue siendo dura. La última medición, de 2017, mostró que la mayoría de los niños de 5 a 12 años recibía algún tipo de disciplina violenta en su casa.<sup><a href="#n12">12</a></sup> Los más pequeños reciben más castigo físico: 35,5% entre los 5 y los 8 años, frente a 28,6% entre los 9 y los 12.<sup><a href="#n13">13</a></sup></p>
+    <p>La forma de corregir a los niños sigue siendo dura. La última medición mostró que la mayoría de los niños de 5 a 12 años recibía algún tipo de disciplina violenta en su casa, y los más chicos reciben más castigo físico.<sup><a href="#n12">12</a></sup><sup><a href="#n13">13</a></sup></p>
     <div class="grafico" role="img" aria-label="Niños de 5 a 12 años según disciplina recibida: castigo físico 32,5%, agresión psicológica 56,9%, algún método violento 62,5%">
       <h3>Niños de 5 a 12 años que reciben disciplina violenta en su casa</h3>
       <div class="barras tres">
@@ -160,35 +166,16 @@ blockquote footer{font:500 14px/1.45 var(--f-ui); color:var(--gris)}
       </div>
       <small>Encuesta Longitudinal de Primera Infancia 2017.<sup><a href="#n12">12</a></sup></small>
     </div>
-    <p>Los métodos más frecuentes son los gritos (53,9%), las palmadas (26,4%) y los insultos (18,9%). Solo un tercio de los niños (31,7%) recibe únicamente formas de corregir sin violencia.<sup><a href="#n14">14</a></sup> No es falta de cariño. Casi la mitad de los padres y madres (47%) cree que al menos una práctica violenta sirve para educar,<sup><a href="#n15">15</a></sup> y un estudio de UNICEF concluyó que muchos cuidadores no conocen otras formas de poner límites que funcionen.<sup><a href="#n16">16</a></sup></p>
-    <p>El entorno también pesa. El 31,4% de los hogares con niños se siente inseguro en su barrio.<sup><a href="#n17">17</a></sup> Criar con miedo a lo que pasa afuera también cansa.</p>
-  </section>
-
-  <section class="parte" id="p2">
-    <h2><span class="n">2</span>Lo que muestra la evidencia</h2>
-    <h3>Servir y devolver</h3>
-    <p>Los primeros años son el período en que el cerebro cambia más rápido. El Centro sobre el Niño en Desarrollo de la Universidad de Harvard llama «servir y devolver» a lo que más lo ayuda a formarse: la guagua balbucea, mira o apunta, y un adulto responde, nombra lo que ve y mira lo mismo.<sup><a href="#n18">18</a></sup> Un estudio con niños de 4 a 6 años encontró que lo que más se asocia al desarrollo del lenguaje no es la cantidad de palabras que escuchan, sino los turnos de conversación.<sup><a href="#n19">19</a></sup> Y en un ensayo en Estados Unidos, enseñar a los padres a conversar con sus guaguas aumentó esas conversaciones y mejoró el lenguaje de los niños meses después.<sup><a href="#n20">20</a></sup></p>
-    <p>Leer también ayuda, sobre todo si se conversa sobre el libro: preguntar qué pasa, dejar que el niño cuente, ampliar lo que dice. Los estudios muestran mejoras en el vocabulario de los niños pequeños,<sup><a href="#n21">21</a></sup> aunque más modestas que lo que se creía,<sup><a href="#n22">22</a></sup> y que dependen de hacerlo seguido y bien. En Chile, un programa que formó a educadoras de prekínder y kínder mejoró el clima de las salas, pero no alcanzó a cambiar el lenguaje de los niños.<sup><a href="#n23">23</a></sup></p>
-    <h3>El estrés que se acompaña</h3>
-    <p>Cuando un niño vive estrés fuerte y prolongado, como violencia, abandono o la depresión grave de quien lo cuida, sin un adulto que lo contenga, el estrés puede alterar su desarrollo. El mismo estrés se vuelve tolerable cuando hay alguien que acompaña.<sup><a href="#n24">24</a></sup> En Chile, los niños cuyas madres viven con más estrés muestran menor desarrollo, y los que reciben más estímulo en su casa, uno mejor.<sup><a href="#n25">25</a></sup> Una revisión de 75 estudios con más de 160 mil niños asoció las palmadas con 13 resultados negativos, como más agresividad y peor relación con los padres, y con ninguno positivo.<sup><a href="#n26">26</a></sup></p>
-    <h3>El vínculo</h3>
-    <p>El apego es la confianza de un niño en que un adulto estará ahí cuando tenga miedo, hambre o pena. Esa confianza le permite explorar, calmarse y pedir ayuda. Se forma con miles de respuestas diarias, sensibles y más o menos constantes, que no necesitan ser perfectas. Seis estudios chilenos encontraron apego seguro en entre el 51% y el 70% de los niños de familias comunes, y en menos de la mitad de los que vivían en cuidado alternativo o en situaciones de alto riesgo.<sup><a href="#n27">27</a></sup></p>
-    <p>Los estudios que han seguido a niños durante décadas muestran que lo que pasa en esos años pesa después. En Nueva Zelanda, el autocontrol de los niños predijo su salud, sus finanzas y sus problemas con la justicia a los 32 años, aun considerando su nivel socioeconómico.<sup><a href="#n28">28</a></sup> Son estudios que muestran asociaciones; la prueba de que cambiar la crianza cambia los resultados viene de los experimentos.</p>
-    <h3>La crianza se aprende</h3>
-    <p>Chile tiene pruebas de eso. El taller «Nadie es Perfecto», que se hace gratis en los centros de salud, se evaluó con un experimento en 162 centros. Tres años después, los hijos de las familias que asistieron tenían mejor vocabulario y mejor desarrollo socioemocional, y los padres usaban menos castigo. El efecto fue mayor en las familias con menos años de estudio.<sup><a href="#n29">29</a></sup></p>
-    <blockquote><p>El taller mejora las habilidades, reduce la violencia hacia los hijos como práctica de crianza y mejora el desarrollo del lenguaje.</p><footer>Paula Bedregal, Escuela de Salud Pública, Universidad Católica<sup><a href="#n29">29</a></sup></footer></blockquote>
-    <p>Otras experiencias apuntan a lo mismo. Filmar a un padre jugando con su hijo y mostrarle después los momentos en que respondió bien mejoró la sensibilidad de los cuidadores en doce ensayos.<sup><a href="#n30">30</a></sup> En un programa de diez visitas a familias en riesgo, el 52% de los niños terminó con apego seguro, frente al 33% de los que no participaron.<sup><a href="#n31">31</a></sup></p>
-    <h3>Cuidar a quien cría</h3>
-    <p>En un ensayo en Canadá, madres con alto riesgo de depresión posparto recibieron llamadas de otras madres voluntarias, capacitadas, que habían pasado por lo mismo. A las 12 semanas tenían síntomas de depresión el 14%, frente al 25% de las que no recibieron llamadas.<sup><a href="#n32">32</a></sup> En Pakistán, mujeres de la comunidad sin formación especializada acompañaron a madres deprimidas, y la depresión a los seis meses bajó de 53% a 23%.<sup><a href="#n33">33</a></sup> Acompañar a una madre no requiere ser psicólogo.</p>
+    <p>Lo más frecuente son los gritos (53,9%), las palmadas (26,4%) y los insultos (18,9%).<sup><a href="#n14">14</a></sup> No es falta de cariño. Casi la mitad de los padres y madres (47%) cree que al menos una práctica violenta sirve para educar,<sup><a href="#n15">15</a></sup> y un estudio de UNICEF concluyó que muchos cuidadores no conocen otras formas de poner límites que funcionen.<sup><a href="#n16">16</a></sup> Casi siempre, además, el grito llega cuando quien cría está agotado, y el 31,4% de los hogares con niños se siente inseguro en su barrio.<sup><a href="#n17">17</a></sup></p>
   </section>
 </div>
 
-<section class="parte tuyo" id="p3">
+<section class="parte tuyo" id="p2">
   <div class="col">
-    <h2><span class="n">3</span>Por qué también es asunto tuyo</h2>
-    <p>Un niño no se cría solo en su casa. Lo crían también los abuelos, los tíos, la vecina que lo cuida un rato, la educadora del jardín, los compañeros de trabajo de sus padres que entienden o no que hay que salir temprano. Cada uno de esos adultos puede conversar con él, contenerlo o hacerle la vida más fácil a quien lo cría.</p>
-    <p>Hoy muchos crían con poca red. Hay menos hermanos, menos primos y familias más lejos, y en cuatro de cada diez hogares con una madre sola el dinero no alcanza. Lo que falta en esos años, a veces, es simplemente otro adulto: alguien que lleve comida, que se quede una hora con la guagua para que la mamá duerma, que pregunte cómo está ella.</p>
-    <p>Y lo que pasa en esos años nos toca a todos. En Jamaica, un programa que en los años ochenta enseñó a madres a jugar y conversar con sus guaguas se siguió durante veinte años: esos niños, ya adultos, ganaban un 25% más que los que no participaron.<sup><a href="#n34">34</a></sup> En Rumania, los niños que pasaron de una institución a una familia antes de los dos años desarrollaron más apego seguro y un mejor desarrollo que los que siguieron internados.<sup><a href="#n35">35</a></sup> Un niño que crece acompañado es, después, un compañero de curso, un vecino y un trabajador distinto.</p>
+    <h2><span class="n">2</span>Por qué también es asunto tuyo</h2>
+    <p>Un niño no se cría solo en su casa. Lo crían también los abuelos, la vecina que lo cuida un rato, la educadora del jardín y los compañeros de trabajo de sus padres, que entienden o no que hay que salir temprano. Cada uno de esos adultos puede conversar con él, contenerlo o hacerle la vida más fácil a quien lo cría.</p>
+    <p>Hoy muchos crían con poca red. Hay menos hermanos, menos primos y familias más lejos. Lo que falta en esos años, a veces, es simplemente otro adulto: alguien que lleve comida, que se quede una hora con la guagua para que la mamá duerma, que pregunte cómo está ella. Quien lo hace no solo ayuda a esa familia. Para muchas personas, cuidar un rato a una guagua ajena es también la forma de sentirse parte de algo más grande que su propia vida.</p>
+    <p>Y lo que pasa en esos años nos toca a todos. En Jamaica, un programa que en los años ochenta enseñó a madres a jugar y conversar con sus guaguas se siguió durante veinte años: esos niños, ya adultos, ganaban un 25% más que los que no participaron.<sup><a href="#n34">34</a></sup> En Rumania, los niños que pasaron de una institución a una familia antes de los dos años lograron un mejor desarrollo que los que siguieron internados.<sup><a href="#n35">35</a></sup> Un niño que crece acompañado será, después, un compañero de curso, un vecino y un trabajador distinto.</p>
     <blockquote><p>La prevención de la violencia no puede recaer exclusivamente en las familias.</p><footer>Violet Speek-Warnery, representante de UNICEF en Chile<sup><a href="#n17">17</a></sup></footer></blockquote>
     <ul class="preguntas">
       <li>¿Conoces a alguien que acaba de tener una guagua? ¿Le has preguntado cómo está ella, y no solo la guagua?</li>
@@ -199,8 +186,8 @@ blockquote footer{font:500 14px/1.45 var(--f-ui); color:var(--gris)}
 </section>
 
 <div class="col">
-  <section class="parte" id="p4">
-    <h2><span class="n">4</span>Cómo hacerse cargo</h2>
+  <section class="parte" id="p3">
+    <h2><span class="n">3</span>Cómo hacerse cargo</h2>
     <p>Lo que más ayuda a un niño pequeño son interacciones simples y repetidas con adultos que lo miran, le responden y lo contienen. Y lo que más ayuda a esos adultos es no estar solos.</p>
     <div class="circulos">
       <div class="circulo">
@@ -236,8 +223,42 @@ blockquote footer{font:500 14px/1.45 var(--f-ui); color:var(--gris)}
     </div>
   </section>
 
+  <section class="parte" id="p7">
+    <h2><span class="n">4</span>Organizaciones que trabajan en esto</h2>
+    <p>Hay personas que ya están trabajando en esto. Conoce lo que hacen y, si quieres hacer más, súmate.</p>
+    <div class="orgs">
+      <a href="https://www.abrazame.cl"><img src="https://www.google.com/s2/favicons?domain=abrazame.cl&sz=64" alt=""><div><h3>Fundación Abrázame</h3><p>Voluntariado para acompañar a guaguas y niños que están solos en residencias y hospitales.</p><span>abrazame.cl</span></div></a>
+      <a href="https://www.fundacionmustakis.org"><img src="https://www.google.com/s2/favicons?domain=fundacionmustakis.org&sz=64" alt=""><div><h3>Fundación Mustakis</h3><p>Desarrollo integral de la infancia. Su Escuela de Cuentacuentos forma gratis a adultos para leer a niños.</p><span>fundacionmustakis.org</span></div></a>
+      <a href="https://leerparahablar.cl"><img src="https://www.google.com/s2/favicons?domain=leerparahablar.cl&sz=64" alt=""><div><h3>Leer para hablar</h3><p>Programa de la Universidad Católica que enseña a leer cuentos conversando para ampliar el lenguaje de los niños.</p><span>leerparahablar.cl</span></div></a>
+      <a href="https://www.integra.cl"><img src="https://www.google.com/s2/favicons?domain=integra.cl&sz=64" alt=""><div><h3>Fundación Integra</h3><p>Salas cuna y jardines infantiles gratuitos en todo el país. Opera el Fono Infancia.</p><span>integra.cl</span></div></a>
+      <a href="https://www.crececontigo.gob.cl"><img src="https://www.google.com/s2/favicons?domain=crececontigo.gob.cl&sz=64" alt=""><div><h3>Chile Crece Más</h3><p>Acompaña a las familias desde el embarazo, con controles, talleres de crianza como «Nadie es Perfecto» y apoyo al desarrollo infantil.</p><span>crececontigo.gob.cl</span></div></a>
+    </div>
+  </section>
+
+  <div class="ayuda">
+    <p><b>Si necesitas orientación en la crianza:</b> Fono Infancia, 800 200 818 (gratis, atendido por psicólogos). Si tú o alguien cercano tiene síntomas de depresión después del parto, Salud Responde, 600 360 7777, o consulta en tu centro de salud.</p>
+  </div>
+
+  <section class="parte" id="p4">
+    <h2><span class="n">5</span>Lo que muestra la evidencia</h2>
+    <h3>Servir y devolver</h3>
+    <p>Los primeros años son el período en que el cerebro cambia más rápido. El Centro sobre el Niño en Desarrollo de la Universidad de Harvard llama «servir y devolver» a lo que más lo ayuda a formarse: la guagua balbucea, mira o apunta, y un adulto responde, nombra lo que ve y mira lo mismo.<sup><a href="#n18">18</a></sup> Un estudio con niños de 4 a 6 años encontró que lo que más se asocia al desarrollo del lenguaje no es la cantidad de palabras que escuchan, sino los turnos de conversación.<sup><a href="#n19">19</a></sup> Y en un ensayo en Estados Unidos, enseñar a los padres a conversar con sus guaguas aumentó esas conversaciones y mejoró el lenguaje de los niños meses después.<sup><a href="#n20">20</a></sup></p>
+    <p>Leer también ayuda, sobre todo si se conversa sobre el libro: preguntar qué pasa, dejar que el niño cuente, ampliar lo que dice. Los estudios muestran mejoras en el vocabulario de los niños pequeños,<sup><a href="#n21">21</a></sup> aunque más modestas que lo que se creía,<sup><a href="#n22">22</a></sup> y que dependen de hacerlo seguido y bien. En Chile, un programa que formó a educadoras de prekínder y kínder mejoró el clima de las salas, pero no alcanzó a cambiar el lenguaje de los niños.<sup><a href="#n23">23</a></sup></p>
+    <h3>El estrés que se acompaña</h3>
+    <p>Cuando un niño vive estrés fuerte y prolongado, como violencia, abandono o la depresión grave de quien lo cuida, sin un adulto que lo contenga, el estrés puede alterar su desarrollo. El mismo estrés se vuelve tolerable cuando hay alguien que acompaña.<sup><a href="#n24">24</a></sup> En Chile, los niños cuyas madres viven con más estrés muestran menor desarrollo, y los que reciben más estímulo en su casa, uno mejor.<sup><a href="#n25">25</a></sup> Una revisión de 75 estudios con más de 160 mil niños asoció las palmadas con 13 resultados negativos, como más agresividad y peor relación con los padres, y con ninguno positivo.<sup><a href="#n26">26</a></sup></p>
+    <h3>El vínculo</h3>
+    <p>El apego es la confianza de un niño en que un adulto estará ahí cuando tenga miedo, hambre o pena. Esa confianza le permite explorar, calmarse y pedir ayuda. Se forma con miles de respuestas diarias, sensibles y más o menos constantes, que no necesitan ser perfectas. Seis estudios chilenos encontraron apego seguro en entre el 51% y el 70% de los niños de familias comunes, y en menos de la mitad de los que vivían en cuidado alternativo o en situaciones de alto riesgo.<sup><a href="#n27">27</a></sup></p>
+    <p>Los estudios que han seguido a niños durante décadas muestran que lo que pasa en esos años pesa después. En Nueva Zelanda, el autocontrol de los niños predijo su salud, sus finanzas y sus problemas con la justicia a los 32 años, aun considerando su nivel socioeconómico.<sup><a href="#n28">28</a></sup> Son estudios que muestran asociaciones; la prueba de que cambiar la crianza cambia los resultados viene de los experimentos.</p>
+    <h3>La crianza se aprende</h3>
+    <p>Chile tiene pruebas de eso. El taller «Nadie es Perfecto», que se hace gratis en los centros de salud, se evaluó con un experimento en 162 centros. Tres años después, los hijos de las familias que asistieron tenían mejor vocabulario y mejor desarrollo socioemocional, y los padres usaban menos castigo. El efecto fue mayor en las familias con menos años de estudio.<sup><a href="#n29">29</a></sup></p>
+    <blockquote><p>El taller mejora las habilidades, reduce la violencia hacia los hijos como práctica de crianza y mejora el desarrollo del lenguaje.</p><footer>Paula Bedregal, Escuela de Salud Pública, Universidad Católica<sup><a href="#n29">29</a></sup></footer></blockquote>
+    <p>Otras experiencias apuntan a lo mismo. Filmar a un padre jugando con su hijo y mostrarle después los momentos en que respondió bien mejoró la sensibilidad de los cuidadores en doce ensayos.<sup><a href="#n30">30</a></sup> En un programa de diez visitas a familias en riesgo, el 52% de los niños terminó con apego seguro, frente al 33% de los que no participaron.<sup><a href="#n31">31</a></sup></p>
+    <h3>Cuidar a quien cría</h3>
+    <p>En un ensayo en Canadá, madres con alto riesgo de depresión posparto recibieron llamadas de otras madres voluntarias, capacitadas, que habían pasado por lo mismo. A las 12 semanas tenían síntomas de depresión el 14%, frente al 25% de las que no recibieron llamadas.<sup><a href="#n32">32</a></sup> En Pakistán, mujeres de la comunidad sin formación especializada acompañaron a madres deprimidas, y la depresión a los seis meses bajó de 53% a 23%.<sup><a href="#n33">33</a></sup> Acompañar a una madre no requiere ser psicólogo.</p>
+  </section>
+
   <section class="parte" id="p5">
-    <h2><span class="n">5</span>Lo que todavía no sabemos</h2>
+    <h2><span class="n">6</span>Lo que todavía no sabemos</h2>
     <p>Chile no sabe hoy cómo está el desarrollo de los niños de 0 a 6 años. La Encuesta Longitudinal de Primera Infancia siguió a los mismos niños desde 2010, y en 2024 ya eran adolescentes. Los datos más recientes de desarrollo socioemocional y de disciplina en niños pequeños son de 2017,<sup><a href="#n10">10</a></sup> y la última medición nacional de rezago, de la misma época, encontró que el 28,2% de los niños de 7 meses a 4 años tenía algún rezago o retraso.<sup><a href="#n37">37</a></sup></p>
     <p>No existe una medición nacional del apego: las cifras vienen de estudios con grupos específicos.<sup><a href="#n27">27</a></sup> Las de depresión posparto van de 14% a 41% según el estudio, el momento y la forma de medir, y no hay datos sobre la depresión de los padres hombres.<sup><a href="#n38">38</a></sup> Tampoco se sabe cuánto tiempo de calidad, como leer, jugar o conversar, pasan los padres con sus hijos pequeños.</p>
     <p>Las cifras sobre castigo también se contradicen. Cuando se pregunta por conductas concretas, un tercio de los niños recibe castigo físico; cuando se pregunta a los padres por sus actitudes, casi ninguno dice haber golpeado a su hijo.<sup><a href="#n15">15</a></sup> La forma de preguntar, y lo difícil que es reconocerlo, explican buena parte de la diferencia.</p>
@@ -258,22 +279,6 @@ blockquote footer{font:500 14px/1.45 var(--f-ui); color:var(--gris)}
     <div class="recurso lectura"><a class="mini tipo-txt" style="background:#123F2B" href="https://leerparahablar.cl/download/Manual_Leer_para_hablar.pdf">Leer para hablar · UC</a><div><p class="tipo">Manual · gratuito</p><h3><a href="https://leerparahablar.cl/download/Manual_Leer_para_hablar.pdf">Manual Leer para hablar</a></h3><p class="autor">Katherine Strasser y Daniela Vergara</p><p class="r">Estrategias concretas para leer cuentos conversando y desarrollar el lenguaje de niños de 4 a 6 años. Pensado para educadoras, sirve igual en casa.</p></div></div>
     <div class="recurso lectura"><a href="https://heckmanequation.org"><img class="mini" src="https://heckmanequation.org/wp-content/uploads/2016/11/Heckman_logo.jpg" alt="" loading="lazy"></a><div><p class="tipo">Sitio con resúmenes de investigación · en inglés</p><h3><a href="https://heckmanequation.org">The Heckman Equation</a></h3><p class="autor">James Heckman, premio Nobel de Economía</p><p class="r">Resume con gráficos claros por qué lo que se invierte en los primeros años rinde más que en cualquier otra etapa de la vida.</p></div></div>
   </section>
-
-  <section class="parte" id="p7">
-    <h2>Organizaciones que trabajan en esto</h2>
-    <p>Hay personas que ya están trabajando en esto. Conoce lo que hacen y, si quieres hacer más, súmate.</p>
-    <div class="orgs">
-      <a href="https://www.abrazame.cl"><img src="https://www.google.com/s2/favicons?domain=abrazame.cl&sz=64" alt=""><div><h3>Fundación Abrázame</h3><p>Voluntariado para acompañar a guaguas y niños que están solos en residencias y hospitales.</p><span>abrazame.cl</span></div></a>
-      <a href="https://www.fundacionmustakis.org"><img src="https://www.google.com/s2/favicons?domain=fundacionmustakis.org&sz=64" alt=""><div><h3>Fundación Mustakis</h3><p>Desarrollo integral de la infancia. Su Escuela de Cuentacuentos forma gratis a adultos para leer a niños.</p><span>fundacionmustakis.org</span></div></a>
-      <a href="https://leerparahablar.cl"><img src="https://www.google.com/s2/favicons?domain=leerparahablar.cl&sz=64" alt=""><div><h3>Leer para hablar</h3><p>Programa de la Universidad Católica que enseña a leer cuentos conversando para ampliar el lenguaje de los niños.</p><span>leerparahablar.cl</span></div></a>
-      <a href="https://www.integra.cl"><img src="https://www.google.com/s2/favicons?domain=integra.cl&sz=64" alt=""><div><h3>Fundación Integra</h3><p>Salas cuna y jardines infantiles gratuitos en todo el país. Opera el Fono Infancia.</p><span>integra.cl</span></div></a>
-      <a href="https://www.crececontigo.gob.cl"><img src="https://www.google.com/s2/favicons?domain=crececontigo.gob.cl&sz=64" alt=""><div><h3>Chile Crece Más</h3><p>Acompaña a las familias desde el embarazo, con controles, talleres de crianza como «Nadie es Perfecto» y apoyo al desarrollo infantil.</p><span>crececontigo.gob.cl</span></div></a>
-    </div>
-  </section>
-
-  <div class="ayuda">
-    <p><b>Si necesitas orientación en la crianza:</b> Fono Infancia, 800 200 818 (gratis, atendido por psicólogos). Si tú o alguien cercano tiene síntomas de depresión después del parto, Salud Responde, 600 360 7777, o consulta en tu centro de salud.</p>
-  </div>
 
   <section class="notas" id="notas">
     <h2>Notas y fuentes</h2>

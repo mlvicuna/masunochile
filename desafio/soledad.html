@@ -22,6 +22,9 @@ a{color:inherit}
 .ruta{font:600 14px/1.4 var(--f-ui); color:var(--gris); margin:0 0 22px}
 .ruta a{text-decoration:none; color:var(--oscuro)}
 h1{font:800 clamp(38px,5.2vw,60px)/1.05 var(--f-ui); letter-spacing:-.025em; margin:0 0 26px; text-wrap:balance}
+.ir{margin:-8px 0 8px}
+.ir a{font:700 16px/1.3 var(--f-ui); color:var(--coral-txt); text-decoration:underline; text-underline-offset:4px; text-decoration-thickness:2px}
+.ir a:hover{color:var(--negro)}
 .entrada{font:400 clamp(21px,2vw,24px)/1.5 var(--f-texto); color:#2b2824; margin:0 0 28px}
 .meta{font:500 14px/1.5 var(--f-ui); color:var(--gris); margin:0; padding-top:18px; border-top:1px solid var(--linea)}
 figure.foto{margin:0 auto 12px; max-width:1100px; padding:0 22px}
@@ -86,14 +89,17 @@ blockquote footer{font:500 14px/1.45 var(--f-ui); color:var(--gris)}
 .recurso h3 a{text-decoration:none} .recurso h3 a:hover{text-decoration:underline}
 .recurso .autor{font:500 15px/1.4 var(--f-ui); margin:0 0 10px}
 .recurso p.r{font-size:18px; margin:0}
-.orgs{margin-top:8px}
-.orgs a{display:flex; gap:18px; align-items:flex-start; padding:22px 0; border-bottom:1px solid var(--linea); text-decoration:none}
-.orgs a:first-child{border-top:2px solid var(--negro)}
-.orgs img{width:44px; height:44px; border-radius:50%; background:#fff; border:1px solid var(--linea); padding:8px; flex:none}
-.orgs h3{font:700 20px/1.3 var(--f-ui); margin:0 0 4px}
-.orgs p{font-size:18px; margin:0 0 6px}
+.orgs{margin-top:20px; display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px}
+.orgs a{display:flex; flex-direction:column; gap:12px; padding:22px 22px 20px; background:#fff; border:1px solid var(--linea); border-top:3px solid var(--oscuro); text-decoration:none; color:inherit; transition:border-color .2s}
+.orgs img{width:48px; height:48px; border-radius:50%; background:#fff; border:1px solid var(--linea); padding:9px; flex:none}
+.orgs a>div{display:flex; flex-direction:column; flex:1}
+.orgs h3{font:700 19px/1.25 var(--f-ui); margin:0 0 6px}
+.orgs p{font-size:17px; line-height:1.45; margin:0 0 14px; flex:1}
 .orgs span{font:600 14px/1 var(--f-ui); color:var(--coral-txt)}
+.orgs a:hover{border-top-color:var(--coral)}
 .orgs a:hover h4{text-decoration:underline}
+.orgs a:focus-visible{outline:3px solid var(--coral); outline-offset:2px}
+@media (max-width:560px){.orgs{grid-template-columns:1fr}}
 .video{position:relative; aspect-ratio:16/9; background:#000; margin:0 0 16px}
 .video iframe{position:absolute; inset:0; width:100%; height:100%; border:0}
 .recurso.lectura{display:flex; gap:20px; align-items:flex-start}
@@ -119,6 +125,7 @@ blockquote footer{font:500 14px/1.45 var(--f-ui); color:var(--gris)}
   <p class="ruta"><a href="../#/area/mayores">Personas mayores</a> · Desafío</p>
   <h1>Soledad en personas mayores</h1>
   <p class="entrada">Casi la mitad de las personas mayores en Chile se siente sola, y la proporción sube desde hace una década. Más que vivir sin compañía, lo que pesa es la falta de vínculos que escuchen. Esa parte depende de quienes están alrededor.</p>
+  <p class="ir"><a href="#p3">Qué puedes hacer</a></p>
 </div>
 
 <figure class="foto"><img src="https://images.unsplash.com/photo-1670251684279-67cc41b1758c?w=1800&q=72&auto=format&fit=crop" style="object-position:60% 25%" alt="Mujer mayor mira por la ventana de su casa"><figcaption>La soledad no deseada no se ve desde afuera: puede convivir con una familia cercana.</figcaption></figure>
@@ -126,24 +133,20 @@ blockquote footer{font:500 14px/1.45 var(--f-ui); color:var(--gris)}
 <div class="col">
   <nav class="indice" aria-label="En este desafío"><p>En este desafío</p><ol>
     <li><a href="#p1">Lo que está pasando</a></li>
-    <li><a href="#p2">Lo que muestra la evidencia</a></li>
-    <li><a href="#p3">Por qué también es asunto tuyo</a></li>
-    <li><a href="#p4">Cómo hacerse cargo</a></li>
+    <li><a href="#p2">Por qué también es asunto tuyo</a></li>
+    <li><a href="#p3">Cómo hacerse cargo</a></li>
+    <li><a href="#p7">Organizaciones que trabajan en esto</a></li>
+    <li><a href="#p4">Lo que muestra la evidencia</a></li>
     <li><a href="#p5">Lo que todavía no sabemos</a></li>
     <li><a href="#p6">Para profundizar</a></li>
-    <li><a href="#p7">Organizaciones que trabajan en esto</a></li>
   </ol></nav>
 
   <section class="parte" id="p1">
     <h2><span class="n">1</span>Lo que está pasando</h2>
-    <h3>Un país que envejece rápido</h3>
-    <p>Chile envejece más rápido de lo que solemos pensar. El Censo 2024 contó 3.665.028 personas de 60 años o más, el 19,8% de la población. En 1992 eran el 9,7%. Por primera vez hay más personas mayores que menores de 15 años: 112 por cada 100, cuando hace tres décadas eran 33. Las de 80 años o más se triplicaron con creces en ese tiempo, de 174.255 a 593.010.<sup><a href="#n1">1</a></sup></p>
-    <p>La tendencia seguirá. Las personas mayores serán el 26,4% de la población en 2035, el 36,5% en 2050 y la mitad del país en 2070, cuando las de 80 años o más superarán los tres millones.<sup><a href="#n2">2</a></sup> La vejez es además mayoritariamente femenina: hay 2.036.940 mujeres y 1.628.088 hombres de 60 años o más, y después de los 80 quedan solo 60 hombres por cada 100 mujeres.<sup><a href="#n1">1</a></sup></p>
-    <h3>Cada vez más personas viven solas</h3>
-    <p>Los hogares de una sola persona pasaron del 8,3% al 21,8% del total entre 1992 y 2024, y la proporción más alta está entre quienes tienen 80 años o más.<sup><a href="#n3">3</a></sup> Hoy unas 600 mil personas mayores viven solas, otro 27,5% vive solo con personas de su misma edad, y en total el 44% no convive con nadie de una generación más joven.<sup><a href="#n1">1</a></sup></p>
-    <p>Vivir solo no es lo mismo que sentirse solo, pero aumenta el riesgo. Entre los hombres mayores que viven solos, el 65% se siente solo; entre los que viven acompañados, el 38%. En las mujeres la diferencia es menor: 61% frente a 50%.<sup><a href="#n4">4</a></sup></p>
+    <p>Es domingo en la tarde. En un departamento de Santiago, una mujer de 82 años deja la radio encendida para que la casa no quede en silencio. El teléfono no ha sonado desde el jueves. Tiene comida y un techo. Lo que no tiene es alguien que le pregunte cómo está y se quede a escuchar la respuesta.</p>
+    <p>Casi la mitad de las personas mayores de Chile se siente sola, y la proporción sube desde hace una década. La soledad no se ve: no aparece en las urgencias ni en las noticias, y quien la vive rara vez lo dice en voz alta. Se instala de a poco, cuando los amigos se van muriendo y los días empiezan a parecerse unos a otros.</p>
     <h3>Cuánta soledad hay</h3>
-    <p>La Encuesta Calidad de Vida en la Vejez, de la Universidad Católica y Caja Los Andes, mide la soledad con la misma escala desde 2013. Es la única serie larga que existe en Chile.<sup><a href="#n5">5</a></sup></p>
+    <p>La Encuesta Calidad de Vida en la Vejez, de la Universidad Católica y Caja Los Andes, mide la soledad con la misma escala desde 2013, y es la única serie larga que existe en Chile.<sup><a href="#n5">5</a></sup></p>
     <div class="grafico" role="img" aria-label="Personas de 60 años o más que se sienten solas: 42% en 2013, 40% en 2016, 44% en 2019 y 49% en 2022">
       <h3>Personas de 60 años o más que se sienten solas</h3>
       <div class="barras">
@@ -154,41 +157,29 @@ blockquote footer{font:500 14px/1.45 var(--f-ui); color:var(--gris)}
       </div>
       <small>Escala UCLA-3. En el mismo periodo, el aislamiento social se mantuvo cerca del 55%. 2022 es la medición más reciente publicada.<sup><a href="#n5">5</a></sup></small>
     </div>
-    <p>Aplicado a la población actual, el 49% equivale a alrededor de 1,8 millones de personas. Es un orden de magnitud, no una cifra exacta: la encuesta es de 2022 y el Censo, de 2024. Esa cifra incluye cualquier grado de soledad. La que se vive de forma permanente es menor: el 9,3% de los adultos chilenos dice sentirse solo siempre o casi siempre, y el grupo más afectado no son los mayores, sino las personas de 45 a 59 años, con 10,7%.<sup><a href="#n6">6</a></sup></p>
-    <p>Las redes también se achican. El 28% de las personas mayores tiene solo una o dos personas cercanas,<sup><a href="#n4">4</a></sup> y las amistades son lo que más falta: a los 60 años, una de cada cuatro personas no tiene amigos, y con la edad esa proporción puede llegar a la mitad.<sup><a href="#n7">7</a></sup></p>
+    <p>Aplicado a la población actual, ese 49% equivale a alrededor de 1,8 millones de personas, casi tantas como las que viven en toda la Región de Valparaíso. Es un orden de magnitud, porque la encuesta es de 2022 y el Censo, de 2024. La soledad más intensa, la que se siente siempre o casi siempre, la vive el 9,3% de los adultos chilenos, y llega a su punto más alto entre los 45 y los 59 años (10,7%).<sup><a href="#n6">6</a></sup> No es un asunto que empiece a los setenta.</p>
+    <p>Con los años, además, el círculo se achica. El 28% de las personas mayores tiene solo una o dos personas cercanas,<sup><a href="#n4">4</a></sup> y lo que más falta son amigos: a los 60 años, una de cada cuatro personas no tiene, y con la edad esa proporción puede llegar a la mitad.<sup><a href="#n7">7</a></sup></p>
     <h3>Quiénes la sienten más</h3>
-    <p>Perder a la pareja golpea más a los hombres: el 65,5% de los que no tienen pareja se siente solo, frente al 33% de los que sí. En las mujeres, 58,5% frente a 45,3%.<sup><a href="#n4">4</a></sup> Las mujeres mayores, en conjunto, reportan más soledad que los hombres, pero no por ser mujeres: viven más años sin pareja, con peor salud y, en esta generación, con menos años de estudio.<sup><a href="#n5">5</a></sup></p>
-    <p>La educación marca la diferencia más grande. El 46% de las personas mayores con educación básica no tiene un amigo al que llamar si necesita ayuda; con educación superior, el 21%.<sup><a href="#n5">5</a></sup> Y el aislamiento crece con la edad: entre los mayores de 80 años es 14 puntos más alto que entre quienes tienen de 60 a 69.<sup><a href="#n4">4</a></sup></p>
-    <p>La dependencia se suma. El 22,2% de las personas mayores, unas 798 mil, necesita ayuda para actividades de la vida diaria, y 288 mil tienen dependencia severa. Es más frecuente en las mujeres (26,4%) que en los hombres (16,9%), y en los hogares de menos ingresos (26,7%) que en los de más (14,2%).<sup><a href="#n8">8</a></sup></p>
+    <p>Los hombres la sienten con más fuerza cuando pierden a su pareja: el 65,5% de los que no tienen pareja se siente solo, frente al 33% de los que sí. En las mujeres, la diferencia es menor (58,5% frente a 45,3%).<sup><a href="#n4">4</a></sup> Las mujeres mayores, en conjunto, reportan más soledad, porque viven más años sin pareja, con peor salud y, en esta generación, con menos años de estudio.<sup><a href="#n5">5</a></sup></p>
+    <p>La diferencia más grande la marca la educación. El 46% de las personas mayores con educación básica no tiene un amigo al que llamar si necesita ayuda; con educación superior, el 21%.<sup><a href="#n5">5</a></sup> Y la dependencia lo agrava todo: 798 mil personas mayores necesitan ayuda para las actividades de la vida diaria, y 288 mil tienen dependencia severa, sobre todo mujeres y personas de hogares con menos ingresos.<sup><a href="#n8">8</a></sup></p>
+    <h3>Más personas viviendo solas</h3>
+    <p>Unas 600 mil personas mayores viven solas, y el 44% no convive con nadie de una generación más joven.<sup><a href="#n1">1</a></sup> Vivir solo no es lo mismo que sentirse solo, pero aumenta el riesgo: entre los hombres mayores que viven solos, el 65% se siente solo; entre los que viven acompañados, el 38%.<sup><a href="#n4">4</a></sup></p>
+    <p>Y serán muchas más. El Censo 2024 contó 3,7 millones de personas de 60 años o más, el 19,8% de la población, el doble de la proporción de 1992. Por primera vez hay en Chile más personas mayores que menores de 15 años.<sup><a href="#n1">1</a></sup> En 2050 serán más de un tercio del país.<sup><a href="#n2">2</a></sup></p>
     <h3>En las residencias</h3>
-    <p>Hay 993 residencias para personas mayores autorizadas, con unas 20 mil plazas.<sup><a href="#n9">9</a></sup> Frente a las 288 mil personas con dependencia severa, eso significa que la gran mayoría se cuida en su casa, con su familia. El 97% de las residencias son privadas y el 87% se financia con lo que pagan las familias. El 59% de los residentes tiene 80 años o más.<sup><a href="#n10">10</a></sup></p>
-    <p>En las residencias públicas, la falta de familia es justamente lo que permite entrar: no tener redes de apoyo pesa un 40% en el puntaje de postulación. A comienzos de 2025, el 61% de quienes esperaban un cupo había sido derivado por un tribunal después de sufrir maltrato o violencia.<sup><a href="#n11">11</a></sup></p>
-    <p>Nadie mide cuántas personas reciben visitas. En las residencias de Fundación Las Rosas, que acoge a más de 2.200 personas, se estima que solo el 15% recibe visitas con relativa frecuencia.<sup><a href="#n12">12</a></sup> Los informes de visita del Comité para la Prevención de la Tortura muestran realidades muy distintas: en una residencia de Valparaíso el 60% recibe alguna visita; en una de Antofagasta, solo unos seis residentes tienen familiares presentes; en una de Loncoche, 12 de 27 reciben visitas y «hay un grupo no menor de residentes que no es nunca visitado».<sup><a href="#n13">13</a></sup> A veces la familia vive lejos y no puede viajar, y la residencia no tiene cómo hacer videollamadas.</p>
-  </section>
-
-  <section class="parte" id="p2">
-    <h2><span class="n">2</span>Lo que muestra la evidencia</h2>
-    <h3>Estar solo y sentirse solo</h3>
-    <p>Los especialistas distinguen dos cosas que solemos confundir. El aislamiento es objetivo: tener pocos contactos con familia, amigos o vecinos. La soledad es subjetiva: sentirse solo, aunque haya gente alrededor. No siempre van juntas. El 55,5% de las personas mayores está aislada, el 49% se siente sola y el 30,7% vive las dos cosas a la vez.<sup><a href="#n4">4</a></sup> Sus efectos también difieren: la soledad se asocia más a la salud mental y al ánimo; el aislamiento, a consecuencias físicas y a la pérdida de autonomía.<sup><a href="#n4">4</a></sup></p>
-    <p>La distinción explica lo más llamativo de los datos chilenos: las personas mayores no tienen menos contactos que antes, pero se sienten más solas. Durante la pandemia el aislamiento incluso bajó, porque las familias llamaban más, y aun así la soledad subió.<sup><a href="#n14">14</a></sup> Una persona puede tener hijos, nietos y vecinos, recibir mensajes todos los días, y sentirse sola.</p>
-    <blockquote><p>La sensación de soledad depende más de la percepción de calidad de los lazos familiares que de las características objetivas de la red.</p><footer>María Soledad Herrera, directora del Centro UC Estudios de Vejez y Envejecimiento<sup><a href="#n5">5</a></sup></footer></blockquote>
-    <h3>Qué la explica</h3>
-    <p>Los análisis de la encuesta apuntan en la misma dirección. La soledad crece con un clima familiar percibido como peor, con la sensación de no contar con apoyo y con necesidades de afecto que no se satisfacen. Entre las personas mayores con esas necesidades insatisfechas, o con una relación familiar muy dañada, la soledad supera el 80%. La edad por sí sola no la explica: pesa en la medida en que trae viudez y peor salud.<sup><a href="#n5">5</a></sup></p>
-    <blockquote><p>En esta encuesta es primera vez que vemos debilitamiento a nivel de las familias, mucha dependencia, a tener que depender de los hijos e hijas, menor percepción de que disponen de apoyo de las familias.</p><footer>María Soledad Herrera<sup><a href="#n15">15</a></sup></footer></blockquote>
-    <p>Que las nuevas generaciones de personas mayores tengan más años de estudio no ha frenado el alza, aunque la educación protege a cada persona.<sup><a href="#n5">5</a></sup> Algunas cosas cotidianas sí aparecen asociadas a menos soledad: el 69% de las personas mayores tiene una mascota, y quienes la tienen están más satisfechos con su vida y se sienten menos solos. Es una asociación; no prueba que la mascota sea la causa.<sup><a href="#n5">5</a></sup></p>
-    <h3>Lo que le hace al cuerpo</h3>
-    <p>La soledad sostenida tampoco es solo un malestar. Una revisión de 148 estudios con más de 300 mil personas, seguidas en promedio siete años y medio, encontró que tener relaciones sociales fuertes aumenta en 50% la probabilidad de seguir con vida, un efecto comparable al de dejar de fumar.<sup><a href="#n16">16</a></sup> En personas mayores, el aislamiento y la soledad se asocian a un riesgo 50% mayor de demencia y 30% mayor de enfermedad coronaria o accidente cerebrovascular.<sup><a href="#n17">17</a></sup></p>
-    <p>En el mundo, una de cada seis personas se ve afectada por la soledad, que se asocia a unas 871 mil muertes al año, cien por hora.<sup><a href="#n18">18</a></sup> En Chile la relación va en los dos sentidos: entre los hombres mayores que califican su salud como buena, el 34,5% se siente solo; entre los que la califican como regular o mala, más del 59%. En las mujeres, 43,5% frente a 62,3%.<sup><a href="#n4">4</a></sup></p>
+    <p>La gran mayoría de las personas mayores que necesita cuidado lo recibe en su casa: hay 993 residencias autorizadas, con unas 20 mil plazas,<sup><a href="#n9">9</a></sup> frente a 288 mil personas con dependencia severa. Quienes llegan a una residencia pública muchas veces llegan justamente por no tener a nadie, porque la falta de redes de apoyo pesa un 40% en el puntaje de postulación.<sup><a href="#n11">11</a></sup></p>
+    <p>Nadie mide cuántos residentes reciben visitas. En Fundación Las Rosas, que acoge a más de 2.200 personas, se estima que solo el 15% las recibe con relativa frecuencia.<sup><a href="#n12">12</a></sup> En una residencia de Loncoche, el Comité para la Prevención de la Tortura anotó que «hay un grupo no menor de residentes que no es nunca visitado».<sup><a href="#n13">13</a></sup></p>
+    <p>Ninguna de estas personas vive lejos de todos. Viven en edificios, pasajes y villas donde hay vecinos, a pocas cuadras o a una llamada de distancia de alguien que podría acordarse de ellas.</p>
   </section>
 </div>
 
-<section class="parte tuyo" id="p3">
+<section class="parte tuyo" id="p2">
   <div class="col">
-    <h2><span class="n">3</span>Por qué también es asunto tuyo</h2>
-    <p>Es fácil leer estas cifras como el problema de otros. Pero la soledad en la vejez rara vez llega de golpe. Es el resultado de años de contactos que se fueron cortando sin que nadie lo decidiera, en familias que se quieren y en edificios donde los vecinos se saludan. Tiene que ver con cómo vivimos todos.</p>
+    <h2><span class="n">2</span>Por qué también es asunto tuyo</h2>
+    <p>Es fácil leer estas cifras como el problema de otros. Pero la soledad en la vejez rara vez llega de golpe. Se arma con años de llamadas que se postergan y visitas que se van espaciando, en familias que se quieren y en edificios donde los vecinos se saludan sin saber nada unos de otros. Nadie lo decide, y por eso le puede pasar a cualquier familia, también a la tuya.</p>
     <blockquote><p>Las personas pasan menos tiempo en su casa, los ritmos de vida son tremendamente acelerados, los espacios son más pequeños. Todo eso hace que para una persona mayor hoy sea más difícil contar con una red afectiva cercana.</p><footer>Daniela Thumala, psicogerontóloga, Universidad de Chile<sup><a href="#n19">19</a></sup></footer></blockquote>
     <p>La red que sostiene a la mayoría de las personas mayores no es una institución. Por cada plaza en una residencia hay más de catorce personas mayores con dependencia severa, y casi todas viven en una casa, cuidadas por su familia y conocidas por sus vecinos. Esa red somos nosotros, y se debilita o se fortalece con lo que cada uno hace.</p>
-    <p>También es una pregunta sobre nosotros mismos. La red que encontremos cuando seamos mayores es la que estamos construyendo ahora, con la forma en que tratamos a las personas mayores que tenemos cerca. Tocqueville lo llamó el interés bien entendido: ocuparse del otro es también la manera más lúcida de cuidar lo propio.</p>
+    <p>No hace falta tener padres mayores para ser parte de ella. En casi todos los edificios y pasajes hay alguien que vive solo, y que un vecino sepa su nombre y tenga su número ya cambia algo. Acompañar también le hace bien a quien acompaña: una conversación semanal con alguien que ha vivido mucho obliga a bajar el ritmo y suele poner los propios problemas en otra escala.</p>
+    <p>Y es, al final, una pregunta sobre nosotros mismos. La red que encontremos cuando seamos mayores es la que estamos construyendo ahora, con la forma en que tratamos a las personas mayores que tenemos cerca.</p>
     <ul class="preguntas">
       <li>¿Cuándo fue la última vez que una persona mayor te contó algo de su vida y tú solo escuchaste?</li>
       <li>Si tu vecino mayor no saliera de su casa en tres días, ¿quién se daría cuenta?</li>
@@ -198,9 +189,9 @@ blockquote footer{font:500 14px/1.45 var(--f-ui); color:var(--gris)}
 </section>
 
 <div class="col">
-  <section class="parte" id="p4">
-    <h2><span class="n">4</span>Cómo hacerse cargo</h2>
-    <p>La evidencia apunta a una sola cosa: una presencia que se repite. Una visita aislada alivia una tarde; una llamada que llega todas las semanas cambia cómo una persona vive su vejez. Hay distintas formas de sostener esa presencia, desde la propia familia hasta una organización.</p>
+  <section class="parte" id="p3">
+    <h2><span class="n">3</span>Cómo hacerse cargo</h2>
+    <p>La evidencia apunta a una sola cosa: una presencia que se repite. Una visita aislada alivia una tarde; una llamada que llega todas las semanas cambia cómo una persona vive su vejez. Hay distintas formas de sostener esa presencia, y no todas pasan por la propia familia: también se puede hacer en el edificio, en la cuadra o a través de una organización.</p>
     <div class="circulos">
       <div class="circulo">
         <p class="donde">En tu familia</p>
@@ -226,8 +217,33 @@ blockquote footer{font:500 14px/1.45 var(--f-ui); color:var(--gris)}
     </div>
   </section>
 
+  <section class="parte" id="p7">
+    <h2><span class="n">4</span>Organizaciones que trabajan en esto</h2>
+    <p>Hay personas que ya están trabajando en esto. Conoce lo que hacen y, si quieres hacer más, súmate.</p>
+    <div class="orgs"><a href="https://amanoz.cl/voluntariado/"><img src="https://www.google.com/s2/favicons?domain=amanoz.cl&sz=64" alt=""><div><h3>Fundación Amanoz</h3><p>Acompañamiento telefónico y presencial a personas mayores que viven solas, con voluntarios capacitados a distancia.</p><span>amanoz.cl</span></div></a><a href="https://www.fundacionlasrosas.cl/voluntariados/"><img src="https://www.google.com/s2/favicons?domain=fundacionlasrosas.cl&sz=64" alt=""><div><h3>Fundación Las Rosas</h3><p>Residencias para personas mayores vulnerables, con voluntariado para visitar y acompañar a quienes viven en ellas.</p><span>fundacionlasrosas.cl</span></div></a><a href="https://www.hogardecristo.cl"><img src="https://www.google.com/s2/favicons?domain=hogardecristo.cl&sz=64" alt=""><div><h3>Hogar de Cristo</h3><p>Programas para personas mayores en situación de pobreza y aislamiento, en residencias y en sus propias casas.</p><span>hogardecristo.cl</span></div></a><a href="https://www.senama.gob.cl"><img src="https://www.google.com/s2/favicons?domain=senama.gob.cl&sz=64" alt=""><div><h3>SENAMA</h3><p>Servicio Nacional del Adulto Mayor. Orienta sobre programas y residencias, y recibe casos de maltrato o abandono.</p><span>senama.gob.cl</span></div></a></div>
+  </section>
+
+  <div class="ayuda">
+    <p><b>Si una persona mayor necesita ayuda ahora:</b> Fono Mayor de SENAMA, 800 400 035 (gratis). Emergencias, 133. Línea de prevención del suicidio, *4141 (24 horas).</p>
+  </div>
+
+  <section class="parte" id="p4">
+    <h2><span class="n">5</span>Lo que muestra la evidencia</h2>
+    <h3>Estar solo y sentirse solo</h3>
+    <p>Los especialistas distinguen dos cosas que solemos confundir. El aislamiento es objetivo: tener pocos contactos con familia, amigos o vecinos. La soledad es subjetiva: sentirse solo, aunque haya gente alrededor. No siempre van juntas. El 55,5% de las personas mayores está aislada, el 49% se siente sola y el 30,7% vive las dos cosas a la vez.<sup><a href="#n4">4</a></sup> Sus efectos también difieren: la soledad se asocia más a la salud mental y al ánimo; el aislamiento, a consecuencias físicas y a la pérdida de autonomía.<sup><a href="#n4">4</a></sup></p>
+    <p>La distinción explica lo más llamativo de los datos chilenos: las personas mayores no tienen menos contactos que antes, pero se sienten más solas. Durante la pandemia el aislamiento incluso bajó, porque las familias llamaban más, y aun así la soledad subió.<sup><a href="#n14">14</a></sup> Una persona puede tener hijos, nietos y vecinos, recibir mensajes todos los días, y sentirse sola.</p>
+    <blockquote><p>La sensación de soledad depende más de la percepción de calidad de los lazos familiares que de las características objetivas de la red.</p><footer>María Soledad Herrera, directora del Centro UC Estudios de Vejez y Envejecimiento<sup><a href="#n5">5</a></sup></footer></blockquote>
+    <h3>Qué la explica</h3>
+    <p>Los análisis de la encuesta apuntan en la misma dirección. La soledad crece con un clima familiar percibido como peor, con la sensación de no contar con apoyo y con necesidades de afecto que no se satisfacen. Entre las personas mayores con esas necesidades insatisfechas, o con una relación familiar muy dañada, la soledad supera el 80%. La edad por sí sola no la explica: pesa en la medida en que trae viudez y peor salud.<sup><a href="#n5">5</a></sup></p>
+    <blockquote><p>En esta encuesta es primera vez que vemos debilitamiento a nivel de las familias, mucha dependencia, a tener que depender de los hijos e hijas, menor percepción de que disponen de apoyo de las familias.</p><footer>María Soledad Herrera<sup><a href="#n15">15</a></sup></footer></blockquote>
+    <p>Que las nuevas generaciones de personas mayores tengan más años de estudio no ha frenado el alza, aunque la educación protege a cada persona.<sup><a href="#n5">5</a></sup> Algunas cosas cotidianas sí aparecen asociadas a menos soledad: el 69% de las personas mayores tiene una mascota, y quienes la tienen están más satisfechos con su vida y se sienten menos solos. Es una asociación; no prueba que la mascota sea la causa.<sup><a href="#n5">5</a></sup></p>
+    <h3>Lo que le hace al cuerpo</h3>
+    <p>La soledad sostenida tampoco es solo un malestar. Una revisión de 148 estudios con más de 300 mil personas, seguidas en promedio siete años y medio, encontró que tener relaciones sociales fuertes aumenta en 50% la probabilidad de seguir con vida, un efecto comparable al de dejar de fumar.<sup><a href="#n16">16</a></sup> En personas mayores, el aislamiento y la soledad se asocian a un riesgo 50% mayor de demencia y 30% mayor de enfermedad coronaria o accidente cerebrovascular.<sup><a href="#n17">17</a></sup></p>
+    <p>En el mundo, una de cada seis personas se ve afectada por la soledad, que se asocia a unas 871 mil muertes al año, cien por hora.<sup><a href="#n18">18</a></sup> En Chile la relación va en los dos sentidos: entre los hombres mayores que califican su salud como buena, el 34,5% se siente solo; entre los que la califican como regular o mala, más del 59%. En las mujeres, 43,5% frente a 62,3%.<sup><a href="#n4">4</a></sup></p>
+  </section>
+
   <section class="parte" id="p5">
-    <h2><span class="n">5</span>Lo que todavía no sabemos</h2>
+    <h2><span class="n">6</span>Lo que todavía no sabemos</h2>
     <p>La medición más reciente de la soledad en personas mayores es de 2022; la cifra de 2025 es un nuevo análisis de esos mismos datos. No hay datos por región, y las dos encuestas que existen no se pueden comparar entre sí: una mide cualquier grado de soledad y la otra solo la que se siente siempre o casi siempre.<sup><a href="#n6">6</a></sup></p>
     <p>Tampoco existe un dato nacional sobre cuántas personas en residencias reciben visitas. El único catastro oficial completo de residencias es de 2012, y las cifras posteriores vienen de fuentes y métodos distintos. Ni las propias residencias registran de forma sistemática las redes de sus residentes: el 64% no tiene información completa sobre su situación.<sup><a href="#n10">10</a></sup></p>
     <p>Otros países han decidido medir la soledad todos los años. En el Reino Unido, el gobierno nombró en 2018 a una ministra a cargo del tema y publicó una estrategia con informes anuales de seguimiento. Japón, el país más envejecido del mundo, designó en 2021 un ministro para la soledad y el aislamiento, y desde abril de 2024 tiene una ley que obliga a estudiar la situación de forma periódica. Su encuesta nacional, aplicada cada año a más de 11.000 personas de 16 años o más, encontró en 2024 que el 39,3% se siente solo al menos de vez en cuando. Esa cifra usa otra escala y otra población, así que no se compara con la chilena.<sup><a href="#n22">22</a></sup></p>
@@ -240,22 +256,16 @@ blockquote footer{font:500 14px/1.45 var(--f-ui); color:var(--gris)}
     <h3 class="sub">Charlas</h3>
     <div class="recurso"><div class="video"><iframe src="https://embed.ted.com/talks/lang/es/robert_waldinger_what_makes_a_good_life_lessons_from_the_longest_study_on_happiness" title="Charla TED" loading="lazy" allow="autoplay; fullscreen; encrypted-media" allowfullscreen></iframe></div><p class="tipo">TED · 13 min · subtítulos en español</p><h3><a href="https://www.ted.com/talks/robert_waldinger_what_makes_a_good_life_lessons_from_the_longest_study_on_happiness">Qué hace que una vida sea buena: lecciones del estudio más largo sobre la felicidad</a></h3><p class="autor">Robert Waldinger</p><p class="r">El director de un estudio que siguió a cientos de hombres durante más de 75 años cuenta su conclusión principal: las buenas relaciones nos mantienen más sanos y felices, y lo que importa es su calidad. Ayuda a entender por qué una llamada cuenta.</p></div>
     <div class="recurso"><div class="video"><iframe src="https://embed.ted.com/talks/lang/es/susan_pinker_the_secret_to_living_longer_may_be_your_social_life" title="Charla TED" loading="lazy" allow="autoplay; fullscreen; encrypted-media" allowfullscreen></iframe></div><p class="tipo">TED · 16 min · subtítulos en español</p><h3><a href="https://www.ted.com/talks/susan_pinker_the_secret_to_living_longer_may_be_your_social_life">El secreto para vivir más puede ser tu vida social</a></h3><p class="autor">Susan Pinker</p><p class="r">Una psicóloga viaja a un pueblo de Cerdeña donde la gente vive más que en casi cualquier lugar y encuentra que la clave está en el contacto cara a cara de todos los días. Muestra que los pequeños encuentros también son salud.</p></div>
+    <h3 class="sub">Libros</h3>
+    <div class="recurso lectura"><a class="mini tipo-txt" style="background:#B8321D" href="https://www.marcialpons.es/libros/ser-mortal/9788416252473/">Libro<small>2015</small></a><div><p class="tipo">Libro · Galaxia Gutenberg · 2015</p><h3><a href="https://www.marcialpons.es/libros/ser-mortal/9788416252473/">Ser mortal</a></h3><p class="autor">Atul Gawande</p><p class="r">Un cirujano escribe sobre cómo envejecemos y qué les importa de verdad a las personas al final de la vida: autonomía, compañía y seguir siendo quienes son. Cuestiona la forma en que las familias y los médicos deciden por los mayores.</p></div></div>
+    <div class="recurso lectura"><a class="mini tipo-txt" style="background:#123F2B" href="https://www.planetadelibros.com/libro-el-siglo-de-la-soledad/332733">Libro<small>2021</small></a><div><p class="tipo">Libro · Paidós · 2021</p><h3><a href="https://www.planetadelibros.com/libro-el-siglo-de-la-soledad/332733">El siglo de la soledad</a></h3><p class="autor">Noreena Hertz</p><p class="r">Una economista británica sostiene que la soledad se volvió una condición de época, en todas las edades, y muestra cómo afecta la salud, el trabajo y la convivencia. Termina con propuestas para reconstruir comunidad.</p></div></div>
+    <div class="recurso lectura"><a class="mini tipo-txt" style="background:#151515" href="https://www.planetadelibros.com/libro-juntos/323985">Libro<small>2021</small></a><div><p class="tipo">Libro · Crítica · 2021</p><h3><a href="https://www.planetadelibros.com/libro-juntos/323985">Juntos. El poder de la conexión humana</a></h3><p class="autor">Vivek H. Murthy</p><p class="r">El ex cirujano general de Estados Unidos explica por qué la soledad es un problema de salud pública y cuenta experiencias de personas y comunidades que volvieron a conectarse. Cercano y fácil de leer.</p></div></div>
     <h3 class="sub">Estudios e informes</h3>
     <div class="recurso lectura"><a href="https://doi.org/10.1371/journal.pmed.1000316"><img class="mini" src="https://journals.plos.org/plosmedicine/article/figure/image?id=10.1371/journal.pmed.1000316.g006&amp;size=inline" alt="" loading="lazy"></a><div><p class="tipo">Artículo académico · <i>PLoS Medicine</i>, 2010 · en inglés, acceso libre</p><h3><a href="https://doi.org/10.1371/journal.pmed.1000316">Social relationships and mortality risk: a meta-analytic review</a></h3><p class="autor">Julianne Holt-Lunstad, Timothy Smith y J. Bradley Layton</p><p class="r">La revisión que puso la soledad en la agenda de salud. Compara el efecto de las relaciones sociales sobre la mortalidad con el de fumar o la obesidad.</p></div></div>
     <div class="recurso lectura"><a class="mini tipo-txt" style="background:#2459C4" href="https://doi.org/10.1001/jamapsychiatry.2021.0113">JAMA Psychiatry<small>2021</small></a><div><p class="tipo">Ensayo aleatorizado · <i>JAMA Psychiatry</i>, 2021 · en inglés</p><h3><a href="https://doi.org/10.1001/jamapsychiatry.2021.0113">Effect of layperson-delivered, empathy-focused program of telephone calls on loneliness, depression, and anxiety</a></h3><p class="autor">Maninder Kahlon y otros</p><p class="r">Muestra que personas sin formación clínica, con una hora de capacitación, pueden bajar la soledad de personas mayores con llamadas breves y regulares.</p></div></div>
     <div class="recurso lectura"><a class="mini tipo-txt" style="background:#123F2B" href="https://encuestacalidaddevidaenlavejez.uc.cl/sociabilidad-aislamiento-y-soledad/">Calidad de Vida en la Vejez UC<small>2023</small></a><div><p class="tipo">Resultados de encuesta · 2023</p><h3><a href="https://encuestacalidaddevidaenlavejez.uc.cl/sociabilidad-aislamiento-y-soledad/">Sociabilidad, aislamiento y soledad</a></h3><p class="autor">Encuesta Calidad de Vida en la Vejez UC-Caja Los Andes</p><p class="r">Los datos chilenos de soledad y aislamiento por sexo, edad y nivel educativo. Permite ver quiénes están más expuestos.</p></div></div>
     <div class="recurso lectura"><a href="https://www.who.int/groups/commission-on-social-connection"><img class="mini" src="https://cdn.who.int/media/images/default-source/groups/who-commission-on-social-connection/who-csc-card.tmb-1200v.jpg?sfvrsn=cc0969e_2" alt="" loading="lazy"></a><div><p class="tipo">Informe · 2025</p><h3><a href="https://www.who.int/groups/commission-on-social-connection">De la soledad a la conexión social</a></h3><p class="autor">Comisión sobre Conexión Social, Organización Mundial de la Salud</p><p class="r">El primer informe mundial sobre la soledad, con cifras de su efecto en la salud y de lo que funciona para reducirla, desde lo personal hasta lo comunitario.</p></div></div>
   </section>
-
-  <section class="parte" id="p7">
-    <h2>Organizaciones que trabajan en esto</h2>
-    <p>Hay personas que ya están trabajando en esto. Conoce lo que hacen y, si quieres hacer más, súmate.</p>
-    <div class="orgs"><a href="https://amanoz.cl/voluntariado/"><img src="https://www.google.com/s2/favicons?domain=amanoz.cl&sz=64" alt=""><div><h3>Fundación Amanoz</h3><p>Acompañamiento telefónico y presencial a personas mayores que viven solas, con voluntarios capacitados a distancia.</p><span>amanoz.cl</span></div></a><a href="https://www.fundacionlasrosas.cl/voluntariados/"><img src="https://www.google.com/s2/favicons?domain=fundacionlasrosas.cl&sz=64" alt=""><div><h3>Fundación Las Rosas</h3><p>Residencias para personas mayores vulnerables, con voluntariado para visitar y acompañar a quienes viven en ellas.</p><span>fundacionlasrosas.cl</span></div></a><a href="https://www.hogardecristo.cl"><img src="https://www.google.com/s2/favicons?domain=hogardecristo.cl&sz=64" alt=""><div><h3>Hogar de Cristo</h3><p>Programas para personas mayores en situación de pobreza y aislamiento, en residencias y en sus propias casas.</p><span>hogardecristo.cl</span></div></a><a href="https://www.senama.gob.cl"><img src="https://www.google.com/s2/favicons?domain=senama.gob.cl&sz=64" alt=""><div><h3>SENAMA</h3><p>Servicio Nacional del Adulto Mayor. Orienta sobre programas y residencias, y recibe casos de maltrato o abandono.</p><span>senama.gob.cl</span></div></a></div>
-  </section>
-
-  <div class="ayuda">
-    <p><b>Si una persona mayor necesita ayuda ahora:</b> Fono Mayor de SENAMA, 800 400 035 (gratis). Emergencias, 133. Línea de prevención del suicidio, *4141 (24 horas).</p>
-  </div>
 
   <section class="notas" id="notas">
     <h2>Notas y fuentes</h2>

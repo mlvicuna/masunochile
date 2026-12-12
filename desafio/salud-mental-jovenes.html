@@ -22,6 +22,9 @@ a{color:inherit}
 .ruta{font:600 14px/1.4 var(--f-ui); color:var(--gris); margin:0 0 22px}
 .ruta a{text-decoration:none; color:var(--oscuro)}
 h1{font:800 clamp(38px,5.2vw,60px)/1.05 var(--f-ui); letter-spacing:-.025em; margin:0 0 26px; text-wrap:balance}
+.ir{margin:-8px 0 8px}
+.ir a{font:700 16px/1.3 var(--f-ui); color:var(--coral-txt); text-decoration:underline; text-underline-offset:4px; text-decoration-thickness:2px}
+.ir a:hover{color:var(--negro)}
 .entrada{font:400 clamp(21px,2vw,24px)/1.5 var(--f-texto); color:#2b2824; margin:0 0 28px}
 .meta{font:500 14px/1.5 var(--f-ui); color:var(--gris); margin:0; padding-top:18px; border-top:1px solid var(--linea)}
 figure.foto{margin:0 auto 12px; max-width:1100px; padding:0 22px}
@@ -87,14 +90,17 @@ blockquote footer{font:500 14px/1.45 var(--f-ui); color:var(--gris)}
 .recurso h3 a{text-decoration:none} .recurso h3 a:hover{text-decoration:underline}
 .recurso .autor{font:500 15px/1.4 var(--f-ui); margin:0 0 10px}
 .recurso p.r{font-size:18px; margin:0}
-.orgs{margin-top:8px}
-.orgs a{display:flex; gap:18px; align-items:flex-start; padding:22px 0; border-bottom:1px solid var(--linea); text-decoration:none}
-.orgs a:first-child{border-top:2px solid var(--negro)}
-.orgs img{width:44px; height:44px; border-radius:50%; background:#fff; border:1px solid var(--linea); padding:8px; flex:none}
-.orgs h3{font:700 20px/1.3 var(--f-ui); margin:0 0 4px}
-.orgs p{font-size:18px; margin:0 0 6px}
+.orgs{margin-top:20px; display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px}
+.orgs a{display:flex; flex-direction:column; gap:12px; padding:22px 22px 20px; background:#fff; border:1px solid var(--linea); border-top:3px solid var(--oscuro); text-decoration:none; color:inherit; transition:border-color .2s}
+.orgs img{width:48px; height:48px; border-radius:50%; background:#fff; border:1px solid var(--linea); padding:9px; flex:none}
+.orgs a>div{display:flex; flex-direction:column; flex:1}
+.orgs h3{font:700 19px/1.25 var(--f-ui); margin:0 0 6px}
+.orgs p{font-size:17px; line-height:1.45; margin:0 0 14px; flex:1}
 .orgs span{font:600 14px/1 var(--f-ui); color:var(--coral-txt)}
+.orgs a:hover{border-top-color:var(--coral)}
 .orgs a:hover h4{text-decoration:underline}
+.orgs a:focus-visible{outline:3px solid var(--coral); outline-offset:2px}
+@media (max-width:560px){.orgs{grid-template-columns:1fr}}
 .video{position:relative; aspect-ratio:16/9; background:#000; margin:0 0 16px}
 .video iframe{position:absolute; inset:0; width:100%; height:100%; border:0}
 .recurso.lectura{display:flex; gap:20px; align-items:flex-start}
@@ -120,6 +126,7 @@ blockquote footer{font:500 14px/1.45 var(--f-ui); color:var(--gris)}
   <p class="ruta"><a href="../#/area/salud">Salud y salud mental</a> · Desafío</p>
   <h1>Salud mental de los jóvenes</h1>
   <p class="entrada">Uno de cada cuatro jóvenes en Chile tiene síntomas moderados o severos de ansiedad o depresión, el doble que los adultos. La mayoría no recibe tratamiento y muchos no se lo cuentan a nadie. Por eso lo que pasa a su alrededor, en la casa, en el colegio y entre amigos, pesa tanto.</p>
+  <p class="ir"><a href="#p3">Qué puedes hacer</a></p>
 </div>
 
 <figure class="foto"><img src="https://images.unsplash.com/photo-1553013605-04db0a7a7cb3?w=1800&q=72&auto=format&fit=crop" style="object-position:50% 30%" alt="Joven pensativa, apoyada en un muro"><figcaption>Las adolescentes tienen casi el doble de síntomas que los adolescentes hombres.</figcaption></figure>
@@ -127,18 +134,20 @@ blockquote footer{font:500 14px/1.45 var(--f-ui); color:var(--gris)}
 <div class="col">
   <nav class="indice" aria-label="En este desafío"><p>En este desafío</p><ol>
     <li><a href="#p1">Lo que está pasando</a></li>
-    <li><a href="#p2">Lo que muestra la evidencia</a></li>
-    <li><a href="#p3">Por qué también es asunto tuyo</a></li>
-    <li><a href="#p4">Cómo hacerse cargo</a></li>
+    <li><a href="#p2">Por qué también es asunto tuyo</a></li>
+    <li><a href="#p3">Cómo hacerse cargo</a></li>
+    <li><a href="#p7">Organizaciones que trabajan en esto</a></li>
+    <li><a href="#p4">Lo que muestra la evidencia</a></li>
     <li><a href="#p5">Lo que todavía no sabemos</a></li>
     <li><a href="#p6">Para profundizar</a></li>
-    <li><a href="#p7">Organizaciones que trabajan en esto</a></li>
   </ol></nav>
 
   <section class="parte" id="p1">
     <h2><span class="n">1</span>Lo que está pasando</h2>
+    <p>Una alumna de segundo medio dejó de ir a los entrenamientos de vóleibol hace un mes. En la casa dice que está cansada. En el colegio sigue sacándose buenas notas, así que nadie se preocupa. De noche, con la puerta cerrada, busca en el celular por qué se siente así.</p>
+    <p>El malestar de muchos jóvenes se ve de esa manera: callado y ordenado por fuera, difícil de notar si nadie pregunta. Pocas veces lo cuentan, y los adultos que los rodean muchas veces lo atribuyen a la edad.</p>
     <h3>Uno de cada cuatro</h3>
-    <p>En 2024, la Encuesta Longitudinal de Primera Infancia entrevistó a 10.003 adolescentes de 14 a 18 años a los que venía siguiendo desde que eran niños. Tres de cada cuatro tenían algún síntoma de ansiedad o depresión: el 48% síntomas leves, el 18% moderados y el 9% severos.<sup><a href="#n1">1</a></sup> La Encuesta Nacional de Juventudes llegó en 2025 al mismo número para los jóvenes de 15 a 29 años: el 26,5% tiene síntomas moderados o severos, frente al 15,7% de los adultos de 30 a 59.<sup><a href="#n2">2</a></sup></p>
+    <p>En 2024, la Encuesta Longitudinal de Primera Infancia entrevistó a 10.003 adolescentes de 14 a 18 años a los que venía siguiendo desde que eran niños. Tres de cada cuatro tenían algún síntoma de ansiedad o depresión, y uno de cada cuatro, síntomas moderados o severos.<sup><a href="#n1">1</a></sup> La Encuesta Nacional de Juventudes llegó en 2025 al mismo número para los jóvenes de 15 a 29 años: el 26,5%, frente al 15,7% de los adultos de 30 a 59.<sup><a href="#n2">2</a></sup></p>
     <div class="grafico" role="img" aria-label="Síntomas moderados o severos de ansiedad o depresión: adultos de 30 a 59 años 16%, jóvenes de 15 a 29 años 27%, adolescentes hombres 20%, adolescentes mujeres 34%">
       <h3>Síntomas moderados o severos de ansiedad o depresión</h3>
       <div class="barras">
@@ -149,46 +158,27 @@ blockquote footer{font:500 14px/1.45 var(--f-ui); color:var(--gris)}
       </div>
       <small>Encuesta Longitudinal de Primera Infancia 2024 y 11ª Encuesta Nacional de Juventudes 2025.<sup><a href="#n1">1</a>, <a href="#n2">2</a></sup></small>
     </div>
-
-    <p>La tercera fuente que sigue el tema, el Termómetro de la Salud Mental, mide depresión en mayores de 18 años. En su última ronda, el 23% de los menores de 30 tenía síntomas depresivos moderados o severos, la cifra más alta de todas las edades. En el país, la depresión llegó al 16,2%, su nivel más alto en cuatro años.<sup><a href="#n3">3</a></sup> El 18% de los jóvenes dice haber recibido alguna vez un diagnóstico de salud mental, sobre todo de ansiedad y depresión.<sup><a href="#n2">2</a></sup></p>
+    <p>Ningún otro grupo de edad está peor. En el Termómetro de la Salud Mental, el 23% de los menores de 30 tenía síntomas depresivos moderados o severos, la cifra más alta de todas las edades.<sup><a href="#n3">3</a></sup></p>
     <h3>Mujeres y hombres</h3>
-    <p>La diferencia entre mujeres y hombres aparece en todas las mediciones: entre los adolescentes, 33,9% frente a 19,5%.<sup><a href="#n1">1</a></sup> Las adolescentes también están menos satisfechas consigo mismas (4,8 en una escala de 1 a 7, frente a 5,4 de los hombres), y el aspecto de su vida que peor evalúan es su propio cuerpo.<sup><a href="#n1">1</a></sup></p>
-    <p>En los hombres el malestar suele verse de otra forma. El 37% de los jóvenes hombres se expuso el último año a alguna situación de riesgo, como manejar después de tomar, frente al 28,3% de las mujeres, y ellos concentran el mayor consumo de alcohol y marihuana.<sup><a href="#n2">2</a></sup> Ese malestar, que se expresa en conductas más que en palabras, es más difícil de ver. Y está creciendo: en un año, los hombres con síntomas depresivos subieron 5,6 puntos, su nivel más alto en ocho mediciones.<sup><a href="#n3">3</a></sup></p>
+    <p>Las adolescentes lo pasan peor en todas las mediciones: el 33,9% tiene síntomas moderados o severos, frente al 19,5% de los hombres, y el aspecto de su vida que peor evalúan es su propio cuerpo.<sup><a href="#n1">1</a></sup></p>
+    <p>En los hombres el malestar suele verse de otra forma, en conductas más que en palabras. El 37% de los jóvenes hombres se expuso el último año a alguna situación de riesgo, como manejar después de tomar, frente al 28,3% de las mujeres.<sup><a href="#n2">2</a></sup> Ese malestar es más difícil de ver, y está creciendo: en un año, los hombres con síntomas depresivos subieron 5,6 puntos, su nivel más alto en ocho mediciones.<sup><a href="#n3">3</a></sup></p>
     <h3>Lo que llega al hospital</h3>
-    <p>Las encuestas muestran un nivel alto y estable desde 2022. Los registros de los casos más graves muestran un alza. Las hospitalizaciones de niños y adolescentes por lesiones autoinfligidas crecieron al menos 137% entre 2014 y 2025, con 2.518 solo en 2025.<sup><a href="#n4">4</a></sup> Las hospitalizaciones por trastornos de la conducta alimentaria aumentaron 118% entre 2017 y 2022, y las atenciones ambulatorias se duplicaron entre 2018 y 2024.<sup><a href="#n5">5</a></sup> En ambos casos, el alza empezó antes de la pandemia. Estos registros dependen menos de cuánto se atreve cada uno a contar, y por eso son la señal más clara de que el problema crece.</p>
-    <h3>El cuerpo</h3>
-    <p>Los trastornos alimentarios empiezan cada vez más temprano. Las hospitalizaciones por anorexia son más frecuentes entre los 10 y los 14 años que en cualquier otra edad,<sup><a href="#n6">6</a></sup> y tres de cada cuatro personas que consultan por un trastorno alimentario tienen entre 10 y 25 años.<sup><a href="#n7">7</a></sup> Los estudios en colegios chilenos han encontrado que entre el 7,4% y el 12% de los escolares está en riesgo, sobre todo las mujeres.<sup><a href="#n7">7</a></sup> Afectan también a hombres y a adolescentes con sobrepeso, por lo que no corresponden a un solo perfil.<sup><a href="#n5">5</a></sup></p>
-    <h3>En las pantallas</h3>
-    <p>El 54% de los adolescentes usa redes sociales más de tres horas al día, y el 42,7% mira el celular todos los días después de acostarse.<sup><a href="#n1">1</a></sup> El 15,1% sufrió ciberacoso el último año, más las mujeres (16,9%) que los hombres (13,3%).<sup><a href="#n1">1</a></sup> La violencia también está fuera de las pantallas: el 38,1% de los jóvenes ha sufrido violencia física alguna vez; en 2015 era el 29,8%.<sup><a href="#n2">2</a></sup></p>
-    <h3>Solos, aunque acompañados</h3>
-    <p>El 20,9% de los menores de 29 años dice sentirse solo.<sup><a href="#n8">8</a></sup> Al mismo tiempo, la participación de los jóvenes en organizaciones llegó a su nivel más alto: 69,8% en 2025, frente a 54,4% en 2022. El club deportivo es la más común.<sup><a href="#n2">2</a></sup> Pertenecer a algo no basta si en ese lugar nadie escucha de verdad.</p>
-  </section>
-
-  <section class="parte" id="p2">
-    <h2><span class="n">2</span>Lo que muestra la evidencia</h2>
-    <h3>Pocos piden ayuda</h3>
-    <p>La mayoría de quienes lo pasan mal no consulta. Entre los adultos con síntomas depresivos, el 45,9% no sintió necesidad de hacerlo, el 9,2% la sintió pero no logró atenderse y solo el 31,5% está en tratamiento. Quienes sí se tratan dicen, en su gran mayoría (73,8%), que mejoraron.<sup><a href="#n3">3</a></sup></p>
-    <p>Entre los jóvenes, pedir ayuda se ha vuelto más común: los que reciben tratamiento psicológico o con remedios pasaron de 5,7% en 2015 a 11,9% en 2022.<sup><a href="#n9">9</a></sup> Pero en 2018 solo el 14,4% de los que tenían síntomas depresivos altos estaba en tratamiento, y el 43,7% creía que no podría pagar una consulta.<sup><a href="#n10">10</a></sup> El silencio también pesa: el 87,4% de los jóvenes cree que quienes tienen un problema de salud mental lo esconden por miedo a ser discriminados, y el 59% dice que en su entorno casi nunca se habla del tema.<sup><a href="#n11">11</a></sup></p>
-    <h3>Lo que protege</h3>
-    <p>Lo que más protege está cerca. La depresión es cuatro veces más frecuente entre quienes tienen poco apoyo de otros (43,5%) que entre quienes tienen mucho (10,7%), y también entre quienes se sienten solos (40,3%) frente a quienes no (9,5%).<sup><a href="#n3">3</a></sup> Son datos de adultos, pero la relación se repite en todas las edades. En la familia hay una base: el 96,6% de los adolescentes comparte comidas con los suyos.<sup><a href="#n1">1</a></sup> En Europa, sin embargo, la proporción de niñas que siente apoyo de su familia bajó de 72% a 64% entre 2018 y 2022, una señal de que ese apoyo también puede debilitarse.<sup><a href="#n12">12</a></sup></p>
-    <blockquote><p>La desconexión social, la falta de red de apoyo, son factores de riesgo para problemas tanto de salud mental como de salud física.</p><footer>Vania Martínez, psiquiatra infantil y del adolescente, Núcleo Milenio Imhay<sup><a href="#n13">13</a></sup></footer></blockquote>
-    <p>El movimiento también ayuda: los síntomas depresivos son más frecuentes en personas sedentarias (21,7%) que en activas (13,9%).<sup><a href="#n3">3</a></sup></p>
-    <h3>El sueño y las redes</h3>
-    <p>Entre quienes duermen mal, más de la mitad (56,8%) tiene síntomas depresivos moderados o severos.<sup><a href="#n3">3</a></sup> Por eso pesa tanto el celular de noche. Sobre las redes, la evidencia pide cuidado: su efecto sobre el sueño, el ciberacoso y la comparación con otros cuerpos está bien documentado, pero los datos no permiten decir que sean la causa principal. Un adolescente que lo pasa mal también puede usar más el celular. Otros factores, como la violencia, las deudas de la familia o la presión por rendir, muestran relaciones igual de fuertes.<sup><a href="#n3">3</a></sup></p>
-    <h3>La presión por rendir</h3>
-    <p>En el SIMCE 2025, el 48% de los estudiantes de 4° básico dijo que le cuesta concentrarse en las pruebas porque se pone muy nervioso, y el 58% de los de 2° medio teme que las pruebas sean demasiado difíciles. Los colegios que logran bajar esa ansiedad muestran diferencias de hasta 23 puntos en Matemática.<sup><a href="#n14">14</a></sup> Cuidar el ánimo de los alumnos no compite con que aprendan.</p>
-    <h3>Cuando los problemas se juntan</h3>
-    <p>Los problemas rara vez vienen solos. En un estudio con 2.022 estudiantes de 1° a 3° medio del norte de Santiago, el 35,2% dio positivo en la detección de depresión, el 25,9% en ansiedad y el 28,2% en riesgo de consumo problemático de alcohol o drogas, y muchos tenían más de uno a la vez.<sup><a href="#n15">15</a></sup> En otro estudio con estudiantes de 1° medio de Santiago, seis de cada diez de quienes se habían hecho daño a sí mismos tenían síntomas depresivos importantes.<sup><a href="#n16">16</a></sup> Detrás de una conducta que preocupa suele haber tristeza o angustia que nadie ha visto.</p>
+    <p>Los casos más graves muestran que el problema crece. Las hospitalizaciones de niños y adolescentes por lesiones autoinfligidas aumentaron al menos 137% entre 2014 y 2025, con 2.518 solo en 2025.<sup><a href="#n4">4</a></sup> Las hospitalizaciones por trastornos de la conducta alimentaria crecieron 118% entre 2017 y 2022.<sup><a href="#n5">5</a></sup> En ambos casos el alza empezó antes de la pandemia, y estos registros dependen menos de cuánto se atreve cada uno a contar.</p>
+    <p>Los trastornos alimentarios, además, empiezan cada vez más temprano. Las hospitalizaciones por anorexia son más frecuentes entre los 10 y los 14 años que en cualquier otra edad,<sup><a href="#n6">6</a></sup> y en colegios chilenos se ha encontrado que entre el 7,4% y el 12% de los escolares está en riesgo, sobre todo las mujeres.<sup><a href="#n7">7</a></sup></p>
+    <h3>Conectados y solos</h3>
+    <p>El 54% de los adolescentes usa redes sociales más de tres horas al día, el 42,7% mira el celular todos los días después de acostarse y el 15,1% sufrió ciberacoso el último año.<sup><a href="#n1">1</a></sup> El 20,9% de los menores de 29 años dice sentirse solo.<sup><a href="#n8">8</a></sup> Al mismo tiempo, la participación de los jóvenes en organizaciones llegó a su nivel más alto, 69,8%, y el club deportivo es la más común.<sup><a href="#n2">2</a></sup> Pertenecer a algo no basta si en ese lugar nadie escucha de verdad.</p>
+    <p>Muchas veces, lo que permite que un joven que lo está pasando mal reciba ayuda es que alguien cercano lo note. Ese alguien casi nunca es un especialista. Suele ser un papá, una profesora, un entrenador o un amigo que pregunta dos veces.</p>
   </section>
 </div>
 
-<section class="parte tuyo" id="p3">
+<section class="parte tuyo" id="p2">
   <div class="col">
-    <h2><span class="n">3</span>Por qué también es asunto tuyo</h2>
-    <p>Uno de cada cuatro es mucho. En un curso de treinta alumnos son siete u ocho. En un grupo de amigos, en una familia grande o en un equipo de trabajo con gente joven, hay alguien que lo está pasando mal, y es probable que no se note.</p>
-    <p>Cuando un joven necesita un especialista, la espera puede ser larga. En la red pública, cerca de 14.000 personas esperaban una primera consulta de psiquiatría infantil y de la adolescencia, y la mitad esperó más de 306 días.<sup><a href="#n17">17</a></sup> En Chile hay 613 psiquiatras de niños y adolescentes, unos tres por cada 100.000 habitantes.<sup><a href="#n17">17</a></sup> Lo que pasa mientras tanto depende en buena parte de quienes están cerca: si alguien pregunta, si alguien acompaña, si alguien se da cuenta de que algo cambió.</p>
+    <h2><span class="n">2</span>Por qué también es asunto tuyo</h2>
+    <p>Uno de cada cuatro es mucho. En un curso de treinta alumnos son siete u ocho. En un grupo de amigos, en una familia grande o en un equipo de trabajo con gente joven hay alguien que lo está pasando mal, y es probable que no se note.</p>
+    <p>Cuando un joven necesita un especialista, la espera puede ser larga. En la red pública, cerca de 14.000 personas esperaban una primera consulta de psiquiatría infantil y de la adolescencia, y la mitad esperó más de 306 días.<sup><a href="#n17">17</a></sup> Lo que pasa mientras tanto depende en buena parte de quienes están cerca: si alguien pregunta, si alguien acompaña, si alguien se da cuenta de que algo cambió.</p>
     <blockquote><p>Diez meses entre la derivación y la primera evaluación, en una etapa donde 10 meses no son un trámite: son un año escolar, una crisis familiar.</p><footer>Cristián Rebolledo Díaz, investigador en salud mental infanto-adolescente<sup><a href="#n18">18</a></sup></footer></blockquote>
-    <p>El malestar no se queda en la adolescencia. Los trastornos mentales fueron en 2025 la primera causa de licencias médicas en Chile: 2,17 millones, casi un tercio del total.<sup><a href="#n19">19</a></sup> Muchos de esos adultos fueron alguna vez un adolescente al que nadie le preguntó cómo estaba. Lo que se hace a los quince años se nota a los treinta y cinco, en una familia, en un trabajo y en un país.</p>
+    <p>Para eso no hace falta ser psicólogo ni ser el papá. Un tío, la jefa de un joven que trabaja, el entrenador del club o la mamá de un amigo pueden ser el adulto al que ese joven se anima a contarle algo. Aprender a preguntar y a escuchar sin minimizar sirve, además, para cualquier persona: los mismos gestos ayudan a un compañero de trabajo, a una amiga o a uno mismo en una mala época.</p>
+    <p>El malestar tampoco se queda en la adolescencia. Según la Organización Mundial de la Salud, la mitad de los trastornos mentales empieza antes de los 14 años. En Chile, en 2025 fueron la primera causa de licencias médicas: 2,17 millones, casi un tercio del total.<sup><a href="#n19">19</a></sup> Lo que se hace por un joven a los quince años se nota a los treinta y cinco, en su familia, en su trabajo y en el país que construimos entre todos.</p>
     <ul class="preguntas">
       <li>¿Sabes con quién habla tu hijo, tu sobrina o tu alumno cuando lo pasa mal?</li>
       <li>¿Te sentirías capaz de preguntarle a alguien, directamente, si ha pensado en hacerse daño?</li>
@@ -198,8 +188,8 @@ blockquote footer{font:500 14px/1.45 var(--f-ui); color:var(--gris)}
 </section>
 
 <div class="col">
-  <section class="parte" id="p4">
-    <h2><span class="n">4</span>Cómo hacerse cargo</h2>
+  <section class="parte" id="p3">
+    <h2><span class="n">3</span>Cómo hacerse cargo</h2>
     <p>La mayor parte del cuidado de la salud mental de los jóvenes no ocurre en una consulta. Ocurre en conversaciones, en rutinas y en la forma en que los adultos y los amigos reaccionan cuando algo no anda bien.</p>
     <div class="circulos">
       <div class="circulo">
@@ -230,8 +220,40 @@ blockquote footer{font:500 14px/1.45 var(--f-ui); color:var(--gris)}
     </div>
   </section>
 
+  <section class="parte" id="p7">
+    <h2><span class="n">4</span>Organizaciones que trabajan en esto</h2>
+    <p>Hay personas que ya están trabajando en esto. Conoce lo que hacen y, si quieres hacer más, súmate.</p>
+    <div class="orgs">
+      <a href="https://www.fundacionjoseignacio.org"><img src="https://www.google.com/s2/favicons?domain=fundacionjoseignacio.org&sz=64" alt=""><div><h3>Fundación José Ignacio</h3><p>Prevención del suicidio infantojuvenil: talleres para colegios, acompañamiento y formación de agentes de prevención.</p><span>fundacionjoseignacio.org</span></div></a>
+      <a href="https://www.todomejora.org"><img src="https://www.google.com/s2/favicons?domain=todomejora.org&sz=64" alt=""><div><h3>Fundación Todo Mejora</h3><p>Apoyo y prevención del suicidio y el acoso en niños y jóvenes, con foco en diversidad.</p><span>todomejora.org</span></div></a>
+      <a href="https://hablemosdetodo.injuv.gob.cl"><img src="https://www.google.com/s2/favicons?domain=injuv.gob.cl&sz=64" alt=""><div><h3>Hablemos de Todo, INJUV</h3><p>Chat de atención psicosocial para jóvenes, gratuito y confidencial.</p><span>hablemosdetodo.injuv.gob.cl</span></div></a>
+      <a href="https://www.imhay.org"><img src="https://www.google.com/s2/favicons?domain=imhay.org&sz=64" alt=""><div><h3>Núcleo Milenio Imhay</h3><p>Investigación sobre salud mental de adolescentes y jóvenes, con materiales para familias y colegios.</p><span>imhay.org</span></div></a>
+    </div>
+  </section>
+
+  <div class="ayuda">
+    <p><b>Si tú o alguien cercano está en riesgo:</b> línea de prevención del suicidio *4141 (gratis, confidencial, 24 horas). Chat de Hablemos de Todo en hablemosdetodo.injuv.gob.cl. Salud Responde, 600 360 7777. Si alguien está en peligro ahora, SAMU 131.</p>
+  </div>
+
+  <section class="parte" id="p4">
+    <h2><span class="n">5</span>Lo que muestra la evidencia</h2>
+    <h3>Pocos piden ayuda</h3>
+    <p>La mayoría de quienes lo pasan mal no consulta. Entre los adultos con síntomas depresivos, el 45,9% no sintió necesidad de hacerlo, el 9,2% la sintió pero no logró atenderse y solo el 31,5% está en tratamiento. Quienes sí se tratan dicen, en su gran mayoría (73,8%), que mejoraron.<sup><a href="#n3">3</a></sup></p>
+    <p>Entre los jóvenes, pedir ayuda se ha vuelto más común: los que reciben tratamiento psicológico o con remedios pasaron de 5,7% en 2015 a 11,9% en 2022.<sup><a href="#n9">9</a></sup> Pero en 2018 solo el 14,4% de los que tenían síntomas depresivos altos estaba en tratamiento, y el 43,7% creía que no podría pagar una consulta.<sup><a href="#n10">10</a></sup> El silencio también pesa: el 87,4% de los jóvenes cree que quienes tienen un problema de salud mental lo esconden por miedo a ser discriminados, y el 59% dice que en su entorno casi nunca se habla del tema.<sup><a href="#n11">11</a></sup></p>
+    <h3>Lo que protege</h3>
+    <p>Lo que más protege está cerca. La depresión es cuatro veces más frecuente entre quienes tienen poco apoyo de otros (43,5%) que entre quienes tienen mucho (10,7%), y también entre quienes se sienten solos (40,3%) frente a quienes no (9,5%).<sup><a href="#n3">3</a></sup> Son datos de adultos, pero la relación se repite en todas las edades. En la familia hay una base: el 96,6% de los adolescentes comparte comidas con los suyos.<sup><a href="#n1">1</a></sup> En Europa, sin embargo, la proporción de niñas que siente apoyo de su familia bajó de 72% a 64% entre 2018 y 2022, una señal de que ese apoyo también puede debilitarse.<sup><a href="#n12">12</a></sup></p>
+    <blockquote><p>La desconexión social, la falta de red de apoyo, son factores de riesgo para problemas tanto de salud mental como de salud física.</p><footer>Vania Martínez, psiquiatra infantil y del adolescente, Núcleo Milenio Imhay<sup><a href="#n13">13</a></sup></footer></blockquote>
+    <p>El movimiento también ayuda: los síntomas depresivos son más frecuentes en personas sedentarias (21,7%) que en activas (13,9%).<sup><a href="#n3">3</a></sup></p>
+    <h3>El sueño y las redes</h3>
+    <p>Entre quienes duermen mal, más de la mitad (56,8%) tiene síntomas depresivos moderados o severos.<sup><a href="#n3">3</a></sup> Por eso pesa tanto el celular de noche. Sobre las redes, la evidencia pide cuidado: su efecto sobre el sueño, el ciberacoso y la comparación con otros cuerpos está bien documentado, pero los datos no permiten decir que sean la causa principal. Un adolescente que lo pasa mal también puede usar más el celular. Otros factores, como la violencia, las deudas de la familia o la presión por rendir, muestran relaciones igual de fuertes.<sup><a href="#n3">3</a></sup></p>
+    <h3>La presión por rendir</h3>
+    <p>En el SIMCE 2025, el 48% de los estudiantes de 4° básico dijo que le cuesta concentrarse en las pruebas porque se pone muy nervioso, y el 58% de los de 2° medio teme que las pruebas sean demasiado difíciles. Los colegios que logran bajar esa ansiedad muestran diferencias de hasta 23 puntos en Matemática.<sup><a href="#n14">14</a></sup> Cuidar el ánimo de los alumnos no compite con que aprendan.</p>
+    <h3>Cuando los problemas se juntan</h3>
+    <p>Los problemas rara vez vienen solos. En un estudio con 2.022 estudiantes de 1° a 3° medio del norte de Santiago, el 35,2% dio positivo en la detección de depresión, el 25,9% en ansiedad y el 28,2% en riesgo de consumo problemático de alcohol o drogas, y muchos tenían más de uno a la vez.<sup><a href="#n15">15</a></sup> En otro estudio con estudiantes de 1° medio de Santiago, seis de cada diez de quienes se habían hecho daño a sí mismos tenían síntomas depresivos importantes.<sup><a href="#n16">16</a></sup> Detrás de una conducta que preocupa suele haber tristeza o angustia que nadie ha visto.</p>
+  </section>
+
   <section class="parte" id="p5">
-    <h2><span class="n">5</span>Lo que todavía no sabemos</h2>
+    <h2><span class="n">6</span>Lo que todavía no sabemos</h2>
     <p>Chile no sabe cuántos adolescentes tienen un trastorno mental diagnosticado. El único estudio nacional con entrevista diagnóstica se hizo con datos de hace más de quince años, y estimó que el 22,5% de los niños y adolescentes tenía algún trastorno, más en las niñas (25,8%) que en los niños (19,3%).<sup><a href="#n22">22</a></sup> Las encuestas actuales miden síntomas, que no son lo mismo. Tampoco existe una medición comparable de antes y después de la pandemia con el mismo instrumento, así que no se puede decir con precisión cuánto empeoró.</p>
     <p>Faltan cifras nacionales recientes de autolesiones y de trastornos alimentarios: los estudios de riesgo en colegios tienen más de diez años, y lo que se sabe del alza viene de los casos que llegan a un hospital.<sup><a href="#n7">7</a></sup> El último dato nacional sobre peleas entre escolares es de 2013.</p>
     <p>Las fuentes tampoco coinciden en todo. Entre los adultos, la depresión es el doble en los hogares de menores ingresos (22%) que en los de mayores ingresos (11%).<sup><a href="#n3">3</a></sup> Entre los jóvenes esa diferencia no aparece, y los de nivel alto muestran cifras parecidas o algo mayores.<sup><a href="#n2">2</a></sup> Una explicación posible, que nadie ha comprobado, es que en algunos hogares se reconocen y se nombran más los síntomas. Se sabe que en las ciudades hay más síntomas que en el campo (27,1% frente a 19,8%), pero no hay datos publicados por región.<sup><a href="#n2">2</a></sup></p>
@@ -245,27 +267,15 @@ blockquote footer{font:500 14px/1.45 var(--f-ui); color:var(--gris)}
     <div class="recurso"><div class="video"><iframe src="https://embed.ted.com/talks/lang/es/andrew_solomon_depression_the_secret_we_share" title="Charla TED" loading="lazy" allow="autoplay; fullscreen; encrypted-media" allowfullscreen></iframe></div><p class="tipo">TED · 29 min · subtítulos en español</p><h3><a href="https://www.ted.com/talks/andrew_solomon_depression_the_secret_we_share">La depresión, el secreto que compartimos</a></h3><p class="autor">Andrew Solomon</p><p class="r">Un escritor habla de su propia depresión con una honestidad poco común. Ayuda a entender qué siente alguien deprimido y por qué darle ánimo no basta.</p></div>
     <div class="recurso"><div class="video"><iframe src="https://embed.ted.com/talks/lang/es/kevin_briggs_the_bridge_between_suicide_and_life" title="Charla TED" loading="lazy" allow="autoplay; fullscreen; encrypted-media" allowfullscreen></iframe></div><p class="tipo">TED · 14 min · subtítulos en español</p><h3><a href="https://www.ted.com/talks/kevin_briggs_the_bridge_between_suicide_and_life">El puente entre el suicidio y la vida</a></h3><p class="autor">Kevin Briggs</p><p class="r">Un policía que trabajó años en el puente Golden Gate cuenta cómo conversaba con personas que pensaban quitarse la vida. Su lección es preguntar y escuchar de verdad.</p></div>
     <div class="recurso"><div class="video"><iframe src="https://embed.ted.com/talks/lang/es/vikram_patel_mental_health_for_all_by_involving_all" title="Charla TED" loading="lazy" allow="autoplay; fullscreen; encrypted-media" allowfullscreen></iframe></div><p class="tipo">TED · 13 min · subtítulos en español</p><h3><a href="https://www.ted.com/talks/vikram_patel_mental_health_for_all_by_involving_all">Salud mental para todos, con la participación de todos</a></h3><p class="autor">Vikram Patel</p><p class="r">Un psiquiatra muestra cómo personas sin formación médica, bien preparadas, pueden dar un apoyo efectivo en salud mental. Es la idea detrás de los primeros auxilios psicológicos.</p></div>
+    <h3 class="sub">Libros</h3>
+    <div class="recurso lectura"><a class="mini tipo-txt" style="background:#B8321D" href="https://latam.casadellibro.com/libro-tormenta-cerebral-el-poder-y-el-proposito-del-cerebro-adolescent-e/9788490650059/2301311">Libro<small>2014</small></a><div><p class="tipo">Libro · Alba Editorial · 2014</p><h3><a href="https://latam.casadellibro.com/libro-tormenta-cerebral-el-poder-y-el-proposito-del-cerebro-adolescent-e/9788490650059/2301311">Tormenta cerebral</a></h3><p class="autor">Daniel J. Siegel</p><p class="r">Un psiquiatra explica qué pasa en el cerebro adolescente y desarma los mitos que llevan a los adultos a minimizar lo que sienten los jóvenes. Escrito tanto para padres como para los propios adolescentes.</p></div></div>
+    <div class="recurso lectura"><a class="mini tipo-txt" style="background:#123F2B" href="https://www.planetadelibros.com/libro-la-generacion-ansiosa/394445">Libro<small>2024</small></a><div><p class="tipo">Libro · Deusto · 2024</p><h3><a href="https://www.planetadelibros.com/libro-la-generacion-ansiosa/394445">La generación ansiosa</a></h3><p class="autor">Jonathan Haidt</p><p class="r">Sostiene que el paso de una infancia basada en el juego a una basada en el teléfono explica buena parte del aumento de la ansiedad y la depresión adolescente. Muchos investigadores discuten su tesis causal, pero sus propuestas de acuerdos entre familias tienen amplio apoyo.</p></div></div>
     <h3 class="sub">Estudios e informes</h3>
     <div class="recurso lectura"><a class="mini tipo-txt" style="background:#123F2B" href="https://www.hbsc.org/new-who-hbsc-international-report-a-focus-on-adolescent-mental-health-and-well-being/">OMS Europa · HBSC<small>2023</small></a><div><p class="tipo">Informe internacional · 2023 · en inglés</p><h3><a href="https://www.hbsc.org/new-who-hbsc-international-report-a-focus-on-adolescent-mental-health-and-well-being/">A focus on adolescent mental health and well-being</a></h3><p class="autor">OMS Europa</p><p class="r">Datos de 280.000 adolescentes de 44 países: el deterioro empezó antes de la pandemia y afecta más a las niñas. Chile parece seguir un patrón parecido.</p></div></div>
     <div class="recurso lectura"><a class="mini tipo-txt" style="background:#2459C4" href="https://doi.org/10.1017/S0033291714001299">Psychological Medicine<small>2014</small></a><div><p class="tipo">Revisión sistemática · 2014 · en inglés</p><h3><a href="https://doi.org/10.1017/S0033291714001299">Does asking about suicide and related behaviours induce suicidal ideation?</a></h3><p class="autor">T. Dazzi, R. Gribble, S. Wessely y N. Fear</p><p class="r">Responde la duda que más frena a los adultos: preguntar no pone la idea en la cabeza. Breve y clara.</p></div></div>
     <div class="recurso lectura"><a href="https://doi.org/10.1371/journal.pone.0197102"><img class="mini" src="https://journals.plos.org/plosone/article/figure/image?id=10.1371/journal.pone.0197102.g003&size=inline" alt="" loading="lazy"></a><div><p class="tipo">Metaanálisis · 2018 · en inglés · acceso libre</p><h3><a href="https://doi.org/10.1371/journal.pone.0197102">Systematic review and meta-analysis of Mental Health First Aid training</a></h3><p class="autor">Amy Morgan, Anna Ross y Nicola Reavley</p><p class="r">Resume qué logran los cursos de primeros auxilios en salud mental en personas comunes: más conocimiento, menos estigma y más confianza para ayudar.</p></div></div>
     <div class="recurso lectura"><a class="mini tipo-txt" style="background:#B8321D" href="https://opinion.cooperativa.cl/opinion/salud/salud-mental-infanto-adolescente-desigualdad-que-el-promedio-no-deja-ver/2026-09-04/082036.html">Cooperativa · Opinión<small>2026</small></a><div><p class="tipo">Columna · 2026</p><h3><a href="https://opinion.cooperativa.cl/opinion/salud/salud-mental-infanto-adolescente-desigualdad-que-el-promedio-no-deja-ver/2026-09-04/082036.html">Salud mental infanto-adolescente: desigualdad que el promedio no deja ver</a></h3><p class="autor">Cristián Rebolledo Díaz</p><p class="r">Explica con datos la espera para psiquiatría infantil y por qué es más larga en unas regiones que en otras. Ayuda a dimensionar el tiempo que un joven puede pasar sin atención especializada.</p></div></div>
   </section>
-
-  <section class="parte" id="p7">
-    <h2>Organizaciones que trabajan en esto</h2>
-    <p>Hay personas que ya están trabajando en esto. Conoce lo que hacen y, si quieres hacer más, súmate.</p>
-    <div class="orgs">
-      <a href="https://www.fundacionjoseignacio.org"><img src="https://www.google.com/s2/favicons?domain=fundacionjoseignacio.org&sz=64" alt=""><div><h3>Fundación José Ignacio</h3><p>Prevención del suicidio infantojuvenil: talleres para colegios, acompañamiento y formación de agentes de prevención.</p><span>fundacionjoseignacio.org</span></div></a>
-      <a href="https://www.todomejora.org"><img src="https://www.google.com/s2/favicons?domain=todomejora.org&sz=64" alt=""><div><h3>Fundación Todo Mejora</h3><p>Apoyo y prevención del suicidio y el acoso en niños y jóvenes, con foco en diversidad.</p><span>todomejora.org</span></div></a>
-      <a href="https://hablemosdetodo.injuv.gob.cl"><img src="https://www.google.com/s2/favicons?domain=injuv.gob.cl&sz=64" alt=""><div><h3>Hablemos de Todo, INJUV</h3><p>Chat de atención psicosocial para jóvenes, gratuito y confidencial.</p><span>hablemosdetodo.injuv.gob.cl</span></div></a>
-      <a href="https://www.imhay.org"><img src="https://www.google.com/s2/favicons?domain=imhay.org&sz=64" alt=""><div><h3>Núcleo Milenio Imhay</h3><p>Investigación sobre salud mental de adolescentes y jóvenes, con materiales para familias y colegios.</p><span>imhay.org</span></div></a>
-    </div>
-  </section>
-
-  <div class="ayuda">
-    <p><b>Si tú o alguien cercano está en riesgo:</b> línea de prevención del suicidio *4141 (gratis, confidencial, 24 horas). Chat de Hablemos de Todo en hablemosdetodo.injuv.gob.cl. Salud Responde, 600 360 7777. Si alguien está en peligro ahora, SAMU 131.</p>
-  </div>
 
   <section class="notas" id="notas">
     <h2>Notas y fuentes</h2>

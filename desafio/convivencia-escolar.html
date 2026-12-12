@@ -22,6 +22,9 @@ a{color:inherit}
 .ruta{font:600 14px/1.4 var(--f-ui); color:var(--gris); margin:0 0 22px}
 .ruta a{text-decoration:none; color:var(--oscuro)}
 h1{font:800 clamp(38px,5.2vw,60px)/1.05 var(--f-ui); letter-spacing:-.025em; margin:0 0 26px; text-wrap:balance}
+.ir{margin:-8px 0 8px}
+.ir a{font:700 16px/1.3 var(--f-ui); color:var(--coral-txt); text-decoration:underline; text-underline-offset:4px; text-decoration-thickness:2px}
+.ir a:hover{color:var(--negro)}
 .entrada{font:400 clamp(21px,2vw,24px)/1.5 var(--f-texto); color:#2b2824; margin:0 0 28px}
 .meta{font:500 14px/1.5 var(--f-ui); color:var(--gris); margin:0; padding-top:18px; border-top:1px solid var(--linea)}
 figure.foto{margin:0 auto 12px; max-width:1100px; padding:0 22px}
@@ -88,14 +91,17 @@ blockquote footer{font:500 14px/1.45 var(--f-ui); color:var(--gris)}
 .recurso h3 a{text-decoration:none} .recurso h3 a:hover{text-decoration:underline}
 .recurso .autor{font:500 15px/1.4 var(--f-ui); margin:0 0 10px}
 .recurso p.r{font-size:18px; margin:0}
-.orgs{margin-top:8px}
-.orgs a{display:flex; gap:18px; align-items:flex-start; padding:22px 0; border-bottom:1px solid var(--linea); text-decoration:none}
-.orgs a:first-child{border-top:2px solid var(--negro)}
-.orgs img{width:44px; height:44px; border-radius:50%; background:#fff; border:1px solid var(--linea); padding:8px; flex:none}
-.orgs h3{font:700 20px/1.3 var(--f-ui); margin:0 0 4px}
-.orgs p{font-size:18px; margin:0 0 6px}
+.orgs{margin-top:20px; display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px}
+.orgs a{display:flex; flex-direction:column; gap:12px; padding:22px 22px 20px; background:#fff; border:1px solid var(--linea); border-top:3px solid var(--oscuro); text-decoration:none; color:inherit; transition:border-color .2s}
+.orgs img{width:48px; height:48px; border-radius:50%; background:#fff; border:1px solid var(--linea); padding:9px; flex:none}
+.orgs a>div{display:flex; flex-direction:column; flex:1}
+.orgs h3{font:700 19px/1.25 var(--f-ui); margin:0 0 6px}
+.orgs p{font-size:17px; line-height:1.45; margin:0 0 14px; flex:1}
 .orgs span{font:600 14px/1 var(--f-ui); color:var(--coral-txt)}
+.orgs a:hover{border-top-color:var(--coral)}
 .orgs a:hover h4{text-decoration:underline}
+.orgs a:focus-visible{outline:3px solid var(--coral); outline-offset:2px}
+@media (max-width:560px){.orgs{grid-template-columns:1fr}}
 .video{position:relative; aspect-ratio:16/9; background:#000; margin:0 0 16px}
 .video iframe{position:absolute; inset:0; width:100%; height:100%; border:0}
 .recurso.lectura{display:flex; gap:20px; align-items:flex-start}
@@ -121,6 +127,7 @@ blockquote footer{font:500 14px/1.45 var(--f-ui); color:var(--gris)}
   <p class="ruta"><a href="../#/area/educacion">Educación</a> · Desafío</p>
   <h1>Convivencia escolar y bullying</h1>
   <p class="entrada">Casi uno de cada cinco estudiantes de segundo medio sufre bullying: agresiones de sus compañeros que se repiten, y más de la mitad ha visto malos tratos en redes sociales. Lo que pasa en la sala se aprende y se corrige en muchos lugares a la vez: en la casa, en el chat del curso, en la reunión de apoderados y en el recreo.</p>
+  <p class="ir"><a href="#p3">Qué puedes hacer</a></p>
 </div>
 
 <figure class="foto"><img src="https://images.pexels.com/photos/17061221/pexels-photo-17061221.jpeg?auto=compress&cs=tinysrgb&w=1800" style="object-position:50% 40%" alt="Niña pensativa en su sala de clases"><figcaption>El 27% de los estudiantes chilenos de 15 años se siente solo en el colegio.</figcaption></figure>
@@ -128,18 +135,22 @@ blockquote footer{font:500 14px/1.45 var(--f-ui); color:var(--gris)}
 <div class="col">
   <nav class="indice" aria-label="En este desafío"><p>En este desafío</p><ol>
     <li><a href="#p1">Lo que está pasando</a></li>
-    <li><a href="#p2">Lo que muestra la evidencia</a></li>
-    <li><a href="#p3">Por qué también es asunto tuyo</a></li>
-    <li><a href="#p4">Cómo hacerse cargo</a></li>
+    <li><a href="#p2">Por qué también es asunto tuyo</a></li>
+    <li><a href="#p3">Cómo hacerse cargo</a></li>
+    <li><a href="#p7">Organizaciones que trabajan en esto</a></li>
+    <li><a href="#p4">Lo que muestra la evidencia</a></li>
     <li><a href="#p5">Lo que todavía no sabemos</a></li>
     <li><a href="#p6">Para profundizar</a></li>
-    <li><a href="#p7">Organizaciones que trabajan en esto</a></li>
   </ol></nav>
 
   <section class="parte" id="p1">
     <h2><span class="n">1</span>Lo que está pasando</h2>
-    <p>No todo conflicto entre compañeros es bullying. Una pelea o una burla aislada son parte de aprender a convivir. El bullying, que la ley chilena llama acoso escolar, tiene tres rasgos: la agresión se repite en el tiempo, quien agrede se aprovecha de estar en una posición de fuerza o de que el otro no puede defenderse, y le provoca maltrato, humillación o miedo. Puede ser físico, verbal o social, como dejar a alguien sistemáticamente fuera del grupo, y puede ocurrir dentro o fuera del colegio, también por internet.<sup><a href="#n1">1</a></sup></p>
-    <p>Todos los años, los estudiantes que rinden el SIMCE responden un cuestionario sobre cómo se sienten en su colegio. Un análisis del Centro de Estudios Públicos de esas respuestas en segundo medio muestra cómo ha cambiado la experiencia de ser agredido por los compañeros al menos un par de veces al mes.<sup><a href="#n2">2</a></sup></p>
+    <p>En el chat de un séptimo básico alguien sube una foto de una compañera comiendo sola en el recreo, con un sticker encima. En un minuto hay doce reacciones de risa. Nadie escribe nada más. Al día siguiente, la niña dice en su casa que le duele la guata y que no quiere ir al colegio.</p>
+    <p>Así se ve hoy buena parte del acoso escolar. Las agresiones más frecuentes son las burlas y la exclusión, delante de un grupo grande que mira. Ninguno de los que reaccionó con risa se siente responsable, y la niña no sabe cuántos se rieron de verdad.</p>
+    <h3>Qué es y qué no es</h3>
+    <p>No todo conflicto entre compañeros es bullying. Una pelea o una burla aislada son parte de aprender a convivir. El bullying, que la ley chilena llama acoso escolar, es una agresión que se repite, de alguien que se aprovecha de que el otro no puede defenderse, y que le provoca humillación o miedo. Puede ser físico, verbal o social, como dejar a alguien sistemáticamente fuera del grupo, y puede ocurrir dentro o fuera del colegio, también por internet.<sup><a href="#n1">1</a></sup></p>
+    <h3>Uno de cada cinco</h3>
+    <p>Todos los años, los estudiantes que rinden el SIMCE responden un cuestionario sobre cómo se sienten en su colegio. Un análisis del Centro de Estudios Públicos muestra cómo ha cambiado en segundo medio la experiencia de ser agredido por los compañeros al menos un par de veces al mes.<sup><a href="#n2">2</a></sup></p>
     <div class="grafico" role="img" aria-label="Estudiantes de segundo medio que sufren bullying: 11% en 2012, 14% en 2018 y 19% en 2022">
       <h3>Estudiantes de 2° medio que sufren bullying (agresiones frecuentes de sus compañeros)</h3>
       <div class="barras tres">
@@ -149,42 +160,23 @@ blockquote footer{font:500 14px/1.45 var(--f-ui); color:var(--gris)}
       </div>
       <small>Centro de Estudios Públicos, con datos de los cuestionarios SIMCE.<sup><a href="#n2">2</a></sup></small>
     </div>
-    <p>Las agresiones más comunes son las verbales y las sociales, como excluir a alguien o hablar mal de él, y la social es la que más creció. El aumento fue mayor en las mujeres (93%) que en los hombres (52%).<sup><a href="#n2">2</a></sup> En cuarto básico, un poco más del 40% de los estudiantes dijo en 2025 haber sido víctima de maltrato de sus compañeros.<sup><a href="#n3">3</a></sup> Y las denuncias por maltrato entre estudiantes siguen subiendo: entre enero y septiembre de 2026 llegaron 3.870 a la Superintendencia de Educación, 9% más que el año anterior.<sup><a href="#n4">4</a></sup></p>
-    <h3>Fuera de la sala</h3>
-    <p>La parte que más se ha deteriorado ocurre fuera de la sala. En 2025, más de la mitad de los estudiantes de segundo medio había visto malos tratos o violencia en internet o en redes sociales, una situación que empeoró 12 puntos desde 2023.<sup><a href="#n3">3</a></sup> Las niñas sufren más agresiones digitales: 27% frente a 14% de los niños, según la última medición nacional.<sup><a href="#n5">5</a></sup> El ciberbullying casi nunca va solo. En un estudio de la Universidad de Chile, cerca de uno de cada cuatro niños acosados lo era a la vez en el colegio y por internet: el acoso ya no se termina al salir de clases.<sup><a href="#n6">6</a></sup></p>
-    <h3>En todo el país</h3>
-    <p>Las denuncias ante la Superintendencia de Educación siguen la misma dirección. En 2025 llegaron 17.076 por convivencia, 122% más que en 2015,<sup><a href="#n7">7</a></sup> y la convivencia ya explica tres de cada cuatro denuncias.<sup><a href="#n8">8</a></sup> El aumento se da en todos los tipos de colegio y en todas las regiones, aunque cambia de forma: la violencia más grave pesa más en los contextos vulnerables, y el mayor aumento de victimización se vio en colegios de nivel socioeconómico medio-alto y alto.<sup><a href="#n2">2</a>, <a href="#n7">7</a></sup> Los colegios particulares pagados son los que tienen más denuncias por estudiante, y la Región Metropolitana la que tiene más denuncias en total; en proporción a sus estudiantes, las regiones con más denuncias son Coquimbo, La Araucanía, Atacama, Los Lagos y Biobío.<sup><a href="#n7">7</a></sup></p>
-    <p>El problema también se ve en la forma en que terminan algunos conflictos. Las expulsiones y cancelaciones de matrícula se triplicaron entre 2016 y 2024, de 741 a 2.423, y la causa más frecuente fue una agresión física a otro estudiante. Quienes fueron sancionados ya tenían, en general, dificultades previas: bajo rendimiento, inasistencia o repitencia.<sup><a href="#n9">9</a></sup></p>
-    <h3>También entre los adultos</h3>
-    <p>La convivencia escolar incluye a los profesores. En una encuesta a más de 1.200 docentes, cuatro de cada diez dijeron haber sido agredidos alguna vez por un estudiante, uno de cada cuatro no se siente seguro en su colegio y dos de cada tres declararon algún problema de salud mental. Es una muestra en línea, que no representa a todos los profesores del país, pero el tono coincide con las denuncias: en 2025 hubo 125 por agresiones de estudiantes a docentes, la cifra más alta desde 2017.<sup><a href="#n10">10</a>, <a href="#n11">11</a></sup></p>
+    <p>La agresión que más creció es la social, como excluir a alguien o hablar mal de él, y el aumento fue mayor en las mujeres (93%) que en los hombres (52%).<sup><a href="#n2">2</a></sup> En cuarto básico, un poco más del 40% de los estudiantes dijo en 2025 haber sido víctima de maltrato de sus compañeros.<sup><a href="#n3">3</a></sup> Ya no es un problema de algunos colegios: aumenta en todos los tipos de colegio y en todas las regiones.<sup><a href="#n2">2</a></sup><sup><a href="#n7">7</a></sup></p>
+    <h3>Después de clases</h3>
+    <p>El acoso ya no termina al salir del colegio. En 2025, más de la mitad de los estudiantes de segundo medio había visto malos tratos o violencia en internet o en redes sociales, 12 puntos más que en 2023.<sup><a href="#n3">3</a></sup> Las niñas sufren más agresiones digitales que los niños (27% frente a 14%),<sup><a href="#n5">5</a></sup> y cerca de uno de cada cuatro niños acosados lo es a la vez en el colegio y por internet.<sup><a href="#n6">6</a></sup> Para ellos no hay un momento del día en que estén a salvo.</p>
+    <h3>Los adultos también</h3>
+    <p>La convivencia escolar incluye a los profesores y a las familias. En una encuesta en línea a más de 1.200 docentes, cuatro de cada diez dijeron haber sido agredidos alguna vez por un estudiante, y uno de cada cuatro no se siente seguro en su colegio.<sup><a href="#n10">10</a></sup> En 2025, las denuncias por convivencia ante la Superintendencia de Educación llegaron a 17.076, 122% más que en 2015.<sup><a href="#n7">7</a></sup> Tres de cada cuatro denuncias ante la Superintendencia ya son por convivencia.<sup><a href="#n8">8</a></sup></p>
     <h3>Una sala más diversa</h3>
-    <p>El colegio de hoy reúne a niños más distintos que antes. El 13,4% de los estudiantes participa en el Programa de Integración Escolar por tener necesidades educativas especiales, y el 8,3% es extranjero: uno de cada doce.<sup><a href="#n12">12</a></sup> Los dos grupos crecieron mientras la matrícula total bajaba. Los estudiantes con necesidades permanentes, como una discapacidad o autismo, casi se duplicaron entre 2016 y 2025, hasta 132.884,<sup><a href="#n12">12</a></sup> y los extranjeros aumentaron 82% en seis años.<sup><a href="#n13">13</a></sup> Más de la mitad de ellos estudia en colegios públicos.<sup><a href="#n12">12</a></sup> Las denuncias por discriminación subieron 40,5% en 2025, sobre todo por casos relacionados con discapacidad y necesidades educativas especiales.<sup><a href="#n8">8</a></sup> Parte de ese aumento refleja familias que conocen mejor sus derechos, en especial desde la Ley TEA de 2023, pero detrás hay conflictos reales: jornadas reducidas a estudiantes autistas, sanciones a alumnos con necesidades especiales y falta de cupos en el programa de integración.<sup><a href="#n14">14</a></sup></p>
-    <p>Los estudiantes migrantes sienten que pertenecen a su colegio tanto o más que los chilenos (75,0% frente a 72,4%) y perciben más apoyo de sus profesores, pero les cuesta más hacer amigos.<sup><a href="#n15">15</a></sup> Los estudios en las salas documentan discriminación por el color de la piel, sobre todo hacia niños haitianos y colombianos,<sup><a href="#n16">16</a></sup> y en un estudio en Arica, los escolares migrantes percibían tres veces más discriminación por su origen que sus compañeros chilenos (11,8% frente a 3,8%).<sup><a href="#n17">17</a></sup> Aun así, hasta septiembre de 2025 solo llegaron 24 denuncias por nacionalidad u origen.<sup><a href="#n18">18</a></sup> Casi con seguridad, la mayoría de esos casos no se denuncia.</p>
-  </section>
-
-  <section class="parte" id="p2">
-    <h2><span class="n">2</span>Lo que muestra la evidencia</h2>
-    <h3>La huella</h3>
-    <p>El bullying deja huella. Ser agredido con frecuencia en el colegio se asocia con más abandono escolar, más síntomas de depresión y ansiedad y peor rendimiento.<sup><a href="#n2">2</a></sup> Y en Chile hay muchos estudiantes que no se sienten en casa en su colegio: el 27% de los de 15 años se siente solo ahí, frente al 16% en el promedio de los países de la OCDE, y el 10% no se siente seguro en su sala. El 72% siente que pertenece a su colegio, menos que en 2018.<sup><a href="#n19">19</a></sup> Entre 2012 y 2022, los estudiantes de segundo medio dijeron sentirse menos parte de su colegio y participaron menos en sus actividades, mientras crecía el temor dentro de él.<sup><a href="#n2">2</a></sup></p>
-    <h3>Lo que no se cuenta</h3>
-    <p>Un niño acosado muchas veces no lo cuenta, por vergüenza, por miedo a que empeore o porque cree que los adultos no van a hacer nada. Las señales suelen ser indirectas: no querer ir al colegio, dolores de cabeza o de estómago antes de clases, cosas que se pierden o se rompen, quedarse sin amigos, cambios de ánimo o de sueño, o evitar el celular. Y quien agrede también necesita ayuda: muchas veces está repitiendo algo que vive en otro lugar, y sin intervención tiende a seguir haciéndolo.</p>
-    <h3>Dos miradas sobre la misma sala</h3>
-    <p>Los adultos y los estudiantes no ven lo mismo. Entre 2023 y 2025, los estudiantes de segundo medio que se sienten seguros en su colegio bajaron 7 puntos, hasta 58,6%. En el mismo período, los directores y docentes de esos cursos dijeron que la situación había mejorado. En cuarto básico, el 90,7% de los profesores cree que sus clases son ordenadas; solo el 52,6% de sus alumnos piensa lo mismo.<sup><a href="#n3">3</a></sup></p>
-    <p>La confianza también se desgasta con los años. En cuarto básico, el 85,9% de los estudiantes siente apoyo y buen trato de sus profesores; en segundo medio, el 78%. La confianza de los profesores en sus alumnos baja de 96% a 85,7% en el mismo tramo.<sup><a href="#n3">3</a></sup> Hay un origen identificado: el cierre de los colegios en 2020 y 2021 cortó de golpe los vínculos diarios, y muchos estudiantes tuvieron que volver a aprender a estar con otros.<sup><a href="#n3">3</a></sup></p>
-    <p>Las niñas y los niños tampoco viven lo mismo. Ellos reportan más violencia física directa; ellas, más agresiones verbales, sociales y digitales, que son las que más crecieron. Por eso las niñas pueden sentirse más seguras en su colegio y, al mismo tiempo, ser las más afectadas por el aumento del acoso.<sup><a href="#n2">2</a>, <a href="#n3">3</a></sup></p>
-    <blockquote><p>La convivencia no es solo un medio para aprender, sino un objetivo en sí misma: a convivir se aprende.</p><footer>Verónica López, psicóloga, Pontificia Universidad Católica de Valparaíso<sup><a href="#n20">20</a></sup></footer></blockquote>
-    <h3>Lo que funciona</h3>
-    <p>Lo que más funciona contra el acoso son los programas que involucran a toda la comunidad, en especial a los testigos. Una revisión de cien evaluaciones encontró que, en promedio, reducen el acoso, aunque con efectos moderados.<sup><a href="#n21">21</a></sup> El programa finlandés KiVa, que trabaja sobre todo con los compañeros que miran, se probó en escuelas de Santiago: redujo un poco la victimización y el número de estudiantes que presenciaban acoso, pero menos que en Europa, y solo en la versión sin juego en línea.<sup><a href="#n22">22</a></sup> Un programa no basta si no hay tiempo, equipos estables y adultos que sostengan el clima del colegio.</p>
-    <p>La llegada de estudiantes migrantes no empeoró los resultados de los chilenos en el SIMCE, y en los colegios con más inmigrantes los estudiantes locales declaraban incluso menos victimización.<sup><a href="#n23">23</a></sup></p>
+    <p>El colegio reúne a niños más distintos que antes. El 13,4% de los estudiantes participa en el Programa de Integración Escolar por tener necesidades educativas especiales, y uno de cada doce es extranjero.<sup><a href="#n12">12</a></sup> Las denuncias por discriminación subieron 40,5% en 2025, sobre todo por casos de discapacidad y necesidades educativas especiales.<sup><a href="#n8">8</a></sup></p>
+    <p>Los estudiantes migrantes sienten que pertenecen a su colegio tanto o más que los chilenos, pero les cuesta más hacer amigos.<sup><a href="#n15">15</a></sup> En un estudio en Arica, percibían tres veces más discriminación por su origen que sus compañeros chilenos.<sup><a href="#n17">17</a></sup> Casi nunca se denuncia: hasta septiembre de 2025 llegaron solo 24 denuncias por nacionalidad u origen en todo el país.<sup><a href="#n18">18</a></sup></p>
   </section>
 </div>
 
-<section class="parte tuyo" id="p3">
+<section class="parte tuyo" id="p2">
   <div class="col">
-    <h2><span class="n">3</span>Por qué también es asunto tuyo</h2>
-    <p>El acoso casi nunca ocurre a solas. Hay un agresor, una víctima y muchos que miran, se ríen, comparten o callan. Más de la mitad de los estudiantes de segundo medio ha sido testigo de violencia en redes. Los niños aprenden qué hacer frente a eso mirando a los adultos: cómo hablamos de otras familias, cómo reaccionamos en el chat de apoderados y cómo tratamos a los profesores.</p>
-    <p>La relación entre las familias y el colegio también pesa. La gran mayoría de los apoderados confía en los profesores (88% en segundo medio) y valora bien el trato que recibe. Pero solo el 31,8% de los apoderados de segundo medio evalúa bien la participación de las familias en el colegio.<sup><a href="#n3">3</a></sup> Y cuando los conflictos no se conversan, escalan: en 2025 hubo 121 denuncias por agresiones de apoderados contra funcionarios de colegios.<sup><a href="#n11">11</a></sup> Ocurre también al revés: el maltrato de funcionarios hacia apoderados es la queja más frecuente entre adultos.<sup><a href="#n24">24</a></sup></p>
-    <p>Un profesor agotado y sin respaldo tiene menos fuerza para cuidar el clima de una sala. Solo uno de cada cinco docentes siente que su dirección lo respalda lo suficiente.<sup><a href="#n10">10</a></sup> Lo que pase en un colegio depende de muchos adultos a la vez, y cada familia es uno de ellos.</p>
+    <h2><span class="n">2</span>Por qué también es asunto tuyo</h2>
+    <p>El acoso casi nunca ocurre a solas. Hay un agresor, una víctima y muchos que miran, se ríen, comparten o callan. La mayoría de los niños no agrede ni es agredido: mira. Cuando alguien de ese grupo se pone del lado de quien es agredido, muchas veces el acoso se detiene.</p>
+    <p>Los niños aprenden qué hacer frente a eso mirando a los adultos: cómo hablamos de otras familias, cómo reaccionamos en el chat de apoderados y cómo tratamos a los profesores. Cuando los conflictos entre adultos no se conversan, escalan: en 2025 hubo 121 denuncias por agresiones de apoderados contra funcionarios de colegios.<sup><a href="#n11">11</a></sup> Un profesor agotado y sin respaldo tiene menos fuerza para cuidar el clima de una sala, y solo uno de cada cinco siente que su dirección lo respalda lo suficiente.<sup><a href="#n10">10</a></sup></p>
+    <p>Por eso este no es un asunto solo de las familias cuyo hijo sufre acoso. Un curso donde los apoderados se conocen, se hablan con respeto y apoyan al profesor es un curso más seguro para todos los niños, incluido el tuyo. Y la familia que invita a la casa al compañero que siempre queda solo también está cuidando la convivencia de todo el curso.</p>
     <blockquote><p>El ambiente educativo se ha vuelto menos acogedor y seguro para los estudiantes.</p><footer>Gabriel Ugarte y Sebastián Izquierdo, Centro de Estudios Públicos<sup><a href="#n2">2</a></sup></footer></blockquote>
     <ul class="preguntas">
       <li>¿Qué haces cuando en un chat alguien se burla de otra persona?</li>
@@ -195,8 +187,8 @@ blockquote footer{font:500 14px/1.45 var(--f-ui); color:var(--gris)}
 </section>
 
 <div class="col">
-  <section class="parte" id="p4">
-    <h2><span class="n">4</span>Cómo hacerse cargo</h2>
+  <section class="parte" id="p3">
+    <h2><span class="n">3</span>Cómo hacerse cargo</h2>
     <p>La convivencia de un curso la construyen los estudiantes, los profesores y las familias al mismo tiempo. Cada uno tiene una parte que nadie más puede hacer.</p>
     <div class="circulos">
       <div class="circulo">
@@ -232,28 +224,8 @@ blockquote footer{font:500 14px/1.45 var(--f-ui); color:var(--gris)}
     </div>
   </section>
 
-  <section class="parte" id="p5">
-    <h2><span class="n">5</span>Lo que todavía no sabemos</h2>
-    <p>Chile no tiene una encuesta nacional vigente de violencia escolar: la última se hizo en 2014. Las mediciones actuales mezclan distintos tipos de agresión en un solo indicador o miden sobre todo percepciones. No hay datos nacionales de acoso según origen, orientación sexual, identidad de género o discapacidad, y las cifras más recientes de ciberacoso vienen de encuestas de empresas.<sup><a href="#n2">2</a></sup> Las mediciones académicas sobre acoso por internet son de 2016 y 2017.<sup><a href="#n6">6</a>, <a href="#n5">5</a></sup></p>
-    <p>La discriminación hacia estudiantes migrantes casi no aparece en las denuncias, pero sí en los estudios hechos dentro de las salas. Mientras no haya una medición nacional por origen, no se puede saber cuántos niños la viven. Tampoco hay cifras nacionales confiables sobre el desgaste de los profesores: las encuestas disponibles son voluntarias o en línea.<sup><a href="#n10">10</a></sup></p>
-    <p>Tampoco se sabe cuánto del aumento de denuncias refleja más violencia y cuánto, más familias que conocen sus derechos y los canales para reclamar. Las encuestas a estudiantes, que no dependen de las denuncias, indican que el deterioro es real.<sup><a href="#n3">3</a></sup></p>
-    <div class="nosabe"><p>Desde julio de 2026 rige la Ley 21.809 de Convivencia, Buen Trato y Bienestar, que crea un sistema nacional de monitoreo de la convivencia y obliga a los adultos del colegio a informar casos de acoso, violencia o discriminación.<sup><a href="#n25">25</a></sup> Su efecto recién se podrá medir con los datos de 2027.</p></div>
-  </section>
-
-  <section class="parte profundizar" id="p6">
-    <h2>Para profundizar</h2>
-    <h3 class="sub">Charlas</h3>
-    <div class="recurso"><div class="video"><iframe src="https://embed.ted.com/talks/lang/es/monica_lewinsky_the_price_of_shame" title="Charla TED" loading="lazy" allow="autoplay; fullscreen; encrypted-media" allowfullscreen></iframe></div><p class="tipo">TED · 22 min · subtítulos en español</p><h3><a href="https://www.ted.com/talks/monica_lewinsky_the_price_of_shame">El precio de la vergüenza</a></h3><p class="autor">Monica Lewinsky</p><p class="r">Una de las primeras personas humilladas masivamente por internet habla de lo que se siente y de cómo quien mira, comparte o calla también participa. Sirve para conversar con adolescentes sobre lo que pasa en los chats.</p></div>
-    <div class="recurso lectura"><a class="mini tipo-txt" style="background:#B8321D" href="https://www.ted.com/talks/lizzie_velasquez_how_do_you_define_yourself">TEDx Austin Women<small>13 min</small></a><div><p class="tipo">TEDx · 13 min · subtítulos en español</p><h3><a href="https://www.ted.com/talks/lizzie_velasquez_how_do_you_define_yourself">¿Cómo te defines a ti mismo?</a></h3><p class="autor">Lizzie Velásquez</p><p class="r">Una joven con una enfermedad poco común cuenta cómo descubrió un video en internet que la llamaba «la mujer más fea del mundo», y cómo decidió que eso no la iba a definir. Una charla cercana para ver con niños y adolescentes.</p></div></div>
-    <h3 class="sub">Estudios e informes</h3>
-    <div class="recurso lectura"><a class="mini tipo-txt" style="background:#123F2B" href="https://static.cepchile.cl/uploads/cepchile/2024/11/29-171352_5w23_pder715_ugarte_izquierdo.pdf">Centro de Estudios Públicos<small>2024</small></a><div><p class="tipo">Estudio · 2024</p><h3><a href="https://static.cepchile.cl/uploads/cepchile/2024/11/29-171352_5w23_pder715_ugarte_izquierdo.pdf">Bullying y clima escolar en la última década en Chile</a></h3><p class="autor">Gabriel Ugarte y Sebastián Izquierdo</p><p class="r">La serie más sólida sobre victimización escolar en Chile, por tipo de agresión, sexo y nivel socioeconómico. Breve y con gráficos claros.</p></div></div>
-    <div class="recurso lectura"><a class="mini tipo-txt" style="background:#151515" href="https://www.unicef.org/chile/media/13176/file/SITAN%202025.pdf">UNICEF Chile<small>2025</small></a><div><p class="tipo">Informe · 2025</p><h3><a href="https://www.unicef.org/chile/media/13176/file/SITAN%202025.pdf">Análisis de la situación de la niñez y adolescencia en Chile</a></h3><p class="autor">UNICEF Chile</p><p class="r">Incluye el análisis de pertenencia escolar de estudiantes migrantes y chilenos, con datos de PISA. Ayuda a desarmar prejuicios sobre la integración.</p></div></div>
-    <div class="recurso lectura"><a class="mini tipo-txt" style="background:#2459C4" href="https://link.springer.com/article/10.1007/s11121-022-01379-z">Prevention Science<small>2022</small></a><div><p class="tipo">Ensayo aleatorizado · 2022 · en inglés</p><h3><a href="https://link.springer.com/article/10.1007/s11121-022-01379-z">Effectiveness of the KiVa antibullying program with and without the online game in Chile</a></h3><p class="autor">Jorge Gaete y otros</p><p class="r">La prueba chilena del programa KiVa. Muestra qué funcionó y qué no en escuelas vulnerables de Santiago.</p></div></div>
-    <div class="recurso lectura"><a class="mini tipo-txt" style="background:#B8321D" href="https://doi.org/10.1016/j.avb.2018.07.001">Aggression and Violent Behavior<small>2019</small></a><div><p class="tipo">Metaanálisis · 2019 · en inglés</p><h3><a href="https://doi.org/10.1016/j.avb.2018.07.001">Evaluating the effectiveness of school-bullying prevention programs</a></h3><p class="autor">Hannah Gaffney, Maria Ttofi y David Farrington</p><p class="r">Reúne cien evaluaciones de programas contra el acoso. Sirve para saber cuánto se puede esperar de ellos y qué tipo de programas rinden más.</p></div></div>
-  </section>
-
   <section class="parte" id="p7">
-    <h2>Organizaciones que trabajan en esto</h2>
+    <h2><span class="n">4</span>Organizaciones que trabajan en esto</h2>
     <p>Hay personas que ya están trabajando en esto. Conoce lo que hacen y, si quieres hacer más, súmate.</p>
     <div class="orgs">
       <a href="https://www.kivaprogram.net"><img src="https://www.google.com/s2/favicons?domain=kivaprogram.net&sz=64" alt=""><div><h3>Programa KiVa</h3><p>Programa finlandés contra el acoso escolar, basado en el trabajo con los testigos. Tiene materiales para familias.</p><span>kivaprogram.net</span></div></a>
@@ -266,6 +238,45 @@ blockquote footer{font:500 14px/1.45 var(--f-ui); color:var(--gris)}
   <div class="ayuda">
     <p><b>Si un niño sufre acoso y el colegio no responde:</b> puedes hacer una denuncia en supereduc.cl. Si su vida está en riesgo, línea de prevención del suicidio *4141 (gratis, 24 horas).</p>
   </div>
+
+  <section class="parte" id="p4">
+    <h2><span class="n">5</span>Lo que muestra la evidencia</h2>
+    <h3>La huella</h3>
+    <p>El bullying deja huella. Ser agredido con frecuencia en el colegio se asocia con más abandono escolar, más síntomas de depresión y ansiedad y peor rendimiento.<sup><a href="#n2">2</a></sup> Y en Chile hay muchos estudiantes que no se sienten en casa en su colegio: el 27% de los de 15 años se siente solo ahí, frente al 16% en el promedio de los países de la OCDE, y el 10% no se siente seguro en su sala. El 72% siente que pertenece a su colegio, menos que en 2018.<sup><a href="#n19">19</a></sup> Entre 2012 y 2022, los estudiantes de segundo medio dijeron sentirse menos parte de su colegio y participaron menos en sus actividades, mientras crecía el temor dentro de él.<sup><a href="#n2">2</a></sup></p>
+    <h3>Lo que no se cuenta</h3>
+    <p>Un niño acosado muchas veces no lo cuenta, por vergüenza, por miedo a que empeore o porque cree que los adultos no van a hacer nada. Las señales suelen ser indirectas: no querer ir al colegio, dolores de cabeza o de estómago antes de clases, cosas que se pierden o se rompen, quedarse sin amigos, cambios de ánimo o de sueño, o evitar el celular. Y quien agrede también necesita ayuda: muchas veces está repitiendo algo que vive en otro lugar, y sin intervención tiende a seguir haciéndolo.</p>
+    <h3>Dos miradas sobre la misma sala</h3>
+    <p>Los adultos y los estudiantes no ven lo mismo. Entre 2023 y 2025, los estudiantes de segundo medio que se sienten seguros en su colegio bajaron 7 puntos, hasta 58,6%. En el mismo período, los directores y docentes de esos cursos dijeron que la situación había mejorado. En cuarto básico, el 90,7% de los profesores cree que sus clases son ordenadas; solo el 52,6% de sus alumnos piensa lo mismo.<sup><a href="#n3">3</a></sup></p>
+    <p>La confianza también se desgasta con los años. En cuarto básico, el 85,9% de los estudiantes siente apoyo y buen trato de sus profesores; en segundo medio, el 78%. La confianza de los profesores en sus alumnos baja de 96% a 85,7% en el mismo tramo.<sup><a href="#n3">3</a></sup> Hay un origen identificado: el cierre de los colegios en 2020 y 2021 cortó de golpe los vínculos diarios, y muchos estudiantes tuvieron que volver a aprender a estar con otros.<sup><a href="#n3">3</a></sup></p>
+    <p>Las niñas y los niños tampoco viven lo mismo. Ellos reportan más violencia física directa; ellas, más agresiones verbales, sociales y digitales, que son las que más crecieron. Por eso las niñas pueden sentirse más seguras en su colegio y, al mismo tiempo, ser las más afectadas por el aumento del acoso.<sup><a href="#n2">2</a>, <a href="#n3">3</a></sup></p>
+    <blockquote><p>La convivencia no es solo un medio para aprender, sino un objetivo en sí misma: a convivir se aprende.</p><footer>Verónica López, psicóloga, Pontificia Universidad Católica de Valparaíso<sup><a href="#n20">20</a></sup></footer></blockquote>
+    <h3>Lo que funciona</h3>
+    <p>Lo que más funciona contra el acoso son los programas que involucran a toda la comunidad, en especial a los testigos. Una revisión de cien evaluaciones encontró que, en promedio, reducen el acoso, aunque con efectos moderados.<sup><a href="#n21">21</a></sup> El programa finlandés KiVa, que trabaja sobre todo con los compañeros que miran, se probó en escuelas de Santiago: redujo un poco la victimización y el número de estudiantes que presenciaban acoso, pero menos que en Europa, y solo en la versión sin juego en línea.<sup><a href="#n22">22</a></sup> Un programa no basta si no hay tiempo, equipos estables y adultos que sostengan el clima del colegio.</p>
+    <p>La llegada de estudiantes migrantes no empeoró los resultados de los chilenos en el SIMCE, y en los colegios con más inmigrantes los estudiantes locales declaraban incluso menos victimización.<sup><a href="#n23">23</a></sup></p>
+  </section>
+
+  <section class="parte" id="p5">
+    <h2><span class="n">6</span>Lo que todavía no sabemos</h2>
+    <p>Chile no tiene una encuesta nacional vigente de violencia escolar: la última se hizo en 2014. Las mediciones actuales mezclan distintos tipos de agresión en un solo indicador o miden sobre todo percepciones. No hay datos nacionales de acoso según origen, orientación sexual, identidad de género o discapacidad, y las cifras más recientes de ciberacoso vienen de encuestas de empresas.<sup><a href="#n2">2</a></sup> Las mediciones académicas sobre acoso por internet son de 2016 y 2017.<sup><a href="#n6">6</a>, <a href="#n5">5</a></sup></p>
+    <p>La discriminación hacia estudiantes migrantes casi no aparece en las denuncias, pero sí en los estudios hechos dentro de las salas. Mientras no haya una medición nacional por origen, no se puede saber cuántos niños la viven. Tampoco hay cifras nacionales confiables sobre el desgaste de los profesores: las encuestas disponibles son voluntarias o en línea.<sup><a href="#n10">10</a></sup></p>
+    <p>Tampoco se sabe cuánto del aumento de denuncias refleja más violencia y cuánto, más familias que conocen sus derechos y los canales para reclamar. Las encuestas a estudiantes, que no dependen de las denuncias, indican que el deterioro es real.<sup><a href="#n3">3</a></sup></p>
+    <div class="nosabe"><p>Desde julio de 2026 rige la Ley 21.809 de Convivencia, Buen Trato y Bienestar, que crea un sistema nacional de monitoreo de la convivencia y obliga a los adultos del colegio a informar casos de acoso, violencia o discriminación.<sup><a href="#n25">25</a></sup> Su efecto recién se podrá medir con los datos de 2027.</p></div>
+  </section>
+
+  <section class="parte profundizar" id="p6">
+    <h2>Para profundizar</h2>
+    <h3 class="sub">Charlas</h3>
+    <div class="recurso"><div class="video"><iframe src="https://embed.ted.com/talks/lang/es/monica_lewinsky_the_price_of_shame" title="Charla TED" loading="lazy" allow="autoplay; fullscreen; encrypted-media" allowfullscreen></iframe></div><p class="tipo">TED · 22 min · subtítulos en español</p><h3><a href="https://www.ted.com/talks/monica_lewinsky_the_price_of_shame">El precio de la vergüenza</a></h3><p class="autor">Monica Lewinsky</p><p class="r">Una de las primeras personas humilladas masivamente por internet habla de lo que se siente y de cómo quien mira, comparte o calla también participa. Sirve para conversar con adolescentes sobre lo que pasa en los chats.</p></div>
+    <div class="recurso lectura"><a class="mini tipo-txt" style="background:#B8321D" href="https://www.ted.com/talks/lizzie_velasquez_how_do_you_define_yourself">TEDx Austin Women<small>13 min</small></a><div><p class="tipo">TEDx · 13 min · subtítulos en español</p><h3><a href="https://www.ted.com/talks/lizzie_velasquez_how_do_you_define_yourself">¿Cómo te defines a ti mismo?</a></h3><p class="autor">Lizzie Velásquez</p><p class="r">Una joven con una enfermedad poco común cuenta cómo descubrió un video en internet que la llamaba «la mujer más fea del mundo», y cómo decidió que eso no la iba a definir. Una charla cercana para ver con niños y adolescentes.</p></div></div>
+    <h3 class="sub">Libros</h3>
+    <div class="recurso lectura"><a class="mini tipo-txt" style="background:#B8321D" href="https://opac.biblio.iteso.mx/vufind/Record/000464840">Libro<small>1998</small></a><div><p class="tipo">Libro · Morata · 1998</p><h3><a href="https://opac.biblio.iteso.mx/vufind/Record/000464840">Conductas de acoso y amenaza entre escolares</a></h3><p class="autor">Dan Olweus</p><p class="r">El investigador noruego que definió el bullying describe cómo se produce, quiénes participan y el programa escolar que lo redujo en su país. Es la base de casi todo lo que se ha hecho después.</p></div></div>
+    <div class="recurso lectura"><a class="mini tipo-txt" style="background:#123F2B" href="https://ediciones.uc.cl">Libro<small>2017</small></a><div><p class="tipo">Libro · Ediciones UC · 2017</p><h3><a href="https://ediciones.uc.cl">Clima social escolar y desarrollo personal</a></h3><p class="autor">Ana María Arón y Neva Milicic</p><p class="r">Dos psicólogas chilenas explican cómo el clima de un colegio influye en el desarrollo de sus estudiantes y qué lo vuelve más sano.</p></div></div>
+    <h3 class="sub">Estudios e informes</h3>
+    <div class="recurso lectura"><a class="mini tipo-txt" style="background:#123F2B" href="https://static.cepchile.cl/uploads/cepchile/2024/11/29-171352_5w23_pder715_ugarte_izquierdo.pdf">Centro de Estudios Públicos<small>2024</small></a><div><p class="tipo">Estudio · 2024</p><h3><a href="https://static.cepchile.cl/uploads/cepchile/2024/11/29-171352_5w23_pder715_ugarte_izquierdo.pdf">Bullying y clima escolar en la última década en Chile</a></h3><p class="autor">Gabriel Ugarte y Sebastián Izquierdo</p><p class="r">La serie más sólida sobre victimización escolar en Chile, por tipo de agresión, sexo y nivel socioeconómico. Breve y con gráficos claros.</p></div></div>
+    <div class="recurso lectura"><a class="mini tipo-txt" style="background:#151515" href="https://www.unicef.org/chile/media/13176/file/SITAN%202025.pdf">UNICEF Chile<small>2025</small></a><div><p class="tipo">Informe · 2025</p><h3><a href="https://www.unicef.org/chile/media/13176/file/SITAN%202025.pdf">Análisis de la situación de la niñez y adolescencia en Chile</a></h3><p class="autor">UNICEF Chile</p><p class="r">Incluye el análisis de pertenencia escolar de estudiantes migrantes y chilenos, con datos de PISA. Ayuda a desarmar prejuicios sobre la integración.</p></div></div>
+    <div class="recurso lectura"><a class="mini tipo-txt" style="background:#2459C4" href="https://link.springer.com/article/10.1007/s11121-022-01379-z">Prevention Science<small>2022</small></a><div><p class="tipo">Ensayo aleatorizado · 2022 · en inglés</p><h3><a href="https://link.springer.com/article/10.1007/s11121-022-01379-z">Effectiveness of the KiVa antibullying program with and without the online game in Chile</a></h3><p class="autor">Jorge Gaete y otros</p><p class="r">La prueba chilena del programa KiVa. Muestra qué funcionó y qué no en escuelas vulnerables de Santiago.</p></div></div>
+    <div class="recurso lectura"><a class="mini tipo-txt" style="background:#B8321D" href="https://doi.org/10.1016/j.avb.2018.07.001">Aggression and Violent Behavior<small>2019</small></a><div><p class="tipo">Metaanálisis · 2019 · en inglés</p><h3><a href="https://doi.org/10.1016/j.avb.2018.07.001">Evaluating the effectiveness of school-bullying prevention programs</a></h3><p class="autor">Hannah Gaffney, Maria Ttofi y David Farrington</p><p class="r">Reúne cien evaluaciones de programas contra el acoso. Sirve para saber cuánto se puede esperar de ellos y qué tipo de programas rinden más.</p></div></div>
+  </section>
 
   <section class="notas" id="notas">
     <h2>Notas y fuentes</h2>

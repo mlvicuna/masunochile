@@ -22,6 +22,9 @@ a{color:inherit}
 .ruta{font:600 14px/1.4 var(--f-ui); color:var(--gris); margin:0 0 22px}
 .ruta a{text-decoration:none; color:var(--oscuro)}
 h1{font:800 clamp(38px,5.2vw,60px)/1.05 var(--f-ui); letter-spacing:-.025em; margin:0 0 26px; text-wrap:balance}
+.ir{margin:-8px 0 8px}
+.ir a{font:700 16px/1.3 var(--f-ui); color:var(--coral-txt); text-decoration:underline; text-underline-offset:4px; text-decoration-thickness:2px}
+.ir a:hover{color:var(--negro)}
 .entrada{font:400 clamp(21px,2vw,24px)/1.5 var(--f-texto); color:#2b2824; margin:0 0 28px}
 .meta{font:500 14px/1.5 var(--f-ui); color:var(--gris); margin:0; padding-top:18px; border-top:1px solid var(--linea)}
 figure.foto{margin:0 auto 12px; max-width:1100px; padding:0 22px}
@@ -88,14 +91,17 @@ blockquote footer{font:500 14px/1.45 var(--f-ui); color:var(--gris)}
 .recurso h3 a{text-decoration:none} .recurso h3 a:hover{text-decoration:underline}
 .recurso .autor{font:500 15px/1.4 var(--f-ui); margin:0 0 10px}
 .recurso p.r{font-size:18px; margin:0}
-.orgs{margin-top:8px}
-.orgs a{display:flex; gap:18px; align-items:flex-start; padding:22px 0; border-bottom:1px solid var(--linea); text-decoration:none}
-.orgs a:first-child{border-top:2px solid var(--negro)}
-.orgs img{width:44px; height:44px; border-radius:50%; background:#fff; border:1px solid var(--linea); padding:8px; flex:none}
-.orgs h3{font:700 20px/1.3 var(--f-ui); margin:0 0 4px}
-.orgs p{font-size:18px; margin:0 0 6px}
+.orgs{margin-top:20px; display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px}
+.orgs a{display:flex; flex-direction:column; gap:12px; padding:22px 22px 20px; background:#fff; border:1px solid var(--linea); border-top:3px solid var(--oscuro); text-decoration:none; color:inherit; transition:border-color .2s}
+.orgs img{width:48px; height:48px; border-radius:50%; background:#fff; border:1px solid var(--linea); padding:9px; flex:none}
+.orgs a>div{display:flex; flex-direction:column; flex:1}
+.orgs h3{font:700 19px/1.25 var(--f-ui); margin:0 0 6px}
+.orgs p{font-size:17px; line-height:1.45; margin:0 0 14px; flex:1}
 .orgs span{font:600 14px/1 var(--f-ui); color:var(--coral-txt)}
+.orgs a:hover{border-top-color:var(--coral)}
 .orgs a:hover h4{text-decoration:underline}
+.orgs a:focus-visible{outline:3px solid var(--coral); outline-offset:2px}
+@media (max-width:560px){.orgs{grid-template-columns:1fr}}
 .video{position:relative; aspect-ratio:16/9; background:#000; margin:0 0 16px}
 .video iframe{position:absolute; inset:0; width:100%; height:100%; border:0}
 .recurso.lectura{display:flex; gap:20px; align-items:flex-start}
@@ -121,6 +127,7 @@ blockquote footer{font:500 14px/1.45 var(--f-ui); color:var(--gris)}
   <p class="ruta"><a href="../#/area/ninez">Niñez y juventud</a> · Desafío</p>
   <h1>Proyecto de vida de los jóvenes</h1>
   <p class="entrada">La mayoría de los jóvenes chilenos tiene planes grandes para su vida. A muchos les falta lo que otros tienen sin darse cuenta: alguien que les cuente cómo es un trabajo por dentro, a quién preguntar, quién los puede recomendar. Esa red la tienen los adultos, y cualquiera puede prestarla.</p>
+  <p class="ir"><a href="#p3">Qué puedes hacer</a></p>
 </div>
 
 <figure class="foto"><img src="https://images.unsplash.com/photo-1615657713461-8c4226108a8d?w=1800&q=72&auto=format&fit=crop" style="object-position:50% 35%" alt="Un joven escucha con atención a una mujer adulta que le habla"><figcaption>Seis de cada diez estudiantes de II medio aspiran a terminar una carrera universitaria.</figcaption></figure>
@@ -128,26 +135,24 @@ blockquote footer{font:500 14px/1.45 var(--f-ui); color:var(--gris)}
 <div class="col">
   <nav class="indice" aria-label="En este desafío"><p>En este desafío</p><ol>
     <li><a href="#p1">Lo que está pasando</a></li>
-    <li><a href="#p2">Lo que muestra la evidencia</a></li>
-    <li><a href="#p3">Por qué también es asunto tuyo</a></li>
-    <li><a href="#p4">Cómo hacerse cargo</a></li>
+    <li><a href="#p2">Por qué también es asunto tuyo</a></li>
+    <li><a href="#p3">Cómo hacerse cargo</a></li>
+    <li><a href="#p7">Organizaciones que trabajan en esto</a></li>
+    <li><a href="#p4">Lo que muestra la evidencia</a></li>
     <li><a href="#p5">Lo que todavía no sabemos</a></li>
     <li><a href="#p6">Para profundizar</a></li>
-    <li><a href="#p7">Organizaciones que trabajan en esto</a></li>
   </ol></nav>
 
   <section class="parte" id="p1">
     <h2><span class="n">1</span>Lo que está pasando</h2>
+    <p>En una sala de cuarto medio, un estudiante quiere estudiar ingeniería. Nadie en su familia fue a la universidad. No sabe cómo se calcula un puntaje ponderado, cuándo se postula a una beca ni a quién preguntarle. Su compañera de banco, hija de un ingeniero, ya visitó dos universidades y sabe qué ramos le van a costar.</p>
+    <p>Los dos quieren llegar igual de lejos. Ella sabe a quién preguntar; él tendrá que averiguarlo solo. Muchas veces lo que separa a dos jóvenes con el mismo sueño es esa diferencia, que nadie ve desde afuera.</p>
     <h3>Planes grandes</h3>
-    <p>Los escolares chilenos quieren llegar lejos, vengan del colegio que vengan. En 2023, el 63% de los estudiantes de II medio aspiraba a terminar una carrera universitaria o un posgrado, y el 16% una carrera técnica en un instituto profesional o un centro de formación técnica.<sup><a href="#n1">1</a></sup></p>
-    <p>Las diferencias aparecen en los extremos. En los colegios de nivel socioeconómico bajo, el 12,5% aspira a una carrera técnica y el 9,9% a un posgrado; en los de nivel alto, el 1,9% y el 38,4%.<sup><a href="#n1">1</a></sup> Y las aspiraciones están poco conectadas con el rendimiento: en PISA 2018, el 78% de los estudiantes chilenos de 15 años con bajo desempeño aspiraba a terminar la educación superior, frente al 48% en el promedio de la OCDE.<sup><a href="#n1">1</a></sup></p>
+    <p>Los escolares chilenos quieren llegar lejos, vengan del colegio que vengan. En 2023, el 63% de los estudiantes de II medio aspiraba a terminar una carrera universitaria o un posgrado, y el 16% una carrera técnica.<sup><a href="#n1">1</a></sup> Lo que les falta, muchas veces, es saber cómo llegar: en PISA 2018, el 78% de los estudiantes chilenos de 15 años con bajo desempeño aspiraba a terminar la educación superior, frente al 48% en el promedio de la OCDE.<sup><a href="#n1">1</a></sup></p>
     <blockquote><p>Muestran altas ambiciones, pero no tienen las herramientas necesarias para alcanzarlas.</p><footer>Mauricio Salgado, investigador del Centro de Estudios Públicos, sobre los escolares chilenos<sup><a href="#n1">1</a></sup></footer></blockquote>
-    <h3>Lo que dicen los propios jóvenes</h3>
-    <p>La Encuesta Nacional de Juventudes de 2025 preguntó a más de 10 mil jóvenes de 15 a 29 años cómo ven su camino. El 61,2% se siente preparado para el mundo laboral con la educación que recibió, pero solo el 45,8% volvería a tomar las mismas decisiones de estudio. El 31,9% está de acuerdo con que «da lo mismo lo que se estudie, luego se tiene que trabajar en lo que sea». A sus oportunidades de conseguir un buen trabajo les ponen, en promedio, un 4,2 en la escala de 1 a 7.<sup><a href="#n2">2</a></sup></p>
-    <p>Entre los más chicos, el apoyo adulto aparece como la condición del futuro. En un estudio de la Defensoría de la Niñez con más de 7 mil niños y adolescentes, quienes creen que cumplirán sus sueños dieron como razón principal el apoyo de su familia (59,6%).<sup><a href="#n3">3</a></sup></p>
-    <h3>Los que no estudian ni trabajan</h3>
-    <p>Entre agosto y octubre de 2026 había 312.045 jóvenes de 15 a 24 años que no estudiaban ni trabajaban, 7.535 más que un año antes.<sup><a href="#n4">4</a></sup> La encuesta Casen 2024 estima que son el 14,2% de ese grupo de edad,<sup><a href="#n5">5</a></sup> y la OCDE ubica a Chile en 19% entre los 18 y 24 años, por encima del 14% promedio de los países miembros.<sup><a href="#n6">6</a></sup></p>
-    <p>La etiqueta «nini» se asocia con no querer hacer nada, y las cifras dicen otra cosa.</p>
+    <p>Los propios jóvenes lo sienten. En la Encuesta Nacional de Juventudes de 2025, solo el 45,8% volvería a tomar las mismas decisiones de estudio, y a sus oportunidades de conseguir un buen trabajo les ponen, en promedio, un 4,2 de nota.<sup><a href="#n2">2</a></sup> Entre los niños que creen que cumplirán sus sueños, la razón que más dan es el apoyo de su familia (59,6%).<sup><a href="#n3">3</a></sup></p>
+    <h3>Los que quedan esperando</h3>
+    <p>Entre agosto y octubre de 2026 había 312.045 jóvenes de 15 a 24 años que no estudiaban ni trabajaban.<sup><a href="#n4">4</a></sup> La etiqueta «nini» se asocia con no querer hacer nada, y las cifras dicen otra cosa.</p>
     <div class="grafico" role="img" aria-label="Situación de los jóvenes que no estudian ni trabajan: 36,4% busca trabajo, 20,2% se prepara para estudiar, 9,2% cuida a un familiar y 8,6% dice no querer trabajar">
       <h3>Qué están haciendo los jóvenes de 15 a 24 años que no estudian ni trabajan</h3>
       <div class="barras">
@@ -158,52 +163,23 @@ blockquote footer{font:500 14px/1.45 var(--f-ui); color:var(--gris)}
       </div>
       <small>Encuesta Nacional de Empleo del INE, julio a septiembre de 2026, procesada por Juan Bravo (OCEC UDP).<sup><a href="#n7">7</a></sup></small>
     </div>
-    <p>El tiempo importa más que la etiqueta. Un periodo corto entre el colegio y el primer trabajo es normal, sobre todo en familias que pueden sostenerlo. Lo que deja huella es quedar varios años fuera: se pierden hábitos, contactos y confianza, y esa interrupción sigue pesando aun después de conseguir empleo. En los hogares con menos recursos, esa pausa tiende a durar más.<sup><a href="#n7">7</a></sup></p>
-    <h3>Mujeres jóvenes que cuidan</h3>
-    <p>El alza del último año se concentró en las mujeres: 165.219 no estudiaban ni trabajaban, un 6,4% más que un año antes, mientras entre los hombres la cifra bajó 1,6%.<sup><a href="#n4">4</a></sup> Cerca del 56% de las mujeres jóvenes en esta situación se dedica a cuidar a otros sin pago; entre los hombres, alrededor del 20%.<sup><a href="#n8">8</a></sup></p>
-    <p>Cuando se les pregunta qué haría falta para volver, el 33,3% de las mujeres responde que se resuelva quién cuida a sus hijos o familiares. Entre los hombres, esa razón aparece en el 4,3%; para ellos pesa más encontrar mejores condiciones de trabajo (28,8%).<sup><a href="#n2">2</a></sup></p>
-    <h3>Cuando el trabajo no llega</h3>
-    <p>Entre los 25 y los 34 años, la proporción que no estudia ni trabaja llegó a 21,6% entre mayo y julio de 2026, la más alta desde comienzos de 2023, y el 41% de ellos estaba buscando empleo. En un año se perdieron 158.600 empleos de personas de 18 a 34 años.<sup><a href="#n9">9</a></sup> Tampoco el título protege del todo: los jóvenes con educación superior que no estudian ni trabajan aumentaron 20,9% en un año, hasta 28.390.<sup><a href="#n4">4</a></sup></p>
-    <h3>Dejar el colegio</h3>
-    <p>La deserción escolar llegó a su nivel más bajo desde que hay registros: 40.063 estudiantes dejaron el colegio entre 2024 y 2025, el 1,3% de la matrícula. Ese mismo año, 18.442 estudiantes que lo habían dejado volvieron a clases, un 14% más que el año anterior.<sup><a href="#n10">10</a></sup></p>
-    <p>Aun así, 170.464 niños y jóvenes de 5 a 24 años están fuera del sistema escolar sin haber terminado la enseñanza media. La mayoría son hombres (101.087, frente a 69.376 mujeres).<sup><a href="#n11">11</a></sup> Es el patrón inverso al de quienes no estudian ni trabajan: ellos dejan más el colegio, y ellas quedan más fuera del trabajo por cuidar.</p>
+    <p>Un periodo corto entre el colegio y el primer trabajo es normal. Lo que deja huella es quedar varios años fuera: se pierden hábitos, contactos y confianza, y esa interrupción sigue pesando aun después de conseguir empleo. En los hogares con menos recursos, esa pausa tiende a durar más.<sup><a href="#n7">7</a></sup></p>
+    <p>Muchas de las que esperan son mujeres jóvenes que cuidan. Cerca del 56% de las mujeres jóvenes en esta situación se dedica a cuidar a otros sin pago,<sup><a href="#n8">8</a></sup> y cuando se les pregunta qué haría falta para volver, un tercio responde que se resuelva quién cuida a sus hijos o familiares.<sup><a href="#n2">2</a></sup> Tampoco el título protege del todo: los jóvenes con educación superior que no estudian ni trabajan aumentaron 20,9% en un año.<sup><a href="#n4">4</a></sup></p>
+    <h3>Fuera del colegio</h3>
+    <p>La deserción escolar llegó a su nivel más bajo desde que hay registros, y 18.442 estudiantes que habían dejado el colegio volvieron a clases.<sup><a href="#n10">10</a></sup> Aun así, 170.464 niños y jóvenes de 5 a 24 años están fuera del sistema escolar sin haber terminado la enseñanza media, la mayoría hombres.<sup><a href="#n11">11</a></sup></p>
     <h3>La otra oferta</h3>
-    <p>Mientras un joven espera una oportunidad, a veces otros le ofrecen algo. En 2024, 4.966 adolescentes participaron en delitos asociados al crimen organizado, casi el doble que en 2021 (2.778).<sup><a href="#n12">12</a></sup> En una encuesta a 263 jóvenes con causas judiciales, el primer delito ocurrió en promedio a los 11,2 años y la primera detención a los 14.<sup><a href="#n13">13</a></sup></p>
-    <p>Los investigadores del Centro UC Justicia y Sociedad no encontraron en Chile un reclutamiento masivo ni forzado como el de otros países. Lo que describen es un enganche progresivo: niños que crecen viendo delinquir a alguien cercano, invitaciones que llegan por un amigo o un pariente «para no quedar fuera del grupo», y la microventa de drogas como primer paso. Ocurre en la plaza, la cancha, la feria o la escuela, y se acelera cuando un niño queda fuera del colegio.<sup><a href="#n13">13</a></sup></p>
-    <p>La mayoría no sigue ese camino. De 38.866 niños y adolescentes que tuvieron su primer contacto con Carabineros en 2014, la gran mayoría no desarrolló una trayectoria delictiva persistente; los que lo hicieron fueron sobre todo quienes empezaron antes de los 14 años.<sup><a href="#n14">14</a></sup></p>
+    <p>Mientras un joven espera una oportunidad, a veces otros le ofrecen algo. En 2024, 4.966 adolescentes participaron en delitos asociados al crimen organizado, casi el doble que en 2021.<sup><a href="#n12">12</a></sup> Los investigadores del Centro UC Justicia y Sociedad no encontraron en Chile un reclutamiento masivo ni forzado. Describen un enganche progresivo: una invitación que llega por un amigo o un pariente «para no quedar fuera del grupo», en la plaza, la cancha o la feria, y que se acelera cuando un niño queda fuera del colegio.<sup><a href="#n13">13</a></sup></p>
+    <p>La mayoría no sigue ese camino. De los niños y adolescentes que tuvieron su primer contacto con Carabineros en 2014, la gran mayoría no desarrolló una trayectoria delictiva persistente.<sup><a href="#n14">14</a></sup></p>
     <blockquote><p>Más que preguntarnos quién recluta y por qué recluta, debemos preguntarnos qué ocurre con nuestros jóvenes que los hace tan vulnerables al reclutamiento.</p><footer>Catalina Droppelmann, directora de investigación del Centro UC Justicia y Sociedad<sup><a href="#n15">15</a></sup></footer></blockquote>
-  </section>
-
-  <section class="parte" id="p2">
-    <h2><span class="n">2</span>Lo que muestra la evidencia</h2>
-    <h3>Un adulto que acompaña</h3>
-    <p>Una mentoría es una relación estable entre un adulto y un joven, con encuentros regulares durante al menos un año. Los dos grandes metaanálisis sobre el tema llegan al mismo resultado: un efecto positivo, consistente y modesto, de 0,21 desviaciones estándar. Dicho de otro modo, el joven con mentor queda en promedio unos nueve puntos percentiles por encima de uno sin mentor, en escolaridad, conducta, relaciones y salud emocional.<sup><a href="#n16">16</a></sup> El segundo de esos estudios revisó 70 evaluaciones con más de 25 mil jóvenes.<sup><a href="#n17">17</a></sup></p>
-    <p>El efecto crece en tres casos: cuando el programa trabaja con jóvenes en mayor riesgo, cuando sigue buenas prácticas de selección, formación y supervisión de los mentores, y cuando se forma un vínculo fuerte entre ambos.<sup><a href="#n16">16</a></sup></p>
-    <h3>Acompañar con un propósito</h3>
-    <p>No todas las mentorías rinden lo mismo. Los programas en que el mentor ayuda con metas concretas, como terminar el colegio, preparar una postulación o encontrar trabajo, logran más del doble de efecto que los que solo buscan una amistad: 0,25 frente a 0,11.<sup><a href="#n18">18</a></sup> Lo que más ayuda es acompañar hacia algo.</p>
-    <h3>Lo que dura</h3>
-    <p>La constancia pesa tanto como la intención. Un estudio con jóvenes del programa Big Brothers Big Sisters encontró que las relaciones que duraban un año o más mejoraban la autoestima y el rendimiento escolar, mientras que las que terminaban en los primeros meses se asociaban a una baja en cómo se veían a sí mismos.<sup><a href="#n19">19</a></sup> Para un joven que ya vivió abandonos, un adulto que se va pronto confirma lo que esperaba.</p>
-    <p>La evaluación original de ese mismo programa, de 1995, sigue siendo la más citada: los jóvenes asignados al azar a un mentor tuvieron 46% menos probabilidad de empezar a consumir drogas, 33% menos de golpear a alguien y faltaron a clases la mitad de los días que el grupo de comparación.<sup><a href="#n20">20</a></sup> Es un estudio antiguo, de un programa intensivo, y sus cifras no se pueden trasladar a cualquier mentoría; muestra lo que es posible cuando el vínculo es fuerte.</p>
-    <h3>La evidencia chilena</h3>
-    <p>En Chile no hay una evaluación de impacto publicada de un programa de mentoría propiamente tal. La evidencia más cercana viene de las tutorías de lectura de Servicio País. En 2010, voluntarios universitarios hicieron 15 sesiones semanales con grupos de cinco o seis niños de 4° básico en 85 escuelas de las regiones Metropolitana y del Biobío, asignadas al azar.<sup><a href="#n21">21</a></sup></p>
-    <p>Los investigadores siguieron a esos niños hasta 2017. El programa redujo la deserción escolar en 1,76 puntos porcentuales en promedio y en 3,7 puntos entre los alumnos con más riesgo de dejar el colegio, y aumentó en 4,5 puntos la proporción que terminó la enseñanza básica a tiempo.<sup><a href="#n21">21</a></sup> Quince sesiones con un adulto joven que llegaba cada semana dejaron una huella siete años después. Los autores apuntan al vínculo como una de las explicaciones posibles.<sup><a href="#n22">22</a></sup></p>
-    <h3>Conocer el mundo del trabajo</h3>
-    <p>Un estudio en Inglaterra encontró que los jóvenes que recordaban cuatro o más conversaciones o actividades con personas del mundo laboral durante el colegio tenían mucha menos probabilidad de quedar sin estudiar ni trabajar años después.<sup><a href="#n23">23</a></sup> Una charla, una visita a un lugar de trabajo o una conversación con alguien que ejerce un oficio amplían lo que un joven se imagina posible y le dan contactos que su entorno no siempre tiene.</p>
-    <h3>El primer trabajo</h3>
-    <p>En Chicago, un programa de empleo de verano para jóvenes de barrios vulnerables redujo en 43% los arrestos por delitos violentos en los 16 meses siguientes, cuando el trabajo ya había terminado.<sup><a href="#n24">24</a></sup> Otras evaluaciones del mismo tipo de programa encontraron efectos menores, pero la dirección se repite: una primera experiencia laboral con un adulto a cargo cambia decisiones.<sup><a href="#n25">25</a></sup></p>
-    <p>El programa Becoming a Man, también en Chicago, reúne a grupos de adolescentes con un adulto una vez por semana durante el año escolar para conversar sobre cómo reaccionan ante situaciones difíciles. En dos ensayos aleatorizados redujo entre 45% y 50% los arrestos por delitos violentos durante la participación, y en el primero aumentó entre 12% y 19% la graduación.<sup><a href="#n26">26</a></sup></p>
-    <h3>Lo que protege</h3>
-    <p>Los estudios chilenos sobre jóvenes que entran al delito coinciden con esa evidencia. Los factores protectores que identifican son seguir en la escuela, tener vínculos con adultos significativos y contar con un acompañamiento sostenido en el tiempo. Quienes logran dejar el delito lo hacen de a poco, y lo que suele gatillar el cambio es un hijo, un trabajo digno, un cambio de barrio o el cansancio de la violencia.<sup><a href="#n13">13</a></sup></p>
-    <p>Los mismos investigadores advierten que la familia no siempre protege: en algunos casos es donde el delito se aprende o se justifica.<sup><a href="#n13">13</a></sup> Por eso pesa tanto que haya otros adultos cerca: un profesor, un entrenador, un vecino, un jefe.</p>
   </section>
 </div>
 
-<section class="parte tuyo" id="p3">
+<section class="parte tuyo" id="p2">
   <div class="col">
-    <h2><span class="n">3</span>Por qué también es asunto tuyo</h2>
-    <p>Lo que más separa a un joven con oportunidades de uno sin ellas muchas veces no es la ambición. Es la red. Saber a quién preguntar cómo es una carrera, conocer a alguien que te recomiende para una práctica, tener cerca a un adulto que ya pasó por una entrevista de trabajo y te cuenta cómo es. Quien creció con esa red rara vez se da cuenta de que la tiene.</p>
-    <p>Esa red no se gasta al prestarla. Contar tu trabajo a un sobrino, recibir a un joven en práctica o acompañar a alguien a averiguar cómo terminar el colegio no exige ser experto ni tener mucho tiempo. Exige estar, y seguir estando unos meses después.</p>
-    <p>Tampoco es un asunto solo de los jóvenes en riesgo. Una mujer joven que dejó de estudiar para cuidar a su hijo puede volver si alguien la ayuda con ese cuidado unas tardes a la semana. Un joven que terminó una carrera y no encuentra trabajo necesita, más que consejos, a alguien que le abra una puerta. Y un niño de 11 años que pasa la tarde en la plaza necesita un adulto que le ofrezca algo mejor que lo que ya le están ofreciendo.</p>
+    <h2><span class="n">2</span>Por qué también es asunto tuyo</h2>
+    <p>Lo que más separa a un joven con oportunidades de uno sin ellas, muchas veces, es la red. Saber a quién preguntar cómo es una carrera, conocer a alguien que te recomiende para una práctica, tener cerca a un adulto que ya pasó por una entrevista de trabajo y te cuenta cómo es. Quien creció con esa red rara vez se da cuenta de que la tiene.</p>
+    <p>Esa red no se gasta al prestarla. Si tienes un trabajo, sabes cosas que un joven de 17 años no sabe y que nadie le va a enseñar en el colegio: cómo se escribe un correo para pedir una práctica, qué preguntan en una entrevista, qué estudiar para llegar a donde tú llegaste. Contarlo no exige ser experto ni tener mucho tiempo. Exige estar, y seguir estando unos meses después.</p>
+    <p>Tampoco se trata solo de los propios. El sobrino ya tiene a su familia; el joven de la villa vecina, el hijo de la señora que trabaja en tu edificio o la practicante que llegó a tu oficina quizás no tienen a nadie que les abra esa puerta. Cuando más jóvenes encuentran su camino, lo nota el barrio entero. Y quien acompaña a un joven suele descubrir que su propio trabajo tiene más sentido del que creía.</p>
     <blockquote><p>Quien tiene un porqué para vivir puede soportar casi cualquier cómo.</p><footer>Friedrich Nietzsche, citado por Viktor Frankl en «El hombre en busca de sentido»</footer></blockquote>
     <ul class="preguntas">
       <li>¿Qué sabes hoy de tu trabajo que a ti nadie te contó cuando tenías 17 años?</li>
@@ -214,8 +190,8 @@ blockquote footer{font:500 14px/1.45 var(--f-ui); color:var(--gris)}
 </section>
 
 <div class="col">
-  <section class="parte" id="p4">
-    <h2><span class="n">4</span>Cómo hacerse cargo</h2>
+  <section class="parte" id="p3">
+    <h2><span class="n">3</span>Cómo hacerse cargo</h2>
     <p>Un joven no necesita que un adulto le resuelva la vida. Necesita alguien que le muestre cómo funciona el mundo, le abra una puerta y siga ahí después.</p>
     <div class="circulos">
       <div class="circulo">
@@ -256,30 +232,8 @@ blockquote footer{font:500 14px/1.45 var(--f-ui); color:var(--gris)}
     </div>
   </section>
 
-  <section class="parte" id="p5">
-    <h2><span class="n">5</span>Lo que todavía no sabemos</h2>
-    <p>El INE no publica un boletín regular sobre los jóvenes que no estudian ni trabajan. Las cifras recientes vienen de procesamientos de académicos o de la prensa, y no siempre se pueden revisar en una publicación oficial. Además, las fuentes usan tramos de edad y definiciones distintas: el INE mide de 15 a 24 años, la OCDE de 18 a 24, la Encuesta Nacional de Juventudes de 15 a 29 a partir de lo que declaran los propios jóvenes. Por eso sus resultados no se pueden comparar directamente.</p>
-    <p>Tampoco hay en Chile una encuesta que mida cuántos niños y jóvenes tienen un adulto significativo o de confianza fuera de su familia, ni estudios que relacionen ese vínculo con terminar el colegio o con mantenerse lejos del delito. Y no hay evaluaciones de impacto publicadas de programas chilenos de mentoría: lo más cercano son las tutorías de lectura de Servicio País.<sup><a href="#n21">21</a></sup></p>
-    <p>Sobre el reclutamiento, no existe un registro oficial de niños reclutados. Las cifras disponibles son ingresos al sistema penal o contactos policiales, que no equivalen a condenas ni permiten saber cuántos casos involucran a un adulto que los usó.<sup><a href="#n12">12</a></sup> La investigación cualitativa del Centro UC Justicia y Sociedad es la mejor descripción disponible de cómo ocurre, pero no mide cuántos niños están expuestos.</p>
-    <div class="nosabe"><p>Aunque las cifras cambien según la fuente, la dirección de la evidencia es clara: un adulto constante, una actividad que ordena la semana y una primera experiencia de trabajo ayudan a que un joven construya su camino. Ninguna de esas tres cosas necesita esperar a tener mejores datos.</p></div>
-  </section>
-
-  <section class="parte profundizar" id="p6">
-    <h2>Para profundizar</h2>
-    <h3 class="sub">Videos y charlas</h3>
-    <div class="recurso"><div class="video"><iframe src="https://www.youtube-nocookie.com/embed/f83c_VaCDtg" title="Video" loading="lazy" allow="autoplay; fullscreen; encrypted-media; picture-in-picture" allowfullscreen></iframe></div><p class="tipo">Reportaje · YouTube · 24 Horas, TVN</p><h3><a href="https://www.youtube.com/watch?v=f83c_VaCDtg">«Ninis»: uno de cada cinco jóvenes no estudia ni trabaja</a></h3><p class="autor">24 Horas</p><p class="r">Una nota chilena sobre las cifras de 2026 y las historias detrás de ellas: jóvenes que buscan trabajo sin encontrarlo, que cuidan a alguien o que se preparan para estudiar.</p></div>
-    <div class="recurso"><div class="video"><iframe src="https://www.youtube-nocookie.com/embed/HJScCbrqB-I" title="Video" loading="lazy" allow="autoplay; fullscreen; encrypted-media; picture-in-picture" allowfullscreen></iframe></div><p class="tipo">Testimonio · YouTube · Formando Chile</p><h3><a href="https://www.youtube.com/watch?v=HJScCbrqB-I">Mentorías: acompañar para construir oportunidades</a></h3><p class="autor">Corporación Formando Chile</p><p class="r">Mentores y jóvenes cuentan cómo es una relación de mentoría por dentro y qué cambia cuando un adulto acompaña durante un tiempo largo.</p></div>
-    <div class="recurso"><div class="video"><iframe src="https://www.youtube-nocookie.com/embed/RUy8UxDFJsg" title="Video" loading="lazy" allow="autoplay; fullscreen; encrypted-media; picture-in-picture" allowfullscreen></iframe></div><p class="tipo">Seminario · YouTube · Centro de Estudios Públicos</p><h3><a href="https://www.youtube.com/watch?v=RUy8UxDFJsg">Reclutamiento de niños y adolescentes por el crimen organizado: una mirada local</a></h3><p class="autor">Centro de Estudios Públicos</p><p class="r">Investigadores chilenos explican cómo se produce el enganche de niños y adolescentes en sus barrios y qué factores los protegen. Es largo; sirve para quien quiera entender el tema a fondo.</p></div>
-    <div class="recurso"><div class="video"><iframe src="https://embed.ted.com/talks/lang/es/rita_pierson_every_kid_needs_a_champion" title="Charla TED" loading="lazy" allow="autoplay; fullscreen; encrypted-media" allowfullscreen></iframe></div><p class="tipo">Charla · TED · 8 min · subtítulos en español</p><h3><a href="https://www.ted.com/talks/rita_pierson_every_kid_needs_a_champion?language=es">Todo niño necesita un campeón</a></h3><p class="autor">Rita Pierson</p><p class="r">Una profesora con cuarenta años de experiencia explica por qué la relación con un adulto que cree en ti cambia lo que un estudiante se atreve a intentar. Breve y directa.</p></div>
-    <h3 class="sub">Estudios e informes</h3>
-    <div class="recurso lectura"><a class="mini tipo-txt" style="background:#B8321D" href="https://www.cepchile.cl">CEP<small>2024</small></a><div><p class="tipo">Estudio · 2024</p><h3><a href="https://www.cepchile.cl">Aspiraciones educativas de los escolares chilenos (Puntos de Referencia N° 702)</a></h3><p class="autor">Mauricio Salgado, Centro de Estudios Públicos</p><p class="r">Analiza qué esperan de su futuro los estudiantes de II medio según el Simce 2023 y por qué sus aspiraciones están lejos de las herramientas que tienen para alcanzarlas.</p></div></div>
-    <div class="recurso lectura"><a class="mini tipo-txt" style="background:#123F2B" href="https://justiciaysociedad.uc.cl/wp-content/uploads/2026/09/POLICY-BRIEF_Vidas-reclutables.pdf">UC Justicia y Sociedad<small>2026</small></a><div><p class="tipo">Informe · 2026</p><h3><a href="https://justiciaysociedad.uc.cl/wp-content/uploads/2026/09/POLICY-BRIEF_Vidas-reclutables.pdf">¿Cómo se recluta a niños, niñas y adolescentes? Vidas reclutables</a></h3><p class="autor">Catalina Droppelmann y otros, Centro UC Justicia y Sociedad</p><p class="r">Describe, a partir de entrevistas con niños y jóvenes de tres regiones, cómo ocurre el enganche al delito en Chile y qué lo frena.</p></div></div>
-    <div class="recurso lectura"><a class="mini tipo-txt" style="background:#2459C4" href="https://www.povertyactionlab.org/es/evaluation/el-impacto-de-tutorias-corto-plazo-en-habilidades-cognitivas-y-no-cognitivas-en-chile">J-PAL<small>2021</small></a><div><p class="tipo">Evaluación · en español</p><h3><a href="https://www.povertyactionlab.org/es/evaluation/el-impacto-de-tutorias-corto-plazo-en-habilidades-cognitivas-y-no-cognitivas-en-chile">El impacto de tutorías de corto plazo en Chile</a></h3><p class="autor">Verónica Cabezas, José Ignacio Cuesta y Francisco Gallego</p><p class="r">La evaluación aleatorizada de las tutorías de lectura de Servicio País, con sus efectos sobre la deserción escolar siete años después.</p></div></div>
-    <div class="recurso lectura"><a class="mini tipo-txt" style="background:#151515" href="https://doi.org/10.1007/s10964-019-00982-8">Metaanálisis<small>2019</small></a><div><p class="tipo">Artículo académico · 2019 · en inglés</p><h3><a href="https://doi.org/10.1007/s10964-019-00982-8">The effects of youth mentoring programs: a meta-analysis of outcome studies</a></h3><p class="autor">Elizabeth Raposa y otros</p><p class="r">Revisa 70 evaluaciones de programas de mentoría. Útil para saber qué esperar de ser mentor y qué características hacen que un programa funcione.</p></div></div>
-  </section>
-
   <section class="parte" id="p7">
-    <h2>Organizaciones que trabajan en esto</h2>
+    <h2><span class="n">4</span>Organizaciones que trabajan en esto</h2>
     <p>Hay personas que ya están trabajando en esto. Conoce lo que hacen y, si quieres hacer más, súmate.</p>
     <div class="orgs">
       <a href="https://www.fundacionportas.cl"><img src="https://www.google.com/s2/favicons?domain=fundacionportas.cl&sz=64" alt=""><div><h3>Fundación Portas</h3><p>Acompaña a estudiantes de primera generación en la educación superior, con mentoría profesional hasta su primer trabajo.</p><span>fundacionportas.cl</span></div></a>
@@ -294,6 +248,54 @@ blockquote footer{font:500 14px/1.45 var(--f-ui); color:var(--gris)}
   <div class="ayuda">
     <p><b>Para retomar los estudios:</b> escuelas de reingreso, educación de adultos y exámenes libres en <a href="https://epja.mineduc.cl">epja.mineduc.cl</a> o en Ayuda Mineduc, 600 600 2626. <b>Si un niño o adolescente está siendo usado para cometer delitos:</b> Fono Niños de Carabineros, 147 (gratis, confidencial, 24 horas). <b>Si un joven está pasando por un momento difícil:</b> línea de prevención del suicidio, *4141.</p>
   </div>
+
+  <section class="parte" id="p4">
+    <h2><span class="n">5</span>Lo que muestra la evidencia</h2>
+    <h3>Un adulto que acompaña</h3>
+    <p>Una mentoría es una relación estable entre un adulto y un joven, con encuentros regulares durante al menos un año. Los dos grandes metaanálisis sobre el tema llegan al mismo resultado: un efecto positivo, consistente y modesto, de 0,21 desviaciones estándar. Dicho de otro modo, el joven con mentor queda en promedio unos nueve puntos percentiles por encima de uno sin mentor, en escolaridad, conducta, relaciones y salud emocional.<sup><a href="#n16">16</a></sup> El segundo de esos estudios revisó 70 evaluaciones con más de 25 mil jóvenes.<sup><a href="#n17">17</a></sup></p>
+    <p>El efecto crece en tres casos: cuando el programa trabaja con jóvenes en mayor riesgo, cuando sigue buenas prácticas de selección, formación y supervisión de los mentores, y cuando se forma un vínculo fuerte entre ambos.<sup><a href="#n16">16</a></sup></p>
+    <h3>Acompañar con un propósito</h3>
+    <p>No todas las mentorías rinden lo mismo. Los programas en que el mentor ayuda con metas concretas, como terminar el colegio, preparar una postulación o encontrar trabajo, logran más del doble de efecto que los que solo buscan una amistad: 0,25 frente a 0,11.<sup><a href="#n18">18</a></sup> Lo que más ayuda es acompañar hacia algo.</p>
+    <h3>Lo que dura</h3>
+    <p>La constancia pesa tanto como la intención. Un estudio con jóvenes del programa Big Brothers Big Sisters encontró que las relaciones que duraban un año o más mejoraban la autoestima y el rendimiento escolar, mientras que las que terminaban en los primeros meses se asociaban a una baja en cómo se veían a sí mismos.<sup><a href="#n19">19</a></sup> Para un joven que ya vivió abandonos, un adulto que se va pronto confirma lo que esperaba.</p>
+    <p>La evaluación original de ese mismo programa, de 1995, sigue siendo la más citada: los jóvenes asignados al azar a un mentor tuvieron 46% menos probabilidad de empezar a consumir drogas, 33% menos de golpear a alguien y faltaron a clases la mitad de los días que el grupo de comparación.<sup><a href="#n20">20</a></sup> Es un estudio antiguo, de un programa intensivo, y sus cifras no se pueden trasladar a cualquier mentoría; muestra lo que es posible cuando el vínculo es fuerte.</p>
+    <h3>La evidencia chilena</h3>
+    <p>En Chile no hay una evaluación de impacto publicada de un programa de mentoría propiamente tal. La evidencia más cercana viene de las tutorías de lectura de Servicio País. En 2010, voluntarios universitarios hicieron 15 sesiones semanales con grupos de cinco o seis niños de 4° básico en 85 escuelas de las regiones Metropolitana y del Biobío, asignadas al azar.<sup><a href="#n21">21</a></sup></p>
+    <p>Los investigadores siguieron a esos niños hasta 2017. El programa redujo la deserción escolar en 1,76 puntos porcentuales en promedio y en 3,7 puntos entre los alumnos con más riesgo de dejar el colegio, y aumentó en 4,5 puntos la proporción que terminó la enseñanza básica a tiempo.<sup><a href="#n21">21</a></sup> Quince sesiones con un adulto joven que llegaba cada semana dejaron una huella siete años después. Los autores apuntan al vínculo como una de las explicaciones posibles.<sup><a href="#n22">22</a></sup></p>
+    <h3>Conocer el mundo del trabajo</h3>
+    <p>Un estudio en Inglaterra encontró que los jóvenes que recordaban cuatro o más conversaciones o actividades con personas del mundo laboral durante el colegio tenían mucha menos probabilidad de quedar sin estudiar ni trabajar años después.<sup><a href="#n23">23</a></sup> Una charla, una visita a un lugar de trabajo o una conversación con alguien que ejerce un oficio amplían lo que un joven se imagina posible y le dan contactos que su entorno no siempre tiene.</p>
+    <h3>El primer trabajo</h3>
+    <p>En Chicago, un programa de empleo de verano para jóvenes de barrios vulnerables redujo en 43% los arrestos por delitos violentos en los 16 meses siguientes, cuando el trabajo ya había terminado.<sup><a href="#n24">24</a></sup> Otras evaluaciones del mismo tipo de programa encontraron efectos menores, pero la dirección se repite: una primera experiencia laboral con un adulto a cargo cambia decisiones.<sup><a href="#n25">25</a></sup></p>
+    <p>El programa Becoming a Man, también en Chicago, reúne a grupos de adolescentes con un adulto una vez por semana durante el año escolar para conversar sobre cómo reaccionan ante situaciones difíciles. En dos ensayos aleatorizados redujo entre 45% y 50% los arrestos por delitos violentos durante la participación, y en el primero aumentó entre 12% y 19% la graduación.<sup><a href="#n26">26</a></sup></p>
+    <h3>Lo que protege</h3>
+    <p>Los estudios chilenos sobre jóvenes que entran al delito coinciden con esa evidencia. Los factores protectores que identifican son seguir en la escuela, tener vínculos con adultos significativos y contar con un acompañamiento sostenido en el tiempo. Quienes logran dejar el delito lo hacen de a poco, y lo que suele gatillar el cambio es un hijo, un trabajo digno, un cambio de barrio o el cansancio de la violencia.<sup><a href="#n13">13</a></sup></p>
+    <p>Los mismos investigadores advierten que la familia no siempre protege: en algunos casos es donde el delito se aprende o se justifica.<sup><a href="#n13">13</a></sup> Por eso pesa tanto que haya otros adultos cerca: un profesor, un entrenador, un vecino, un jefe.</p>
+  </section>
+
+  <section class="parte" id="p5">
+    <h2><span class="n">6</span>Lo que todavía no sabemos</h2>
+    <p>El INE no publica un boletín regular sobre los jóvenes que no estudian ni trabajan. Las cifras recientes vienen de procesamientos de académicos o de la prensa, y no siempre se pueden revisar en una publicación oficial. Además, las fuentes usan tramos de edad y definiciones distintas: el INE mide de 15 a 24 años, la OCDE de 18 a 24, la Encuesta Nacional de Juventudes de 15 a 29 a partir de lo que declaran los propios jóvenes. Por eso sus resultados no se pueden comparar directamente.</p>
+    <p>Tampoco hay en Chile una encuesta que mida cuántos niños y jóvenes tienen un adulto significativo o de confianza fuera de su familia, ni estudios que relacionen ese vínculo con terminar el colegio o con mantenerse lejos del delito. Y no hay evaluaciones de impacto publicadas de programas chilenos de mentoría: lo más cercano son las tutorías de lectura de Servicio País.<sup><a href="#n21">21</a></sup></p>
+    <p>Sobre el reclutamiento, no existe un registro oficial de niños reclutados. Las cifras disponibles son ingresos al sistema penal o contactos policiales, que no equivalen a condenas ni permiten saber cuántos casos involucran a un adulto que los usó.<sup><a href="#n12">12</a></sup> La investigación cualitativa del Centro UC Justicia y Sociedad es la mejor descripción disponible de cómo ocurre, pero no mide cuántos niños están expuestos.</p>
+    <div class="nosabe"><p>Aunque las cifras cambien según la fuente, la dirección de la evidencia es clara: un adulto constante, una actividad que ordena la semana y una primera experiencia de trabajo ayudan a que un joven construya su camino. Ninguna de esas tres cosas necesita esperar a tener mejores datos.</p></div>
+  </section>
+
+  <section class="parte profundizar" id="p6">
+    <h2>Para profundizar</h2>
+    <h3 class="sub">Videos y charlas</h3>
+    <div class="recurso"><div class="video"><iframe src="https://www.youtube-nocookie.com/embed/f83c_VaCDtg" title="Video" loading="lazy" allow="autoplay; fullscreen; encrypted-media; picture-in-picture" allowfullscreen></iframe></div><p class="tipo">Reportaje · YouTube · 24 Horas, TVN</p><h3><a href="https://www.youtube.com/watch?v=f83c_VaCDtg">«Ninis»: uno de cada cinco jóvenes no estudia ni trabaja</a></h3><p class="autor">24 Horas</p><p class="r">Una nota chilena sobre las cifras de 2026 y las historias detrás de ellas: jóvenes que buscan trabajo sin encontrarlo, que cuidan a alguien o que se preparan para estudiar.</p></div>
+    <div class="recurso"><div class="video"><iframe src="https://www.youtube-nocookie.com/embed/HJScCbrqB-I" title="Video" loading="lazy" allow="autoplay; fullscreen; encrypted-media; picture-in-picture" allowfullscreen></iframe></div><p class="tipo">Testimonio · YouTube · Formando Chile</p><h3><a href="https://www.youtube.com/watch?v=HJScCbrqB-I">Mentorías: acompañar para construir oportunidades</a></h3><p class="autor">Corporación Formando Chile</p><p class="r">Mentores y jóvenes cuentan cómo es una relación de mentoría por dentro y qué cambia cuando un adulto acompaña durante un tiempo largo.</p></div>
+    <div class="recurso"><div class="video"><iframe src="https://www.youtube-nocookie.com/embed/RUy8UxDFJsg" title="Video" loading="lazy" allow="autoplay; fullscreen; encrypted-media; picture-in-picture" allowfullscreen></iframe></div><p class="tipo">Seminario · YouTube · Centro de Estudios Públicos</p><h3><a href="https://www.youtube.com/watch?v=RUy8UxDFJsg">Reclutamiento de niños y adolescentes por el crimen organizado: una mirada local</a></h3><p class="autor">Centro de Estudios Públicos</p><p class="r">Investigadores chilenos explican cómo se produce el enganche de niños y adolescentes en sus barrios y qué factores los protegen. Es largo; sirve para quien quiera entender el tema a fondo.</p></div>
+    <div class="recurso"><div class="video"><iframe src="https://embed.ted.com/talks/lang/es/rita_pierson_every_kid_needs_a_champion" title="Charla TED" loading="lazy" allow="autoplay; fullscreen; encrypted-media" allowfullscreen></iframe></div><p class="tipo">Charla · TED · 8 min · subtítulos en español</p><h3><a href="https://www.ted.com/talks/rita_pierson_every_kid_needs_a_champion?language=es">Todo niño necesita un campeón</a></h3><p class="autor">Rita Pierson</p><p class="r">Una profesora con cuarenta años de experiencia explica por qué la relación con un adulto que cree en ti cambia lo que un estudiante se atreve a intentar. Breve y directa.</p></div>
+    <h3 class="sub">Libros</h3>
+    <div class="recurso lectura"><a class="mini tipo-txt" style="background:#B8321D" href="https://www.marcialpons.es/libros/el-hombre-en-busca-del-sentido/9788425451096/">Libro<small>1946</small></a><div><p class="tipo">Libro · Herder · publicado originalmente en 1946</p><h3><a href="https://www.marcialpons.es/libros/el-hombre-en-busca-del-sentido/9788425451096/">El hombre en busca de sentido</a></h3><p class="autor">Viktor Frankl</p><p class="r">El psiquiatra que sobrevivió a los campos de concentración cuenta por qué tener un propósito permite resistir casi cualquier cosa. Corto y de los libros que más se recomiendan a jóvenes que buscan su camino.</p></div></div>
+    <div class="recurso lectura"><a class="mini tipo-txt" style="background:#123F2B" href="https://www.marcialpons.es/libros/grit/9788479539641/">Libro<small>2016</small></a><div><p class="tipo">Libro · Urano · 2016</p><h3><a href="https://www.marcialpons.es/libros/grit/9788479539641/">Grit. El poder de la pasión y la perseverancia</a></h3><p class="autor">Angela Duckworth</p><p class="r">Una psicóloga muestra que, para llegar lejos, la constancia y el interés pesan tanto como el talento, y que los adultos cercanos ayudan a construirlos. Útil para quien acompaña a un joven en su proyecto.</p></div></div>
+    <h3 class="sub">Estudios e informes</h3>
+    <div class="recurso lectura"><a class="mini tipo-txt" style="background:#B8321D" href="https://www.cepchile.cl">CEP<small>2024</small></a><div><p class="tipo">Estudio · 2024</p><h3><a href="https://www.cepchile.cl">Aspiraciones educativas de los escolares chilenos (Puntos de Referencia N° 702)</a></h3><p class="autor">Mauricio Salgado, Centro de Estudios Públicos</p><p class="r">Analiza qué esperan de su futuro los estudiantes de II medio según el Simce 2023 y por qué sus aspiraciones están lejos de las herramientas que tienen para alcanzarlas.</p></div></div>
+    <div class="recurso lectura"><a class="mini tipo-txt" style="background:#123F2B" href="https://justiciaysociedad.uc.cl/wp-content/uploads/2026/09/POLICY-BRIEF_Vidas-reclutables.pdf">UC Justicia y Sociedad<small>2026</small></a><div><p class="tipo">Informe · 2026</p><h3><a href="https://justiciaysociedad.uc.cl/wp-content/uploads/2026/09/POLICY-BRIEF_Vidas-reclutables.pdf">¿Cómo se recluta a niños, niñas y adolescentes? Vidas reclutables</a></h3><p class="autor">Catalina Droppelmann y otros, Centro UC Justicia y Sociedad</p><p class="r">Describe, a partir de entrevistas con niños y jóvenes de tres regiones, cómo ocurre el enganche al delito en Chile y qué lo frena.</p></div></div>
+    <div class="recurso lectura"><a class="mini tipo-txt" style="background:#2459C4" href="https://www.povertyactionlab.org/es/evaluation/el-impacto-de-tutorias-corto-plazo-en-habilidades-cognitivas-y-no-cognitivas-en-chile">J-PAL<small>2021</small></a><div><p class="tipo">Evaluación · en español</p><h3><a href="https://www.povertyactionlab.org/es/evaluation/el-impacto-de-tutorias-corto-plazo-en-habilidades-cognitivas-y-no-cognitivas-en-chile">El impacto de tutorías de corto plazo en Chile</a></h3><p class="autor">Verónica Cabezas, José Ignacio Cuesta y Francisco Gallego</p><p class="r">La evaluación aleatorizada de las tutorías de lectura de Servicio País, con sus efectos sobre la deserción escolar siete años después.</p></div></div>
+    <div class="recurso lectura"><a class="mini tipo-txt" style="background:#151515" href="https://doi.org/10.1007/s10964-019-00982-8">Metaanálisis<small>2019</small></a><div><p class="tipo">Artículo académico · 2019 · en inglés</p><h3><a href="https://doi.org/10.1007/s10964-019-00982-8">The effects of youth mentoring programs: a meta-analysis of outcome studies</a></h3><p class="autor">Elizabeth Raposa y otros</p><p class="r">Revisa 70 evaluaciones de programas de mentoría. Útil para saber qué esperar de ser mentor y qué características hacen que un programa funcione.</p></div></div>
+  </section>
 
   <section class="notas" id="notas">
     <h2>Notas y fuentes</h2>

@@ -22,6 +22,9 @@ a{color:inherit}
 .ruta{font:600 14px/1.4 var(--f-ui); color:var(--gris); margin:0 0 22px}
 .ruta a{text-decoration:none; color:var(--oscuro)}
 h1{font:800 clamp(38px,5.2vw,60px)/1.05 var(--f-ui); letter-spacing:-.025em; margin:0 0 26px; text-wrap:balance}
+.ir{margin:-8px 0 8px}
+.ir a{font:700 16px/1.3 var(--f-ui); color:var(--coral-txt); text-decoration:underline; text-underline-offset:4px; text-decoration-thickness:2px}
+.ir a:hover{color:var(--negro)}
 .entrada{font:400 clamp(21px,2vw,24px)/1.5 var(--f-texto); color:#2b2824; margin:0 0 28px}
 .meta{font:500 14px/1.5 var(--f-ui); color:var(--gris); margin:0; padding-top:18px; border-top:1px solid var(--linea)}
 figure.foto{margin:0 auto 12px; max-width:1100px; padding:0 22px}
@@ -87,14 +90,17 @@ blockquote footer{font:500 14px/1.45 var(--f-ui); color:var(--gris)}
 .recurso h3 a{text-decoration:none} .recurso h3 a:hover{text-decoration:underline}
 .recurso .autor{font:500 15px/1.4 var(--f-ui); margin:0 0 10px}
 .recurso p.r{font-size:18px; margin:0}
-.orgs{margin-top:8px}
-.orgs a{display:flex; gap:18px; align-items:flex-start; padding:22px 0; border-bottom:1px solid var(--linea); text-decoration:none}
-.orgs a:first-child{border-top:2px solid var(--negro)}
-.orgs img{width:44px; height:44px; border-radius:50%; background:#fff; border:1px solid var(--linea); padding:8px; flex:none}
-.orgs h3{font:700 20px/1.3 var(--f-ui); margin:0 0 4px}
-.orgs p{font-size:18px; margin:0 0 6px}
+.orgs{margin-top:20px; display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px}
+.orgs a{display:flex; flex-direction:column; gap:12px; padding:22px 22px 20px; background:#fff; border:1px solid var(--linea); border-top:3px solid var(--oscuro); text-decoration:none; color:inherit; transition:border-color .2s}
+.orgs img{width:48px; height:48px; border-radius:50%; background:#fff; border:1px solid var(--linea); padding:9px; flex:none}
+.orgs a>div{display:flex; flex-direction:column; flex:1}
+.orgs h3{font:700 19px/1.25 var(--f-ui); margin:0 0 6px}
+.orgs p{font-size:17px; line-height:1.45; margin:0 0 14px; flex:1}
 .orgs span{font:600 14px/1 var(--f-ui); color:var(--coral-txt)}
+.orgs a:hover{border-top-color:var(--coral)}
 .orgs a:hover h4{text-decoration:underline}
+.orgs a:focus-visible{outline:3px solid var(--coral); outline-offset:2px}
+@media (max-width:560px){.orgs{grid-template-columns:1fr}}
 .video{position:relative; aspect-ratio:16/9; background:#000; margin:0 0 16px}
 .video iframe{position:absolute; inset:0; width:100%; height:100%; border:0}
 .recurso.lectura{display:flex; gap:20px; align-items:flex-start}
@@ -120,6 +126,7 @@ blockquote footer{font:500 14px/1.45 var(--f-ui); color:var(--gris)}
   <p class="ruta"><a href="../#/area/mayores">Personas mayores</a> · Desafío</p>
   <h1>Edadismo: la imagen que tenemos de la vejez</h1>
   <p class="entrada">La mayoría de los chilenos cree que las personas mayores no pueden valerse por sí mismas, aunque casi ocho de cada diez son totalmente autovalentes. Esa imagen equivocada pesa en el trato diario, en el trabajo y en la salud, tanto de quienes la reciben como de quienes la cargan sin saberlo.</p>
+  <p class="ir"><a href="#p3">Qué puedes hacer</a></p>
 </div>
 
 <figure class="foto"><img src="https://images.pexels.com/photos/5710527/pexels-photo-5710527.jpeg?auto=compress&cs=tinysrgb&w=1800" style="object-position:55% 35%" alt="Hombre mayor en su casa"><figcaption>El 78% de las personas mayores en Chile se vale completamente por sí misma.</figcaption></figure>
@@ -127,21 +134,20 @@ blockquote footer{font:500 14px/1.45 var(--f-ui); color:var(--gris)}
 <div class="col">
   <nav class="indice" aria-label="En este desafío"><p>En este desafío</p><ol>
     <li><a href="#p1">Lo que está pasando</a></li>
-    <li><a href="#p2">Lo que muestra la evidencia</a></li>
-    <li><a href="#p3">Por qué también es asunto tuyo</a></li>
-    <li><a href="#p4">Cómo hacerse cargo</a></li>
+    <li><a href="#p2">Por qué también es asunto tuyo</a></li>
+    <li><a href="#p3">Cómo hacerse cargo</a></li>
+    <li><a href="#p7">Organizaciones que trabajan en esto</a></li>
+    <li><a href="#p4">Lo que muestra la evidencia</a></li>
     <li><a href="#p5">Lo que todavía no sabemos</a></li>
     <li><a href="#p6">Para profundizar</a></li>
-    <li><a href="#p7">Organizaciones que trabajan en esto</a></li>
   </ol></nav>
 
   <section class="parte" id="p1">
     <h2><span class="n">1</span>Lo que está pasando</h2>
-    <h3>Qué es el edadismo</h3>
-    <p>La Organización Mundial de la Salud llama edadismo a lo que ocurre «cuando la edad se utiliza para categorizar y dividir a las personas provocando daños, desventajas e injusticias». Tiene tres caras: lo que pensamos de alguien por su edad, lo que sentimos y cómo actuamos. En el mundo, una de cada dos personas tiene actitudes edadistas.<sup><a href="#n1">1</a></sup></p>
-    <p>Aparece en tres lugares. En las reglas, cuando un trámite, un seguro o un trabajo pone un tope de edad sin razón. En el trato entre personas. Y dentro de cada uno, cuando una persona mayor termina creyendo lo que los demás piensan de ella. En Chile también se le dice «viejismo».<sup><a href="#n2">2</a></sup></p>
+    <p>Una mujer de 74 años va al banco a hacer un trámite. La ejecutiva le explica todo a la hija, que la acompaña, y al final le pregunta a ella: «¿Su mamá entiende lo que está firmando?». La mujer administró la plata de su casa durante cuarenta años. Sale del banco sin decir nada.</p>
+    <p>El edadismo casi siempre llega así, en un gesto que parece amable y que decide por otro. La Organización Mundial de la Salud lo define como lo que ocurre «cuando la edad se utiliza para categorizar y dividir a las personas provocando daños, desventajas e injusticias», y estima que una de cada dos personas en el mundo tiene actitudes edadistas.<sup><a href="#n1">1</a></sup> En Chile también se le dice «viejismo».<sup><a href="#n2">2</a></sup></p>
     <h3>Lo que creemos y lo que es</h3>
-    <p>En Chile se mide desde 2008 con la Encuesta de Inclusión y Exclusión Social de las Personas Mayores, de SENAMA y la Universidad de Chile, que le pregunta a toda la población qué piensa de la vejez. Su última ronda muestra una distancia grande entre lo que creemos y lo que es.<sup><a href="#n3">3</a></sup></p>
+    <p>En Chile se mide desde 2008 con la Encuesta de Inclusión y Exclusión Social de las Personas Mayores, de SENAMA y la Universidad de Chile, que le pregunta a toda la población qué piensa de la vejez.<sup><a href="#n3">3</a></sup></p>
     <div class="grafico" role="img" aria-label="41,3% cree que las personas mayores pueden valerse por sí mismas; 78% de ellas es totalmente autovalente">
       <h3>Personas mayores que pueden valerse por sí mismas</h3>
       <div class="barras dos">
@@ -150,48 +156,27 @@ blockquote footer{font:500 14px/1.45 var(--f-ui); color:var(--gris)}
       </div>
       <small>Encuesta de Inclusión y Exclusión Social de las Personas Mayores, 2025.<sup><a href="#n3">3</a></sup></small>
     </div>
-    <p>La distancia es mayor entre los más jóvenes: el 71,7% de quienes tienen entre 18 y 25 años cree que la mayoría de las personas mayores no puede valerse por sí misma.<sup><a href="#n4">4</a></sup> La idea ha retrocedido algo, porque en 2017 la compartía el 68% de toda la población, pero sigue siendo mayoritaria.<sup><a href="#n3">3</a></sup> Los datos dicen otra cosa: el 85,8% de las personas mayores no tiene ninguna dependencia, y solo el 4,3% tiene dependencia severa.<sup><a href="#n5">5</a></sup></p>
-    <p>Comparado con otros países, el prejuicio chileno es alto. En la Encuesta Mundial de Valores, el 18% de los chilenos dijo que las personas mayores son una carga para la sociedad, frente al 8% en Estados Unidos y el 9% en Brasil, y el 28% dijo que es poco probable que se las vea como competentes, la cifra más alta de los siete países comparados.<sup><a href="#n2">2</a></sup></p>
-    <h3>Una vejez que se anticipa con miedo</h3>
-    <p>El miedo es la emoción más mencionada al pensar en la propia vejez (35,3%), y llega al 42,5% entre quienes tienen 26 a 39 años. Entre las personas de 60 años o más, en cambio, predomina la tranquilidad (42,7%), y el miedo baja a 21,7%. Quienes todavía no son mayores temen más a la vejez que quienes ya la viven.<sup><a href="#n4">4</a></sup></p>
-    <p>El 72,3% cree que la satisfacción con la vida disminuye con los años. La tranquilidad también depende de la plata: la siente el 38,3% de quienes dicen que su ingreso les alcanza y el 23,3% de quienes tienen dificultades.<sup><a href="#n4">4</a></sup></p>
-    <h3>Dónde se vive</h3>
-    <p>El 84,4% de los chilenos cree que las personas mayores están algo o muy marginadas. Lo ven distinto según la edad: entre las personas de 60 años o más, el 53% las ve muy marginadas; entre los más jóvenes, el 21%.<sup><a href="#n3">3</a></sup></p>
-    <p>Las propias personas mayores cuentan dónde lo sienten. En 2019, el 33% dijo haber recibido un trato injusto por su edad en consultorios, hospitales o centros de salud; el 24%, en servicios públicos o municipios; el 17%, en su barrio, y el 12%, en su propia familia. Desde 2010 la proporción subió siete puntos. Entre las personas de 80 años o más, un tercio dice que otros toman por ellas las decisiones importantes de su vida, y esa pérdida de autonomía es mayor entre quienes tienen menos estudios.<sup><a href="#n2">2</a></sup> De las personas de 60 a 69 años que se han sentido discriminadas, el 35,5% lo atribuye a su edad; entre las mujeres mayores, el 46,9%.<sup><a href="#n6">6</a></sup></p>
+    <p>La mayoría de los chilenos imagina una vejez frágil y dependiente, y la realidad es otra: el 85,8% de las personas mayores no tiene ninguna dependencia, y solo el 4,3% tiene dependencia severa.<sup><a href="#n5">5</a></sup> La distancia es mayor entre los más jóvenes: el 71,7% de quienes tienen entre 18 y 25 años cree que la mayoría de las personas mayores no puede valerse por sí misma.<sup><a href="#n4">4</a></sup> Y comparado con otros países, el prejuicio chileno es alto: el 18% de los chilenos dijo en la Encuesta Mundial de Valores que las personas mayores son una carga para la sociedad, frente al 8% en Estados Unidos y el 9% en Brasil.<sup><a href="#n2">2</a></sup></p>
+    <h3>Dónde se siente</h3>
+    <p>Las personas mayores saben dónde les pasa. En 2019, el 33% dijo haber recibido un trato injusto por su edad en consultorios, hospitales o centros de salud; el 24%, en servicios públicos o municipios; el 17%, en su barrio, y el 12%, en su propia familia. Entre las personas de 80 años o más, un tercio dice que otros toman por ellas las decisiones importantes de su vida.<sup><a href="#n2">2</a></sup></p>
+    <p>Desde afuera cuesta verlo. El 53% de las personas de 60 años o más siente que los mayores están muy marginados; entre los más jóvenes, lo piensa el 21%.<sup><a href="#n3">3</a></sup></p>
     <h3>En el trabajo</h3>
-    <p>El 31,5% de las personas de 60 años o más trabaja: el 44,6% de los hombres y el 20,9% de las mujeres. Su desempleo es bajo, 5% frente al 16% de los jóvenes, pero cuando pierden el trabajo tardan en promedio 9,7 meses en volver a encontrar uno, y las mujeres, 12,6 meses. Casi la mitad de las que trabajan lo hace en la informalidad (45,8%).<sup><a href="#n7">7</a></sup></p>
-    <p>Lo saben quienes están cerca de jubilar. Entre las personas de 55 a 74 años, el 76% cree que hoy es difícil para una persona mayor encontrar trabajo, y el 70%, que las empresas prefieren contratar jóvenes.<sup><a href="#n8">8</a></sup> El desempleo bajo no muestra que no haya discriminación: muchas personas mayores simplemente dejan de buscar un trabajo formal o vuelven a trabajar por su cuenta.</p>
-    <h3>En la pantalla</h3>
-    <p>En 2019, el 57% de las personas de 60 años o más decía que en la televisión no aparecen personas de su edad; en 2008 lo decía el 43%.<sup><a href="#n9">9</a></sup> Son, sin embargo, su público principal: las personas de más de 50 años son el 65% de la audiencia de la televisión abierta y la ven más de cuatro horas y media al día.<sup><a href="#n10">10</a></sup> Durante la pandemia, cuando dominaron las imágenes de fragilidad y riesgo, la proporción de personas mayores que percibía una mala imagen de la vejez en los medios subió de 35% a 69%.<sup><a href="#n11">11</a></sup></p>
-    <h3>En lo digital</h3>
-    <p>Solo el 42% de las personas mayores usa internet: el 58% entre los 60 y 69 años y el 13% desde los 80. El 89% tiene celular, pero solo la mitad tiene un teléfono inteligente. Entre quienes tienen más estudios, cerca del 80% usa internet; entre quienes solo tienen educación básica, el 21%.<sup><a href="#n12">12</a></sup> Siete de cada diez hogares sin internet tienen como jefe a una persona mayor, y la razón más frecuente para no tenerlo es no saber usarlo.<sup><a href="#n13">13</a></sup></p>
-  </section>
-
-  <section class="parte" id="p2">
-    <h2><span class="n">2</span>Lo que muestra la evidencia</h2>
-    <h3>Lo que le hace a la salud</h3>
-    <p>La imagen que tenemos de la vejez no se queda en una opinión. En un estudio que siguió durante hasta 23 años a 660 personas de 50 años o más en Ohio, quienes tenían una visión más positiva de su propio envejecimiento vivieron en promedio 7,5 años más, aun considerando su edad, su salud, su nivel socioeconómico y si se sentían solos.<sup><a href="#n14">14</a></sup> La OMS estima que el edadismo explica 6,3 millones de casos de depresión en el mundo.<sup><a href="#n1">1</a></sup></p>
-    <p>La OMS describe tres vías por las que el prejuicio enferma. Los estereotipos negativos aumentan el estrés. Una imagen negativa de la propia edad lleva a cuidarse menos, por ejemplo a no seguir las indicaciones de los remedios. Y esas imágenes se asocian, décadas después, a cambios en el cerebro.<sup><a href="#n1">1</a></sup> El prejuicio también llega a la consulta: en el 85% de 149 estudios revisados en el mundo, la edad determinaba quién recibía ciertos tratamientos o procedimientos médicos.<sup><a href="#n15">15</a></sup> En Chile, durante la pandemia, el 65% de las personas mayores que se sintieron tratadas como vulnerables solo por su edad dijo estar insatisfecha con su vida.<sup><a href="#n2">2</a></sup></p>
-    <h3>Cuando el prejuicio se vuelve propio</h3>
-    <p>El mecanismo es conocido: los estereotipos que aprendemos de jóvenes se vuelven contra nosotros cuando envejecemos. En Chile se ve en las respuestas de las propias personas mayores. El 65% está de acuerdo con que la mayoría de las personas de su edad «comienza a tener un considerable deterioro de su memoria», el 54% cree que tienen discapacidades que las hacen depender de los demás y otro 54%, que se aíslan de su entorno. Esa visión es más fuerte entre las de más edad y las que tienen menos estudios.<sup><a href="#n16">16</a></sup></p>
-    <blockquote><p>Cuando eres joven y tienes un concepto de lo que es la vejez que está poblado de prejuicios y de imágenes erróneas, cuando llegas a esa etapa de la vida y arrastras esas imágenes y representaciones, se produce el fenómeno de la profecía autocumplida.</p><footer>Susana González, gerontopsiquiatra, Universidad Católica<sup><a href="#n2">2</a></sup></footer></blockquote>
-    <h3>La ayuda que resta</h3>
-    <p>Muchas veces el edadismo llega con buenas intenciones. Los estudios sobre la brecha digital lo describen en una frase que casi todos hemos dicho alguna vez: «no puede hacerlo, se lo hago yo». Esa ayuda, repetida, termina convenciendo a la persona mayor de que no puede, y la brecha crece por los dos lados: por la sobreprotección de los demás y por la autoexclusión.<sup><a href="#n12">12</a></sup> Por eso la brecha ya no es de acceso, porque casi nueve de cada diez hogares tienen internet, sino de práctica y de confianza.<sup><a href="#n12">12</a></sup></p>
-    <blockquote><p>Detrás de todas las acciones edadistas o bien de la discriminación por edad, hay una imagen fija de un sujeto, en este caso de la persona mayor, y muchos prejuicios.</p><footer>Paulina Osorio, antropóloga, Universidad de Chile<sup><a href="#n2">2</a></sup></footer></blockquote>
-    <h3>Lo que lo reduce</h3>
-    <p>La evidencia también dice qué funciona. Una revisión de 63 estudios concluyó que lo que más cambia las actitudes es combinar información con contacto real entre generaciones.<sup><a href="#n17">17</a></sup> La OMS llega a la misma conclusión: junto con la educación, las actividades intergeneracionales están entre las pocas estrategias con evidencia contra el edadismo.<sup><a href="#n1">1</a></sup> En Chile, experiencias locales de encuentros entre universitarios o escolares y personas mayores han mostrado cambios en los estereotipos de los jóvenes, aunque son estudios pequeños y no evaluaciones nacionales.<sup><a href="#n18">18</a></sup> «La mejor manera de combatir los prejuicios es a través de la experiencia», resume Susana González.<sup><a href="#n2">2</a></sup></p>
+    <p>Cuando una persona mayor pierde su trabajo, tarda en promedio 9,7 meses en encontrar otro, y si es mujer, 12,6.<sup><a href="#n7">7</a></sup> Entre los 55 y los 74 años, el 76% cree que es difícil para una persona mayor encontrar trabajo, y el 70%, que las empresas prefieren contratar jóvenes.<sup><a href="#n8">8</a></sup> El desempleo de las personas mayores es bajo, pero en parte porque muchas dejan de buscar un trabajo formal y vuelven a trabajar por su cuenta.</p>
+    <h3>En la pantalla y en lo digital</h3>
+    <p>Las personas de más de 50 años son el 65% de la audiencia de la televisión abierta,<sup><a href="#n10">10</a></sup> y aun así el 57% de las personas mayores siente que en la televisión no aparece gente de su edad.<sup><a href="#n9">9</a></sup> En lo digital la distancia es otra: solo el 42% de las personas mayores usa internet,<sup><a href="#n12">12</a></sup> y en siete de cada diez hogares sin internet el jefe de hogar es una persona mayor. La razón más frecuente para no tenerlo es no saber usarlo,<sup><a href="#n13">13</a></sup> algo que muchas veces se resuelve con alguien que tenga paciencia para enseñar.</p>
+    <h3>Una vejez que se mira con miedo</h3>
+    <p>El miedo es la emoción más mencionada al pensar en la propia vejez (35,3%), y llega al 42,5% entre quienes tienen de 26 a 39 años. Entre las personas de 60 años o más, en cambio, predomina la tranquilidad (42,7%), y el miedo baja a 21,7%.<sup><a href="#n4">4</a></sup> Los que más le temen a la vejez son los que todavía no la viven.</p>
+    <p>Quien vive el edadismo hoy puede ser tu mamá o la vecina del departamento de al lado. Si todo va bien, algún día serás tú.</p>
   </section>
 </div>
 
-<section class="parte tuyo" id="p3">
+<section class="parte tuyo" id="p2">
   <div class="col">
-    <h2><span class="n">3</span>Por qué también es asunto tuyo</h2>
-    <p>El edadismo es la única forma de discriminación que, con suerte, todos vamos a vivir desde el otro lado. La esperanza de vida en Chile pasó de 74,6 años en 1992 a 81,8 en 2026, y se proyecta en 86,1 para 2050.<sup><a href="#n19">19</a></sup> Chile está además entre los países de América Latina donde más años se vive después de los 60.<sup><a href="#n20">20</a></sup> La imagen de la vejez que cargamos hoy es la que vamos a tener de nosotros mismos dentro de unas décadas, y por lo que muestran los estudios, también va a influir en cuánto y cómo vivamos.</p>
-    <p>Mientras tanto, nos perdemos mucho. El 68,5% de los chilenos cree que los aportes de las personas mayores se aprovechan poco o nada.<sup><a href="#n3">3</a></sup> Ese aporte existe aunque no se vea: el trabajo no pagado de las personas mayores, sobre todo cuidar nietos, parejas y padres, equivale al 4,5% del PIB ampliado, más que el transporte o los servicios financieros. Las mujeres mayores aportan el 70% de ese valor.<sup><a href="#n21">21</a></sup> Más de un tercio de los hogares chilenos (36,3%) tiene a una persona mayor como jefa de hogar, y en la pandemia los hogares donde convivían varias generaciones con una persona mayor fueron los que menos problemas tuvieron para alimentarse.<sup><a href="#n2">2</a></sup></p>
-    <p>Y lo sabemos. El 84% de los chilenos cree que el país está poco o nada preparado para el envejecimiento de su población; en 2008 lo pensaba el 59,5%. La mitad (50,8%) espera que las próximas generaciones tengan cada vez menos apoyo de sus familias.<sup><a href="#n3">3</a></sup> Es una preocupación compartida por casi todos, y también una pregunta sobre lo que cada uno está dispuesto a cambiar.</p>
-    <h3>Una vida más larga que todavía no se ve</h3>
-    <p>Las personas de 50 años o más ya son el 31% de la población, unos 6,5 millones, y en 2050 serán el 42,5%.<sup><a href="#n22">22</a></sup> En Ñuble son el 37% y en Tarapacá, el 24%.<sup><a href="#n23">23</a></sup> Trabajan, consumen, emprenden y cuidan. Es lo que se ha llamado «economía plateada». Sin embargo, el 85% de las empresas chilenas no ha desarrollado productos ni servicios pensados para personas mayores,<sup><a href="#n24">24</a></sup> y el 58% de los consumidores cree que ninguna marca se preocupa por ellas.<sup><a href="#n25">25</a></sup> Es la misma imagen de la vejez, vista desde otro lado: como un gasto y no como una etapa de la vida en la que se sigue haciendo.</p>
+    <h2><span class="n">2</span>Por qué también es asunto tuyo</h2>
+    <p>El edadismo tiene algo que no tiene ninguna otra discriminación: si vivimos lo suficiente, todos vamos a estar del otro lado. La esperanza de vida en Chile pasó de 74,6 años en 1992 a 81,8 en 2026, y se proyecta en 86,1 para 2050.<sup><a href="#n19">19</a></sup> La imagen de la vejez que cargamos hoy es la que vamos a tener de nosotros mismos dentro de unas décadas, y los estudios muestran que esa imagen influye en cuánto y cómo vivimos.</p>
+    <p>Mientras tanto, nos perdemos mucho. El trabajo no pagado de las personas mayores, sobre todo cuidar nietos, parejas y padres, equivale al 4,5% del PIB ampliado, más que el transporte o los servicios financieros, y el 70% de ese valor lo aportan mujeres.<sup><a href="#n21">21</a></sup> Muchas familias funcionan porque una abuela va a buscar a los nietos al colegio. Y en casi cualquier persona mayor hay un oficio, una historia o una manera de resolver problemas que no se encuentra en internet.</p>
     <blockquote><p>Por evitar lo que no nos gusta de la vejez nos perdemos la posibilidad de conocer lo que podrían aportarnos.</p><footer>Daniela Thumala, psicogerontóloga, Universidad de Chile<sup><a href="#n26">26</a></sup></footer></blockquote>
+    <p>Una de las pocas cosas que, según la evidencia, reducen el prejuicio es el contacto real entre generaciones.<sup><a href="#n1">1</a></sup> Eso se puede hacer dentro de la familia, y también en el trabajo, en la junta de vecinos o en una organización, con personas mayores que no son de los tuyos. Cada vez que alguien joven conoce de cerca a una persona mayor, la imagen que tiene de la vejez cambia un poco, y con ella cambia la vejez que él mismo va a vivir.</p>
     <ul class="preguntas">
       <li>¿Qué sabe hacer la persona mayor más cercana a ti que tú no sabes?</li>
       <li>¿Cuándo fue la última vez que le pediste consejo a alguien de más de setenta años?</li>
@@ -201,8 +186,8 @@ blockquote footer{font:500 14px/1.45 var(--f-ui); color:var(--gris)}
 </section>
 
 <div class="col">
-  <section class="parte" id="p4">
-    <h2><span class="n">4</span>Cómo hacerse cargo</h2>
+  <section class="parte" id="p3">
+    <h2><span class="n">3</span>Cómo hacerse cargo</h2>
     <p>El edadismo vive en gestos pequeños y repetidos, y por eso se combate en el mismo lugar: en cómo hablamos, en cómo ayudamos y en a quién escuchamos. Lo que más cambia la imagen de la vejez es conocer de cerca a personas mayores.</p>
     <div class="circulos">
       <div class="circulo">
@@ -234,28 +219,8 @@ blockquote footer{font:500 14px/1.45 var(--f-ui); color:var(--gris)}
     </div>
   </section>
 
-  <section class="parte" id="p5">
-    <h2><span class="n">5</span>Lo que todavía no sabemos</h2>
-    <p>Las cifras más recientes sobre trato injusto que viven las personas mayores son de 2019: la encuesta de 2022 no repitió esas preguntas.<sup><a href="#n16">16</a></sup> El dato de dependencia real, que muestra que el 85,8% de las personas mayores no tiene ninguna, es de 2017.<sup><a href="#n5">5</a></sup> La comparación con otros países viene de una encuesta de 2014, y tampoco hay una escala estandarizada que permita medir el edadismo en Chile igual que en otros lugares.<sup><a href="#n2">2</a></sup></p>
-    <p>No hay estudios chilenos sobre si la edad pesa al decidir tratamientos médicos, ni una medición nacional de cuánto se relacionan las generaciones entre sí. Se ha publicado que solo el 21% de las personas mayores participa en actividades con personas más jóvenes, pero no se pudo confirmar en la fuente original. Y no existe una medición oficial del tamaño de la economía plateada.</p>
-    <p>Tampoco existe una estimación de cuánto cuesta el edadismo en salud en Chile. En Estados Unidos se calculó en 63.000 millones de dólares en un año, uno de cada siete dólares gastados en las ocho enfermedades más costosas de las personas mayores, con solo tres preguntas: si se sienten tratadas con menos respeto, si creen que olvidar es normal por la edad y si se sienten más inútiles al envejecer.<sup><a href="#n29">29</a></sup> Son preguntas simples que podrían sumarse a las encuestas chilenas.</p>
-    <div class="nosabe"><p>Desde junio de 2026, la Ley 21.822 reconoce el derecho a la «igualdad y no discriminación arbitraria por razones de edad en la vejez», y la discriminación por edad puede denunciarse por la vía de la Ley Zamudio. Es muy reciente, y todavía no hay datos sobre cuántas veces se ha usado.<sup><a href="#n30">30</a></sup></p></div>
-  </section>
-
-  <section class="parte profundizar" id="p6">
-    <h2>Para profundizar</h2>
-    <h3 class="sub">Charlas</h3>
-    <div class="recurso"><div class="video"><iframe src="https://embed.ted.com/talks/lang/es/ashton_applewhite_let_s_end_ageism" title="Charla TED" loading="lazy" allow="autoplay; fullscreen; encrypted-media" allowfullscreen></iframe></div><p class="tipo">TED · 11 min · subtítulos en español</p><h3><a href="https://www.ted.com/talks/ashton_applewhite_let_s_end_ageism">Acabemos con el edadismo</a></h3><p class="autor">Ashton Applewhite</p><p class="r">Una escritora muestra, con humor y datos, que la mayoría de lo que creemos sobre la vejez es falso, y que el edadismo nos afecta a todos porque todos envejecemos. Una buena entrada al tema.</p></div>
-    <div class="recurso"><div class="video"><iframe src="https://embed.ted.com/talks/lang/es/laura_carstensen_older_people_are_happier" title="Charla TED" loading="lazy" allow="autoplay; fullscreen; encrypted-media" allowfullscreen></iframe></div><p class="tipo">TED · 11 min · subtítulos en español</p><h3><a href="https://www.ted.com/talks/laura_carstensen_older_people_are_happier">Las personas mayores son más felices</a></h3><p class="autor">Laura Carstensen</p><p class="r">La directora del Centro de Longevidad de Stanford presenta investigación que contradice la idea de la vejez triste: con los años, las personas tienden a sentirse más satisfechas y a enfocarse en lo que importa. Calza con el dato chileno de que los mayores viven su edad con más tranquilidad que miedo.</p></div>
-    <h3 class="sub">Estudios e informes</h3>
-    <div class="recurso lectura"><a href="https://www.who.int/publications/i/item/9789240016866"><img class="mini" src="https://cdn.who.int/media/images/default-source/campaigns---global-campaign-to-combat-ageism/global-campaign-to-combat-ageism/ageism-report-thumb4e191f01-95bf-49ee-9749-32cc5807959d.tmb-1200v.png?sfvrsn=2295663c_3" alt="" loading="lazy"></a><div><p class="tipo">Informe · 2021 · en español</p><h3><a href="https://www.who.int/publications/i/item/9789240016866">Informe mundial sobre el edadismo</a></h3><p class="autor">OMS, ACNUDH, DAES y UNFPA</p><p class="r">El marco de referencia: qué es el edadismo, cuánto daña la salud y qué estrategias tienen evidencia. Tiene una versión resumida.</p></div></div>
-    <div class="recurso lectura"><a class="mini tipo-txt" style="background:#123F2B" href="https://observatorioenvejecimiento.uc.cl/wp-content/uploads/2021/07/Reporte-Observatorio-Edadismo.pdf">Observatorio del Envejecimiento UC<small>2021</small></a><div><p class="tipo">Reporte · 2021</p><h3><a href="https://observatorioenvejecimiento.uc.cl/wp-content/uploads/2021/07/Reporte-Observatorio-Edadismo.pdf">Imagen social de la vejez y discriminación por edad</a></h3><p class="autor">Observatorio del Envejecimiento UC-Confuturo</p><p class="r">Reúne los datos chilenos de estereotipos y discriminación, con entrevistas a especialistas. Breve y fácil de leer.</p></div></div>
-    <div class="recurso lectura"><a class="mini tipo-txt" style="background:#2459C4" href="https://pubmed.ncbi.nlm.nih.gov/12150226/">J. of Personality and Social Psychology<small>2002</small></a><div><p class="tipo">Artículo académico · 2002 · en inglés</p><h3><a href="https://pubmed.ncbi.nlm.nih.gov/12150226/">Longevity increased by positive self-perceptions of aging</a></h3><p class="autor">Becca Levy, Martin Slade, Suzanne Kunkel y Stanislav Kasl</p><p class="r">El estudio de los 7,5 años de vida. Muestra que la forma en que pensamos nuestra propia vejez tiene efectos medibles en la salud.</p></div></div>
-    <div class="recurso lectura"><a class="mini tipo-txt" style="background:#B8321D" href="https://doi.org/10.2105/AJPH.2019.305123">American Journal of Public Health<small>2019</small></a><div><p class="tipo">Revisión sistemática · 2019 · en inglés</p><h3><a href="https://doi.org/10.2105/AJPH.2019.305123">Interventions to reduce ageism against older adults: a systematic review and meta-analysis</a></h3><p class="autor">David Burnes y otros</p><p class="r">Compara 63 estudios sobre cómo reducir el edadismo y concluye que juntar información con contacto entre generaciones es lo que más funciona.</p></div></div>
-  </section>
-
   <section class="parte" id="p7">
-    <h2>Organizaciones que trabajan en esto</h2>
+    <h2><span class="n">4</span>Organizaciones que trabajan en esto</h2>
     <p>Hay personas que ya están trabajando en esto. Conoce lo que hacen y, si quieres hacer más, súmate.</p>
     <div class="orgs">
       <a href="https://amanoz.cl"><img src="https://www.google.com/s2/favicons?domain=amanoz.cl&sz=64" alt=""><div><h3>Fundación Amanoz</h3><p>Acompañamiento a personas mayores con voluntarios de distintas edades.</p><span>amanoz.cl</span></div></a>
@@ -268,6 +233,47 @@ blockquote footer{font:500 14px/1.45 var(--f-ui); color:var(--gris)}
   <div class="ayuda">
     <p><b>Si una persona mayor sufre maltrato o abandono:</b> Fono Mayor de SENAMA, 800 400 035 (gratis). Emergencias, 133.</p>
   </div>
+
+  <section class="parte" id="p4">
+    <h2><span class="n">5</span>Lo que muestra la evidencia</h2>
+    <h3>Lo que le hace a la salud</h3>
+    <p>La imagen que tenemos de la vejez no se queda en una opinión. En un estudio que siguió durante hasta 23 años a 660 personas de 50 años o más en Ohio, quienes tenían una visión más positiva de su propio envejecimiento vivieron en promedio 7,5 años más, aun considerando su edad, su salud, su nivel socioeconómico y si se sentían solos.<sup><a href="#n14">14</a></sup> La OMS estima que el edadismo explica 6,3 millones de casos de depresión en el mundo.<sup><a href="#n1">1</a></sup></p>
+    <p>La OMS describe tres vías por las que el prejuicio enferma. Los estereotipos negativos aumentan el estrés. Una imagen negativa de la propia edad lleva a cuidarse menos, por ejemplo a no seguir las indicaciones de los remedios. Y esas imágenes se asocian, décadas después, a cambios en el cerebro.<sup><a href="#n1">1</a></sup> El prejuicio también llega a la consulta: en el 85% de 149 estudios revisados en el mundo, la edad determinaba quién recibía ciertos tratamientos o procedimientos médicos.<sup><a href="#n15">15</a></sup> En Chile, durante la pandemia, el 65% de las personas mayores que se sintieron tratadas como vulnerables solo por su edad dijo estar insatisfecha con su vida.<sup><a href="#n2">2</a></sup></p>
+    <h3>Cuando el prejuicio se vuelve propio</h3>
+    <p>El mecanismo es conocido: los estereotipos que aprendemos de jóvenes se vuelven contra nosotros cuando envejecemos. En Chile se ve en las respuestas de las propias personas mayores. El 65% está de acuerdo con que la mayoría de las personas de su edad «comienza a tener un considerable deterioro de su memoria», el 54% cree que tienen discapacidades que las hacen depender de los demás y otro 54%, que se aíslan de su entorno. Esa visión es más fuerte entre las de más edad y las que tienen menos estudios.<sup><a href="#n16">16</a></sup></p>
+    <blockquote><p>Cuando eres joven y tienes un concepto de lo que es la vejez que está poblado de prejuicios y de imágenes erróneas, cuando llegas a esa etapa de la vida y arrastras esas imágenes y representaciones, se produce el fenómeno de la profecía autocumplida.</p><footer>Susana González, gerontopsiquiatra, Universidad Católica<sup><a href="#n2">2</a></sup></footer></blockquote>
+    <h3>La ayuda que resta</h3>
+    <p>Muchas veces el edadismo llega con buenas intenciones. Los estudios sobre la brecha digital lo describen en una frase que casi todos hemos dicho alguna vez: «no puede hacerlo, se lo hago yo». Esa ayuda, repetida, termina convenciendo a la persona mayor de que no puede, y la brecha crece por los dos lados: por la sobreprotección de los demás y por la autoexclusión.<sup><a href="#n12">12</a></sup> Por eso la brecha ya no es de acceso, porque casi nueve de cada diez hogares tienen internet, sino de práctica y de confianza.<sup><a href="#n12">12</a></sup></p>
+    <blockquote><p>Detrás de todas las acciones edadistas o bien de la discriminación por edad, hay una imagen fija de un sujeto, en este caso de la persona mayor, y muchos prejuicios.</p><footer>Paulina Osorio, antropóloga, Universidad de Chile<sup><a href="#n2">2</a></sup></footer></blockquote>
+    <h3>Una vida más larga que todavía no se ve</h3>
+    <p>Las personas de 50 años o más ya son el 31% de la población, unos 6,5 millones, y en 2050 serán el 42,5%.<sup><a href="#n22">22</a></sup> En Ñuble son el 37% y en Tarapacá, el 24%.<sup><a href="#n23">23</a></sup> Trabajan, consumen, emprenden y cuidan. Es lo que se ha llamado «economía plateada». Sin embargo, el 85% de las empresas chilenas no ha desarrollado productos ni servicios pensados para personas mayores,<sup><a href="#n24">24</a></sup> y el 58% de los consumidores cree que ninguna marca se preocupa por ellas.<sup><a href="#n25">25</a></sup> Es la misma imagen de la vejez, vista desde otro lado: como un gasto y no como una etapa de la vida en la que se sigue haciendo.</p>
+    <h3>Lo que lo reduce</h3>
+    <p>La evidencia también dice qué funciona. Una revisión de 63 estudios concluyó que lo que más cambia las actitudes es combinar información con contacto real entre generaciones.<sup><a href="#n17">17</a></sup> La OMS llega a la misma conclusión: junto con la educación, las actividades intergeneracionales están entre las pocas estrategias con evidencia contra el edadismo.<sup><a href="#n1">1</a></sup> En Chile, experiencias locales de encuentros entre universitarios o escolares y personas mayores han mostrado cambios en los estereotipos de los jóvenes, aunque son estudios pequeños y no evaluaciones nacionales.<sup><a href="#n18">18</a></sup> «La mejor manera de combatir los prejuicios es a través de la experiencia», resume Susana González.<sup><a href="#n2">2</a></sup></p>
+  </section>
+
+  <section class="parte" id="p5">
+    <h2><span class="n">6</span>Lo que todavía no sabemos</h2>
+    <p>Las cifras más recientes sobre trato injusto que viven las personas mayores son de 2019: la encuesta de 2022 no repitió esas preguntas.<sup><a href="#n16">16</a></sup> El dato de dependencia real, que muestra que el 85,8% de las personas mayores no tiene ninguna, es de 2017.<sup><a href="#n5">5</a></sup> La comparación con otros países viene de una encuesta de 2014, y tampoco hay una escala estandarizada que permita medir el edadismo en Chile igual que en otros lugares.<sup><a href="#n2">2</a></sup></p>
+    <p>No hay estudios chilenos sobre si la edad pesa al decidir tratamientos médicos, ni una medición nacional de cuánto se relacionan las generaciones entre sí. Se ha publicado que solo el 21% de las personas mayores participa en actividades con personas más jóvenes, pero no se pudo confirmar en la fuente original. Y no existe una medición oficial del tamaño de la economía plateada.</p>
+    <p>Tampoco existe una estimación de cuánto cuesta el edadismo en salud en Chile. En Estados Unidos se calculó en 63.000 millones de dólares en un año, uno de cada siete dólares gastados en las ocho enfermedades más costosas de las personas mayores, con solo tres preguntas: si se sienten tratadas con menos respeto, si creen que olvidar es normal por la edad y si se sienten más inútiles al envejecer.<sup><a href="#n29">29</a></sup> Son preguntas simples que podrían sumarse a las encuestas chilenas.</p>
+    <div class="nosabe"><p>Desde junio de 2026, la Ley 21.822 reconoce el derecho a la «igualdad y no discriminación arbitraria por razones de edad en la vejez», y la discriminación por edad puede denunciarse por la vía de la Ley Zamudio. Es muy reciente, y todavía no hay datos sobre cuántas veces se ha usado.<sup><a href="#n30">30</a></sup></p></div>
+  </section>
+
+  <section class="parte profundizar" id="p6">
+    <h2>Para profundizar</h2>
+    <h3 class="sub">Charlas</h3>
+    <div class="recurso"><div class="video"><iframe src="https://embed.ted.com/talks/lang/es/ashton_applewhite_let_s_end_ageism" title="Charla TED" loading="lazy" allow="autoplay; fullscreen; encrypted-media" allowfullscreen></iframe></div><p class="tipo">TED · 11 min · subtítulos en español</p><h3><a href="https://www.ted.com/talks/ashton_applewhite_let_s_end_ageism">Acabemos con el edadismo</a></h3><p class="autor">Ashton Applewhite</p><p class="r">Una escritora muestra, con humor y datos, que la mayoría de lo que creemos sobre la vejez es falso, y que el edadismo nos afecta a todos porque todos envejecemos. Una buena entrada al tema.</p></div>
+    <div class="recurso"><div class="video"><iframe src="https://embed.ted.com/talks/lang/es/laura_carstensen_older_people_are_happier" title="Charla TED" loading="lazy" allow="autoplay; fullscreen; encrypted-media" allowfullscreen></iframe></div><p class="tipo">TED · 11 min · subtítulos en español</p><h3><a href="https://www.ted.com/talks/laura_carstensen_older_people_are_happier">Las personas mayores son más felices</a></h3><p class="autor">Laura Carstensen</p><p class="r">La directora del Centro de Longevidad de Stanford presenta investigación que contradice la idea de la vejez triste: con los años, las personas tienden a sentirse más satisfechas y a enfocarse en lo que importa. Calza con el dato chileno de que los mayores viven su edad con más tranquilidad que miedo.</p></div>
+    <h3 class="sub">Libros</h3>
+    <div class="recurso lectura"><a class="mini tipo-txt" style="background:#B8321D" href="https://www.planetadelibros.com/libro-rompe-los-limites-de-la-edad/375987">Libro<small>2023</small></a><div><p class="tipo">Libro · Planeta · 2023</p><h3><a href="https://www.planetadelibros.com/libro-rompe-los-limites-de-la-edad/375987">Rompe los límites de la edad</a></h3><p class="autor">Becca Levy</p><p class="r">Una investigadora de Yale muestra, con décadas de estudios, que lo que creemos sobre la vejez influye en cómo envejecemos, y que esas creencias se pueden cambiar. Es la base científica de la lucha contra el edadismo.</p></div></div>
+    <div class="recurso lectura"><a class="mini tipo-txt" style="background:#123F2B" href="https://buscador.unsam.edu.ar/Record/34018">Libro<small>2012</small></a><div><p class="tipo">Libro · Debolsillo · 2012</p><h3><a href="https://buscador.unsam.edu.ar/Record/34018">La vejez</a></h3><p class="autor">Simone de Beauvoir</p><p class="r">Un clásico de 1970 que se sigue leyendo: la filósofa francesa recorre cómo distintas sociedades han tratado a sus viejos y denuncia el silencio que rodea a la vejez. Largo, pero imprescindible para entender de dónde viene el prejuicio.</p></div></div>
+    <div class="recurso lectura"><a class="mini tipo-txt" style="background:#151515" href="https://www.marcialpons.es/libros/ser-mortal/9788416252473/">Libro<small>2015</small></a><div><p class="tipo">Libro · Galaxia Gutenberg · 2015</p><h3><a href="https://www.marcialpons.es/libros/ser-mortal/9788416252473/">Ser mortal</a></h3><p class="autor">Atul Gawande</p><p class="r">Un cirujano escribe sobre cómo envejecemos y qué les importa de verdad a las personas al final de la vida: autonomía, compañía y seguir siendo quienes son. Cuestiona la forma en que las familias y los médicos deciden por los mayores.</p></div></div>
+    <h3 class="sub">Estudios e informes</h3>
+    <div class="recurso lectura"><a href="https://www.who.int/publications/i/item/9789240016866"><img class="mini" src="https://cdn.who.int/media/images/default-source/campaigns---global-campaign-to-combat-ageism/global-campaign-to-combat-ageism/ageism-report-thumb4e191f01-95bf-49ee-9749-32cc5807959d.tmb-1200v.png?sfvrsn=2295663c_3" alt="" loading="lazy"></a><div><p class="tipo">Informe · 2021 · en español</p><h3><a href="https://www.who.int/publications/i/item/9789240016866">Informe mundial sobre el edadismo</a></h3><p class="autor">OMS, ACNUDH, DAES y UNFPA</p><p class="r">El marco de referencia: qué es el edadismo, cuánto daña la salud y qué estrategias tienen evidencia. Tiene una versión resumida.</p></div></div>
+    <div class="recurso lectura"><a class="mini tipo-txt" style="background:#123F2B" href="https://observatorioenvejecimiento.uc.cl/wp-content/uploads/2021/07/Reporte-Observatorio-Edadismo.pdf">Observatorio del Envejecimiento UC<small>2021</small></a><div><p class="tipo">Reporte · 2021</p><h3><a href="https://observatorioenvejecimiento.uc.cl/wp-content/uploads/2021/07/Reporte-Observatorio-Edadismo.pdf">Imagen social de la vejez y discriminación por edad</a></h3><p class="autor">Observatorio del Envejecimiento UC-Confuturo</p><p class="r">Reúne los datos chilenos de estereotipos y discriminación, con entrevistas a especialistas. Breve y fácil de leer.</p></div></div>
+    <div class="recurso lectura"><a class="mini tipo-txt" style="background:#2459C4" href="https://pubmed.ncbi.nlm.nih.gov/12150226/">J. of Personality and Social Psychology<small>2002</small></a><div><p class="tipo">Artículo académico · 2002 · en inglés</p><h3><a href="https://pubmed.ncbi.nlm.nih.gov/12150226/">Longevity increased by positive self-perceptions of aging</a></h3><p class="autor">Becca Levy, Martin Slade, Suzanne Kunkel y Stanislav Kasl</p><p class="r">El estudio de los 7,5 años de vida. Muestra que la forma en que pensamos nuestra propia vejez tiene efectos medibles en la salud.</p></div></div>
+    <div class="recurso lectura"><a class="mini tipo-txt" style="background:#B8321D" href="https://doi.org/10.2105/AJPH.2019.305123">American Journal of Public Health<small>2019</small></a><div><p class="tipo">Revisión sistemática · 2019 · en inglés</p><h3><a href="https://doi.org/10.2105/AJPH.2019.305123">Interventions to reduce ageism against older adults: a systematic review and meta-analysis</a></h3><p class="autor">David Burnes y otros</p><p class="r">Compara 63 estudios sobre cómo reducir el edadismo y concluye que juntar información con contacto entre generaciones es lo que más funciona.</p></div></div>
+  </section>
 
   <section class="notas" id="notas">
     <h2>Notas y fuentes</h2>

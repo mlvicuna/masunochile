@@ -22,6 +22,9 @@ a{color:inherit}
 .ruta{font:600 14px/1.4 var(--f-ui); color:var(--gris); margin:0 0 22px}
 .ruta a{text-decoration:none; color:var(--oscuro)}
 h1{font:800 clamp(38px,5.2vw,60px)/1.05 var(--f-ui); letter-spacing:-.025em; margin:0 0 26px; text-wrap:balance}
+.ir{margin:-8px 0 8px}
+.ir a{font:700 16px/1.3 var(--f-ui); color:var(--coral-txt); text-decoration:underline; text-underline-offset:4px; text-decoration-thickness:2px}
+.ir a:hover{color:var(--negro)}
 .entrada{font:400 clamp(21px,2vw,24px)/1.5 var(--f-texto); color:#2b2824; margin:0 0 28px}
 .meta{font:500 14px/1.5 var(--f-ui); color:var(--gris); margin:0; padding-top:18px; border-top:1px solid var(--linea)}
 figure.foto{margin:0 auto 12px; max-width:1100px; padding:0 22px}
@@ -88,14 +91,17 @@ blockquote footer{font:500 14px/1.45 var(--f-ui); color:var(--gris)}
 .recurso h3 a{text-decoration:none} .recurso h3 a:hover{text-decoration:underline}
 .recurso .autor{font:500 15px/1.4 var(--f-ui); margin:0 0 10px}
 .recurso p.r{font-size:18px; margin:0}
-.orgs{margin-top:8px}
-.orgs a{display:flex; gap:18px; align-items:flex-start; padding:22px 0; border-bottom:1px solid var(--linea); text-decoration:none}
-.orgs a:first-child{border-top:2px solid var(--negro)}
-.orgs img{width:44px; height:44px; border-radius:50%; background:#fff; border:1px solid var(--linea); padding:8px; flex:none}
-.orgs h3{font:700 20px/1.3 var(--f-ui); margin:0 0 4px}
-.orgs p{font-size:18px; margin:0 0 6px}
+.orgs{margin-top:20px; display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px}
+.orgs a{display:flex; flex-direction:column; gap:12px; padding:22px 22px 20px; background:#fff; border:1px solid var(--linea); border-top:3px solid var(--oscuro); text-decoration:none; color:inherit; transition:border-color .2s}
+.orgs img{width:48px; height:48px; border-radius:50%; background:#fff; border:1px solid var(--linea); padding:9px; flex:none}
+.orgs a>div{display:flex; flex-direction:column; flex:1}
+.orgs h3{font:700 19px/1.25 var(--f-ui); margin:0 0 6px}
+.orgs p{font-size:17px; line-height:1.45; margin:0 0 14px; flex:1}
 .orgs span{font:600 14px/1 var(--f-ui); color:var(--coral-txt)}
+.orgs a:hover{border-top-color:var(--coral)}
 .orgs a:hover h4{text-decoration:underline}
+.orgs a:focus-visible{outline:3px solid var(--coral); outline-offset:2px}
+@media (max-width:560px){.orgs{grid-template-columns:1fr}}
 .video{position:relative; aspect-ratio:16/9; background:#000; margin:0 0 16px}
 .video iframe{position:absolute; inset:0; width:100%; height:100%; border:0}
 .recurso.lectura{display:flex; gap:20px; align-items:flex-start}
@@ -121,6 +127,7 @@ blockquote footer{font:500 14px/1.45 var(--f-ui); color:var(--gris)}
   <p class="ruta"><a href="../#/area/ninez">Niñez y juventud</a> · Desafío</p>
   <h1>Protección de la infancia</h1>
   <p class="entrada">La mayoría de los niños que sufren maltrato o abuso conoce a quien les hace daño. Por eso la primera protección de un niño son los adultos que tiene cerca: en su familia, en su barrio, en su colegio. Y hay miles de niños que hoy no pueden vivir con su familia y esperan a alguien que los reciba.</p>
+  <p class="ir"><a href="#p3">Qué puedes hacer</a></p>
 </div>
 
 <figure class="foto"><img src="https://images.unsplash.com/photo-1568295448224-f5c0aad9ddc4?w=1800&q=72&auto=format&fit=crop" style="object-position:50% 35%" alt="Una abuela abraza a una guagua dormida"><figcaption>Dos de cada tres niños que no pueden vivir con sus padres están con una familia, casi siempre abuelas o tías.</figcaption></figure>
@@ -128,20 +135,21 @@ blockquote footer{font:500 14px/1.45 var(--f-ui); color:var(--gris)}
 <div class="col">
   <nav class="indice" aria-label="En este desafío"><p>En este desafío</p><ol>
     <li><a href="#p1">Lo que está pasando</a></li>
-    <li><a href="#p2">Lo que muestra la evidencia</a></li>
-    <li><a href="#p3">Por qué también es asunto tuyo</a></li>
-    <li><a href="#p4">Cómo hacerse cargo</a></li>
+    <li><a href="#p2">Por qué también es asunto tuyo</a></li>
+    <li><a href="#p3">Cómo hacerse cargo</a></li>
+    <li><a href="#p7">Organizaciones que trabajan en esto</a></li>
+    <li><a href="#p4">Lo que muestra la evidencia</a></li>
     <li><a href="#p5">Lo que todavía no sabemos</a></li>
     <li><a href="#p6">Para profundizar</a></li>
-    <li><a href="#p7">Organizaciones que trabajan en esto</a></li>
   </ol></nav>
 
   <section class="parte" id="p1">
     <h2><span class="n">1</span>Lo que está pasando</h2>
-    <h3>La violencia que viven los niños</h3>
-    <p>En 2023 se preguntó directamente a estudiantes de 12 a 17 años de todo el país qué violencia habían vivido. El 39% dijo haber sufrido maltrato de sus padres o cuidadores en el último año; en 2017 era el 35%. Casi todo el aumento está en las niñas, que pasaron de 43% a 52%, mientras en los hombres se mantuvo cerca de 27%.<sup><a href="#n1">1</a></sup> También creció la proporción que se sintió mal por insultos de los adultos con quienes vive, de 39% a 48%.<sup><a href="#n2">2</a></sup></p>
-    <p>La violencia no viene de un solo lugar. En el mismo año, el 46% de esos adolescentes sufrió un ataque físico, el 36% maltrato de sus compañeros, el 21% algún delito por internet y el 18% alguna forma de victimización sexual; el 64% presenció violencia en su barrio. Solo el 6,4% no había vivido ninguna forma de violencia en su vida, y cerca de uno de cada diez había vivido entre 10 y 32 formas distintas.<sup><a href="#n3">3</a></sup></p>
-    <p>Entre los adultos, la primera encuesta nacional sobre el tema estimó que el 18% de las personas de 18 a 65 años sufrió abuso sexual antes de cumplir 18: el 28% de las mujeres y el 8% de los hombres. La mitad de los casos ocurrió entre los 6 y los 12 años, y casi siempre el agresor era alguien cercano.<sup><a href="#n4">4</a></sup></p>
+    <p>En un almuerzo familiar, un niño de nueve años le dice a su tía que no quiere ir más los fines de semana a la casa de un tío. Lo dice una sola vez, mirando el plato. Alguien le contesta que no sea mal agradecido, y la conversación sigue.</p>
+    <p>Muchos niños piden ayuda así, a medias y en voz baja, a un adulto que tienen cerca. La violencia contra los niños casi nunca ocurre lejos. Ocurre en casas, colegios y barrios donde hay adultos alrededor que, muchas veces, no saben qué mirar ni qué hacer.</p>
+    <h3>Lo que cuentan los propios niños</h3>
+    <p>En 2023 se preguntó directamente a estudiantes de 12 a 17 años de todo el país qué violencia habían vivido. El 39% dijo haber sufrido maltrato de sus padres o cuidadores en el último año, y entre las niñas la cifra llegó al 52%.<sup><a href="#n1">1</a></sup> Casi la mitad (48%) se había sentido mal por insultos de los adultos con quienes vive.<sup><a href="#n2">2</a></sup> Solo el 6,4% no había vivido ninguna forma de violencia en su vida.<sup><a href="#n3">3</a></sup></p>
+    <p>Entre los adultos, la primera encuesta nacional sobre el tema estimó que el 18% de las personas de 18 a 65 años sufrió abuso sexual antes de cumplir 18: el 28% de las mujeres y el 8% de los hombres. La mitad de los casos ocurrió entre los 6 y los 12 años, y casi siempre el agresor era alguien cercano.<sup><a href="#n4">4</a></sup> Es probable que, entre las personas que conoces, haya alguien que lo vivió y nunca lo contó.</p>
     <div class="grafico" role="img" aria-label="Quién fue el agresor en los casos de abuso sexual en la niñez: un desconocido 24%, un conocido que no era familiar 36%, un familiar 41%">
       <h3>Quién fue el agresor en los abusos sexuales ocurridos en la niñez</h3>
       <div class="barras tres">
@@ -152,45 +160,26 @@ blockquote footer{font:500 14px/1.45 var(--f-ui); color:var(--gris)}
       <small>Primera Encuesta Nacional de Abuso Sexual y Adversidades en la Niñez, 2022.<sup><a href="#n4">4</a></sup></small>
     </div>
     <h3>Lo que llega a contarse</h3>
-    <p>Las denuncias por delitos sexuales llegaron en 2024 a su cifra más alta: de las 56.343 víctimas que registró la Fiscalía, 39.669 eran menores de edad, siete de cada diez.<sup><a href="#n5">5</a></sup> Las denuncias de delitos sexuales contra niños se cuadruplicaron entre 2006 y 2024. Ocho de cada diez víctimas son niñas, aunque la proporción de niños hombres subió de 13,9% a 18% entre 2022 y 2024, lo que sugiere que ellos también están contando más.<sup><a href="#n6">6</a></sup></p>
-    <p>El problema no se reparte igual en el país. Arica y Parinacota, con 1.258 víctimas por cada 100.000 menores de edad, y Ñuble, con 1.182, casi duplican la tasa nacional, de 710.<sup><a href="#n6">6</a></sup> En los jardines infantiles, las sospechas de vulneración que detectaron los equipos pasaron de 2.192 en 2020 a 7.855 en 2024.<sup><a href="#n3">3</a></sup></p>
-    <p>Ese mismo año, tres de cada cuatro causas por delitos sexuales contra niños terminaron archivadas, frente al 61% en 2017. El estudio que lo midió lo atribuye en parte a lo difícil que es investigar agresiones ocurridas por internet o cometidas por desconocidos.<sup><a href="#n6">6</a></sup></p>
+    <p>Las denuncias por delitos sexuales contra niños se cuadruplicaron entre 2006 y 2024. Ese año, siete de cada diez víctimas registradas por la Fiscalía eran menores de edad, y ocho de cada diez eran niñas.<sup><a href="#n5">5</a></sup><sup><a href="#n6">6</a></sup> Que haya más denuncias muestra, en parte, que hoy se cuenta más. Pero tres de cada cuatro causas por delitos sexuales contra niños terminaron archivadas en 2024.<sup><a href="#n6">6</a></sup></p>
     <blockquote><p>Cuando una causa se archiva no significa que el delito no haya existido.</p><footer>María José Bowen, subdirectora legal de Fundación Amparo y Justicia<sup><a href="#n7">7</a></sup></footer></blockquote>
-    <h3>Una violencia que también ocurre en internet</h3>
-    <p>Entre 2022 y 2024, las víctimas de explotación sexual infantil denunciadas aumentaron un 73%, y los casos de explotación con material abusivo, un 59%. Nueve de cada diez víctimas son niñas, y la mayoría tiene entre 14 y 17 años.<sup><a href="#n8">8</a></sup> Muchas de estas situaciones empiezan con un adulto que se gana la confianza de un niño en un juego o una red social.</p>
+    <h3>También en internet</h3>
+    <p>Entre 2022 y 2024, las víctimas de explotación sexual infantil denunciadas aumentaron un 73%. Nueve de cada diez son niñas, y la mayoría tiene entre 14 y 17 años.<sup><a href="#n8">8</a></sup> Muchas de estas situaciones empiezan con un adulto que se gana la confianza de un niño en un juego o una red social, mientras sus padres creen que está tranquilo en su pieza.</p>
     <blockquote><p>Una problemática estructural en expansión, especialmente en entornos digitales.</p><footer>Anuar Quesille, Defensor de la Niñez<sup><a href="#n8">8</a></sup></footer></blockquote>
-    <h3>Niños que viven lejos de su familia</h3>
-    <p>Cuando un tribunal decide que un niño no puede seguir en su casa, lo envía a una familia de acogida o a una residencia. A junio de 2026 había 15.561 niños, niñas y adolescentes en esa situación.<sup><a href="#n9">9</a></sup> Las causas más frecuentes son la negligencia de los adultos (41%), la violencia dentro del hogar (26%), el maltrato (13,5%) y las agresiones sexuales (8,6%).<sup><a href="#n10">10</a></sup></p>
-    <p>Dos de cada tres de esos niños viven con una familia. Entre 2021 y 2025, los niños en familias de acogida pasaron de 6.680 a 10.089.<sup><a href="#n9">9</a></sup> Casi tres de cada cuatro de esas familias son parientes: abuelas, tías y otras personas cercanas, muchas veces con pocos recursos. Solo el 12% son familias externas, sin parentesco con el niño.<sup><a href="#n11">11</a></sup></p>
-    <p>Esa falta se nota en los más chicos. Más de 700 niños menores de tres años vivían en una residencia, aunque la ley dice que a esa edad deben estar siempre con una familia.<sup><a href="#n12">12</a></sup> Y la necesidad crece: en 2024 ingresaron 156.759 niños al sistema de protección, unos 429 al día, más que los niños que nacieron ese año.<sup><a href="#n13">13</a></sup></p>
+    <h3>Niños que esperan una familia</h3>
+    <p>Cuando un tribunal decide que un niño no puede seguir en su casa, lo envía a una familia de acogida o a una residencia. A junio de 2026 había 15.561 niños, niñas y adolescentes en esa situación.<sup><a href="#n9">9</a></sup> Dos de cada tres viven con una familia, casi siempre parientes: abuelas, tías y otras personas cercanas, muchas veces con pocos recursos. Solo el 12% son familias externas, sin parentesco con el niño.<sup><a href="#n11">11</a></sup></p>
+    <p>Esa falta se nota en los más chicos. Más de 700 niños menores de tres años vivían en una residencia, aunque la ley dice que a esa edad deben estar siempre con una familia.<sup><a href="#n12">12</a></sup></p>
     <h3>Cuando cumplen 18</h3>
-    <p>Cada año, entre 400 y 600 jóvenes dejan el sistema de protección al cumplir la mayoría de edad; no existe una cifra oficial. Muchos salen sin una red que los reciba. Un estudio encontró que solo el 44% de los egresados de 19 a 25 años tenía trabajo formal y que solo el 63% había terminado la enseñanza media.<sup><a href="#n14">14</a></sup></p>
-    <p>La ley permite seguir en programas de apoyo hasta los 24 años si el joven estudia. En 2025, 101 jóvenes que venían de residencias entraron a la educación superior, y a mediados de 2026 más de 170 estaban estudiando.<sup><a href="#n9">9</a></sup> Lo que más les falta es lo que cualquier joven recibe de su familia: alguien a quien llamar para pedir consejo, una referencia para un trabajo, una casa donde pasar un domingo.</p>
-  </section>
-
-  <section class="parte" id="p2">
-    <h2><span class="n">2</span>Lo que muestra la evidencia</h2>
-    <h3>El daño se acumula y dura</h3>
-    <p>La encuesta de 2017 a adolescentes ya mostraba que mientras más formas de violencia vive un niño, más síntomas depresivos tiene.<sup><a href="#n15">15</a></sup> Entre los adultos que sufrieron abuso sexual en la niñez, el 38% ha tenido un diagnóstico de depresión, el 16% de ansiedad, el 11% de estrés postraumático y el 13% ha tenido ideas suicidas.<sup><a href="#n16">16</a></sup> El último estudio de UNICEF sobre maltrato encontró que el 27,8% de los niños que sufrían violencia física grave había repetido algún curso.<sup><a href="#n17">17</a></sup></p>
-    <p>Contar cuesta mucho. El 48% de quienes sufrieron abuso sexual en la niñez tardó diez años o más en decírselo a alguien.<sup><a href="#n4">4</a></sup> Cuando el agresor es parte de la familia o del entorno, hablar significa arriesgar el cariño, la casa o la paz de los demás, y muchos niños prueban primero con una frase a medias para ver cómo reacciona el adulto.</p>
-    <h3>Lo que protege</h3>
-    <p>La Organización Mundial de la Salud reunió en siete estrategias lo que ha demostrado reducir la violencia contra los niños. Varias pasan por personas comunes: padres que aprenden a criar sin golpes, comunidades que dejan de ver la violencia como algo normal, entornos seguros donde los niños pasan el día y adultos que saben a quién recurrir.<sup><a href="#n18">18</a></sup> En Chile, el taller de crianza «Nadie es Perfecto», evaluado con un experimento en 162 centros de salud, redujo el castigo de los padres hacia sus hijos.<sup><a href="#n19">19</a></sup></p>
-    <p>La prevención del abuso también se puede aprender. El curso «Stewards of Children», de unas dos horas, se evaluó con un ensayo aleatorizado en personas que trabajan con niños: mejoró lo que sabían, lo que pensaban y lo que hacían para prevenir, y funcionó igual en línea que en forma presencial.<sup><a href="#n20">20</a></sup></p>
-    <p>Los factores de riesgo que se repiten en los datos chilenos son la violencia en el hogar, el consumo problemático de alcohol o drogas y los problemas de salud mental de los adultos, el aislamiento de quienes cuidan y la exposición sin compañía a internet. Del otro lado, protegen la crianza sin violencia, la detección temprana en jardines y colegios y, sobre todo, tener un adulto estable que no se va.<sup><a href="#n3">3</a></sup></p>
-    <h3>Crecer en una familia</h3>
-    <p>Para los niños que no pueden vivir con sus padres, crecer en una familia hace una diferencia que se puede medir. En Rumania, un estudio asignó al azar a 136 niños que vivían en instituciones: unos siguieron ahí y otros pasaron a familias de acogida, preparadas por el propio equipo de investigación. A los 18 años, quienes crecieron en familia tenían nueve puntos más de coeficiente intelectual, y mientras antes llegaron a esa familia, mejores fueron sus resultados.<sup><a href="#n21">21</a></sup></p>
-    <p>En Chile se ve lo mismo. La primera encuesta de bienestar a niños en protección, aplicada entre 2025 y 2026, encontró los mejores resultados en quienes viven con familias de acogida especializadas y los más bajos en las residencias, sobre todo entre las adolescentes.<sup><a href="#n9">9</a></sup> Y la estabilidad importa tanto como el lugar.</p>
-    <blockquote><p>Cuando existen entradas y salidas al sistema de cuidado alternativo, las causales de ingreso aumentan en su grado de vulneración y se ha evidenciado que las conductas suicidas aumentan.</p><footer>Carolina Muñoz, Escuela de Trabajo Social, Universidad Católica<sup><a href="#n12">12</a></sup></footer></blockquote>
-    <blockquote><p>Ninguna residencia, por más compromiso que exista en sus equipos, puede reemplazar el vínculo cotidiano, personalizado y afectivo de una familia.</p><footer>Claudio Castillo, director nacional del Servicio de Protección Especializada<sup><a href="#n9">9</a></sup></footer></blockquote>
+    <p>Cada año, entre 400 y 600 jóvenes dejan el sistema de protección al cumplir la mayoría de edad, muchos sin una red que los reciba. Solo el 44% de los egresados de 19 a 25 años tenía trabajo formal, y solo el 63% había terminado la enseñanza media.<sup><a href="#n14">14</a></sup> Lo que más les falta es lo que cualquier joven recibe de su familia: alguien a quien llamar para pedir consejo, una referencia para un trabajo, una casa donde pasar un domingo.</p>
   </section>
 </div>
 
-<section class="parte tuyo" id="p3">
+<section class="parte tuyo" id="p2">
   <div class="col">
-    <h2><span class="n">3</span>Por qué también es asunto tuyo</h2>
-    <p>Si casi ocho de cada diez abusos los comete un familiar o un conocido, quienes pueden notar que algo pasa son otros adultos de ese mismo entorno: una tía, un profesor, la mamá de un compañero, el entrenador, un vecino. Muchas veces un niño lo cuenta a medias, una sola vez, para ver qué pasa. Lo que ese adulto responda decide si vuelve a hablar.</p>
+    <h2><span class="n">2</span>Por qué también es asunto tuyo</h2>
+    <p>Si casi ocho de cada diez abusos los comete un familiar o un conocido, quienes pueden notar que algo pasa son otros adultos de ese mismo entorno: una tía, un profesor, la mamá de un compañero, el entrenador, un vecino. Cuando un niño se anima a contar algo, lo que ese adulto responda decide si vuelve a hablar.</p>
+    <p>Saber qué hacer en ese momento no exige ser especialista. Exige haberlo pensado antes, y quien lo aprende protege a todos los niños que tiene cerca, los propios y los ajenos. También da tranquilidad: muchos adultos callan por miedo a equivocarse, y ese miedo se pasa cuando uno sabe a quién llamar.</p>
     <p>Lo mismo ocurre con quienes cuidan. El 26% de las cuidadoras de niños no tiene a otro adulto que la apoye,<sup><a href="#n22">22</a></sup> y la disciplina violenta suele aparecer cuando quien cría está agotado y solo. Una tarde de ayuda o una conversación a tiempo también protegen a un niño.</p>
-    <p>Y cuando muchas personas se suman, se nota. En 2025, una campaña para encontrar familias de acogida recibió 4.600 inscripciones de familias interesadas, y en un año las plazas de ese programa crecieron un 40%.<sup><a href="#n9">9</a></sup> Detrás de cada una hay un niño que dejó de esperar en una residencia.</p>
+    <p>Y cuando muchas personas se suman, se nota. En 2025, una campaña para encontrar familias de acogida recibió 4.600 inscripciones, y en un año las plazas de ese programa crecieron un 40%.<sup><a href="#n9">9</a></sup> Detrás de cada una hay un niño que dejó de esperar en una residencia, gracias a una familia que no era la suya.</p>
     <blockquote><p>Toda experiencia adversa en la niñez se asocia de alguna manera a problemas de salud mental, pero cuando hay abuso sexual es aún más grave.</p><footer>María Pía Santelices, directora de CUIDA UC<sup><a href="#n16">16</a></sup></footer></blockquote>
     <ul class="preguntas">
       <li>Si un niño te contara algo que le incomoda de un adulto que tú conoces, ¿sabrías qué decirle?</li>
@@ -201,8 +190,8 @@ blockquote footer{font:500 14px/1.45 var(--f-ui); color:var(--gris)}
 </section>
 
 <div class="col">
-  <section class="parte" id="p4">
-    <h2><span class="n">4</span>Cómo hacerse cargo</h2>
+  <section class="parte" id="p3">
+    <h2><span class="n">3</span>Cómo hacerse cargo</h2>
     <p>Proteger a un niño parte por estar atento y saber qué hacer. Y se amplía cuando más adultos se organizan para cuidar a los niños que tienen cerca, y a los que no tienen a nadie.</p>
     <div class="circulos">
       <div class="circulo">
@@ -243,8 +232,41 @@ blockquote footer{font:500 14px/1.45 var(--f-ui); color:var(--gris)}
     </div>
   </section>
 
+  <section class="parte" id="p7">
+    <h2><span class="n">4</span>Organizaciones que trabajan en esto</h2>
+    <p>Hay personas que ya están trabajando en esto. Conoce lo que hacen y, si quieres hacer más, súmate.</p>
+    <div class="orgs">
+      <a href="https://www.paralaconfianza.org"><img src="https://www.google.com/s2/favicons?domain=paralaconfianza.org&sz=64" alt=""><div><h3>Fundación para la Confianza</h3><p>Prevención del abuso sexual infantil y apoyo a víctimas. Coautora de la primera encuesta nacional sobre abuso en la niñez.</p><span>paralaconfianza.org</span></div></a>
+      <a href="https://amparoyjusticia.cl"><img src="https://www.google.com/s2/favicons?domain=amparoyjusticia.cl&sz=64" alt=""><div><h3>Fundación Amparo y Justicia</h3><p>Acompaña a niños víctimas de delitos sexuales y a sus familias durante el proceso judicial.</p><span>amparoyjusticia.cl</span></div></a>
+      <a href="https://www.abrazame.cl"><img src="https://www.google.com/s2/favicons?domain=abrazame.cl&sz=64" alt=""><div><h3>Fundación Abrázame</h3><p>Voluntariado para acompañar a guaguas y niños que están solos en residencias y hospitales.</p><span>abrazame.cl</span></div></a>
+      <a href="https://www.proyectob.cl"><img src="https://www.google.com/s2/favicons?domain=proyectob.cl&sz=64" alt=""><div><h3>Proyecto B</h3><p>Apoya la vida independiente de jóvenes que egresan de residencias de protección.</p><span>proyectob.cl</span></div></a>
+      <a href="https://www.fundacionportas.cl"><img src="https://www.google.com/s2/favicons?domain=fundacionportas.cl&sz=64" alt=""><div><h3>Fundación Portas</h3><p>Acompaña a jóvenes en la educación superior hasta su primer trabajo, incluidos jóvenes que vienen de residencias.</p><span>fundacionportas.cl</span></div></a>
+      <a href="https://www.chileatiende.gob.cl/fichas/42116-inscripcion-en-el-programa-familia-de-acogida"><img src="https://www.google.com/s2/favicons?domain=servicioproteccion.gob.cl&sz=64" alt=""><div><h3>Servicio de Protección Especializada</h3><p>Recibe todo el año las postulaciones de familias de acogida y las acompaña mientras un niño vive con ellas.</p><span>chileatiende.gob.cl</span></div></a>
+    </div>
+  </section>
+
+  <div class="ayuda">
+    <p><b>Si un niño está en peligro ahora:</b> llama al 133. <b>Para pedir orientación o denunciar:</b> Fono Niños de Carabineros, 147 (gratis, confidencial, 24 horas); Fono Familia, 149; Policía de Investigaciones, 134. Si necesitas apoyo en la crianza: Fono Infancia, 800 200 818.</p>
+  </div>
+
+  <section class="parte" id="p4">
+    <h2><span class="n">5</span>Lo que muestra la evidencia</h2>
+    <h3>El daño se acumula y dura</h3>
+    <p>La encuesta de 2017 a adolescentes ya mostraba que mientras más formas de violencia vive un niño, más síntomas depresivos tiene.<sup><a href="#n15">15</a></sup> Entre los adultos que sufrieron abuso sexual en la niñez, el 38% ha tenido un diagnóstico de depresión, el 16% de ansiedad, el 11% de estrés postraumático y el 13% ha tenido ideas suicidas.<sup><a href="#n16">16</a></sup> El último estudio de UNICEF sobre maltrato encontró que el 27,8% de los niños que sufrían violencia física grave había repetido algún curso.<sup><a href="#n17">17</a></sup></p>
+    <p>Contar cuesta mucho. El 48% de quienes sufrieron abuso sexual en la niñez tardó diez años o más en decírselo a alguien.<sup><a href="#n4">4</a></sup> Cuando el agresor es parte de la familia o del entorno, hablar significa arriesgar el cariño, la casa o la paz de los demás, y muchos niños prueban primero con una frase a medias para ver cómo reacciona el adulto.</p>
+    <h3>Lo que protege</h3>
+    <p>La Organización Mundial de la Salud reunió en siete estrategias lo que ha demostrado reducir la violencia contra los niños. Varias pasan por personas comunes: padres que aprenden a criar sin golpes, comunidades que dejan de ver la violencia como algo normal, entornos seguros donde los niños pasan el día y adultos que saben a quién recurrir.<sup><a href="#n18">18</a></sup> En Chile, el taller de crianza «Nadie es Perfecto», evaluado con un experimento en 162 centros de salud, redujo el castigo de los padres hacia sus hijos.<sup><a href="#n19">19</a></sup></p>
+    <p>La prevención del abuso también se puede aprender. El curso «Stewards of Children», de unas dos horas, se evaluó con un ensayo aleatorizado en personas que trabajan con niños: mejoró lo que sabían, lo que pensaban y lo que hacían para prevenir, y funcionó igual en línea que en forma presencial.<sup><a href="#n20">20</a></sup></p>
+    <p>Los factores de riesgo que se repiten en los datos chilenos son la violencia en el hogar, el consumo problemático de alcohol o drogas y los problemas de salud mental de los adultos, el aislamiento de quienes cuidan y la exposición sin compañía a internet. Del otro lado, protegen la crianza sin violencia, la detección temprana en jardines y colegios y, sobre todo, tener un adulto estable que no se va.<sup><a href="#n3">3</a></sup></p>
+    <h3>Crecer en una familia</h3>
+    <p>Para los niños que no pueden vivir con sus padres, crecer en una familia hace una diferencia que se puede medir. En Rumania, un estudio asignó al azar a 136 niños que vivían en instituciones: unos siguieron ahí y otros pasaron a familias de acogida, preparadas por el propio equipo de investigación. A los 18 años, quienes crecieron en familia tenían nueve puntos más de coeficiente intelectual, y mientras antes llegaron a esa familia, mejores fueron sus resultados.<sup><a href="#n21">21</a></sup></p>
+    <p>En Chile se ve lo mismo. La primera encuesta de bienestar a niños en protección, aplicada entre 2025 y 2026, encontró los mejores resultados en quienes viven con familias de acogida especializadas y los más bajos en las residencias, sobre todo entre las adolescentes.<sup><a href="#n9">9</a></sup> Y la estabilidad importa tanto como el lugar.</p>
+    <blockquote><p>Cuando existen entradas y salidas al sistema de cuidado alternativo, las causales de ingreso aumentan en su grado de vulneración y se ha evidenciado que las conductas suicidas aumentan.</p><footer>Carolina Muñoz, Escuela de Trabajo Social, Universidad Católica<sup><a href="#n12">12</a></sup></footer></blockquote>
+    <blockquote><p>Ninguna residencia, por más compromiso que exista en sus equipos, puede reemplazar el vínculo cotidiano, personalizado y afectivo de una familia.</p><footer>Claudio Castillo, director nacional del Servicio de Protección Especializada<sup><a href="#n9">9</a></sup></footer></blockquote>
+  </section>
+
   <section class="parte" id="p5">
-    <h2><span class="n">5</span>Lo que todavía no sabemos</h2>
+    <h2><span class="n">6</span>Lo que todavía no sabemos</h2>
     <p>Chile no sabe cuánta violencia viven los niños menores de 12 años. La encuesta de 2023 solo preguntó a estudiantes de 12 a 17, y el último estudio nacional sobre maltrato de padres a hijos es de 2012.<sup><a href="#n17">17</a></sup> Tampoco hay una cifra oficial de cuántos jóvenes dejan cada año el sistema de protección al cumplir 18, ni de cómo les va después.</p>
     <p>Las distintas fuentes sobre delitos sexuales contra niños, como la Fiscalía, las policías y las fundaciones, cuentan de maneras diferentes, y sus cifras no se pueden sumar ni comparar directamente. Incluso una misma cifra se lee distinto según la fuente: el 18% de victimización sexual de la encuesta de 2023 aparece en unos informes como lo ocurrido en el último año y en otros como lo ocurrido alguna vez en la vida.</p>
     <p>Tampoco se sabe con precisión cuántos niños esperan un programa de apoyo ni cuánto esperan. La Defensoría de la Niñez estimó 41.557 en 2025, la mayoría a la espera de un programa de reparación después de haber sufrido daño,<sup><a href="#n3">3</a></sup> pero el desglose oficial no se publica. Y no hay datos públicos sobre la situación económica de las familias de los niños que son separados de ellas.</p>
@@ -260,29 +282,15 @@ blockquote footer{font:500 14px/1.45 var(--f-ui); color:var(--gris)}
     <div class="recurso"><div class="video"><iframe src="https://www.youtube-nocookie.com/embed/T8QV7Mm9NvM" title="Video" loading="lazy" allow="autoplay; fullscreen; encrypted-media; picture-in-picture" allowfullscreen></iframe></div><p class="tipo">Video · YouTube · Universidad de Harvard · en español</p><h3><a href="https://developingchild.harvard.edu/es/resources/videos/estres-toxico-y-resiliencia/">Estrés tóxico y resiliencia</a></h3><p class="autor">Centro sobre el Niño en Desarrollo, Universidad de Harvard</p><p class="r">Explica qué le pasa al cuerpo de un niño expuesto a violencia o abandono sin un adulto que lo contenga, y qué pueden hacer los padres y la comunidad para protegerlo.</p></div>
     <div class="recurso"><div class="video"><iframe src="https://embed.ted.com/talks/lang/es/nadine_burke_harris_how_childhood_trauma_affects_health_across_a_lifetime" title="Charla TED" loading="lazy" allow="autoplay; fullscreen; encrypted-media" allowfullscreen></iframe></div><p class="tipo">Charla · TED · 16 min · subtítulos en español</p><h3><a href="https://www.ted.com/talks/nadine_burke_harris_how_childhood_trauma_affects_health_across_a_lifetime">Cómo el trauma en la niñez afecta la salud a lo largo de la vida</a></h3><p class="autor">Nadine Burke Harris</p><p class="r">Una pediatra muestra por qué el maltrato y el abandono dejan huella en el cuerpo y no solo en la memoria, y por qué detectar a tiempo cambia la vida adulta.</p></div>
     <div class="recurso"><div class="video"><iframe src="https://embed.ted.com/talks/lang/es/kristin_jones_why_children_stay_silent_following_sexual_violence" title="Charla TED" loading="lazy" allow="autoplay; fullscreen; encrypted-media" allowfullscreen></iframe></div><p class="tipo">Charla · TED</p><h3><a href="https://www.ted.com/talks/kristin_jones_why_children_stay_silent_following_sexual_violence">Por qué los niños guardan silencio después de la violencia sexual</a></h3><p class="autor">Kristin Jones</p><p class="r">Por qué a los niños les cuesta tanto contar lo que les pasó y qué pueden hacer los adultos para que hablar sea más fácil.</p></div>
+    <h3 class="sub">Libros</h3>
+    <div class="recurso lectura"><a class="mini tipo-txt" style="background:#B8321D" href="https://www.edesclee.com/img/cms/pdfs/9788433023001.pdf">Libro<small>2009</small></a><div><p class="tipo">Libro · Desclée de Brouwer · 2009</p><h3><a href="https://www.edesclee.com/img/cms/pdfs/9788433023001.pdf">Amor y violencia</a></h3><p class="autor">Pepa Horno</p><p class="r">Una psicóloga con años de trabajo en Save the Children explica la dimensión afectiva del maltrato: por qué la violencia hacia los niños ocurre tan seguido dentro de la familia y del entorno cercano, y qué ayuda a cortarla.</p></div></div>
+    <div class="recurso lectura"><a class="mini tipo-txt" style="background:#123F2B" href="https://www.penguinlibros.com/cl/">Libro<small>2020</small></a><div><p class="tipo">Libro · Penguin Random House · 2020</p><h3><a href="https://www.penguinlibros.com/cl/">Abuso y poder</a></h3><p class="autor">Juan Carlos Cruz, James Hamilton y José Andrés Murillo</p><p class="r">Tres sobrevivientes chilenos de abuso cuentan su historia y reflexionan sobre cómo el poder y la confianza permiten el abuso. Murillo es el fundador de Fundación para la Confianza.</p></div></div>
     <h3 class="sub">Estudios e informes</h3>
     <div class="recurso lectura"><a class="mini tipo-txt" style="background:#2459C4" href="https://www.who.int/publications/i/item/inspire-seven-strategies-for-ending-violence-against-children">OMS · INSPIRE<small>2016</small></a><div><p class="tipo">Informe · 2016</p><h3><a href="https://www.who.int/publications/i/item/inspire-seven-strategies-for-ending-violence-against-children">INSPIRE: siete estrategias para poner fin a la violencia contra los niños</a></h3><p class="autor">Organización Mundial de la Salud y otros</p><p class="r">El resumen más usado de lo que funciona según la evidencia: apoyo a padres, normas en la comunidad, entornos seguros y educación. Muestra qué parte les toca a las familias y a los barrios.</p></div></div>
     <div class="recurso lectura"><a class="mini tipo-txt" style="background:#B8321D" href="https://amparoyjusticia.cl/wp-content/uploads/2025/08/Ninos-ninas-y-adolescentes-victimas-de-delitos-sexuales-ingreso-de-denuncias-y-respuestas-del-sistema-de-justicia-penal-Estudio-Fundacion-Amparo-y-Justicia.pdf">Amparo y Justicia<small>2025</small></a><div><p class="tipo">Estudio · 2025</p><h3><a href="https://amparoyjusticia.cl/wp-content/uploads/2025/08/Ninos-ninas-y-adolescentes-victimas-de-delitos-sexuales-ingreso-de-denuncias-y-respuestas-del-sistema-de-justicia-penal-Estudio-Fundacion-Amparo-y-Justicia.pdf">Niños, niñas y adolescentes víctimas de delitos sexuales</a></h3><p class="autor">Fundación Amparo y Justicia</p><p class="r">Datos chilenos sobre cuántas denuncias llegan, de dónde vienen y cómo terminan. Ayuda a entender por qué una denuncia temprana y bien acompañada importa.</p></div></div>
     <div class="recurso lectura"><a class="mini tipo-txt" style="background:#123F2B" href="https://sdlab.fas.harvard.edu/publications/foster-care-leads-sustained-cognitive-gains-following-severeearly-deprivation">PNAS<small>2022</small></a><div><p class="tipo">Artículo académico · 2022 · en inglés</p><h3><a href="https://sdlab.fas.harvard.edu/publications/foster-care-leads-sustained-cognitive-gains-following-severeearly-deprivation">Las familias de acogida dejan ganancias que duran</a></h3><p class="autor">Humphreys, Nelson, Fox, Zeanah y otros</p><p class="r">El seguimiento a los 18 años del único ensayo aleatorizado que comparó instituciones con familias de acogida. Muestra que la ventaja de crecer en familia se mantiene en el tiempo.</p></div></div>
     <div class="recurso lectura"><a class="mini tipo-txt" style="background:#151515" href="https://crimesolutions.ojp.gov/ratedprograms/327">CrimeSolutions</a><div><p class="tipo">Evaluación de programa · en inglés</p><h3><a href="https://crimesolutions.ojp.gov/ratedprograms/327">Stewards of Children: ficha de evaluación</a></h3><p class="autor">Departamento de Justicia de Estados Unidos</p><p class="r">Resume el ensayo aleatorizado del curso de prevención para adultos y sus resultados. Sirve para saber qué se puede esperar de una capacitación de dos horas.</p></div></div>
   </section>
-
-  <section class="parte" id="p7">
-    <h2>Organizaciones que trabajan en esto</h2>
-    <p>Hay personas que ya están trabajando en esto. Conoce lo que hacen y, si quieres hacer más, súmate.</p>
-    <div class="orgs">
-      <a href="https://www.paralaconfianza.org"><img src="https://www.google.com/s2/favicons?domain=paralaconfianza.org&sz=64" alt=""><div><h3>Fundación para la Confianza</h3><p>Prevención del abuso sexual infantil y apoyo a víctimas. Coautora de la primera encuesta nacional sobre abuso en la niñez.</p><span>paralaconfianza.org</span></div></a>
-      <a href="https://amparoyjusticia.cl"><img src="https://www.google.com/s2/favicons?domain=amparoyjusticia.cl&sz=64" alt=""><div><h3>Fundación Amparo y Justicia</h3><p>Acompaña a niños víctimas de delitos sexuales y a sus familias durante el proceso judicial.</p><span>amparoyjusticia.cl</span></div></a>
-      <a href="https://www.abrazame.cl"><img src="https://www.google.com/s2/favicons?domain=abrazame.cl&sz=64" alt=""><div><h3>Fundación Abrázame</h3><p>Voluntariado para acompañar a guaguas y niños que están solos en residencias y hospitales.</p><span>abrazame.cl</span></div></a>
-      <a href="https://www.proyectob.cl"><img src="https://www.google.com/s2/favicons?domain=proyectob.cl&sz=64" alt=""><div><h3>Proyecto B</h3><p>Apoya la vida independiente de jóvenes que egresan de residencias de protección.</p><span>proyectob.cl</span></div></a>
-      <a href="https://www.fundacionportas.cl"><img src="https://www.google.com/s2/favicons?domain=fundacionportas.cl&sz=64" alt=""><div><h3>Fundación Portas</h3><p>Acompaña a jóvenes en la educación superior hasta su primer trabajo, incluidos jóvenes que vienen de residencias.</p><span>fundacionportas.cl</span></div></a>
-      <a href="https://www.chileatiende.gob.cl/fichas/42116-inscripcion-en-el-programa-familia-de-acogida"><img src="https://www.google.com/s2/favicons?domain=servicioproteccion.gob.cl&sz=64" alt=""><div><h3>Servicio de Protección Especializada</h3><p>Recibe todo el año las postulaciones de familias de acogida y las acompaña mientras un niño vive con ellas.</p><span>chileatiende.gob.cl</span></div></a>
-    </div>
-  </section>
-
-  <div class="ayuda">
-    <p><b>Si un niño está en peligro ahora:</b> llama al 133. <b>Para pedir orientación o denunciar:</b> Fono Niños de Carabineros, 147 (gratis, confidencial, 24 horas); Fono Familia, 149; Policía de Investigaciones, 134. Si necesitas apoyo en la crianza: Fono Infancia, 800 200 818.</p>
-  </div>
 
   <section class="notas" id="notas">
     <h2>Notas y fuentes</h2>

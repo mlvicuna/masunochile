@@ -22,6 +22,9 @@ a{color:inherit}
 .ruta{font:600 14px/1.4 var(--f-ui); color:var(--gris); margin:0 0 22px}
 .ruta a{text-decoration:none; color:var(--oscuro)}
 h1{font:800 clamp(38px,5.2vw,60px)/1.05 var(--f-ui); letter-spacing:-.025em; margin:0 0 26px; text-wrap:balance}
+.ir{margin:-8px 0 8px}
+.ir a{font:700 16px/1.3 var(--f-ui); color:var(--coral-txt); text-decoration:underline; text-underline-offset:4px; text-decoration-thickness:2px}
+.ir a:hover{color:var(--negro)}
 .entrada{font:400 clamp(21px,2vw,24px)/1.5 var(--f-texto); color:#2b2824; margin:0 0 28px}
 .meta{font:500 14px/1.5 var(--f-ui); color:var(--gris); margin:0; padding-top:18px; border-top:1px solid var(--linea)}
 figure.foto{margin:0 auto 12px; max-width:1100px; padding:0 22px}
@@ -88,14 +91,17 @@ blockquote footer{font:500 14px/1.45 var(--f-ui); color:var(--gris)}
 .recurso h3 a{text-decoration:none} .recurso h3 a:hover{text-decoration:underline}
 .recurso .autor{font:500 15px/1.4 var(--f-ui); margin:0 0 10px}
 .recurso p.r{font-size:18px; margin:0}
-.orgs{margin-top:8px}
-.orgs a{display:flex; gap:18px; align-items:flex-start; padding:22px 0; border-bottom:1px solid var(--linea); text-decoration:none}
-.orgs a:first-child{border-top:2px solid var(--negro)}
-.orgs img{width:44px; height:44px; border-radius:50%; background:#fff; border:1px solid var(--linea); padding:8px; flex:none}
-.orgs h3{font:700 20px/1.3 var(--f-ui); margin:0 0 4px}
-.orgs p{font-size:18px; margin:0 0 6px}
+.orgs{margin-top:20px; display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px}
+.orgs a{display:flex; flex-direction:column; gap:12px; padding:22px 22px 20px; background:#fff; border:1px solid var(--linea); border-top:3px solid var(--oscuro); text-decoration:none; color:inherit; transition:border-color .2s}
+.orgs img{width:48px; height:48px; border-radius:50%; background:#fff; border:1px solid var(--linea); padding:9px; flex:none}
+.orgs a>div{display:flex; flex-direction:column; flex:1}
+.orgs h3{font:700 19px/1.25 var(--f-ui); margin:0 0 6px}
+.orgs p{font-size:17px; line-height:1.45; margin:0 0 14px; flex:1}
 .orgs span{font:600 14px/1 var(--f-ui); color:var(--coral-txt)}
+.orgs a:hover{border-top-color:var(--coral)}
 .orgs a:hover h4{text-decoration:underline}
+.orgs a:focus-visible{outline:3px solid var(--coral); outline-offset:2px}
+@media (max-width:560px){.orgs{grid-template-columns:1fr}}
 .video{position:relative; aspect-ratio:16/9; background:#000; margin:0 0 16px}
 .video iframe{position:absolute; inset:0; width:100%; height:100%; border:0}
 .recurso.lectura{display:flex; gap:20px; align-items:flex-start}
@@ -121,6 +127,7 @@ blockquote footer{font:500 14px/1.45 var(--f-ui); color:var(--gris)}
   <p class="ruta"><a href="../#/area/ninez">Niñez y juventud</a> · Desafío</p>
   <h1>Soledad en adolescentes</h1>
   <p class="entrada">Uno de cada cuatro escolares chilenos de 15 años se siente solo en el colegio, bastante más que en el resto de los países de la OCDE. Muchos tienen amigos, chat de curso y familia en la casa, y aun así sienten que nadie los ve. Lo que más ayuda es que algún adulto cercano lo note.</p>
+  <p class="ir"><a href="#p3">Qué puedes hacer</a></p>
 </div>
 
 <figure class="foto"><img src="https://images.unsplash.com/photo-1521350824636-331a0cb1ce6d?w=1800&q=72&auto=format&fit=crop" style="object-position:50% 40%" alt="Una adolescente sentada sola, abrazada a sus rodillas, mira a la cámara"><figcaption>En 2024, el 12,3% de los escolares encuestados por la Defensoría de la Niñez dijo sentirse siempre solo.</figcaption></figure>
@@ -128,18 +135,20 @@ blockquote footer{font:500 14px/1.45 var(--f-ui); color:var(--gris)}
 <div class="col">
   <nav class="indice" aria-label="En este desafío"><p>En este desafío</p><ol>
     <li><a href="#p1">Lo que está pasando</a></li>
-    <li><a href="#p2">Lo que muestra la evidencia</a></li>
-    <li><a href="#p3">Por qué también es asunto tuyo</a></li>
-    <li><a href="#p4">Cómo hacerse cargo</a></li>
+    <li><a href="#p2">Por qué también es asunto tuyo</a></li>
+    <li><a href="#p3">Cómo hacerse cargo</a></li>
+    <li><a href="#p7">Organizaciones que trabajan en esto</a></li>
+    <li><a href="#p4">Lo que muestra la evidencia</a></li>
     <li><a href="#p5">Lo que todavía no sabemos</a></li>
     <li><a href="#p6">Para profundizar</a></li>
-    <li><a href="#p7">Organizaciones que trabajan en esto</a></li>
   </ol></nav>
 
   <section class="parte" id="p1">
     <h2><span class="n">1</span>Lo que está pasando</h2>
-    <h3>En el colegio</h3>
-    <p>En la prueba PISA de 2022, el 27% de los estudiantes chilenos de 15 años dijo sentirse solo en el colegio. En el promedio de los países de la OCDE fue el 16%. Chile quedó entre los países con las cifras más altas del mundo, junto a El Salvador, Filipinas y Turquía.<sup><a href="#n1">1</a></sup> Un 26% dijo además sentirse como un extraño o fuera de lugar en su colegio.<sup><a href="#n1">1</a></sup></p>
+    <p>Un estudiante de segundo medio sale del colegio con los audífonos puestos. En el grupo del curso hay más de doscientos mensajes sin leer, y en ninguno aparece su nombre. En la casa le preguntan cómo le fue y contesta «bien». Nadie sabe que pasó el recreo entero mirando el celular para no parecer solo.</p>
+    <p>Va al colegio, está en el grupo de WhatsApp del curso y almuerza con su familia. Lo que le falta no se ve desde afuera: alguien con quien hablar de lo que de verdad le pasa. Los adultos que lo rodean suelen pensar que es timidez, o que ya se le va a pasar.</p>
+    <h3>Uno de cada cuatro</h3>
+    <p>En la prueba PISA de 2022, el 27% de los estudiantes chilenos de 15 años dijo sentirse solo en el colegio. En el promedio de los países de la OCDE fue el 16%, y Chile quedó entre los países con las cifras más altas del mundo.<sup><a href="#n1">1</a></sup></p>
     <div class="grafico" role="img" aria-label="Estudiantes de 15 años que se sienten solos en el colegio: Chile 22% en 2018 y 27% en 2022; promedio OCDE 16% en 2022">
       <h3>Estudiantes de 15 años que dicen sentirse solos en el colegio</h3>
       <div class="barras tres">
@@ -149,18 +158,12 @@ blockquote footer{font:500 14px/1.45 var(--f-ui); color:var(--gris)}
       </div>
       <small>OCDE, PISA 2018 y PISA 2022.<sup><a href="#n2">2</a></sup></small>
     </div>
-    <p>La cifra viene subiendo desde antes de la pandemia. Con un índice que combina seis preguntas sobre la vida en el colegio, la proporción de estudiantes chilenos con soledad escolar elevada pasó de 13,6% en 2012 a 31% en 2018. Con la misma forma de medir, el investigador Harald Beyer estimó un 34,3% para 2022: uno de cada tres.<sup><a href="#n3">3</a></sup></p>
-    <p>Los resultados de PISA 2025 muestran una leve mejora en el sentido de pertenencia: el 76,8% de los estudiantes chilenos siente que pertenece a su colegio, casi igual que el promedio de la OCDE. Pero solo el 74,1% dice hacer amigos con facilidad, frente al 80% en la OCDE, y Chile está entre los países donde menos estudiantes lo logran.<sup><a href="#n4">4</a></sup></p>
+    <p>La cifra venía subiendo desde antes de la pandemia: la proporción de estudiantes con soledad escolar elevada pasó de 13,6% en 2012 a 31% en 2018.<sup><a href="#n3">3</a></sup> Y aunque PISA 2025 muestra una leve mejora en el sentido de pertenencia, solo el 74,1% de los estudiantes chilenos dice hacer amigos con facilidad, uno de los porcentajes más bajos entre los países que participan.<sup><a href="#n4">4</a></sup></p>
     <h3>Desde primero básico</h3>
-    <p>La soledad no empieza en la adolescencia. La Defensoría de la Niñez preguntó a más de 7 mil estudiantes de 1° básico a IV medio cómo se sienten, y comparó las respuestas con las de 2019. La sensación de soledad aumentó en todos los cursos de 1° a 4° básico; el mayor aumento fue en 1° básico, donde los niños que dicen sentirse siempre solos subieron 10 puntos.<sup><a href="#n5">5</a></sup></p>
-    <p>Entre los más grandes el cambio también es claro. En IV medio, quienes dicen sentirse solos aumentaron 10,7 puntos, y quienes nunca se han sentido solos bajaron 20,2 puntos. En 8° básico, los que nunca se sintieron solos cayeron 17,1 puntos.<sup><a href="#n5">5</a></sup> En 2024, el 12,3% de los estudiantes encuestados dijo sentirse siempre solo.<sup><a href="#n6">6</a></sup></p>
-    <h3>Solos en la casa</h3>
-    <p>La gran mayoría de los niños se siente segura en su casa (90,5%). Entre los que no, la razón que más se repite en 2024 es que «suelen estar solos»: la menciona el 39,4%. En 2019 esa razón estaba en tercer lugar.<sup><a href="#n5">5</a></sup> La Encuesta Nacional de Polivictimización de 2023 encontró que el 18% de los adolescentes de 12 a 17 años se siente solo.<sup><a href="#n5">5</a></sup></p>
-    <h3>Niñas, niños y adolescentes</h3>
-    <p>En la adolescencia, la soledad afecta más a las mujeres. En el estudio internacional que siguió los datos de PISA entre 2012 y 2018, el aumento fue mayor en las niñas que en los niños.<sup><a href="#n7">7</a></sup> En Europa, a los 15 años el 28% de las niñas y el 13% de los niños dicen haberse sentido solos la mayor parte del tiempo en el último año.<sup><a href="#n8">8</a></sup></p>
-    <p>En los primeros años de básico el patrón se invierte: según la Defensoría, entre 1° y 4° básico los niños reportan más soledad que las niñas. Las niñas, en cambio, son las que menos se declaran felices: su proporción cayó de 65% a 48% entre 2019 y 2024. Los estudiantes extranjeros reportan 6,6 puntos más de soledad que en 2019.<sup><a href="#n5">5</a></sup></p>
+    <p>La soledad no empieza en la adolescencia. La Defensoría de la Niñez preguntó a más de 7 mil estudiantes de 1° básico a IV medio cómo se sienten y comparó sus respuestas con las de 2019. La sensación de soledad aumentó en todos los cursos de 1° a 4° básico, y el mayor salto fue en 1° básico, donde los niños que dicen sentirse siempre solos subieron 10 puntos.<sup><a href="#n5">5</a></sup></p>
+    <p>Para muchos, la soledad está también en la casa. Entre los niños que no se sienten seguros en su hogar, la razón que más se repite es que «suelen estar solos».<sup><a href="#n5">5</a></sup> En la adolescencia afecta más a las niñas,<sup><a href="#n7">7</a></sup> y los estudiantes extranjeros reportan más soledad que hace cinco años.<sup><a href="#n5">5</a></sup></p>
     <h3>Después del colegio</h3>
-    <p>Al salir del colegio la soledad no se va. En el Termómetro de la Salud Mental Achs-UC de 2026, el 21,9% de los adultos de las ciudades chilenas tenía un nivel alto de soledad, la cifra más alta desde 2021. Entre los menores de 29 años llegó al 28,5%, más que en cualquier otro grupo de edad. Un año antes, ese mismo grupo marcaba 20,9%.<sup><a href="#n9">9</a></sup></p>
+    <p>Al salir del colegio la soledad no se va. En el Termómetro de la Salud Mental de 2026, el 28,5% de los menores de 29 años tenía un nivel alto de soledad, más que en cualquier otro grupo de edad. Un año antes, ese mismo grupo marcaba 20,9%.<sup><a href="#n9">9</a></sup></p>
     <div class="grafico" role="img" aria-label="Adultos con soledad alta en 2026: hombres 17,5%, mujeres 26,2%, menores de 29 años 28,5%">
       <h3>Adultos con un nivel alto de soledad, 2026</h3>
       <div class="barras tres">
@@ -170,43 +173,16 @@ blockquote footer{font:500 14px/1.45 var(--f-ui); color:var(--gris)}
       </div>
       <small>Termómetro de la Salud Mental Achs-UC, 12ª ronda, según la prensa.<sup><a href="#n9">9</a></sup></small>
     </div>
-    <p>En el norte del país las cifras son más altas: en la macrozona que va de Arica a Coquimbo, el 40,7% de los jóvenes de 18 a 29 años tenía soledad alta.<sup><a href="#n10">10</a></sup></p>
-    <h3>Rodeados de gente</h3>
-    <p>Sentirse solo no es lo mismo que estar solo. La Organización Mundial de la Salud define la soledad como la experiencia dolorosa de tener menos vínculos, o vínculos menos cercanos, de los que uno quisiera; el aislamiento, en cambio, es tener pocos contactos.<sup><a href="#n11">11</a></sup> Un estudio con casi 77 mil escolares de 25 países de América Latina y el Caribe encontró que ambas cosas no siempre coinciden: muchos adolescentes que se sienten solos tienen amigos, y muchos sin amigos cercanos no se sienten solos.<sup><a href="#n12">12</a></sup></p>
-    <p>Por eso la soledad de un adolescente puede pasar inadvertida. Va al colegio, está en el grupo de WhatsApp del curso, almuerza con su familia. Lo que le falta no se ve desde afuera: alguien con quien hablar de lo que de verdad le pasa.</p>
-  </section>
-
-  <section class="parte" id="p2">
-    <h2><span class="n">2</span>Lo que muestra la evidencia</h2>
-    <h3>Lo que hace la soledad</h3>
-    <p>La soledad que dura en el tiempo daña la salud. Según la Comisión sobre Conexión Social de la Organización Mundial de la Salud, entre el 17% y el 21% de las personas de 13 a 29 años se siente sola, con las tasas más altas en la adolescencia, y la soledad se asocia a unas 871 mil muertes al año en el mundo.<sup><a href="#n11">11</a></sup> Un metaanálisis con más de 300 mil personas encontró que tener relaciones sociales sólidas aumenta en 50% la probabilidad de sobrevivir en el periodo estudiado, un efecto comparable al de dejar de fumar.<sup><a href="#n13">13</a></sup></p>
-    <p>En los adolescentes, la soledad se asocia a depresión, menor satisfacción con la vida y peor rendimiento.<sup><a href="#n7">7</a></sup> La Encuesta Mundial de Salud Escolar aplicada en Chile encontró que la ideación suicida era más frecuente entre quienes se sentían solos, junto con los síntomas depresivos y el acoso.<sup><a href="#n14">14</a></sup></p>
-    <h3>La mirada que cambia</h3>
-    <p>La soledad también cambia la forma de ver a los demás. Las investigaciones muestran que las personas que se sienten solas tienden a estar más alertas ante el rechazo: interpretan un mensaje sin respuesta o una mirada como una señal de que no las quieren, y eso las lleva a retraerse más.<sup><a href="#n15">15</a></sup> En un adolescente, ese círculo puede cerrarse rápido.</p>
-    <p>Esto explica por qué decirle a un joven que «salga más» o que «se junte con gente» rara vez basta. Lo que más ayuda es que alguien lo invite de manera concreta, una y otra vez, sin tomarse como algo personal que al principio diga que no.</p>
-    <h3>El colegio pesa</h3>
-    <p>Un análisis de los datos de PISA 2018, con casi 119 mil estudiantes de más de 4.800 colegios europeos, encontró que el acoso es uno de los factores más ligados a la soledad: en los colegios con más acoso, la soledad de los estudiantes más que se duplica. Las diferencias entre colegios explicaban cerca de un 20% de las diferencias en soledad entre estudiantes.<sup><a href="#n16">16</a></sup> Dicho de otra forma, el clima de un colegio cambia cuántos de sus alumnos se sienten solos.</p>
-    <p>En Chile, el 10% de los estudiantes de 15 años dice no sentirse seguro en su sala de clases, frente al 7% en la OCDE.<sup><a href="#n17">17</a></sup> El desafío <a href="convivencia-escolar.html">Convivencia escolar</a> profundiza en lo que se puede hacer frente al acoso.</p>
-    <h3>Pertenecer protege</h3>
-    <p>Sentirse parte del colegio tiene efectos que duran. Un estudio que siguió a miles de adolescentes de Estados Unidos hasta la adultez encontró que quienes se sentían conectados con su colegio y con su familia tenían, años después, entre 48% y 66% menos riesgo de angustia emocional, ideas suicidas, consumo problemático de drogas y conductas sexuales de riesgo.<sup><a href="#n18">18</a></sup></p>
-    <p>A escala global, PISA muestra que los estudiantes con mayor sentido de pertenencia obtienen mejores puntajes en matemática y lectura. La OCDE reporta además que en los sistemas donde la pertenencia mejoró, los estudiantes se sintieron más seguros y menos expuestos al acoso.<sup><a href="#n1">1</a></sup></p>
-    <h3>Lo que funciona</h3>
-    <p>Las intervenciones contra la soledad juvenil tienen efectos reales, aunque modestos. Una revisión de 39 estudios encontró una reducción pequeña pero significativa de la soledad en niños y jóvenes. Los programas que trabajan cómo el joven interpreta las situaciones sociales, y no solo cuántas oportunidades tiene de encontrarse con otros, mostraron mejores resultados.<sup><a href="#n19">19</a></sup> Un metaanálisis anterior con adultos y jóvenes había llegado a la misma conclusión.<sup><a href="#n15">15</a></sup></p>
-    <p>La investigadora holandesa Gerine Lodder, que estudia la soledad adolescente, insiste en que no hay una receta única: a algunos les falta un amigo cercano, a otros un grupo, a otros alguien que los escuche en la casa.<sup><a href="#n20">20</a></sup> Por eso sirve más preguntar qué le falta a ese joven en particular que aplicar una solución general.</p>
-    <h3>Las pantallas: ¿causa o refugio?</h3>
-    <p>La soledad escolar subió entre 2012 y 2018 en 36 de 37 países analizados, y subió más donde el acceso a teléfonos inteligentes e internet era mayor. Los autores advierten que no se puede probar que una cosa cause la otra.<sup><a href="#n7">7</a></sup> El psicólogo chileno Jorge Varela plantea que el uso excesivo del celular es más bien un síntoma: los adolescentes se refugian en la pantalla cuando se sienten solos.<sup><a href="#n21">21</a></sup> El desafío <a href="pantallas.html">Pantallas y redes en la niñez</a> revisa esa evidencia en detalle.</p>
-    <blockquote><p>Lo que preocupa es el incremento de esta cifra en adolescentes de nuestro sistema escolar.</p><footer>Jorge Varela, Instituto de Bienestar Socioemocional, Universidad del Desarrollo<sup><a href="#n21">21</a></sup></footer></blockquote>
-    <h3>La pandemia</h3>
-    <p>El encierro de 2020 y 2021 profundizó un problema que ya venía creciendo. En PISA 2022, el 53% de los estudiantes chilenos dijo que su colegio estuvo cerrado más de tres meses, y durante las clases a distancia el 37% tuvo problemas al menos una vez por semana para encontrar a alguien que lo ayudara con las tareas, frente al 24% en la OCDE.<sup><a href="#n1">1</a></sup> El regreso a clases no deshizo el problema: la soledad de los adultos jóvenes en 2026 volvió a los niveles de la pandemia.<sup><a href="#n9">9</a></sup></p>
+    <p>La soledad que empieza en el colegio puede seguir en la vida adulta. Lo que se haga ahora, en el curso, en el barrio y en la casa, se nota en la vida que tendrán después.</p>
   </section>
 </div>
 
-<section class="parte tuyo" id="p3">
+<section class="parte tuyo" id="p2">
   <div class="col">
-    <h2><span class="n">3</span>Por qué también es asunto tuyo</h2>
-    <p>Un adolescente solo casi nunca lo dice. Lo que se ve es otra cosa: que pasa más horas encerrado en su pieza, que dejó de nombrar a sus amigos, que en el recreo come solo, que contesta «nada» cuando le preguntan cómo le fue. Quienes más pueden notarlo son los adultos que lo ven seguido: sus padres, un tío, el profesor jefe, el entrenador, la mamá de un compañero.</p>
-    <p>La soledad se alivia con gestos chicos y repetidos. Una pregunta que va más allá de las notas, una invitación a la casa, un adulto que sabe el nombre del joven y pregunta por él cuando falta. Nada de eso exige ser psicólogo. Exige mirar con atención a los adolescentes que ya están cerca.</p>
-    <p>Y también tiene un lado colectivo. Un curso donde los apoderados se conocen, un colegio donde nadie almuerza solo, un club de barrio que recibe al que llega sin conocer a nadie: cada uno de esos espacios reduce la soledad de varios jóvenes a la vez.</p>
+    <h2><span class="n">2</span>Por qué también es asunto tuyo</h2>
+    <p>Un adolescente solo casi nunca lo dice. Lo que se ve es otra cosa: que pasa más horas encerrado en su pieza, que dejó de nombrar a sus amigos, que contesta «nada» cuando le preguntan cómo le fue. Quienes más pueden notarlo son los adultos que lo ven seguido: sus padres, un tío, el profesor jefe, el entrenador, la mamá de un compañero.</p>
+    <p>La soledad se alivia con gestos chicos y repetidos. Una pregunta que va más allá de las notas, una invitación a la casa, un adulto que sabe el nombre del joven y pregunta por él cuando falta. Nada de eso exige ser psicólogo. Exige mirar con atención también a los adolescentes que no son tuyos: el compañero de tu hijo que nunca aparece en los cumpleaños, el joven nuevo del club, el hijo de la vecina.</p>
+    <p>Y tiene un lado colectivo. Un curso donde los apoderados se conocen, un colegio donde nadie almuerza solo, un club de barrio que recibe al que llega sin conocer a nadie: cada uno de esos espacios reduce la soledad de varios jóvenes a la vez. Tus hijos también crecen mejor en un curso donde nadie queda afuera, porque aprenden ahí cómo se trata a los demás.</p>
     <blockquote><p>Ningún hombre es una isla, completo en sí mismo.</p><footer>John Donne, «Devociones para circunstancias emergentes» (1624)</footer></blockquote>
     <ul class="preguntas">
       <li>¿Sabes con quién se junta en el recreo el adolescente que tienes más cerca?</li>
@@ -217,8 +193,8 @@ blockquote footer{font:500 14px/1.45 var(--f-ui); color:var(--gris)}
 </section>
 
 <div class="col">
-  <section class="parte" id="p4">
-    <h2><span class="n">4</span>Cómo hacerse cargo</h2>
+  <section class="parte" id="p3">
+    <h2><span class="n">3</span>Cómo hacerse cargo</h2>
     <p>Lo que más protege a un adolescente de la soledad es sentir que alguien lo ve y que tiene un lugar al que pertenece. Las dos cosas se pueden construir desde la casa, el curso y el barrio.</p>
     <div class="circulos">
       <div class="circulo">
@@ -259,8 +235,47 @@ blockquote footer{font:500 14px/1.45 var(--f-ui); color:var(--gris)}
     </div>
   </section>
 
+  <section class="parte" id="p7">
+    <h2><span class="n">4</span>Organizaciones que trabajan en esto</h2>
+    <p>Hay personas que ya están trabajando en esto. Conoce lo que hacen y, si quieres hacer más, súmate.</p>
+    <div class="orgs">
+      <a href="https://www.paralaconfianza.org"><img src="https://www.google.com/s2/favicons?domain=paralaconfianza.org&sz=64" alt=""><div><h3>Fundación para la Confianza</h3><p>Opera Línea Libre, un canal de apoyo psicológico por teléfono y chat para niños, niñas y jóvenes.</p><span>paralaconfianza.org</span></div></a>
+      <a href="https://www.fundacionjoseignacio.org"><img src="https://www.google.com/s2/favicons?domain=fundacionjoseignacio.org&sz=64" alt=""><div><h3>Fundación José Ignacio</h3><p>Prevención del suicidio y promoción de la salud mental en jóvenes, con talleres para colegios y familias.</p><span>fundacionjoseignacio.org</span></div></a>
+      <a href="https://www.guiasyscoutschile.cl"><img src="https://www.google.com/s2/favicons?domain=guiasyscoutschile.cl&sz=64" alt=""><div><h3>Asociación de Guías y Scouts de Chile</h3><p>Grupos para niños y jóvenes en todo el país, que buscan dirigentes adultos voluntarios.</p><span>guiasyscoutschile.cl</span></div></a>
+      <a href="https://www.injuv.gob.cl"><img src="https://www.google.com/s2/favicons?domain=injuv.gob.cl&sz=64" alt=""><div><h3>Instituto Nacional de la Juventud</h3><p>Programas de voluntariado y participación para jóvenes de 15 a 29 años.</p><span>injuv.gob.cl</span></div></a>
+    </div>
+  </section>
+
+  <div class="ayuda">
+    <p><b>Si un niño o joven necesita hablar con alguien:</b> Línea Libre, 1515 (teléfono y chat, Fundación para la Confianza). <b>Si hay riesgo de suicidio:</b> línea de prevención del suicidio, *4141, gratis y las 24 horas. <b>Para orientación en salud:</b> Salud Responde, 600 360 7777.</p>
+  </div>
+
+  <section class="parte" id="p4">
+    <h2><span class="n">5</span>Lo que muestra la evidencia</h2>
+    <h3>Lo que hace la soledad</h3>
+    <p>La soledad que dura en el tiempo daña la salud. Según la Comisión sobre Conexión Social de la Organización Mundial de la Salud, entre el 17% y el 21% de las personas de 13 a 29 años se siente sola, con las tasas más altas en la adolescencia, y la soledad se asocia a unas 871 mil muertes al año en el mundo.<sup><a href="#n11">11</a></sup> Un metaanálisis con más de 300 mil personas encontró que tener relaciones sociales sólidas aumenta en 50% la probabilidad de sobrevivir en el periodo estudiado, un efecto comparable al de dejar de fumar.<sup><a href="#n13">13</a></sup></p>
+    <p>En los adolescentes, la soledad se asocia a depresión, menor satisfacción con la vida y peor rendimiento.<sup><a href="#n7">7</a></sup> La Encuesta Mundial de Salud Escolar aplicada en Chile encontró que la ideación suicida era más frecuente entre quienes se sentían solos, junto con los síntomas depresivos y el acoso.<sup><a href="#n14">14</a></sup></p>
+    <h3>La mirada que cambia</h3>
+    <p>La soledad también cambia la forma de ver a los demás. Las investigaciones muestran que las personas que se sienten solas tienden a estar más alertas ante el rechazo: interpretan un mensaje sin respuesta o una mirada como una señal de que no las quieren, y eso las lleva a retraerse más.<sup><a href="#n15">15</a></sup> En un adolescente, ese círculo puede cerrarse rápido.</p>
+    <p>Esto explica por qué decirle a un joven que «salga más» o que «se junte con gente» rara vez basta. Lo que más ayuda es que alguien lo invite de manera concreta, una y otra vez, sin tomarse como algo personal que al principio diga que no.</p>
+    <h3>El colegio pesa</h3>
+    <p>Un análisis de los datos de PISA 2018, con casi 119 mil estudiantes de más de 4.800 colegios europeos, encontró que el acoso es uno de los factores más ligados a la soledad: en los colegios con más acoso, la soledad de los estudiantes más que se duplica. Las diferencias entre colegios explicaban cerca de un 20% de las diferencias en soledad entre estudiantes.<sup><a href="#n16">16</a></sup> Dicho de otra forma, el clima de un colegio cambia cuántos de sus alumnos se sienten solos.</p>
+    <p>En Chile, el 10% de los estudiantes de 15 años dice no sentirse seguro en su sala de clases, frente al 7% en la OCDE.<sup><a href="#n17">17</a></sup> El desafío <a href="convivencia-escolar.html">Convivencia escolar</a> profundiza en lo que se puede hacer frente al acoso.</p>
+    <h3>Pertenecer protege</h3>
+    <p>Sentirse parte del colegio tiene efectos que duran. Un estudio que siguió a miles de adolescentes de Estados Unidos hasta la adultez encontró que quienes se sentían conectados con su colegio y con su familia tenían, años después, entre 48% y 66% menos riesgo de angustia emocional, ideas suicidas, consumo problemático de drogas y conductas sexuales de riesgo.<sup><a href="#n18">18</a></sup></p>
+    <p>A escala global, PISA muestra que los estudiantes con mayor sentido de pertenencia obtienen mejores puntajes en matemática y lectura. La OCDE reporta además que en los sistemas donde la pertenencia mejoró, los estudiantes se sintieron más seguros y menos expuestos al acoso.<sup><a href="#n1">1</a></sup></p>
+    <h3>Lo que funciona</h3>
+    <p>Las intervenciones contra la soledad juvenil tienen efectos reales, aunque modestos. Una revisión de 39 estudios encontró una reducción pequeña pero significativa de la soledad en niños y jóvenes. Los programas que trabajan cómo el joven interpreta las situaciones sociales, y no solo cuántas oportunidades tiene de encontrarse con otros, mostraron mejores resultados.<sup><a href="#n19">19</a></sup> Un metaanálisis anterior con adultos y jóvenes había llegado a la misma conclusión.<sup><a href="#n15">15</a></sup></p>
+    <p>La investigadora holandesa Gerine Lodder, que estudia la soledad adolescente, insiste en que no hay una receta única: a algunos les falta un amigo cercano, a otros un grupo, a otros alguien que los escuche en la casa.<sup><a href="#n20">20</a></sup> Por eso sirve más preguntar qué le falta a ese joven en particular que aplicar una solución general.</p>
+    <h3>Las pantallas: ¿causa o refugio?</h3>
+    <p>La soledad escolar subió entre 2012 y 2018 en 36 de 37 países analizados, y subió más donde el acceso a teléfonos inteligentes e internet era mayor. Los autores advierten que no se puede probar que una cosa cause la otra.<sup><a href="#n7">7</a></sup> El psicólogo chileno Jorge Varela plantea que el uso excesivo del celular es más bien un síntoma: los adolescentes se refugian en la pantalla cuando se sienten solos.<sup><a href="#n21">21</a></sup> El desafío <a href="pantallas.html">Pantallas y redes en la niñez</a> revisa esa evidencia en detalle.</p>
+    <blockquote><p>Lo que preocupa es el incremento de esta cifra en adolescentes de nuestro sistema escolar.</p><footer>Jorge Varela, Instituto de Bienestar Socioemocional, Universidad del Desarrollo<sup><a href="#n21">21</a></sup></footer></blockquote>
+    <h3>La pandemia</h3>
+    <p>El encierro de 2020 y 2021 profundizó un problema que ya venía creciendo. En PISA 2022, el 53% de los estudiantes chilenos dijo que su colegio estuvo cerrado más de tres meses, y durante las clases a distancia el 37% tuvo problemas al menos una vez por semana para encontrar a alguien que lo ayudara con las tareas, frente al 24% en la OCDE.<sup><a href="#n1">1</a></sup> El regreso a clases no deshizo el problema: la soledad de los adultos jóvenes en 2026 volvió a los niveles de la pandemia.<sup><a href="#n9">9</a></sup></p>
+  </section>
+
   <section class="parte" id="p5">
-    <h2><span class="n">5</span>Lo que todavía no sabemos</h2>
+    <h2><span class="n">6</span>Lo que todavía no sabemos</h2>
     <p>Chile no tiene una medición oficial, periódica y comparable de la soledad en niños y adolescentes. Cada fuente pregunta distinto: PISA mide si un estudiante de 15 años se siente solo en el colegio; la Defensoría de la Niñez pregunta con qué frecuencia se sienten solos los escolares; el Termómetro Achs-UC usa una escala validada, pero solo con mayores de 18 años de zonas urbanas. Sus cifras no se pueden sumar ni comparar directamente.</p>
     <p>Hay vacíos concretos. No se ha publicado la cifra chilena de PISA 2025 para la pregunta sobre sentirse solo en el colegio. La Defensoría informa sobre todo cambios entre 2019 y 2024, y no los niveles completos por curso ni por sexo en adolescentes; tampoco está claro a qué cursos corresponde el 12,3% que se siente siempre solo. La cifra de 28,5% entre los menores de 29 años del Termómetro viene de la prensa y no se pudo revisar en el informe original.</p>
     <p>Tampoco hay datos chilenos sobre soledad infantil según nivel socioeconómico o tipo de colegio, ni evaluaciones de programas chilenos diseñados para reducirla. Y PISA deja fuera a los jóvenes de 15 años que no están en el colegio, que podrían ser los más solos.</p>
@@ -274,27 +289,16 @@ blockquote footer{font:500 14px/1.45 var(--f-ui); color:var(--gris)}
     <div class="recurso"><div class="video"><iframe src="https://www.youtube-nocookie.com/embed/UYCtuDEdTGc" title="Video" loading="lazy" allow="autoplay; fullscreen; encrypted-media; picture-in-picture" allowfullscreen></iframe></div><p class="tipo">Nota · YouTube · ADN Chile</p><h3><a href="https://www.youtube.com/watch?v=UYCtuDEdTGc">Una de cada cuatro personas entre 30 y 39 años en Chile se siente sola</a></h3><p class="autor">ADN Chile</p><p class="r">Una nota sobre el Termómetro de la Salud Mental Achs-UC. Sirve para entender cómo se mide la soledad en Chile y por qué afecta tanto a los adultos jóvenes.</p></div>
     <div class="recurso"><div class="video"><iframe src="https://embed.ted.com/talks/lang/es/gerine_lodder_what_you_don_t_know_about_adolescent_loneliness" title="Charla TED" loading="lazy" allow="autoplay; fullscreen; encrypted-media" allowfullscreen></iframe></div><p class="tipo">Charla · TEDx · en inglés</p><h3><a href="https://www.ted.com/talks/gerine_lodder_what_you_don_t_know_about_adolescent_loneliness?language=es">Lo que no sabes sobre la soledad adolescente</a></h3><p class="autor">Gerine Lodder</p><p class="r">Una investigadora que estudia la soledad en la adolescencia explica por qué no existe una solución única y qué sirve para acompañar a un joven que se siente solo.</p></div>
     <div class="recurso"><div class="video"><iframe src="https://embed.ted.com/talks/lang/es/jonny_sun_you_are_not_alone_in_your_loneliness" title="Charla TED" loading="lazy" allow="autoplay; fullscreen; encrypted-media" allowfullscreen></iframe></div><p class="tipo">Charla · TED · subtítulos en español</p><h3><a href="https://www.ted.com/talks/jonny_sun_you_are_not_alone_in_your_loneliness?language=es">No estamos solos en nuestra soledad</a></h3><p class="autor">Jonny Sun</p><p class="r">Un escritor e ilustrador cuenta su propia experiencia con la soledad y cómo mostrarse vulnerable le permitió conectar con otros. Útil para conversar con un adolescente.</p></div>
+    <h3 class="sub">Libros</h3>
+    <div class="recurso lectura"><a class="mini tipo-txt" style="background:#B8321D" href="https://www.planetadelibros.com/libro-el-siglo-de-la-soledad/332733">Libro<small>2021</small></a><div><p class="tipo">Libro · Paidós · 2021</p><h3><a href="https://www.planetadelibros.com/libro-el-siglo-de-la-soledad/332733">El siglo de la soledad</a></h3><p class="autor">Noreena Hertz</p><p class="r">Una economista británica sostiene que la soledad se volvió una condición de época, en todas las edades, y muestra cómo afecta la salud, el trabajo y la convivencia. Termina con propuestas para reconstruir comunidad.</p></div></div>
+    <div class="recurso lectura"><a class="mini tipo-txt" style="background:#123F2B" href="https://www.planetadelibros.com/libro-juntos/323985">Libro<small>2021</small></a><div><p class="tipo">Libro · Crítica · 2021</p><h3><a href="https://www.planetadelibros.com/libro-juntos/323985">Juntos. El poder de la conexión humana</a></h3><p class="autor">Vivek H. Murthy</p><p class="r">El ex cirujano general de Estados Unidos explica por qué la soledad es un problema de salud pública y cuenta experiencias de personas y comunidades que volvieron a conectarse. Cercano y fácil de leer.</p></div></div>
+    <div class="recurso lectura"><a class="mini tipo-txt" style="background:#151515" href="https://latam.casadellibro.com/libro-tormenta-cerebral-el-poder-y-el-proposito-del-cerebro-adolescent-e/9788490650059/2301311">Libro<small>2014</small></a><div><p class="tipo">Libro · Alba Editorial · 2014</p><h3><a href="https://latam.casadellibro.com/libro-tormenta-cerebral-el-poder-y-el-proposito-del-cerebro-adolescent-e/9788490650059/2301311">Tormenta cerebral</a></h3><p class="autor">Daniel J. Siegel</p><p class="r">Un psiquiatra explica qué pasa en el cerebro adolescente y desarma los mitos que llevan a los adultos a minimizar lo que sienten los jóvenes. Escrito tanto para padres como para los propios adolescentes.</p></div></div>
     <h3 class="sub">Estudios e informes</h3>
     <div class="recurso lectura"><a class="mini tipo-txt" style="background:#123F2B" href="https://observatorio.defensorianinez.cl/wp-content/uploads/2025/04/Diagnostico-2025-Defensoria-Ninez-03-04-2025.pdf">Defensoría<small>2025</small></a><div><p class="tipo">Informe · 2025</p><h3><a href="https://observatorio.defensorianinez.cl/wp-content/uploads/2025/04/Diagnostico-2025-Defensoria-Ninez-03-04-2025.pdf">Diagnóstico sobre la situación de los derechos de niños, niñas y adolescentes</a></h3><p class="autor">Defensoría de la Niñez</p><p class="r">Incluye los resultados del estudio de opinión con escolares de 1° básico a IV medio, con los cambios en la sensación de soledad entre 2019 y 2024.</p></div></div>
     <div class="recurso lectura"><a class="mini tipo-txt" style="background:#2459C4" href="https://www.oecd.org/en/publications/pisa-2022-results-volume-i-and-ii-country-notes_ed6fbcc5-en/chile_d038b73d-en.html">OCDE<small>2023</small></a><div><p class="tipo">Nota de país · en inglés</p><h3><a href="https://www.oecd.org/en/publications/pisa-2022-results-volume-i-and-ii-country-notes_ed6fbcc5-en/chile_d038b73d-en.html">PISA 2022: resultados de Chile</a></h3><p class="autor">OCDE</p><p class="r">Resume los resultados de los estudiantes chilenos, incluido su sentido de pertenencia y la soledad en el colegio, comparados con el resto de los países.</p></div></div>
     <div class="recurso lectura"><a class="mini tipo-txt" style="background:#B8321D" href="https://www.who.int/groups/commission-on-social-connection">OMS<small>2025</small></a><div><p class="tipo">Informe · 2025 · en inglés</p><h3><a href="https://www.who.int/groups/commission-on-social-connection">From loneliness to social connection</a></h3><p class="autor">Comisión sobre Conexión Social, Organización Mundial de la Salud</p><p class="r">El informe mundial más completo sobre soledad y aislamiento, con datos por edad y una hoja de ruta para enfrentarlos.</p></div></div>
     <div class="recurso lectura"><a class="mini tipo-txt" style="background:#151515" href="https://doi.org/10.1016/j.adolescence.2021.06.006">Journal of Adolescence<small>2021</small></a><div><p class="tipo">Artículo académico · 2021 · en inglés</p><h3><a href="https://doi.org/10.1016/j.adolescence.2021.06.006">Worldwide increases in adolescent loneliness</a></h3><p class="autor">Jean Twenge, Jonathan Haidt y otros</p><p class="r">El estudio que mostró el alza de la soledad escolar en casi todos los países de PISA entre 2012 y 2018, Chile incluido.</p></div></div>
   </section>
-
-  <section class="parte" id="p7">
-    <h2>Organizaciones que trabajan en esto</h2>
-    <p>Hay personas que ya están trabajando en esto. Conoce lo que hacen y, si quieres hacer más, súmate.</p>
-    <div class="orgs">
-      <a href="https://www.paralaconfianza.org"><img src="https://www.google.com/s2/favicons?domain=paralaconfianza.org&sz=64" alt=""><div><h3>Fundación para la Confianza</h3><p>Opera Línea Libre, un canal de apoyo psicológico por teléfono y chat para niños, niñas y jóvenes.</p><span>paralaconfianza.org</span></div></a>
-      <a href="https://www.fundacionjoseignacio.org"><img src="https://www.google.com/s2/favicons?domain=fundacionjoseignacio.org&sz=64" alt=""><div><h3>Fundación José Ignacio</h3><p>Prevención del suicidio y promoción de la salud mental en jóvenes, con talleres para colegios y familias.</p><span>fundacionjoseignacio.org</span></div></a>
-      <a href="https://www.guiasyscoutschile.cl"><img src="https://www.google.com/s2/favicons?domain=guiasyscoutschile.cl&sz=64" alt=""><div><h3>Asociación de Guías y Scouts de Chile</h3><p>Grupos para niños y jóvenes en todo el país, que buscan dirigentes adultos voluntarios.</p><span>guiasyscoutschile.cl</span></div></a>
-      <a href="https://www.injuv.gob.cl"><img src="https://www.google.com/s2/favicons?domain=injuv.gob.cl&sz=64" alt=""><div><h3>Instituto Nacional de la Juventud</h3><p>Programas de voluntariado y participación para jóvenes de 15 a 29 años.</p><span>injuv.gob.cl</span></div></a>
-    </div>
-  </section>
-
-  <div class="ayuda">
-    <p><b>Si un niño o joven necesita hablar con alguien:</b> Línea Libre, 1515 (teléfono y chat, Fundación para la Confianza). <b>Si hay riesgo de suicidio:</b> línea de prevención del suicidio, *4141, gratis y las 24 horas. <b>Para orientación en salud:</b> Salud Responde, 600 360 7777.</p>
-  </div>
 
   <section class="notas" id="notas">
     <h2>Notas y fuentes</h2>
