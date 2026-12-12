@@ -91,14 +91,17 @@ blockquote footer{font:500 14px/1.45 var(--f-ui); color:var(--gris)}
 .recurso h3 a{text-decoration:none} .recurso h3 a:hover{text-decoration:underline}
 .recurso .autor{font:500 15px/1.4 var(--f-ui); margin:0 0 10px}
 .recurso p.r{font-size:18px; margin:0}
-.orgs{margin-top:8px}
-.orgs a{display:flex; gap:18px; align-items:flex-start; padding:22px 0; border-bottom:1px solid var(--linea); text-decoration:none}
-.orgs a:first-child{border-top:2px solid var(--negro)}
-.orgs img{width:44px; height:44px; border-radius:50%; background:#fff; border:1px solid var(--linea); padding:8px; flex:none}
-.orgs h3{font:700 20px/1.3 var(--f-ui); margin:0 0 4px}
-.orgs p{font-size:18px; margin:0 0 6px}
+.orgs{margin-top:20px; display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px}
+.orgs a{display:flex; flex-direction:column; gap:12px; padding:22px 22px 20px; background:#fff; border:1px solid var(--linea); border-top:3px solid var(--oscuro); text-decoration:none; color:inherit; transition:border-color .2s}
+.orgs img{width:48px; height:48px; border-radius:50%; background:#fff; border:1px solid var(--linea); padding:9px; flex:none}
+.orgs a>div{display:flex; flex-direction:column; flex:1}
+.orgs h3{font:700 19px/1.25 var(--f-ui); margin:0 0 6px}
+.orgs p{font-size:17px; line-height:1.45; margin:0 0 14px; flex:1}
 .orgs span{font:600 14px/1 var(--f-ui); color:var(--coral-txt)}
+.orgs a:hover{border-top-color:var(--coral)}
 .orgs a:hover h4{text-decoration:underline}
+.orgs a:focus-visible{outline:3px solid var(--coral); outline-offset:2px}
+@media (max-width:560px){.orgs{grid-template-columns:1fr}}
 .video{position:relative; aspect-ratio:16/9; background:#000; margin:0 0 16px}
 .video iframe{position:absolute; inset:0; width:100%; height:100%; border:0}
 .recurso.lectura{display:flex; gap:20px; align-items:flex-start}
@@ -134,10 +137,10 @@ blockquote footer{font:500 14px/1.45 var(--f-ui); color:var(--gris)}
     <li><a href="#p1">Lo que está pasando</a></li>
     <li><a href="#p2">Por qué también es asunto tuyo</a></li>
     <li><a href="#p3">Cómo hacerse cargo</a></li>
+    <li><a href="#p7">Organizaciones que trabajan en esto</a></li>
     <li><a href="#p4">Lo que muestra la evidencia</a></li>
     <li><a href="#p5">Lo que todavía no sabemos</a></li>
     <li><a href="#p6">Para profundizar</a></li>
-    <li><a href="#p7">Organizaciones que trabajan en esto</a></li>
   </ol></nav>
 
   <section class="parte" id="p1">
@@ -237,8 +240,23 @@ blockquote footer{font:500 14px/1.45 var(--f-ui); color:var(--gris)}
     </div>
   </section>
 
+  <section class="parte" id="p7">
+    <h2><span class="n">4</span>Organizaciones que trabajan en esto</h2>
+    <p>Hay personas que ya están trabajando en esto. Conoce lo que hacen y, si quieres hacer más, súmate.</p>
+    <div class="orgs">
+      <a href="https://www.convivenciadigital.cl"><img src="https://www.google.com/s2/favicons?domain=convivenciadigital.cl&sz=64" alt=""><div><h3>Convivencia Digital</h3><p>Talleres y materiales sobre uso seguro de internet para colegios, estudiantes y familias.</p><span>convivenciadigital.cl</span></div></a>
+      <a href="https://www.paralaconfianza.org"><img src="https://www.google.com/s2/favicons?domain=paralaconfianza.org&sz=64" alt=""><div><h3>Fundación para la Confianza</h3><p>Prevención del abuso sexual infantil, incluido el abuso y el acoso en línea.</p><span>paralaconfianza.org</span></div></a>
+      <a href="https://ciae.uchile.cl"><img src="https://www.google.com/s2/favicons?domain=ciae.uchile.cl&sz=64" alt=""><div><h3>CIAE, Universidad de Chile</h3><p>Coautor de Kids Online Chile, el estudio de referencia sobre la vida digital de niños y adolescentes.</p><span>ciae.uchile.cl</span></div></a>
+      <a href="https://www.defensorianinez.cl"><img src="https://www.google.com/s2/favicons?domain=defensorianinez.cl&sz=64" alt=""><div><h3>Defensoría de la Niñez</h3><p>Publica estudios sobre los derechos de los niños en entornos digitales y recibe consultas.</p><span>defensorianinez.cl</span></div></a>
+    </div>
+  </section>
+
+  <div class="ayuda">
+    <p><b>Si un desconocido contactó a un niño o le pidió fotos:</b> no lo castigues, guarda capturas de pantalla, no borres la conversación y denuncia a la Policía de Investigaciones (134), a Carabineros o a la Fiscalía. <b>Para pedir orientación:</b> Fono Niños de Carabineros, 147 (gratis, confidencial, 24 horas). Si necesitas apoyo en la crianza: Fono Infancia, 800 200 818.</p>
+  </div>
+
   <section class="parte" id="p4">
-    <h2><span class="n">4</span>Lo que muestra la evidencia</h2>
+    <h2><span class="n">5</span>Lo que muestra la evidencia</h2>
     <h3>Chile, entre los más conectados</h3>
     <p>Un informe de la OCDE publicado en 2026 ubica a los estudiantes chilenos de 15 años entre los que más horas pasan en redes sociales: más de 45 a la semana, frente a cerca de 35 en el promedio de la OCDE. La cifra exacta hay que tomarla con cuidado, porque el método suma actividades que ocurren al mismo tiempo, pero la posición de Chile es clara. Las adolescentes pasan más horas en redes que los hombres (37,2 frente a 31,8 a la semana), y ellos casi el doble en videojuegos (20 frente a 11). Los estudiantes de los hogares con menos recursos están conectados más horas que los de hogares con más: ocho horas más a la semana en el caso de las niñas y cinco en el de los hombres.<sup><a href="#n5">5</a></sup></p>
     <h3>El sueño, el efecto más claro</h3>
@@ -259,7 +277,7 @@ blockquote footer{font:500 14px/1.45 var(--f-ui); color:var(--gris)}
   </section>
 
   <section class="parte" id="p5">
-    <h2><span class="n">5</span>Lo que todavía no sabemos</h2>
+    <h2><span class="n">6</span>Lo que todavía no sabemos</h2>
     <p>Las cifras de horas frente a pantallas dependen mucho de cómo se pregunta. El Simce pregunta por un día de clases típico, la ELPI por otras edades y con otras categorías, y la OCDE suma actividades que ocurren al mismo tiempo y asigna ocho horas a quien responde «más de siete». Por eso las cifras de distintas fuentes no se pueden comparar directamente, y ninguna mide con exactitud cuánto tiempo pasa realmente un niño conectado.<sup><a href="#n5">5</a></sup></p>
     <p>La medición más completa sobre los riesgos en línea, Kids Online Chile, es de 2022. Desde entonces aparecieron nuevas aplicaciones, juegos y herramientas de inteligencia artificial que los niños usan a diario, y no hay datos nacionales recientes sobre el contacto con desconocidos ni sobre el acoso por internet.</p>
     <p>Tampoco se sabe todavía qué efecto tendrá la Ley 21.801, que desde el año escolar 2026 prohíbe usar el celular durante las clases.<sup><a href="#n17">17</a></sup> En los datos de PISA, la distracción con dispositivos en Chile no aparece asociada a peores resultados,<sup><a href="#n8">8</a></sup> y un estudio en Inglaterra no encontró que prohibir el celular en el colegio mejore el bienestar de los estudiantes.<sup><a href="#n14">14</a></sup> En el Congreso se discute además un proyecto que fijaría en 14 años la edad mínima para tener redes sociales; aún no es ley.<sup><a href="#n18">18</a></sup></p>
@@ -286,21 +304,6 @@ blockquote footer{font:500 14px/1.45 var(--f-ui); color:var(--gris)}
     <div class="recurso lectura"><a class="mini tipo-txt" style="background:#B8321D" href="https://doi.org/10.1038/d41586-024-00902-2">Nature<small>2024</small></a><div><p class="tipo">Reseña crítica · 2024 · en inglés</p><h3><a href="https://doi.org/10.1038/d41586-024-00902-2">The great rewiring: is social media really behind an epidemic of teenage mental illness?</a></h3><p class="autor">Candice Odgers</p><p class="r">La crítica más citada a «La generación ansiosa». Útil para entender por qué los investigadores no están de acuerdo y qué sí se sabe.</p></div></div>
     <div class="recurso lectura"><a class="mini tipo-txt" style="background:#151515" href="https://www.nber.org/papers/w31771">NBER<small>2023</small></a><div><p class="tipo">Documento de trabajo · 2023 · en inglés</p><h3><a href="https://www.nber.org/papers/w31771">When product markets become collective traps: the case of social media</a></h3><p class="autor">Leonardo Bursztyn y otros</p><p class="r">Muestra que muchos usuarios preferirían que nadie usara ciertas redes, pero no las dejan porque los demás siguen ahí. Es el argumento de fondo para los acuerdos entre familias.</p></div></div>
   </section>
-
-  <section class="parte" id="p7">
-    <h2>Organizaciones que trabajan en esto</h2>
-    <p>Hay personas que ya están trabajando en esto. Conoce lo que hacen y, si quieres hacer más, súmate.</p>
-    <div class="orgs">
-      <a href="https://www.convivenciadigital.cl"><img src="https://www.google.com/s2/favicons?domain=convivenciadigital.cl&sz=64" alt=""><div><h3>Convivencia Digital</h3><p>Talleres y materiales sobre uso seguro de internet para colegios, estudiantes y familias.</p><span>convivenciadigital.cl</span></div></a>
-      <a href="https://www.paralaconfianza.org"><img src="https://www.google.com/s2/favicons?domain=paralaconfianza.org&sz=64" alt=""><div><h3>Fundación para la Confianza</h3><p>Prevención del abuso sexual infantil, incluido el abuso y el acoso en línea.</p><span>paralaconfianza.org</span></div></a>
-      <a href="https://ciae.uchile.cl"><img src="https://www.google.com/s2/favicons?domain=ciae.uchile.cl&sz=64" alt=""><div><h3>CIAE, Universidad de Chile</h3><p>Coautor de Kids Online Chile, el estudio de referencia sobre la vida digital de niños y adolescentes.</p><span>ciae.uchile.cl</span></div></a>
-      <a href="https://www.defensorianinez.cl"><img src="https://www.google.com/s2/favicons?domain=defensorianinez.cl&sz=64" alt=""><div><h3>Defensoría de la Niñez</h3><p>Publica estudios sobre los derechos de los niños en entornos digitales y recibe consultas.</p><span>defensorianinez.cl</span></div></a>
-    </div>
-  </section>
-
-  <div class="ayuda">
-    <p><b>Si un desconocido contactó a un niño o le pidió fotos:</b> no lo castigues, guarda capturas de pantalla, no borres la conversación y denuncia a la Policía de Investigaciones (134), a Carabineros o a la Fiscalía. <b>Para pedir orientación:</b> Fono Niños de Carabineros, 147 (gratis, confidencial, 24 horas). Si necesitas apoyo en la crianza: Fono Infancia, 800 200 818.</p>
-  </div>
 
   <section class="notas" id="notas">
     <h2>Notas y fuentes</h2>
