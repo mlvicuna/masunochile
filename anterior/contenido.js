@@ -1,6 +1,695 @@
-window.MU_EXTRA={"areas": {"ninez": {"img": "https://images.unsplash.com/photo-1604823981611-de758faeee43?w=1200&q=75&auto=format&fit=crop", "frase": "Que cada niño crezca con un adulto que esté ahí.", "acc": [{"t": "hoy", "x": "Averigua cómo se postula para ser familia de acogida y compártelo con alguien que podría."}, {"t": "mes", "x": "Junta ropa, útiles o un regalo de Navidad para una residencia, a través de una fundación."}, {"t": "semana", "x": "Acompaña como voluntario, siempre al mismo niño, en un programa serio de mentoría."}, {"t": "oficio", "x": "Postula para ser familia de acogida."}]}, "mayores": {"img": "https://images.unsplash.com/photo-1764173039543-f9f197744e1b?w=1200&q=75&auto=format&fit=crop", "frase": "Contra la soledad, más encuentros.", "acc": [{"t": "hoy", "x": "Llama a una persona mayor que vive sola. Una conversación cambia el día."}, {"t": "mes", "x": "Visita un club de adulto mayor o una residencia de tu comuna con una actividad."}, {"t": "semana", "x": "Hazte voluntario de acompañamiento telefónico o presencial."}, {"t": "oficio", "x": "Enseña a usar el celular o internet a un grupo de personas mayores."}]}, "discapacidad": {"img": "https://images.unsplash.com/photo-1569937703691-0f9b8cf21a25?w=1200&q=75&auto=format&fit=crop", "frase": "Un país donde todos caben.", "acc": [{"t": "hoy", "x": "Revisa si tu negocio, tu edificio o tu evento es accesible para alguien en silla de ruedas."}, {"t": "mes", "x": "Participa en una actividad deportiva o cultural inclusiva como voluntario."}, {"t": "semana", "x": "Acompaña a una familia que cuida a una persona con discapacidad."}, {"t": "oficio", "x": "Abre una práctica o un puesto de trabajo a una persona con discapacidad."}]}, "salud": {"img": "https://images.unsplash.com/photo-1573497620053-ea5300f94f21?w=1200&q=75&auto=format&fit=crop", "frase": "Acompañar a quien lo está pasando mal.", "acc": [{"t": "hoy", "x": "Escríbele a alguien que sabes que lo está pasando mal. Solo pregunta cómo está."}, {"t": "mes", "x": "Dona sangre en el banco de sangre más cercano."}, {"t": "semana", "x": "Fórmate en primeros auxilios psicológicos y súmate a una línea de acompañamiento."}, {"t": "oficio", "x": "Ofrece horas profesionales a una fundación de salud mental o de rehabilitación."}]}, "educacion": {"img": "https://images.unsplash.com/photo-1758525861586-1c8c8e424dc8?w=1200&q=75&auto=format&fit=crop", "frase": "Leer, aprender y no dejar la escuela.", "acc": [{"t": "hoy", "x": "Lee un cuento en voz alta con un niño cercano."}, {"t": "mes", "x": "Dona libros en buen estado a una biblioteca comunitaria o escolar."}, {"t": "semana", "x": "Hazte tutor voluntario de lectura o matemáticas."}, {"t": "oficio", "x": "Comparte tu profesión en una charla de orientación vocacional en un liceo."}]}, "mujeres": {"img": "https://images.unsplash.com/photo-1765307639918-a99f7f3d9f75?w=1200&q=75&auto=format&fit=crop", "frase": "Autonomía, liderazgo y vidas libres de violencia.", "acc": [{"t": "hoy", "x": "Guarda y comparte el Fono 1455, de orientación en violencia contra la mujer."}, {"t": "mes", "x": "Apoya a una emprendedora de tu barrio comprando y recomendando."}, {"t": "semana", "x": "Hazte mentora de una mujer que vuelve a trabajar."}, {"t": "oficio", "x": "Ofrece orientación legal o psicológica a través de una fundación."}]}, "pobreza": {"img": "https://images.unsplash.com/photo-1781785273371-a959f34bfab0?w=1200&q=75&auto=format&fit=crop", "frase": "Barrios, campamentos, agua y comunidades rurales.", "acc": [{"t": "hoy", "x": "Compra directo a un productor o emprendedor de tu barrio o de una zona rural de tu región."}, {"t": "mes", "x": "Súmate a una construcción, una colecta o una jornada de trabajo con una organización de vivienda."}, {"t": "semana", "x": "Hazte voluntario estable en un comedor, un campamento o un programa de barrio."}, {"t": "oficio", "x": "Ofrece tu profesión: asesoría legal, arquitectura, contabilidad o salud para comités y juntas de vecinos."}]}, "trabajo": {"img": "https://images.unsplash.com/photo-1687422810663-c316494f725a?w=1200&q=75&auto=format&fit=crop", "frase": "Oficios, emprendimiento e inclusión laboral.", "acc": [{"t": "hoy", "x": "Comparte una oferta de trabajo con alguien que lo está buscando."}, {"t": "mes", "x": "Compra a un microemprendedor de tu barrio y recomiéndalo."}, {"t": "semana", "x": "Hazte mentor de un emprendedor con un programa de voluntariado profesional."}, {"t": "oficio", "x": "Enseña tu oficio en un taller de capacitación."}]}, "migrantes": {"img": "https://images.unsplash.com/photo-1770982699171-4422e81f4f02?w=1200&q=75&auto=format&fit=crop", "frase": "Acoger, integrar, convivir.", "acc": [{"t": "hoy", "x": "Saluda por su nombre a un vecino migrante y pregúntale de dónde viene."}, {"t": "mes", "x": "Dona ropa de abrigo o útiles a una organización que recibe migrantes."}, {"t": "semana", "x": "Hazte voluntario en clases de español o en orientación de trámites."}, {"t": "oficio", "x": "Ofrece asesoría legal, laboral o de salud a familias migrantes."}]}, "adicciones": {"img": "https://images.unsplash.com/photo-1565340419825-cd1ac212cbce?w=1200&q=75&auto=format&fit=crop", "frase": "Acompañar la recuperación, sin juicio.", "acc": [{"t": "hoy", "x": "Escríbele a alguien que sabes que lo está pasando mal. Solo pregunta cómo está."}, {"t": "mes", "x": "Dona sangre en el banco de sangre más cercano."}, {"t": "semana", "x": "Fórmate en primeros auxilios psicológicos y súmate a una línea de acompañamiento."}, {"t": "oficio", "x": "Ofrece horas profesionales a una fundación de salud mental o de rehabilitación."}]}, "ambiente": {"img": "https://images.unsplash.com/photo-1772171838855-96e0e49438fc?w=1200&q=75&auto=format&fit=crop", "frase": "Agua, naturaleza y emergencias.", "acc": [{"t": "hoy", "x": "Despeja 2 metros alrededor de tu casa: hojas secas, leña y bidones lejos de las paredes."}, {"t": "mes", "x": "Súmate a una limpieza de playa, cerro o río."}, {"t": "semana", "x": "Participa en una huerta comunitaria o un punto limpio de tu comuna."}, {"t": "oficio", "x": "Ayuda a organizar a tu junta de vecinos para prevenir incendios."}]}, "reinsercion": {"img": "https://images.unsplash.com/photo-1586726370832-3440a511e479?w=1200&q=75&auto=format&fit=crop", "frase": "Segundas oportunidades y apoyo a víctimas.", "acc": [{"t": "hoy", "x": "Infórmate de cómo funciona la reinserción en Chile. Los prejuicios también cierran puertas."}, {"t": "mes", "x": "Dona libros a una biblioteca penitenciaria a través de una fundación."}, {"t": "semana", "x": "Hazte voluntario en un programa de acompañamiento a personas que salen de la cárcel."}, {"t": "oficio", "x": "Contrata o capacita a una persona en proceso de reinserción."}]}}, "tiempos": [{"k": "hoy", "t": "Hoy, en 5 minutos"}, {"k": "mes", "t": "Una vez al mes"}, {"k": "semana", "t": "Todas las semanas"}, {"k": "oficio", "t": "Con mi profesión"}], "hoy": {"residencias": "Averigua cómo se postula para ser familia de acogida. Aunque no sea para ti, compártelo con alguien que podría.", "sala-cuna": "Pregunta en tu trabajo, tu curso o tu edificio quién tiene hijos chicos y con quién los deja. Puede que alguien necesite una mano.", "pobreza-territorial": "Compra algo hecho por un productor o artesano de una zona rural de tu región, directo y sin intermediarios. Y pregúntale cómo se vive allá.", "redes-sociales": "Esta noche, pregúntale a un niño o adolescente cercano qué es lo que más le gusta y lo que menos le gusta de las redes. Y escucha, sin retar."}, "foco": {"1789441011641-62a633902cea": "50% 85%", "1695556746253-ab635cedac50": "50% 15%", "1670251684279-67cc41b1758c": "60% 25%", "1778098678756-e761c9df9938": "62% 40%", "1616286608358-0e1b143f7d2f": "55% 30%", "1761839257647-df30867afd54": "50% 35%", "1758270704763-22072a90d3b6": "50% 45%", "1573496546038-82f9c39f6365": "50% 45%", "1765648684555-de2d0f6af467": "60% 40%", "1603129473525-4cd6f36fe057": "50% 25%", "1505685679686-2490cab6217d": "75% 30%", "1592381499682-33cee994fedd": "50% 55%", "1759852692971-a2abc6799cbd": "35% 15%", "1581726707445-75cbe4efc586": "55% 40%", "1486887396153-fa416526c108": "50% 55%", "1791318554903-cc1ef4931528": "50% 35%", "1577896850561-dc005e5b5689": "50% 35%", "1600104197373-c07cc35e4f61": "90% 55%", "1753164597612-5e71b83fda91": "40% 40%", "1687293233471-187c8df1beef": "55% 35%", "1491841550275-ad7854e35ca6": "30% 55%", "1758691031958-29541f3207a5": "55% 30%", "1532789339108-2ebc484efbf1": "50% 40%", "1638776156474-9b989930d62d": "50% 70%", "1759272548449-7b689a81c8fb": "45% 35%", "1507537362848-9c7e70b7b5c1": "50% 40%", "1597056161974-458b172dac56": "72% 85%", "1520127877998-122c33e8eb38": "50% 35%", "1761839262867-af53d08b0eb5": "50% 45%", "1770564512417-2b903f44ab93": "50% 40%", "1578645096265-51bee68d32c1": "50% 50%", "1648221350871-e3ae3c8d0f58": "50% 45%", "1756982477661-107a1c72c8fd": "50% 40%", "1763478868195-1c61e84a6949": "60% 22%", "1667318993180-edfa9748fe42": "45% 22%", "1641867943064-51eb03c560b8": "50% 40%", "1604823981611-de758faeee43": "50% 30%", "1764173039543-f9f197744e1b": "50% 35%", "1569937703691-0f9b8cf21a25": "50% 35%", "1573497620053-ea5300f94f21": "50% 35%", "1758525861586-1c8c8e424dc8": "50% 30%", "1765307639918-a99f7f3d9f75": "50% 35%", "1687422810663-c316494f725a": "55% 40%", "1758599668429-121d54188b9c": "70% 30%", "1790008882005-6ea2c9b7e75a": "60% 45%", "1758274252296-a63b1d7d4bb8": "50% 40%", "1607748862156-7c548e7e98f4": "50% 30%", "1758599668178-d9716bbda9d5": "50% 30%", "1761839256545-4268b03606c0": "65% 35%", "1544928938-6852c1925194": "50% 22%", "1770096679916-2cd9c720d400": "40% 40%", "1772249541673-237a516d5c5e": "50% 65%", "1776267034802-0f5c5a0b1807": "50% 75%", "1626073738443-f69ddf7cf8fb": "50% 50%", "1614338577197-5812cb856df7": "50% 60%", "1660796334912-8ce8e9c2cff0": "45% 50%", "1758525226653-490405551ce9": "60% 50%", "1556488450-afb93ae98ac6": "50% 25%", "1758685733897-80154016629f": "15% 95%", "1600101829065-d91f0d9c200b": "50% 85%", "1769353086138-19ee65291a04": "40% 40%", "1758525747620-00284612bffc": "50% 20%", "1759354848721-e23a7f51305d": "50% 30%", "1777846880906-7fed39eef24f": "40% 5%", "1563062067-7700e1d9ae1d": "75% 40%", "1730127730383-ace76bc55d16": "60% 45%", "1559061542-7f9ef5f51b62": "30% 40%", "1787281587844-4a4d5f03d4de": "40% 40%", "1745265797426-8db5c22cf9e3": "50% 30%", "19894924": "50% 55%", "19894926": "50% 55%", "37276554": "45% 40%", "1778098682395-72ef2bcd0f50": "50% 55%", "1778098684640-4d5d959acbe2": "50% 60%", "13465573": "40% 75%", "18075662": "50% 50%", "41001189": "50% 45%", "8342278": "60% 40%", "20459084": "50% 40%", "1778098684034-67f3437781d4": "50% 60%", "1778098681471-ec432e0cf4db": "60% 60%", "6957113": "50% 30%", "7659543": "50% 35%", "7176137": "50% 40%", "10029828": "50% 35%", "7516571": "60% 30%", "10029310": "50% 35%", "34185205": "40% 35%", "34185235": "35% 30%", "11839979": "50% 35%", "6334769": "40% 30%", "6334779": "55% 40%", "5889956": "50% 45%", "7282773": "50% 30%", "38240025": "50% 40%", "37827733": "40% 30%", "37829293": "50% 25%", "37810243": "50% 40%", "40490251": "45% 35%", "3428295": "35% 40%", "19610879": "45% 25%", "2179721": "50% 40%", "33317471": "60% 25%", "6129113": "35% 35%", "19034027": "40% 30%", "29765590": "50% 45%", "33940741": "45% 40%", "35703821": "55% 35%", "37852096": "50% 45%", "4226216": "55% 30%", "7705912": "50% 50%", "40316548": "45% 35%", "6382654": "50% 30%", "8430307": "50% 35%", "3760284": "55% 30%", "3775160": "55% 30%", "7803785": "45% 55%", "5710527": "55% 35%", "7983578": "50% 35%", "8441791": "55% 40%", "19832604": "35% 30%", "19832610": "50% 40%", "6547472": "60% 28%", "7495965": "35% 30%", "6248948": "45% 30%", "7495226": "50% 35%", "3791665": "45% 40%", "7551629": "60% 35%", "7983563": "60% 35%", "7156144": "70% 25%", "19014374": "50% 35%", "37810245": "45% 30%", "37739905": "40% 30%", "37827709": "55% 30%", "5029929": "50% 18%", "37809797": "62% 40%", "13834214": "45% 30%", "3775093": "50% 30%", "8865442": "50% 30%", "6874470": "45% 30%", "3021973": "60% 30%", "6972731": "35% 35%", "14318650": "50% 40%", "7927339": "45% 30%", "6624305": "55% 25%", "31335985": "50% 35%", "9987366": "45% 35%", "5585289": "40% 35%", "6838549": "55% 30%", "6670097": "50% 35%", "6874550": "70% 30%", "8871546": "50% 50%", "39190888": "50% 55%", "771317": "60% 35%", "8197535": "30% 35%", "37707013": "50% 25%", "37827738": "40% 30%", "5212350": "60% 30%", "32881356": "45% 35%", "8821536": "50% 35%", "5880082": "50% 60%", "33958749": "50% 75%", "28296063": "50% 60%", "39244327": "60% 35%", "18197018": "50% 40%", "8385467": "50% 50%", "16107753": "70% 35%", "11581663": "40% 35%", "17315935": "50% 40%", "33312264": "35% 30%", "7551677": "50% 55%", "3934328": "55% 50%", "32435948": "70% 40%", "38316693": "50% 35%", "7291304": "50% 60%", "5036668": "50% 45%", "36652538": "50% 55%", "33683227": "50% 50%"}};
+window.MU_EXTRA={"areas": {"ninez": {"img": "https://images.unsplash.com/photo-1604823981611-de758faeee43?w=1200&q=75&auto=format&fit=crop", "frase": "Que cada niño crezca con un adulto que esté ahí.", "acc": [{"t": "hoy", "x": "Averigua cómo se postula para ser familia de acogida y compártelo con alguien que podría."}, {"t": "mes", "x": "Junta ropa, útiles o un regalo de Navidad para una residencia, a través de una fundación."}, {"t": "semana", "x": "Acompaña como voluntario, siempre al mismo niño, en un programa serio de mentoría."}, {"t": "oficio", "x": "Postula para ser familia de acogida."}]}, "mayores": {"img": "https://images.unsplash.com/photo-1764173039543-f9f197744e1b?w=1200&q=75&auto=format&fit=crop", "frase": "Contra la soledad, más encuentros.", "acc": [{"t": "hoy", "x": "Llama a una persona mayor que vive sola. Una conversación cambia el día."}, {"t": "mes", "x": "Visita un club de adulto mayor o una residencia de tu comuna con una actividad."}, {"t": "semana", "x": "Hazte voluntario de acompañamiento telefónico o presencial."}, {"t": "oficio", "x": "Enseña a usar el celular o internet a un grupo de personas mayores."}]}, "discapacidad": {"img": "https://images.unsplash.com/photo-1569937703691-0f9b8cf21a25?w=1200&q=75&auto=format&fit=crop", "frase": "Un país donde todos caben.", "acc": [{"t": "hoy", "x": "Revisa si tu negocio, tu edificio o tu evento es accesible para alguien en silla de ruedas."}, {"t": "mes", "x": "Participa en una actividad deportiva o cultural inclusiva como voluntario."}, {"t": "semana", "x": "Acompaña a una familia que cuida a una persona con discapacidad."}, {"t": "oficio", "x": "Abre una práctica o un puesto de trabajo a una persona con discapacidad."}]}, "salud": {"img": "https://images.unsplash.com/photo-1573497620053-ea5300f94f21?w=1200&q=75&auto=format&fit=crop", "frase": "Acompañar a quien lo está pasando mal.", "acc": [{"t": "hoy", "x": "Escríbele a alguien que sabes que lo está pasando mal. Solo pregunta cómo está."}, {"t": "mes", "x": "Dona sangre en el banco de sangre más cercano."}, {"t": "semana", "x": "Fórmate en primeros auxilios psicológicos y súmate a una línea de acompañamiento."}, {"t": "oficio", "x": "Ofrece horas profesionales a una fundación de salud mental o de rehabilitación."}]}, "educacion": {"img": "https://images.unsplash.com/photo-1758525861586-1c8c8e424dc8?w=1200&q=75&auto=format&fit=crop", "frase": "Leer, aprender y no dejar la escuela.", "acc": [{"t": "hoy", "x": "Lee un cuento en voz alta con un niño cercano."}, {"t": "mes", "x": "Dona libros en buen estado a una biblioteca comunitaria o escolar."}, {"t": "semana", "x": "Hazte tutor voluntario de lectura o matemáticas."}, {"t": "oficio", "x": "Comparte tu profesión en una charla de orientación vocacional en un liceo."}]}, "mujeres": {"img": "https://images.unsplash.com/photo-1765307639918-a99f7f3d9f75?w=1200&q=75&auto=format&fit=crop", "frase": "Autonomía, liderazgo y vidas libres de violencia.", "acc": [{"t": "hoy", "x": "Guarda y comparte el Fono 1455, de orientación en violencia contra la mujer."}, {"t": "mes", "x": "Apoya a una emprendedora de tu barrio comprando y recomendando."}, {"t": "semana", "x": "Hazte mentora de una mujer que vuelve a trabajar."}, {"t": "oficio", "x": "Ofrece orientación legal o psicológica a través de una fundación."}]}, "pobreza": {"img": "https://images.unsplash.com/photo-1781785273371-a959f34bfab0?w=1200&q=75&auto=format&fit=crop", "frase": "Barrios, campamentos, agua y comunidades rurales.", "acc": [{"t": "hoy", "x": "Compra directo a un productor o emprendedor de tu barrio o de una zona rural de tu región."}, {"t": "mes", "x": "Súmate a una construcción, una colecta o una jornada de trabajo con una organización de vivienda."}, {"t": "semana", "x": "Hazte voluntario estable en un comedor, un campamento o un programa de barrio."}, {"t": "oficio", "x": "Ofrece tu profesión: asesoría legal, arquitectura, contabilidad o salud para comités y juntas de vecinos."}]}, "trabajo": {"img": "https://images.unsplash.com/photo-1687422810663-c316494f725a?w=1200&q=75&auto=format&fit=crop", "frase": "Oficios, emprendimiento e inclusión laboral.", "acc": [{"t": "hoy", "x": "Comparte una oferta de trabajo con alguien que lo está buscando."}, {"t": "mes", "x": "Compra a un microemprendedor de tu barrio y recomiéndalo."}, {"t": "semana", "x": "Hazte mentor de un emprendedor con un programa de voluntariado profesional."}, {"t": "oficio", "x": "Enseña tu oficio en un taller de capacitación."}]}, "migrantes": {"img": "https://images.unsplash.com/photo-1770982699171-4422e81f4f02?w=1200&q=75&auto=format&fit=crop", "frase": "Acoger, integrar, convivir.", "acc": [{"t": "hoy", "x": "Saluda por su nombre a un vecino migrante y pregúntale de dónde viene."}, {"t": "mes", "x": "Dona ropa de abrigo o útiles a una organización que recibe migrantes."}, {"t": "semana", "x": "Hazte voluntario en clases de español o en orientación de trámites."}, {"t": "oficio", "x": "Ofrece asesoría legal, laboral o de salud a familias migrantes."}]}, "adicciones": {"img": "https://images.unsplash.com/photo-1565340419825-cd1ac212cbce?w=1200&q=75&auto=format&fit=crop", "frase": "Acompañar la recuperación, sin juicio.", "acc": [{"t": "hoy", "x": "Escríbele a alguien que sabes que lo está pasando mal. Solo pregunta cómo está."}, {"t": "mes", "x": "Dona sangre en el banco de sangre más cercano."}, {"t": "semana", "x": "Fórmate en primeros auxilios psicológicos y súmate a una línea de acompañamiento."}, {"t": "oficio", "x": "Ofrece horas profesionales a una fundación de salud mental o de rehabilitación."}]}, "ambiente": {"img": "https://images.unsplash.com/photo-1772171838855-96e0e49438fc?w=1200&q=75&auto=format&fit=crop", "frase": "Agua, naturaleza y emergencias.", "acc": [{"t": "hoy", "x": "Despeja 2 metros alrededor de tu casa: hojas secas, leña y bidones lejos de las paredes."}, {"t": "mes", "x": "Súmate a una limpieza de playa, cerro o río."}, {"t": "semana", "x": "Participa en una huerta comunitaria o un punto limpio de tu comuna."}, {"t": "oficio", "x": "Ayuda a organizar a tu junta de vecinos para prevenir incendios."}]}, "reinsercion": {"img": "https://images.unsplash.com/photo-1586726370832-3440a511e479?w=1200&q=75&auto=format&fit=crop", "frase": "Segundas oportunidades y apoyo a víctimas.", "acc": [{"t": "hoy", "x": "Infórmate de cómo funciona la reinserción en Chile. Los prejuicios también cierran puertas."}, {"t": "mes", "x": "Dona libros a una biblioteca penitenciaria a través de una fundación."}, {"t": "semana", "x": "Hazte voluntario en un programa de acompañamiento a personas que salen de la cárcel."}, {"t": "oficio", "x": "Contrata o capacita a una persona en proceso de reinserción."}]}}, "tiempos": [{"k": "hoy", "t": "Hoy, en 5 minutos"}, {"k": "mes", "t": "Una vez al mes"}, {"k": "semana", "t": "Todas las semanas"}, {"k": "oficio", "t": "Con mi profesión"}], "hoy": {"residencias": "Averigua cómo se postula para ser familia de acogida. Aunque no sea para ti, compártelo con alguien que podría.", "sala-cuna": "Pregunta en tu trabajo, tu curso o tu edificio quién tiene hijos chicos y con quién los deja. Puede que alguien necesite una mano.", "pobreza-territorial": "Compra algo hecho por un productor o artesano de una zona rural de tu región, directo y sin intermediarios. Y pregúntale cómo se vive allá.", "redes-sociales": "Esta noche, pregúntale a un niño o adolescente cercano qué es lo que más le gusta y lo que menos le gusta de las redes. Y escucha, sin retar."}, "foco": {"1789441011641-62a633902cea": "50% 85%", "1695556746253-ab635cedac50": "50% 15%", "1670251684279-67cc41b1758c": "60% 25%", "1778098678756-e761c9df9938": "62% 40%", "1616286608358-0e1b143f7d2f": "55% 30%", "1761839257647-df30867afd54": "50% 35%", "1758270704763-22072a90d3b6": "50% 45%", "1573496546038-82f9c39f6365": "50% 45%", "1765648684555-de2d0f6af467": "60% 40%", "1603129473525-4cd6f36fe057": "50% 25%", "1505685679686-2490cab6217d": "75% 30%", "1592381499682-33cee994fedd": "50% 55%", "1759852692971-a2abc6799cbd": "35% 15%", "1581726707445-75cbe4efc586": "55% 40%", "1486887396153-fa416526c108": "50% 55%", "1791318554903-cc1ef4931528": "50% 35%", "1577896850561-dc005e5b5689": "50% 35%", "1600104197373-c07cc35e4f61": "90% 55%", "1753164597612-5e71b83fda91": "40% 40%", "1687293233471-187c8df1beef": "55% 35%", "1491841550275-ad7854e35ca6": "30% 55%", "1758691031958-29541f3207a5": "55% 30%", "1532789339108-2ebc484efbf1": "50% 40%", "1638776156474-9b989930d62d": "50% 70%", "1759272548449-7b689a81c8fb": "45% 35%", "1507537362848-9c7e70b7b5c1": "50% 40%", "1597056161974-458b172dac56": "72% 85%", "1520127877998-122c33e8eb38": "50% 35%", "1761839262867-af53d08b0eb5": "50% 45%", "1770564512417-2b903f44ab93": "50% 40%", "1578645096265-51bee68d32c1": "50% 50%", "1648221350871-e3ae3c8d0f58": "50% 45%", "1756982477661-107a1c72c8fd": "50% 40%", "1763478868195-1c61e84a6949": "60% 22%", "1667318993180-edfa9748fe42": "45% 22%", "1641867943064-51eb03c560b8": "50% 40%", "1604823981611-de758faeee43": "50% 30%", "1764173039543-f9f197744e1b": "50% 35%", "1569937703691-0f9b8cf21a25": "50% 35%", "1573497620053-ea5300f94f21": "50% 35%", "1758525861586-1c8c8e424dc8": "50% 30%", "1765307639918-a99f7f3d9f75": "50% 35%", "1687422810663-c316494f725a": "55% 40%", "1758599668429-121d54188b9c": "70% 30%", "1790008882005-6ea2c9b7e75a": "60% 45%", "1758274252296-a63b1d7d4bb8": "50% 40%", "1607748862156-7c548e7e98f4": "50% 30%", "1758599668178-d9716bbda9d5": "50% 30%", "1761839256545-4268b03606c0": "65% 35%", "1544928938-6852c1925194": "50% 22%", "1770096679916-2cd9c720d400": "40% 40%", "1772249541673-237a516d5c5e": "50% 65%", "1776267034802-0f5c5a0b1807": "50% 75%", "1626073738443-f69ddf7cf8fb": "50% 50%", "1614338577197-5812cb856df7": "50% 60%", "1660796334912-8ce8e9c2cff0": "45% 50%", "1758525226653-490405551ce9": "60% 50%", "1556488450-afb93ae98ac6": "50% 25%", "1758685733897-80154016629f": "15% 95%", "1600101829065-d91f0d9c200b": "50% 85%", "1769353086138-19ee65291a04": "40% 40%", "1758525747620-00284612bffc": "50% 20%", "1759354848721-e23a7f51305d": "50% 30%", "1777846880906-7fed39eef24f": "40% 5%", "1563062067-7700e1d9ae1d": "75% 40%", "1730127730383-ace76bc55d16": "60% 45%", "1559061542-7f9ef5f51b62": "30% 40%", "1787281587844-4a4d5f03d4de": "40% 40%", "1745265797426-8db5c22cf9e3": "50% 30%", "19894924": "50% 55%", "19894926": "50% 55%", "37276554": "45% 40%", "1778098682395-72ef2bcd0f50": "50% 55%", "1778098684640-4d5d959acbe2": "50% 60%", "13465573": "40% 75%", "18075662": "50% 50%", "41001189": "50% 45%", "8342278": "60% 40%", "20459084": "50% 40%", "1778098684034-67f3437781d4": "50% 60%", "1778098681471-ec432e0cf4db": "60% 60%", "6957113": "50% 30%", "7659543": "50% 35%", "7176137": "50% 40%", "10029828": "50% 35%", "7516571": "60% 30%", "10029310": "50% 35%", "34185205": "40% 35%", "34185235": "35% 30%", "11839979": "50% 35%", "6334769": "40% 30%", "6334779": "55% 40%", "5889956": "50% 45%", "7282773": "50% 30%", "38240025": "50% 40%", "37827733": "40% 30%", "37829293": "50% 25%", "37810243": "50% 40%", "40490251": "45% 35%", "3428295": "35% 40%", "19610879": "45% 25%", "2179721": "50% 40%", "33317471": "60% 25%", "6129113": "35% 35%", "19034027": "40% 30%", "29765590": "50% 45%", "33940741": "45% 40%", "35703821": "55% 35%", "37852096": "50% 45%", "4226216": "55% 30%", "7705912": "50% 50%", "40316548": "45% 35%", "6382654": "50% 30%", "8430307": "50% 35%", "3760284": "55% 30%", "3775160": "55% 30%", "7803785": "45% 55%", "5710527": "38% 35%", "7983578": "50% 35%", "8441791": "55% 40%", "19832604": "35% 30%", "19832610": "50% 40%", "6547472": "60% 28%", "7495965": "35% 30%", "6248948": "45% 30%", "7495226": "50% 35%", "3791665": "45% 40%", "7551629": "60% 35%", "7983563": "60% 35%", "7156144": "70% 25%", "19014374": "50% 35%", "37810245": "45% 30%", "37739905": "40% 30%", "37827709": "55% 30%", "5029929": "50% 18%", "37809797": "62% 40%", "13834214": "45% 30%", "3775093": "50% 30%", "8865442": "50% 30%", "6874470": "45% 30%", "3021973": "60% 30%", "6972731": "35% 35%", "14318650": "50% 40%", "7927339": "45% 30%", "6624305": "55% 25%", "31335985": "50% 35%", "9987366": "45% 35%", "5585289": "40% 35%", "6838549": "55% 30%", "6670097": "50% 35%", "6874550": "70% 30%", "8871546": "50% 50%", "39190888": "50% 55%", "771317": "60% 35%", "8197535": "30% 35%", "37707013": "50% 25%", "37827738": "40% 30%", "5212350": "60% 30%", "32881356": "45% 35%", "8821536": "50% 35%", "5880082": "50% 60%", "33958749": "50% 75%", "28296063": "50% 60%", "39244327": "60% 35%", "18197018": "50% 40%", "8385467": "50% 50%", "16107753": "70% 35%", "11581663": "40% 35%", "17315935": "50% 40%", "33312264": "35% 30%", "7551677": "50% 55%", "3934328": "55% 50%", "32435948": "70% 40%", "38316693": "50% 35%", "7291304": "50% 60%", "5036668": "50% 45%", "36652538": "50% 55%", "33683227": "50% 50%", "5579992": "50% 35%", "7329664": "60% 30%", "6788918": "50% 30%", "8517924": "50% 50%", "6958704": "60% 35%", "40297273": "50% 45%", "7901535": "50% 40%", "41562119": "45% 50%"}};
 /* Noticias de la semana (18 y 19 nov 2026): informes, desarrollos web y posts. Generado por build_content.py. */
 window.MU_NEWS=[
+{
+"id": "despues-de-los-50",
+"post": "despues-de-los-50-2026-12-13",
+"fecha": "Domingo 13 de diciembre",
+"doc": "261213 Despues de los 50",
+"area": "trabajo",
+"areas": [
+"trabajo",
+"mayores",
+"pobreza"
+],
+"kw": [
+"empleo",
+"trabajo",
+"laboral",
+"capacita",
+"mayores",
+"oficio",
+"inclusión",
+"emprend"
+],
+"titulo": "Tu red también es trabajo",
+"img": "https://images.pexels.com/photos/5710527/pexels-photo-5710527.jpeg?auto=compress&cs=tinysrgb&w=1600",
+"img2": "https://images.pexels.com/photos/5579992/pexels-photo-5579992.jpeg?auto=compress&cs=tinysrgb&w=1600",
+"img3": "https://images.pexels.com/photos/7329664/pexels-photo-7329664.jpeg?auto=compress&cs=tinysrgb&w=1600",
+"orgs": [
+{
+"n": "Fundación Emplea",
+"d": "Del Hogar de Cristo. Activación laboral de personas excluidas del mercado de trabajo, con cursos, capacitación y proyectos junto a empresas. Se puede postular a sus programas, y las empresas pueden sumarse con proyectos de empleabilidad. Nacional.",
+"w": "https://www.fundacionemplea.cl",
+"e": "activacionlaboral@fundacionemplea.cl"
+},
+{
+"n": "Hogar de Cristo",
+"d": "Acompaña a personas en pobreza en vivienda, educación, salud y empleabilidad, y financia la Fundación Emplea. Recibe socios, voluntarios y donaciones. Nacional.",
+"w": "https://www.hogardecristo.cl/voluntariado/"
+}
+],
+"bajada": "Quien pierde el trabajo pasados los 50 suele enviar decenas de currículums sin respuesta. La investigación lleva medio siglo mostrando que muchos empleos no llegan por un aviso, sino por alguien que conoce a alguien. Qué son los «lazos débiles», cómo se descubrieron, qué comprobó el experimento más grande sobre el tema y por qué una recomendación puede cambiar una vida.",
+"noticia": "Después de los 50, sin trabajo: la experiencia no alcanza si nadie abre la puerta, y una recomendación puede hacerlo",
+"blocks": [
+{
+"k": "p",
+"h": "El 13 de diciembre de 2026, El Mercurio contó la historia de Jaime Carrasco, contador auditor de 56 años, que perdió su trabajo en enero de 2025, ha postulado a decenas de cargos y casi nunca recibe siquiera un correo de rechazo. En Chile, quienes tienen entre 50 y 64 años tardan más del doble que los jóvenes en volver a trabajar. La pregunta de fondo no es solo por qué se los descarta, sino por dónde vuelven: cuando los portales no responden, ¿qué abre la puerta?",
+"src": "El Mercurio, Cuerpo C, págs. 10 y 11, «Nuevo currículum, nuevas tecnologías, mismos trabajadores: la difícil recuperación de la generación sénior en el mercado laboral», Judith Herrera C., 13 de diciembre de 2026."
+},
+{
+"k": "dato",
+"d": "92%",
+"h": "de los headhunters encuestados recibió alguna vez la instrucción de descartar a un candidato por su edad.",
+"src": "Panel Laboral de la Universidad Andrés Bello, octubre de 2026, citado por El Mercurio."
+},
+{
+"k": "p",
+"h": "Ese filtro opera antes de que alguien lea el nombre. Por eso, para quien tiene más de 50, una persona que diga «yo lo conozco, vale la pena» puede ser la única forma de llegar a una entrevista."
+},
+{
+"k": "h",
+"h": "Cómo se descubrió"
+},
+{
+"k": "p",
+"h": "A fines de los años sesenta, el sociólogo estadounidense Mark Granovetter entrevistó a hombres de un suburbio de Boston que habían cambiado de trabajo hacía poco. Les preguntó cómo se habían enterado del puesto. Esperaba que la respuesta fueran los amigos íntimos y la familia. No fue así: la mayoría de quienes encontraron trabajo por un contacto lo hizo a través de conocidos a los que veía «a veces» o «rara vez».",
+"src": "Mark Granovetter, «Getting a Job: A Study of Contacts and Careers», 1974: https://openlibrary.org/works/OL3507658W"
+},
+{
+"k": "p",
+"h": "En 1973 publicó esa idea con un título que se volvió uno de los artículos más citados de las ciencias sociales: «La fuerza de los lazos débiles».",
+"src": "Mark Granovetter, «The Strength of Weak Ties», American Journal of Sociology, 1973: https://doi.org/10.1086/225469"
+},
+{
+"k": "h",
+"h": "Qué es un lazo débil"
+},
+{
+"k": "p",
+"h": "Un lazo fuerte es alguien con quien compartimos mucho: la familia, los amigos cercanos. Un lazo débil es un excompañero de trabajo, una apoderada del curso de los hijos, el vecino con el que se conversa en la feria. Los lazos fuertes se parecen a nosotros y saben lo mismo que nosotros. Los débiles conectan con otros mundos y, por eso, traen información nueva: un cargo que se va a abrir, una empresa que está creciendo, alguien que necesita justo esa experiencia."
+},
+{
+"k": "p",
+"h": "Una red con muchos lazos débiles funciona como un puente. Quien queda sin trabajo después de los 50 tiene, en general, una red grande construida en décadas. El problema es que esa red se apaga: da vergüenza pedir, los excolegas se dispersan y la búsqueda se vuelve solitaria."
+},
+{
+"k": "h",
+"h": "Por qué pasa y qué produce"
+},
+{
+"k": "p",
+"h": "Las ofertas que llegan por un conocido tienen algo que un aviso no tiene: confianza. Quien recomienda pone algo de su prestigio, y quien contrata recibe información que ningún currículum entrega. Para alguien que es descartado por su fecha de nacimiento, esa confianza compensa el prejuicio: ya no es un número de RUT, es una persona con nombre."
+},
+{
+"k": "p",
+"h": "Cuando eso no ocurre, el desempleo se alarga, y el desempleo largo deja huella. Juan Bravo, director del Observatorio del Contexto Económico de la Universidad Diego Portales, advierte que los periodos extensos sin trabajo se asocian a pérdida de habilidades, más enfermedades físicas y psicológicas y mayor riesgo de pobreza.",
+"src": "El Mercurio, Cuerpo C, pág. 11, 13 de diciembre de 2026."
+},
+{
+"k": "q",
+"h": "La cesantía te golpea la autoestima, porque uno está acostumbrado a trabajar, a tener responsabilidades y a sentirse útil",
+"who": "Jaime Carrasco, en El Mercurio"
+},
+{
+"k": "h",
+"h": "Por qué la búsqueda formal no alcanza"
+},
+{
+"k": "p",
+"h": "Hoy buena parte de la selección pasa por portales y filtros automáticos que ordenan currículums por palabras clave, años de experiencia y fechas. Andrea Verdugo, periodista de 70 años, tuvo que aprender a hacer un currículum de una página para que esos filtros no la sacaran antes de que un humano lo leyera. Y aun así, dice, «te googlean, ven el rutificador» y te dejan de lado. El programa estatal Experiencia Mayor, que subsidia la contratación de desempleados de 50 años o más, tuvo 844 inscritos en 2024 y 402 en 2025: una cifra pequeña frente a las decenas de miles que llevan más de un año buscando.",
+"src": "El Mercurio, Cuerpo C, págs. 10 y 11, 13 de diciembre de 2026, con datos del anuario estadístico del Sence."
+},
+{
+"k": "dato",
+"d": "62",
+"h": "mil desocupados de 50 años o más llevan al menos un año buscando empleo.",
+"src": "Gonzalo Durán, Fundación SOL, con datos del INE, La Tercera, 8 de diciembre de 2026: https://www.latercera.com/cartas-al-director/noticia/generacion-de-empleo/"
+},
+{
+"k": "h",
+"h": "La evidencia más fuerte"
+},
+{
+"k": "p",
+"h": "Durante décadas, la idea de Granovetter se apoyó en encuestas. Faltaba una prueba causal. En 2022, un equipo de LinkedIn, Harvard, Stanford y el MIT publicó en la revista Science los resultados de experimentos con unos 20 millones de usuarios de LinkedIn durante cinco años. La plataforma variaba al azar las sugerencias de «personas que quizás conozcas», lo que cambiaba cuántos lazos fuertes o débiles formaba cada usuario. Después midieron quiénes cambiaban de trabajo."
+},
+{
+"k": "p",
+"h": "El resultado confirmó la idea: los lazos moderadamente débiles, gente con pocos contactos en común, fueron los que más aumentaron la movilidad laboral. Los muy fuertes ayudaban menos, y los extremadamente débiles también.",
+"src": "Karthik Rajkumar, Guillaume Saint-Jacques, Iavor Bojinov, Erik Brynjolfsson y Sinan Aral, «A causal test of the strength of weak ties», Science, 2022: https://doi.org/10.1126/science.abl4476"
+},
+{
+"k": "h",
+"h": "Qué marca la diferencia"
+},
+{
+"k": "p",
+"h": "Los prejuicios sobre los trabajadores mayores, en su mayoría, no resisten la evidencia. María José Bosch, directora del Centro Trabajo y Familia del ESE Business School, resume que «casi todos los estereotipos sobre los trabajadores mayores son infundados».",
+"src": "El Mercurio, Cuerpo C, pág. 11, 13 de diciembre de 2026."
+},
+{
+"k": "p",
+"h": "Lo que marca la diferencia es que alguien abra la conversación. No hace falta ser gerente: basta con reenviar una oferta, presentar a dos personas por correo, revisar un currículum o decir «conozco a alguien» en la reunión en que se habla de una vacante. Cada uno de esos gestos convierte a quien busca en una persona conocida para quien contrata."
+},
+{
+"k": "h",
+"h": "Qué significa para Chile hoy"
+},
+{
+"k": "p",
+"h": "Chile envejece rápido y la gente vivirá y trabajará más años. Con más de un millón de personas desocupadas y un desempleo de 10% en el trimestre agosto-octubre de 2026, la búsqueda de trabajo después de los 50 no es un problema individual: es una pérdida de experiencia que el país no se puede permitir. El Estado puede subsidiar y capacitar, pero la puerta muchas veces la abre un conocido.",
+"src": "Daniel Matamala, «Habla el ministro del ramo», La Tercera, 12 de diciembre de 2026: https://www.latercera.com/opinion/noticia/habla-el-ministro-del-ramo/"
+},
+{
+"k": "q",
+"h": "Estamos viviendo más años, vamos a trabajar más tiempo. Entonces, ¿qué pasa si después de los 60 te sacan del mercado? No puede ser",
+"who": "Andrea Verdugo, en El Mercurio"
+}
+],
+"mas": [
+{
+"tipo": "Video",
+"t": "El alarmante sesgo que sufren los mayores de 50 para encontrar trabajo",
+"a": "— ADN Chile",
+"y": "2026, 10 min, en español",
+"d": "Un segmento sobre el prejuicio que enfrentan quienes buscan trabajo después de los 50; es el mismo muro con el que chocan las personas de esta historia.",
+"u": "https://www.youtube.com/watch?v=1IXTmxDJgnM"
+},
+{
+"tipo": "Video",
+"t": "Personas mayores de 50 años tardan 10 meses en encontrar trabajo, según estudio",
+"a": "— CHV Noticias",
+"y": "2026, 11 min, en español",
+"d": "Cifras y testimonios de la espera larga, que muestran que esta historia no es un caso aislado.",
+"u": "https://www.youtube.com/watch?v=KP_VFxObUm8"
+},
+{
+"tipo": "Video",
+"t": "La teoría de los lazos débiles: por qué tus conocidos son clave para encontrar trabajo",
+"a": "— CNN Chile",
+"y": "2026, 2 min, en español",
+"d": "Una explicación breve de la idea de Granovetter, base de la acción que propone esta historia.",
+"u": "https://www.youtube.com/watch?v=-YGHJ38_zfM"
+},
+{
+"tipo": "Video",
+"t": "Mark Granovetter: Nuevos empleos de personas con vínculos débiles",
+"a": "— Fundación BBVA",
+"y": "2022, 7 min, con subtítulos",
+"d": "El propio Granovetter cuenta cómo descubrió que los conocidos lejanos traen las oportunidades nuevas.",
+"u": "https://www.youtube.com/watch?v=mdsSbchg4Ig"
+},
+{
+"tipo": "Libro",
+"t": "Getting a Job: A Study of Contacts and Careers",
+"a": "— Mark Granovetter",
+"y": "1974",
+"d": "El estudio clásico sobre cómo se encuentra trabajo a través de los contactos.",
+"u": "https://openlibrary.org/works/OL3507658W"
+},
+{
+"tipo": "Estudio",
+"t": "The Strength of Weak Ties",
+"a": "— Mark Granovetter",
+"y": "1973",
+"d": "El artículo que dio nombre a la idea de los lazos débiles.",
+"u": "https://doi.org/10.1086/225469"
+},
+{
+"tipo": "Estudio",
+"t": "A causal test of the strength of weak ties",
+"a": "— Karthik Rajkumar y otros",
+"y": "2022",
+"d": "El experimento con millones de usuarios de LinkedIn que comprobó el poder de los conocidos para encontrar empleo.",
+"u": "https://doi.org/10.1126/science.abl4476"
+}
+],
+"tags": [
+"#empleo",
+"#edadismo",
+"#mayoresde50",
+"#trabajo",
+"#redes",
+"#historias",
+"#lazosdebiles",
+"#desempleo",
+"#personasmayores",
+"#inclusionlaboral"
+],
+"historia": {
+"p": [
+"Andrea Verdugo es periodista y tiene 70 años. En marzo de 2025 perdió su trabajo en un centro cultural. Tuvo que aprender desde cero a armar el currículum que hoy piden las empresas: una página, formato específico y palabras clave para que los filtros automáticos no la descartaran. Sintió que la edad la delataba: «Te googlean, ven el rutificador… Ya te descubren y ahí te dejan de lado». También chocó con la sobrecalificación: avisos que piden «como máximo dos años de experiencia». En noviembre de 2026 volvió a trabajar. «Ha sido como un rejuvenecer», dice. «Es un alivio súper grande, me ha permitido dormir mejor, mantener mi casa y poder sentir que soy capaz».",
+"Antes de publicar el post 3, pedir a El Mercurio el contacto de Andrea Verdugo para avisarle o pedirle permiso."
+],
+"src": "El Mercurio, Cuerpo C, págs. 10 y 11, Judith Herrera C., 13 de diciembre de 2026.",
+"extra": ""
+},
+"ideas": [
+"Comparte las ofertas de tu trabajo.",
+"Recomienda a alguien que conoces.",
+"Ayuda a ordenar un currículum.",
+"Apoya un programa de empleo."
+],
+"quePaso": [
+"El Mercurio publicó el 13 de diciembre de 2026 un reportaje sobre la «generación sénior» que pierde el empleo. Con datos del INE, recuerda que en Chile hay más de un millón de personas desocupadas y que quienes más tardan en encontrar trabajo son las de 50 a 64 años: demoran más del doble que los más jóvenes. El Panel Laboral de la Universidad Andrés Bello, de octubre de 2026, encuestó a 30 headhunters: el 84% cree que los mayores de 55 años tienen menos o muchas menos oportunidades; el 92% ha recibido alguna vez de un cliente la instrucción de descartar candidatos por su edad, y el 72% dice que esas instrucciones son frecuentes u ocasionales. La barrera más citada es la percepción de que se adaptan menos a la tecnología (40,4%). Según el estudio Cincuentímetro (Cadem para Caja Los Andes, 700 personas de 50 años o más), el 52% vivió discriminación por edad en el trabajo en los últimos tres años.",
+"El reportaje cuenta dos historias. Jaime Carrasco, contador auditor de 56 años, perdió su trabajo en el área financiera de una empresa de retail en enero de 2025; desde entonces maneja para Uber, ha postulado a decenas de cargos y casi nunca recibe respuesta. Andrea Verdugo, periodista de 70 años, perdió su trabajo en un centro cultural en marzo de 2025, aprendió a hacer un currículum de una página y consiguió empleo como asesora comunicacional a fines de noviembre de 2026. El programa Experiencia Mayor del Sence, que subsidia la contratación de desempleados de 50 años o más, tuvo 844 inscritos en 2024 y 402 en 2025."
+],
+"origen": "El Mercurio, Cuerpo C, págs. 10 y 11, «Nuevo currículum, nuevas tecnologías, mismos trabajadores: la difícil recuperación de la generación sénior en el mercado laboral», Judith Herrera C., 13 de diciembre de 2026. La Tercera, columna «Habla el ministro del ramo», Daniel Matamala, 12 de diciembre de 2026: https://www.latercera.com/opinion/noticia/habla-el-ministro-del-ramo/",
+"iso": "2026-12-13"
+},
+{
+"id": "amabilidad-en-redes",
+"post": "amabilidad-en-redes-2026-12-13",
+"fecha": "Domingo 13 de diciembre",
+"doc": "261213 Amabilidad en redes",
+"area": "educacion",
+"areas": [
+"educacion",
+"ninez",
+"salud",
+"mujeres"
+],
+"kw": [
+"acoso",
+"bullying",
+"convivencia",
+"digital",
+"jóvenes",
+"adolescen",
+"salud mental",
+"prevención"
+],
+"titulo": "Dos comentarios amables",
+"img": "https://images.pexels.com/photos/6788918/pexels-photo-6788918.jpeg?auto=compress&cs=tinysrgb&w=1600",
+"img2": "https://images.pexels.com/photos/8517924/pexels-photo-8517924.jpeg?auto=compress&cs=tinysrgb&w=1600",
+"img3": "https://images.pexels.com/photos/6958704/pexels-photo-6958704.jpeg?auto=compress&cs=tinysrgb&w=1600",
+"orgs": [
+{
+"n": "Fundación Summer",
+"d": "Prevención temprana en salud mental y del ciberacoso en colegios, universidades y empresas, con charlas para estudiantes, centros de padres y profesores. Se puede llevar a un colegio o apoyar con aportes. Difunde la línea de ayuda *4141, las 24 horas. Nacional.",
+"w": "https://fsummer.org/fundacion/"
+},
+{
+"n": "The Kindness Mob",
+"d": "Movimiento nacido en Estados Unidos en 2023 que responde al acoso en redes con miles de comentarios amables. Cualquiera puede nominar a alguien que necesite apoyo o sumarse a sus intervenciones, también desde Chile. En línea.",
+"w": "https://thekindnessmob.org"
+}
+],
+"bajada": "Cuando alguien es humillado en redes, casi nunca está solo con quien lo ataca: hay cientos o miles mirando. La psicología sabe hace más de cincuenta años que, cuando muchos miran, pocos actúan. Qué es el efecto espectador, qué le hace el acoso a quien lo recibe y por qué un comentario amable de un desconocido puede cambiar cómo termina la historia.",
+"noticia": "Dos comentarios amables por cada insulto: un movimiento de desconocidos responde al acoso en redes con amabilidad",
+"blocks": [
+{
+"k": "p",
+"h": "El 13 de diciembre de 2026, El Mercurio contó la historia de The Kindness Mob, un grupo que nació en Estados Unidos y que ya ha escrito más de 830 mil comentarios amables a personas que estaban siendo humilladas en internet. Su regla es simple: no contestar al odio, sino buscar dos comentarios buenos y responderles a ellos. La pregunta que deja es incómoda: si un desconocido al otro lado del mundo puede hacer eso, ¿qué hacemos nosotros cuando vemos una burla en el teléfono?",
+"src": "El Mercurio, Cuerpo A, pág. 29, «Kindness Mob, el movimiento que combate el odio en la web con mensajes amables de desconocidos», Teresa Leiva, 13 de diciembre de 2026."
+},
+{
+"k": "dato",
+"d": "1",
+"h": "de cada 2 niños, niñas y adolescentes en Chile ha tenido alguna experiencia de ciberacoso, como víctima o como agresor.",
+"src": "Radiografía Digital de Niños, Niñas y Adolescentes 2025, Claro y Criteria, citada por Chilevisión: https://www.chilevision.cl/noticias/tendencias/uno-de-cada-dos-ninos-y-adolescentes-en-chile-ha-vivido-ciberacoso-segun-estudio/"
+},
+{
+"k": "h",
+"h": "Cómo se descubrió el efecto espectador"
+},
+{
+"k": "p",
+"h": "En 1964, el asesinato de Kitty Genovese en Nueva York se volvió famoso por una versión de prensa que decía que decenas de vecinos habían escuchado sus gritos sin llamar a la policía. Esa versión luego se demostró exagerada, pero hizo que dos psicólogos, John Darley y Bibb Latané, se preguntaran por qué la gente no ayuda. En un experimento, estudiantes que creían conversar por intercomunicador escuchaban a otro participante sufrir una crisis. Cuando creían ser los únicos que lo escuchaban, la gran mayoría salió a buscar ayuda. Cuando creían que había otros cuatro escuchando, solo una parte lo hizo, y más tarde.",
+"src": "John Darley y Bibb Latané, «Bystander intervention in emergencies: Diffusion of responsibility», Journal of Personality and Social Psychology, 1968: https://doi.org/10.1037/h0025589"
+},
+{
+"k": "p",
+"h": "Lo llamaron difusión de la responsabilidad: mientras más personas son testigos, más fácil es pensar que otro se hará cargo."
+},
+{
+"k": "h",
+"h": "Qué pasa en las redes"
+},
+{
+"k": "p",
+"h": "En internet, el número de testigos se multiplica por miles. Una burla en los comentarios de un video puede ser vista por cientos de personas que piensan lo mismo: «no es asunto mío», «alguien más dirá algo», «si respondo, me van a atacar a mí». El resultado es que quien recibe el ataque ve solo el odio y el silencio, y el silencio también se lee como aprobación."
+},
+{
+"k": "p",
+"h": "Las plataformas agregan un problema: responder al insulto, incluso para defender, le da más interacción y lo hace más visible. Por eso The Kindness Mob propone no contestar al agresor, sino llenar el espacio de mensajes buenos para la persona."
+},
+{
+"k": "q",
+"h": "Me di cuenta de que hablamos con las personas en internet como si no fueran reales, como si todo fuera un juego que estamos jugando en el computador",
+"who": "Tyler Brickley, creador de The Kindness Mob, en El Mercurio"
+},
+{
+"k": "h",
+"h": "Qué le hace el acoso a quien lo recibe"
+},
+{
+"k": "p",
+"h": "El acoso en línea no termina al cerrar la aplicación: viaja en el bolsillo, llega de noche y lo ven todos. En Chile, la Fundación Katy Summer, la Universidad del Desarrollo y StatKnows estudiaron en 2020 la relación entre ciberacoso y salud mental en jóvenes, un vínculo que la investigación internacional asocia con ansiedad, aislamiento y, en los casos más graves, ideas suicidas.",
+"src": "Fundación Katy Summer, UDD y StatKnows, «Estudio Ciberacoso y Salud Mental», 2020: https://psicologia.udd.cl/cebcs/files/2021/03/Estudio-Ciberacoso-y-Salud-Mental-2020-Fundacion-Summer.pdf"
+},
+{
+"k": "p",
+"h": "No golpea a todos por igual. Más del 71% de las víctimas de ciberacoso escolar son niñas o adolescentes mujeres, y cerca de la mitad de las personas que nomina The Kindness Mob son ridiculizadas por su apariencia física.",
+"src": "Defensoría de la Niñez, 2024, citada por El Desconcierto, marzo de 2026: https://eldesconcierto.cl/2026/03/18/71-de-ciberacoso-escolar-en-chile-afecta-a-mujeres-como-identificar-si-hostigan-o-difunden-fotos-intimas-de-tu-hija/amp · El Mercurio, 13 de diciembre de 2026."
+},
+{
+"k": "p",
+"h": "Monica Lewinsky, que vivió una de las primeras humillaciones masivas de la era de internet, lo describe en su charla TED: la vergüenza pública se volvió una industria, y cada clic la alimenta. Su llamado es a mirar de otra forma: a cambiar el clic por compasión.",
+"src": "Monica Lewinsky, «El precio de la vergüenza», TED, 2015: https://www.ted.com/talks/monica_lewinsky_the_price_of_shame"
+},
+{
+"k": "h",
+"h": "Por qué prohibir no alcanza"
+},
+{
+"k": "p",
+"h": "Chile discute leyes sobre redes sociales, deepfakes e inteligencia artificial. Esas normas pueden obligar a las plataformas a retirar contenido o a verificar edades, pero no llegan al momento exacto en que alguien lee una burla y decide si se queda callado. Ese momento le pertenece a cada usuario: a un compañero de curso, a una tía que ve el video, a un desconocido que pasa por ahí."
+},
+{
+"k": "h",
+"h": "Qué marca la diferencia"
+},
+{
+"k": "p",
+"h": "Los estudios sobre el efecto espectador muestran que basta con que una sola persona actúe para que otras se animen. En redes, eso significa que el primer comentario amable abre la puerta a los siguientes. La experiencia de The Kindness Mob lo muestra en escala: Megan, una mujer con displasia metatrópica que fue objeto de burlas crueles tras subir un video jugando golf, pasó horas llorando al leer los miles de mensajes buenos que llegaron después.",
+"src": "El Mercurio, Cuerpo A, pág. 29, 13 de diciembre de 2026."
+},
+{
+"k": "dato",
+"d": "830",
+"h": "mil comentarios amables ha escrito The Kindness Mob desde 2023.",
+"src": "El Mercurio, 13 de diciembre de 2026."
+},
+{
+"k": "p",
+"h": "En la casa y en el colegio también se previene: conversar sobre lo que se escribe, preguntar «¿qué sentiría la persona que lo lee?» y mostrar con el ejemplo que defender a alguien no es exponerse sino acompañar."
+},
+{
+"k": "h",
+"h": "Qué significa para Chile hoy"
+},
+{
+"k": "p",
+"h": "Si uno de cada dos niños y adolescentes ha vivido alguna experiencia de ciberacoso, cada curso del país tiene víctimas, agresores y, sobre todo, testigos. El cambio no depende solo de leyes ni de plataformas: depende de que los testigos dejen de ser espectadores. Un comentario amable cuesta segundos. Para quien lo recibe, puede ser la prueba de que no todo el mundo está en su contra."
+},
+{
+"k": "q",
+"h": "Quizás no podamos lograrlo para todos, pero hemos cambiado internet para varias personas",
+"who": "Tyler Brickley, en El Mercurio"
+}
+],
+"mas": [
+{
+"tipo": "Video",
+"t": "How \"The Kindness Mob\" tackles online bullying",
+"a": "— CBS Mornings",
+"y": "2026, 8 min, en inglés",
+"d": "Un reportaje sobre cómo trabaja el movimiento de Tyler Brickley y a quiénes ha acompañado; es la misma historia que contó El Mercurio.",
+"u": "https://www.youtube.com/watch?v=_32Y7h_MLM0"
+},
+{
+"tipo": "Video",
+"t": "El precio de la vergüenza",
+"a": "— Monica Lewinsky, TED",
+"y": "2015, 22 min, con subtítulos en español",
+"d": "Lo que siente quien recibe el odio en internet, contado desde dentro.",
+"u": "https://www.youtube.com/watch?v=H_8y0WLm78U"
+},
+{
+"tipo": "Video",
+"t": "Ciberacoso: la mitad de los jóvenes entre 15 y 29 años lo ha sufrido en Chile",
+"a": "— Teletrece",
+"y": "2021, 2 min, en español",
+"d": "Las cifras chilenas del problema que la historia cuenta desde lejos.",
+"u": "https://www.youtube.com/watch?v=UNnO0SBLCRc"
+},
+{
+"tipo": "Libro",
+"t": "So You've Been Publicly Shamed",
+"a": "(Humillación en las redes) — Jon Ronson",
+"y": "2015",
+"d": "Personas cuya vida cambió tras una ola de burlas en internet; ayuda a entender el peso de un comentario.",
+"u": "https://openlibrary.org/works/OL17312335W"
+},
+{
+"tipo": "Estudio",
+"t": "Bystander intervention in emergencies: Diffusion of responsibility",
+"a": "— John Darley y Bibb Latané",
+"y": "1968",
+"d": "El experimento que explica por qué, cuando muchos miran, pocos actúan.",
+"u": "https://doi.org/10.1037/h0025589"
+},
+{
+"tipo": "Estudio",
+"t": "Estudio Ciberacoso y Salud Mental 2020",
+"a": "— Fundación Katy Summer, UDD y StatKnows",
+"y": "2020",
+"d": "La relación entre ciberacoso y salud mental en jóvenes chilenos.",
+"u": "https://psicologia.udd.cl/cebcs/files/2021/03/Estudio-Ciberacoso-y-Salud-Mental-2020-Fundacion-Summer.pdf"
+}
+],
+"tags": [
+"#ciberacoso",
+"#amabilidad",
+"#redessociales",
+"#convivenciadigital",
+"#familias",
+"#historias",
+"#efectoespectador",
+"#saludmental",
+"#jovenes",
+"#bullying"
+],
+"historia": {
+"p": [
+"Tyler Brickley vive en Kansas City, Misuri, y es padre de cuatro hijos. Desde niño le llamaba la atención cómo cambiaba el trato entre las personas cuando no estaban frente a frente. El 1 de enero de 2023 abrió una cuenta en TikTok para reunir a diez personas que escribieran mensajes amables a desconocidos. Uno de los casos que más lo marcó es el de Megan, una mujer con displasia metatrópica, que afecta el desarrollo de los huesos y la columna, que recibió comentarios crueles tras publicar un video jugando golf. Después de la intervención, ella buscó de dónde venían los mensajes, dio con la organización y le escribió para agradecer: «Me dijo que había pasado horas llorando mientras leía todos los comentarios positivos», cuenta Brickley, que se emociona al recordarlo. «Quizás no podamos lograrlo para todos, pero hemos cambiado internet para varias personas. Y creo que eso es lo que más me enorgullece».",
+"Antes de publicar el post 3, escribir a The Kindness Mob (thekindnessmob.org) para avisarles. No mostrar el perfil ni fotos de Megan."
+],
+"src": "El Mercurio, Cuerpo A, pág. 29, Teresa Leiva, 13 de diciembre de 2026.",
+"extra": ""
+},
+"ideas": [
+"Responde con amabilidad, no al insulto.",
+"Conversa en casa sobre lo que se publica.",
+"Nomina a alguien que está siendo acosado.",
+"Lleva un programa de prevención a tu colegio."
+],
+"quePaso": [
+"El Mercurio publicó el 13 de diciembre de 2026 la historia de The Kindness Mob, un movimiento que nació el 1 de enero de 2023 en Kansas City (Estados Unidos), cuando Tyler Brickley, padre de cuatro hijos que trabaja en marketing digital, abrió una cuenta en TikTok para juntar al menos a diez personas dispuestas a dejar comentarios amables a desconocidos. Hoy tiene más de 750 mil seguidores en TikTok e Instagram, nueve voluntarios en distintos países y más de 830 mil comentarios amables escritos, con unos dos mil mensajes por intervención. En su sitio web cualquiera puede nominar a alguien que necesite apoyo; el equipo prioriza a quienes sufren acoso o tienen pocos seguidores. Cerca de la mitad de las nominaciones son personas ridiculizadas por su apariencia física, en su mayoría mujeres.",
+"Una regla del movimiento es no responder a los insultos, porque interactuar con ellos les da más visibilidad en el algoritmo. Brickley propone: «Cada vez que veas un comentario de odio en internet, no lo respondas. En esa misma sección, busca dos comentarios positivos y responde a esos». Sus próximos desafíos son desarrollar material educativo para colegios y crear comunidades en otros países, también en Latinoamérica."
+],
+"origen": "El Mercurio, Cuerpo A, pág. 29, «Kindness Mob, el movimiento que combate el odio en la web con mensajes amables de desconocidos», Teresa Leiva, 13 de diciembre de 2026. Sitio del movimiento: https://thekindnessmob.org",
+"iso": "2026-12-13"
+},
+{
+"id": "nadie-cria-solo",
+"post": "nadie-cria-solo-2026-12-13",
+"fecha": "Domingo 13 de diciembre",
+"doc": "261213 Nadie cria solo",
+"area": "ninez",
+"areas": [
+"ninez",
+"mujeres",
+"salud"
+],
+"kw": [
+"crianza",
+"familia",
+"primera infancia",
+"parental",
+"apego",
+"maltrato",
+"jardín",
+"niñez"
+],
+"titulo": "Nadie debería criar solo",
+"img": "https://images.pexels.com/photos/40297273/pexels-photo-40297273.jpeg?auto=compress&cs=tinysrgb&w=1600",
+"img2": "https://images.pexels.com/photos/7901535/pexels-photo-7901535.jpeg?auto=compress&cs=tinysrgb&w=1600",
+"img3": "https://images.pexels.com/photos/41562119/pexels-photo-41562119.jpeg?auto=compress&cs=tinysrgb&w=1600",
+"orgs": [
+{
+"n": "Casa del Encuentro",
+"d": "Desde hace más de 11 años acompaña en La Pintana la crianza de niños de 0 a 6 años junto a sus cuidadores, con espacios de juego, atención psicológica gratuita y formación; dice haber apoyado a más de 4.500 cuidadores. Recibe socios y ofrece voluntariados para empresas. Región Metropolitana.",
+"w": "https://www.casadelencuentro.cl"
+},
+{
+"n": "Familias Primero",
+"d": "Antes Familias Power. Visitas semanales a los hogares durante un año para acompañar al cuidador principal en la crianza y el aprendizaje temprano, con juego y lectura. Recibe aportes. Región Metropolitana.",
+"w": "https://www.familiaspower.cl",
+"e": "contacto@familiasprimero.cl"
+},
+{
+"n": "Ciudad del Niño",
+"d": "Programas preventivos para apoyar a madres y padres en la crianza y el cuidado de sus hijos, y para restituir derechos de niños vulnerados. Recibe socios y donaciones. Nacional.",
+"w": "https://www.ciudaddelnino.cl"
+}
+],
+"bajada": "La mayoría de los padres que gritan o golpean no lo hacen por maldad: repiten lo que vivieron, en medio del cansancio y sin nadie al lado. La evidencia muestra que la violencia en la crianza se transmite entre generaciones, pero también que se puede cortar. Qué dicen las cifras, qué es la disciplina positiva y por qué una red de apoyo cambia lo que pasa dentro de una casa.",
+"noticia": "Nadie debería criar solo: una nueva fundación acompaña a madres y padres antes de que la violencia escale",
+"blocks": [
+{
+"k": "p",
+"h": "El 13 de diciembre de 2026, El Mercurio contó que la educadora de párvulos Andrea Yarur creó una fundación para acompañar a madres y padres en contextos de vulnerabilidad antes de que los problemas de la familia lleguen a un tribunal. Cada lunes, su equipo visita casas en Rancagua. Su diagnóstico es simple: la mayoría de esas familias tiene muy pocas redes de apoyo y, muchas veces, se trata solo de una madre sola con sus hijos. La pregunta de fondo es por qué la soledad de quien cría importa tanto para lo que vive un niño.",
+"src": "El Mercurio, Cuerpo B, pág. 6, «Major Donor de Unicef y series sobre Palestina: Andrea Yarur crea fundación para la infancia», 13 de diciembre de 2026."
+},
+{
+"k": "dato",
+"d": "6",
+"h": "de cada 10 niños, niñas y adolescentes en Chile son víctimas de malos tratos físicos o psicológicos en sus hogares.",
+"src": "Encuesta Longitudinal de Primera Infancia 2017, citada por UNICEF Chile, 2026: https://www.unicef.org/chile/comunicados-prensa/unicef-6-de-cada-10-ni%C3%B1os-ni%C3%B1as-y-adolescentes-en-chile-experimentan-violencia"
+},
+{
+"k": "h",
+"h": "De dónde viene lo que sabemos"
+},
+{
+"k": "p",
+"h": "UNICEF mide la violencia en la crianza en Chile desde 1994, preguntando directamente a niños y niñas de octavo básico. En su cuarto estudio, de 2012, el 71% dijo haber recibido algún tipo de violencia de sus padres, el 51,5% alguna forma de violencia física y el 25,9% violencia física grave. En casi veinte años, la violencia leve bajó un poco, pero la grave se mantuvo.",
+"src": "UNICEF, «4.º Estudio de Maltrato Infantil en Chile», 2012: https://www.unicef.org/chile/media/1306/file/4to_estudio_de:maltrato_infantil_en_chile.pdf"
+},
+{
+"k": "p",
+"h": "Las mediciones más recientes apuntan en la misma dirección. Según la Encuesta Longitudinal de Primera Infancia, el 56,9% de los niños ha recibido agresiones psicológicas de sus cuidadores principales: gritos, insultos, amenazas.",
+"src": "UNICEF Chile, 2026: https://www.unicef.org/chile/comunicados-prensa/unicef-6-de-cada-10-ni%C3%B1os-ni%C3%B1as-y-adolescentes-en-chile-experimentan-violencia"
+},
+{
+"k": "h",
+"h": "Por qué se repite"
+},
+{
+"k": "p",
+"h": "La violencia en la crianza casi nunca es una decisión. Es una costumbre aprendida que aparece cuando un adulto está sobrepasado. La Encuesta de Conocimientos, Actitudes y Prácticas de UNICEF, de 2021, mostró que el 47% de los cuidadores considera efectiva al menos una práctica violenta y que el 33% no ve la violencia psicológica como violencia. Y un dato explica el círculo: el 41% de quienes recibieron castigos en su niñez, y los consideran legítimos, los usa con sus hijos.",
+"src": "UNICEF Chile, Encuesta CAP 2021, citada en su comunicado de 2026."
+},
+{
+"k": "q",
+"h": "La experiencia nos señala que, muchas veces, los adultos tienden a reproducir los modelos de crianza que experimentaron en su propia infancia, incluso cuando hubo violencia",
+"who": "Jessica Villegas, directora ejecutiva de la fundación de Andrea Yarur, en El Mercurio"
+},
+{
+"k": "p",
+"h": "A eso se suma el contexto. Criar solo, con poco dinero, sin dormir y sin nadie que releve, achica la paciencia de cualquiera. Por eso la soledad de quien cría no es un problema privado: es uno de los factores que más pesan en lo que vive un niño dentro de su casa."
+},
+{
+"k": "h",
+"h": "Qué produce en un niño"
+},
+{
+"k": "p",
+"h": "En los primeros años, el cerebro se organiza a partir de las relaciones con los adultos que cuidan. Un niño que vive gritos y golpes de manera habitual aprende que el mundo es amenazante y que el amor puede doler. La investigación sobre el apego muestra que esa inseguridad se asocia después a más problemas de conducta, de aprendizaje y de salud mental. No es un destino, pero es un peso que se carga por años."
+},
+{
+"k": "h",
+"h": "Qué es la disciplina positiva"
+},
+{
+"k": "p",
+"h": "A comienzos de los años ochenta, la psicóloga educacional estadounidense Jane Nelsen propuso educar con amabilidad y firmeza a la vez: poner límites claros sin humillar ni castigar, ayudar al niño a reparar sus errores y entender qué necesidad hay detrás de una conducta. Su libro «Disciplina positiva» dio origen a un método que hoy se enseña en muchos países, también en Chile.",
+"src": "Jane Nelsen, «Positive Discipline»: https://openlibrary.org/works/OL53441W"
+},
+{
+"k": "p",
+"h": "La idea central es que los límites no necesitan violencia para funcionar. Un adulto que sabe qué hacer cuando un niño hace una pataleta grita menos, no porque sea mejor persona, sino porque tiene más herramientas."
+},
+{
+"k": "h",
+"h": "Qué marca la diferencia"
+},
+{
+"k": "p",
+"h": "Las intervenciones que acompañan a los padres en su casa, semana a semana, son de las más estudiadas en infancia. Funcionan porque llegan antes del daño y porque no juzgan: enseñan, escuchan y alivian. En Chile hay organizaciones que lo hacen. Casa del Encuentro, en La Pintana, acompaña hace más de 11 años a niños de 0 a 6 años junto a sus cuidadores, con un propósito que resume todo: que ninguna familia críe en soledad.",
+"src": "Casa del Encuentro, sitio de la organización: https://www.casadelencuentro.cl"
+},
+{
+"k": "p",
+"h": "+4.500 cuidadores aprendieron en Casa del Encuentro a acompañar mejor a sus hijos.",
+"src": "Casa del Encuentro, cifras propias."
+},
+{
+"k": "p",
+"h": "Pero no todo tiene que ser un programa. Una vecina que se ofrece a cuidar a los niños una tarde, un abuelo que releva, una amiga que pregunta «¿y tú cómo estás?» también bajan la presión dentro de una casa. La red de apoyo es, en sí misma, prevención."
+},
+{
+"k": "h",
+"h": "Qué significa para Chile hoy"
+},
+{
+"k": "p",
+"h": "Chile aprobó a fines de 2026 la sala cuna universal, cuyo reglamento todavía está pendiente, y discute cómo proteger mejor a los niños que ya sufrieron vulneraciones graves. Ese esfuerzo llega, casi siempre, después. Lo que muestran las cifras de UNICEF es que la violencia empieza antes, en casas comunes, con adultos cansados que repiten lo que vivieron. Cortar ese círculo no depende solo del Estado: depende de que quien cría no esté solo.",
+"src": "El Mercurio, Cuerpo A, pág. 26, «Aunque la sala cuna universal ya es un hecho, falta el reglamento que podría tardar 6 meses», 13 de diciembre de 2026."
+},
+{
+"k": "q",
+"h": "La mayoría tiene redes de apoyo muy reducidas y en muchos casos, se trata solo de una madre sola y sus hijos",
+"who": "Andrea Yarur, en El Mercurio"
+}
+],
+"mas": [
+{
+"tipo": "Video",
+"t": "Herramientas para criar sin violencia",
+"a": "— Natalia Trenchi, UNICEF Uruguay",
+"y": "2018, 4 min, en español",
+"d": "La psiquiatra infantil da herramientas simples para poner límites sin golpes ni gritos; es el tipo de apoyo que esta historia lleva a las casas.",
+"u": "https://www.youtube.com/watch?v=6CVu3DDY68Q"
+},
+{
+"tipo": "Video",
+"t": "Cómo establecer límites desde la disciplina positiva",
+"a": "— María Soto, Aprendemos Juntos",
+"y": "2021, 7 min, en español",
+"d": "Qué es la disciplina positiva y cómo se usa en la vida diaria; es el modelo que usa la fundación de esta historia.",
+"u": "https://www.youtube.com/watch?v=f5FDj_WSmeI"
+},
+{
+"tipo": "Libro",
+"t": "Disciplina positiva",
+"a": "— Jane Nelsen",
+"y": "1981",
+"d": "El libro que dio origen al método: educar con respeto, firmeza y sin castigos.",
+"u": "https://openlibrary.org/works/OL53441W"
+},
+{
+"tipo": "Informe",
+"t": "4.º Estudio de Maltrato Infantil en Chile",
+"a": "— UNICEF",
+"y": "2012",
+"d": "La serie que mide desde 1994 la violencia que viven los niños en sus casas.",
+"u": "https://www.unicef.org/chile/media/1306/file/4to_estudio_de:maltrato_infantil_en_chile.pdf"
+},
+{
+"tipo": "Informe",
+"t": "UNICEF: 6 de cada 10 niños, niñas y adolescentes en Chile experimentan violencia en su crianza",
+"a": "— UNICEF Chile",
+"y": "2026",
+"d": "Las cifras más recientes y la evidencia de que la violencia se transmite entre generaciones.",
+"u": "https://www.unicef.org/chile/comunicados-prensa/unicef-6-de-cada-10-ni%C3%B1os-ni%C3%B1as-y-adolescentes-en-chile-experimentan-violencia"
+}
+],
+"tags": [
+"#crianza",
+"#primerainfancia",
+"#buentrato",
+"#familias",
+"#historias",
+"#LaPintana",
+"#disciplinapositiva",
+"#maltratoinfantil",
+"#apego",
+"#redesdeapoyo"
+],
+"historia": {
+"p": [
+"Andrea Yarur Ready tiene 60 años y es educadora de párvulos. Trabajó en el Colegio San Benito y en la sala cuna del Hospital Salvador, y luego se dedicó a criar a sus cuatro hijos. Hace unos ocho meses creó con ellos una fundación para acompañar a madres y padres antes de que los problemas familiares escalen. No quiere solo financiarla: todos los lunes viaja a Rancagua con el equipo de facilitadores, visita casas y escucha a las familias para diseñar un plan para cada una. «La mayoría tiene redes de apoyo muy reducidas y en muchos casos, se trata solo de una madre sola y sus hijos», dice."
+],
+"src": "El Mercurio, Cuerpo B, pág. 6, 13 de diciembre de 2026.",
+"extra": ""
+},
+"ideas": [
+"Ofrece cuidar a los niños un rato.",
+"Pregúntale a una mamá cómo está ella.",
+"Comparte un taller de crianza gratuito.",
+"Hazte socio de quien acompaña familias."
+],
+"quePaso": [
+"El Mercurio publicó el 13 de diciembre de 2026 un perfil de Andrea Yarur Ready, educadora de párvulos de 60 años, que hace unos ocho meses creó junto a sus cuatro hijos una fundación para la infancia. Su foco es «intervenir en una etapa previa a que los problemas familiares escalen a situaciones de vulneración grave o judicialización», acompañando a los adultos que crían en contextos de vulnerabilidad. Parte de un diagnóstico: muchas intervenciones en la infancia llegan demasiado tarde y faltan apoyos para padres y cuidadores. «La mayoría tiene redes de apoyo muy reducidas y en muchos casos, se trata solo de una madre sola y sus hijos», dice. La fundación trabaja con el modelo de disciplina positiva (apego y desarrollo emocional, autorregulación, límites, tolerancia a la frustración) y tiene unas 15 personas en su equipo, en Lo Barnechea.",
+"Cada lunes, Yarur viaja a Rancagua con su equipo, visita casas y toma testimonios para diseñar una estrategia según cada familia. Trabajan con unas 50 familias de un jardín infantil que los contactó en busca de ayuda; en 2027 esperan llegar a 200 familias en otros municipios, sumar pasantías de estudiantes de carreras sociales y capacitar en competencias parentales a abogados de la Corporación de Asistencia Judicial. La directora ejecutiva, la pedagoga Jessica Villegas, explica que los adultos «tienden a reproducir los modelos de crianza que experimentaron en su propia infancia, incluso cuando hubo violencia»."
+],
+"origen": "El Mercurio, Cuerpo B, pág. 6, «Major Donor de Unicef y series sobre Palestina: Andrea Yarur crea fundación para la infancia», 13 de diciembre de 2026. (El artículo no da el nombre de la fundación.)",
+"iso": "2026-12-13"
+},
 {
 "id": "acompanar-el-final",
 "post": "acompanar-el-final-2026-12-12",

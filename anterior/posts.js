@@ -6250,7 +6250,387 @@ Cada vez que le compras a alguien como Elizabeth, ese sueño queda más cerca. �
    "h": "<div class=\"k\">Una escuela sin muros</div><div class=\"gap\"></div><div class=\"m\">🔗 Quiénes sacan la escuela al bosque</div>"
   }
  ]
-}
+},
+
+/* ===== Domingo 13 de diciembre de 2026 ===== */
+{
+  "id": "despues-de-los-50-2026-12-13",
+  "fecha": "2026-12-13",
+  "dia": "Dom 13 dic",
+  "hl": "Trabajo",
+  "titulo": "Tu red también es trabajo",
+  "sub": "El Mercurio, Cuerpo C, págs. 10 y 11, «Nuevo currículum, nuevas tecnologías, mismos trabajadores: la difícil recuperación de la generación sénior en el mercado laboral», Judith Herrera C., 13 de diciembre de 2026",
+  "tema": "trabajo",
+  "subtema": "inclusion-laboral",
+  "publicar": true,
+  "posts": [
+   {
+    "tipo": "La noticia",
+    "slides": [
+     {
+      "c": "ink",
+      "h": "<div class=\"num\">92%</div><div class=\"gap\"></div><div class=\"m\">¿De qué crees que habla esta cifra?</div><div class=\"swipe\">→</div>"
+     },
+     {
+      "c": "photo",
+      "img": "https://images.pexels.com/photos/5710527/pexels-photo-5710527.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "pos": "50% 30%",
+      "tint": 1,
+      "h": "<div class=\"m\">De los reclutadores que alguna vez recibieron la instrucción de descartar a un candidato</div><div class=\"gap\"></div><div class=\"k\">por su edad.</div><div class=\"gap\"></div><div class=\"s\">Panel Laboral UNAB, octubre de 2026, citado por El Mercurio.</div>"
+     },
+     {
+      "c": "cream",
+      "h": "<div class=\"k\">Después de los 50, encontrar trabajo toma más del doble que a los más jóvenes.</div><div class=\"gap\"></div><div class=\"m\">Muchas veces, nadie responde ni con un correo de rechazo.</div>"
+     },
+     {
+      "c": "orange",
+      "h": "<div class=\"eb\">Haz esto hoy</div><div class=\"m\">Piensa en alguien de más de 50 que busca trabajo. Mándale una oferta, un contacto o tu recomendación.</div>"
+     },
+     {
+      "c": "white",
+      "h": "<div class=\"qt\">«Lo más complicado es sentir que tienes las capacidades, pero que no te dan la oportunidad de demostrarlo».</div><div class=\"gap\"></div><div class=\"s\">Jaime Carrasco, 56 años, contador auditor, en El Mercurio.</div>"
+     },
+     {
+      "c": "blue",
+      "h": "<div class=\"k\">Muchas puertas no se abren con un aviso. Se abren con un nombre.</div><div class=\"gap\"></div><div class=\"m o\">Quiénes acompañan a volver a trabajar: link en la bio.</div>"
+     }
+    ],
+    "cap": "92%. Es la proporción de reclutadores que alguna vez recibió de un cliente la instrucción de descartar a un candidato por su edad (Panel Laboral de la Universidad Andrés Bello, octubre de 2026, citado por El Mercurio).\n\nDespués de los 50, encontrar trabajo toma más del doble que a los más jóvenes. Muchas veces, nadie responde ni con un correo de rechazo. «Lo más complicado es sentir que tienes las capacidades, pero que no te dan la oportunidad de demostrarlo», dice Jaime Carrasco, contador auditor de 56 años.\n\nHaz esto hoy: piensa en alguien de más de 50 que busca trabajo y mándale una oferta, un contacto o tu recomendación.\n\nMuchas puertas no se abren con un aviso: se abren con un nombre. Quiénes acompañan a volver a trabajar, en el link de la bio.\n\n#empleo #edadismo #mayoresde50 #trabajo #MingaSocial"
+   },
+   {
+    "tipo": "Ideas",
+    "slides": [
+     {
+      "c": "photo",
+      "img": "https://images.pexels.com/photos/27087210/pexels-photo-27087210.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "pos": "50% 35%",
+      "tint": 1,
+      "h": "<div class=\"eb\">Ideas</div><div class=\"k\">3 cosas que puedes hacer con tu lista de contactos.</div><div class=\"swipe\">→</div>"
+     },
+     {
+      "c": "cream",
+      "h": "<div class=\"num\">1</div><div class=\"k\">Pregunta en tu trabajo.</div><div class=\"gap\"></div><div class=\"m\">¿Hay un cargo abierto? Pásale el dato a alguien que lleva meses buscando.</div>"
+     },
+     {
+      "c": "ink",
+      "h": "<div class=\"num\">2</div><div class=\"k\">Presenta a dos personas.</div><div class=\"gap\"></div><div class=\"m\">Un correo de tres líneas puede ser la primera entrevista en un año.</div>"
+     },
+     {
+      "c": "white",
+      "h": "<div class=\"num\">3</div><div class=\"k\">Revisa un currículum.</div><div class=\"gap\"></div><div class=\"m\">Una página, palabras clave, sin años que delaten la edad. Ayúdale a ordenarlo.</div>"
+     },
+     {
+      "c": "blue",
+      "h": "<div class=\"k\">Las ofertas circulan entre conocidos.</div><div class=\"gap\"></div><div class=\"m o\">Programas que preparan y conectan a quienes buscan trabajo: link en la bio.</div>"
+     }
+    ],
+    "cap": "3 cosas que puedes hacer con tu lista de contactos.\n\n1. Pregunta en tu trabajo. Si hay un cargo abierto, pásale el dato a alguien que lleva meses buscando.\n2. Presenta a dos personas. Un correo de tres líneas puede ser la primera entrevista en un año.\n3. Revisa un currículum. Una página, palabras clave, sin años que delaten la edad: ayúdale a ordenarlo.\n\nLas ofertas circulan entre conocidos. Programas que preparan y conectan a quienes buscan trabajo, en el link de la bio.\n\n#empleo #redes #mayoresde50 #MingaSocial"
+   },
+   {
+    "tipo": "Una historia",
+    "slides": [
+     {
+      "c": "photo",
+      "img": "https://images.pexels.com/photos/7329664/pexels-photo-7329664.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "pos": "50% 30%",
+      "tint": 1,
+      "h": "<div class=\"eb\">Una historia</div><div class=\"qt\">«Ha sido como un rejuvenecer».</div><div class=\"gap\"></div><div class=\"s\">Andrea Verdugo, periodista, 70 años.</div><div class=\"swipe\">→</div>"
+     },
+     {
+      "c": "cream",
+      "h": "<div class=\"k\">En marzo de 2025 Andrea perdió su trabajo en un centro cultural.</div><div class=\"gap\"></div><div class=\"m\">Tenía casi 70 años y décadas de oficio.</div>"
+     },
+     {
+      "c": "ink",
+      "h": "<div class=\"m\">Tuvo que aprender de cero a armar un currículum de una sola página,</div><div class=\"gap\"></div><div class=\"k\">con palabras clave para que un filtro automático no la descartara.</div>"
+     },
+     {
+      "c": "white",
+      "h": "<div class=\"qt\">«Te googlean, ven el rutificador… y ahí te dejan de lado».</div>"
+     },
+     {
+      "c": "cream",
+      "h": "<div class=\"k\">En noviembre de 2026 volvió a trabajar.</div><div class=\"gap\"></div><div class=\"qt\">«Me ha permitido dormir mejor y sentir que soy capaz».</div><div class=\"gap\"></div><div class=\"s\">El Mercurio, 13 de diciembre de 2026.</div>"
+     },
+     {
+      "c": "blue",
+      "h": "<div class=\"k\">¿A quién le debes tu primer trabajo? Alguien está esperando ese mismo gesto.</div><div class=\"gap\"></div><div class=\"m o\">Dónde ayudar a que vuelvan a trabajar: link en la bio.</div>"
+     }
+    ],
+    "cap": "«Ha sido como un rejuvenecer».\n\nEn marzo de 2025, Andrea Verdugo perdió su trabajo en un centro cultural. Es periodista, tenía casi 70 años y décadas de oficio. Tuvo que aprender de cero a armar un currículum de una sola página, con palabras clave para que un filtro automático no la descartara. «Te googlean, ven el rutificador… y ahí te dejan de lado».\n\nEn noviembre de 2026 volvió a trabajar. «Me ha permitido dormir mejor, mantener mi casa y poder sentir que soy capaz» (El Mercurio, 13 de diciembre de 2026).\n\n¿A quién le debes tu primer trabajo? Alguien está esperando ese mismo gesto. Dónde ayudar a que vuelvan a trabajar, en el link de la bio.\n\n#historias #empleo #mayoresde50 #MingaSocial"
+   }
+  ],
+  "stories": [
+   {
+    "c": "ink",
+    "note": "Encuesta.",
+    "h": "<div class=\"k\">¿Conseguiste algún trabajo gracias a un conocido?</div><div class=\"gap\"></div><div class=\"m\">Sí / No</div>"
+   },
+   {
+    "c": "cream",
+    "light": 1,
+    "note": "Caja de preguntas; compartir respuestas con permiso.",
+    "h": "<div class=\"k\">¿Qué te ayudó a volver a trabajar después de un despido?</div><div class=\"gap\"></div><div class=\"m\">Cuéntanos…</div>"
+   },
+   {
+    "c": "orange",
+    "note": "Sticker de enlace a la historia en la web (Trabajo → Inclusión laboral).",
+    "h": "<div class=\"k\">Una recomendación abre puertas</div><div class=\"gap\"></div><div class=\"m\">🔗 Quiénes acompañan a volver a trabajar</div>"
+   }
+  ]
+ },
+ {
+  "id": "amabilidad-en-redes-2026-12-13",
+  "fecha": "2026-12-13",
+  "dia": "Dom 13 dic",
+  "hl": "Jóvenes",
+  "titulo": "Dos comentarios amables",
+  "sub": "El Mercurio, Cuerpo A, pág. 29, «Kindness Mob, el movimiento que combate el odio en la web con mensajes amables de desconocidos», Teresa Leiva, 13 de diciembre de 2026",
+  "tema": "jovenes-y-adolescencia",
+  "subtema": "pantallas-y-vida-digital",
+  "publicar": true,
+  "posts": [
+   {
+    "tipo": "La noticia",
+    "slides": [
+     {
+      "c": "photo",
+      "img": "https://images.pexels.com/photos/8517924/pexels-photo-8517924.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "pos": "50% 50%",
+      "tint": 1,
+      "h": "<div class=\"k\">Un insulto se escribe en tres segundos.</div><div class=\"gap\"></div><div class=\"m\">Quien lo recibe puede leerlo por semanas.</div><div class=\"swipe\">→</div>"
+     },
+     {
+      "c": "ink",
+      "h": "<div class=\"num\">1 de 2</div><div class=\"gap\"></div><div class=\"m\">niños y adolescentes en Chile ha tenido alguna experiencia de ciberacoso, como víctima o como agresor.</div><div class=\"gap\"></div><div class=\"s\">Radiografía Digital de Niños, Niñas y Adolescentes 2025.</div>"
+     },
+     {
+      "c": "cream",
+      "h": "<div class=\"k\">Un grupo de desconocidos decidió hacer lo contrario.</div><div class=\"gap\"></div><div class=\"m\">Ya han escrito más de 830 mil comentarios amables a personas que estaban siendo humilladas en redes.</div>"
+     },
+     {
+      "c": "white",
+      "h": "<div class=\"m\">Su regla:</div><div class=\"gap\"></div><div class=\"k\">no contestes al odio. Responde a dos comentarios buenos.</div><div class=\"gap\"></div><div class=\"s\">Tyler Brickley, creador de The Kindness Mob, en El Mercurio.</div>"
+     },
+     {
+      "c": "orange",
+      "h": "<div class=\"eb\">Haz esto hoy</div><div class=\"m\">Busca una publicación con burlas y deja un comentario amable para quien la subió.</div>"
+     },
+     {
+      "c": "blue",
+      "h": "<div class=\"k\">El que mira también decide cómo termina la historia.</div><div class=\"gap\"></div><div class=\"m o\">Quiénes trabajan para prevenir el acoso: link en la bio.</div>"
+     }
+    ],
+    "cap": "Un insulto se escribe en tres segundos. Quien lo recibe puede leerlo por semanas.\n\nUno de cada dos niños y adolescentes en Chile ha tenido alguna experiencia de ciberacoso, como víctima o como agresor (Radiografía Digital de Niños, Niñas y Adolescentes 2025). Un grupo de desconocidos decidió hacer lo contrario: The Kindness Mob ya ha escrito más de 830 mil comentarios amables a personas que estaban siendo humilladas en redes.\n\nSu regla, según su creador, Tyler Brickley: no contestes al odio; busca dos comentarios buenos y respóndeles a ellos.\n\nHaz esto hoy: busca una publicación con burlas y deja un comentario amable para quien la subió.\n\nEl que mira también decide cómo termina la historia. Quiénes trabajan para prevenir el acoso, en el link de la bio.\n\n#ciberacoso #amabilidad #redessociales #MingaSocial"
+   },
+   {
+    "tipo": "Ideas",
+    "slides": [
+     {
+      "c": "ink",
+      "h": "<div class=\"eb\">Mito o realidad</div><div class=\"k\">«Si no le contesto al que insulta, no estoy haciendo nada».</div><div class=\"swipe\">→</div>"
+     },
+     {
+      "c": "cream",
+      "h": "<div class=\"k\">Mito.</div><div class=\"gap\"></div><div class=\"m\">Responder al odio le da más visibilidad en el algoritmo. Lo que ayuda es llenar el espacio de otra cosa.</div>"
+     },
+     {
+      "c": "white",
+      "h": "<div class=\"k\">«Un comentario amable de un desconocido no cambia nada».</div><div class=\"gap\"></div><div class=\"m\">Mito. Quien recibe miles de mensajes buenos deja de sentir que todo el mundo está en su contra.</div>"
+     },
+     {
+      "c": "photo",
+      "img": "https://images.pexels.com/photos/6788918/pexels-photo-6788918.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "pos": "50% 30%",
+      "tint": 1,
+      "h": "<div class=\"k\">«Si es mi hijo el que se burla, no me corresponde».</div><div class=\"gap\"></div><div class=\"m\">Mito. Conversar en casa sobre lo que se escribe es la primera prevención.</div>"
+     },
+     {
+      "c": "blue",
+      "h": "<div class=\"k\">Nadie tiene que ser héroe. Basta con no quedarse mirando.</div><div class=\"gap\"></div><div class=\"m o\">Programas para colegios y familias: link en la bio.</div>"
+     }
+    ],
+    "cap": "Mito o realidad.\n\n«Si no le contesto al que insulta, no estoy haciendo nada». Mito: responder al odio le da más visibilidad en el algoritmo. Lo que ayuda es llenar el espacio de otra cosa.\n\n«Un comentario amable de un desconocido no cambia nada». Mito: quien recibe miles de mensajes buenos deja de sentir que todo el mundo está en su contra.\n\n«Si es mi hijo el que se burla, no me corresponde». Mito: conversar en casa sobre lo que se escribe es la primera prevención.\n\nNadie tiene que ser héroe. Basta con no quedarse mirando. Programas para colegios y familias, en el link de la bio.\n\n#ciberacoso #convivenciadigital #familias #MingaSocial"
+   },
+   {
+    "tipo": "Una historia",
+    "slides": [
+     {
+      "c": "photo",
+      "img": "https://images.pexels.com/photos/16852968/pexels-photo-16852968.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "pos": "50% 50%",
+      "tint": 1,
+      "h": "<div class=\"eb\">Una historia</div><div class=\"qt\">«Hablamos con las personas en internet como si no fueran reales».</div><div class=\"gap\"></div><div class=\"s\">Tyler Brickley, Kansas City.</div><div class=\"swipe\">→</div>"
+     },
+     {
+      "c": "cream",
+      "h": "<div class=\"k\">El 1 de enero de 2023 Tyler abrió una cuenta en TikTok.</div><div class=\"gap\"></div><div class=\"m\">Quería juntar al menos a diez personas dispuestas a escribirles cosas buenas a desconocidos.</div>"
+     },
+     {
+      "c": "ink",
+      "h": "<div class=\"m\">Megan tiene displasia metatrópica, una condición que afecta sus huesos.</div><div class=\"gap\"></div><div class=\"k\">Subió un video jugando golf y recibió burlas crueles sobre su cuerpo.</div>"
+     },
+     {
+      "c": "white",
+      "h": "<div class=\"k\">Entonces llegaron miles de comentarios amables.</div><div class=\"gap\"></div><div class=\"m\">Megan buscó de dónde venían y le escribió a Tyler: había pasado horas llorando mientras los leía.</div>"
+     },
+     {
+      "c": "cream",
+      "h": "<div class=\"qt\">«Quizás no podamos lograrlo para todos, pero hemos cambiado internet para varias personas».</div><div class=\"gap\"></div><div class=\"s\">Tyler Brickley, en El Mercurio, 13 de diciembre de 2026.</div>"
+     },
+     {
+      "c": "blue",
+      "h": "<div class=\"k\">Tyler empezó buscando diez personas. ¿Serías tú la once?</div><div class=\"gap\"></div><div class=\"m o\">Cómo sumarte a prevenir el acoso: link en la bio.</div>"
+     }
+    ],
+    "cap": "«Hablamos con las personas en internet como si no fueran reales».\n\nEl 1 de enero de 2023, Tyler Brickley abrió una cuenta en TikTok en Kansas City. Quería juntar al menos a diez personas dispuestas a escribirles cosas buenas a desconocidos. En diciembre de 2026, The Kindness Mob sumaba más de 750 mil seguidores.\n\nMegan tiene displasia metatrópica, una condición que afecta sus huesos. Subió un video jugando golf y recibió burlas crueles sobre su cuerpo. Entonces llegaron miles de comentarios amables. Ella buscó de dónde venían y le escribió a Tyler: había pasado horas llorando mientras los leía.\n\n«Quizás no podamos lograrlo para todos, pero hemos cambiado internet para varias personas» (El Mercurio, 13 de diciembre de 2026).\n\nTyler empezó buscando diez personas. ¿Serías tú la once? Cómo sumarte a prevenir el acoso, en el link de la bio.\n\n#historias #amabilidad #ciberacoso #MingaSocial"
+   }
+  ],
+  "stories": [
+   {
+    "c": "ink",
+    "note": "Encuesta.",
+    "h": "<div class=\"k\">¿Alguna vez defendiste a alguien en redes?</div><div class=\"gap\"></div><div class=\"m\">Sí / Todavía no</div>"
+   },
+   {
+    "c": "cream",
+    "light": 1,
+    "note": "Caja de preguntas; compartir respuestas sin nombres.",
+    "h": "<div class=\"k\">¿Qué comentario amable te cambió el día?</div><div class=\"gap\"></div><div class=\"m\">Cuéntanos…</div>"
+   },
+   {
+    "c": "orange",
+    "note": "Sticker de enlace a la historia en la web (Jóvenes y adolescencia → Pantallas y vida digital).",
+    "h": "<div class=\"k\">Dos comentarios buenos por cada insulto</div><div class=\"gap\"></div><div class=\"m\">🔗 Quiénes previenen el acoso</div>"
+   }
+  ]
+ },
+ {
+  "id": "nadie-cria-solo-2026-12-13",
+  "fecha": "2026-12-13",
+  "dia": "Dom 13 dic",
+  "hl": "Infancia",
+  "titulo": "Nadie debería criar solo",
+  "sub": "El Mercurio, Cuerpo B, pág. 6, «Major Donor de Unicef y series sobre Palestina: Andrea Yarur crea fundación para la infancia», 13 de diciembre de 2026",
+  "tema": "infancia",
+  "subtema": "crianza-y-primera-infancia",
+  "publicar": false,
+  "posts": [
+   {
+    "tipo": "La noticia",
+    "slides": [
+     {
+      "c": "photo",
+      "img": "https://images.pexels.com/photos/40297273/pexels-photo-40297273.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "pos": "50% 50%",
+      "tint": 1,
+      "h": "<div class=\"k\">Piensa en la última vez que perdiste la paciencia con un niño.</div><div class=\"gap\"></div><div class=\"m\">¿Quién estaba ahí para relevarte?</div><div class=\"swipe\">→</div>"
+     },
+     {
+      "c": "ink",
+      "h": "<div class=\"num\">6 de 10</div><div class=\"gap\"></div><div class=\"m\">niños, niñas y adolescentes en Chile vive malos tratos físicos o psicológicos en su casa.</div><div class=\"gap\"></div><div class=\"s\">UNICEF Chile, con datos de la Encuesta Longitudinal de Primera Infancia.</div>"
+     },
+     {
+      "c": "cream",
+      "h": "<div class=\"k\">Casi nunca es maldad.</div><div class=\"gap\"></div><div class=\"m\">Muchas veces es una mamá sola, cansada, que repite la crianza que recibió.</div>"
+     },
+     {
+      "c": "orange",
+      "h": "<div class=\"eb\">Haz esto hoy</div><div class=\"m\">Ofrécele dos horas a alguien que cría solo: cuida a sus hijos mientras descansa.</div>"
+     },
+     {
+      "c": "white",
+      "h": "<div class=\"qt\">«La mayoría tiene redes de apoyo muy reducidas. Muchas veces, es solo una madre sola y sus hijos».</div><div class=\"gap\"></div><div class=\"s\">Andrea Yarur, educadora de párvulos, en El Mercurio.</div>"
+     },
+     {
+      "c": "blue",
+      "h": "<div class=\"k\">La violencia se aprende. El cuidado también.</div><div class=\"gap\"></div><div class=\"m o\">Quiénes acompañan a las familias que crían: link en la bio.</div>"
+     }
+    ],
+    "cap": "Piensa en la última vez que perdiste la paciencia con un niño. ¿Quién estaba ahí para relevarte?\n\nSeis de cada diez niños, niñas y adolescentes en Chile viven malos tratos físicos o psicológicos en su casa (UNICEF Chile, con datos de la Encuesta Longitudinal de Primera Infancia). Casi nunca es maldad: muchas veces es una mamá sola, cansada, que repite la crianza que recibió.\n\n«La mayoría tiene redes de apoyo muy reducidas. Muchas veces, es solo una madre sola y sus hijos», dice la educadora de párvulos Andrea Yarur.\n\nHaz esto hoy: ofrécele dos horas a alguien que cría solo y cuida a sus hijos mientras descansa.\n\nLa violencia se aprende. El cuidado también. Quiénes acompañan a las familias que crían, en el link de la bio.\n\n#crianza #primerainfancia #buentrato #MingaSocial"
+   },
+   {
+    "tipo": "Quién lo está haciendo",
+    "slides": [
+     {
+      "c": "photo",
+      "img": "https://images.pexels.com/photos/7901535/pexels-photo-7901535.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "pos": "50% 40%",
+      "tint": 1,
+      "h": "<div class=\"eb\">Quién lo está haciendo</div><div class=\"k\">«Que ninguna familia críe en soledad».</div><div class=\"swipe\">→</div>"
+     },
+     {
+      "c": "cream",
+      "h": "<div class=\"k\">Casa del Encuentro trabaja en La Pintana hace más de 11 años.</div><div class=\"gap\"></div><div class=\"m\">Acoge a niños de 0 a 6 años junto a quienes los cuidan.</div>"
+     },
+     {
+      "c": "ink",
+      "h": "<div class=\"num\">+4.500</div><div class=\"gap\"></div><div class=\"m\">cuidadores aprendieron ahí a acompañar mejor a sus hijos.</div><div class=\"gap\"></div><div class=\"s\">Casa del Encuentro, cifras propias.</div>"
+     },
+     {
+      "c": "white",
+      "h": "<div class=\"k\">Tiene espacios de juego, atención psicológica gratuita y visitas a las familias.</div><div class=\"gap\"></div><div class=\"m\">Su foco: el vínculo entre el niño y el adulto que lo cría.</div>"
+     },
+     {
+      "c": "blue",
+      "h": "<div class=\"k\">Se puede apoyar como socio o con voluntariados de empresa.</div><div class=\"gap\"></div><div class=\"m o\">Cómo sumarte: link en la bio.</div>"
+     }
+    ],
+    "cap": "«Que ninguna familia críe en soledad».\n\nCasa del Encuentro trabaja hace más de 11 años en La Pintana. Acoge a niños de 0 a 6 años junto a quienes los cuidan, con espacios de juego, atención psicológica gratuita y visitas a las familias. Según sus cifras, más de 4.500 cuidadores aprendieron ahí a acompañar mejor a sus hijos.\n\nSu foco es el vínculo entre el niño y el adulto que lo cría. Se puede apoyar como socio o con voluntariados de empresa. Cómo sumarte, en el link de la bio.\n\n#crianza #primerainfancia #LaPintana #MingaSocial"
+   },
+   {
+    "tipo": "Una historia",
+    "slides": [
+     {
+      "c": "photo",
+      "img": "https://images.pexels.com/photos/41562119/pexels-photo-41562119.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "pos": "50% 50%",
+      "tint": 1,
+      "h": "<div class=\"eb\">Una historia</div><div class=\"k\">Todos los lunes, un viaje a Rancagua.</div><div class=\"swipe\">→</div>"
+     },
+     {
+      "c": "cream",
+      "h": "<div class=\"k\">Andrea Yarur es educadora de párvulos.</div><div class=\"gap\"></div><div class=\"m\">Trabajó en una sala cuna de hospital y crió a cuatro hijos.</div>"
+     },
+     {
+      "c": "ink",
+      "h": "<div class=\"m\">En 2026 creó, con ellos, una fundación para acompañar a quienes crían</div><div class=\"gap\"></div><div class=\"k\">antes de que los problemas de una familia lleguen a un tribunal.</div>"
+     },
+     {
+      "c": "white",
+      "h": "<div class=\"k\">Cada lunes visita casas en Rancagua junto a su equipo.</div><div class=\"gap\"></div><div class=\"m\">Trabajan con unas 50 familias de un jardín infantil que les pidió ayuda.</div>"
+     },
+     {
+      "c": "cream",
+      "h": "<div class=\"qt\">«Los adultos tienden a reproducir los modelos de crianza que vivieron, incluso cuando hubo violencia».</div><div class=\"gap\"></div><div class=\"s\">Jessica Villegas, directora ejecutiva de la fundación, en El Mercurio.</div>"
+     },
+     {
+      "c": "blue",
+      "h": "<div class=\"k\">¿Qué familia cerca tuyo está criando sin nadie al lado?</div><div class=\"gap\"></div><div class=\"m o\">Quiénes acompañan la crianza: link en la bio.</div>"
+     }
+    ],
+    "cap": "Todos los lunes, un viaje a Rancagua.\n\nAndrea Yarur es educadora de párvulos. Trabajó en una sala cuna de hospital y crió a cuatro hijos. En 2026 creó, con ellos, una fundación para acompañar a quienes crían antes de que los problemas de una familia lleguen a un tribunal. Cada lunes visita casas en Rancagua junto a su equipo: trabajan con unas 50 familias de un jardín infantil que les pidió ayuda.\n\n«Los adultos tienden a reproducir los modelos de crianza que vivieron, incluso cuando hubo violencia», dice Jessica Villegas, directora ejecutiva de la fundación (El Mercurio, 13 de diciembre de 2026).\n\n¿Qué familia cerca tuyo está criando sin nadie al lado? Quiénes acompañan la crianza, en el link de la bio.\n\n#historias #crianza #familias #MingaSocial"
+   }
+  ],
+  "stories": [
+   {
+    "c": "ink",
+    "note": "Encuesta.",
+    "h": "<div class=\"k\">¿Tienes a quién pedirle ayuda cuando ya no das más con los niños?</div><div class=\"gap\"></div><div class=\"m\">Sí / No siempre</div>"
+   },
+   {
+    "c": "cream",
+    "light": 1,
+    "note": "Caja de preguntas; compartir respuestas sin nombres.",
+    "h": "<div class=\"k\">¿Qué gesto te ayudó cuando criabas con poco apoyo?</div><div class=\"gap\"></div><div class=\"m\">Cuéntanos…</div>"
+   },
+   {
+    "c": "orange",
+    "note": "Sticker de enlace a la historia en la web (Infancia → Crianza y primera infancia).",
+    "h": "<div class=\"k\">Nadie debería criar solo</div><div class=\"gap\"></div><div class=\"m\">🔗 Quiénes acompañan a las familias</div>"
+   }
+  ]
+ }
 ];
 const ICONS = `<svg viewBox="0 0 24 24"><path d="M12 21s-7.5-4.6-9.3-9.2C1.4 8.3 3.6 5 7 5c2 0 3.4 1.1 5 3 1.6-1.9 3-3 5-3 3.4 0 5.6 3.3 4.3 6.8C19.5 16.4 12 21 12 21z"/></svg><svg viewBox="0 0 24 24"><path d="M20.5 12a8.5 8.5 0 1 1-3.6-7l3.6-1-1 3.6A8.4 8.4 0 0 1 20.5 12z"/></svg><svg viewBox="0 0 24 24"><path d="M21 3 10 14M21 3l-7 18-4-7-7-4 18-7z"/></svg><svg class="save" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-5-6 5z"/></svg>`;
 function grad(s){
