@@ -6630,6 +6630,275 @@ Cada vez que le compras a alguien como Elizabeth, ese sueño queda más cerca. �
     "h": "<div class=\"k\">Nadie debería criar solo</div><div class=\"gap\"></div><div class=\"m\">🔗 Quiénes acompañan a las familias</div>"
    }
   ]
+ },
+
+ {
+  "id": "cartas-de-navidad-2026-12-14",
+  "fecha": "2026-12-14",
+  "dia": "Lun 14 dic",
+  "hl": "Navidad",
+  "titulo": "Cada carta merece respuesta",
+  "sub": "El Mercurio, Cuerpo C, pág. 1, «Fundación Regalo: “La tónica más fuerte ha sido el desempleo”», 14 de diciembre de 2026",
+  "tema": "pobreza-y-vivienda",
+  "subtema": "hambre-y-necesidades-basicas",
+  "publicar": true,
+  "posts": [
+   {
+    "tipo": "La noticia",
+    "slides": [
+     {
+      "c": "photo",
+      "img": "https://images.pexels.com/photos/6157262/pexels-photo-6157262.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "pos": "50% 45%",
+      "tint": 1,
+      "h": "<div class=\"eb\">Lo que piden este año</div><div class=\"m\">1. Una cena de Navidad.</div><div class=\"m\">2. Los útiles de marzo.</div><div class=\"m\">3. Un trabajo para su papá o su mamá.</div><div class=\"swipe\">→</div>"
+     },
+     {
+      "c": "cream",
+      "h": "<div class=\"k\">No son pedidos inventados.</div><div class=\"gap\"></div><div class=\"m\">Es lo que leen en las cartas de niños y niñas de todo Chile quienes ayudan a responderlas.</div>"
+     },
+     {
+      "c": "ink",
+      "h": "<div class=\"num\">1 de 4</div><div class=\"gap\"></div><div class=\"m\">niños en Chile vive en un hogar con ingresos que no alcanzan.</div><div class=\"gap\"></div><div class=\"s\">Casen 2024, según Claudia Martínez, Instituto de Economía UC.</div>"
+     },
+     {
+      "c": "white",
+      "h": "<div class=\"qt\">«Este año, la tónica más fuerte ha sido el desempleo».</div><div class=\"gap\"></div><div class=\"s\">Camilo Burich, Fundación Regalo, en El Mercurio.</div>"
+     },
+     {
+      "c": "orange",
+      "h": "<div class=\"eb\">Haz esto hoy</div><div class=\"m\">Responde una carta: apadrínala en Correos de Chile o aporta desde $1.000 a una fundación.</div>"
+     },
+     {
+      "c": "blue",
+      "h": "<div class=\"k\">Jugar también es un derecho.</div><div class=\"gap\"></div><div class=\"m o\">Quedan cartas sin respuesta. Dónde apadrinar una antes del 25: link en la bio.</div>"
+     }
+    ],
+    "cap": "Lo que piden este año:\n1. Una cena de Navidad.\n2. Los útiles de marzo.\n3. Un trabajo para su papá o su mamá.\n\nNo son pedidos inventados: es lo que leen en las cartas de niños y niñas de todo Chile quienes ayudan a responderlas. «Este año, la tónica más fuerte ha sido el desempleo», dice Camilo Burich, de Fundación Regalo.\n\nUno de cada cuatro niños en Chile vive en un hogar con ingresos que no alcanzan (Casen 2024).\n\nHaz esto hoy: responde una carta. Apadrínala en la campaña de Correos de Chile o aporta desde $1.000 a una fundación que las responde.\n\nJugar también es un derecho. Quedan cartas sin respuesta: dónde apadrinar una antes del 25, en el link de la bio.\n\n#Navidad #apadrinaunacarta #infancia #MingaSocial"
+   },
+   {
+    "tipo": "Quién lo está haciendo",
+    "slides": [
+     {
+      "c": "photo",
+      "img": "https://images.pexels.com/photos/29873952/pexels-photo-29873952.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "pos": "50% 50%",
+      "tint": 1,
+      "h": "<div class=\"eb\">Quién lo está haciendo</div><div class=\"k\">Fueron por una carta. Salieron con diez.</div><div class=\"swipe\">→</div>"
+     },
+     {
+      "c": "ink",
+      "h": "<div class=\"s\">Diciembre de 2022</div><div class=\"gap\"></div><div class=\"m\">Tres amigos van a la oficina de Correos de Plaza de Armas a apadrinar una carta al Viejito Pascuero.</div>"
+     },
+     {
+      "c": "cream",
+      "h": "<div class=\"m\">Esperaban pedidos caros. Encontraron cenas, útiles escolares, un regalo para un hermano chico.</div><div class=\"gap\"></div><div class=\"k\">Salieron con diez cartas y una carpeta con 60 más.</div>"
+     },
+     {
+      "c": "white",
+      "h": "<div class=\"s\">2023</div><div class=\"gap\"></div><div class=\"k\">Nace Fundación Regalo.</div><div class=\"gap\"></div><div class=\"m\">Reciben cartas de otras fundaciones, las leen una por una y buscan el regalo exacto que se pidió.</div>"
+     },
+     {
+      "c": "ink",
+      "h": "<div class=\"num\">+2.000</div><div class=\"gap\"></div><div class=\"m\">regalos entregados. El 40%, en regiones.</div><div class=\"gap\"></div><div class=\"s\">Fundación Regalo, cifras propias.</div>"
+     },
+     {
+      "c": "blue",
+      "h": "<div class=\"k\">Se aporta desde $1.000.</div><div class=\"gap\"></div><div class=\"m o\">Su regla: peso donado, peso rendido. Cómo sumarte: link en la bio.</div>"
+     }
+    ],
+    "cap": "Fueron por una carta. Salieron con diez.\n\nEn diciembre de 2022, tres amigos fueron a la oficina de Correos de Plaza de Armas a apadrinar una carta al Viejito Pascuero. Esperaban pedidos caros. Encontraron cenas de Navidad, útiles escolares, un regalo para un hermano chico. Salieron con diez cartas y una carpeta con 60 más.\n\nAl año siguiente nació Fundación Regalo. Reciben cartas de otras fundaciones, las leen una por una y buscan el regalo exacto que cada niño pidió. Según sus cifras, ya entregaron más de 2.000 regalos, el 40% en regiones.\n\nSe aporta desde $1.000, con una regla: peso donado, peso rendido. Cómo sumarte, en el link de la bio.\n\n#Navidad #FundacionRegalo #infancia #MingaSocial"
+   },
+   {
+    "tipo": "Una historia",
+    "slides": [
+     {
+      "c": "photo",
+      "img": "https://images.pexels.com/photos/8091148/pexels-photo-8091148.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "pos": "50% 40%",
+      "tint": 1,
+      "h": "<div class=\"eb\">Una historia</div><div class=\"k\">«Una juguera para mi mamá».</div><div class=\"swipe\">→</div>"
+     },
+     {
+      "c": "cream",
+      "h": "<div class=\"m\">Una niña le escribió al Viejito Pascuero.</div><div class=\"gap\"></div><div class=\"k\">No pedía nada para ella.</div>"
+     },
+     {
+      "c": "ink",
+      "h": "<div class=\"m\">Su mamá se ganaba la vida haciendo jugos naturales. La juguera se había echado a perder.</div>"
+     },
+     {
+      "c": "white",
+      "h": "<div class=\"m\">A cinco días de Navidad, Camilo, Carolina y Jorge leyeron esa carta en Correos.</div><div class=\"gap\"></div><div class=\"k\">Le regalaron una juguera con tres años de garantía.</div>"
+     },
+     {
+      "c": "photo",
+      "img": "https://images.pexels.com/photos/8091148/pexels-photo-8091148.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "pos": "50% 80%",
+      "tint": 1,
+      "h": "<div class=\"qt\">«Recibimos un video largo de esa familia haciendo panqueques con la juguera (…). Eso fue súper fuerte».</div><div class=\"gap\"></div><div class=\"s\">Jorge, cofundador de Fundación Regalo, en revista Paula (2023).</div>"
+     },
+     {
+      "c": "blue",
+      "h": "<div class=\"k\">Una carta no cambia un país. A esa mamá le devolvió su trabajo.</div><div class=\"gap\"></div><div class=\"m o\">¿Qué carta vas a responder tú? Link en la bio.</div>"
+     }
+    ],
+    "cap": "«Una juguera para mi mamá».\n\nUna niña le escribió al Viejito Pascuero y no pedía nada para ella. Su mamá se ganaba la vida haciendo jugos naturales y la juguera se había echado a perder.\n\nA cinco días de Navidad, Camilo, Carolina y Jorge leyeron esa carta en Correos. Le regalaron una juguera con tres años de garantía. «Recibimos un video largo de esa familia haciendo panqueques con la juguera (…). Eso fue súper fuerte», contó Jorge a revista Paula. De esas cartas nació Fundación Regalo.\n\nUna carta no cambia un país. A esa mamá le devolvió su trabajo. ¿Qué carta vas a responder tú? Link en la bio.\n\n#historias #Navidad #FundacionRegalo #MingaSocial"
+   }
+  ],
+  "stories": [
+   {
+    "c": "ink",
+    "h": "<div class=\"k\">¿Alguna vez apadrinaste una carta de Navidad?</div><div class=\"gap\"></div><div class=\"m\">Sí · Todavía no</div>",
+    "note": "Encuesta."
+   },
+   {
+    "c": "cream",
+    "h": "<div class=\"k\">¿Qué pedías tú en tu carta?</div><div class=\"gap\"></div><div class=\"m\">Cuéntanos…</div>",
+    "note": "Caja de preguntas; compartir respuestas sin nombres."
+   },
+   {
+    "c": "orange",
+    "h": "<div class=\"k\">Quedan cartas sin responder</div><div class=\"gap\"></div><div class=\"m\">🔗 Dónde apadrinar una antes del 25</div>",
+    "note": "Sticker de enlace a la historia en la web."
+   }
+  ]
+ },
+ {
+  "id": "papa-cuentame-un-cuento-2026-12-14",
+  "fecha": "2026-12-14",
+  "dia": "Lun 14 dic",
+  "hl": "Infancia",
+  "titulo": "Papá, cuéntame un cuento",
+  "sub": "El Mercurio, Cuerpo A, pág. 10, «“Los padres contribuyen al desarrollo de sus hijos de una manera propia y única”», 14 de diciembre de 2026",
+  "tema": "infancia",
+  "subtema": "crianza-y-primera-infancia",
+  "publicar": true,
+  "posts": [
+   {
+    "tipo": "La noticia",
+    "slides": [
+     {
+      "c": "photo",
+      "img": "https://images.pexels.com/photos/3021973/pexels-photo-3021973.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "pos": "50% 60%",
+      "tint": 1,
+      "h": "<div class=\"num\">192</div><div class=\"m\">y</div><div class=\"num\">71.280</div><div class=\"swipe\">→</div>"
+     },
+     {
+      "c": "ink",
+      "h": "<div class=\"m\">Son los papás y las mamás que usaron el postnatal parental en 2025.</div><div class=\"gap\"></div><div class=\"s\">Superintendencia de Seguridad Social.</div>"
+     },
+     {
+      "c": "cream",
+      "h": "<div class=\"k\">La crianza todavía pesa casi entera sobre ellas.</div><div class=\"gap\"></div><div class=\"m\">Y ellos se pierden algo que no vuelve.</div>"
+     },
+     {
+      "c": "white",
+      "h": "<div class=\"qt\">«Los padres contribuyen al desarrollo de sus hijos de una manera propia y única».</div><div class=\"gap\"></div><div class=\"s\">Natasha Cabrera, U. de Maryland, en El Mercurio.</div>"
+     },
+     {
+      "c": "ink",
+      "h": "<div class=\"m\">Cuando un papá lee, pregunta más: ¿qué dijiste?, ¿adónde vas?, ¿por qué?</div><div class=\"gap\"></div><div class=\"k\">Eso le abre al niño palabras nuevas.</div>"
+     },
+     {
+      "c": "orange",
+      "h": "<div class=\"eb\">Haz esto hoy</div><div class=\"m\">Esta noche, deja el celular en otra pieza y cuéntale un cuento. Inventado también vale.</div>"
+     },
+     {
+      "c": "blue",
+      "h": "<div class=\"k\">Un cuento a la vez.</div><div class=\"gap\"></div><div class=\"m o\">Quiénes acompañan a los papás que quieren estar: link en la bio.</div>"
+     }
+    ],
+    "cap": "192 y 71.280.\n\nSon los papás y las mamás que usaron el postnatal parental en Chile en 2025 (Superintendencia de Seguridad Social). La crianza todavía pesa casi entera sobre ellas, y ellos se pierden algo que no vuelve.\n\n«Los padres contribuyen al desarrollo de sus hijos de una manera propia y única», dice Natasha Cabrera, investigadora de la Universidad de Maryland. Cuando un papá lee, pregunta más: ¿qué dijiste?, ¿adónde vas?, ¿por qué? Eso le abre al niño palabras nuevas.\n\nHaz esto hoy: deja el celular en otra pieza y cuéntale un cuento. Inventado también vale.\n\nUn cuento a la vez. Quiénes acompañan a los papás que quieren estar, en el link de la bio.\n\n#paternidad #crianza #PapaCuentameUnCuento #MingaSocial"
+   },
+   {
+    "tipo": "Ideas",
+    "slides": [
+     {
+      "c": "photo",
+      "img": "https://images.pexels.com/photos/9127784/pexels-photo-9127784.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "pos": "50% 80%",
+      "tint": 1,
+      "h": "<div class=\"eb\">Ideas</div><div class=\"k\">Criar no necesita actividades especiales.</div><div class=\"swipe\">→</div>"
+     },
+     {
+      "c": "cream",
+      "h": "<div class=\"num\">1</div><div class=\"m\">Llévalo al supermercado y pregúntale qué falta para la once.</div>"
+     },
+     {
+      "c": "ink",
+      "h": "<div class=\"num\">2</div><div class=\"m\">Cuéntale cómo era tu barrio cuando tenías su edad.</div>"
+     },
+     {
+      "c": "white",
+      "h": "<div class=\"num\">3</div><div class=\"m\">Ve tú a la próxima reunión de apoderados.</div>"
+     },
+     {
+      "c": "cream",
+      "h": "<div class=\"num\">4</div><div class=\"m\">Propón en el colegio o el jardín una mañana para papás.</div>"
+     },
+     {
+      "c": "blue",
+      "h": "<div class=\"qt\">«Los niños aprenden en cualquier contexto. Es importante hacerlos sentir parte de tu vida».</div><div class=\"gap\"></div><div class=\"s\">Natasha Cabrera.</div><div class=\"gap\"></div><div class=\"m o\">Más ideas y organizaciones: link en la bio.</div>"
+     }
+    ],
+    "cap": "Criar no necesita actividades especiales.\n\n1. Llévalo al supermercado y pregúntale qué falta para la once.\n2. Cuéntale cómo era tu barrio cuando tenías su edad.\n3. Ve tú a la próxima reunión de apoderados.\n4. Propón en el colegio o el jardín una mañana para papás.\n\n«Los niños aprenden en cualquier contexto. Es importante hacerlos sentir parte de tu vida», dice la investigadora Natasha Cabrera.\n\nMás ideas y organizaciones que acompañan a los papás, en el link de la bio.\n\n#paternidad #crianza #primerainfancia #MingaSocial"
+   },
+   {
+    "tipo": "Una historia",
+    "slides": [
+     {
+      "c": "photo",
+      "img": "https://images.pexels.com/photos/31589167/pexels-photo-31589167.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "pos": "50% 40%",
+      "tint": 1,
+      "h": "<div class=\"eb\">Una historia</div><div class=\"k\">«Ser papá me salvó».</div><div class=\"swipe\">→</div>"
+     },
+     {
+      "c": "cream",
+      "h": "<div class=\"m\">Raimundo Santander fue papá a los 17 años.</div><div class=\"gap\"></div><div class=\"k\">Estaba en tercero medio.</div>"
+     },
+     {
+      "c": "ink",
+      "h": "<div class=\"m\">Iba al colegio en la mañana. Después de almuerzo cambiaba pañales, preparaba mamaderas y hacía dormir a Antonia.</div>"
+     },
+     {
+      "c": "white",
+      "h": "<div class=\"m\">En la universidad, él y la mamá de Antonia se turnaban.</div><div class=\"gap\"></div><div class=\"k\">Él iba a las reuniones de apoderados.</div>"
+     },
+     {
+      "c": "photo",
+      "img": "https://images.pexels.com/photos/31589167/pexels-photo-31589167.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "pos": "50% 90%",
+      "tint": 1,
+      "h": "<div class=\"qt\">«Asumir que debía atinar por ella, que había alguien que me necesitaba, en vez de volverme loco fue todo lo contrario. Ser papá me salvó».</div><div class=\"gap\"></div><div class=\"s\">Raimundo Santander, músico, a UNICEF Chile (2019).</div>"
+     },
+     {
+      "c": "blue",
+      "h": "<div class=\"k\">Antonia creció segura de sí misma.</div><div class=\"gap\"></div><div class=\"m o\">¿A quién le vas a contar un cuento esta noche? Link en la bio.</div>"
+     }
+    ],
+    "cap": "«Ser papá me salvó».\n\nRaimundo Santander fue papá a los 17 años, cuando estaba en tercero medio. Iba al colegio en la mañana y después de almuerzo cambiaba pañales, preparaba mamaderas y hacía dormir a Antonia. En la universidad, él y la mamá de Antonia se turnaban, y él iba a las reuniones de apoderados.\n\n«Asumir que debía atinar por ella, que había alguien que me necesitaba, en vez de volverme loco fue todo lo contrario. Ser papá me salvó», le contó a UNICEF Chile. Antonia creció segura de sí misma.\n\n¿A quién le vas a contar un cuento esta noche? Link en la bio.\n\n#historias #paternidad #crianza #MingaSocial"
+   }
+  ],
+  "stories": [
+   {
+    "c": "ink",
+    "h": "<div class=\"k\">¿Quién te contaba cuentos cuando eras chico?</div><div class=\"gap\"></div><div class=\"m\">Mi mamá · Mi papá · Otra persona</div>",
+    "note": "Encuesta."
+   },
+   {
+    "c": "cream",
+    "h": "<div class=\"k\">¿Qué cuento te sabes de memoria?</div><div class=\"gap\"></div><div class=\"m\">Cuéntanos…</div>",
+    "note": "Caja de preguntas; compartir respuestas sin nombres."
+   },
+   {
+    "c": "orange",
+    "h": "<div class=\"k\">Shhh, papá contando un cuento</div><div class=\"gap\"></div><div class=\"m\">🔗 Ideas para criar más cerca</div>",
+    "note": "Sticker de enlace a la historia en la web."
+   }
+  ]
  }
 ];
 const ICONS = `<svg viewBox="0 0 24 24"><path d="M12 21s-7.5-4.6-9.3-9.2C1.4 8.3 3.6 5 7 5c2 0 3.4 1.1 5 3 1.6-1.9 3-3 5-3 3.4 0 5.6 3.3 4.3 6.8C19.5 16.4 12 21 12 21z"/></svg><svg viewBox="0 0 24 24"><path d="M20.5 12a8.5 8.5 0 1 1-3.6-7l3.6-1-1 3.6A8.4 8.4 0 0 1 20.5 12z"/></svg><svg viewBox="0 0 24 24"><path d="M21 3 10 14M21 3l-7 18-4-7-7-4 18-7z"/></svg><svg class="save" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-5-6 5z"/></svg>`;

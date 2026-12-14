@@ -1,6 +1,487 @@
-window.MU_EXTRA={"areas": {"ninez": {"img": "https://images.unsplash.com/photo-1604823981611-de758faeee43?w=1200&q=75&auto=format&fit=crop", "frase": "Que cada niño crezca con un adulto que esté ahí.", "acc": [{"t": "hoy", "x": "Averigua cómo se postula para ser familia de acogida y compártelo con alguien que podría."}, {"t": "mes", "x": "Junta ropa, útiles o un regalo de Navidad para una residencia, a través de una fundación."}, {"t": "semana", "x": "Acompaña como voluntario, siempre al mismo niño, en un programa serio de mentoría."}, {"t": "oficio", "x": "Postula para ser familia de acogida."}]}, "mayores": {"img": "https://images.unsplash.com/photo-1764173039543-f9f197744e1b?w=1200&q=75&auto=format&fit=crop", "frase": "Contra la soledad, más encuentros.", "acc": [{"t": "hoy", "x": "Llama a una persona mayor que vive sola. Una conversación cambia el día."}, {"t": "mes", "x": "Visita un club de adulto mayor o una residencia de tu comuna con una actividad."}, {"t": "semana", "x": "Hazte voluntario de acompañamiento telefónico o presencial."}, {"t": "oficio", "x": "Enseña a usar el celular o internet a un grupo de personas mayores."}]}, "discapacidad": {"img": "https://images.unsplash.com/photo-1569937703691-0f9b8cf21a25?w=1200&q=75&auto=format&fit=crop", "frase": "Un país donde todos caben.", "acc": [{"t": "hoy", "x": "Revisa si tu negocio, tu edificio o tu evento es accesible para alguien en silla de ruedas."}, {"t": "mes", "x": "Participa en una actividad deportiva o cultural inclusiva como voluntario."}, {"t": "semana", "x": "Acompaña a una familia que cuida a una persona con discapacidad."}, {"t": "oficio", "x": "Abre una práctica o un puesto de trabajo a una persona con discapacidad."}]}, "salud": {"img": "https://images.unsplash.com/photo-1573497620053-ea5300f94f21?w=1200&q=75&auto=format&fit=crop", "frase": "Acompañar a quien lo está pasando mal.", "acc": [{"t": "hoy", "x": "Escríbele a alguien que sabes que lo está pasando mal. Solo pregunta cómo está."}, {"t": "mes", "x": "Dona sangre en el banco de sangre más cercano."}, {"t": "semana", "x": "Fórmate en primeros auxilios psicológicos y súmate a una línea de acompañamiento."}, {"t": "oficio", "x": "Ofrece horas profesionales a una fundación de salud mental o de rehabilitación."}]}, "educacion": {"img": "https://images.unsplash.com/photo-1758525861586-1c8c8e424dc8?w=1200&q=75&auto=format&fit=crop", "frase": "Leer, aprender y no dejar la escuela.", "acc": [{"t": "hoy", "x": "Lee un cuento en voz alta con un niño cercano."}, {"t": "mes", "x": "Dona libros en buen estado a una biblioteca comunitaria o escolar."}, {"t": "semana", "x": "Hazte tutor voluntario de lectura o matemáticas."}, {"t": "oficio", "x": "Comparte tu profesión en una charla de orientación vocacional en un liceo."}]}, "mujeres": {"img": "https://images.unsplash.com/photo-1765307639918-a99f7f3d9f75?w=1200&q=75&auto=format&fit=crop", "frase": "Autonomía, liderazgo y vidas libres de violencia.", "acc": [{"t": "hoy", "x": "Guarda y comparte el Fono 1455, de orientación en violencia contra la mujer."}, {"t": "mes", "x": "Apoya a una emprendedora de tu barrio comprando y recomendando."}, {"t": "semana", "x": "Hazte mentora de una mujer que vuelve a trabajar."}, {"t": "oficio", "x": "Ofrece orientación legal o psicológica a través de una fundación."}]}, "pobreza": {"img": "https://images.unsplash.com/photo-1781785273371-a959f34bfab0?w=1200&q=75&auto=format&fit=crop", "frase": "Barrios, campamentos, agua y comunidades rurales.", "acc": [{"t": "hoy", "x": "Compra directo a un productor o emprendedor de tu barrio o de una zona rural de tu región."}, {"t": "mes", "x": "Súmate a una construcción, una colecta o una jornada de trabajo con una organización de vivienda."}, {"t": "semana", "x": "Hazte voluntario estable en un comedor, un campamento o un programa de barrio."}, {"t": "oficio", "x": "Ofrece tu profesión: asesoría legal, arquitectura, contabilidad o salud para comités y juntas de vecinos."}]}, "trabajo": {"img": "https://images.unsplash.com/photo-1687422810663-c316494f725a?w=1200&q=75&auto=format&fit=crop", "frase": "Oficios, emprendimiento e inclusión laboral.", "acc": [{"t": "hoy", "x": "Comparte una oferta de trabajo con alguien que lo está buscando."}, {"t": "mes", "x": "Compra a un microemprendedor de tu barrio y recomiéndalo."}, {"t": "semana", "x": "Hazte mentor de un emprendedor con un programa de voluntariado profesional."}, {"t": "oficio", "x": "Enseña tu oficio en un taller de capacitación."}]}, "migrantes": {"img": "https://images.unsplash.com/photo-1770982699171-4422e81f4f02?w=1200&q=75&auto=format&fit=crop", "frase": "Acoger, integrar, convivir.", "acc": [{"t": "hoy", "x": "Saluda por su nombre a un vecino migrante y pregúntale de dónde viene."}, {"t": "mes", "x": "Dona ropa de abrigo o útiles a una organización que recibe migrantes."}, {"t": "semana", "x": "Hazte voluntario en clases de español o en orientación de trámites."}, {"t": "oficio", "x": "Ofrece asesoría legal, laboral o de salud a familias migrantes."}]}, "adicciones": {"img": "https://images.unsplash.com/photo-1565340419825-cd1ac212cbce?w=1200&q=75&auto=format&fit=crop", "frase": "Acompañar la recuperación, sin juicio.", "acc": [{"t": "hoy", "x": "Escríbele a alguien que sabes que lo está pasando mal. Solo pregunta cómo está."}, {"t": "mes", "x": "Dona sangre en el banco de sangre más cercano."}, {"t": "semana", "x": "Fórmate en primeros auxilios psicológicos y súmate a una línea de acompañamiento."}, {"t": "oficio", "x": "Ofrece horas profesionales a una fundación de salud mental o de rehabilitación."}]}, "ambiente": {"img": "https://images.unsplash.com/photo-1772171838855-96e0e49438fc?w=1200&q=75&auto=format&fit=crop", "frase": "Agua, naturaleza y emergencias.", "acc": [{"t": "hoy", "x": "Despeja 2 metros alrededor de tu casa: hojas secas, leña y bidones lejos de las paredes."}, {"t": "mes", "x": "Súmate a una limpieza de playa, cerro o río."}, {"t": "semana", "x": "Participa en una huerta comunitaria o un punto limpio de tu comuna."}, {"t": "oficio", "x": "Ayuda a organizar a tu junta de vecinos para prevenir incendios."}]}, "reinsercion": {"img": "https://images.unsplash.com/photo-1586726370832-3440a511e479?w=1200&q=75&auto=format&fit=crop", "frase": "Segundas oportunidades y apoyo a víctimas.", "acc": [{"t": "hoy", "x": "Infórmate de cómo funciona la reinserción en Chile. Los prejuicios también cierran puertas."}, {"t": "mes", "x": "Dona libros a una biblioteca penitenciaria a través de una fundación."}, {"t": "semana", "x": "Hazte voluntario en un programa de acompañamiento a personas que salen de la cárcel."}, {"t": "oficio", "x": "Contrata o capacita a una persona en proceso de reinserción."}]}}, "tiempos": [{"k": "hoy", "t": "Hoy, en 5 minutos"}, {"k": "mes", "t": "Una vez al mes"}, {"k": "semana", "t": "Todas las semanas"}, {"k": "oficio", "t": "Con mi profesión"}], "hoy": {"residencias": "Averigua cómo se postula para ser familia de acogida. Aunque no sea para ti, compártelo con alguien que podría.", "sala-cuna": "Pregunta en tu trabajo, tu curso o tu edificio quién tiene hijos chicos y con quién los deja. Puede que alguien necesite una mano.", "pobreza-territorial": "Compra algo hecho por un productor o artesano de una zona rural de tu región, directo y sin intermediarios. Y pregúntale cómo se vive allá.", "redes-sociales": "Esta noche, pregúntale a un niño o adolescente cercano qué es lo que más le gusta y lo que menos le gusta de las redes. Y escucha, sin retar."}, "foco": {"1789441011641-62a633902cea": "50% 85%", "1695556746253-ab635cedac50": "50% 15%", "1670251684279-67cc41b1758c": "60% 25%", "1778098678756-e761c9df9938": "62% 40%", "1616286608358-0e1b143f7d2f": "55% 30%", "1761839257647-df30867afd54": "50% 35%", "1758270704763-22072a90d3b6": "50% 45%", "1573496546038-82f9c39f6365": "50% 45%", "1765648684555-de2d0f6af467": "60% 40%", "1603129473525-4cd6f36fe057": "50% 25%", "1505685679686-2490cab6217d": "75% 30%", "1592381499682-33cee994fedd": "50% 55%", "1759852692971-a2abc6799cbd": "35% 15%", "1581726707445-75cbe4efc586": "55% 40%", "1486887396153-fa416526c108": "50% 55%", "1791318554903-cc1ef4931528": "50% 35%", "1577896850561-dc005e5b5689": "50% 35%", "1600104197373-c07cc35e4f61": "90% 55%", "1753164597612-5e71b83fda91": "40% 40%", "1687293233471-187c8df1beef": "55% 35%", "1491841550275-ad7854e35ca6": "30% 55%", "1758691031958-29541f3207a5": "55% 30%", "1532789339108-2ebc484efbf1": "50% 40%", "1638776156474-9b989930d62d": "50% 70%", "1759272548449-7b689a81c8fb": "45% 35%", "1507537362848-9c7e70b7b5c1": "50% 40%", "1597056161974-458b172dac56": "72% 85%", "1520127877998-122c33e8eb38": "50% 35%", "1761839262867-af53d08b0eb5": "50% 45%", "1770564512417-2b903f44ab93": "50% 40%", "1578645096265-51bee68d32c1": "50% 50%", "1648221350871-e3ae3c8d0f58": "50% 45%", "1756982477661-107a1c72c8fd": "50% 40%", "1763478868195-1c61e84a6949": "60% 22%", "1667318993180-edfa9748fe42": "45% 22%", "1641867943064-51eb03c560b8": "50% 40%", "1604823981611-de758faeee43": "50% 30%", "1764173039543-f9f197744e1b": "50% 35%", "1569937703691-0f9b8cf21a25": "50% 35%", "1573497620053-ea5300f94f21": "50% 35%", "1758525861586-1c8c8e424dc8": "50% 30%", "1765307639918-a99f7f3d9f75": "50% 35%", "1687422810663-c316494f725a": "55% 40%", "1758599668429-121d54188b9c": "70% 30%", "1790008882005-6ea2c9b7e75a": "60% 45%", "1758274252296-a63b1d7d4bb8": "50% 40%", "1607748862156-7c548e7e98f4": "50% 30%", "1758599668178-d9716bbda9d5": "50% 30%", "1761839256545-4268b03606c0": "65% 35%", "1544928938-6852c1925194": "50% 22%", "1770096679916-2cd9c720d400": "40% 40%", "1772249541673-237a516d5c5e": "50% 65%", "1776267034802-0f5c5a0b1807": "50% 75%", "1626073738443-f69ddf7cf8fb": "50% 50%", "1614338577197-5812cb856df7": "50% 60%", "1660796334912-8ce8e9c2cff0": "45% 50%", "1758525226653-490405551ce9": "60% 50%", "1556488450-afb93ae98ac6": "50% 25%", "1758685733897-80154016629f": "15% 95%", "1600101829065-d91f0d9c200b": "50% 85%", "1769353086138-19ee65291a04": "40% 40%", "1758525747620-00284612bffc": "50% 20%", "1759354848721-e23a7f51305d": "50% 30%", "1777846880906-7fed39eef24f": "40% 5%", "1563062067-7700e1d9ae1d": "75% 40%", "1730127730383-ace76bc55d16": "60% 45%", "1559061542-7f9ef5f51b62": "30% 40%", "1787281587844-4a4d5f03d4de": "40% 40%", "1745265797426-8db5c22cf9e3": "50% 30%", "19894924": "50% 55%", "19894926": "50% 55%", "37276554": "45% 40%", "1778098682395-72ef2bcd0f50": "50% 55%", "1778098684640-4d5d959acbe2": "50% 60%", "13465573": "40% 75%", "18075662": "50% 50%", "41001189": "50% 45%", "8342278": "60% 40%", "20459084": "50% 40%", "1778098684034-67f3437781d4": "50% 60%", "1778098681471-ec432e0cf4db": "60% 60%", "6957113": "50% 30%", "7659543": "50% 35%", "7176137": "50% 40%", "10029828": "50% 35%", "7516571": "60% 30%", "10029310": "50% 35%", "34185205": "40% 35%", "34185235": "35% 30%", "11839979": "50% 35%", "6334769": "40% 30%", "6334779": "55% 40%", "5889956": "50% 45%", "7282773": "50% 30%", "38240025": "50% 40%", "37827733": "40% 30%", "37829293": "50% 25%", "37810243": "50% 40%", "40490251": "45% 35%", "3428295": "35% 40%", "19610879": "45% 25%", "2179721": "50% 40%", "33317471": "60% 25%", "6129113": "35% 35%", "19034027": "40% 30%", "29765590": "50% 45%", "33940741": "45% 40%", "35703821": "55% 35%", "37852096": "50% 45%", "4226216": "55% 30%", "7705912": "50% 50%", "40316548": "45% 35%", "6382654": "50% 30%", "8430307": "50% 35%", "3760284": "55% 30%", "3775160": "55% 30%", "7803785": "45% 55%", "5710527": "38% 35%", "7983578": "50% 35%", "8441791": "55% 40%", "19832604": "35% 30%", "19832610": "50% 40%", "6547472": "60% 28%", "7495965": "35% 30%", "6248948": "45% 30%", "7495226": "50% 35%", "3791665": "45% 40%", "7551629": "60% 35%", "7983563": "60% 35%", "7156144": "70% 25%", "19014374": "50% 35%", "37810245": "45% 30%", "37739905": "40% 30%", "37827709": "55% 30%", "5029929": "50% 18%", "37809797": "62% 40%", "13834214": "45% 30%", "3775093": "50% 30%", "8865442": "50% 30%", "6874470": "45% 30%", "3021973": "60% 30%", "6972731": "35% 35%", "14318650": "50% 40%", "7927339": "45% 30%", "6624305": "55% 25%", "31335985": "50% 35%", "9987366": "45% 35%", "5585289": "40% 35%", "6838549": "55% 30%", "6670097": "50% 35%", "6874550": "70% 30%", "8871546": "50% 50%", "39190888": "50% 55%", "771317": "60% 35%", "8197535": "30% 35%", "37707013": "50% 25%", "37827738": "40% 30%", "5212350": "60% 30%", "32881356": "45% 35%", "8821536": "50% 35%", "5880082": "50% 60%", "33958749": "50% 75%", "28296063": "50% 60%", "39244327": "60% 35%", "18197018": "50% 40%", "8385467": "50% 50%", "16107753": "70% 35%", "11581663": "40% 35%", "17315935": "50% 40%", "33312264": "35% 30%", "7551677": "50% 55%", "3934328": "55% 50%", "32435948": "70% 40%", "38316693": "50% 35%", "7291304": "50% 60%", "5036668": "50% 45%", "36652538": "50% 55%", "33683227": "50% 50%", "5579992": "50% 35%", "7329664": "60% 30%", "6788918": "50% 30%", "8517924": "50% 50%", "6958704": "60% 35%", "40297273": "50% 45%", "7901535": "50% 40%", "41562119": "45% 50%"}};
+window.MU_EXTRA={"areas": {"ninez": {"img": "https://images.unsplash.com/photo-1604823981611-de758faeee43?w=1200&q=75&auto=format&fit=crop", "frase": "Que cada niño crezca con un adulto que esté ahí.", "acc": [{"t": "hoy", "x": "Averigua cómo se postula para ser familia de acogida y compártelo con alguien que podría."}, {"t": "mes", "x": "Junta ropa, útiles o un regalo de Navidad para una residencia, a través de una fundación."}, {"t": "semana", "x": "Acompaña como voluntario, siempre al mismo niño, en un programa serio de mentoría."}, {"t": "oficio", "x": "Postula para ser familia de acogida."}]}, "mayores": {"img": "https://images.unsplash.com/photo-1764173039543-f9f197744e1b?w=1200&q=75&auto=format&fit=crop", "frase": "Contra la soledad, más encuentros.", "acc": [{"t": "hoy", "x": "Llama a una persona mayor que vive sola. Una conversación cambia el día."}, {"t": "mes", "x": "Visita un club de adulto mayor o una residencia de tu comuna con una actividad."}, {"t": "semana", "x": "Hazte voluntario de acompañamiento telefónico o presencial."}, {"t": "oficio", "x": "Enseña a usar el celular o internet a un grupo de personas mayores."}]}, "discapacidad": {"img": "https://images.unsplash.com/photo-1569937703691-0f9b8cf21a25?w=1200&q=75&auto=format&fit=crop", "frase": "Un país donde todos caben.", "acc": [{"t": "hoy", "x": "Revisa si tu negocio, tu edificio o tu evento es accesible para alguien en silla de ruedas."}, {"t": "mes", "x": "Participa en una actividad deportiva o cultural inclusiva como voluntario."}, {"t": "semana", "x": "Acompaña a una familia que cuida a una persona con discapacidad."}, {"t": "oficio", "x": "Abre una práctica o un puesto de trabajo a una persona con discapacidad."}]}, "salud": {"img": "https://images.unsplash.com/photo-1573497620053-ea5300f94f21?w=1200&q=75&auto=format&fit=crop", "frase": "Acompañar a quien lo está pasando mal.", "acc": [{"t": "hoy", "x": "Escríbele a alguien que sabes que lo está pasando mal. Solo pregunta cómo está."}, {"t": "mes", "x": "Dona sangre en el banco de sangre más cercano."}, {"t": "semana", "x": "Fórmate en primeros auxilios psicológicos y súmate a una línea de acompañamiento."}, {"t": "oficio", "x": "Ofrece horas profesionales a una fundación de salud mental o de rehabilitación."}]}, "educacion": {"img": "https://images.unsplash.com/photo-1758525861586-1c8c8e424dc8?w=1200&q=75&auto=format&fit=crop", "frase": "Leer, aprender y no dejar la escuela.", "acc": [{"t": "hoy", "x": "Lee un cuento en voz alta con un niño cercano."}, {"t": "mes", "x": "Dona libros en buen estado a una biblioteca comunitaria o escolar."}, {"t": "semana", "x": "Hazte tutor voluntario de lectura o matemáticas."}, {"t": "oficio", "x": "Comparte tu profesión en una charla de orientación vocacional en un liceo."}]}, "mujeres": {"img": "https://images.unsplash.com/photo-1765307639918-a99f7f3d9f75?w=1200&q=75&auto=format&fit=crop", "frase": "Autonomía, liderazgo y vidas libres de violencia.", "acc": [{"t": "hoy", "x": "Guarda y comparte el Fono 1455, de orientación en violencia contra la mujer."}, {"t": "mes", "x": "Apoya a una emprendedora de tu barrio comprando y recomendando."}, {"t": "semana", "x": "Hazte mentora de una mujer que vuelve a trabajar."}, {"t": "oficio", "x": "Ofrece orientación legal o psicológica a través de una fundación."}]}, "pobreza": {"img": "https://images.unsplash.com/photo-1781785273371-a959f34bfab0?w=1200&q=75&auto=format&fit=crop", "frase": "Barrios, campamentos, agua y comunidades rurales.", "acc": [{"t": "hoy", "x": "Compra directo a un productor o emprendedor de tu barrio o de una zona rural de tu región."}, {"t": "mes", "x": "Súmate a una construcción, una colecta o una jornada de trabajo con una organización de vivienda."}, {"t": "semana", "x": "Hazte voluntario estable en un comedor, un campamento o un programa de barrio."}, {"t": "oficio", "x": "Ofrece tu profesión: asesoría legal, arquitectura, contabilidad o salud para comités y juntas de vecinos."}]}, "trabajo": {"img": "https://images.unsplash.com/photo-1687422810663-c316494f725a?w=1200&q=75&auto=format&fit=crop", "frase": "Oficios, emprendimiento e inclusión laboral.", "acc": [{"t": "hoy", "x": "Comparte una oferta de trabajo con alguien que lo está buscando."}, {"t": "mes", "x": "Compra a un microemprendedor de tu barrio y recomiéndalo."}, {"t": "semana", "x": "Hazte mentor de un emprendedor con un programa de voluntariado profesional."}, {"t": "oficio", "x": "Enseña tu oficio en un taller de capacitación."}]}, "migrantes": {"img": "https://images.unsplash.com/photo-1770982699171-4422e81f4f02?w=1200&q=75&auto=format&fit=crop", "frase": "Acoger, integrar, convivir.", "acc": [{"t": "hoy", "x": "Saluda por su nombre a un vecino migrante y pregúntale de dónde viene."}, {"t": "mes", "x": "Dona ropa de abrigo o útiles a una organización que recibe migrantes."}, {"t": "semana", "x": "Hazte voluntario en clases de español o en orientación de trámites."}, {"t": "oficio", "x": "Ofrece asesoría legal, laboral o de salud a familias migrantes."}]}, "adicciones": {"img": "https://images.unsplash.com/photo-1565340419825-cd1ac212cbce?w=1200&q=75&auto=format&fit=crop", "frase": "Acompañar la recuperación, sin juicio.", "acc": [{"t": "hoy", "x": "Escríbele a alguien que sabes que lo está pasando mal. Solo pregunta cómo está."}, {"t": "mes", "x": "Dona sangre en el banco de sangre más cercano."}, {"t": "semana", "x": "Fórmate en primeros auxilios psicológicos y súmate a una línea de acompañamiento."}, {"t": "oficio", "x": "Ofrece horas profesionales a una fundación de salud mental o de rehabilitación."}]}, "ambiente": {"img": "https://images.unsplash.com/photo-1772171838855-96e0e49438fc?w=1200&q=75&auto=format&fit=crop", "frase": "Agua, naturaleza y emergencias.", "acc": [{"t": "hoy", "x": "Despeja 2 metros alrededor de tu casa: hojas secas, leña y bidones lejos de las paredes."}, {"t": "mes", "x": "Súmate a una limpieza de playa, cerro o río."}, {"t": "semana", "x": "Participa en una huerta comunitaria o un punto limpio de tu comuna."}, {"t": "oficio", "x": "Ayuda a organizar a tu junta de vecinos para prevenir incendios."}]}, "reinsercion": {"img": "https://images.unsplash.com/photo-1586726370832-3440a511e479?w=1200&q=75&auto=format&fit=crop", "frase": "Segundas oportunidades y apoyo a víctimas.", "acc": [{"t": "hoy", "x": "Infórmate de cómo funciona la reinserción en Chile. Los prejuicios también cierran puertas."}, {"t": "mes", "x": "Dona libros a una biblioteca penitenciaria a través de una fundación."}, {"t": "semana", "x": "Hazte voluntario en un programa de acompañamiento a personas que salen de la cárcel."}, {"t": "oficio", "x": "Contrata o capacita a una persona en proceso de reinserción."}]}}, "tiempos": [{"k": "hoy", "t": "Hoy, en 5 minutos"}, {"k": "mes", "t": "Una vez al mes"}, {"k": "semana", "t": "Todas las semanas"}, {"k": "oficio", "t": "Con mi profesión"}], "hoy": {"residencias": "Averigua cómo se postula para ser familia de acogida. Aunque no sea para ti, compártelo con alguien que podría.", "sala-cuna": "Pregunta en tu trabajo, tu curso o tu edificio quién tiene hijos chicos y con quién los deja. Puede que alguien necesite una mano.", "pobreza-territorial": "Compra algo hecho por un productor o artesano de una zona rural de tu región, directo y sin intermediarios. Y pregúntale cómo se vive allá.", "redes-sociales": "Esta noche, pregúntale a un niño o adolescente cercano qué es lo que más le gusta y lo que menos le gusta de las redes. Y escucha, sin retar."}, "foco": {"1789441011641-62a633902cea": "50% 85%", "1695556746253-ab635cedac50": "50% 15%", "1670251684279-67cc41b1758c": "60% 25%", "1778098678756-e761c9df9938": "62% 40%", "1616286608358-0e1b143f7d2f": "55% 30%", "1761839257647-df30867afd54": "50% 35%", "1758270704763-22072a90d3b6": "50% 45%", "1573496546038-82f9c39f6365": "50% 45%", "1765648684555-de2d0f6af467": "60% 40%", "1603129473525-4cd6f36fe057": "50% 25%", "1505685679686-2490cab6217d": "75% 30%", "1592381499682-33cee994fedd": "50% 55%", "1759852692971-a2abc6799cbd": "35% 15%", "1581726707445-75cbe4efc586": "55% 40%", "1486887396153-fa416526c108": "50% 55%", "1791318554903-cc1ef4931528": "50% 35%", "1577896850561-dc005e5b5689": "50% 35%", "1600104197373-c07cc35e4f61": "90% 55%", "1753164597612-5e71b83fda91": "40% 40%", "1687293233471-187c8df1beef": "55% 35%", "1491841550275-ad7854e35ca6": "30% 55%", "1758691031958-29541f3207a5": "55% 30%", "1532789339108-2ebc484efbf1": "50% 40%", "1638776156474-9b989930d62d": "50% 70%", "1759272548449-7b689a81c8fb": "45% 35%", "1507537362848-9c7e70b7b5c1": "50% 40%", "1597056161974-458b172dac56": "72% 85%", "1520127877998-122c33e8eb38": "50% 35%", "1761839262867-af53d08b0eb5": "50% 45%", "1770564512417-2b903f44ab93": "50% 40%", "1578645096265-51bee68d32c1": "50% 50%", "1648221350871-e3ae3c8d0f58": "50% 45%", "1756982477661-107a1c72c8fd": "50% 40%", "1763478868195-1c61e84a6949": "60% 22%", "1667318993180-edfa9748fe42": "45% 22%", "1641867943064-51eb03c560b8": "50% 40%", "1604823981611-de758faeee43": "50% 30%", "1764173039543-f9f197744e1b": "50% 35%", "1569937703691-0f9b8cf21a25": "50% 35%", "1573497620053-ea5300f94f21": "50% 35%", "1758525861586-1c8c8e424dc8": "50% 30%", "1765307639918-a99f7f3d9f75": "50% 35%", "1687422810663-c316494f725a": "55% 40%", "1758599668429-121d54188b9c": "70% 30%", "1790008882005-6ea2c9b7e75a": "60% 45%", "1758274252296-a63b1d7d4bb8": "50% 40%", "1607748862156-7c548e7e98f4": "50% 30%", "1758599668178-d9716bbda9d5": "50% 30%", "1761839256545-4268b03606c0": "65% 35%", "1544928938-6852c1925194": "50% 22%", "1770096679916-2cd9c720d400": "40% 40%", "1772249541673-237a516d5c5e": "50% 65%", "1776267034802-0f5c5a0b1807": "50% 75%", "1626073738443-f69ddf7cf8fb": "50% 50%", "1614338577197-5812cb856df7": "50% 60%", "1660796334912-8ce8e9c2cff0": "45% 50%", "1758525226653-490405551ce9": "60% 50%", "1556488450-afb93ae98ac6": "50% 25%", "1758685733897-80154016629f": "15% 95%", "1600101829065-d91f0d9c200b": "50% 85%", "1769353086138-19ee65291a04": "40% 40%", "1758525747620-00284612bffc": "50% 20%", "1759354848721-e23a7f51305d": "50% 30%", "1777846880906-7fed39eef24f": "40% 5%", "1563062067-7700e1d9ae1d": "75% 40%", "1730127730383-ace76bc55d16": "60% 45%", "1559061542-7f9ef5f51b62": "30% 40%", "1787281587844-4a4d5f03d4de": "40% 40%", "1745265797426-8db5c22cf9e3": "50% 30%", "19894924": "50% 55%", "19894926": "50% 55%", "37276554": "45% 40%", "1778098682395-72ef2bcd0f50": "50% 55%", "1778098684640-4d5d959acbe2": "50% 60%", "13465573": "40% 75%", "18075662": "50% 50%", "41001189": "50% 45%", "8342278": "60% 40%", "20459084": "50% 40%", "1778098684034-67f3437781d4": "50% 60%", "1778098681471-ec432e0cf4db": "60% 60%", "6957113": "50% 30%", "7659543": "50% 35%", "7176137": "50% 40%", "10029828": "50% 35%", "7516571": "60% 30%", "10029310": "50% 35%", "34185205": "40% 35%", "34185235": "35% 30%", "11839979": "50% 35%", "6334769": "40% 30%", "6334779": "55% 40%", "5889956": "50% 45%", "7282773": "50% 30%", "38240025": "50% 40%", "37827733": "40% 30%", "37829293": "50% 25%", "37810243": "50% 40%", "40490251": "45% 35%", "3428295": "35% 40%", "19610879": "45% 25%", "2179721": "50% 40%", "33317471": "60% 25%", "6129113": "35% 35%", "19034027": "40% 30%", "29765590": "50% 45%", "33940741": "45% 40%", "35703821": "55% 35%", "37852096": "50% 45%", "4226216": "55% 30%", "7705912": "50% 50%", "40316548": "45% 35%", "6382654": "50% 30%", "8430307": "50% 35%", "3760284": "55% 30%", "3775160": "55% 30%", "7803785": "45% 55%", "5710527": "38% 35%", "7983578": "50% 35%", "8441791": "55% 40%", "19832604": "35% 30%", "19832610": "50% 40%", "6547472": "60% 28%", "7495965": "35% 30%", "6248948": "45% 30%", "7495226": "50% 35%", "3791665": "45% 40%", "7551629": "60% 35%", "7983563": "60% 35%", "7156144": "70% 25%", "19014374": "50% 35%", "37810245": "45% 30%", "37739905": "40% 30%", "37827709": "55% 30%", "5029929": "50% 18%", "37809797": "62% 40%", "13834214": "45% 30%", "3775093": "50% 30%", "8865442": "50% 30%", "6874470": "45% 30%", "3021973": "50% 55%", "6972731": "35% 35%", "14318650": "50% 40%", "7927339": "45% 30%", "6624305": "55% 25%", "31335985": "50% 35%", "9987366": "45% 35%", "5585289": "40% 35%", "6838549": "55% 30%", "6670097": "50% 35%", "6874550": "70% 30%", "8871546": "50% 50%", "39190888": "50% 55%", "771317": "60% 35%", "8197535": "30% 35%", "37707013": "50% 25%", "37827738": "40% 30%", "5212350": "60% 30%", "32881356": "45% 35%", "8821536": "50% 35%", "5880082": "50% 60%", "33958749": "50% 75%", "28296063": "50% 60%", "39244327": "60% 35%", "18197018": "50% 40%", "8385467": "50% 50%", "16107753": "70% 35%", "11581663": "40% 35%", "17315935": "50% 40%", "33312264": "35% 30%", "7551677": "50% 55%", "3934328": "55% 50%", "32435948": "70% 40%", "38316693": "50% 35%", "7291304": "50% 60%", "5036668": "50% 45%", "36652538": "50% 55%", "33683227": "50% 50%", "5579992": "50% 35%", "7329664": "60% 30%", "6788918": "50% 30%", "8517924": "50% 50%", "6958704": "60% 35%", "40297273": "50% 45%", "7901535": "50% 40%", "41562119": "45% 50%", "29873952": "40% 50%", "6157262": "50% 45%", "8091148": "50% 40%", "5413474": "50% 50%", "9127784": "50% 70%"}};
 /* Noticias de la semana (18 y 19 nov 2026): informes, desarrollos web y posts. Generado por build_content.py. */
 window.MU_NEWS=[
+{
+"id": "cartas-de-navidad",
+"post": "cartas-de-navidad-2026-12-14",
+"fecha": "Lunes 14 de diciembre",
+"doc": "261214 Cartas de Navidad",
+"area": "pobreza",
+"areas": [
+"pobreza",
+"ninez",
+"trabajo"
+],
+"kw": [
+"navidad",
+"regalo",
+"niñez",
+"infancia",
+"pobreza",
+"alimentación",
+"donación",
+"familia"
+],
+"titulo": "Cada carta merece respuesta",
+"img": "https://images.pexels.com/photos/29873952/pexels-photo-29873952.jpeg?auto=compress&cs=tinysrgb&w=1600",
+"img2": "https://images.pexels.com/photos/6157262/pexels-photo-6157262.jpeg?auto=compress&cs=tinysrgb&w=1600",
+"img3": "https://images.pexels.com/photos/8091148/pexels-photo-8091148.jpeg?auto=compress&cs=tinysrgb&w=1600",
+"orgs": [
+{
+"n": "Fundación Regalo",
+"d": "Lee cartas de Navidad de niños, niñas y adolescentes que llegan desde otras fundaciones, compra el regalo exacto que se pidió y lo entrega antes del 25 de diciembre; dice haber entregado más de 2.000 regalos, 40% en regiones. Recibe aportes desde $1.000 y empresas que apadrinan grupos de cartas. Nacional.",
+"w": "https://www.fundacionregalo.cl",
+"e": "regalofundacion@gmail.com"
+},
+{
+"n": "Correos de Chile · Apadrina una carta",
+"d": "Campaña de Navidad en que cualquiera elige en línea una carta al Viejito Pascuero, confirma el apadrinamiento y entrega el regalo según las indicaciones. Personas y empresas. Nacional.",
+"w": "https://navidad.correos.cl"
+},
+{
+"n": "La Protectora de la Infancia",
+"d": "Campaña «Falta el tuyo» para reunir regalos para unos 8.000 niños de sus programas en siete regiones; faltan sobre todo para adolescentes de 12 a 18 años. Donación sugerida de $10.000 o regalo en Puente Alto o Las Condes.",
+"w": "https://www.protectora.cl"
+},
+{
+"n": "Fundación Emplea",
+"d": "Del Hogar de Cristo. Capacitación e inserción laboral para personas excluidas del trabajo: una forma de ayudar a un papá o una mamá a volver a trabajar. Nacional.",
+"w": "https://www.fundacionemplea.cl"
+}
+],
+"bajada": "Los niños no leen las cifras de desempleo, pero las escriben en sus cartas de Navidad. Por qué la pobreza golpea más fuerte a la infancia, qué le pasa a un niño cuando sus padres pierden el trabajo y por qué un gesto de otros, como responder una carta, también cuenta.",
+"noticia": "Cartas de Navidad que piden trabajo: el desempleo llega a lo que los niños le escriben al Viejito Pascuero",
+"blocks": [
+{
+"k": "p",
+"h": "El 14 de diciembre de 2026, Camilo Burich, cofundador de Fundación Regalo, contó a El Mercurio que en las cartas navideñas de ese año los niños pedían «desde una cena navideña hasta un trabajo para sus padres, pasando por los útiles escolares de marzo». Su conclusión fue simple: la tónica más fuerte había sido el desempleo. La pregunta de fondo es qué le pasa a un niño cuando en su casa falta el trabajo, y por qué eso no es un asunto solo de los adultos.",
+"src": "El Mercurio, Cuerpo C, pág. 1, «Fundación Regalo: “La tónica más fuerte ha sido el desempleo”», 14 de diciembre de 2026."
+},
+{
+"k": "q",
+"h": "Estamos frente a infancias que más allá de pedir un juguete como regalo están solicitando condiciones básicas para la subsistencia familiar",
+"who": "Camilo Burich, Fundación Regalo, en El Mercurio"
+},
+{
+"k": "h",
+"h": "La infancia es la etapa más pobre de la vida en Chile"
+},
+{
+"k": "p",
+"h": "En Chile, la pobreza no se reparte igual entre las edades. Según la Casen 2024, con la nueva forma de medirla, la pobreza por ingresos llega al 17,3% de la población, pero sube al 25,7% entre los niños de 0 a 3 años y al 24,6% entre los de 4 y 17. Uno de cada cuatro niños vive en un hogar cuyos ingresos no alcanzan para una canasta básica.",
+"src": "Claudia Martínez, Instituto de Economía UC, «Casen 2024: niñez y mercado laboral, los grandes desafíos de política pública», 2026: https://www.uc.cl/noticias/casen-2024-ninez-y-mercado-laboral-los-grandes-desafios-de-politica-publica/"
+},
+{
+"k": "dato",
+"d": "1",
+"h": "de cada 4 niños en Chile vive en un hogar con ingresos insuficientes.",
+"src": "Casen 2024, según el Instituto de Economía UC."
+},
+{
+"k": "p",
+"h": "La brecha es todavía mayor en la pobreza severa, la de quienes son pobres por ingresos y, a la vez, tienen carencias en educación, salud, vivienda o trabajo: afecta al 6,1% de la población, pero al 10% de los niños de 0 a 3 años. Para la economista Claudia Martínez, la infancia está en una desventaja crítica respecto del resto del país.",
+"src": "mismo enlace."
+},
+{
+"k": "p",
+"h": "¿Por qué los niños son más pobres? Porque viven en los hogares con más bocas y menos ingresos: familias jóvenes, muchas veces con un solo adulto que trabaja, que dependen por completo de que ese trabajo no se pierda."
+},
+{
+"k": "h",
+"h": "Qué cambia en una casa cuando se pierde el trabajo"
+},
+{
+"k": "p",
+"h": "Perder el trabajo no es solo perder un sueldo. La investigación sobre el desempleo, desde el estudio clásico de Marienthal en los años treinta, muestra que también se pierde la rutina, el contacto con otros y la sensación de servir para algo. Un metaanálisis de 323 estudios encontró que el 34% de las personas desempleadas tiene problemas de salud mental, frente al 16% de quienes trabajan.",
+"src": "Karsten Paul y Klaus Moser, «Unemployment impairs mental health: Meta-analyses», Journal of Vocational Behavior, 2009: https://doi.org/10.1016/j.jvb.2009.01.001"
+},
+{
+"k": "p",
+"h": "Los niños viven esa angustia desde adentro. Lo notan en las conversaciones a media voz, en las peleas por plata, en el papá que pasa el día en la casa sin saber qué hacer. No siempre lo dicen. A veces lo escriben: una cena, los útiles de marzo, un trabajo para el papá."
+},
+{
+"k": "p",
+"h": "A eso se suma lo material. Cuando el ingreso cae, se recorta primero lo que parece prescindible: un cumpleaños, una salida, un regalo. Para un adulto puede ser un ajuste razonable; para un niño, es la señal de que su familia está en problemas y de que él no puede hacer nada."
+},
+{
+"k": "h",
+"h": "Lo que muestran las cartas"
+},
+{
+"k": "p",
+"h": "Fundación Regalo nació en 2022, cuando tres amigos fueron a Correos a apadrinar una carta al Viejito Pascuero y se encontraron con cientos de pedidos que nadie había respondido. Esperaban consolas y computadores; encontraron cenas, útiles, regalos para hermanos y padres. Desde entonces leen carta por carta, y eso les ha dejado ver brechas que ninguna encuesta registra con tanta claridad.",
+"src": "revista Paula, La Tercera, «Fundación Regalo: Entregar esperanza a los niños y niñas en Navidad», 22 de diciembre de 2023: https://www.latercera.com/paula/fundacion-regalo-entregar-esperanza-a-los-ninos-y-ninas-en-navidad/"
+},
+{
+"k": "p",
+"h": "Según la fundación, las niñas suelen pedir primero para su familia y después para ellas; los regalos que piden los niños son más baratos que los que piden las niñas; hay adolescentes de pueblos de Chile que no encuentran ropa de su talla y terminan vistiéndose con ropa de adultos; y han conocido familias donde hay quien trabaja por cuatro mil pesos.",
+"src": "Fundación Regalo, sitio de la organización, revisado el 14 de diciembre de 2026: https://www.fundacionregalo.cl"
+},
+{
+"k": "p",
+"h": "Los adolescentes son otro punto ciego. La Protectora de la Infancia, que reúne regalos para unos 8.000 niños de sus programas, contó que en su campaña de 2026 le faltaban sobre todo regalos para jóvenes de 12 a 18 años: las donaciones se concentran en los más chicos.",
+"src": "Pauta, «Protectora de la Infancia busca reunir 2.600 regalos para adolescentes en su campaña de Navidad», 30 de noviembre de 2026: https://www.pauta.cl/tendencias/2026/11/30/protectora-de-la-infancia-busca-reunir-2-600-regalos-para-adolescentes-en-su-campana-de-navidad.html"
+},
+{
+"k": "h",
+"h": "¿Un juguete importa?"
+},
+{
+"k": "p",
+"h": "Frente a cartas que piden comida, podría parecer frívolo regalar un juguete. Fundación Regalo igual lo privilegia, y entrega aparte una caja con alimentos para la cena: «creemos que jugar es un derecho». No es una frase de campaña. La Convención sobre los Derechos del Niño, que Chile ratificó en 1990, reconoce en su artículo 31 el derecho de los niños al descanso, al juego y a las actividades recreativas propias de su edad.",
+"src": "UNICEF, Convención sobre los Derechos del Niño, artículo 31: https://www.unicef.org/es/convencion-derechos-nino/texto-convencion"
+},
+{
+"k": "p",
+"h": "El juego no es un lujo: es la forma en que los niños aprenden, se relacionan y procesan lo que viven. Y un regalo elegido para él, el que pidió, le dice algo más: que alguien leyó lo que escribió y le importó."
+},
+{
+"k": "q",
+"h": "Leer carta por carta nos deja ver realidades que van mucho más allá de un regalo",
+"who": "Fundación Regalo"
+},
+{
+"k": "h",
+"h": "Regalar crea un lazo"
+},
+{
+"k": "p",
+"h": "En 1925, el antropólogo francés Marcel Mauss estudió cómo distintas sociedades intercambian regalos y concluyó que un don nunca es solo una cosa: crea una relación entre quien da y quien recibe, y obliga a ambos de alguna manera. Esa intuición explica por qué apadrinar una carta no es lo mismo que transferir dinero a un programa. Hay alguien concreto al otro lado.",
+"src": "Marcel Mauss, «Ensayo sobre el don», 1925: https://openlibrary.org/works/OL2111212W"
+},
+{
+"k": "p",
+"h": "Fundación Regalo lo resume en su lema, «regalar es un regalo», y en una regla de transparencia: peso donado, peso rendido. Las familias que reciben pueden agradecer, y muchas lo hacen con videos y mensajes. Para quien da, es una forma de salir del cansancio que producen las cifras y de hacer algo a la medida de una persona."
+},
+{
+"k": "h",
+"h": "Lo que un regalo no resuelve"
+},
+{
+"k": "p",
+"h": "Una carta respondida no saca a una familia de la pobreza ni le devuelve el trabajo a un papá. La pobreza infantil depende sobre todo del empleo de los adultos, de los salarios y de la protección social. Pero eso no hace inútil el gesto. Para un niño que pidió una cena, que la cena llegue cambia la Navidad. Y para la persona que respondió, puede ser la puerta de entrada a otros compromisos: hacerse socia de una fundación, apoyar a alguien que busca trabajo, mirar distinto a las familias del barrio."
+},
+{
+"k": "h",
+"h": "Qué significa para Chile hoy"
+},
+{
+"k": "p",
+"h": "Chile termina 2026 con más de un millón de personas desocupadas, según el INE, y con una Casen que muestra que los niños son el grupo más pobre del país. Detrás de esas dos cifras hay casas donde la Navidad se discute en voz baja. Las campañas de cartas —la de Correos de Chile, la de Fundación Regalo, la de La Protectora de la Infancia— no reemplazan lo que tienen que hacer el Estado y el mercado laboral, pero muestran algo que el país necesita recordar: que la infancia es responsabilidad de todos, también de quienes no son sus padres.",
+"src": "INE, citado en «261208 Sin trabajo» (8 de diciembre de 2026); Casen 2024, Instituto de Economía UC."
+}
+],
+"mas": [
+{
+"tipo": "Video",
+"t": "“Hay niños que piden un PlayStation y es legítimo”: Correos de Chile por cartas navideñas",
+"a": "— 24 Horas, TVN",
+"y": "2026, 20 min, en español",
+"d": "Correos de Chile explica cómo funciona su campaña de cartas, la misma donde nació Fundación Regalo, después del debate por los pedidos caros.",
+"u": "https://www.youtube.com/watch?v=kPo3heoi_j8"
+},
+{
+"tipo": "Video",
+"t": "Cartas enviadas al Viejito Pascuero desatan polémica",
+"a": "— 24 Horas, TVN",
+"y": "2026, 5 min, en español",
+"d": "Un reportaje sobre las críticas a cartas con regalos caros; ayuda a ver que las que quedan sin respuesta suelen pedir lo básico.",
+"u": "https://www.youtube.com/watch?v=VIWm8jXLFPI"
+},
+{
+"tipo": "Libro",
+"t": "Ensayo sobre el don",
+"a": "— Marcel Mauss",
+"y": "1925",
+"d": "El clásico que explica por qué regalar crea lazos entre las personas.",
+"u": "https://openlibrary.org/works/OL2111212W"
+},
+{
+"tipo": "Lectura",
+"t": "Casen 2024: niñez y mercado laboral, los grandes desafíos de política pública",
+"a": "— Universidad Católica",
+"y": "2026",
+"d": "Las cifras de pobreza infantil y empleo, analizadas por académicos UC.",
+"u": "https://www.uc.cl/noticias/casen-2024-ninez-y-mercado-laboral-los-grandes-desafios-de-politica-publica/"
+},
+{
+"tipo": "Reportaje",
+"t": "Fundación Regalo: Entregar esperanza a los niños y niñas en Navidad",
+"a": "— revista Paula",
+"y": "2023",
+"d": "Cómo tres amigos pasaron de una carta a una fundación.",
+"u": "https://www.latercera.com/paula/fundacion-regalo-entregar-esperanza-a-los-ninos-y-ninas-en-navidad/"
+}
+],
+"tags": [
+"#Navidad",
+"#apadrinaunacarta",
+"#infancia",
+"#FundacionRegalo",
+"#historias",
+"#pobrezainfantil",
+"#desempleo",
+"#derechoaljuego",
+"#donacion",
+"#Casen2024"
+],
+"historia": {
+"p": [
+"En diciembre de 2022, Camilo Burich (economista), Carolina Cortés (abogada) y Jorge (artista visual), todos amigos, fueron a la oficina de Correos de Plaza de Armas a apadrinar una carta al Viejito Pascuero, a cinco días de Navidad. Pensaban encontrar pedidos caros y encontraron cenas de Navidad, útiles escolares, regalitos para hermanos y padres. Salieron con diez cartas y una carpeta con otras 60, y pasaron la gorra entre amigos hasta cumplirlas. Una de ellas era de una niña cuya mamá se ganaba la vida haciendo jugos naturales y a quien se le había echado a perder la juguera: le regalaron una con tres años de garantía. «Recibimos un video largo de esa familia haciendo panqueques con la juguera (…). Eso fue súper fuerte», recuerda Jorge. Al año siguiente formaron Fundación Regalo."
+],
+"src": "Amanda Marton Ramaciotti, «Fundación Regalo: Entregar esperanza a los niños y niñas en Navidad», revista Paula, La Tercera, 22 de diciembre de 2023: https://www.latercera.com/paula/fundacion-regalo-entregar-esperanza-a-los-ninos-y-ninas-en-navidad/",
+"extra": ""
+},
+"ideas": [
+"Lee una carta de Navidad sin apadrinar.",
+"Aporta desde $1.000 a una carta.",
+"Regala algo para un adolescente.",
+"Apadrina cartas con tu equipo de trabajo."
+],
+"quePaso": [
+"El Mercurio publicó el 14 de diciembre de 2026 que este año las cartas navideñas de niños y niñas muestran el momento de la economía. «Este año, la tónica más fuerte ha sido el desempleo. Sin lugar a dudas, ha golpeado a los hogares», dice Camilo Burich, creador de Fundación Regalo, que desde 2022 busca cumplir los deseos navideños escritos por niños. Según Burich, en las cinco temporadas que llevan, esta es la más marcada por el desempleo: los niños piden «desde una cena navideña hasta un trabajo para sus padres, pasando por los útiles escolares de marzo». La fundación igual privilegia un juguete, «porque creemos que jugar es un derecho», y entrega en paralelo cajas navideñas con alimentos no perecibles.",
+"La meta de la fundación para 2026 es responder mil cartas antes del 25 de diciembre, pero todavía está lejos de reunir los fondos que necesita. En la misma página, El Mercurio informa que los municipios preparan celebraciones de fin de año más austeras y con ferias de emprendedores locales (Coquimbo, Santiago, Puerto Montt y Lo Barnechea)."
+],
+"origen": "El Mercurio, Cuerpo C, pág. 1, «Fundación Regalo: “La tónica más fuerte ha sido el desempleo”» y «Alistan ferias de emprendedores y apoyo a comerciantes locales para esta Navidad», 14 de diciembre de 2026.",
+"iso": "2026-12-14"
+},
+{
+"id": "papa-cuentame-un-cuento",
+"post": "papa-cuentame-un-cuento-2026-12-14",
+"fecha": "Lunes 14 de diciembre",
+"doc": "261214 Papa cuentame un cuento",
+"area": "ninez",
+"areas": [
+"ninez",
+"educacion",
+"mujeres"
+],
+"kw": [
+"crianza",
+"familia",
+"primera infancia",
+"parental",
+"lectura",
+"padres",
+"apego",
+"niñez"
+],
+"titulo": "Papá, cuéntame un cuento",
+"img": "https://images.pexels.com/photos/3021973/pexels-photo-3021973.jpeg?auto=compress&cs=tinysrgb&w=1600",
+"img2": "https://images.pexels.com/photos/5413474/pexels-photo-5413474.jpeg?auto=compress&cs=tinysrgb&w=1600",
+"img3": "https://images.pexels.com/photos/9127784/pexels-photo-9127784.jpeg?auto=compress&cs=tinysrgb&w=1600",
+"orgs": [
+{
+"n": "EME · Fundación CulturaSalud",
+"d": "Masculinidades y Equidad de Género. Coordina en Chile la campaña MenCare de paternidad activa, con talleres para padres y materiales para centros de salud y colegios. Nacional.",
+"w": "https://eme.cl"
+},
+{
+"n": "Fundación CMPC",
+"d": "Programas de educación y desarrollo infantil que acompañan a las familias en la crianza; es parte de la campaña «Papá, cuéntame un cuento». Comunas donde opera CMPC.",
+"w": "https://www.fundacioncmpc.cl"
+},
+{
+"n": "Casa del Encuentro",
+"d": "Desde hace más de 11 años acompaña en La Pintana la crianza de niños de 0 a 6 años junto a sus cuidadores, con espacios de juego, atención psicológica gratuita y formación. Recibe socios y voluntariados de empresas. Región Metropolitana.",
+"w": "https://www.casadelencuentro.cl"
+}
+],
+"bajada": "Durante décadas, la ciencia del desarrollo infantil estudió casi solo a las madres. Hoy se sabe que los padres aportan algo propio al lenguaje, la confianza y la vida emocional de sus hijos, y que la crianza compartida también alivia a las madres. Qué dice la evidencia y por qué en Chile todavía cuesta.",
+"noticia": "Papá, cuéntame un cuento: lo que los padres aportan al desarrollo de sus hijos",
+"blocks": [
+{
+"k": "p",
+"h": "El 14 de diciembre de 2026, El Mercurio entrevistó a Natasha Cabrera, investigadora de la Universidad de Maryland que lleva más de veinte años estudiando a los padres en la crianza. Su mensaje fue directo: las madres importan, por supuesto, pero los padres aportan mecanismos únicos al desarrollo de sus hijos. Su visita coincidió con la campaña «Papá, cuéntame un cuento», que invita a los padres a contarle una historia a sus hijos. La pregunta de fondo es qué pierde un niño cuando su papá no está, y qué gana cuando sí.",
+"src": "El Mercurio, Cuerpo A, pág. 10, «“Los padres contribuyen al desarrollo de sus hijos de una manera propia y única”», 14 de diciembre de 2026."
+},
+{
+"k": "q",
+"h": "Las madres importan, por supuesto, pero los padres aportan mecanismos únicos al desarrollo cognitivo, emocional y social de los hijos",
+"who": "Natasha Cabrera, Universidad de Maryland, en El Mercurio"
+},
+{
+"k": "h",
+"h": "Una ciencia que miraba solo a la mitad"
+},
+{
+"k": "p",
+"h": "Cuando Cabrera empezó a investigar, hace unos veinte años, casi todos los datos sobre crianza eran sobre madres. La teoría del apego, que desde los años cincuenta explicó cómo el vínculo temprano marca la vida de un niño, se construyó observando a madres e hijos. El padre aparecía, cuando aparecía, como proveedor o como figura secundaria."
+},
+{
+"k": "p",
+"h": "Eso empezó a cambiar con estudios que siguieron a miles de familias durante años. Cabrera y otros investigadores reunieron esa evidencia en el «Handbook of Father Involvement» (2002), que se volvió la obra de referencia del campo, y en su libro más reciente, «How Fathers Help Their Children Develop: Money and Love» (2025), discute la idea del padre solo como alguien que trae plata a la casa.",
+"src": "Natasha Cabrera y Catherine Tamis-LeMonda (eds.), «Handbook of Father Involvement», 2002: https://openlibrary.org/works/OL20348057W; Natasha Cabrera y Ronald Mincy, «How Fathers Help Their Children Develop», 2025: https://openlibrary.org/works/OL44558564W"
+},
+{
+"k": "h",
+"h": "Qué aportan los padres"
+},
+{
+"k": "p",
+"h": "El hallazgo más claro tiene que ver con el lenguaje. Los padres, en promedio, hablan de manera más exigente para el niño: hacen más preguntas abiertas («¿qué dijiste?», «¿por qué?») y piden más aclaraciones. Un estudio de 2013 de Kathryn Leech, Virginia Salo, Meredith Rowe y la propia Cabrera mostró que ese tipo de preguntas de los padres se asocia a un mayor vocabulario de los hijos.",
+"src": "Leech, Salo, Rowe y Cabrera, «Father Input and Child Vocabulary Development: The Importance of Wh Questions and Clarification Requests», Seminars in Speech and Language, 2013: https://doi.org/10.1055/s-0033-1353445"
+},
+{
+"k": "p",
+"h": "La lectura compartida es un buen ejemplo. Los padres leen a sus hijos con menos frecuencia que las madres, pero suelen hacerlo de otra manera, con un lenguaje más abstracto y preguntas abiertas. Según Cabrera, aunque lean menos veces, esos momentos pueden tener un efecto significativo en el lenguaje del niño."
+},
+{
+"k": "p",
+"h": "También hay diferencias en lo socioemocional. Los padres tienden a proponer juegos de riesgo calculado —trepar, correr, luchar en broma—, que ayudan a los niños a ganar confianza, autonomía y a medir sus propios límites. No se trata de una competencia entre padre y madre, insiste Cabrera, sino de experiencias que se complementan."
+},
+{
+"k": "h",
+"h": "Lo que gana toda la familia"
+},
+{
+"k": "p",
+"h": "Cuando el padre se involucra, no gana solo el niño. Según Cabrera, las madres están menos estresadas y hay menos conflictos en la familia. Los propios hombres también cambian: en uno de sus estudios, muchos padres dijeron que desde el nacimiento de sus hijos empezaron a cuidarse más, porque querían vivir más tiempo y estar presentes.",
+"src": "El Mercurio, 14 de diciembre de 2026."
+},
+{
+"k": "p",
+"h": "Hay incluso un efecto en el barrio. Cabrera menciona datos que muestran que cuando los padres están involucrados con sus hijos se preocupan más de que su entorno sea seguro, y ejercen un control informal que se asocia a menos delitos."
+},
+{
+"k": "q",
+"h": "Cuando los padres se involucran, las mamás suelen estar menos estresadas y hay más armonía y menos conflictos en el sistema familiar",
+"who": "Natasha Cabrera, en El Mercurio"
+},
+{
+"k": "h",
+"h": "Por qué en Chile todavía cuesta"
+},
+{
+"k": "p",
+"h": "Las cifras muestran cuánto falta. En 2025, solo 192 hombres usaron el postnatal parental, el permiso de doce semanas que la madre puede traspasar al padre, frente a 71.280 mujeres. En 2024 fueron 175, el 0,23%, y la proporción casi no se ha movido desde que el permiso existe.",
+"src": "Superintendencia de Seguridad Social, 2025 y 2026: https://www.suseso.gob.cl/605/w3-article-780109.html y https://www.suseso.gob.cl/605/w3-article-755928.html"
+},
+{
+"k": "dato",
+"d": "192",
+"h": "padres usaron el postnatal parental en 2025, frente a 71.280 madres.",
+"src": "Suseso, 2026."
+},
+{
+"k": "p",
+"h": "En el día a día pasa algo parecido. La Encuesta Nacional sobre Uso del Tiempo de 2023 mostró que, en un día tipo, las mujeres dedican casi cinco horas al trabajo no remunerado y los hombres menos de tres; solo en cuidados, ellas 2 horas y 20 minutos y ellos una hora y media.",
+"src": "INE, II Encuesta Nacional sobre Uso del Tiempo 2023, publicada en enero de 2025: https://www.ine.gob.cl/sala-de-prensa/prensa/general/noticia/2025/01/17/las-mujeres-destinan-02-05-horas-m%C3%A1s-que-los-hombres-a-actividades-de-trabajo-no-remunerado"
+},
+{
+"k": "p",
+"h": "Las razones son culturales y prácticas: la idea de que el buen padre es el que provee, trabajos que no dan permiso, y también instituciones que siguen llamando solo a las madres. Cabrera da un ejemplo simple: los colegios suelen convocar a las mamás a reuniones y actividades, en vez de considerar a los dos."
+},
+{
+"k": "h",
+"h": "Qué marca la diferencia"
+},
+{
+"k": "p",
+"h": "La buena noticia es que no hace falta nada especial. Para Cabrera, parte de la respuesta está en dejar de pensar que la crianza requiere actividades especiales o conocimientos técnicos: ir al supermercado, excavar un hoyo en el jardín o incluir al niño en las cosas de todos los días ya cuenta. Incluso cuando el vínculo empieza tarde se puede recuperar, aunque requiere paciencia, comunicación y perseverancia.",
+"src": "El Mercurio, 14 de diciembre de 2026."
+},
+{
+"k": "p",
+"h": "Las instituciones también pueden ayudar. Un colegio en California organizó una jornada mensual solo para papás porque los propios niños lo pidieron. En Chile, la campaña «Papá, cuéntame un cuento» —del Instituto de Bienestar Socioemocional de la Universidad del Desarrollo, Fundación CMPC, EME de Fundación CulturaSalud y MenCare— invitó entre el 5 y el 20 de diciembre de 2026 a los padres a contar un cuento y repetirlo en el tiempo.",
+"src": "G5noticias, 30 de noviembre de 2026: https://g5noticias.cl/2026/11/30/papa-cuentame-un-cuento-la-campana-que-promueve-la-participacion-de-los-padres-en-la-crianza/"
+},
+{
+"k": "h",
+"h": "Qué significa para Chile hoy"
+},
+{
+"k": "p",
+"h": "Chile discute cómo repartir mejor los cuidados: la sala cuna universal ya es ley, y los datos de uso del tiempo muestran que la carga sigue cayendo sobre las mujeres. Esa discusión suele hablar de permisos y presupuestos. La evidencia sobre los padres agrega otra mirada: no es solo un asunto de justicia entre hombres y mujeres, sino de lo que reciben los niños. Un papá que lee, pregunta y juega les deja algo que nadie más les da de la misma manera."
+},
+{
+"k": "q",
+"h": "Ser papá me salvó",
+"who": "Raimundo Santander, músico, papá a los 17 años, a UNICEF Chile (2019)"
+}
+],
+"mas": [
+{
+"tipo": "Video",
+"t": "Fathers vs. Mothers: Key Differences in Child Development",
+"a": "— Natasha Cabrera, Conscious Parenting",
+"y": "2025, 10 min, en inglés",
+"d": "La investigadora entrevistada explica qué aportan los padres al lenguaje, la vida social y la regulación emocional.",
+"u": "https://www.youtube.com/watch?v=O_a8WfpmKnc"
+},
+{
+"tipo": "Video",
+"t": "El peso del padre: cómo el apego paterno moldea el sistema inmune y el estrés de los hijos",
+"a": "— CNN Chile",
+"y": "2026, 7 min, en español",
+"d": "Rodrigo Cárcamo (U. San Sebastián) explica cómo el apego con el padre también protege la salud física.",
+"u": "https://www.youtube.com/watch?v=QKK9wsLMAPY"
+},
+{
+"tipo": "Video",
+"t": "Paternidad activa y corresponsabilidad en la crianza",
+"a": "— Chile Crece Contigo",
+"y": "2014, 2 min, en español",
+"d": "Una cápsula breve con ejemplos cotidianos de un papá presente.",
+"u": "https://www.youtube.com/watch?v=Oi_Spi1kezw"
+},
+{
+"tipo": "Libro",
+"t": "How Fathers Help Their Children Develop: Money and Love",
+"a": "— Natasha Cabrera y Ronald Mincy",
+"y": "2025",
+"d": "Lo que aportan los padres además del dinero.",
+"u": "https://openlibrary.org/works/OL44558564W"
+},
+{
+"tipo": "Libro",
+"t": "Handbook of Father Involvement",
+"a": "— Natasha Cabrera y Catherine Tamis-LeMonda",
+"y": "2002",
+"d": "La obra de referencia sobre el papel de los padres.",
+"u": "https://openlibrary.org/works/OL20348057W"
+},
+{
+"tipo": "Estudio",
+"t": "Father Input and Child Vocabulary Development",
+"a": "— Leech, Salo, Rowe y Cabrera",
+"y": "2013",
+"d": "Las preguntas de los padres amplían el vocabulario de los niños.",
+"u": "https://doi.org/10.1055/s-0033-1353445"
+}
+],
+"tags": [
+"#paternidad",
+"#crianza",
+"#PapaCuentameUnCuento",
+"#primerainfancia",
+"#historias",
+"#paternidadactiva",
+"#corresponsabilidad",
+"#lectura",
+"#lenguaje",
+"#cuidados"
+],
+"historia": {
+"p": [
+"Raimundo Santander Valdés, músico, fue papá de Antonia a los 17 años, cuando él y su polola cursaban tercero medio. Iba al colegio en la mañana y después de almuerzo asumía su tarea de papá: mudarla, darle la leche, hacerla dormir. Cuando entraron a la universidad, él y la mamá de Antonia se turnaban los cuidados, con el apoyo de sus familias, y él iba a las reuniones de apoderados y talleres. «Asumir que debía atinar por ella, que había alguien que me necesitaba, en vez de volverme loco fue todo lo contrario. Ser papá me salvó», contó. Años después tuvo a Rafael, a quien cría junto a su esposa, Sol, trabajando desde la casa."
+],
+"src": "UNICEF Chile, «Un papá presente», 26 de diciembre de 2019: https://www.unicef.org/chile/historias/un-pap%C3%A1-presente (historia de 2019).",
+"extra": ""
+},
+"ideas": [
+"Cuéntale un cuento esta noche.",
+"Llévalo contigo a hacer las compras.",
+"Ve tú a la reunión de apoderados.",
+"Propón una mañana para papás en el colegio."
+],
+"quePaso": [
+"El Mercurio entrevistó a Natasha Cabrera, doctora en Psicología e investigadora de la Universidad de Maryland (Estados Unidos), que lleva más de dos décadas estudiando el papel de los hombres en la crianza y dirige el Family Involvement Laboratory. Cabrera vino a Chile al encuentro «Juntos en la crianza: movilizando la coparentalidad», del Instituto de Bienestar Socioemocional (IBEM) de la Universidad del Desarrollo y Fundación CMPC. «Las madres importan, por supuesto, pero los padres aportan mecanismos únicos al desarrollo cognitivo, emocional y social de los hijos», dice. Sus estudios muestran que los padres suelen hacer más preguntas a los niños («¿qué dijiste?, ¿adónde vas?, ¿por qué?»), lo que estimula su lenguaje, y que, aunque leen con menos frecuencia que las madres, esa lectura compartida puede tener un efecto significativo. Cuando los padres se involucran, agrega, las madres están menos estresadas y hay menos conflictos en la familia.",
+"Para Cabrera, una barrera es que la sociedad sigue midiendo al padre por su aporte económico, y la crianza no requiere actividades especiales: «Puede ser ir al supermercado, salir al jardín a excavar un hoyo o simplemente integrarlos en las cosas cotidianas». La visita coincide con la campaña «Papá, cuéntame un cuento» del IBEM-UDD, Fundación CMPC, EME (Fundación CulturaSalud) y MenCare, que entre el 5 y el 20 de diciembre de 2026 invita a los padres a contarle una historia a sus hijos y a repetirlo en el tiempo."
+],
+"origen": "El Mercurio, Cuerpo A, pág. 10, «“Los padres contribuyen al desarrollo de sus hijos de una manera propia y única”», 14 de diciembre de 2026. G5noticias, «“Papá, cuéntame un cuento”, la campaña que promueve la participación de los padres en la crianza», 30 de noviembre de 2026: https://g5noticias.cl/2026/11/30/papa-cuentame-un-cuento-la-campana-que-promueve-la-participacion-de-los-padres-en-la-crianza/",
+"iso": "2026-12-14"
+},
 {
 "id": "despues-de-los-50",
 "post": "despues-de-los-50-2026-12-13",

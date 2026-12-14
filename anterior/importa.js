@@ -7,6 +7,18 @@
    compromiso = el paso grande, para quien quiere comprometerse en serio: t título, x qué implica, o organización (nombre igual que en orgs).
    Pedido de la usuaria, 28 nov 2026: menos «entenderlo», más relevancia, más interpelación, frases cortas. La mantiene la tarea diaria. */
 window.MU_IMPORTA={
+'cartas-de-navidad':{gancho:"Los niños no leen las cifras de desempleo. Las escriben en sus cartas.",
+ cifras:[["1 de 4", "niños vive en un hogar con ingresos que no alcanzan.", "Casen 2024, Instituto de Economía UC"], ["10%", "de los niños de 0 a 3 años vive en pobreza severa.", "Casen 2024, Instituto de Economía UC"], ["+1 millón", "de personas están desocupadas en Chile.", "INE, 2026"]],
+ chile:"La pobreza en la infancia hipoteca el futuro: marca la salud, el aprendizaje y las oportunidades de una generación.",
+ golpe:"A los niños de familias jóvenes donde un solo adulto trabaja, y a los adolescentes, que son los que menos regalos reciben.",
+ tu:"Una carta respondida no arregla la economía, pero le dice a un niño que alguien lo leyó.",
+ compromiso:{t:"Responde cartas con tu equipo",x:"Pide a tu trabajo o a tu grupo de amigos apadrinar un grupo de cartas y entregarlas antes del 25 de diciembre.",o:"Fundación Regalo"}},
+'papa-cuentame-un-cuento':{gancho:"Un papá que lee, pregunta y juega deja algo que nadie más deja igual.",
+ cifras:[["192", "padres usaron el postnatal parental en 2025, frente a 71.280 madres.", "Suseso, 2026"], ["2 h 05", "más al día dedican las mujeres al trabajo no remunerado.", "INE, ENUT 2023"], ["0,23%", "del postnatal parental lo usaron padres en 2024.", "Suseso, 2025"]],
+ chile:"Un país donde los padres crían es un país con niños que hablan, confían y aprenden mejor, y con madres menos sobrecargadas.",
+ golpe:"A los niños que crecen con un papá ausente y a las madres que crían casi solas.",
+ tu:"No hacen falta actividades especiales: estar en lo cotidiano ya es criar.",
+ compromiso:{t:"Súmate a quienes promueven la paternidad",x:"Participa o lleva a tu colegio, consultorio o trabajo los talleres y materiales de paternidad activa de la campaña MenCare.",o:"EME · Fundación CulturaSalud"}},
 'despues-de-los-50':{gancho:"La experiencia no se jubila. Pero alguien tiene que abrirle la puerta.",
  cifras:[["62 mil", "desocupados de 50 años o más llevan un año o más buscando trabajo.", "INE, en La Tercera, 2026"], ["92%", "de los reclutadores recibió alguna vez la orden de descartar por edad.", "Panel Laboral UNAB, 2026"], ["52%", "de los mayores de 50 dice haber vivido discriminación por edad en el trabajo.", "Cincuentímetro, Cadem, 2026"]],
  chile:"Chile envejece rápido: perder la experiencia de quienes tienen más de 50 es perder productividad y cohesión.",
