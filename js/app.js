@@ -240,7 +240,7 @@
     var ns = NOTICIAS.filter(function(n){ return n.temas.some(function(x){ return ts.some(function(t){ return t.id === x; }); }); });
     var f = fotoArea(id);
     function n2(i){ return (i < 9 ? '0' : '') + (i + 1); }
-    return '<section class="area-cab-foto c-' + a.c + '"><div class="area-cab-txt"><p class="migas-area"><a href="#/">Inicio</a></p><h1 class="titulo">' + esc(a.n) + '</h1><p class="bajada">' + esc(a.frase) + '</p></div>' +
+    return '<section class="area-cab-foto c-' + a.c + '"><div class="area-cab-txt"><nav class="migas-area" aria-label="Estás en"><a href="#/temas">Causas</a><span aria-hidden="true">›</span><span aria-current="page">' + esc(a.n) + '</span></nav><h1 class="titulo">' + esc(a.n) + '</h1><p class="bajada">' + esc(a.frase) + '</p></div>' +
         (f ? '<div class="area-cab-img">' + foto(f, '', 'eager') + '</div>' : '') + '</section>' +
       (a.intro ? '<section class="envoltura area-intro"><p>' + esc(a.intro) + '</p></section>' : '') +
       (function(){
@@ -263,7 +263,7 @@
     var hs = hechas(id);
     var idx = [];
 
-    var migas = '<ul class="migas">' + t.areas.map(function(aid){ var a = area(aid); return '<li><a href="#/area/' + aid + '">' + esc(a.n) + '</a></li>'; }).join('') + '</ul>';
+    var migas = migasTema(t);
 
     var R = (window.REFLEXION || {})[id] || {};
     var f0 = fotosDe(id)[R.foto || 0];
@@ -359,10 +359,14 @@
     return '';
   }
 
+  function migasTema(t){
+    var a = area(t.areas[0]);
+    return '<nav class="migas-area migas-tema" aria-label="Estás en"><a href="#/temas">Causas</a><span aria-hidden="true">›</span><a href="#/area/' + a.id + '">' + esc(a.n) + '</a><span aria-hidden="true">›</span><span aria-current="page">' + esc(t.n) + '</span></nav>';
+  }
   function vistaPreparacion(t){
     var a = area(t.areas[0]); var ns = noticiasDe(t.id);
     return '<section class="ficha-tema c-' + a.c + '" style="min-height:0"><div class="envoltura" style="padding:0">' +
-      '<ul class="migas">' + t.areas.map(function(aid){ return '<li><a href="#/area/' + aid + '">' + esc(area(aid).n) + '</a></li>'; }).join('') + '</ul>' +
+      migasTema(t) +
       '<h1 class="titulo">' + esc(t.n) + '</h1><p class="bajada">Estamos preparando este desafío a fondo, con lo que puedes hacer tú y la evidencia que lo respalda.</p></div></section>' +
       (ns.length ? '<section class="bloque envoltura"><div class="bloque-cab"><h2 class="titulo-2">Mientras tanto, empieza por aquí</h2><p>Cada noticia trae algo que puedes hacer hoy.</p></div><div class="noticias">' + ns.map(tarjetaNoticia).join('') + '</div></section>'
         : '<section class="prep envoltura"><p>Mientras tanto, revisa los desafíos que ya están listos.</p><a class="pildora llena" href="#/">Ver desafíos listos</a></section>');

@@ -529,7 +529,10 @@ html{scrollbar-color:var(--oscuro) var(--crema)}
 .area-cab-txt .titulo{font-size:clamp(44px,5.6vw,84px); line-height:1.04; max-width:14ch}
 .area-cab-txt .bajada{color:var(--sobre)}
 .migas-area{margin:0 0 auto; font:600 14px/1 var(--f-ui)}
-.migas-area a{color:var(--sobre)}
+.migas-area{display:flex; align-items:center; gap:8px; flex-wrap:wrap}
+.migas-area a{color:var(--sobre); opacity:.8; text-decoration:none}
+.migas-area a:hover{opacity:1; text-decoration:underline; text-underline-offset:3px}
+.migas-area span[aria-hidden]{opacity:.7}
 .area-cuenta{margin:18px 0 0; font:700 15px/1.3 var(--f-ui)}
 .area-cab-img{position:relative; min-height:280px}
 .area-cab-img img{position:absolute; inset:0; width:100%; height:100%; object-fit:cover}
@@ -650,3 +653,5 @@ html{scrollbar-color:var(--oscuro) var(--crema)}
 @media (prefers-reduced-motion:reduce){.oc{transition:none}}
 .al-cab-2{margin-top:clamp(40px,5vw,64px)}
 .al-cab-2 .titulo-2{font-size:clamp(24px,2.6vw,34px)}
+
+.migas-tema{margin:0 0 clamp(18px,2.6vh,30px)}
