@@ -22,9 +22,17 @@ a{color:inherit}
 .ruta{font:600 14px/1.4 var(--f-ui); color:var(--gris); margin:0 0 22px}
 .ruta a{text-decoration:none; color:var(--oscuro)}
 h1{font:800 clamp(38px,5.2vw,60px)/1.05 var(--f-ui); letter-spacing:-.025em; margin:0 0 26px; text-wrap:balance}
-.ir{margin:-8px 0 8px}
-.ir a{font:700 16px/1.3 var(--f-ui); color:var(--coral-txt); text-decoration:underline; text-underline-offset:4px; text-decoration-thickness:2px}
-.ir a:hover{color:var(--negro)}
+.ir{margin:4px 0 14px}
+.ir a{display:inline-flex; align-items:center; gap:18px; padding:10px 10px 10px 24px; background:var(--coral); color:var(--negro); border-radius:999px; text-decoration:none; transition:transform .25s cubic-bezier(.16,1,.3,1), background .2s}
+.ir-txt{display:flex; flex-direction:column; line-height:1.15}
+.ir-txt em{font:italic 400 17px/1.15 var(--f-texto)}
+.ir-txt b{font:800 19px/1.15 var(--f-ui); letter-spacing:-.01em}
+.ir-flecha{display:grid; place-items:center; width:46px; height:46px; border-radius:50%; background:var(--negro); color:#fff; flex:none; transition:transform .25s cubic-bezier(.16,1,.3,1)}
+.ir-flecha svg{width:20px; height:20px; fill:none; stroke:currentColor; stroke-width:2.2; stroke-linecap:round; stroke-linejoin:round}
+.ir a:hover{transform:translateY(-2px); background:#F26A55}
+.ir a:hover .ir-flecha{transform:translateY(3px)}
+.ir a:focus-visible{outline:3px solid var(--negro); outline-offset:3px}
+@media (prefers-reduced-motion:reduce){.ir a,.ir-flecha{transition:none}}
 .entrada{font:400 clamp(21px,2vw,24px)/1.5 var(--f-texto); color:#2b2824; margin:0 0 28px}
 .meta{font:500 14px/1.5 var(--f-ui); color:var(--gris); margin:0; padding-top:18px; border-top:1px solid var(--linea)}
 figure.foto{margin:0 auto 12px; max-width:1100px; padding:0 22px}
@@ -138,20 +146,20 @@ blockquote footer{font:500 14px/1.45 var(--f-ui); color:var(--gris)}
 </style>
 </head>
 <body>
-<header class="barra"><a class="marca" href="../#/">Minga Social</a><nav class="nav"><a href="../#/temas">Desafíos</a><a href="../#/noticias">Noticias</a><a href="../organizaciones.html">Organizaciones</a><a class="nb" href="../#/buscar">Buscar</a></nav></header>
+<header class="barra"><a class="marca" href="../#/">Minga Social</a><nav class="nav"><a href="../#/temas">Causas</a><a href="../#/noticias">Noticias</a><a href="../organizaciones.html">Organizaciones</a><a class="nb" href="../#/buscar">Buscar</a></nav></header>
 
 <main>
 <div class="col cab">
   <p class="ruta"><a href="../#/area/ninez">Niñez y juventud</a> · Desafío</p>
   <h1>Protección de la infancia</h1>
   <p class="entrada">La mayoría de los niños que sufren maltrato o abuso conoce a quien les hace daño. Por eso la primera protección de un niño son los adultos que tiene cerca: en su familia, en su barrio, en su colegio. Y hay miles de niños que hoy no pueden vivir con su familia y esperan a alguien que los reciba.</p>
-  <p class="ir"><a href="#p3">Qué puedes hacer</a></p>
+  <p class="ir"><a href="#p3"><span class="ir-txt"><em>Esto me importa.</em><b>¿Qué puedo hacer?</b></span><span class="ir-flecha" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 5v14M6 13l6 6 6-6"/></svg></span></a></p>
 </div>
 
 <figure class="foto"><img src="https://images.unsplash.com/photo-1568295448224-f5c0aad9ddc4?w=1800&q=72&auto=format&fit=crop" style="object-position:50% 35%" alt="Una abuela abraza a una guagua dormida"><figcaption>Dos de cada tres niños que no pueden vivir con sus padres están con una familia, casi siempre abuelas o tías.</figcaption></figure>
 
 <div class="col">
-  <nav class="relacionados" aria-label="Desafíos relacionados"><p>Desafíos relacionados</p><ul><li><a href="primera-infancia.html">Primera infancia y crianza</a></li><li><a href="convivencia-escolar.html">Convivencia escolar</a></li><li><a href="salud-mental-jovenes.html">Salud mental en jóvenes</a></li><li><a href="../#/tema/abuso-en-linea">Abuso sexual en línea</a> <small>en preparación</small></li></ul></nav>
+  <nav class="relacionados" aria-label="Desafíos relacionados"><p>Desafíos relacionados</p><ul><li><a href="pantallas.html">Pantallas y redes</a></li><li><a href="primera-infancia.html">Primera infancia y crianza</a></li><li><a href="convivencia-escolar.html">Vida escolar</a></li><li><a href="salud-mental-jovenes.html">Salud mental en niños y jóvenes</a></li><li><a href="../#/tema/violencia">Violencia y apoyo a víctimas</a> <small>en preparación</small></li></ul></nav>
   <nav class="indice" aria-label="En este desafío"><p>En este desafío</p><ol>
     <li><a href="#p1">Lo que está pasando</a></li>
     <li><a href="#p2">Por qué también es asunto tuyo</a></li>
@@ -263,7 +271,7 @@ blockquote footer{font:500 14px/1.45 var(--f-ui); color:var(--gris)}
       <a href="https://www.fundacionportas.cl"><img src="https://www.google.com/s2/favicons?domain=fundacionportas.cl&sz=64" alt=""><div><h3>Fundación Portas</h3><p>Acompaña a jóvenes en la educación superior hasta su primer trabajo, incluidos jóvenes que vienen de residencias.</p><span>fundacionportas.cl</span></div></a>
       <a href="https://www.chileatiende.gob.cl/fichas/42116-inscripcion-en-el-programa-familia-de-acogida"><img src="https://www.google.com/s2/favicons?domain=servicioproteccion.gob.cl&sz=64" alt=""><div><h3>Servicio de Protección Especializada</h3><p>Recibe todo el año las postulaciones de familias de acogida y las acompaña mientras un niño vive con ellas.</p><span>chileatiende.gob.cl</span></div></a>
     </div>
-    <a class="buscar-orgs" href="../organizaciones.html?area=ninez&amp;desde=proteccion-infancia"><div><b>Busca organizaciones cerca de ti</b><span>Más de 17 mil organizaciones de todo Chile, por región, comuna y área.</span></div><i aria-hidden="true">›</i></a>
+    <a class="buscar-orgs" href="../organizaciones.html?area=ninez&amp;desde=proteccion-infancia"><div><b>Busca organizaciones cerca de ti</b><span>Más de 17 mil organizaciones de todo Chile, por región, comuna y causa.</span></div><i aria-hidden="true">›</i></a>
   </section>
 
   <div class="ayuda">
@@ -403,5 +411,7 @@ blockquote footer{font:500 14px/1.45 var(--f-ui); color:var(--gris)}
   addEventListener('scroll',marcar,{passive:true}); addEventListener('resize',marcar); marcar();
 })();
 </script>
+<script src="../js/datos/areas.js?v=42"></script>
+<script src="../js/menu.js?v=3" data-base="../"></script>
 </body>
 </html>

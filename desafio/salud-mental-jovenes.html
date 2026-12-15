@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Salud mental de los jóvenes · Minga Social</title>
+<title>Salud mental en niños y jóvenes · Minga Social</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@500;600;700;800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
@@ -22,9 +22,17 @@ a{color:inherit}
 .ruta{font:600 14px/1.4 var(--f-ui); color:var(--gris); margin:0 0 22px}
 .ruta a{text-decoration:none; color:var(--oscuro)}
 h1{font:800 clamp(38px,5.2vw,60px)/1.05 var(--f-ui); letter-spacing:-.025em; margin:0 0 26px; text-wrap:balance}
-.ir{margin:-8px 0 8px}
-.ir a{font:700 16px/1.3 var(--f-ui); color:var(--coral-txt); text-decoration:underline; text-underline-offset:4px; text-decoration-thickness:2px}
-.ir a:hover{color:var(--negro)}
+.ir{margin:4px 0 14px}
+.ir a{display:inline-flex; align-items:center; gap:18px; padding:10px 10px 10px 24px; background:var(--coral); color:var(--negro); border-radius:999px; text-decoration:none; transition:transform .25s cubic-bezier(.16,1,.3,1), background .2s}
+.ir-txt{display:flex; flex-direction:column; line-height:1.15}
+.ir-txt em{font:italic 400 17px/1.15 var(--f-texto)}
+.ir-txt b{font:800 19px/1.15 var(--f-ui); letter-spacing:-.01em}
+.ir-flecha{display:grid; place-items:center; width:46px; height:46px; border-radius:50%; background:var(--negro); color:#fff; flex:none; transition:transform .25s cubic-bezier(.16,1,.3,1)}
+.ir-flecha svg{width:20px; height:20px; fill:none; stroke:currentColor; stroke-width:2.2; stroke-linecap:round; stroke-linejoin:round}
+.ir a:hover{transform:translateY(-2px); background:#F26A55}
+.ir a:hover .ir-flecha{transform:translateY(3px)}
+.ir a:focus-visible{outline:3px solid var(--negro); outline-offset:3px}
+@media (prefers-reduced-motion:reduce){.ir a,.ir-flecha{transition:none}}
 .entrada{font:400 clamp(21px,2vw,24px)/1.5 var(--f-texto); color:#2b2824; margin:0 0 28px}
 .meta{font:500 14px/1.5 var(--f-ui); color:var(--gris); margin:0; padding-top:18px; border-top:1px solid var(--linea)}
 figure.foto{margin:0 auto 12px; max-width:1100px; padding:0 22px}
@@ -137,20 +145,20 @@ blockquote footer{font:500 14px/1.45 var(--f-ui); color:var(--gris)}
 </style>
 </head>
 <body>
-<header class="barra"><a class="marca" href="../#/">Minga Social</a><nav class="nav"><a href="../#/temas">Desafíos</a><a href="../#/noticias">Noticias</a><a href="../organizaciones.html">Organizaciones</a><a class="nb" href="../#/buscar">Buscar</a></nav></header>
+<header class="barra"><a class="marca" href="../#/">Minga Social</a><nav class="nav"><a href="../#/temas">Causas</a><a href="../#/noticias">Noticias</a><a href="../organizaciones.html">Organizaciones</a><a class="nb" href="../#/buscar">Buscar</a></nav></header>
 
 <main>
 <div class="col cab">
-  <p class="ruta"><a href="../#/area/salud">Salud y salud mental</a> · Desafío</p>
-  <h1>Salud mental de los jóvenes</h1>
+  <p class="ruta"><a href="../#/area/ninez">Niñez y juventud</a> · Desafío</p>
+  <h1>Salud mental en niños y jóvenes</h1>
   <p class="entrada">Uno de cada cuatro jóvenes en Chile tiene síntomas moderados o severos de ansiedad o depresión, el doble que los adultos. La mayoría no recibe tratamiento y muchos no se lo cuentan a nadie. Por eso lo que pasa a su alrededor, en la casa, en el colegio y entre amigos, pesa tanto.</p>
-  <p class="ir"><a href="#p3">Qué puedes hacer</a></p>
+  <p class="ir"><a href="#p3"><span class="ir-txt"><em>Esto me importa.</em><b>¿Qué puedo hacer?</b></span><span class="ir-flecha" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 5v14M6 13l6 6 6-6"/></svg></span></a></p>
 </div>
 
 <figure class="foto"><img src="https://images.unsplash.com/photo-1553013605-04db0a7a7cb3?w=1800&q=72&auto=format&fit=crop" style="object-position:50% 30%" alt="Joven pensativa, apoyada en un muro"><figcaption>Las adolescentes tienen casi el doble de síntomas que los adolescentes hombres.</figcaption></figure>
 
 <div class="col">
-  <nav class="relacionados" aria-label="Desafíos relacionados"><p>Desafíos relacionados</p><ul><li><a href="soledad-adolescentes.html">Soledad en adolescentes</a></li><li><a href="pantallas.html">Pantallas y redes en la niñez</a></li><li><a href="convivencia-escolar.html">Convivencia escolar</a></li><li><a href="../#/tema/suicidio">Suicidio y prevención</a> <small>en preparación</small></li><li><a href="../#/tema/ciberacoso">Ciberacoso</a> <small>en preparación</small></li></ul></nav>
+  <nav class="relacionados" aria-label="Desafíos relacionados"><p>Desafíos relacionados</p><ul><li><a href="../#/tema/suicidio">Suicidio y prevención</a> <small>en preparación</small></li><li><a href="pantallas.html">Pantallas y redes</a></li><li><a href="convivencia-escolar.html">Vida escolar</a></li><li><a href="../#/tema/riesgos-adolescencia">Riesgos en la adolescencia</a> <small>en preparación</small></li><li><a href="../#/tema/estigma">Salud mental: hablar y acompañar</a> <small>en preparación</small></li></ul></nav>
   <nav class="indice" aria-label="En este desafío"><p>En este desafío</p><ol>
     <li><a href="#p1">Lo que está pasando</a></li>
     <li><a href="#p2">Por qué también es asunto tuyo</a></li>
@@ -248,7 +256,7 @@ blockquote footer{font:500 14px/1.45 var(--f-ui); color:var(--gris)}
       <a href="https://hablemosdetodo.injuv.gob.cl"><img src="https://www.google.com/s2/favicons?domain=injuv.gob.cl&sz=64" alt=""><div><h3>Hablemos de Todo, INJUV</h3><p>Chat de atención psicosocial para jóvenes, gratuito y confidencial.</p><span>hablemosdetodo.injuv.gob.cl</span></div></a>
       <a href="https://www.imhay.org"><img src="https://www.google.com/s2/favicons?domain=imhay.org&sz=64" alt=""><div><h3>Núcleo Milenio Imhay</h3><p>Investigación sobre salud mental de adolescentes y jóvenes, con materiales para familias y colegios.</p><span>imhay.org</span></div></a>
     </div>
-    <a class="buscar-orgs" href="../organizaciones.html?area=salud&amp;desde=salud-mental-jovenes"><div><b>Busca organizaciones cerca de ti</b><span>Más de 17 mil organizaciones de todo Chile, por región, comuna y área.</span></div><i aria-hidden="true">›</i></a>
+    <a class="buscar-orgs" href="../organizaciones.html?area=salud&amp;desde=salud-mental-jovenes"><div><b>Busca organizaciones cerca de ti</b><span>Más de 17 mil organizaciones de todo Chile, por región, comuna y causa.</span></div><i aria-hidden="true">›</i></a>
   </section>
 
   <div class="ayuda">
@@ -387,5 +395,7 @@ blockquote footer{font:500 14px/1.45 var(--f-ui); color:var(--gris)}
   addEventListener('scroll',marcar,{passive:true}); addEventListener('resize',marcar); marcar();
 })();
 </script>
+<script src="../js/datos/areas.js?v=42"></script>
+<script src="../js/menu.js?v=3" data-base="../"></script>
 </body>
 </html>

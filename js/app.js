@@ -22,8 +22,9 @@
   function norm(s){ return String(s||'').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,''); }
   var MESES = ['enero','febrero','marzo','abril','mayo','junio','julio','agosto','septiembre','octubre','noviembre','diciembre'];
   function fecha(iso){ var p = iso.split('-'); return (+p[2]) + ' de ' + MESES[+p[1]-1] + ' de ' + p[0]; }
-  function area(id){ return AREAS.find(function(a){ return a.id === id; }); }
-  function tema(id){ return LISTA.find(function(t){ return t.id === id; }); }
+  var ALIAS_T = window.ALIAS_TEMA || {}, ALIAS_A = window.ALIAS_AREA || {};
+  function area(id){ id = ALIAS_A[id] || id; return AREAS.find(function(a){ return a.id === id; }); }
+  function tema(id){ id = ALIAS_T[id] || id; return LISTA.find(function(t){ return t.id === id; }); }
   /* desafíos reescritos como artículo: se abren en desafio/<archivo>.html (11 dic 2026) */
   var PAGINAS = {'soledad-mayores':'soledad','edadismo':'edadismo','salud-mental-jovenes':'salud-mental-jovenes','primera-infancia':'primera-infancia','proteccion-infancia':'proteccion-infancia','pantallas':'pantallas','convivencia-escolar':'convivencia-escolar','proyecto-de-vida':'proyecto-de-vida','soledad-adolescentes':'soledad-adolescentes'};
   function listo(id){ return !!D[id] || !!PAGINAS[id]; }
@@ -212,8 +213,24 @@
     }).join('') + '</div>';
   }
   function vistaTemas(){
-    return '<section class="portada envoltura" style="padding-bottom:8px"><h1 class="titulo">Desafíos</h1></section>' +
+    return '<section class="portada envoltura" style="padding-bottom:8px"><h1 class="titulo">Causas</h1></section>' +
       '<section class="envoltura" style="padding-bottom:96px"><div class="areas-fotos">' + AREAS.map(tarjetaArea).join('') + '</div></section>';
+  }
+  /* organizaciones de una causa: se reparten entre sus desafíos, sin repetir sitio, hasta 9 (15 dic 2026) */
+  function orgsCausaHTML(ts){
+    var OD = window.ORGS_DESAFIOS || {}, listas = ts.map(function(t){
+      return (OD[t.id] || (D[t.id] && D[t.id].orgs) || []).map(function(o){ return {n:o.n, url:o.url, dom:o.dom || dominio(o.url)}; });
+    }), vistos = {}, out = [], i = 0, quedan = true;
+    while (out.length < 9 && quedan){
+      quedan = false;
+      listas.forEach(function(l){ if (i < l.length){ quedan = true; var o = l[i]; if (out.length < 9 && !vistos[o.dom]){ vistos[o.dom] = 1; out.push(o); } } });
+      i++;
+    }
+    var buscar = '<a class="oc-todas" href="organizaciones.html">Busca más organizaciones por región y comuna ' + ICO.flecha + '</a>';
+    return '<section class="envoltura area-orgs"><div class="al-cab"><h2 class="titulo-2">Organizaciones que ya están en esto</h2></div>' +
+      (out.length ? '<div class="oc-grid">' + out.map(function(o){
+        return '<a class="oc" href="' + esc(o.url) + '" target="_blank" rel="noopener">' + logoOrg({n:o.n, url:'https://' + o.dom}) + '<span class="oc-txt"><span class="oc-n">' + esc(o.n) + '</span><span class="oc-d">' + esc(o.dom) + '</span></span></a>';
+      }).join('') + '</div>' : '') + buscar + '</section>';
   }
   function vistaArea(id){
     var a = area(id); if (!a) return vistaNoEncontrada();
@@ -222,11 +239,20 @@
     var prep = ts.filter(function(t){ return !listo(t.id); });
     var ns = NOTICIAS.filter(function(n){ return n.temas.some(function(x){ return ts.some(function(t){ return t.id === x; }); }); });
     var f = fotoArea(id);
-    return '<section class="area-cab-foto c-' + a.c + '"><div class="area-cab-txt"><p class="migas-area"><a href="#/">Inicio</a></p><h1 class="titulo">' + esc(a.n) + '</h1><p class="bajada">' + esc(a.frase) + '</p>' +
-        '<p class="area-cuenta">' + ts.length + (ts.length === 1 ? ' desafío' : ' desafíos') + (listos.length ? ', ' + listos.length + (listos.length === 1 ? ' ya desarrollado' : ' ya desarrollados') : '') + '.</p></div>' +
+    function n2(i){ return (i < 9 ? '0' : '') + (i + 1); }
+    return '<section class="area-cab-foto c-' + a.c + '"><div class="area-cab-txt"><p class="migas-area"><a href="#/">Inicio</a></p><h1 class="titulo">' + esc(a.n) + '</h1><p class="bajada">' + esc(a.frase) + '</p></div>' +
         (f ? '<div class="area-cab-img">' + foto(f, '', 'eager') + '</div>' : '') + '</section>' +
-      '<section class="bloque envoltura" style="padding-top:clamp(36px,5vw,64px)"><div class="desafios-fotos">' + listos.concat(prep).map(function(t){ return tarjetaDesafio(t, a); }).join('') + '</div></section>' +
-      (ns.length ? '<section class="bloque envoltura"><div class="bloque-cab"><h2 class="titulo-2">Noticias del área</h2></div><div class="noticias">' + ns.map(tarjetaNoticia).join('') + '</div></section>' : '');
+      (a.intro ? '<section class="envoltura area-intro"><p>' + esc(a.intro) + '</p></section>' : '') +
+      (function(){
+        var prin = ts.filter(function(t){ return t.areas[0] === id; }), otros = ts.filter(function(t){ return t.areas[0] !== id; });
+        function filas(l){ return '<ol class="al-filas">' + l.map(function(t, i){
+          return '<li><a class="al-fila" href="#/tema/' + t.id + '"><span class="al-num">' + n2(i) + '</span><span class="al-txt"><span class="al-n">' + esc(t.n) + '</span>' +
+            (t.d ? '<span class="al-d">' + esc(t.d) + '</span>' : '') + '</span><span class="al-ir">' + ICO.flecha + '</span></a></li>'; }).join('') + '</ol>'; }
+        return '<section class="envoltura area-lista c-' + a.c + '"><div class="al-cab"><h2 class="titulo-2">Desafíos</h2><span class="al-cuenta">' + prin.length + '</span></div>' + filas(prin) +
+          (otros.length ? '<div class="al-cab al-cab-2"><h2 class="titulo-2">También tocan esta causa</h2><span class="al-cuenta">' + otros.length + '</span></div>' + filas(otros) : '') + '</section>';
+      })() +
+      orgsCausaHTML(ts) +
+      (ns.length ? '<section class="bloque envoltura"><div class="bloque-cab"><h2 class="titulo-2">Noticias de esta causa</h2></div><div class="noticias">' + ns.map(tarjetaNoticia).join('') + '</div></section>' : '');
   }
   function vistaTema(id){
     var t = tema(id); if (!t) return vistaNoEncontrada();
@@ -442,6 +468,8 @@
     var html, sec = r.p[0] || '', nav = '';
     if (!sec) html = vistaInicio();
     else if (sec === 'temas'){ html = vistaTemas(); nav = 'temas'; }
+    else if (sec === 'tema' && ALIAS_T[r.p[1]]) { location.replace('#/tema/' + ALIAS_T[r.p[1]]); return; }
+    else if (sec === 'area' && ALIAS_A[r.p[1]]) { location.replace('#/area/' + ALIAS_A[r.p[1]]); return; }
     else if (sec === 'tema' && PAGINAS[r.p[1]]) { location.replace('desafio/' + PAGINAS[r.p[1]] + '.html'); return; }
     else if (sec === 'tema') { html = vistaTema(r.p[1]); nav = 'temas'; }
     else if (sec === 'area') { html = vistaArea(r.p[1]); nav = 'temas'; }

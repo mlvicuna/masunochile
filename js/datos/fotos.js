@@ -80,7 +80,7 @@
     'pobreza': P('37276554', '50% 35%', 'Mujer cosecha tomates en el campo'),
     'trabajo': U('1753164597612-5e71b83fda91', '50% 35%', 'Mujer trabaja en su taller con el computador'),
     'ambiente': U('1544928938-6852c1925194', '50% 35%', 'Dos voluntarias sonríen con herramientas para limpiar el barrio'),
-    'convivencia': P('37021101', '50% 45%', 'Estudiantes conversan sentados en una escalera'),
+    'inclusion': P('37021101', '50% 45%', 'Estudiantes conversan sentados en una escalera'),
     'seguridad': U('1705598141124-3feb2b46ba5b', '50% 50%', 'Una mujer conversa con un niño en un banco')
   };
 })();

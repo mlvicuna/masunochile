@@ -22,9 +22,17 @@ a{color:inherit}
 .ruta{font:600 14px/1.4 var(--f-ui); color:var(--gris); margin:0 0 22px}
 .ruta a{text-decoration:none; color:var(--oscuro)}
 h1{font:800 clamp(38px,5.2vw,60px)/1.05 var(--f-ui); letter-spacing:-.025em; margin:0 0 26px; text-wrap:balance}
-.ir{margin:-8px 0 8px}
-.ir a{font:700 16px/1.3 var(--f-ui); color:var(--coral-txt); text-decoration:underline; text-underline-offset:4px; text-decoration-thickness:2px}
-.ir a:hover{color:var(--negro)}
+.ir{margin:4px 0 14px}
+.ir a{display:inline-flex; align-items:center; gap:18px; padding:10px 10px 10px 24px; background:var(--coral); color:var(--negro); border-radius:999px; text-decoration:none; transition:transform .25s cubic-bezier(.16,1,.3,1), background .2s}
+.ir-txt{display:flex; flex-direction:column; line-height:1.15}
+.ir-txt em{font:italic 400 17px/1.15 var(--f-texto)}
+.ir-txt b{font:800 19px/1.15 var(--f-ui); letter-spacing:-.01em}
+.ir-flecha{display:grid; place-items:center; width:46px; height:46px; border-radius:50%; background:var(--negro); color:#fff; flex:none; transition:transform .25s cubic-bezier(.16,1,.3,1)}
+.ir-flecha svg{width:20px; height:20px; fill:none; stroke:currentColor; stroke-width:2.2; stroke-linecap:round; stroke-linejoin:round}
+.ir a:hover{transform:translateY(-2px); background:#F26A55}
+.ir a:hover .ir-flecha{transform:translateY(3px)}
+.ir a:focus-visible{outline:3px solid var(--negro); outline-offset:3px}
+@media (prefers-reduced-motion:reduce){.ir a,.ir-flecha{transition:none}}
 .entrada{font:400 clamp(21px,2vw,24px)/1.5 var(--f-texto); color:#2b2824; margin:0 0 28px}
 .meta{font:500 14px/1.5 var(--f-ui); color:var(--gris); margin:0; padding-top:18px; border-top:1px solid var(--linea)}
 figure.foto{margin:0 auto 12px; max-width:1100px; padding:0 22px}
@@ -122,22 +130,38 @@ blockquote footer{font:500 14px/1.45 var(--f-ui); color:var(--gris)}
 .notas ol{padding-left:22px; margin:0}
 .notas li{margin-bottom:8px}
 @media (max-width:640px){body{font-size:18px} .nav{gap:16px; font-size:14px} .nav .nb{display:none} .barra{flex-wrap:wrap; row-gap:12px} .nav{width:100%; justify-content:space-between} figure.foto{padding:0} figure.foto figcaption{padding:0 22px} .barras{height:150px}}
+.puerta{margin:30px 0 34px; padding:20px 22px; background:#f3ecdd; border-left:4px solid var(--coral)}
+.puerta p{font:500 17px/1.5 var(--f-ui); margin:0 0 10px}
+.puerta a{font:700 16px/1.3 var(--f-ui); color:var(--coral-txt); text-underline-offset:3px}
+.puerta a i{font-style:normal}
+.puerta a:hover{color:var(--negro)}
+.puerta a[data-prep] i::after{content:"  En preparación"; font:500 13px/1 var(--f-ui); color:var(--gris)}
+.relacionados{margin:56px 0 0; padding:22px 0 18px; border-top:2px solid var(--negro)}
+.relacionados+.indice{margin-top:28px}
+.relacionados p{margin:0 0 10px; font:italic 400 18px/1.2 var(--f-texto); color:var(--gris)}
+.relacionados ul{list-style:none; margin:0; padding:0; columns:2; column-gap:28px}
+.relacionados li{font:600 16px/1.35 var(--f-ui); padding:5px 0; break-inside:avoid}
+.relacionados a{text-decoration:none}
+.relacionados a:hover{text-decoration:underline}
+.relacionados small{font:500 13px/1 var(--f-ui); color:var(--gris)}
+@media (max-width:560px){.relacionados ul{columns:1}}
 </style>
 </head>
 <body>
-<header class="barra"><a class="marca" href="../#/">Minga Social</a><nav class="nav"><a href="../#/temas">Desafíos</a><a href="../#/noticias">Noticias</a><a href="../organizaciones.html">Organizaciones</a><a class="nb" href="../#/buscar">Buscar</a></nav></header>
+<header class="barra"><a class="marca" href="../#/">Minga Social</a><nav class="nav"><a href="../#/temas">Causas</a><a href="../#/noticias">Noticias</a><a href="../organizaciones.html">Organizaciones</a><a class="nb" href="../#/buscar">Buscar</a></nav></header>
 
 <main>
 <div class="col cab">
   <p class="ruta"><a href="../#/area/mayores">Personas mayores</a> · Desafío</p>
   <h1>Soledad en personas mayores</h1>
   <p class="entrada">Casi la mitad de las personas mayores en Chile se siente sola, y la proporción sube desde hace una década. Más que vivir sin compañía, lo que pesa es la falta de vínculos que escuchen. Esa parte depende de quienes están alrededor.</p>
-  <p class="ir"><a href="#p3">Qué puedes hacer</a></p>
+  <p class="ir"><a href="#p3"><span class="ir-txt"><em>Esto me importa.</em><b>¿Qué puedo hacer?</b></span><span class="ir-flecha" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 5v14M6 13l6 6 6-6"/></svg></span></a></p>
 </div>
 
 <figure class="foto"><img src="https://images.unsplash.com/photo-1670251684279-67cc41b1758c?w=1800&q=72&auto=format&fit=crop" style="object-position:60% 25%" alt="Mujer mayor mira por la ventana de su casa"><figcaption>La soledad no deseada no se ve desde afuera: puede convivir con una familia cercana.</figcaption></figure>
 
 <div class="col">
+  <nav class="relacionados" aria-label="Desafíos relacionados"><p>Desafíos relacionados</p><ul><li><a href="../#/tema/brecha-digital">La brecha digital</a> <small>en preparación</small></li><li><a href="edadismo.html">Edadismo</a></li><li><a href="../#/tema/proteccion-mayores">Protección de las personas mayores</a> <small>en preparación</small></li><li><a href="../#/tema/redes-de-cuidado">Redes de cuidado</a> <small>en preparación</small></li><li><a href="../#/tema/cuidar-a-quien-cuida">Cuidar a quien cuida</a> <small>en preparación</small></li></ul></nav>
   <nav class="indice" aria-label="En este desafío"><p>En este desafío</p><ol>
     <li><a href="#p1">Lo que está pasando</a></li>
     <li><a href="#p2">Por qué también es asunto tuyo</a></li>
@@ -170,9 +194,18 @@ blockquote footer{font:500 14px/1.45 var(--f-ui); color:var(--gris)}
     <h3>Quiénes la sienten más</h3>
     <p>Los hombres la sienten con más fuerza cuando pierden a su pareja: el 65,5% de los que no tienen pareja se siente solo, frente al 33% de los que sí. En las mujeres, la diferencia es menor (58,5% frente a 45,3%).<sup><a href="#n4">4</a></sup> Las mujeres mayores, en conjunto, reportan más soledad, porque viven más años sin pareja, con peor salud y, en esta generación, con menos años de estudio.<sup><a href="#n5">5</a></sup></p>
     <p>La diferencia más grande la marca la educación. El 46% de las personas mayores con educación básica no tiene un amigo al que llamar si necesita ayuda; con educación superior, el 21%.<sup><a href="#n5">5</a></sup> Y la dependencia lo agrava todo: 798 mil personas mayores necesitan ayuda para las actividades de la vida diaria, y 288 mil tienen dependencia severa, sobre todo mujeres y personas de hogares con menos ingresos.<sup><a href="#n8">8</a></sup></p>
+    <aside class="puerta"><p>Detrás de cada persona mayor que no puede salir sola suele haber alguien que la cuida: el 96,3% de quienes cuidan a una persona mayor con dependencia severa son mujeres, muchas veces sin descanso.<sup><a href="#n21">21</a></sup> Cómo apoyarlas es un desafío en sí mismo.</p><a href="../#/tema/cuidar-a-quien-cuida" data-desafio="cuidar-a-quien-cuida" data-prep>Ver Cuidar a quien cuida <i aria-hidden="true">›</i></a></aside>
     <h3>Más personas viviendo solas</h3>
     <p>Unas 600 mil personas mayores viven solas, y el 44% no convive con nadie de una generación más joven.<sup><a href="#n1">1</a></sup> Vivir solo no es lo mismo que sentirse solo, pero aumenta el riesgo: entre los hombres mayores que viven solos, el 65% se siente solo; entre los que viven acompañados, el 38%.<sup><a href="#n4">4</a></sup></p>
     <p>Y serán muchas más. El Censo 2024 contó 3,7 millones de personas de 60 años o más, el 19,8% de la población, el doble de la proporción de 1992. Por primera vez hay en Chile más personas mayores que menores de 15 años.<sup><a href="#n1">1</a></sup> En 2050 serán más de un tercio del país.<sup><a href="#n2">2</a></sup></p>
+    <h3>Cada vez se sale menos</h3>
+    <p>La vida social de una persona mayor pasa en buena parte por el barrio: el club de adulto mayor, la junta de vecinos, el grupo de la iglesia, el taller de la municipalidad. Esos lugares se han ido vaciando. En 2010, el 47% de las personas mayores participaba en alguna organización; en 2022, el 40%. La baja viene sobre todo de los grupos religiosos, aunque también se ha ido reduciendo la participación en los clubes de adulto mayor, donde van más mujeres que hombres.<sup><a href="#n5">5</a></sup></p>
+    <p>Salir de la casa también cuesta más. Dos tercios de las personas mayores salen al menos varias veces por semana, pero un tercio lo hace menos seguido o no sale, y en 2022 bajaron justamente las salidas de la casa y los trámites.<sup><a href="#n5">5</a></sup> Muchas veces lo primero que se pierde es el motivo: quien dejó el club porque ya no escuchaba bien las conversaciones, o porque le da miedo caerse en la vereda, difícilmente vuelve si nadie lo va a buscar.</p>
+    <p>Para quien tiene poco, cada salida pesa más. La pobreza por ingresos entre las personas mayores bajó a 3,1% en 2022, pero el 19% vive en pobreza multidimensional, sobre todo por salud, seguridad social y pocos años de estudio.<sup><a href="#n5">5</a></sup> Un pasaje, una recarga del celular o un plan de datos son gastos que se piensan dos veces, y cada salida que se posterga es una conversación menos.</p>
+    <h3>Conectados, pero no siempre</h3>
+    <p>Internet podría acortar distancias, y en parte lo hace. El 88% de las personas mayores tiene conexión en su casa, pero solo el 42% la usa: el 58% entre los 60 y los 69 años, y el 13% desde los 80. La educación marca una brecha todavía mayor: cerca del 80% de quienes tienen estudios superiores usa internet, frente al 21% de quienes tienen educación básica. Y quienes viven solos son los que menos conexión tienen: el 71% de los hogares de una sola persona mayor cuenta con internet.<sup><a href="#n25">25</a></sup></p>
+    <p>Una videollamada con los nietos puede alegrar una semana, y algunos estudios encuentran que aprender a usar internet ayuda a bajar la soledad.<sup><a href="#n25">25</a></sup> Pero para muchas personas mayores la pantalla también aleja: los bancos, los trámites y las horas médicas se mudaron a internet, y quien no sabe usarlo depende de otros o queda afuera.</p>
+    <aside class="puerta"><p>Qué significa para una persona mayor que la vida diaria se haya mudado a internet, y cómo enseñar con paciencia, es un desafío en sí mismo.</p><a href="../#/tema/brecha-digital" data-desafio="brecha-digital" data-prep>Ver La brecha digital <i aria-hidden="true">›</i></a></aside>
     <h3>En las residencias</h3>
     <p>La gran mayoría de las personas mayores que necesita cuidado lo recibe en su casa: hay 993 residencias autorizadas, con unas 20 mil plazas,<sup><a href="#n9">9</a></sup> frente a 288 mil personas con dependencia severa. Quienes llegan a una residencia pública muchas veces llegan justamente por no tener a nadie, porque la falta de redes de apoyo pesa un 40% en el puntaje de postulación.<sup><a href="#n11">11</a></sup></p>
     <p>Nadie mide cuántos residentes reciben visitas. En Fundación Las Rosas, que acoge a más de 2.200 personas, se estima que solo el 15% las recibe con relativa frecuencia.<sup><a href="#n12">12</a></sup> En una residencia de Loncoche, el Comité para la Prevención de la Tortura anotó que «hay un grupo no menor de residentes que no es nunca visitado».<sup><a href="#n13">13</a></sup></p>
@@ -183,44 +216,31 @@ blockquote footer{font:500 14px/1.45 var(--f-ui); color:var(--gris)}
 <section class="parte tuyo" id="p2">
   <div class="col">
     <h2><span class="n">2</span>Por qué también es asunto tuyo</h2>
-    <p>Es fácil leer estas cifras como el problema de otros. Pero la soledad en la vejez rara vez llega de golpe. Se arma con años de llamadas que se postergan y visitas que se van espaciando, en familias que se quieren y en edificios donde los vecinos se saludan sin saber nada unos de otros. Nadie lo decide, y por eso le puede pasar a cualquier familia, también a la tuya.</p>
-    <blockquote><p>Las personas pasan menos tiempo en su casa, los ritmos de vida son tremendamente acelerados, los espacios son más pequeños. Todo eso hace que para una persona mayor hoy sea más difícil contar con una red afectiva cercana.</p><footer>Daniela Thumala, psicogerontóloga, Universidad de Chile<sup><a href="#n19">19</a></sup></footer></blockquote>
-    <p>La red que sostiene a la mayoría de las personas mayores no es una institución. Por cada plaza en una residencia hay más de catorce personas mayores con dependencia severa, y casi todas viven en una casa, cuidadas por su familia y conocidas por sus vecinos. Esa red somos nosotros, y se debilita o se fortalece con lo que cada uno hace.</p>
-    <p>No hace falta tener padres mayores para ser parte de ella. En casi todos los edificios y pasajes hay alguien que vive solo, y que un vecino sepa su nombre y tenga su número ya cambia algo. Acompañar también le hace bien a quien acompaña: una conversación semanal con alguien que ha vivido mucho obliga a bajar el ritmo y suele poner los propios problemas en otra escala.</p>
-    <p>Y es, al final, una pregunta sobre nosotros mismos. La red que encontremos cuando seamos mayores es la que estamos construyendo ahora, con la forma en que tratamos a las personas mayores que tenemos cerca.</p>
-    <ul class="preguntas">
-      <li>¿Cuándo fue la última vez que una persona mayor te contó algo de su vida y tú solo escuchaste?</li>
-      <li>Si tu vecino mayor no saliera de su casa en tres días, ¿quién se daría cuenta?</li>
-      <li>Cuando tengas ochenta años, ¿quién quieres que te llame?</li>
-    </ul>
+    <p>La soledad de una persona mayor casi nunca se elige. Se va armando cuando la casa queda en silencio, cuando el llamado de cada domingo se vuelve de cada mes, cuando el club del barrio deja de invitar a quien ya no escucha bien y cuando la vida se muda a una pantalla que no sabe usar. Nada de eso pasa lejos: ocurre en la puerta de al lado, en la junta de vecinos y en los chats de nuestras propias familias. Y lo que hagamos hoy con quienes tienen ochenta años arma la red que nos va a sostener cuando nos toque a nosotros.</p>
   </div>
 </section>
 
 <div class="col">
   <section class="parte" id="p3">
     <h2><span class="n">3</span>Cómo hacerse cargo</h2>
-    <p>La evidencia apunta a una sola cosa: una presencia que se repite. Una visita aislada alivia una tarde; una llamada que llega todas las semanas cambia cómo una persona vive su vejez. Hay distintas formas de sostener esa presencia, y no todas pasan por la propia familia: también se puede hacer en el edificio, en la cuadra o a través de una organización.</p>
+    <p>La evidencia apunta en la misma dirección: lo que alivia la soledad es una presencia que se repite y un lugar al que pertenecer. Una visita aislada alivia una tarde. Una llamada que llega todas las semanas, o un grupo al que se espera volver, cambia cómo una persona vive su vejez.</p>
     <div class="circulos">
       <div class="circulo">
-        <p class="donde">En tu familia</p>
-        <h3>Llamar siempre el mismo día</h3>
-        <p>Elige a una persona mayor de tu familia y llámala con regularidad, en lo posible el mismo día cada semana, y deja que ella elija de qué hablar. En un ensayo clínico en Texas, llamadas breves varias veces por semana durante cuatro semanas bajaron la soledad, la ansiedad y la depresión. Lo que marcó la diferencia fue la regularidad, más que la duración.<sup><a href="#n20">20</a></sup> Si es un hombre que vive solo, pon más atención: es quien más lo siente y quien menos lo dice.</p>
+        <p class="donde">Esta semana</p>
+        <h3>Llamar cada semana a una persona mayor que vive sola</h3>
+        <p>Elige a alguien: tu abuela, una tía, el vecino del tercer piso. Llámalo el mismo día cada semana y deja que elija de qué hablar. En un ensayo clínico en Texas, llamadas breves varias veces por semana durante cuatro semanas bajaron la soledad, la ansiedad y la depresión, y lo que marcó la diferencia fue la regularidad, más que la duración.<sup><a href="#n20">20</a></sup> Si es un hombre que vive solo, pon más atención: es quien más lo siente y quien menos lo dice.</p>
         <p>La forma también importa. Para una persona joven, conversar por WhatsApp todo el día puede sentirse cercano; para una persona mayor, muchas veces no, advierte Macarena Rojas, del Centro UC Estudios de Vejez y Envejecimiento. Las interacciones por un medio virtual no logran satisfacer sus necesidades de compañía y afecto, explica María Soledad Herrera.<sup><a href="#n19">19</a></sup> Una llamada de voz o una visita corta llegan más lejos que muchos mensajes.</p>
       </div>
       <div class="circulo">
-        <p class="donde">En tu edificio o tu cuadra</p>
-        <h3>Saber quién vive solo</h3>
-        <p>Un vecino que sabe a quién avisar, y que tiene a quién avisar, es la primera red de una persona mayor. Intercambiar números es el comienzo. Con la junta de vecinos o la comunidad del edificio se puede ir más lejos: una lista de las personas mayores que viven solas y de quién las llama cada semana.</p>
+        <p class="donde">Con otros, con regularidad</p>
+        <h3>Sumarte como voluntario a un grupo de actividades y acompañamiento</h3>
+        <p>Lo que mejor funciona contra la soledad son las actividades en grupo sostenidas en el tiempo. En una revisión de treinta estudios, nueve de las diez intervenciones que resultaron efectivas eran actividades en grupo, mientras que la mayoría de las que no funcionaron ofrecían apoyo de uno a uno.<sup><a href="#n26">26</a></sup> Fundaciones como Amanoz y Las Rosas reciben voluntarios para acompañar a personas mayores, por teléfono, en sus casas o en residencias, y para animar actividades en grupo. Comprometerse con un día fijo a la semana es lo que hace la diferencia.</p>
       </div>
       <div class="circulo">
-        <p class="donde">Con quienes cuidan</p>
-        <h3>Dar un respiro</h3>
-        <p>La gran mayoría de las personas mayores con dependencia se cuida en su casa, y el 96,3% de quienes cuidan a una persona mayor con dependencia severa son mujeres.<sup><a href="#n21">21</a></sup> Quedarse una tarde para que quien cuida pueda salir también es acompañar: a la persona mayor y a ella.</p>
-      </div>
-      <div class="circulo">
-        <p class="donde">Con otros</p>
-        <h3>Acompañar a alguien que no conoces</h3>
-        <p>En Fundación Amanoz, los voluntarios llaman en general dos veces por semana a una persona mayor que vive sola, después de una capacitación a distancia. Las Rosas y Hogar de Cristo reciben voluntarios para acompañar en residencias y en las casas, donde muchas personas no tienen a nadie que las visite.</p>
+        <p class="donde">En tu barrio</p>
+        <h3>Organizar un club o un grupo de actividades</h3>
+        <p>Un grupo de personas mayores funciona mejor cuando son ellas quienes deciden qué hacer. Una revisión de 32 estudios encontró que más del 80% de las intervenciones en que las personas mayores participaban activamente tuvo efectos positivos, frente al 44% de aquellas en que solo recibían.<sup><a href="#n27">27</a></sup> En Finlandia, 235 personas de 75 años o más que se sentían solas se juntaron en grupos de siete u ocho, doce veces en tres meses, para hacer actividades elegidas según sus intereses. Dos años después seguía con vida el 97% de ellas, frente al 90% de quienes no participaron, y habían usado menos los servicios de salud.<sup><a href="#n28">28</a></sup></p>
+        <p>No hace falta saber de gerontología: basta con convocar, conseguir un lugar con la junta de vecinos y ayudar en lo que más cuesta, como los trámites. Un club formado solo por personas de 60 años o más, con personalidad jurídica, puede postular cada año al Fondo Nacional del Adulto Mayor del SENAMA para financiar sus propios proyectos, desde recreación hasta inclusión digital.<sup><a href="#n29">29</a></sup></p>
       </div>
     </div>
   </section>
@@ -229,7 +249,7 @@ blockquote footer{font:500 14px/1.45 var(--f-ui); color:var(--gris)}
     <h2><span class="n">4</span>Organizaciones que trabajan en esto</h2>
     <p>Hay personas que ya están trabajando en esto. Conoce lo que hacen y, si quieres hacer más, súmate.</p>
     <div class="orgs"><a href="https://amanoz.cl/voluntariado/"><img src="https://www.google.com/s2/favicons?domain=amanoz.cl&sz=64" alt=""><div><h3>Fundación Amanoz</h3><p>Acompañamiento telefónico y presencial a personas mayores que viven solas, con voluntarios capacitados a distancia.</p><span>amanoz.cl</span></div></a><a href="https://www.fundacionlasrosas.cl/voluntariados/"><img src="https://www.google.com/s2/favicons?domain=fundacionlasrosas.cl&sz=64" alt=""><div><h3>Fundación Las Rosas</h3><p>Residencias para personas mayores vulnerables, con voluntariado para visitar y acompañar a quienes viven en ellas.</p><span>fundacionlasrosas.cl</span></div></a><a href="https://www.hogardecristo.cl"><img src="https://www.google.com/s2/favicons?domain=hogardecristo.cl&sz=64" alt=""><div><h3>Hogar de Cristo</h3><p>Programas para personas mayores en situación de pobreza y aislamiento, en residencias y en sus propias casas.</p><span>hogardecristo.cl</span></div></a><a href="https://www.senama.gob.cl"><img src="https://www.google.com/s2/favicons?domain=senama.gob.cl&sz=64" alt=""><div><h3>SENAMA</h3><p>Servicio Nacional del Adulto Mayor. Orienta sobre programas y residencias, y recibe casos de maltrato o abandono.</p><span>senama.gob.cl</span></div></a></div>
-    <a class="buscar-orgs" href="../organizaciones.html?area=mayores&amp;desde=soledad"><div><b>Busca organizaciones cerca de ti</b><span>Más de 17 mil organizaciones de todo Chile, por región, comuna y área.</span></div><i aria-hidden="true">›</i></a>
+    <a class="buscar-orgs" href="../organizaciones.html?area=mayores&amp;desde=soledad"><div><b>Busca organizaciones cerca de ti</b><span>Más de 17 mil organizaciones de todo Chile, por región, comuna y causa.</span></div><i aria-hidden="true">›</i></a>
   </section>
 
   <div class="ayuda">
@@ -303,6 +323,11 @@ blockquote footer{font:500 14px/1.45 var(--f-ui); color:var(--gris)}
       <li id="n22">Gobierno del Reino Unido, <i>A connected society: a strategy for tackling loneliness</i> (2018). Oficina del Gabinete de Japón, Encuesta Nacional sobre Soledad y Aislamiento (año fiscal 2024), citada por el Institute for Social Vision Design (mayo de 2026) y Kyodo.</li>
       <li id="n23"><i>The Clinic</i>, con datos obtenidos por Transparencia (abril de 2025).</li>
       <li id="n24">Ley 21.822 (junio de 2026); Carolina Riveros, Universidad de Talca (mayo de 2026).</li>
+      <li id="n25">Observatorio del Envejecimiento UC-Confuturo, «Población mayor: ¿hacia la superación de la brecha digital?» (2024), con datos de la Encuesta CASEN 2022 y de la Encuesta Calidad de Vida en la Vejez 2022. Cita a Silva, Matos y Martínez-Pecino (2022) sobre inclusión digital y soledad.</li>
+      <li id="n26">Cattan, White, Bond y Learmouth, «Preventing social isolation and loneliness among older people: a systematic review of health promotion interventions», <i>Ageing &amp; Society</i> 25(1) (2005).</li>
+      <li id="n27">Dickens, Richards, Greaves y Campbell, «Interventions targeting social isolation in older people: a systematic review», <i>BMC Public Health</i> 11:647 (2011).</li>
+      <li id="n28">Pitkälä, Routasalo, Kautiainen y Tilvis, «Effects of psychosocial group rehabilitation on health, use of health care services, and mortality of older persons suffering from loneliness: a randomized, controlled trial», <i>Journals of Gerontology A</i> 64(7) (2009).</li>
+      <li id="n29">ChileAtiende y SENAMA, «Fondo Nacional del Adulto Mayor para organizaciones de personas mayores (proyectos autogestionados)», ficha actualizada el 12 de mayo de 2026.</li>
     </ol>
   </section>
 </div>
@@ -368,5 +393,7 @@ blockquote footer{font:500 14px/1.45 var(--f-ui); color:var(--gris)}
   addEventListener('scroll',marcar,{passive:true}); addEventListener('resize',marcar); marcar();
 })();
 </script>
+<script src="../js/datos/areas.js?v=42"></script>
+<script src="../js/menu.js?v=3" data-base="../"></script>
 </body>
 </html>

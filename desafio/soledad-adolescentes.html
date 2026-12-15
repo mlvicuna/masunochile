@@ -22,9 +22,17 @@ a{color:inherit}
 .ruta{font:600 14px/1.4 var(--f-ui); color:var(--gris); margin:0 0 22px}
 .ruta a{text-decoration:none; color:var(--oscuro)}
 h1{font:800 clamp(38px,5.2vw,60px)/1.05 var(--f-ui); letter-spacing:-.025em; margin:0 0 26px; text-wrap:balance}
-.ir{margin:-8px 0 8px}
-.ir a{font:700 16px/1.3 var(--f-ui); color:var(--coral-txt); text-decoration:underline; text-underline-offset:4px; text-decoration-thickness:2px}
-.ir a:hover{color:var(--negro)}
+.ir{margin:4px 0 14px}
+.ir a{display:inline-flex; align-items:center; gap:18px; padding:10px 10px 10px 24px; background:var(--coral); color:var(--negro); border-radius:999px; text-decoration:none; transition:transform .25s cubic-bezier(.16,1,.3,1), background .2s}
+.ir-txt{display:flex; flex-direction:column; line-height:1.15}
+.ir-txt em{font:italic 400 17px/1.15 var(--f-texto)}
+.ir-txt b{font:800 19px/1.15 var(--f-ui); letter-spacing:-.01em}
+.ir-flecha{display:grid; place-items:center; width:46px; height:46px; border-radius:50%; background:var(--negro); color:#fff; flex:none; transition:transform .25s cubic-bezier(.16,1,.3,1)}
+.ir-flecha svg{width:20px; height:20px; fill:none; stroke:currentColor; stroke-width:2.2; stroke-linecap:round; stroke-linejoin:round}
+.ir a:hover{transform:translateY(-2px); background:#F26A55}
+.ir a:hover .ir-flecha{transform:translateY(3px)}
+.ir a:focus-visible{outline:3px solid var(--negro); outline-offset:3px}
+@media (prefers-reduced-motion:reduce){.ir a,.ir-flecha{transition:none}}
 .entrada{font:400 clamp(21px,2vw,24px)/1.5 var(--f-texto); color:#2b2824; margin:0 0 28px}
 .meta{font:500 14px/1.5 var(--f-ui); color:var(--gris); margin:0; padding-top:18px; border-top:1px solid var(--linea)}
 figure.foto{margin:0 auto 12px; max-width:1100px; padding:0 22px}
@@ -138,14 +146,14 @@ blockquote footer{font:500 14px/1.45 var(--f-ui); color:var(--gris)}
 </style>
 </head>
 <body>
-<header class="barra"><a class="marca" href="../#/">Minga Social</a><nav class="nav"><a href="../#/temas">Desafíos</a><a href="../#/noticias">Noticias</a><a href="../organizaciones.html">Organizaciones</a><a class="nb" href="../#/buscar">Buscar</a></nav></header>
+<header class="barra"><a class="marca" href="../#/">Minga Social</a><nav class="nav"><a href="../#/temas">Causas</a><a href="../#/noticias">Noticias</a><a href="../organizaciones.html">Organizaciones</a><a class="nb" href="../#/buscar">Buscar</a></nav></header>
 
 <main>
 <div class="col cab">
   <p class="ruta"><a href="../#/area/ninez">Niñez y juventud</a> · Desafío</p>
   <h1>Soledad en adolescentes</h1>
   <p class="entrada">Uno de cada cuatro escolares chilenos de 15 años se siente solo en el colegio, bastante más que en el resto de los países de la OCDE. Muchos tienen amigos, chat de curso y familia en la casa, y aun así sienten que nadie los ve. Lo que más ayuda es que algún adulto cercano lo note.</p>
-  <p class="ir"><a href="#p3">Qué puedes hacer</a></p>
+  <p class="ir"><a href="#p3"><span class="ir-txt"><em>Esto me importa.</em><b>¿Qué puedo hacer?</b></span><span class="ir-flecha" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 5v14M6 13l6 6 6-6"/></svg></span></a></p>
 </div>
 
 <figure class="foto"><img src="https://images.unsplash.com/photo-1521350824636-331a0cb1ce6d?w=1800&q=72&auto=format&fit=crop" style="object-position:50% 40%" alt="Una adolescente sentada sola, abrazada a sus rodillas, mira a la cámara"><figcaption>En 2024, el 12,3% de los escolares encuestados por la Defensoría de la Niñez dijo sentirse siempre solo.</figcaption></figure>
@@ -263,7 +271,7 @@ blockquote footer{font:500 14px/1.45 var(--f-ui); color:var(--gris)}
       <a href="https://www.guiasyscoutschile.cl"><img src="https://www.google.com/s2/favicons?domain=guiasyscoutschile.cl&sz=64" alt=""><div><h3>Asociación de Guías y Scouts de Chile</h3><p>Grupos para niños y jóvenes en todo el país, que buscan dirigentes adultos voluntarios.</p><span>guiasyscoutschile.cl</span></div></a>
       <a href="https://www.injuv.gob.cl"><img src="https://www.google.com/s2/favicons?domain=injuv.gob.cl&sz=64" alt=""><div><h3>Instituto Nacional de la Juventud</h3><p>Programas de voluntariado y participación para jóvenes de 15 a 29 años.</p><span>injuv.gob.cl</span></div></a>
     </div>
-    <a class="buscar-orgs" href="../organizaciones.html?area=ninez&amp;desde=soledad-adolescentes"><div><b>Busca organizaciones cerca de ti</b><span>Más de 17 mil organizaciones de todo Chile, por región, comuna y área.</span></div><i aria-hidden="true">›</i></a>
+    <a class="buscar-orgs" href="../organizaciones.html?area=ninez&amp;desde=soledad-adolescentes"><div><b>Busca organizaciones cerca de ti</b><span>Más de 17 mil organizaciones de todo Chile, por región, comuna y causa.</span></div><i aria-hidden="true">›</i></a>
   </section>
 
   <div class="ayuda">
@@ -409,5 +417,7 @@ blockquote footer{font:500 14px/1.45 var(--f-ui); color:var(--gris)}
   addEventListener('scroll',marcar,{passive:true}); addEventListener('resize',marcar); marcar();
 })();
 </script>
+<script src="../js/datos/areas.js?v=42"></script>
+<script src="../js/menu.js?v=3" data-base="../"></script>
 </body>
 </html>

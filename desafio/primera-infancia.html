@@ -22,9 +22,17 @@ a{color:inherit}
 .ruta{font:600 14px/1.4 var(--f-ui); color:var(--gris); margin:0 0 22px}
 .ruta a{text-decoration:none; color:var(--oscuro)}
 h1{font:800 clamp(38px,5.2vw,60px)/1.05 var(--f-ui); letter-spacing:-.025em; margin:0 0 26px; text-wrap:balance}
-.ir{margin:-8px 0 8px}
-.ir a{font:700 16px/1.3 var(--f-ui); color:var(--coral-txt); text-decoration:underline; text-underline-offset:4px; text-decoration-thickness:2px}
-.ir a:hover{color:var(--negro)}
+.ir{margin:4px 0 14px}
+.ir a{display:inline-flex; align-items:center; gap:18px; padding:10px 10px 10px 24px; background:var(--coral); color:var(--negro); border-radius:999px; text-decoration:none; transition:transform .25s cubic-bezier(.16,1,.3,1), background .2s}
+.ir-txt{display:flex; flex-direction:column; line-height:1.15}
+.ir-txt em{font:italic 400 17px/1.15 var(--f-texto)}
+.ir-txt b{font:800 19px/1.15 var(--f-ui); letter-spacing:-.01em}
+.ir-flecha{display:grid; place-items:center; width:46px; height:46px; border-radius:50%; background:var(--negro); color:#fff; flex:none; transition:transform .25s cubic-bezier(.16,1,.3,1)}
+.ir-flecha svg{width:20px; height:20px; fill:none; stroke:currentColor; stroke-width:2.2; stroke-linecap:round; stroke-linejoin:round}
+.ir a:hover{transform:translateY(-2px); background:#F26A55}
+.ir a:hover .ir-flecha{transform:translateY(3px)}
+.ir a:focus-visible{outline:3px solid var(--negro); outline-offset:3px}
+@media (prefers-reduced-motion:reduce){.ir a,.ir-flecha{transition:none}}
 .entrada{font:400 clamp(21px,2vw,24px)/1.5 var(--f-texto); color:#2b2824; margin:0 0 28px}
 .meta{font:500 14px/1.5 var(--f-ui); color:var(--gris); margin:0; padding-top:18px; border-top:1px solid var(--linea)}
 figure.foto{margin:0 auto 12px; max-width:1100px; padding:0 22px}
@@ -138,20 +146,20 @@ blockquote footer{font:500 14px/1.45 var(--f-ui); color:var(--gris)}
 </style>
 </head>
 <body>
-<header class="barra"><a class="marca" href="../#/">Minga Social</a><nav class="nav"><a href="../#/temas">Desafíos</a><a href="../#/noticias">Noticias</a><a href="../organizaciones.html">Organizaciones</a><a class="nb" href="../#/buscar">Buscar</a></nav></header>
+<header class="barra"><a class="marca" href="../#/">Minga Social</a><nav class="nav"><a href="../#/temas">Causas</a><a href="../#/noticias">Noticias</a><a href="../organizaciones.html">Organizaciones</a><a class="nb" href="../#/buscar">Buscar</a></nav></header>
 
 <main>
 <div class="col cab">
   <p class="ruta"><a href="../#/area/ninez">Niñez y juventud</a> · Desafío</p>
   <h1>Primera infancia y crianza</h1>
   <p class="entrada">Lo que vive un niño en sus primeros seis años marca cómo aprende, cómo se relaciona y cómo enfrenta las dificultades el resto de su vida. En Chile, la mayor parte de esa crianza recae en las madres, muchas veces con poca ayuda. Una familia que cría acompañada cría mejor, y esa compañía puede venir de muchos lados.</p>
-  <p class="ir"><a href="#p3">Qué puedes hacer</a></p>
+  <p class="ir"><a href="#p3"><span class="ir-txt"><em>Esto me importa.</em><b>¿Qué puedo hacer?</b></span><span class="ir-flecha" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 5v14M6 13l6 6 6-6"/></svg></span></a></p>
 </div>
 
 <figure class="foto"><img src="https://images.unsplash.com/photo-1641867943064-51eb03c560b8?w=1800&q=72&auto=format&fit=crop" style="object-position:50% 40%" alt="Una madre mira de frente a su guagua"><figcaption>Las conversaciones de ida y vuelta con un adulto son las que más ayudan al desarrollo de una guagua.</figcaption></figure>
 
 <div class="col">
-  <nav class="relacionados" aria-label="Desafíos relacionados"><p>Desafíos relacionados</p><ul><li><a href="proteccion-infancia.html">Protección de la infancia</a></li><li><a href="pantallas.html">Pantallas y redes en la niñez</a></li><li><a href="salud-mental-jovenes.html">Salud mental en jóvenes</a></li></ul></nav>
+  <nav class="relacionados" aria-label="Desafíos relacionados"><p>Desafíos relacionados</p><ul><li><a href="proteccion-infancia.html">Protección de la infancia</a></li><li><a href="pantallas.html">Pantallas y redes</a></li><li><a href="salud-mental-jovenes.html">Salud mental en niños y jóvenes</a></li><li><a href="../#/tema/leer-comprender">Leer y comprender</a> <small>en preparación</small></li><li><a href="../#/tema/alimentacion">Alimentación y actividad física</a> <small>en preparación</small></li><li><a href="../#/tema/duelo">Duelo y fin de la vida</a> <small>en preparación</small></li><li><a href="../#/tema/cuidar-a-quien-cuida">Cuidar a quien cuida</a> <small>en preparación</small></li></ul></nav>
   <nav class="indice" aria-label="En este desafío"><p>En este desafío</p><ol>
     <li><a href="#p1">Lo que está pasando</a></li>
     <li><a href="#p2">Por qué también es asunto tuyo</a></li>
@@ -252,7 +260,7 @@ blockquote footer{font:500 14px/1.45 var(--f-ui); color:var(--gris)}
       <a href="https://www.integra.cl"><img src="https://www.google.com/s2/favicons?domain=integra.cl&sz=64" alt=""><div><h3>Fundación Integra</h3><p>Salas cuna y jardines infantiles gratuitos en todo el país. Opera el Fono Infancia.</p><span>integra.cl</span></div></a>
       <a href="https://www.crececontigo.gob.cl"><img src="https://www.google.com/s2/favicons?domain=crececontigo.gob.cl&sz=64" alt=""><div><h3>Chile Crece Más</h3><p>Acompaña a las familias desde el embarazo, con controles, talleres de crianza como «Nadie es Perfecto» y apoyo al desarrollo infantil.</p><span>crececontigo.gob.cl</span></div></a>
     </div>
-    <a class="buscar-orgs" href="../organizaciones.html?area=ninez&amp;desde=primera-infancia"><div><b>Busca organizaciones cerca de ti</b><span>Más de 17 mil organizaciones de todo Chile, por región, comuna y área.</span></div><i aria-hidden="true">›</i></a>
+    <a class="buscar-orgs" href="../organizaciones.html?area=ninez&amp;desde=primera-infancia"><div><b>Busca organizaciones cerca de ti</b><span>Más de 17 mil organizaciones de todo Chile, por región, comuna y causa.</span></div><i aria-hidden="true">›</i></a>
   </section>
 
   <div class="ayuda">
@@ -406,5 +414,7 @@ blockquote footer{font:500 14px/1.45 var(--f-ui); color:var(--gris)}
   addEventListener('scroll',marcar,{passive:true}); addEventListener('resize',marcar); marcar();
 })();
 </script>
+<script src="../js/datos/areas.js?v=42"></script>
+<script src="../js/menu.js?v=3" data-base="../"></script>
 </body>
 </html>

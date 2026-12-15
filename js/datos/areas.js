@@ -1,55 +1,73 @@
-/* Minga Social · áreas y temas.
-   Base: doc «Minga Social — Áreas y temas» (2 dic 2026) + Salud mental en jóvenes.
-   Un tema puede estar en más de un área (campo areas). El primer área es la principal.
-   listo: true cuando el tema ya tiene su página en js/temas/<id>.js */
+/* Minga Social · causas y desafíos.
+   Base: doc «Minga Social: mapa de áreas y desafíos» (14 dic 2026), https://claude.ai/artifact/KXXGH5GAQ2pxsyMihRoC8b
+   9 causas (en el código se llaman AREAS) y 40 desafíos. Un desafío puede estar en más de una causa (campo areas):
+   la primera es la principal y las demás son las «También en» del mapa.
+   listo: true cuando el desafío ya tiene su página escrita. */
 
 window.AREAS = [
-  {id:'mayores',      n:'Personas mayores',          c:'coral',   frase:'Contra la soledad, más encuentros.'},
-  {id:'ninez',        n:'Niñez y juventud',           c:'azul',    frase:'Que cada niño crezca con un adulto que esté ahí.'},
-  {id:'educacion',    n:'Educación',                  c:'helecho', frase:'Que nadie se quede fuera de la sala.'},
-  {id:'salud',        n:'Salud y salud mental',       c:'lila',    frase:'Hablar a tiempo, acompañar siempre.'},
-  {id:'discapacidad', n:'Discapacidad',               c:'rosado',  frase:'Un país donde todos caben.'},
-  {id:'cuidados',     n:'Cuidados',                   c:'durazno', frase:'Nadie debería cuidar solo.'},
-  {id:'pobreza',      n:'Pobreza y vivienda',         c:'negro',   frase:'Un techo y alguien que te conozca por tu nombre.'},
-  {id:'trabajo',      n:'Trabajo',                    c:'azul',    frase:'Una oportunidad cambia una vida.'},
-  {id:'convivencia',  n:'Convivencia',                c:'lila',    frase:'Confiar en el que no conoces.'},
-  {id:'seguridad',    n:'Seguridad y violencia',      c:'coral',   frase:'Romper el círculo, abrir una puerta.'},
-  {id:'ambiente',     n:'Medio ambiente y animales',  c:'helecho', frase:'Lo que cuidas cerca también cuenta.'}
+  {id:'mayores', n:'Personas mayores', c:'coral', frase:'Contra la soledad, más encuentros.',
+    intro:'Cada vez hay más personas mayores en Chile, y muchas pasan los días con poca compañía o con la sensación de estorbar. Lo que vivan en esta etapa depende en buena parte de cómo las miramos y de cuánto las incluimos en la vida de todos. Una conversación, una visita o un trabajo compartido les devuelve un lugar, y eso está al alcance de cualquiera.'},
+  {id:'ninez', n:'Niñez y juventud', c:'azul', frase:'Que cada niño crezca con un adulto que esté ahí.',
+    intro:'Lo que un niño vive en sus primeros años y en la adolescencia lo acompaña toda la vida: cómo aprende, cómo confía y qué espera de sí mismo. Ningún niño crece solo con lo que tiene en su casa; también lo forman el colegio, el barrio y los adultos que se cruzan en su camino. Por eso cualquiera puede ser ese adulto que está ahí.'},
+  {id:'educacion', n:'Educación', c:'helecho', frase:'Que nadie se quede fuera de la sala.',
+    intro:'La sala de clases es el primer lugar donde se aprende a convivir con otros y donde se abren o se cierran oportunidades. Cuando un estudiante se queda atrás o se aleja del colegio, el costo lo pagamos todos durante años. Apoyar a un curso, a un profesor o a un alumno con dificultades es una forma directa de cambiar el futuro de alguien.'},
+  {id:'salud', n:'Salud y salud mental', c:'lila', frase:'Hablar a tiempo, acompañar siempre.',
+    intro:'La salud mental se juega en la vida diaria: en cómo nos hablamos, en a quién le contamos lo que nos pasa y en si alguien se da cuenta a tiempo. Muchas personas sufren en silencio porque no saben a quién acudir o temen ser juzgadas. Escuchar sin apuro y saber dónde orientar a alguien son cosas que todos podemos aprender.'},
+  {id:'inclusion', n:'Inclusión', c:'rosado', frase:'Un país donde todos caben.',
+    intro:'Muchas personas quedan fuera por algo que no eligieron: una discapacidad, su origen, su forma de aprender, su manera de ser o de pensar. Esa distancia se arma en lo cotidiano, en cómo miramos, hablamos y abrimos espacio en el barrio, el trabajo o el colegio. Por eso cada uno puede achicarla, empezando por conocer y tratar bien a quien es distinto.'},
+  {id:'cuidados', n:'Cuidados', c:'durazno', frase:'Nadie debería cuidar solo.',
+    intro:'Detrás de cada persona que necesita cuidados hay alguien que cuida, casi siempre una mujer y muchas veces sin descanso ni apoyo. Cuidar es un trabajo que sostiene a las familias y al país, aunque rara vez se ve. Compartir esa carga, aunque sea por unas horas, alivia a quien cuida y mejora la vida de quien es cuidado.'},
+  {id:'trabajo', n:'Trabajo y hogar', c:'oscuro', frase:'Trabajo, techo y una mesa servida.',
+    intro:'Tener un trabajo, que la plata alcance y un lugar seguro donde vivir sostiene todo lo demás en la vida de una persona. Cuando una de esas cosas falla, se resiente la salud, la crianza y la confianza en los demás. Una oportunidad laboral, un buen trato entre compañeros o el apoyo a una familia que no llega a fin de mes pueden cambiar el rumbo de una casa entera.'},
+  {id:'seguridad', n:'Seguridad y violencia', c:'coral', frase:'Romper el círculo, abrir una puerta.',
+    intro:'La violencia deja marcas en quien la sufre, en su familia y en el barrio completo. Detrás de muchos delitos hay historias que se pudieron torcer antes, y detrás de cada víctima hay alguien que necesita compañía para salir adelante. Acompañar, apoyar una segunda oportunidad o cuidar los espacios comunes ayuda a romper el círculo.'},
+  {id:'ambiente', n:'Medio ambiente y animales', c:'helecho', frase:'Lo que cuidas cerca también cuenta.',
+    intro:'El lugar donde vivimos es de todos, y cuidarlo depende de lo que hacemos cada día. Los incendios, la basura y los animales abandonados afectan la salud y la calidad de vida de comunidades enteras. Prevenir, limpiar o adoptar son gestos simples que, sumados, cambian el entorno de un barrio.'}
 ];
 
 window.TEMAS_LISTA = [
-  {id:'soledad-mayores',      n:'Soledad en personas mayores',  areas:['mayores','cuidados'], listo:true},
-  {id:'edadismo',             n:'Edadismo',                     areas:['mayores','convivencia','trabajo'], listo:true},
-  {id:'salud-mental-jovenes', n:'Salud mental en jóvenes',      areas:['salud','ninez'], listo:true},
-  {id:'primera-infancia',     n:'Primera infancia y crianza',   areas:['ninez','cuidados'], listo:true},
-  {id:'proteccion-infancia',  n:'Protección de la infancia',    areas:['ninez','seguridad'], listo:true},
-  {id:'pantallas',            n:'Pantallas y redes en la niñez', areas:['ninez','educacion','salud'], listo:true},
-  {id:'convivencia-escolar',  n:'Convivencia escolar',          areas:['educacion','ninez','convivencia'], listo:true},
-  {id:'proyecto-de-vida',     n:'Proyecto de vida de los jóvenes', areas:['ninez','trabajo','seguridad'], listo:true},
-  {id:'soledad-adolescentes', n:'Soledad en adolescentes',      areas:['ninez','salud']},
-  {id:'ciberacoso',           n:'Ciberacoso',                   areas:['ninez','educacion','convivencia']},
-  {id:'abuso-en-linea',       n:'Abuso sexual en línea',        areas:['ninez','seguridad']},
-  {id:'contenido-temprano',   n:'Lo que ven antes de tiempo',   areas:['ninez']},
-  {id:'ia-ninez',             n:'Inteligencia artificial en la niñez', areas:['ninez','educacion']},
-  {id:'desercion',            n:'Deserción, ausentismo y apoyo escolar', areas:['educacion','ninez']},
-  {id:'neurodivergencias',    n:'Neurodivergencias',            areas:['educacion','discapacidad','ninez']},
-  {id:'suicidio',             n:'Suicidio y prevención',        areas:['salud','ninez']},
-  {id:'estigma',              n:'Hablar sin estigma y acompañar', areas:['salud']},
-  {id:'adicciones',           n:'Adicciones',                   areas:['salud']},
-  {id:'duelo',                n:'Duelo y fin de la vida',       areas:['salud','cuidados']},
-  {id:'donacion',             n:'Donación de sangre y órganos', areas:['salud']},
-  {id:'trato-digno',          n:'Trato digno e inclusión',      areas:['discapacidad']},
-  {id:'cuidar-a-quien-cuida', n:'Cuidar a quien cuida',         areas:['cuidados']},
-  {id:'redes-de-cuidado',     n:'Redes de cuidado',             areas:['cuidados']},
-  {id:'calle-vivienda',       n:'Calle y vivienda digna',       areas:['pobreza']},
-  {id:'empleo',               n:'Capacitación y empleo',        areas:['trabajo']},
-  {id:'emprendedores',        n:'Emprendedores',                areas:['trabajo']},
-  {id:'cohesion',             n:'Tolerancia y cohesión social', areas:['convivencia']},
-  {id:'migrantes',            n:'Migrantes',                    areas:['convivencia']},
-  {id:'indigenas',            n:'Pueblos indígenas',            areas:['convivencia']},
-  {id:'reinsercion',          n:'Reinserción',                  areas:['seguridad']},
-  {id:'violencia',            n:'Violencia y apoyo a víctimas', areas:['seguridad']},
-  {id:'incendios',            n:'Incendios y emergencias',      areas:['ambiente']},
-  {id:'agua-residuos',        n:'Agua y residuos',              areas:['ambiente']},
-  {id:'animales',             n:'Animales abandonados',         areas:['ambiente']}
+  {id:'soledad-mayores', n:'Soledad en personas mayores', areas:['mayores','cuidados'], listo:true, d:'Casi la mitad de las personas mayores se siente sola.'},
+  {id:'edadismo', n:'Edadismo', areas:['mayores','inclusion','trabajo'], listo:true, d:'Los prejuicios sobre la vejez pesan en el trato, el trabajo y la salud.'},
+  {id:'proteccion-mayores', n:'Protección de las personas mayores', areas:['mayores','seguridad'], d:'Maltrato, estafas, caídas y lo que pasa cuando aparece la dependencia.'},
+  {id:'brecha-digital', n:'La brecha digital', areas:['mayores','educacion','seguridad'], d:'Trámites, bancos y salud que pasaron a internet, y quienes quedaron atrás.'},
+  {id:'primera-infancia', n:'Primera infancia y crianza', areas:['ninez','cuidados'], listo:true, d:'Los primeros seis años marcan el resto de la vida.'},
+  {id:'proteccion-infancia', n:'Protección de la infancia', areas:['ninez','seguridad'], listo:true, d:'La primera protección de un niño son los adultos que tiene cerca.'},
+  {id:'pantallas', n:'Pantallas y redes', areas:['ninez','educacion','salud'], listo:true, d:'El celular cada vez más temprano, y lo que los niños encuentran en él.'},
+  {id:'salud-mental-jovenes', n:'Salud mental en niños y jóvenes', areas:['ninez','salud','educacion'], listo:true, d:'Ansiedad, depresión y soledad, y cómo acompañar a tiempo.'},
+  {id:'riesgos-adolescencia', n:'Riesgos en la adolescencia', areas:['ninez','salud','seguridad'], d:'Alcohol, drogas y jóvenes captados por el delito.'},
+  {id:'pobreza-infantil', n:'Pobreza infantil', areas:['ninez','trabajo'], d:'Niños que crecen con menos de lo que necesitan para desarrollarse.'},
+  {id:'proyecto-de-vida', n:'Proyecto de vida', areas:['ninez','trabajo','seguridad','educacion'], listo:true, d:'Jóvenes con planes grandes a los que les falta un contacto o una guía.'},
+  {id:'violencia-colegios', n:'Violencia en los colegios', areas:['educacion','ninez'], d:'Agresiones entre compañeros y entre estudiantes, profesores y apoderados.'},
+  {id:'convivencia-escolar', n:'Vida escolar', areas:['educacion','ninez','inclusion'], listo:true, d:'La convivencia, el ausentismo, los apoderados y los profesores.'},
+  {id:'leer-comprender', n:'Leer y comprender', areas:['educacion','ninez'], d:'Niños y adultos que leen, pero no entienden lo que leen.'},
+  {id:'nivelacion', n:'Nivelación de estudios', areas:['educacion','mayores','trabajo'], d:'Adultos que vuelven a terminar el colegio.'},
+  {id:'estigma', n:'Salud mental: hablar y acompañar', areas:['salud','trabajo'], d:'Hablar de salud mental sin miedo y saber cómo acompañar.'},
+  {id:'suicidio', n:'Suicidio y prevención', areas:['salud','ninez'], d:'Saber ver las señales y acompañar a quien está en riesgo.'},
+  {id:'adicciones', n:'Adicciones', areas:['salud','ninez','seguridad'], d:'Alcohol, drogas y apuestas en línea, y el apoyo a las familias.'},
+  {id:'duelo', n:'Duelo y fin de la vida', areas:['salud','cuidados','ninez'], d:'Acompañar el final de la vida y a quienes quedan.'},
+  {id:'donacion', n:'Donación de sangre y órganos', areas:['salud'], d:'Un gesto que salva vidas y que todavía muchos no conocen.'},
+  {id:'ninos-hospitalizados', n:'Niños hospitalizados y enfermedades graves', areas:['salud','ninez','cuidados'], d:'Las familias que acompañan en el hospital y la vuelta a la vida diaria.'},
+  {id:'alimentacion', n:'Alimentación y actividad física', areas:['salud','ninez'], d:'Comer bien y moverse, en la casa, el barrio y el colegio.'},
+  {id:'cohesion', n:'Tolerancia y diversidad', areas:['inclusion','seguridad'], d:'El trato de todos los días a quien es o piensa distinto.'},
+  {id:'migrantes', n:'Migrantes', areas:['inclusion','ninez','trabajo'], d:'Familias que llegaron a Chile y buscan su lugar.'},
+  {id:'indigenas', n:'Pueblos indígenas', areas:['inclusion','ninez','educacion'], d:'Conocer y valorar las culturas y lenguas de los pueblos originarios.'},
+  {id:'trato-digno', n:'Personas con discapacidad', areas:['inclusion','trabajo','ninez'], d:'Barreras que se quitan con información y buena disposición.'},
+  {id:'neurodivergencias', n:'Neurodivergencias', areas:['inclusion','educacion','ninez'], d:'Autismo, TDAH y otras formas de aprender, en todas las edades.'},
+  {id:'cuidar-a-quien-cuida', n:'Cuidar a quien cuida', areas:['cuidados','mayores','inclusion','ninez'], d:'Quienes cuidan a un familiar, muchas veces sin descanso.'},
+  {id:'redes-de-cuidado', n:'Redes de cuidado', areas:['cuidados','mayores','ninez'], d:'Vecinos y comunidades que se organizan para cuidar.'},
+  {id:'empleo', n:'Capacitación y empleo', areas:['trabajo','ninez','mayores','inclusion','seguridad'], d:'Aprender un oficio y encontrar una primera oportunidad.'},
+  {id:'emprendedores', n:'Emprendedores', areas:['trabajo','inclusion'], d:'Pequeños negocios que sostienen a familias y barrios.'},
+  {id:'buen-trato-trabajo', n:'Buen trato en el trabajo', areas:['trabajo','salud','inclusion','cuidados'], d:'Acoso laboral, salud mental y cómo conciliar trabajo y cuidados.'},
+  {id:'fin-de-mes', n:'Llegar a fin de mes', areas:['trabajo','ninez','ambiente'], d:'Hogares donde no alcanza la comida y deudas que ahogan.'},
+  {id:'calle-vivienda', n:'Calle y vivienda', areas:['trabajo','salud','ninez','inclusion'], d:'Personas en situación de calle, campamentos y familias allegadas.'},
+  {id:'violencia', n:'Violencia y apoyo a víctimas', areas:['seguridad','ninez','inclusion'], d:'Acompañar a quienes sufren violencia para que salgan adelante.'},
+  {id:'reinsercion', n:'Reinserción', areas:['seguridad','ninez','trabajo'], d:'Una segunda oportunidad después de la cárcel.'},
+  {id:'seguridad-barrio', n:'Seguridad en el barrio', areas:['seguridad','inclusion','ninez'], d:'Lo que los vecinos pueden hacer juntos para cuidar su cuadra.'},
+  {id:'incendios', n:'Incendios, emergencias y primeros auxilios', areas:['ambiente','salud'], d:'Estar preparado para un incendio, un terremoto o una emergencia médica.'},
+  {id:'agua-residuos', n:'Agua y residuos', areas:['ambiente','seguridad'], d:'Cuidar el agua y reducir la basura desde la casa y el barrio.'},
+  {id:'animales', n:'Animales abandonados', areas:['ambiente'], d:'Perros y gatos en la calle, y la tenencia responsable.'}
 ];
+
+/* Desafíos y causas que existían antes del mapa: los enlaces viejos llevan al que los reemplaza. */
+window.ALIAS_TEMA = {'ciberacoso':'pantallas', 'abuso-en-linea':'pantallas', 'contenido-temprano':'pantallas', 'ia-ninez':'pantallas', 'desercion':'convivencia-escolar', 'soledad-adolescentes':'salud-mental-jovenes'};
+window.ALIAS_AREA = {'discapacidad':'inclusion', 'convivencia':'inclusion', 'pobreza':'trabajo'};

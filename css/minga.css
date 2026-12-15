@@ -603,3 +603,50 @@ html{scrollbar-color:var(--oscuro) var(--crema)}
 @media (max-width:1100px){.desafios-fotos{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media (max-width:760px){.desafios-fotos{grid-template-columns:repeat(2,minmax(0,1fr))} .desafio-foto .area-foto-n{font-size:18px}}
 
+
+/* Página de área (15 dic 2026): intro breve + lista de desafíos sin fotos */
+.area-intro{padding-top:clamp(40px,6vw,80px); padding-bottom:clamp(8px,2vw,16px)}
+.area-intro p{margin:0; max-width:62ch; font:400 clamp(19px,1.6vw,23px)/1.55 var(--f-texto); color:var(--tinta); text-wrap:pretty}
+.area-lista{padding-top:clamp(40px,5vw,64px); padding-bottom:clamp(56px,8vw,104px)}
+.al-cab{display:flex; align-items:center; gap:14px; padding-bottom:14px; border-bottom:2px solid var(--tinta)}
+.al-cab .titulo-2{margin:0}
+.al-cuenta{display:inline-grid; place-items:center; min-width:34px; height:34px; padding:0 10px; border-radius:var(--r-pill); background:var(--campo); color:var(--sobre); font:700 15px/1 var(--f-ui)}
+.al-filas{list-style:none; margin:0; padding:0}
+.al-filas li{border-bottom:1px solid var(--linea)}
+.al-fila{display:grid; grid-template-columns:clamp(44px,6vw,80px) minmax(0,1fr) 44px; align-items:center; gap:clamp(12px,2vw,24px); padding:clamp(18px,2.2vw,26px) clamp(8px,1.2vw,16px); color:var(--tinta); text-decoration:none; border-radius:12px; transition:background .25s var(--ease), color .25s var(--ease)}
+.al-num{font:400 clamp(22px,2.2vw,30px)/1 var(--f-titulo); color:var(--tinta-2); opacity:.55; font-variant-numeric:tabular-nums}
+.al-txt{display:flex; flex-direction:column; gap:6px}
+.al-n{font:400 clamp(22px,2.3vw,32px)/1.1 var(--f-titulo); text-transform:uppercase}
+.al-d{font:400 16px/1.45 var(--f-texto); color:var(--tinta-2)}
+.al-ir{display:grid; place-items:center; width:44px; height:44px; border-radius:50%; border:1.5px solid currentColor; transition:transform .25s var(--ease)}
+.al-ir svg{width:20px; height:20px; fill:none; stroke:currentColor; stroke-width:2; stroke-linecap:round; stroke-linejoin:round}
+.al-fila:hover, .al-fila:focus-visible{background:var(--campo); color:var(--sobre)}
+.al-fila:hover .al-num, .al-fila:hover .al-d, .al-fila:focus-visible .al-num, .al-fila:focus-visible .al-d{color:var(--sobre); opacity:1}
+.al-fila:hover .al-ir{transform:translateX(4px)}
+.al-prep{margin-top:clamp(40px,5vw,64px)}
+.al-prep h3{margin:0 0 14px; font:700 13px/1 var(--f-ui); letter-spacing:.08em; text-transform:uppercase; color:var(--tinta-2)}
+.al-prep ul{list-style:none; margin:0; padding:0; columns:3 220px; column-gap:clamp(20px,3vw,40px)}
+.al-prep li{break-inside:avoid; padding:10px 0; border-top:1px solid var(--linea)}
+.al-prep a{font:500 16px/1.35 var(--f-ui); color:var(--tinta-2); text-decoration:none}
+.al-prep a:hover{color:var(--tinta); text-decoration:underline; text-underline-offset:3px}
+@media (max-width:600px){.al-fila{grid-template-columns:36px minmax(0,1fr) 36px; padding-inline:4px} .al-ir{width:36px; height:36px} .al-d{font-size:15px}}
+@media (prefers-reduced-motion:reduce){.al-fila, .al-ir{transition:none}}
+/* Organizaciones de una causa: cuadrícula chica, hasta 9 */
+.area-lista{padding-bottom:clamp(36px,5vw,56px)}
+.area-orgs{padding-bottom:clamp(56px,8vw,96px)}
+.area-orgs .al-cab{margin-bottom:18px}
+.oc-grid{display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:12px}
+.oc{display:flex; align-items:center; gap:14px; padding:14px 16px; background:var(--papel); border:1px solid var(--linea); border-radius:14px; color:var(--tinta); text-decoration:none; min-width:0; transition:border-color .2s, transform .2s var(--ease)}
+.oc .org-logo{width:44px; height:44px; border-radius:12px; flex:none; font-size:19px}
+.oc .org-logo img{width:26px; height:26px}
+.oc-txt{display:flex; flex-direction:column; gap:3px; min-width:0}
+.oc-n{font:700 15px/1.25 var(--f-ui)}
+.oc-d{font:500 13px/1.2 var(--f-ui); color:var(--tinta-2); overflow:hidden; text-overflow:ellipsis; white-space:nowrap}
+.oc:hover{border-color:var(--tinta); transform:translateY(-2px)}
+.oc-todas{display:inline-flex; align-items:center; gap:8px; margin-top:18px; font:700 15px/1.2 var(--f-ui); color:var(--tinta); text-underline-offset:3px}
+.oc-todas svg{width:18px; height:18px; fill:none; stroke:currentColor; stroke-width:2; stroke-linecap:round; stroke-linejoin:round}
+@media (max-width:900px){.oc-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:520px){.oc-grid{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:reduce){.oc{transition:none}}
+.al-cab-2{margin-top:clamp(40px,5vw,64px)}
+.al-cab-2 .titulo-2{font-size:clamp(24px,2.6vw,34px)}

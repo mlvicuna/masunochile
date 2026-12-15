@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Organizaciones cerca de ti · Minga Social</title>
-<meta name="description" content="Busca organizaciones de todo Chile por área, región o comuna, y súmate a lo que ya están haciendo.">
+<meta name="description" content="Busca organizaciones de todo Chile por causa, región o comuna, y súmate a lo que ya están haciendo.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@500;600;700;800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
@@ -56,15 +56,15 @@ h1{font:800 clamp(38px,5.2vw,60px)/1.05 var(--f-ui); letter-spacing:-.025em; mar
 </style>
 </head>
 <body>
-<header class="barra"><a class="marca" href="./#/">Minga Social</a><nav class="nav"><a href="./#/temas">Desafíos</a><a href="./#/noticias">Noticias</a><a href="organizaciones.html" aria-current="page">Organizaciones</a><a href="./#/buscar">Buscar</a></nav></header>
+<header class="barra"><a class="marca" href="./#/">Minga Social</a><nav class="nav"><a href="./#/temas">Causas</a><a href="./#/noticias">Noticias</a><a href="organizaciones.html" aria-current="page">Organizaciones</a><a href="./#/buscar">Buscar</a></nav></header>
 <main class="col">
   <div class="cab">
-    <p class="ruta" id="volver"><a href="./#/temas">Desafíos</a></p>
+    <p class="ruta" id="volver"><a href="./#/temas">Causas</a></p>
     <h1>Organizaciones cerca de ti</h1>
-    <p class="entrada">Fundaciones, corporaciones, agrupaciones y clubes de todo Chile que ya trabajan en estos desafíos. Busca por área, por región o por tu comuna, y súmate a lo que ya están haciendo.</p>
+    <p class="entrada">Fundaciones, corporaciones, agrupaciones y clubes de todo Chile que ya trabajan en estos desafíos. Busca por causa, por región o por tu comuna, y súmate a lo que ya están haciendo.</p>
   </div>
   <form class="filtros" id="f" onsubmit="event.preventDefault()">
-    <label>Área<select name="a" id="fa"><option value="">Todas las áreas</option></select></label>
+    <label>Causa<select name="a" id="fa"><option value="">Todas las causas</option></select></label>
     <label>Región<select name="r" id="fr"><option value="">Todo Chile</option></select></label>
     <label>Comuna, ciudad o nombre<input name="q" id="fq" type="search" autocomplete="off" placeholder="Ej.: Temuco, club, Las Rosas"></label>
   </form>
@@ -136,7 +136,7 @@ h1{font:800 clamp(38px,5.2vw,60px)/1.05 var(--f-ui); letter-spacing:-.025em; mar
     var u=new URLSearchParams(); if(fa.value)u.set('area',fa.value); if(fr.value)u.set('region',fr.value); if(fq.value)u.set('q',fq.value); if(d)u.set('desde',d);
     history.replaceState(null,'',location.pathname+(u.toString()?'?'+u:''));
     var lista=buscar(), n=0;
-    if(!lista.length){box.innerHTML='<p class="cuenta">No encontramos organizaciones con esos filtros. Prueba con otra región, otra área o sin el nombre.</p>';return;}
+    if(!lista.length){box.innerHTML='<p class="cuenta">No encontramos organizaciones con esos filtros. Prueba con otra región, otra causa o sin el nombre.</p>';return;}
     function mas(){
       n+=24;
       box.innerHTML='<p class="cuenta"><b>'+lista.length.toLocaleString('es-CL')+'</b> '+(lista.length===1?'organización':'organizaciones')+'</p><div class="lista">'+lista.slice(0,n).map(tarjeta).join('')+'</div>'+(lista.length>n?'<div class="mas"><button type="button">Mostrar más organizaciones</button></div>':'');
@@ -148,5 +148,7 @@ h1{font:800 clamp(38px,5.2vw,60px)/1.05 var(--f-ui); letter-spacing:-.025em; mar
   pintar();
 })();
 </script>
+<script src="js/datos/areas.js?v=42"></script>
+<script src="js/menu.js?v=3"></script>
 </body>
 </html>

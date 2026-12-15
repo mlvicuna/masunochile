@@ -1,0 +1,227 @@
+/* Minga Social · organizaciones de cada desafío, sacadas de desafio/*.html (15 dic 2026).
+   Las usa la página de cada causa. */
+window.ORGS_DESAFIOS = {
+ "convivencia-escolar": [
+  {
+   "n": "Programa KiVa",
+   "url": "https://www.kivaprogram.net",
+   "dom": "kivaprogram.net"
+  },
+  {
+   "n": "Convivencia Digital",
+   "url": "https://www.convivenciadigital.cl",
+   "dom": "convivenciadigital.cl"
+  },
+  {
+   "n": "Fundación Todo Mejora",
+   "url": "https://www.todomejora.org",
+   "dom": "todomejora.org"
+  },
+  {
+   "n": "Superintendencia de Educación",
+   "url": "https://www.supereduc.cl",
+   "dom": "supereduc.cl"
+  }
+ ],
+ "edadismo": [
+  {
+   "n": "Fundación Amanoz",
+   "url": "https://amanoz.cl",
+   "dom": "amanoz.cl"
+  },
+  {
+   "n": "Fundación Las Rosas",
+   "url": "https://www.fundacionlasrosas.cl",
+   "dom": "fundacionlasrosas.cl"
+  },
+  {
+   "n": "Observatorio del Envejecimiento UC-Confuturo",
+   "url": "https://observatorioenvejecimiento.uc.cl",
+   "dom": "observatorioenvejecimiento.uc.cl"
+  },
+  {
+   "n": "SENAMA",
+   "url": "https://www.senama.gob.cl",
+   "dom": "senama.gob.cl"
+  }
+ ],
+ "pantallas": [
+  {
+   "n": "Convivencia Digital",
+   "url": "https://www.convivenciadigital.cl",
+   "dom": "convivenciadigital.cl"
+  },
+  {
+   "n": "Fundación para la Confianza",
+   "url": "https://www.paralaconfianza.org",
+   "dom": "paralaconfianza.org"
+  },
+  {
+   "n": "CIAE, Universidad de Chile",
+   "url": "https://ciae.uchile.cl",
+   "dom": "ciae.uchile.cl"
+  },
+  {
+   "n": "Defensoría de la Niñez",
+   "url": "https://www.defensorianinez.cl",
+   "dom": "defensorianinez.cl"
+  }
+ ],
+ "primera-infancia": [
+  {
+   "n": "Fundación Abrázame",
+   "url": "https://www.abrazame.cl",
+   "dom": "abrazame.cl"
+  },
+  {
+   "n": "Fundación Mustakis",
+   "url": "https://www.fundacionmustakis.org",
+   "dom": "fundacionmustakis.org"
+  },
+  {
+   "n": "Leer para hablar",
+   "url": "https://leerparahablar.cl",
+   "dom": "leerparahablar.cl"
+  },
+  {
+   "n": "Fundación Integra",
+   "url": "https://www.integra.cl",
+   "dom": "integra.cl"
+  },
+  {
+   "n": "Chile Crece Más",
+   "url": "https://www.crececontigo.gob.cl",
+   "dom": "crececontigo.gob.cl"
+  }
+ ],
+ "proteccion-infancia": [
+  {
+   "n": "Fundación para la Confianza",
+   "url": "https://www.paralaconfianza.org",
+   "dom": "paralaconfianza.org"
+  },
+  {
+   "n": "Fundación Amparo y Justicia",
+   "url": "https://amparoyjusticia.cl",
+   "dom": "amparoyjusticia.cl"
+  },
+  {
+   "n": "Fundación Abrázame",
+   "url": "https://www.abrazame.cl",
+   "dom": "abrazame.cl"
+  },
+  {
+   "n": "Proyecto B",
+   "url": "https://www.proyectob.cl",
+   "dom": "proyectob.cl"
+  },
+  {
+   "n": "Fundación Portas",
+   "url": "https://www.fundacionportas.cl",
+   "dom": "fundacionportas.cl"
+  },
+  {
+   "n": "Servicio de Protección Especializada",
+   "url": "https://www.chileatiende.gob.cl/fichas/42116-inscripcion-en-el-programa-familia-de-acogida",
+   "dom": "chileatiende.gob.cl"
+  }
+ ],
+ "proyecto-de-vida": [
+  {
+   "n": "Fundación Portas",
+   "url": "https://www.fundacionportas.cl",
+   "dom": "fundacionportas.cl"
+  },
+  {
+   "n": "Fundación Letra Libre",
+   "url": "https://www.letralibre.cl",
+   "dom": "letralibre.cl"
+  },
+  {
+   "n": "Junior Achievement Chile",
+   "url": "https://jachile.org",
+   "dom": "jachile.org"
+  },
+  {
+   "n": "Fundación Emplea",
+   "url": "https://www.fundacionemplea.cl",
+   "dom": "fundacionemplea.cl"
+  },
+  {
+   "n": "Fundación San Carlos de Maipo",
+   "url": "https://www.fsancarlos.cl",
+   "dom": "fsancarlos.cl"
+  },
+  {
+   "n": "Proyecto B",
+   "url": "https://www.proyectob.cl",
+   "dom": "proyectob.cl"
+  }
+ ],
+ "salud-mental-jovenes": [
+  {
+   "n": "Fundación José Ignacio",
+   "url": "https://www.fundacionjoseignacio.org",
+   "dom": "fundacionjoseignacio.org"
+  },
+  {
+   "n": "Fundación Todo Mejora",
+   "url": "https://www.todomejora.org",
+   "dom": "todomejora.org"
+  },
+  {
+   "n": "Hablemos de Todo, INJUV",
+   "url": "https://hablemosdetodo.injuv.gob.cl",
+   "dom": "hablemosdetodo.injuv.gob.cl"
+  },
+  {
+   "n": "Núcleo Milenio Imhay",
+   "url": "https://www.imhay.org",
+   "dom": "imhay.org"
+  }
+ ],
+ "soledad-adolescentes": [
+  {
+   "n": "Fundación para la Confianza",
+   "url": "https://www.paralaconfianza.org",
+   "dom": "paralaconfianza.org"
+  },
+  {
+   "n": "Fundación José Ignacio",
+   "url": "https://www.fundacionjoseignacio.org",
+   "dom": "fundacionjoseignacio.org"
+  },
+  {
+   "n": "Asociación de Guías y Scouts de Chile",
+   "url": "https://www.guiasyscoutschile.cl",
+   "dom": "guiasyscoutschile.cl"
+  },
+  {
+   "n": "Instituto Nacional de la Juventud",
+   "url": "https://www.injuv.gob.cl",
+   "dom": "injuv.gob.cl"
+  }
+ ],
+ "soledad-mayores": [
+  {
+   "n": "Fundación Amanoz",
+   "url": "https://amanoz.cl/voluntariado/",
+   "dom": "amanoz.cl"
+  },
+  {
+   "n": "Fundación Las Rosas",
+   "url": "https://www.fundacionlasrosas.cl/voluntariados/",
+   "dom": "fundacionlasrosas.cl"
+  },
+  {
+   "n": "Hogar de Cristo",
+   "url": "https://www.hogardecristo.cl",
+   "dom": "hogardecristo.cl"
+  },
+  {
+   "n": "SENAMA",
+   "url": "https://www.senama.gob.cl",
+   "dom": "senama.gob.cl"
+  }
+ ]
+};
