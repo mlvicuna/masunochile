@@ -6899,6 +6899,273 @@ Cada vez que le compras a alguien como Elizabeth, ese sueño queda más cerca. �
     "note": "Sticker de enlace a la historia en la web."
    }
   ]
+ },
+
+ {
+  "id": "tejedoras-del-bosque-2026-12-15",
+  "fecha": "2026-12-15",
+  "dia": "Mar 15 dic",
+  "hl": "Oficios",
+  "titulo": "Cada punto tiene una historia",
+  "sub": "El Mercurio, Revista Ya, pág. 10, «Las tejedoras de Correntoso», 15 de diciembre de 2026",
+  "tema": "trabajo",
+  "subtema": "emprendimiento",
+  "publicar": true,
+  "posts": [
+   {
+    "tipo": "La noticia",
+    "slides": [
+     {
+      "c": "photo",
+      "h": "<div class=\"eb\">Correntoso, Los Lagos</div><div class=\"k\">Este gorro lo tejió una profesora jubilada, un martes, pensando en el bosque.</div><div class=\"swipe\">→</div>",
+      "img": "https://images.pexels.com/photos/40003499/pexels-photo-40003499.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "pos": "50% 55%",
+      "tint": 1
+     },
+     {
+      "c": "cream",
+      "h": "<div class=\"s\">Antes</div><div class=\"gap\"></div><div class=\"m\">Tejían de noche, solas, después de preparar clases o terminar la casa. Era un pasatiempo.</div><div class=\"gap\"></div><div class=\"s\">Ahora</div><div class=\"gap\"></div><div class=\"k\">Venden en ferias, reciben encargos y se juntan cada martes.</div>"
+     },
+     {
+      "c": "ink",
+      "h": "<div class=\"num\">84%</div><div class=\"gap\"></div><div class=\"m\">de las artesanas y artesanos de la red de Artesanías de Chile son mujeres. El 78% vive en zonas rurales.</div><div class=\"gap\"></div><div class=\"s\">Fundación Artesanías de Chile, 2026.</div>"
+     },
+     {
+      "c": "white",
+      "h": "<div class=\"qt\">«Uno va trascendiendo: cada tejido tiene la historia de una y cada punto es diferente al otro».</div><div class=\"gap\"></div><div class=\"s\">Caterine Delgado, 76 años, Tejedoras del Bosque, en Revista Ya.</div>"
+     },
+     {
+      "c": "orange",
+      "h": "<div class=\"eb\">Haz esto hoy</div><div class=\"m\">Este año, regala algo hecho a mano por una artesana chilena.</div>"
+     },
+     {
+      "c": "blue",
+      "h": "<div class=\"k\">Un regalo puede sostener un oficio.</div><div class=\"gap\"></div><div class=\"m o\">Dónde comprarle directo a artesanas de todo Chile: link en la bio.</div>"
+     }
+    ],
+    "cap": "Este gorro lo tejió una profesora jubilada, un martes, pensando en el bosque.\n\nEn Correntoso, a pasos del Parque Nacional Alerce Andino, un grupo de mujeres que aprendió a tejer de niñas con sus madres y abuelas formó las Tejedoras del Bosque. Antes tejían de noche, solas. Ahora venden en ferias, reciben encargos y se juntan cada martes.\n\nEl 84% de las artesanas y artesanos de la red de Artesanías de Chile son mujeres, y el 78% vive en zonas rurales.\n\n«Uno va trascendiendo: cada tejido tiene la historia de una y cada punto es diferente al otro», dice Caterine Delgado, de 76 años.\n\nHaz esto hoy: este año, regala algo hecho a mano por una artesana chilena.\n\nUn regalo puede sostener un oficio. Dónde comprarle directo a artesanas de todo Chile: link en la bio.\n\n#artesania #hechoamano #mujeresrurales #tejido #MingaSocial"
+   },
+   {
+    "tipo": "Ideas",
+    "slides": [
+     {
+      "c": "photo",
+      "h": "<div class=\"eb\">Ideas</div><div class=\"k\">El viaje de un gorro, antes de llegar a tus manos.</div><div class=\"swipe\">→</div>",
+      "img": "https://images.pexels.com/photos/5660232/pexels-photo-5660232.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "pos": "50% 50%",
+      "tint": 1
+     },
+     {
+      "c": "ink",
+      "h": "<div class=\"s\">1</div><div class=\"gap\"></div><div class=\"m\">Una oveja de un campo vecino. Una productora local esquila e hila la lana.</div>"
+     },
+     {
+      "c": "cream",
+      "h": "<div class=\"s\">2</div><div class=\"gap\"></div><div class=\"m\">Hojas de matico o ramitas de rabal, recogidas en el terreno, para teñirla de verde o amarillo.</div>"
+     },
+     {
+      "c": "white",
+      "h": "<div class=\"s\">3</div><div class=\"gap\"></div><div class=\"m\">Semanas de palillos, junto a la cocina a leña o frente a la ventana.</div>"
+     },
+     {
+      "c": "ink",
+      "h": "<div class=\"s\">4</div><div class=\"gap\"></div><div class=\"k\">Una feria en Puerto Varas. Y alguien que decide comprarlo.</div>"
+     },
+     {
+      "c": "cream",
+      "h": "<div class=\"eb\">Lo que puedes hacer</div><div class=\"m\">Compra un regalo hecho a mano.</div><div class=\"m\">Pregunta quién lo hizo y cuéntalo.</div><div class=\"m\">En tus vacaciones, busca la feria local.</div><div class=\"m\">Encarga para tu trabajo regalos de artesanas.</div>"
+     },
+     {
+      "c": "blue",
+      "h": "<div class=\"k\">El último paso del viaje es tuyo.</div><div class=\"gap\"></div><div class=\"m o\">Tiendas y agrupaciones de artesanas que venden directo: link en la bio.</div>"
+     }
+    ],
+    "cap": "El viaje de un gorro, antes de llegar a tus manos.\n\n1. Una oveja de un campo vecino. Una productora local esquila e hila la lana.\n2. Hojas de matico o ramitas de rabal, recogidas en el terreno, para teñirla.\n3. Semanas de palillos, junto a la cocina a leña o frente a la ventana.\n4. Una feria en Puerto Varas. Y alguien que decide comprarlo.\n\nLo que puedes hacer:\n- Compra un regalo hecho a mano.\n- Pregunta quién lo hizo y cuéntalo.\n- En tus vacaciones, busca la feria local.\n- Encarga para tu trabajo regalos de artesanas.\n\nEl último paso del viaje es tuyo. Tiendas y agrupaciones de artesanas que venden directo: link en la bio.\n\n#artesania #hechoamano #regalaconsentido #tejido #MingaSocial"
+   },
+   {
+    "tipo": "Una historia",
+    "slides": [
+     {
+      "c": "photo",
+      "h": "<div class=\"eb\">Una historia</div><div class=\"k\">Un vestido a crochet apareció después de un temporal.</div><div class=\"swipe\">→</div>",
+      "img": "https://images.pexels.com/photos/5585241/pexels-photo-5585241.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "pos": "50% 50%",
+      "tint": 1
+     },
+     {
+      "c": "cream",
+      "h": "<div class=\"m\">Andrea Ignao tiene 44 años y vive en Correntoso. Tejía en su casa, en los ratos libres. Le tejió un trajecito de lana a su primer hijo.</div>"
+     },
+     {
+      "c": "ink",
+      "h": "<div class=\"m\">Un día, ordenando los daños de un temporal, una tía encontró un vestido que la abuela de Andrea le había tejido cuando era niña.</div><div class=\"gap\"></div><div class=\"s\">La abuela había muerto hacía más de veinte años.</div>"
+     },
+     {
+      "c": "white",
+      "h": "<div class=\"m\">La familia decidió copiar ese diseño y tejerle una réplica. Hoy Andrea teje junto a su mamá y dos tías en las Tejedoras del Bosque.</div>"
+     },
+     {
+      "c": "ink",
+      "h": "<div class=\"qt\">«Éramos tejedoras, yo desde mi casa, las otras eran jubiladas. Ahora ese pasatiempo se está volviendo un trabajo».</div><div class=\"gap\"></div><div class=\"s\">Andrea Ignao, en Revista Ya.</div>"
+     },
+     {
+      "c": "blue",
+      "h": "<div class=\"k\">¿Qué oficio de tu familia se está perdiendo?</div><div class=\"gap\"></div><div class=\"m o\">Las que lo mantienen vivo, en la web: link en la bio.</div>"
+     }
+    ],
+    "cap": "Un vestido a crochet apareció después de un temporal.\n\nAndrea Ignao tiene 44 años y vive en Correntoso. Tejía en su casa, en los ratos libres. Un día, ordenando los daños de un temporal, una tía encontró un vestido que la abuela de Andrea le había tejido cuando era niña. La abuela había muerto hacía más de veinte años. La familia decidió copiar ese diseño y tejerle una réplica.\n\nHoy Andrea teje junto a su mamá y dos tías en las Tejedoras del Bosque. «Éramos tejedoras, yo desde mi casa, las otras eran jubiladas. Ahora ese pasatiempo se está volviendo un trabajo», contó a Revista Ya.\n\n¿Qué oficio de tu familia se está perdiendo? Las que lo mantienen vivo, en la web: link en la bio.\n\n#historias #artesania #tejido #Correntoso #MingaSocial"
+   }
+  ],
+  "stories": [
+   {
+    "c": "ink",
+    "h": "<div class=\"k\">¿Quién te enseñó a tejer, coser o cocinar?</div><div class=\"gap\"></div><div class=\"m\">Mi mamá · Mi abuela · Nadie todavía</div>",
+    "note": "Encuesta."
+   },
+   {
+    "c": "cream",
+    "h": "<div class=\"k\">¿Tienes algo hecho a mano que guardes hace años?</div><div class=\"gap\"></div><div class=\"m\">Muéstranos…</div>",
+    "note": "Caja de preguntas; compartir respuestas sin nombres."
+   },
+   {
+    "c": "orange",
+    "h": "<div class=\"k\">Regala algo hecho a mano</div><div class=\"gap\"></div><div class=\"m\">🔗 Dónde comprarle directo a artesanas</div>",
+    "note": "Sticker de enlace a la historia en la web."
+   }
+  ]
+ },
+ {
+  "id": "otra-ruta-2026-12-15",
+  "fecha": "2026-12-15",
+  "dia": "Mar 15 dic",
+  "hl": "Jóvenes",
+  "titulo": "A los 11 años, alguien tiene que estar",
+  "sub": "El Mercurio, Cuerpo A, pág. 2, carta «Responsabilidad penal adolescente», de Camila Merino, alcaldesa de Vitacura, 15 de diciembre de 2026",
+  "tema": "jovenes-y-adolescencia",
+  "subtema": "prevencion-de-riesgos",
+  "publicar": true,
+  "posts": [
+   {
+    "tipo": "La noticia",
+    "slides": [
+     {
+      "c": "ink",
+      "h": "<div class=\"num\">11</div><div class=\"gap\"></div><div class=\"m\">años.</div><div class=\"swipe\">→</div>"
+     },
+     {
+      "c": "cream",
+      "h": "<div class=\"m\">Es la edad promedio en que comete su primer delito un joven que después termina en el sistema de justicia juvenil.</div><div class=\"gap\"></div><div class=\"s\">Proyecto Vidas Reclutables, Centro de Estudios Justicia y Sociedad UC, 2026.</div>"
+     },
+     {
+      "c": "photo",
+      "h": "<div class=\"k\">No empiezan con una banda. Empiezan en la plaza, con los amigos del barrio.</div>",
+      "img": "https://images.pexels.com/photos/7041534/pexels-photo-7041534.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "pos": "50% 40%",
+      "tint": 1
+     },
+     {
+      "c": "white",
+      "h": "<div class=\"num\">49%</div><div class=\"gap\"></div><div class=\"m\">cometió su primer delito con amigos del barrio. Solo el 3%, con una banda organizada.</div><div class=\"gap\"></div><div class=\"s\">Vidas Reclutables, UC, según Emol.</div>"
+     },
+     {
+      "c": "ink",
+      "h": "<div class=\"k\">Lo que los saca:</div><div class=\"gap\"></div><div class=\"m\">un trabajo, ser papá o mamá, el cansancio de la violencia.</div><div class=\"gap\"></div><div class=\"s\">Puntos de inflexión que identificó el mismo estudio.</div>"
+     },
+     {
+      "c": "orange",
+      "h": "<div class=\"eb\">Haz esto hoy</div><div class=\"m\">Hazte socio de una fundación que acompaña a jóvenes a salir del delito.</div>"
+     },
+     {
+      "c": "blue",
+      "h": "<div class=\"k\">Nadie se sale solo.</div><div class=\"gap\"></div><div class=\"m o\">En la web están las fundaciones que los acompañan: link en la bio.</div>"
+     }
+    ],
+    "cap": "11 años.\n\nEs la edad promedio en que comete su primer delito un joven que después termina en el sistema de justicia juvenil, según el proyecto Vidas Reclutables del Centro de Estudios Justicia y Sociedad UC.\n\nNo empiezan con una banda. El 49% cometió su primer delito con amigos del barrio; solo el 3%, con una banda organizada. Y lo que los saca, según el mismo estudio, son cosas muy concretas: un trabajo, ser papá o mamá, el cansancio frente a la violencia.\n\nHaz esto hoy: hazte socio de una fundación que acompaña a jóvenes a salir del delito.\n\nNadie se sale solo. En la web están las fundaciones que los acompañan: link en la bio.\n\n#jovenes #segundaoportunidad #reinsercion #prevencion #MingaSocial"
+   },
+   {
+    "tipo": "Quién lo está haciendo",
+    "slides": [
+     {
+      "c": "photo",
+      "h": "<div class=\"eb\">Quién lo está haciendo</div><div class=\"k\">Empezó como un voluntariado. Hoy le busca trabajo a jóvenes que salen del sistema.</div><div class=\"swipe\">→</div>",
+      "img": "https://images.pexels.com/photos/8829873/pexels-photo-8829873.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "pos": "50% 45%",
+      "tint": 1
+     },
+     {
+      "c": "ink",
+      "h": "<div class=\"s\">2010</div><div class=\"gap\"></div><div class=\"m\">Un grupo de voluntarios empieza a trabajar con jóvenes del Sename. Al año siguiente nace la Fundación Proyecto B.</div>"
+     },
+     {
+      "c": "cream",
+      "h": "<div class=\"m\">Los preparan para trabajar, los conectan con empresas y los acompañan en los primeros meses de empleo, que es cuando más fácil se cae.</div>"
+     },
+     {
+      "c": "white",
+      "h": "<div class=\"num\">10%</div><div class=\"gap\"></div><div class=\"m\">de los jóvenes que pasaron por su programa volvió a delinquir, según la fundación. El promedio nacional que cita es 36%.</div><div class=\"gap\"></div><div class=\"s\">Julio Cifuentes, director de Proyecto B, en CNN Chile, 2025.</div>"
+     },
+     {
+      "c": "ink",
+      "h": "<div class=\"k\">«Sabemos qué funciona, pero no lo estamos haciendo a la escala que se requiere».</div><div class=\"gap\"></div><div class=\"s\">Julio Cifuentes, en CNN Chile.</div>"
+     },
+     {
+      "c": "blue",
+      "h": "<div class=\"k\">Se puede ser socio, donar o, si tienes una empresa, abrir un puesto de trabajo.</div><div class=\"gap\"></div><div class=\"m o\">Cómo sumarte: link en la bio.</div>"
+     }
+    ],
+    "cap": "Empezó como un voluntariado. Hoy le busca trabajo a jóvenes que salen del sistema.\n\nEn 2010, un grupo de voluntarios empezó a trabajar con jóvenes del Sename. Al año siguiente nació la Fundación Proyecto B. Los preparan para trabajar, los conectan con empresas y los acompañan en los primeros meses de empleo, que es cuando más fácil se cae.\n\nSegún la fundación, el 10% de los jóvenes que pasaron por su programa volvió a delinquir; el promedio nacional que cita es 36%. «Sabemos qué funciona, pero no lo estamos haciendo a la escala que se requiere», dijo su director, Julio Cifuentes, en CNN Chile.\n\nSe puede ser socio, donar o, si tienes una empresa, abrir un puesto de trabajo. Cómo sumarte: link en la bio.\n\n#ProyectoB #segundaoportunidad #jovenes #empleo #MingaSocial"
+   },
+   {
+    "tipo": "Una historia",
+    "slides": [
+     {
+      "c": "photo",
+      "h": "<div class=\"eb\">Una historia</div><div class=\"k\">«Adivinen qué».</div><div class=\"swipe\">→</div>",
+      "img": "https://images.pexels.com/photos/6175706/pexels-photo-6175706.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "pos": "50% 40%",
+      "tint": 1
+     },
+     {
+      "c": "ink",
+      "h": "<div class=\"m\">A los 6 años, Christian se fue a vivir con sus abuelos: sus papás cayeron presos.</div>"
+     },
+     {
+      "c": "cream",
+      "h": "<div class=\"m\">A los 12 dejó el colegio y empezó a robar para ayudar a su familia. A los 17 lo detuvieron y lo enviaron a un centro del Sename.</div>"
+     },
+     {
+      "c": "white",
+      "h": "<div class=\"m\">Ahí lo conoció la Fundación Proyecto B. Lo preparó, le buscó un trabajo y lo acompañó. Mientras trabaja, termina la enseñanza media.</div>"
+     },
+     {
+      "c": "ink",
+      "h": "<div class=\"qt\">«Ahora tengo 19 años y, adivinen qué, entré a trabajar a la media constructora».</div><div class=\"gap\"></div><div class=\"s\">Christian, en el sitio del Sename, 2020.</div>"
+     },
+     {
+      "c": "blue",
+      "h": "<div class=\"k\">Detrás de cada «adivinen qué», alguien abrió una puerta.</div><div class=\"gap\"></div><div class=\"m o\">Quiénes las están abriendo, en la web: link en la bio.</div>"
+     }
+    ],
+    "cap": "«Adivinen qué».\n\nA los 6 años, Christian se fue a vivir con sus abuelos: sus papás cayeron presos. A los 12 dejó el colegio y empezó a robar para ayudar a su familia. A los 17 lo detuvieron y lo enviaron a un centro del Sename.\n\nAhí lo conoció la Fundación Proyecto B. Lo preparó, le buscó un trabajo y lo acompañó. «Ahora tengo 19 años y, adivinen qué, entré a trabajar a la media constructora», contó en 2020, mientras terminaba la enseñanza media.\n\nDetrás de cada «adivinen qué», alguien abrió una puerta. Quiénes las están abriendo, en la web: link en la bio.\n\n#historias #segundaoportunidad #jovenes #ProyectoB #MingaSocial"
+   }
+  ],
+  "stories": [
+   {
+    "c": "ink",
+    "h": "<div class=\"k\">¿Contratarías a un joven que cumplió una condena?</div><div class=\"gap\"></div><div class=\"m\">Sí · Depende · No sé</div>",
+    "note": "Encuesta."
+   },
+   {
+    "c": "cream",
+    "h": "<div class=\"k\">¿Quién fue el adulto que creyó en ti cuando tenías 14?</div><div class=\"gap\"></div><div class=\"m\">Cuéntanos…</div>",
+    "note": "Caja de preguntas; compartir respuestas sin nombres."
+   },
+   {
+    "c": "orange",
+    "h": "<div class=\"k\">Nadie se sale solo</div><div class=\"gap\"></div><div class=\"m\">🔗 Fundaciones que acompañan a jóvenes</div>",
+    "note": "Sticker de enlace a la historia en la web."
+   }
+  ]
  }
 ];
 const ICONS = `<svg viewBox="0 0 24 24"><path d="M12 21s-7.5-4.6-9.3-9.2C1.4 8.3 3.6 5 7 5c2 0 3.4 1.1 5 3 1.6-1.9 3-3 5-3 3.4 0 5.6 3.3 4.3 6.8C19.5 16.4 12 21 12 21z"/></svg><svg viewBox="0 0 24 24"><path d="M20.5 12a8.5 8.5 0 1 1-3.6-7l3.6-1-1 3.6A8.4 8.4 0 0 1 20.5 12z"/></svg><svg viewBox="0 0 24 24"><path d="M21 3 10 14M21 3l-7 18-4-7-7-4 18-7z"/></svg><svg class="save" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-5-6 5z"/></svg>`;

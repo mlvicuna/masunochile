@@ -47,6 +47,10 @@
     ],
     /* Desafíos en preparación: una foto para su baldosa en la página del área. */
     'soledad-adolescentes': [P('29765590', '50% 35%', 'Una niña camina sola al colegio con su mochila')],
+    'ciberacoso': [U('1477773265277-18890e138cfe', '50% 50%', 'Un niño sentado solo en una escalera mira su celular')],
+    'abuso-en-linea': [U('1778097106215-29eb1d87a01f', '50% 45%', 'Un niño mira una tableta en una pieza a oscuras')],
+    'contenido-temprano': [U('1771185716729-721013147a15', '50% 40%', 'Un niño concentrado en una tableta')],
+    'ia-ninez': [U('1759646827278-27c5733e0cee', '50% 50%', 'Las manos de un niño escriben en el teclado de un computador')],
     'desercion': [P('33940741', '50% 40%', 'Una persona estudia de noche con una lámpara')],
     'neurodivergencias': [U('1494451930944-8998635c2123', '50% 40%', 'Una madre junta su cara con la de su hijo')],
     'suicidio': [P('20459084', '50% 35%', 'Dos personas conversan sentadas a una mesa')],

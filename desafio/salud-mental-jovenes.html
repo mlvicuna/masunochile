@@ -122,11 +122,22 @@ blockquote footer{font:500 14px/1.45 var(--f-ui); color:var(--gris)}
 .notas h2{font-size:20px; margin-bottom:16px}
 .notas ol{padding-left:22px; margin:0}
 .notas li{margin-bottom:8px}
-@media (max-width:640px){body{font-size:18px} .nav{gap:16px; font-size:14px} .nav .nb{display:none} figure.foto{padding:0} figure.foto figcaption{padding:0 22px} .barras{height:150px}}
+@media (max-width:640px){body{font-size:18px} .nav{gap:16px; font-size:14px} .nav .nb{display:none} .barra{flex-wrap:wrap; row-gap:12px} .nav{width:100%; justify-content:space-between} figure.foto{padding:0} figure.foto figcaption{padding:0 22px} .barras{height:150px}}
+
+.relacionados{margin:56px 0 0; padding:22px 0 18px; border-top:2px solid var(--negro)}
+.relacionados+.indice{margin-top:28px}
+.relacionados p{margin:0 0 10px; font:italic 400 18px/1.2 var(--f-texto); color:var(--gris)}
+.relacionados ul{list-style:none; margin:0; padding:0; columns:2; column-gap:28px}
+.relacionados li{font:600 16px/1.35 var(--f-ui); padding:5px 0; break-inside:avoid}
+.relacionados a{text-decoration:none}
+.relacionados a:hover{text-decoration:underline}
+.relacionados small{font:500 13px/1 var(--f-ui); color:var(--gris)}
+.puerta a[data-prep] i::after{content:"  En preparación"; font:500 13px/1 var(--f-ui); color:var(--gris)}
+@media (max-width:560px){.relacionados ul{columns:1}}
 </style>
 </head>
 <body>
-<header class="barra"><a class="marca" href="../#/">Minga Social</a><nav class="nav"><a href="../#/temas">Desafíos</a><a href="../#/noticias">Noticias</a><a class="nb" href="../#/buscar">Buscar</a></nav></header>
+<header class="barra"><a class="marca" href="../#/">Minga Social</a><nav class="nav"><a href="../#/temas">Desafíos</a><a href="../#/noticias">Noticias</a><a href="../organizaciones.html">Organizaciones</a><a class="nb" href="../#/buscar">Buscar</a></nav></header>
 
 <main>
 <div class="col cab">
@@ -139,6 +150,7 @@ blockquote footer{font:500 14px/1.45 var(--f-ui); color:var(--gris)}
 <figure class="foto"><img src="https://images.unsplash.com/photo-1553013605-04db0a7a7cb3?w=1800&q=72&auto=format&fit=crop" style="object-position:50% 30%" alt="Joven pensativa, apoyada en un muro"><figcaption>Las adolescentes tienen casi el doble de síntomas que los adolescentes hombres.</figcaption></figure>
 
 <div class="col">
+  <nav class="relacionados" aria-label="Desafíos relacionados"><p>Desafíos relacionados</p><ul><li><a href="soledad-adolescentes.html">Soledad en adolescentes</a></li><li><a href="pantallas.html">Pantallas y redes en la niñez</a></li><li><a href="convivencia-escolar.html">Convivencia escolar</a></li><li><a href="../#/tema/suicidio">Suicidio y prevención</a> <small>en preparación</small></li><li><a href="../#/tema/ciberacoso">Ciberacoso</a> <small>en preparación</small></li></ul></nav>
   <nav class="indice" aria-label="En este desafío"><p>En este desafío</p><ol>
     <li><a href="#p1">Lo que está pasando</a></li>
     <li><a href="#p2">Por qué también es asunto tuyo</a></li>

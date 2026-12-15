@@ -146,3 +146,8 @@
 }
 @media (max-width:640px){.ini2 .i2-ini-foto .i2-frase{font-size:24px}
 }
+.ini2 .i2-b-coral .i2-ancho{text-align:center}
+.ini2 .i2-b-coral .i2-grande,.ini2 .i2-b-coral .i2-banda-txt{margin-left:auto; margin-right:auto}
+.ini2 .i2-b-coral.i2-b-foto{background:linear-gradient(rgba(10,20,10,.5),rgba(10,20,10,.5)),url(https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?w=2000&q=75&auto=format&fit=crop) center 60%/cover; color:#fff}
+.ini2 .i2-b-coral.i2-b-foto .i2-banda-txt{color:#fff}
+.ini2 .i2-fuente{font:600 15px/1.4 var(--f-ui); color:var(--tinta-2,#5b5750); margin:-4px 0 18px}

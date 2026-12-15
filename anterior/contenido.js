@@ -1,6 +1,490 @@
-window.MU_EXTRA={"areas": {"ninez": {"img": "https://images.unsplash.com/photo-1604823981611-de758faeee43?w=1200&q=75&auto=format&fit=crop", "frase": "Que cada niño crezca con un adulto que esté ahí.", "acc": [{"t": "hoy", "x": "Averigua cómo se postula para ser familia de acogida y compártelo con alguien que podría."}, {"t": "mes", "x": "Junta ropa, útiles o un regalo de Navidad para una residencia, a través de una fundación."}, {"t": "semana", "x": "Acompaña como voluntario, siempre al mismo niño, en un programa serio de mentoría."}, {"t": "oficio", "x": "Postula para ser familia de acogida."}]}, "mayores": {"img": "https://images.unsplash.com/photo-1764173039543-f9f197744e1b?w=1200&q=75&auto=format&fit=crop", "frase": "Contra la soledad, más encuentros.", "acc": [{"t": "hoy", "x": "Llama a una persona mayor que vive sola. Una conversación cambia el día."}, {"t": "mes", "x": "Visita un club de adulto mayor o una residencia de tu comuna con una actividad."}, {"t": "semana", "x": "Hazte voluntario de acompañamiento telefónico o presencial."}, {"t": "oficio", "x": "Enseña a usar el celular o internet a un grupo de personas mayores."}]}, "discapacidad": {"img": "https://images.unsplash.com/photo-1569937703691-0f9b8cf21a25?w=1200&q=75&auto=format&fit=crop", "frase": "Un país donde todos caben.", "acc": [{"t": "hoy", "x": "Revisa si tu negocio, tu edificio o tu evento es accesible para alguien en silla de ruedas."}, {"t": "mes", "x": "Participa en una actividad deportiva o cultural inclusiva como voluntario."}, {"t": "semana", "x": "Acompaña a una familia que cuida a una persona con discapacidad."}, {"t": "oficio", "x": "Abre una práctica o un puesto de trabajo a una persona con discapacidad."}]}, "salud": {"img": "https://images.unsplash.com/photo-1573497620053-ea5300f94f21?w=1200&q=75&auto=format&fit=crop", "frase": "Acompañar a quien lo está pasando mal.", "acc": [{"t": "hoy", "x": "Escríbele a alguien que sabes que lo está pasando mal. Solo pregunta cómo está."}, {"t": "mes", "x": "Dona sangre en el banco de sangre más cercano."}, {"t": "semana", "x": "Fórmate en primeros auxilios psicológicos y súmate a una línea de acompañamiento."}, {"t": "oficio", "x": "Ofrece horas profesionales a una fundación de salud mental o de rehabilitación."}]}, "educacion": {"img": "https://images.unsplash.com/photo-1758525861586-1c8c8e424dc8?w=1200&q=75&auto=format&fit=crop", "frase": "Leer, aprender y no dejar la escuela.", "acc": [{"t": "hoy", "x": "Lee un cuento en voz alta con un niño cercano."}, {"t": "mes", "x": "Dona libros en buen estado a una biblioteca comunitaria o escolar."}, {"t": "semana", "x": "Hazte tutor voluntario de lectura o matemáticas."}, {"t": "oficio", "x": "Comparte tu profesión en una charla de orientación vocacional en un liceo."}]}, "mujeres": {"img": "https://images.unsplash.com/photo-1765307639918-a99f7f3d9f75?w=1200&q=75&auto=format&fit=crop", "frase": "Autonomía, liderazgo y vidas libres de violencia.", "acc": [{"t": "hoy", "x": "Guarda y comparte el Fono 1455, de orientación en violencia contra la mujer."}, {"t": "mes", "x": "Apoya a una emprendedora de tu barrio comprando y recomendando."}, {"t": "semana", "x": "Hazte mentora de una mujer que vuelve a trabajar."}, {"t": "oficio", "x": "Ofrece orientación legal o psicológica a través de una fundación."}]}, "pobreza": {"img": "https://images.unsplash.com/photo-1781785273371-a959f34bfab0?w=1200&q=75&auto=format&fit=crop", "frase": "Barrios, campamentos, agua y comunidades rurales.", "acc": [{"t": "hoy", "x": "Compra directo a un productor o emprendedor de tu barrio o de una zona rural de tu región."}, {"t": "mes", "x": "Súmate a una construcción, una colecta o una jornada de trabajo con una organización de vivienda."}, {"t": "semana", "x": "Hazte voluntario estable en un comedor, un campamento o un programa de barrio."}, {"t": "oficio", "x": "Ofrece tu profesión: asesoría legal, arquitectura, contabilidad o salud para comités y juntas de vecinos."}]}, "trabajo": {"img": "https://images.unsplash.com/photo-1687422810663-c316494f725a?w=1200&q=75&auto=format&fit=crop", "frase": "Oficios, emprendimiento e inclusión laboral.", "acc": [{"t": "hoy", "x": "Comparte una oferta de trabajo con alguien que lo está buscando."}, {"t": "mes", "x": "Compra a un microemprendedor de tu barrio y recomiéndalo."}, {"t": "semana", "x": "Hazte mentor de un emprendedor con un programa de voluntariado profesional."}, {"t": "oficio", "x": "Enseña tu oficio en un taller de capacitación."}]}, "migrantes": {"img": "https://images.unsplash.com/photo-1770982699171-4422e81f4f02?w=1200&q=75&auto=format&fit=crop", "frase": "Acoger, integrar, convivir.", "acc": [{"t": "hoy", "x": "Saluda por su nombre a un vecino migrante y pregúntale de dónde viene."}, {"t": "mes", "x": "Dona ropa de abrigo o útiles a una organización que recibe migrantes."}, {"t": "semana", "x": "Hazte voluntario en clases de español o en orientación de trámites."}, {"t": "oficio", "x": "Ofrece asesoría legal, laboral o de salud a familias migrantes."}]}, "adicciones": {"img": "https://images.unsplash.com/photo-1565340419825-cd1ac212cbce?w=1200&q=75&auto=format&fit=crop", "frase": "Acompañar la recuperación, sin juicio.", "acc": [{"t": "hoy", "x": "Escríbele a alguien que sabes que lo está pasando mal. Solo pregunta cómo está."}, {"t": "mes", "x": "Dona sangre en el banco de sangre más cercano."}, {"t": "semana", "x": "Fórmate en primeros auxilios psicológicos y súmate a una línea de acompañamiento."}, {"t": "oficio", "x": "Ofrece horas profesionales a una fundación de salud mental o de rehabilitación."}]}, "ambiente": {"img": "https://images.unsplash.com/photo-1772171838855-96e0e49438fc?w=1200&q=75&auto=format&fit=crop", "frase": "Agua, naturaleza y emergencias.", "acc": [{"t": "hoy", "x": "Despeja 2 metros alrededor de tu casa: hojas secas, leña y bidones lejos de las paredes."}, {"t": "mes", "x": "Súmate a una limpieza de playa, cerro o río."}, {"t": "semana", "x": "Participa en una huerta comunitaria o un punto limpio de tu comuna."}, {"t": "oficio", "x": "Ayuda a organizar a tu junta de vecinos para prevenir incendios."}]}, "reinsercion": {"img": "https://images.unsplash.com/photo-1586726370832-3440a511e479?w=1200&q=75&auto=format&fit=crop", "frase": "Segundas oportunidades y apoyo a víctimas.", "acc": [{"t": "hoy", "x": "Infórmate de cómo funciona la reinserción en Chile. Los prejuicios también cierran puertas."}, {"t": "mes", "x": "Dona libros a una biblioteca penitenciaria a través de una fundación."}, {"t": "semana", "x": "Hazte voluntario en un programa de acompañamiento a personas que salen de la cárcel."}, {"t": "oficio", "x": "Contrata o capacita a una persona en proceso de reinserción."}]}}, "tiempos": [{"k": "hoy", "t": "Hoy, en 5 minutos"}, {"k": "mes", "t": "Una vez al mes"}, {"k": "semana", "t": "Todas las semanas"}, {"k": "oficio", "t": "Con mi profesión"}], "hoy": {"residencias": "Averigua cómo se postula para ser familia de acogida. Aunque no sea para ti, compártelo con alguien que podría.", "sala-cuna": "Pregunta en tu trabajo, tu curso o tu edificio quién tiene hijos chicos y con quién los deja. Puede que alguien necesite una mano.", "pobreza-territorial": "Compra algo hecho por un productor o artesano de una zona rural de tu región, directo y sin intermediarios. Y pregúntale cómo se vive allá.", "redes-sociales": "Esta noche, pregúntale a un niño o adolescente cercano qué es lo que más le gusta y lo que menos le gusta de las redes. Y escucha, sin retar."}, "foco": {"1789441011641-62a633902cea": "50% 85%", "1695556746253-ab635cedac50": "50% 15%", "1670251684279-67cc41b1758c": "60% 25%", "1778098678756-e761c9df9938": "62% 40%", "1616286608358-0e1b143f7d2f": "55% 30%", "1761839257647-df30867afd54": "50% 35%", "1758270704763-22072a90d3b6": "50% 45%", "1573496546038-82f9c39f6365": "50% 45%", "1765648684555-de2d0f6af467": "60% 40%", "1603129473525-4cd6f36fe057": "50% 25%", "1505685679686-2490cab6217d": "75% 30%", "1592381499682-33cee994fedd": "50% 55%", "1759852692971-a2abc6799cbd": "35% 15%", "1581726707445-75cbe4efc586": "55% 40%", "1486887396153-fa416526c108": "50% 55%", "1791318554903-cc1ef4931528": "50% 35%", "1577896850561-dc005e5b5689": "50% 35%", "1600104197373-c07cc35e4f61": "90% 55%", "1753164597612-5e71b83fda91": "40% 40%", "1687293233471-187c8df1beef": "55% 35%", "1491841550275-ad7854e35ca6": "30% 55%", "1758691031958-29541f3207a5": "55% 30%", "1532789339108-2ebc484efbf1": "50% 40%", "1638776156474-9b989930d62d": "50% 70%", "1759272548449-7b689a81c8fb": "45% 35%", "1507537362848-9c7e70b7b5c1": "50% 40%", "1597056161974-458b172dac56": "72% 85%", "1520127877998-122c33e8eb38": "50% 35%", "1761839262867-af53d08b0eb5": "50% 45%", "1770564512417-2b903f44ab93": "50% 40%", "1578645096265-51bee68d32c1": "50% 50%", "1648221350871-e3ae3c8d0f58": "50% 45%", "1756982477661-107a1c72c8fd": "50% 40%", "1763478868195-1c61e84a6949": "60% 22%", "1667318993180-edfa9748fe42": "45% 22%", "1641867943064-51eb03c560b8": "50% 40%", "1604823981611-de758faeee43": "50% 30%", "1764173039543-f9f197744e1b": "50% 35%", "1569937703691-0f9b8cf21a25": "50% 35%", "1573497620053-ea5300f94f21": "50% 35%", "1758525861586-1c8c8e424dc8": "50% 30%", "1765307639918-a99f7f3d9f75": "50% 35%", "1687422810663-c316494f725a": "55% 40%", "1758599668429-121d54188b9c": "70% 30%", "1790008882005-6ea2c9b7e75a": "60% 45%", "1758274252296-a63b1d7d4bb8": "50% 40%", "1607748862156-7c548e7e98f4": "50% 30%", "1758599668178-d9716bbda9d5": "50% 30%", "1761839256545-4268b03606c0": "65% 35%", "1544928938-6852c1925194": "50% 22%", "1770096679916-2cd9c720d400": "40% 40%", "1772249541673-237a516d5c5e": "50% 65%", "1776267034802-0f5c5a0b1807": "50% 75%", "1626073738443-f69ddf7cf8fb": "50% 50%", "1614338577197-5812cb856df7": "50% 60%", "1660796334912-8ce8e9c2cff0": "45% 50%", "1758525226653-490405551ce9": "60% 50%", "1556488450-afb93ae98ac6": "50% 25%", "1758685733897-80154016629f": "15% 95%", "1600101829065-d91f0d9c200b": "50% 85%", "1769353086138-19ee65291a04": "40% 40%", "1758525747620-00284612bffc": "50% 20%", "1759354848721-e23a7f51305d": "50% 30%", "1777846880906-7fed39eef24f": "40% 5%", "1563062067-7700e1d9ae1d": "75% 40%", "1730127730383-ace76bc55d16": "60% 45%", "1559061542-7f9ef5f51b62": "30% 40%", "1787281587844-4a4d5f03d4de": "40% 40%", "1745265797426-8db5c22cf9e3": "50% 30%", "19894924": "50% 55%", "19894926": "50% 55%", "37276554": "45% 40%", "1778098682395-72ef2bcd0f50": "50% 55%", "1778098684640-4d5d959acbe2": "50% 60%", "13465573": "40% 75%", "18075662": "50% 50%", "41001189": "50% 45%", "8342278": "60% 40%", "20459084": "50% 40%", "1778098684034-67f3437781d4": "50% 60%", "1778098681471-ec432e0cf4db": "60% 60%", "6957113": "50% 30%", "7659543": "50% 35%", "7176137": "50% 40%", "10029828": "50% 35%", "7516571": "60% 30%", "10029310": "50% 35%", "34185205": "40% 35%", "34185235": "35% 30%", "11839979": "50% 35%", "6334769": "40% 30%", "6334779": "55% 40%", "5889956": "50% 45%", "7282773": "50% 30%", "38240025": "50% 40%", "37827733": "40% 30%", "37829293": "50% 25%", "37810243": "50% 40%", "40490251": "45% 35%", "3428295": "35% 40%", "19610879": "45% 25%", "2179721": "50% 40%", "33317471": "60% 25%", "6129113": "35% 35%", "19034027": "40% 30%", "29765590": "50% 45%", "33940741": "45% 40%", "35703821": "55% 35%", "37852096": "50% 45%", "4226216": "55% 30%", "7705912": "50% 50%", "40316548": "45% 35%", "6382654": "50% 30%", "8430307": "50% 35%", "3760284": "55% 30%", "3775160": "55% 30%", "7803785": "45% 55%", "5710527": "38% 35%", "7983578": "50% 35%", "8441791": "55% 40%", "19832604": "35% 30%", "19832610": "50% 40%", "6547472": "60% 28%", "7495965": "35% 30%", "6248948": "45% 30%", "7495226": "50% 35%", "3791665": "45% 40%", "7551629": "60% 35%", "7983563": "60% 35%", "7156144": "70% 25%", "19014374": "50% 35%", "37810245": "45% 30%", "37739905": "40% 30%", "37827709": "55% 30%", "5029929": "50% 18%", "37809797": "62% 40%", "13834214": "45% 30%", "3775093": "50% 30%", "8865442": "50% 30%", "6874470": "45% 30%", "3021973": "50% 55%", "6972731": "35% 35%", "14318650": "50% 40%", "7927339": "45% 30%", "6624305": "55% 25%", "31335985": "50% 35%", "9987366": "45% 35%", "5585289": "40% 35%", "6838549": "55% 30%", "6670097": "50% 35%", "6874550": "70% 30%", "8871546": "50% 50%", "39190888": "50% 55%", "771317": "60% 35%", "8197535": "30% 35%", "37707013": "50% 25%", "37827738": "40% 30%", "5212350": "60% 30%", "32881356": "45% 35%", "8821536": "50% 35%", "5880082": "50% 60%", "33958749": "50% 75%", "28296063": "50% 60%", "39244327": "60% 35%", "18197018": "50% 40%", "8385467": "50% 50%", "16107753": "70% 35%", "11581663": "40% 35%", "17315935": "50% 40%", "33312264": "35% 30%", "7551677": "50% 55%", "3934328": "55% 50%", "32435948": "70% 40%", "38316693": "50% 35%", "7291304": "50% 60%", "5036668": "50% 45%", "36652538": "50% 55%", "33683227": "50% 50%", "5579992": "50% 35%", "7329664": "60% 30%", "6788918": "50% 30%", "8517924": "50% 50%", "6958704": "60% 35%", "40297273": "50% 45%", "7901535": "50% 40%", "41562119": "45% 50%", "29873952": "40% 50%", "6157262": "50% 45%", "8091148": "50% 40%", "5413474": "50% 50%", "9127784": "50% 70%"}};
+window.MU_EXTRA={"areas": {"ninez": {"img": "https://images.unsplash.com/photo-1604823981611-de758faeee43?w=1200&q=75&auto=format&fit=crop", "frase": "Que cada niño crezca con un adulto que esté ahí.", "acc": [{"t": "hoy", "x": "Averigua cómo se postula para ser familia de acogida y compártelo con alguien que podría."}, {"t": "mes", "x": "Junta ropa, útiles o un regalo de Navidad para una residencia, a través de una fundación."}, {"t": "semana", "x": "Acompaña como voluntario, siempre al mismo niño, en un programa serio de mentoría."}, {"t": "oficio", "x": "Postula para ser familia de acogida."}]}, "mayores": {"img": "https://images.unsplash.com/photo-1764173039543-f9f197744e1b?w=1200&q=75&auto=format&fit=crop", "frase": "Contra la soledad, más encuentros.", "acc": [{"t": "hoy", "x": "Llama a una persona mayor que vive sola. Una conversación cambia el día."}, {"t": "mes", "x": "Visita un club de adulto mayor o una residencia de tu comuna con una actividad."}, {"t": "semana", "x": "Hazte voluntario de acompañamiento telefónico o presencial."}, {"t": "oficio", "x": "Enseña a usar el celular o internet a un grupo de personas mayores."}]}, "discapacidad": {"img": "https://images.unsplash.com/photo-1569937703691-0f9b8cf21a25?w=1200&q=75&auto=format&fit=crop", "frase": "Un país donde todos caben.", "acc": [{"t": "hoy", "x": "Revisa si tu negocio, tu edificio o tu evento es accesible para alguien en silla de ruedas."}, {"t": "mes", "x": "Participa en una actividad deportiva o cultural inclusiva como voluntario."}, {"t": "semana", "x": "Acompaña a una familia que cuida a una persona con discapacidad."}, {"t": "oficio", "x": "Abre una práctica o un puesto de trabajo a una persona con discapacidad."}]}, "salud": {"img": "https://images.unsplash.com/photo-1573497620053-ea5300f94f21?w=1200&q=75&auto=format&fit=crop", "frase": "Acompañar a quien lo está pasando mal.", "acc": [{"t": "hoy", "x": "Escríbele a alguien que sabes que lo está pasando mal. Solo pregunta cómo está."}, {"t": "mes", "x": "Dona sangre en el banco de sangre más cercano."}, {"t": "semana", "x": "Fórmate en primeros auxilios psicológicos y súmate a una línea de acompañamiento."}, {"t": "oficio", "x": "Ofrece horas profesionales a una fundación de salud mental o de rehabilitación."}]}, "educacion": {"img": "https://images.unsplash.com/photo-1758525861586-1c8c8e424dc8?w=1200&q=75&auto=format&fit=crop", "frase": "Leer, aprender y no dejar la escuela.", "acc": [{"t": "hoy", "x": "Lee un cuento en voz alta con un niño cercano."}, {"t": "mes", "x": "Dona libros en buen estado a una biblioteca comunitaria o escolar."}, {"t": "semana", "x": "Hazte tutor voluntario de lectura o matemáticas."}, {"t": "oficio", "x": "Comparte tu profesión en una charla de orientación vocacional en un liceo."}]}, "mujeres": {"img": "https://images.unsplash.com/photo-1765307639918-a99f7f3d9f75?w=1200&q=75&auto=format&fit=crop", "frase": "Autonomía, liderazgo y vidas libres de violencia.", "acc": [{"t": "hoy", "x": "Guarda y comparte el Fono 1455, de orientación en violencia contra la mujer."}, {"t": "mes", "x": "Apoya a una emprendedora de tu barrio comprando y recomendando."}, {"t": "semana", "x": "Hazte mentora de una mujer que vuelve a trabajar."}, {"t": "oficio", "x": "Ofrece orientación legal o psicológica a través de una fundación."}]}, "pobreza": {"img": "https://images.unsplash.com/photo-1781785273371-a959f34bfab0?w=1200&q=75&auto=format&fit=crop", "frase": "Barrios, campamentos, agua y comunidades rurales.", "acc": [{"t": "hoy", "x": "Compra directo a un productor o emprendedor de tu barrio o de una zona rural de tu región."}, {"t": "mes", "x": "Súmate a una construcción, una colecta o una jornada de trabajo con una organización de vivienda."}, {"t": "semana", "x": "Hazte voluntario estable en un comedor, un campamento o un programa de barrio."}, {"t": "oficio", "x": "Ofrece tu profesión: asesoría legal, arquitectura, contabilidad o salud para comités y juntas de vecinos."}]}, "trabajo": {"img": "https://images.unsplash.com/photo-1687422810663-c316494f725a?w=1200&q=75&auto=format&fit=crop", "frase": "Oficios, emprendimiento e inclusión laboral.", "acc": [{"t": "hoy", "x": "Comparte una oferta de trabajo con alguien que lo está buscando."}, {"t": "mes", "x": "Compra a un microemprendedor de tu barrio y recomiéndalo."}, {"t": "semana", "x": "Hazte mentor de un emprendedor con un programa de voluntariado profesional."}, {"t": "oficio", "x": "Enseña tu oficio en un taller de capacitación."}]}, "migrantes": {"img": "https://images.unsplash.com/photo-1770982699171-4422e81f4f02?w=1200&q=75&auto=format&fit=crop", "frase": "Acoger, integrar, convivir.", "acc": [{"t": "hoy", "x": "Saluda por su nombre a un vecino migrante y pregúntale de dónde viene."}, {"t": "mes", "x": "Dona ropa de abrigo o útiles a una organización que recibe migrantes."}, {"t": "semana", "x": "Hazte voluntario en clases de español o en orientación de trámites."}, {"t": "oficio", "x": "Ofrece asesoría legal, laboral o de salud a familias migrantes."}]}, "adicciones": {"img": "https://images.unsplash.com/photo-1565340419825-cd1ac212cbce?w=1200&q=75&auto=format&fit=crop", "frase": "Acompañar la recuperación, sin juicio.", "acc": [{"t": "hoy", "x": "Escríbele a alguien que sabes que lo está pasando mal. Solo pregunta cómo está."}, {"t": "mes", "x": "Dona sangre en el banco de sangre más cercano."}, {"t": "semana", "x": "Fórmate en primeros auxilios psicológicos y súmate a una línea de acompañamiento."}, {"t": "oficio", "x": "Ofrece horas profesionales a una fundación de salud mental o de rehabilitación."}]}, "ambiente": {"img": "https://images.unsplash.com/photo-1772171838855-96e0e49438fc?w=1200&q=75&auto=format&fit=crop", "frase": "Agua, naturaleza y emergencias.", "acc": [{"t": "hoy", "x": "Despeja 2 metros alrededor de tu casa: hojas secas, leña y bidones lejos de las paredes."}, {"t": "mes", "x": "Súmate a una limpieza de playa, cerro o río."}, {"t": "semana", "x": "Participa en una huerta comunitaria o un punto limpio de tu comuna."}, {"t": "oficio", "x": "Ayuda a organizar a tu junta de vecinos para prevenir incendios."}]}, "reinsercion": {"img": "https://images.unsplash.com/photo-1586726370832-3440a511e479?w=1200&q=75&auto=format&fit=crop", "frase": "Segundas oportunidades y apoyo a víctimas.", "acc": [{"t": "hoy", "x": "Infórmate de cómo funciona la reinserción en Chile. Los prejuicios también cierran puertas."}, {"t": "mes", "x": "Dona libros a una biblioteca penitenciaria a través de una fundación."}, {"t": "semana", "x": "Hazte voluntario en un programa de acompañamiento a personas que salen de la cárcel."}, {"t": "oficio", "x": "Contrata o capacita a una persona en proceso de reinserción."}]}}, "tiempos": [{"k": "hoy", "t": "Hoy, en 5 minutos"}, {"k": "mes", "t": "Una vez al mes"}, {"k": "semana", "t": "Todas las semanas"}, {"k": "oficio", "t": "Con mi profesión"}], "hoy": {"residencias": "Averigua cómo se postula para ser familia de acogida. Aunque no sea para ti, compártelo con alguien que podría.", "sala-cuna": "Pregunta en tu trabajo, tu curso o tu edificio quién tiene hijos chicos y con quién los deja. Puede que alguien necesite una mano.", "pobreza-territorial": "Compra algo hecho por un productor o artesano de una zona rural de tu región, directo y sin intermediarios. Y pregúntale cómo se vive allá.", "redes-sociales": "Esta noche, pregúntale a un niño o adolescente cercano qué es lo que más le gusta y lo que menos le gusta de las redes. Y escucha, sin retar."}, "foco": {"1789441011641-62a633902cea": "50% 85%", "1695556746253-ab635cedac50": "50% 15%", "1670251684279-67cc41b1758c": "60% 25%", "1778098678756-e761c9df9938": "62% 40%", "1616286608358-0e1b143f7d2f": "55% 30%", "1761839257647-df30867afd54": "50% 35%", "1758270704763-22072a90d3b6": "50% 45%", "1573496546038-82f9c39f6365": "50% 45%", "1765648684555-de2d0f6af467": "60% 40%", "1603129473525-4cd6f36fe057": "50% 25%", "1505685679686-2490cab6217d": "75% 30%", "1592381499682-33cee994fedd": "50% 55%", "1759852692971-a2abc6799cbd": "35% 15%", "1581726707445-75cbe4efc586": "55% 40%", "1486887396153-fa416526c108": "50% 55%", "1791318554903-cc1ef4931528": "50% 35%", "1577896850561-dc005e5b5689": "50% 35%", "1600104197373-c07cc35e4f61": "90% 55%", "1753164597612-5e71b83fda91": "40% 40%", "1687293233471-187c8df1beef": "55% 35%", "1491841550275-ad7854e35ca6": "30% 55%", "1758691031958-29541f3207a5": "55% 30%", "1532789339108-2ebc484efbf1": "50% 40%", "1638776156474-9b989930d62d": "50% 70%", "1759272548449-7b689a81c8fb": "45% 35%", "1507537362848-9c7e70b7b5c1": "50% 40%", "1597056161974-458b172dac56": "72% 85%", "1520127877998-122c33e8eb38": "50% 35%", "1761839262867-af53d08b0eb5": "50% 45%", "1770564512417-2b903f44ab93": "50% 40%", "1578645096265-51bee68d32c1": "50% 50%", "1648221350871-e3ae3c8d0f58": "50% 45%", "1756982477661-107a1c72c8fd": "50% 40%", "1763478868195-1c61e84a6949": "60% 22%", "1667318993180-edfa9748fe42": "45% 22%", "1641867943064-51eb03c560b8": "50% 40%", "1604823981611-de758faeee43": "50% 30%", "1764173039543-f9f197744e1b": "50% 35%", "1569937703691-0f9b8cf21a25": "50% 35%", "1573497620053-ea5300f94f21": "50% 35%", "1758525861586-1c8c8e424dc8": "50% 30%", "1765307639918-a99f7f3d9f75": "50% 35%", "1687422810663-c316494f725a": "55% 40%", "1758599668429-121d54188b9c": "70% 30%", "1790008882005-6ea2c9b7e75a": "60% 45%", "1758274252296-a63b1d7d4bb8": "50% 40%", "1607748862156-7c548e7e98f4": "50% 30%", "1758599668178-d9716bbda9d5": "50% 30%", "1761839256545-4268b03606c0": "65% 35%", "1544928938-6852c1925194": "50% 22%", "1770096679916-2cd9c720d400": "40% 40%", "1772249541673-237a516d5c5e": "50% 65%", "1776267034802-0f5c5a0b1807": "50% 75%", "1626073738443-f69ddf7cf8fb": "50% 50%", "1614338577197-5812cb856df7": "50% 60%", "1660796334912-8ce8e9c2cff0": "45% 50%", "1758525226653-490405551ce9": "60% 50%", "1556488450-afb93ae98ac6": "50% 25%", "1758685733897-80154016629f": "15% 95%", "1600101829065-d91f0d9c200b": "50% 85%", "1769353086138-19ee65291a04": "40% 40%", "1758525747620-00284612bffc": "50% 20%", "1759354848721-e23a7f51305d": "50% 30%", "1777846880906-7fed39eef24f": "40% 5%", "1563062067-7700e1d9ae1d": "75% 40%", "1730127730383-ace76bc55d16": "60% 45%", "1559061542-7f9ef5f51b62": "30% 40%", "1787281587844-4a4d5f03d4de": "40% 40%", "1745265797426-8db5c22cf9e3": "50% 30%", "19894924": "50% 55%", "19894926": "50% 55%", "37276554": "45% 40%", "1778098682395-72ef2bcd0f50": "50% 55%", "1778098684640-4d5d959acbe2": "50% 60%", "13465573": "40% 75%", "18075662": "50% 50%", "41001189": "50% 45%", "8342278": "60% 40%", "20459084": "50% 40%", "1778098684034-67f3437781d4": "50% 60%", "1778098681471-ec432e0cf4db": "60% 60%", "6957113": "50% 30%", "7659543": "50% 35%", "7176137": "50% 40%", "10029828": "50% 35%", "7516571": "60% 30%", "10029310": "50% 35%", "34185205": "40% 35%", "34185235": "35% 30%", "11839979": "50% 35%", "6334769": "40% 30%", "6334779": "55% 40%", "5889956": "50% 45%", "7282773": "50% 30%", "38240025": "50% 40%", "37827733": "40% 30%", "37829293": "50% 25%", "37810243": "50% 40%", "40490251": "45% 35%", "3428295": "35% 40%", "19610879": "45% 25%", "2179721": "50% 40%", "33317471": "60% 25%", "6129113": "35% 35%", "19034027": "40% 30%", "29765590": "50% 45%", "33940741": "45% 40%", "35703821": "55% 35%", "37852096": "50% 45%", "4226216": "55% 30%", "7705912": "50% 50%", "40316548": "45% 35%", "6382654": "50% 30%", "8430307": "50% 35%", "3760284": "55% 30%", "3775160": "55% 30%", "7803785": "45% 55%", "5710527": "38% 35%", "7983578": "50% 35%", "8441791": "55% 40%", "19832604": "35% 30%", "19832610": "50% 40%", "6547472": "60% 28%", "7495965": "35% 30%", "6248948": "45% 30%", "7495226": "50% 35%", "3791665": "45% 40%", "7551629": "60% 35%", "7983563": "60% 35%", "7156144": "70% 25%", "19014374": "50% 35%", "37810245": "45% 30%", "37739905": "40% 30%", "37827709": "55% 30%", "5029929": "50% 18%", "37809797": "62% 40%", "13834214": "45% 30%", "3775093": "50% 30%", "8865442": "50% 30%", "6874470": "45% 30%", "3021973": "50% 55%", "6972731": "35% 35%", "14318650": "50% 40%", "7927339": "45% 30%", "6624305": "55% 25%", "31335985": "50% 35%", "9987366": "45% 35%", "5585289": "40% 35%", "6838549": "55% 30%", "6670097": "50% 35%", "6874550": "70% 30%", "8871546": "50% 50%", "39190888": "50% 55%", "771317": "60% 35%", "8197535": "30% 35%", "37707013": "50% 25%", "37827738": "40% 30%", "5212350": "60% 30%", "32881356": "45% 35%", "8821536": "50% 35%", "5880082": "50% 60%", "33958749": "50% 75%", "28296063": "50% 60%", "39244327": "60% 35%", "18197018": "50% 40%", "8385467": "50% 50%", "16107753": "70% 35%", "11581663": "40% 35%", "17315935": "50% 40%", "33312264": "35% 30%", "7551677": "50% 55%", "3934328": "55% 50%", "32435948": "70% 40%", "38316693": "50% 35%", "7291304": "50% 60%", "5036668": "50% 45%", "36652538": "50% 55%", "33683227": "50% 50%", "5579992": "50% 35%", "7329664": "60% 30%", "6788918": "50% 30%", "8517924": "50% 50%", "6958704": "60% 35%", "40297273": "50% 45%", "7901535": "50% 40%", "41562119": "45% 50%", "29873952": "40% 50%", "6157262": "50% 45%", "8091148": "50% 40%", "5413474": "50% 50%", "9127784": "50% 70%", "28625832": "50% 25%", "8829873": "68% 42%", "7041534": "55% 35%", "6175706": "40% 30%", "40003499": "50% 50%", "5585241": "55% 45%"}};
 /* Noticias de la semana (18 y 19 nov 2026): informes, desarrollos web y posts. Generado por build_content.py. */
 window.MU_NEWS=[
+{
+"id": "tejedoras-del-bosque",
+"post": "tejedoras-del-bosque-2026-12-15",
+"fecha": "Martes 15 de diciembre",
+"doc": "261215 Tejedoras del Bosque",
+"area": "mujeres",
+"areas": [
+"mujeres",
+"trabajo",
+"pobreza"
+],
+"kw": [
+"artesanía",
+"mujeres",
+"rural",
+"emprendimiento",
+"oficios",
+"tejido",
+"comunidad",
+"trabajo"
+],
+"titulo": "Cada punto tiene una historia",
+"img": "https://images.pexels.com/photos/28625832/pexels-photo-28625832.jpeg?auto=compress&cs=tinysrgb&w=1600",
+"img2": "https://images.pexels.com/photos/40003499/pexels-photo-40003499.jpeg?auto=compress&cs=tinysrgb&w=1600",
+"img3": "https://images.pexels.com/photos/5585241/pexels-photo-5585241.jpeg?auto=compress&cs=tinysrgb&w=1600",
+"orgs": [
+{
+"n": "Fundación Artesanías de Chile",
+"d": "Red de más de 2.000 artesanas y artesanos de todo Chile, el 84% mujeres y el 78% de zonas rurales. Vende sus piezas en su tienda en línea y en tiendas físicas, y trabaja con comunidades artesanas en todas las regiones. Nacional.",
+"w": "https://artesaniasdechile.cl"
+},
+{
+"n": "Tejedoras del Bosque · Correntoso Artesanas",
+"d": "Agrupación de tejedoras de Correntoso, Río Blanco, El Chingue, Lago Chapo y Hornohuinco, vecinas al Parque Nacional Alerce Andino. Tejen con lana local teñida con plantas, venden en ferias de Puerto Montt y Puerto Varas y reciben encargos. Región de Los Lagos.",
+"w": "https://www.instagram.com/correntosoartesanas/"
+},
+{
+"n": "Fundación Rewilding Chile",
+"d": "Impulsó la formación de las Tejedoras del Bosque junto a Artesanías de Chile y trabaja con las comunidades vecinas a los parques nacionales de la Ruta de los Parques de la Patagonia. Recibe donaciones. Patagonia y Los Lagos.",
+"w": "https://www.rewildingchile.org"
+}
+],
+"bajada": "Detrás de un gorro tejido en el sur de Chile hay una mujer, una familia y un territorio. Por qué la artesanía es trabajo, memoria y vínculo, y por qué comprarle a quien la hace cambia más de lo que parece.",
+"noticia": "Las Tejedoras del Bosque: mujeres de Correntoso convierten un oficio heredado en trabajo",
+"blocks": [
+{
+"k": "p",
+"h": "El 15 de diciembre de 2026, Revista Ya contó la historia de las Tejedoras del Bosque, mujeres de Correntoso y otras localidades vecinas al Parque Nacional Alerce Andino que aprendieron a tejer de niñas, mirando a sus madres y abuelas, y que hoy venden lo que hacen. Una de ellas, Andrea Ignao, lo resumió así: eran tejedoras en su casa o jubiladas, y «ahora ese pasatiempo se está volviendo un trabajo». La pregunta de fondo es por qué un oficio que parecía destinado a perderse puede volver a sostener a una comunidad, y qué papel juega en eso quien compra.",
+"src": "Valentina Cuello Trigo, «Las tejedoras de Correntoso», El Mercurio, Revista Ya, pág. 10, 15 de diciembre de 2026."
+},
+{
+"k": "q",
+"h": "Uno va trascendiendo: cada tejido tiene la historia de una y cada punto es diferente al otro",
+"who": "Caterine Delgado, 76 años, Tejedoras del Bosque, en Revista Ya"
+},
+{
+"k": "h",
+"h": "Un oficio que casi siempre está en manos de mujeres"
+},
+{
+"k": "p",
+"h": "En Chile, la artesanía tiene rostro de mujer rural. La red de la Fundación Artesanías de Chile, que reúne a más de 2.000 artesanas y artesanos de Arica a Magallanes, está formada en un 84% por mujeres; el 95% vive en regiones, el 78% en zonas rurales y el 56% pertenece a un pueblo originario. Son cesteras, tejedoras, alfareras, orfebres: las que guardan técnicas que se aprendieron de generación en generación.",
+"src": "Fundación Artesanías de Chile, sitio institucional, revisado el 15 de diciembre de 2026: https://artesaniasdechile.cl/nosotros/"
+},
+{
+"k": "dato",
+"d": "84%",
+"h": "de la red de artesanas y artesanos de Artesanías de Chile son mujeres.",
+"src": "Fundación Artesanías de Chile, 2026."
+},
+{
+"k": "p",
+"h": "Para muchas de ellas, la artesanía fue durante años algo que se hacía de noche, después del trabajo de la casa o del campo, para la propia familia. Marcela Jiménez, profesora jubilada de Correntoso, tejía después de preparar sus clases. El oficio estaba vivo, pero invisible: no se contaba como trabajo y casi no generaba ingresos.",
+"src": "Revista Ya, 15 de diciembre de 2026."
+},
+{
+"k": "h",
+"h": "De pasatiempo a trabajo: qué cambia"
+},
+{
+"k": "p",
+"h": "Lo que convirtió el tejido de Correntoso en un ingreso no fue solo aprender puntos nuevos. Durante dos años, hasta noviembre de 2024, Fundación Rewilding Chile y Fundación Artesanías de Chile acompañaron al grupo: trabajaron una identidad común, mejoraron la técnica, aprendieron a calcular costos, a vender, a usar redes sociales y a crear una marca. La colección «Tejiendo Bosques», inspirada en el bosque templado y en los diseños de la antigua tienda Puma Verde de Kristine y Douglas Tompkins, se lanzó en noviembre de 2024 en Puerto Varas.",
+"src": "Fundación Rewilding Chile, «Launch of a textile collection inspired by the biodiversity of Alerce Andino National Park», 3 de diciembre de 2024: https://rewildingchile.org/en/news/launch-of-a-textile-collection-inspired-by-the-biodiversity-of-alerce-andino-national-park"
+},
+{
+"k": "p",
+"h": "Hoy venden en ferias de Puerto Montt y Puerto Varas, reciben encargos que a veces son semanales y se organizan para tener tejidos disponibles. Viviana Elgueta, usuaria de Indap, postuló en nombre del grupo a un financiamiento para levantar un banco de lana en Correntoso, donde esperan vender tejidos, ovillos y otros productos locales.",
+"src": "Revista Ya, 15 de diciembre de 2026."
+},
+{
+"k": "p",
+"h": "El mecanismo es simple y poderoso: cuando un oficio encuentra quién lo compre a un precio justo, deja de ser un recuerdo familiar y pasa a ser un ingreso. Y ese ingreso, en zonas rurales donde hay pocas alternativas de trabajo para mujeres mayores o para quienes cuidan la casa, cambia la autonomía de una familia."
+},
+{
+"k": "h",
+"h": "El gran problema: llegar a quien compra"
+},
+{
+"k": "p",
+"h": "La mayoría de las artesanas no tiene problemas para hacer. Su problema es vender. Viven lejos de las ciudades, venden en ferias de temporada o a intermediarios, y casi nunca controlan el precio final. Indap, que en 2022 atendió a 4.852 usuarios del rubro artesanía, estudió los modelos de comercialización del sector y la dificultad de llegar a compradores fuera del territorio.",
+"src": "Indap, «Acciones rubro Artesanías 2018-2022», 2022: https://www.indap.gob.cl/sites/default/files/2022-05/Acciones%20rubro%20Artesan%C3%ADas%202018-2022.pdf; Indap, «Estudio de casos: Modelos actuales de comercialización de las artesanías en Chile», 2024: https://www.indap.gob.cl/sites/default/files/2024-04/Estudio-de-casos-Modelos-actuales-de-comercializacion-de-las-artesanias-en-Chile.pdf"
+},
+{
+"k": "p",
+"h": "Por eso las organizaciones que venden directo, como las tiendas y la venta en línea de Artesanías de Chile o las agrupaciones que se juntan para ir a ferias, importan tanto: acortan la distancia entre quien hace y quien compra. Y por eso cada compra cuenta. Un regalo comprado en un mall pasa por muchas manos antes de llegar a quien lo fabricó; uno comprado a una artesana llega casi entero."
+},
+{
+"k": "h",
+"h": "Más que plata: memoria y comunidad"
+},
+{
+"k": "p",
+"h": "La artesanía no es solo una fuente de ingresos. En Correntoso, el taller de los martes se volvió un punto de encuentro de vecinas, antiguas alumnas y apoderadas, que se siguen juntando aunque terminaron las capacitaciones. Andrea Ignao teje con su mamá y dos tías; cuando una de ellas encontró, después de un temporal, un vestido a crochet que su abuela le había tejido de niña, la familia decidió copiar el diseño y tejerle una réplica. El oficio guarda la memoria de una familia.",
+"src": "Revista Ya, 15 de diciembre de 2026."
+},
+{
+"k": "p",
+"h": "Carolina Oliva, de Artesanías de Chile, que dirigió al grupo, lo dijo así: la iniciativa busca fortalecer el sentido de comunidad a través de oficios arraigados en el territorio, con foco en la identidad, la pertenencia y los ingresos.",
+"src": "Rewilding Chile, 2024 (traducción propia del texto en inglés)."
+},
+{
+"k": "q",
+"h": "Nuestros tejidos son obras de arte",
+"who": "Marcela Jiménez, profesora jubilada, Tejedoras del Bosque, en Revista Ya"
+},
+{
+"k": "h",
+"h": "Por qué el trabajo hecho a mano da sentido"
+},
+{
+"k": "p",
+"h": "El sociólogo Richard Sennett dedicó un libro entero, «El artesano» (2008), a explicar algo que las tejedoras de Correntoso saben por experiencia: el trabajo bien hecho con las manos es una forma de pensar. Quien teje toma decisiones, corrige, aprende de los errores y se reconoce en lo que hace. Para Sennett, ese orgullo por el trabajo bien hecho es una de las fuentes más profundas de dignidad, y la sociedad moderna lo ha ido arrinconando.",
+"src": "Richard Sennett, «El artesano», 2008: https://openlibrary.org/works/OL1870880W"
+},
+{
+"k": "p",
+"h": "Eso explica por qué las artesanas hablan de cómo cambió la forma en que valoran su propio trabajo. Marcela Jiménez dice que ahora mira el parque de otra manera: se fija en los tonos del verde y en las texturas de las hojas que podría llevar a un tejido. Cuando alguien compra y valora lo que hacen, ellas también se ven a sí mismas de otro modo."
+},
+{
+"k": "h",
+"h": "Naturaleza y cultura, juntas"
+},
+{
+"k": "p",
+"h": "La experiencia de Correntoso tiene otro ángulo: une la conservación de la naturaleza con la vida de quienes viven junto a ella. Rewilding Chile trabaja con las comunidades vecinas a los parques nacionales de la Patagonia porque un parque que no deja nada a quienes viven al lado difícilmente se cuida. Carolina Cerda, de esa fundación, recuerda que los turistas no buscan solo paisajes: también quieren conectar con la cultura de un lugar. Un tejido teñido con matico y vendido junto al Alerce Andino es una forma de llevarse algo de ese bosque.",
+"src": "Rewilding Chile, 2024."
+},
+{
+"k": "h",
+"h": "Qué significa para Chile hoy"
+},
+{
+"k": "p",
+"h": "Diciembre es el mes en que más se compra en Chile. Cada año, millones de regalos se eligen entre productos importados que nadie sabe quién hizo. Al mismo tiempo, miles de mujeres en zonas rurales tienen en sus manos un oficio que puede sostener a sus familias si encuentra quién lo valore. La artesanía no resuelve la falta de trabajo en el campo, pero muestra algo que el país suele olvidar: que la riqueza también está en lo que se sabe hacer, y que una compra puede ser una manera de reconocerlo.",
+"src": "Fundación Artesanías de Chile, 2026; Revista Ya, 15 de diciembre de 2026."
+}
+],
+"mas": [
+{
+"tipo": "Video",
+"t": "Identidad hecha a mano: Tejedoras de Chapilca",
+"a": "— NTV Chile",
+"y": "2025, 5 min, en español",
+"d": "La artesana Makarena Urrutia muestra el telar de palo plantado en Chapilca, cerca de Vicuña, una tradición de más de 200 años; es otra comunidad que, como Correntoso, mantiene vivo un oficio heredado.",
+"u": "https://www.youtube.com/watch?v=VJsf-WMg0BM"
+},
+{
+"tipo": "Video",
+"t": "Tejedoras chilotas",
+"a": "— Currículum Nacional, Mineduc",
+"y": "2013, 4 min, en español",
+"d": "El trabajo de una tejedora de Chiloé, paso a paso; ayuda a ver cuánto tiempo y saber hay detrás de una prenda.",
+"u": "https://www.youtube.com/watch?v=4kr-X6NFxTo"
+},
+{
+"tipo": "Video",
+"t": "Cooperativa Tejedoras de Camiña, Tarapacá",
+"a": "— Irpaña Consultores",
+"y": "2020, 1 min",
+"d": "Una cooperativa de tejedoras aymara del norte; muestra que juntarse para vender se repite de un extremo a otro de Chile.",
+"u": "https://www.youtube.com/watch?v=hoeo9be-Cvg"
+},
+{
+"tipo": "Libro",
+"t": "El artesano",
+"a": "— Richard Sennett",
+"y": "2008",
+"d": "Por qué el trabajo hecho a mano da sentido y dignidad a quien lo hace.",
+"u": "https://openlibrary.org/works/OL1870880W"
+},
+{
+"tipo": "Lectura",
+"t": "Artesanas del Bosque, Parque Nacional Alerce Andino",
+"a": "— Fundación Rewilding Chile",
+"y": "2024",
+"d": "El catálogo de la colección de las tejedoras de Correntoso.",
+"u": "https://rewildingchile.org/web/wp-content/uploads/2024/11/catalogo-correntoso-artesanas.pdf"
+},
+{
+"tipo": "Estudio",
+"t": "Estudio de casos: Modelos actuales de comercialización de las artesanías en Chile",
+"a": "— Indap",
+"y": "2024",
+"d": "Cómo venden hoy las artesanas y artesanos y dónde se traban.",
+"u": "https://www.indap.gob.cl/sites/default/files/2024-04/Estudio-de-casos-Modelos-actuales-de-comercializacion-de-las-artesanias-en-Chile.pdf"
+}
+],
+"tags": [
+"#artesania",
+"#hechoamano",
+"#mujeresrurales",
+"#tejido",
+"#regalaconsentido",
+"#historias",
+"#Correntoso",
+"#oficios",
+"#patrimonio",
+"#comerciojusto",
+"#LosLagos"
+],
+"historia": {
+"p": [
+"Andrea Ignao, 44 años, de Correntoso, tejía en su casa en los ratos libres; a su primer hijo le tejió un trajecito de lana. Se sumó a los talleres porque le atrajo «rescatar nuestra historia». Participa junto a su madre y dos tías. Un día, después de un temporal, una de sus tías encontró, ordenando los daños, un vestido a crochet que la abuela de Andrea, muerta hacía más de veinte años, le había tejido cuando era niña. La familia decidió recuperar ese diseño y tejer una réplica. «Nunca pensamos que íbamos a llegar a este momento, porque nosotros éramos tejedoras, yo desde mi casa, las otras eran jubiladas, entonces era un pasatiempo. Y ahora ese pasatiempo se está volviendo un trabajo»."
+],
+"src": "Valentina Cuello Trigo, «Las tejedoras de Correntoso», El Mercurio, Revista Ya, pág. 10, 15 de diciembre de 2026.",
+"extra": ""
+},
+"ideas": [
+"Regala algo hecho a mano por una artesana.",
+"Pregunta quién hizo lo que compras y cuéntalo.",
+"En tus vacaciones, compra en la feria local.",
+"Encarga los regalos de tu trabajo a artesanas."
+],
+"quePaso": [
+"Revista Ya de El Mercurio publicó el 15 de diciembre de 2026 un reportaje sobre las Tejedoras del Bosque, una agrupación de mujeres de Correntoso, Río Blanco, El Chingue, Lago Chapo y Hornohuinco, localidades vecinas al Parque Nacional Alerce Andino (Región de Los Lagos). Nació como una iniciativa de Fundación Rewilding Chile con Fundación Artesanías de Chile para recuperar y perfeccionar técnicas textiles, con inspiración en el bosque y en los diseños de Puma Verde, la marca que impulsaron Kristine y Douglas Tompkins en los años noventa. El reportaje cuenta las historias de Marcela Jiménez (68, profesora jubilada), Caterine Delgado (76), Andrea Ignao (44) y Viviana Elgueta, que aprendieron a tejer de niñas con sus madres, abuelas y hermanas.",
+"Lo que era un pasatiempo nocturno se volvió un ingreso: venden en ferias de Puerto Montt y Puerto Varas, reciben encargos casi semanales y se siguen juntando cada martes, aunque terminaron las capacitaciones. Tiñen la lana con plantas del lugar (matico, rabal) y usan lana de productoras locales. Viviana Elgueta, usuaria de Indap, postuló en nombre del grupo a un financiamiento para construir un banco de lana en Correntoso, donde esperan vender sus tejidos y ovillos; ya está construido, pero aún no se inaugura."
+],
+"origen": "El Mercurio, Revista Ya, pág. 10, «Las tejedoras de Correntoso», por Valentina Cuello Trigo, 15 de diciembre de 2026 (anunciado en la portada del cuerpo A). Fundación Rewilding Chile, «Launch of a textile collection inspired by the biodiversity of Alerce Andino National Park», 3 de diciembre de 2024: https://rewildingchile.org/en/news/launch-of-a-textile-collection-inspired-by-the-biodiversity-of-alerce-andino-national-park",
+"iso": "2026-12-15"
+},
+{
+"id": "otra-ruta",
+"post": "otra-ruta-2026-12-15",
+"fecha": "Martes 15 de diciembre",
+"doc": "261215 Otra ruta",
+"area": "reinsercion",
+"areas": [
+"reinsercion",
+"ninez",
+"educacion"
+],
+"kw": [
+"jóvenes",
+"adolescentes",
+"reinserción",
+"prevención",
+"delito",
+"empleo",
+"reingreso",
+"escuela"
+],
+"titulo": "A los 11 años, alguien tiene que estar",
+"img": "https://images.pexels.com/photos/8829873/pexels-photo-8829873.jpeg?auto=compress&cs=tinysrgb&w=1600",
+"img2": "https://images.pexels.com/photos/7041534/pexels-photo-7041534.jpeg?auto=compress&cs=tinysrgb&w=1600",
+"img3": "https://images.pexels.com/photos/6175706/pexels-photo-6175706.jpeg?auto=compress&cs=tinysrgb&w=1600",
+"orgs": [
+{
+"n": "Fundación Proyecto B",
+"d": "Desde 2011 prepara para el trabajo a jóvenes del sistema de justicia juvenil y de protección, los conecta con empresas y los acompaña en sus primeros meses de empleo; tiene escuelas de oficios y talleres en centros de internación. Se puede ser socio, donar o abrir puestos de trabajo. Región Metropolitana y Tarapacá.",
+"w": "https://proyectob.cl",
+"e": "contacto@proyectob.cl"
+},
+{
+"n": "Fundación Paternitas",
+"d": "Desde 1991 trabaja para romper el círculo de la delincuencia: prevención temprana con cuidadores de niños y adolescentes en comunidades vulnerables, rehabilitación de adicciones y reinserción laboral. Recibe socios y donaciones. Región Metropolitana.",
+"w": "https://www.paternitas.cl"
+},
+{
+"n": "Fundación Súmate",
+"d": "Del Hogar de Cristo. Escuelas y aulas de reingreso para niños y jóvenes que dejaron el colegio, en 16 comunas de siete regiones. La expulsión escolar es una de las puertas de entrada al delito.",
+"w": "https://www.hogardecristo.cl/sumate/"
+},
+{
+"n": "Fundación San Carlos de Maipo",
+"d": "Desarrolla y evalúa programas de prevención basados en evidencia para niños y adolescentes en riesgo, y aporta estudios sobre trayectorias delictuales tempranas. Nacional.",
+"w": "https://www.fsancarlos.cl"
+}
+],
+"bajada": "Casi nunca empieza con una banda: empieza en la plaza, a los 11 años, con los amigos del barrio. Qué muestra la evidencia sobre cómo un niño se engancha en el delito, qué lo hace salir y por qué los adultos que lo rodean importan tanto.",
+"noticia": "Jóvenes que delinquen: alcaldes piden acelerar la reforma penal adolescente y la evidencia muestra que el delito empieza a los 11 años",
+"blocks": [
+{
+"k": "p",
+"h": "En una carta a El Mercurio del 15 de diciembre de 2026, la alcaldesa de Vitacura, Camila Merino, pidió acelerar la reforma a la Ley de Responsabilidad Penal Adolescente. Contó que en su comuna cerca de la mitad de los detenidos por robos violentos son menores de edad y terminó con una frase que resume el desafío: el Estado debe proteger a la comunidad y, al mismo tiempo, sacar a estos jóvenes de la carrera delictiva. La pregunta de fondo no es solo qué castigo corresponde, sino cómo un niño llega ahí y qué lo hace salir.",
+"src": "El Mercurio, Cuerpo A, pág. 2, carta «Responsabilidad penal adolescente», Camila Merino Catalán, 15 de diciembre de 2026."
+},
+{
+"k": "h",
+"h": "Cuántos son"
+},
+{
+"k": "p",
+"h": "Al cierre de 2025, el Sename y el nuevo Servicio Nacional de Reinserción Social Juvenil tenían vigentes a 6.945 adolescentes y jóvenes, 13,7% más que un año antes. De ellos, 3.918 cumplían sanciones. Son pocos frente a la población adolescente del país, pero sus trayectorias concentran una parte importante de la violencia que preocupa a los barrios.",
+"src": "INE, Estadísticas de Seguridad y Justicia 2025, 31 de julio de 2026: https://www.ine.gob.cl/sala-de-prensa/prensa/general/noticia/2026/07/31/denuncias-registradas-en-2025-aumentaron-4-6-en-carabineros-de-chile-y-3-9-en-la-polic%C3%ADa-de-investigaciones"
+},
+{
+"k": "h",
+"h": "No los recluta una banda: se enganchan de a poco"
+},
+{
+"k": "p",
+"h": "En Chile se instaló la idea de que los niños que delinquen son reclutados por organizaciones criminales. El proyecto Vidas Reclutables, del Centro de Estudios Justicia y Sociedad de la Universidad Católica, quiso comprobarlo y encontró otra cosa. No hay un reclutamiento masivo ni forzado como el de las pandillas centroamericanas, sino un «enganche progresivo»: el niño observa, se junta en la plaza, empieza con la microventa de drogas en la escuela o el barrio y un día acompaña a sus pares a delinquir. Muchas veces, para no quedar fuera del grupo.",
+"src": "Emol, «Estudio \"Vidas Reclutables\": Jóvenes comienzan a delinquir a los 11 años y un 49% se inicia en su entorno cercano», 4 de noviembre de 2026: https://www.emol.com/noticias/Nacional/2026/11/04/1216087/vidas-reclutables-estudio-ninos-crimen.html"
+},
+{
+"k": "dato",
+"d": "11,2 años",
+"h": "es la edad promedio del primer delito; la primera detención llega a los 14,1.",
+"src": "Proyecto Vidas Reclutables, Centro de Estudios Justicia y Sociedad UC, 2026."
+},
+{
+"k": "p",
+"h": "Las cifras del estudio son elocuentes: el 48,7% cometió su primer delito con amigos del barrio, el 19,9% con familiares, el 19,4% solo, y apenas el 3% con una banda organizada. El 70,2% creció viendo delinquir a familiares o vecinos. Los adultos de las bandas sí aprovechan a los menores de 14 años, porque su riesgo penal es bajo, y les asignan roles periféricos: no es reclutamiento organizado, pero es su antesala. Entre 2021 y 2024, los adolescentes en causas de crimen organizado pasaron de 2.778 a 4.966.",
+"src": "mismo enlace."
+},
+{
+"k": "h",
+"h": "Los lugares y las horas sin adultos"
+},
+{
+"k": "p",
+"h": "El estudio identifica dónde ocurren los primeros contactos: la plaza, la cancha, la feria y la escuela, en horarios de baja supervisión adulta. Es decir, los espacios donde un niño está solo, sin alguien que lo mire, lo convoque o le ofrezca otra cosa que hacer. Y detrás hay casas frágiles: según la Fundación Proyecto B, que trabaja con estos jóvenes, cerca del 40% ha tenido un familiar preso, el 25% vivió violencia intrafamiliar y el 60% fue abandonado por uno de sus padres.",
+"src": "Emol, 4 de noviembre de 2026; Julio Cifuentes, Fundación Proyecto B, en CNN Chile, julio de 2025: https://www.cnnchile.com/lodijeronencnn/diagnostico-de-jovenes-delincuentes-6-de-cada-10-fueron-abandonados-por-un-padre-y-4-de-cada-10-tienen-un-familiar-preso_20250711/"
+},
+{
+"k": "p",
+"h": "A eso se suma lo que el estudio llama la «moral del proveedor»: el joven rara vez presenta el delito como algo egoísta, sino como una forma de cumplir con su familia. Christian, un joven que pasó por el Sename, lo dijo sin rodeos: a los 12 dejó el colegio y empezó a robar «para ayudar a mi familia».",
+"src": "Sename, «Experiencias de reinserción: joven egresado de justicia juvenil cuenta su historia», 2020: https://www.sename.cl/web/index.php/2020/09/16/experiencias-de-reinsercion-joven-egresado-de-justicia-juvenil-cuenta-su-historia/"
+},
+{
+"k": "h",
+"h": "La escuela que expulsa"
+},
+{
+"k": "p",
+"h": "La escuela debería ser el lugar que retiene. Muchas veces es el que empuja hacia afuera. De los jóvenes del sistema de justicia juvenil encuestados por Vidas Reclutables, el 82% no completó la enseñanza media, el 77% repitió algún curso, el 64% fue expulsado alguna vez de un colegio y el 42% nunca o casi nunca se sintió parte importante de su colegio. Las suspensiones y expulsiones, formales o de hecho, dejan a los adolescentes en la calle justo en la edad de mayor riesgo.",
+"src": "Emol, 4 de noviembre de 2026."
+},
+{
+"k": "dato",
+"d": "64%",
+"h": "de los jóvenes del sistema de justicia juvenil fue expulsado alguna vez de un colegio.",
+"src": "Proyecto Vidas Reclutables, UC, 2026."
+},
+{
+"k": "p",
+"h": "El malestar emocional de estos jóvenes, dice el estudio, es persistente y está normalizado, y las instituciones suelen leerlo como un «problema de conducta», lo que activa respuestas de castigo antes que de apoyo."
+},
+{
+"k": "h",
+"h": "Cómo se sale"
+},
+{
+"k": "p",
+"h": "La criminología tiene una palabra para lo que pasa cuando alguien deja el delito: desistimiento. No es un momento, es un proceso. El investigador Shadd Maruna estudió a personas que dejaron de delinquir y encontró que quienes lo logran construyen una nueva historia sobre sí mismos, casi siempre con alguien que les ayudó a creer que podían ser otra cosa.",
+"src": "Shadd Maruna, «Making Good: How Ex-Convicts Reform and Rebuild Their Lives», 2001: https://openlibrary.org/works/OL8102036W"
+},
+{
+"k": "p",
+"h": "En Chile, Vidas Reclutables identificó los puntos de inflexión más frecuentes: ser papá o mamá, el cansancio frente a la violencia y el acceso a un trabajo. Nada de eso es abstracto. Son cosas que ocurren en la vida concreta de un joven, y que dependen en buena parte de que haya adultos dispuestos a abrir una puerta.",
+"src": "Emol, 4 de noviembre de 2026."
+},
+{
+"k": "q",
+"h": "Sabemos qué funciona, pero no lo estamos haciendo a la escala que se requiere",
+"who": "Julio Cifuentes, director de Fundación Proyecto B, en CNN Chile"
+},
+{
+"k": "h",
+"h": "El trabajo como puerta"
+},
+{
+"k": "p",
+"h": "En Los Ángeles, el sacerdote jesuita Gregory Boyle fundó Homeboy Industries, que da empleo y acompañamiento a jóvenes que salen de pandillas. Su lema, «nada detiene una bala como un trabajo», resume treinta años de experiencia; en su libro «Tattoos on the Heart» cuenta que lo decisivo no es solo el sueldo, sino que el joven se sienta valioso para alguien.",
+"src": "Gregory Boyle, «Tattoos on the Heart», 2010: https://openlibrary.org/works/OL13850862W"
+},
+{
+"k": "p",
+"h": "En Chile, la Fundación Proyecto B nació en 2010 como un voluntariado y desde 2011 trabaja en la inserción laboral de jóvenes del sistema de justicia juvenil: los prepara, los conecta con empresas y los acompaña en sus primeros meses de trabajo. Según la fundación, el 10% de quienes pasaron por su programa volvió a delinquir, frente al 36% del promedio nacional que cita. Es una cifra propia, no una evaluación independiente, pero apunta en la misma dirección que la evidencia internacional.",
+"src": "CNN Chile, julio de 2025; Fundación Proyecto B: https://proyectob.cl"
+},
+{
+"k": "h",
+"h": "Qué significa para Chile hoy"
+},
+{
+"k": "p",
+"h": "El debate sobre la reforma penal adolescente seguirá en el Congreso. Pero la evidencia chilena muestra que buena parte de lo que decide si un niño entra o sale del delito ocurre lejos de los tribunales: en la plaza a las seis de la tarde, en la escuela que decide expulsar o retener, en la empresa que decide contratar o no a alguien con antecedentes. Un joven que a los 11 años no tiene a nadie que lo espere después del colegio es responsabilidad de todos. Y un joven que a los 19 consigue su primer trabajo es, muchas veces, el resultado de que alguien, en algún momento, decidió creer en él."
+}
+],
+"mas": [
+{
+"tipo": "Video",
+"t": "24 Horas Reportajes: Jóvenes que cumplen condena comparten remecedoras historias",
+"a": "— 24 Horas, TVN",
+"y": "2024, 14 min, en español",
+"d": "El equipo de 24 Horas entra a dos centros de internación juvenil y escucha a los jóvenes; pone rostro y voz a las cifras de esta historia.",
+"u": "https://www.youtube.com/watch?v=Of6at8klEO8"
+},
+{
+"tipo": "Video",
+"t": "Droppelmann y delincuencia juvenil: \"Un arma se transforma en un bien simbólico",
+"a": "— Tele13 Radio",
+"y": "2025, 30 min, en español",
+"d": "La criminóloga Catalina Droppelmann, que dirige el estudio Vidas Reclutables, explica cómo los jóvenes se involucran en el delito.",
+"u": "https://www.youtube.com/watch?v=yXhc-W-kU8s"
+},
+{
+"tipo": "Video",
+"t": "Conoce a Fundación Proyecto B y nuestro Programa de Inserción Laboral",
+"a": "— Fundación Proyecto B",
+"y": "2023, 2 min, en español",
+"d": "Cómo la fundación acompaña a jóvenes del Sename hacia un trabajo formal.",
+"u": "https://www.youtube.com/watch?v=_oxQRAj7drM"
+},
+{
+"tipo": "Libro",
+"t": "Tattoos on the Heart",
+"a": "— Gregory Boyle",
+"y": "2010",
+"d": "Historias de jóvenes de pandillas de Los Ángeles y por qué el trabajo y el afecto pueden más que el castigo solo.",
+"u": "https://openlibrary.org/works/OL13850862W"
+},
+{
+"tipo": "Libro",
+"t": "Making Good",
+"a": "— Shadd Maruna",
+"y": "2001",
+"d": "El estudio clásico sobre cómo las personas dejan el delito y reconstruyen su vida.",
+"u": "https://openlibrary.org/works/OL8102036W"
+},
+{
+"tipo": "Reportaje",
+"t": "Estudio \"Vidas Reclutables\": Jóvenes comienzan a delinquir a los 11 años y un 49% se inicia en su entorno cercano",
+"a": "— Emol",
+"y": "2026",
+"d": "Los hallazgos del estudio de la UC sobre cómo entran los niños al delito.",
+"u": "https://www.emol.com/noticias/Nacional/2026/11/04/1216087/vidas-reclutables-estudio-ninos-crimen.html"
+}
+],
+"tags": [
+"#jovenes",
+"#segundaoportunidad",
+"#reinsercion",
+"#prevencion",
+"#ProyectoB",
+"#historias",
+"#empleo",
+"#justiciajuvenil",
+"#desercionescolar",
+"#adolescencia",
+"#barrio"
+],
+"historia": {
+"p": [
+"Christian se fue a vivir con sus abuelos a los 6 años, cuando sus padres cayeron presos. A los 12 dejó el colegio y empezó a robar «para ayudar a mi familia»; a los 17 lo detuvieron y lo enviaron a un centro del Sename. Con el apoyo de la Fundación Proyecto B, que hace intermediación laboral con jóvenes que infringieron la ley, entró a trabajar como apoyo administrativo en una constructora mientras terminaba la enseñanza media. «Ahora tengo 19 años y, adivinen qué, entré a trabajar a la media constructora», contó.",
+"Es una historia de 2020: antes de publicar el post 3, pedirle a Fundación Proyecto B que confirme que se puede contar (solo con su nombre de pila, como en la fuente) y, si es posible, cómo sigue Christian hoy."
+],
+"src": "Servicio Nacional de Menores, «Experiencias de reinserción: joven egresado de justicia juvenil cuenta su historia», 16 de septiembre de 2020: https://www.sename.cl/web/index.php/2020/09/16/experiencias-de-reinsercion-joven-egresado-de-justicia-juvenil-cuenta-su-historia/",
+"extra": ""
+},
+"ideas": [
+"Hazte socio de una fundación de reinserción juvenil.",
+"Ofrece una práctica o un trabajo a un joven.",
+"Sé tutor en una escuela de reingreso.",
+"Arma con tu junta de vecinos algo para los niños en la plaza."
+],
+"quePaso": [
+"En una carta a El Mercurio del 15 de diciembre de 2026, la alcaldesa de Vitacura, Camila Merino, pide despachar pronto la reforma a la Ley de Responsabilidad Penal Adolescente, que el Senado ya aprobó y está en tercer trámite en la Cámara. Dice que en su comuna cerca de la mitad de los detenidos por robos violentos son menores de edad y que, para los jóvenes que reinciden, «la libertad asistida especial no logra interrumpir sus trayectorias delictivas». Recuerda la muerte de un niño de 12 años en San Bernardo, en junio de 2026. Alcaldes de distintos sectores, explica, proponen un régimen cerrado con programas de reinserción, «sin rebajar la edad de imputabilidad ni tratar a los adolescentes como adultos». Cierra: el Estado debe proteger a la comunidad y, al mismo tiempo, «sacar a estos jóvenes de la carrera delictiva».",
+"Al cierre de 2025, el Sename y el Servicio Nacional de Reinserción Social Juvenil registraban 6.945 adolescentes y jóvenes vigentes en sus programas, 13,7% más que un año antes; 3.918 cumplían sanciones (INE, Estadísticas de Seguridad y Justicia 2025)."
+],
+"origen": "El Mercurio, Cuerpo A, pág. 2, carta «Responsabilidad penal adolescente», Camila Merino Catalán, alcaldesa de Vitacura, 15 de diciembre de 2026. INE, «Denuncias registradas en 2025 aumentaron 4,6% en Carabineros de Chile y 3,9% en la Policía de Investigaciones», 31 de julio de 2026: https://www.ine.gob.cl/sala-de-prensa/prensa/general/noticia/2026/07/31/denuncias-registradas-en-2025-aumentaron-4-6-en-carabineros-de-chile-y-3-9-en-la-polic%C3%ADa-de-investigaciones",
+"iso": "2026-12-15"
+},
 {
 "id": "cartas-de-navidad",
 "post": "cartas-de-navidad-2026-12-14",

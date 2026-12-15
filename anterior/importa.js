@@ -7,6 +7,18 @@
    compromiso = el paso grande, para quien quiere comprometerse en serio: t título, x qué implica, o organización (nombre igual que en orgs).
    Pedido de la usuaria, 28 nov 2026: menos «entenderlo», más relevancia, más interpelación, frases cortas. La mantiene la tarea diaria. */
 window.MU_IMPORTA={
+'tejedoras-del-bosque':{gancho:"Lo que era un pasatiempo de noche hoy sostiene a una comunidad.",
+ cifras:[["84%", "de la red de Artesanías de Chile son mujeres.", "Fundación Artesanías de Chile, 2026"], ["78%", "de esas artesanas y artesanos vive en zonas rurales.", "Fundación Artesanías de Chile, 2026"], ["56%", "pertenece a un pueblo originario.", "Fundación Artesanías de Chile, 2026"]],
+ chile:"Los oficios guardan la memoria y la identidad de cada territorio; cuando se pierden, Chile pierde una parte de sí mismo.",
+ golpe:"A mujeres rurales y mayores, que tienen el saber en las manos pero pocas formas de llegar a quien compra.",
+ tu:"Cada regalo que eliges dice a quién quieres sostener.",
+ compromiso:{t:"Regala hecho a mano", x:"Compra tus regalos a artesanas que venden directo y cuenta quién los hizo.", o:"Fundación Artesanías de Chile"}},
+'otra-ruta':{gancho:"A los 11 años, un niño no necesita una banda para perderse. Le basta con que nadie esté.",
+ cifras:[["11 años", "es la edad promedio del primer delito.", "Vidas Reclutables, Justicia y Sociedad UC, 2026"], ["3%", "cometió su primer delito con una banda organizada.", "Vidas Reclutables, UC, 2026"], ["64%", "de los jóvenes en justicia juvenil fue expulsado de un colegio.", "Vidas Reclutables, UC, 2026"]],
+ chile:"Cada joven que sale del delito es un barrio más seguro y una vida que vuelve a aportar.",
+ golpe:"A niños de barrios vulnerables, con familias quebradas y escuelas que los dejan afuera.",
+ tu:"Nadie se sale solo: alguien tiene que abrir la puerta.",
+ compromiso:{t:"Hazte socio", x:"Un aporte mensual sostiene el acompañamiento de jóvenes que buscan su primer trabajo.", o:"Fundación Proyecto B"}},
 'cartas-de-navidad':{gancho:"Los niños no leen las cifras de desempleo. Las escriben en sus cartas.",
  cifras:[["1 de 4", "niños vive en un hogar con ingresos que no alcanzan.", "Casen 2024, Instituto de Economía UC"], ["10%", "de los niños de 0 a 3 años vive en pobreza severa.", "Casen 2024, Instituto de Economía UC"], ["+1 millón", "de personas están desocupadas en Chile.", "INE, 2026"]],
  chile:"La pobreza en la infancia hipoteca el futuro: marca la salud, el aprendizaje y las oportunidades de una generación.",
