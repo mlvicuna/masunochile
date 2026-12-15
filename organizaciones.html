@@ -53,10 +53,12 @@ h1{font:800 clamp(38px,5.2vw,60px)/1.05 var(--f-ui); letter-spacing:-.025em; mar
 .mas button:focus-visible{outline:3px solid var(--coral); outline-offset:2px}
 .nota{font:500 14px/1.55 var(--f-ui); color:var(--gris); margin:56px 0 80px; padding-top:18px; border-top:1px solid var(--linea); max-width:680px}
 @media (max-width:760px){.filtros{grid-template-columns:1fr}.lista{grid-template-columns:1fr}.barra{flex-wrap:wrap; row-gap:12px}.nav{width:100%; justify-content:space-between; font-size:14px}}
+.nav a{white-space:nowrap}
+@media (max-width:760px){.nav{overflow-x:auto; scrollbar-width:none; gap:18px}.nav::-webkit-scrollbar{display:none}}
 </style>
 </head>
 <body>
-<header class="barra"><a class="marca" href="./#/">Minga Social</a><nav class="nav"><a href="./#/temas">Causas</a><a href="./#/noticias">Noticias</a><a href="organizaciones.html" aria-current="page">Organizaciones</a><a href="./#/buscar">Buscar</a></nav></header>
+<header class="barra"><a class="marca" href="./#/">Minga Social</a><nav class="nav"><a href="./#/temas">Causas</a><a href="que-puedo-hacer.html">¿Qué puedo hacer?</a><a href="./#/noticias">Noticias</a><a href="organizaciones.html" aria-current="page">Organizaciones</a><a href="./#/buscar">Buscar</a></nav></header>
 <main class="col">
   <div class="cab">
     <p class="ruta" id="volver"><a href="./#/temas">Causas</a></p>

@@ -154,10 +154,13 @@ blockquote footer{font:500 14px/1.45 var(--f-ui); color:var(--gris)}
 .migas a:hover{color:var(--negro); text-decoration:underline; text-underline-offset:3px}
 .migas [aria-current]{color:var(--negro); overflow:hidden; text-overflow:ellipsis}
 .migas [aria-current] span{overflow:hidden; text-overflow:ellipsis}
+.circulo{scroll-margin-top:64px}
+.nav a{white-space:nowrap}
+@media (max-width:760px){.nav{overflow-x:auto; scrollbar-width:none; gap:18px}.nav::-webkit-scrollbar{display:none}}
 </style>
 </head>
 <body>
-<header class="barra"><a class="marca" href="../#/">Minga Social</a><nav class="nav"><a href="../#/temas">Causas</a><a href="../#/noticias">Noticias</a><a href="../organizaciones.html">Organizaciones</a><a class="nb" href="../#/buscar">Buscar</a></nav></header>
+<header class="barra"><a class="marca" href="../#/">Minga Social</a><nav class="nav"><a href="../#/temas">Causas</a><a href="../que-puedo-hacer.html">¿Qué puedo hacer?</a><a href="../#/noticias">Noticias</a><a href="../organizaciones.html">Organizaciones</a><a class="nb" href="../#/buscar">Buscar</a></nav></header>
 <nav class="migas" aria-label="Estás en"><ol><li><a href="../#/temas">Causas</a></li><li><a href="../#/area/mayores">Personas mayores</a></li><li aria-current="page"><span>Edadismo</span></li></ol></nav>
 
 <main>
@@ -228,17 +231,17 @@ blockquote footer{font:500 14px/1.45 var(--f-ui); color:var(--gris)}
     <h2><span class="n">3</span>Cómo hacerse cargo</h2>
     <p>El edadismo se aprende, y también se desaprende. La evidencia muestra dos cosas que cambian las actitudes: saber más sobre la vejez y conocer de cerca a personas mayores. Juntas funcionan mejor.</p>
     <div class="circulos">
-      <div class="circulo">
+      <div class="circulo" id="hacer-1">
         <p class="donde">En tu trabajo o tu comunidad</p>
         <h3>Hacer un taller sobre edadismo</h3>
         <p>Una revisión de 63 estudios, con más de seis mil participantes, encontró que las actividades para reducir el edadismo mejoran las actitudes hacia las personas mayores, lo que se sabe sobre la vejez y la comodidad para relacionarse con ellas. El efecto fue mayor en adolescentes y adultos jóvenes.<sup><a href="#n15">15</a></sup> Puede ser una conversación de una hora en tu equipo, en el colegio de tus hijos o en la junta de vecinos, con material de la Organización Mundial de la Salud sobre edadismo o con alguien de una fundación que trabaje con personas mayores. En el trabajo se puede terminar revisando juntos lo concreto: las preguntas de selección, cómo se atiende al público y a quién se capacita.</p>
       </div>
-      <div class="circulo">
+      <div class="circulo" id="hacer-2">
         <p class="donde">Con otros, con regularidad</p>
         <h3>Participar como voluntario en un programa que reúne a jóvenes y personas mayores</h3>
         <p>En Fundación Amanoz, jóvenes voluntarios llaman cada semana a personas mayores que viven solas. Un estudio en Renca, Paine y Melipilla midió los prejuicios de los voluntarios antes y después del programa: bajaron en la mayoría de ellos, cualquiera fuera su edad, sus estudios o su experiencia previa con personas mayores.<sup><a href="#n16">16</a></sup> La compañía le sirve a quien la recibe, y el prejuicio se le cae a quien la da.</p>
       </div>
-      <div class="circulo">
+      <div class="circulo" id="hacer-3">
         <p class="donde">En un colegio o en tu barrio</p>
         <h3>Organizar un programa que reúna a jóvenes y personas mayores</h3>
         <p>Combinar información con contacto real es lo que más cambia las actitudes,<sup><a href="#n15">15</a></sup> y funciona mejor cuando la persona mayor tiene un papel de verdad. En Baltimore, Estados Unidos, el programa Experience Corps llevó a personas mayores a apoyar la lectura en escuelas públicas, al menos quince horas a la semana. En un ensayo con 1.194 niños, los de tercero básico de las escuelas con el programa leyeron mejor que los demás, y las derivaciones por mal comportamiento bajaron a la mitad.<sup><a href="#n17">17</a></sup></p>

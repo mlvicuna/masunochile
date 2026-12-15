@@ -156,10 +156,13 @@ blockquote footer{font:500 14px/1.45 var(--f-ui); color:var(--gris)}
 .migas a:hover{color:var(--negro); text-decoration:underline; text-underline-offset:3px}
 .migas [aria-current]{color:var(--negro); overflow:hidden; text-overflow:ellipsis}
 .migas [aria-current] span{overflow:hidden; text-overflow:ellipsis}
+.circulo{scroll-margin-top:64px}
+.nav a{white-space:nowrap}
+@media (max-width:760px){.nav{overflow-x:auto; scrollbar-width:none; gap:18px}.nav::-webkit-scrollbar{display:none}}
 </style>
 </head>
 <body>
-<header class="barra"><a class="marca" href="../#/">Minga Social</a><nav class="nav"><a href="../#/temas">Causas</a><a href="../#/noticias">Noticias</a><a href="../organizaciones.html">Organizaciones</a><a class="nb" href="../#/buscar">Buscar</a></nav></header>
+<header class="barra"><a class="marca" href="../#/">Minga Social</a><nav class="nav"><a href="../#/temas">Causas</a><a href="../que-puedo-hacer.html">¿Qué puedo hacer?</a><a href="../#/noticias">Noticias</a><a href="../organizaciones.html">Organizaciones</a><a class="nb" href="../#/buscar">Buscar</a></nav></header>
 <nav class="migas" aria-label="Estás en"><ol><li><a href="../#/temas">Causas</a></li><li><a href="../#/area/ninez">Niñez y juventud</a></li><li aria-current="page"><span>Pantallas y redes</span></li></ol></nav>
 
 <main>
@@ -243,37 +246,37 @@ blockquote footer{font:500 14px/1.45 var(--f-ui); color:var(--gris)}
     <h2><span class="n">3</span>Cómo hacerse cargo</h2>
     <p>Lo que sigue va de lo más cercano a lo más amplio. Las primeras ideas se hacen dentro de la casa. Las últimas necesitan a otras familias y a los vecinos, y son las que cambian el ambiente en que crecen todos los niños, no solo los tuyos.</p>
     <div class="circulos">
-      <div class="circulo">
+      <div class="circulo" id="hacer-1">
         <p class="donde">En la noche</p>
         <h3>Que los celulares duerman fuera de la pieza</h3>
         <p>Deja un cargador en el living y que todos los celulares de la casa duerman ahí, incluido el tuyo. Es la medida más simple frente a la pérdida de sueño, que es el efecto mejor documentado de las pantallas. Las comidas sin celular en la mesa funcionan igual: valen más si los adultos también las cumplen.</p>
       </div>
-      <div class="circulo">
+      <div class="circulo" id="hacer-2">
         <p class="donde">En la conversación</p>
         <h3>Preguntar con quién hablan en línea</h3>
         <p>Pregúntale a tu hijo, a tu sobrino o al niño más cercano a ti con quién conversa o juega en internet, igual que le preguntarías por sus amigos del colegio. Acuerden qué hacer si un desconocido le pide fotos, datos o encontrarse, y prométele que contarlo nunca tendrá castigo.</p>
       </div>
-      <div class="circulo">
+      <div class="circulo" id="hacer-3">
         <p class="donde">En la configuración</p>
         <h3>Revisar juntos la privacidad</h3>
         <p>Siéntense juntos, no a escondidas, a ver quién puede escribirle, quién ve sus fotos y si su ubicación es pública. La Academia Americana de Pediatría tiene una herramienta gratuita en español, el <a href="https://www.healthychildren.org/Spanish/fmp/Paginas/MediaPlan.aspx">plan de medios familiar</a>, para acordar horarios, lugares sin pantallas y reglas según la edad de cada hijo.</p>
       </div>
-      <div class="circulo">
+      <div class="circulo" id="hacer-4">
         <p class="donde">Con los más chicos</p>
         <h3>Cambiar la pantalla por conversación</h3>
         <p>Para los menores de 2 años, evita las pantallas salvo las videollamadas con familiares. Después, cuando las usen, acompáñalos y conversen sobre lo que ven. A esa edad, lo que más necesitan es lo que la pantalla reemplaza: alguien que les hable, juegue y les responda.</p>
       </div>
-      <div class="circulo">
+      <div class="circulo" id="hacer-5">
         <p class="donde">Con otras familias</p>
         <h3>Postergar juntos el primer smartphone</h3>
         <p>Propón en el grupo de apoderados un acuerdo para esperar juntos el primer smartphone o las redes sociales. Movimientos como Wait Until 8th, en Estados Unidos, piden a los padres comprometerse a no dar smartphone antes de cierta edad, y el compromiso se activa cuando otras familias del mismo curso firman. Mientras tanto, un teléfono sin internet permite llamar y estar ubicable.</p>
       </div>
-      <div class="circulo">
+      <div class="circulo" id="hacer-6">
         <p class="donde">En el colegio</p>
         <h3>Llevar el tema al colegio</h3>
         <p>Lleva al centro de padres una propuesta de acuerdo colectivo o una charla sobre convivencia digital para estudiantes, apoderados y profesores. Organizaciones como Convivencia Digital hacen talleres sobre uso responsable de internet, ciberacoso y riesgos en línea.</p>
       </div>
-      <div class="circulo">
+      <div class="circulo" id="hacer-7">
         <p class="donde">En el barrio</p>
         <h3>Abrir un espacio sin pantallas</h3>
         <p>Propón en tu junta de vecinos, parroquia o club un lugar para que los niños estén después del colegio, como un taller, una cancha abierta o una biblioteca. No necesitas tener hijos para hacerlo, y llega justamente a los niños que pasan la tarde solos con el celular.</p>

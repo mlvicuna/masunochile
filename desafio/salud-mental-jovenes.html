@@ -150,10 +150,13 @@ blockquote footer{font:500 14px/1.45 var(--f-ui); color:var(--gris)}
 .migas a:hover{color:var(--negro); text-decoration:underline; text-underline-offset:3px}
 .migas [aria-current]{color:var(--negro); overflow:hidden; text-overflow:ellipsis}
 .migas [aria-current] span{overflow:hidden; text-overflow:ellipsis}
+.circulo{scroll-margin-top:64px}
+.nav a{white-space:nowrap}
+@media (max-width:760px){.nav{overflow-x:auto; scrollbar-width:none; gap:18px}.nav::-webkit-scrollbar{display:none}}
 </style>
 </head>
 <body>
-<header class="barra"><a class="marca" href="../#/">Minga Social</a><nav class="nav"><a href="../#/temas">Causas</a><a href="../#/noticias">Noticias</a><a href="../organizaciones.html">Organizaciones</a><a class="nb" href="../#/buscar">Buscar</a></nav></header>
+<header class="barra"><a class="marca" href="../#/">Minga Social</a><nav class="nav"><a href="../#/temas">Causas</a><a href="../que-puedo-hacer.html">¿Qué puedo hacer?</a><a href="../#/noticias">Noticias</a><a href="../organizaciones.html">Organizaciones</a><a class="nb" href="../#/buscar">Buscar</a></nav></header>
 <nav class="migas" aria-label="Estás en"><ol><li><a href="../#/temas">Causas</a></li><li><a href="../#/area/ninez">Niñez y juventud</a></li><li aria-current="page"><span>Salud mental en niños y jóvenes</span></li></ol></nav>
 
 <main>
@@ -227,27 +230,27 @@ blockquote footer{font:500 14px/1.45 var(--f-ui); color:var(--gris)}
     <h2><span class="n">3</span>Cómo hacerse cargo</h2>
     <p>La mayor parte del cuidado de la salud mental de los jóvenes no ocurre en una consulta. Ocurre en conversaciones, en rutinas y en la forma en que los adultos y los amigos reaccionan cuando algo no anda bien.</p>
     <div class="circulos">
-      <div class="circulo">
+      <div class="circulo" id="hacer-1">
         <p class="donde">En tu casa</p>
         <h3>Tiempo juntos y noches sin pantallas</h3>
         <p>Comer juntos es de lo poco que casi todas las familias todavía hacen: el 96,6% de los adolescentes comparte comidas con su familia.<sup><a href="#n1">1</a></sup> Es un buen momento para conversar sin interrogar. Acordar que los celulares duerman fuera de la pieza funciona mejor si la regla es para todos, adultos incluidos.</p>
       </div>
-      <div class="circulo">
+      <div class="circulo" id="hacer-2">
         <p class="donde">Con el cuerpo</p>
         <h3>Dejar de comentar el cuerpo</h3>
         <p>El peso, la figura y lo que alguien come o deja de comer no se comentan, ni de los hijos ni de otros, ni en broma. Los ambientes donde el cuerpo no se juzga y las comidas en familia son de los pocos factores con evidencia de protección frente a los trastornos alimentarios, que suelen empezar entre los 10 y los 14 años.<sup><a href="#n6">6</a></sup></p>
       </div>
-      <div class="circulo">
+      <div class="circulo" id="hacer-3">
         <p class="donde">Cuando notas algo</p>
         <h3>Preguntar directo y acompañar</h3>
         <p>Si alguien se aísla, duerme mal, deja lo que le gustaba o habla de no querer estar, pregúntale cómo está, y si ha pensado en hacerse daño. Muchos adultos temen que preguntar ponga la idea en la cabeza. La evidencia dice que no.<sup><a href="#n20">20</a></sup> Después, escuchar sin minimizar y acompañar a pedir ayuda. Los cursos de primeros auxilios en salud mental enseñan cómo hacerlo, y aumentan la confianza de quienes los toman para ayudar.<sup><a href="#n21">21</a></sup></p>
       </div>
-      <div class="circulo">
+      <div class="circulo" id="hacer-4">
         <p class="donde">Entre amigos</p>
         <h3>No guardar un secreto que pone en riesgo</h3>
         <p>Muchas veces el primero en saber es un amigo. Si eres joven y alguien te cuenta que quiere hacerse daño, escúchalo y no lo dejes solo con eso: díselo a un adulto de confianza, aunque te pida que no. Cuidar a un amigo también es eso.</p>
       </div>
-      <div class="circulo">
+      <div class="circulo" id="hacer-5">
         <p class="donde">Con otros</p>
         <h3>Llevar la conversación al colegio y al barrio</h3>
         <p>En el centro de padres, en el club deportivo o en la parroquia se puede organizar una charla o un taller. La Fundación José Ignacio forma a apoderados, profesores y estudiantes como agentes de prevención, y Todo Mejora trabaja con colegios en prevención del acoso y del suicidio.</p>

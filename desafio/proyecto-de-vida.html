@@ -151,10 +151,13 @@ blockquote footer{font:500 14px/1.45 var(--f-ui); color:var(--gris)}
 .migas a:hover{color:var(--negro); text-decoration:underline; text-underline-offset:3px}
 .migas [aria-current]{color:var(--negro); overflow:hidden; text-overflow:ellipsis}
 .migas [aria-current] span{overflow:hidden; text-overflow:ellipsis}
+.circulo{scroll-margin-top:64px}
+.nav a{white-space:nowrap}
+@media (max-width:760px){.nav{overflow-x:auto; scrollbar-width:none; gap:18px}.nav::-webkit-scrollbar{display:none}}
 </style>
 </head>
 <body>
-<header class="barra"><a class="marca" href="../#/">Minga Social</a><nav class="nav"><a href="../#/temas">Causas</a><a href="../#/noticias">Noticias</a><a href="../organizaciones.html">Organizaciones</a><a class="nb" href="../#/buscar">Buscar</a></nav></header>
+<header class="barra"><a class="marca" href="../#/">Minga Social</a><nav class="nav"><a href="../#/temas">Causas</a><a href="../que-puedo-hacer.html">¿Qué puedo hacer?</a><a href="../#/noticias">Noticias</a><a href="../organizaciones.html">Organizaciones</a><a class="nb" href="../#/buscar">Buscar</a></nav></header>
 <nav class="migas" aria-label="Estás en"><ol><li><a href="../#/temas">Causas</a></li><li><a href="../#/area/ninez">Niñez y juventud</a></li><li aria-current="page"><span>Proyecto de vida</span></li></ol></nav>
 
 <main>
@@ -229,37 +232,37 @@ blockquote footer{font:500 14px/1.45 var(--f-ui); color:var(--gris)}
     <h2><span class="n">3</span>Cómo hacerse cargo</h2>
     <p>Un joven no necesita que un adulto le resuelva la vida. Necesita alguien que le muestre cómo funciona el mundo, le abra una puerta y siga ahí después.</p>
     <div class="circulos">
-      <div class="circulo">
+      <div class="circulo" id="hacer-1">
         <p class="donde">Con un joven que conoces</p>
         <h3>Contarle tu trabajo</h3>
         <p>Ofrécele a un sobrino, al hijo de un vecino o de un colega una conversación sobre lo que haces: qué estudiaste, cómo conseguiste tu primer trabajo, qué te habría servido saber a su edad. Si puedes, invítalo a ver tu lugar de trabajo un día.</p>
       </div>
-      <div class="circulo">
+      <div class="circulo" id="hacer-2">
         <p class="donde">Si dejó el colegio</p>
         <h3>Mostrarle que puede terminarlo</h3>
         <p>Cuéntale que existen escuelas de reingreso, educación para jóvenes y adultos y exámenes libres para validar estudios. Ofrécete a averiguar con él o con ella en <a href="https://epja.mineduc.cl">epja.mineduc.cl</a> o a acompañarlo a la primera inscripción. Muchas veces falta solo alguien que haga la primera llamada.</p>
       </div>
-      <div class="circulo">
+      <div class="circulo" id="hacer-3">
         <p class="donde">Con quien cuida</p>
         <h3>Dar un respiro para estudiar</h3>
         <p>Si conoces a una mujer joven que dejó de estudiar o trabajar para cuidar a un hijo o a un familiar, ofrécete a cuidar unas tardes a la semana o a buscar con ella una sala cuna o un apoyo cercano. Para un tercio de ellas, eso es lo que falta para volver.</p>
       </div>
-      <div class="circulo">
+      <div class="circulo" id="hacer-4">
         <p class="donde">Con un niño que está aprendiendo</p>
         <h3>Ser tutor de lectura</h3>
         <p>Las tutorías de voluntarios evaluadas en Chile bajaron la deserción de los alumnos con más riesgo años después. Fundación Letra Libre conecta a voluntarios con niños de primeros años de básica en sesiones en línea.</p>
       </div>
-      <div class="circulo">
+      <div class="circulo" id="hacer-5">
         <p class="donde">Durante un año</p>
         <h3>Ser mentor</h3>
         <p>Elige un programa con metas concretas, como terminar el colegio, entrar a la educación superior o conseguir el primer trabajo, y comprométete por al menos doce meses. Fundación Portas acompaña a estudiantes de primera generación hasta su primer empleo, y Junior Achievement lleva a profesionales voluntarios a los colegios.</p>
       </div>
-      <div class="circulo">
+      <div class="circulo" id="hacer-6">
         <p class="donde">En tu trabajo</p>
         <h3>Abrir una práctica o un trabajo de verano</h3>
         <p>Pregunta en tu empresa si pueden recibir a un joven en práctica o en un trabajo de temporada, y propón reservar un cupo para alguien sin contactos. Fundación Emplea trabaja con empresas para dar una primera oportunidad formal a jóvenes y adultos.</p>
       </div>
-      <div class="circulo">
+      <div class="circulo" id="hacer-7">
         <p class="donde">En tu barrio</p>
         <h3>Ordenar la semana de un adolescente</h3>
         <p>Entrena un equipo, apoya un taller o ayuda en un club de tu junta de vecinos o parroquia. Una actividad semanal con un adulto a cargo es de lo que más protege a un adolescente: le da un lugar, un horario y alguien que nota si no llega.</p>

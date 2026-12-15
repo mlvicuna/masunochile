@@ -664,3 +664,6 @@ html{scrollbar-color:var(--oscuro) var(--crema)}
 .buscador-vacio{font:500 17px/1.5 var(--f-ui); color:var(--gris)}
 .noticia[hidden]{display:none}
 @media (max-width:760px){.buscador-noticias{grid-template-columns:1fr}}
+
+.nav a{white-space:nowrap}
+@media (max-width:760px){.nav{overflow-x:auto; scrollbar-width:none; gap:18px}.nav::-webkit-scrollbar{display:none}}

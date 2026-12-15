@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>¿Qué puedo hacer? · Minga Social</title>
+<meta name="description" content="Todas las acciones de los desafíos de Minga Social en un solo lugar: búscalas por causa, por desafío o por palabra.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@500;600;700;800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+<style>:root{--coral:#F0503A; --oscuro:#123F2B; --negro:#151515; --crema:#FBF6EC; --papel:#fffdf8; --lila:#B8A4F2; --helecho:#70B865; --rosado:#F9A8C9; --azul:#2F6BE0; --durazno:#FFC2A8; --gris:#5b5750; --coral-txt:#B8321D; --linea:#e4dccb;
+  --f-titulo:'Anton','Archivo',sans-serif; --f-ui:'Archivo',system-ui,sans-serif; --f-texto:'Source Serif 4',Georgia,serif; --ease:cubic-bezier(.16,1,.3,1)}
+.c-coral{--campo:var(--coral); --sobre:var(--negro)} .c-azul{--campo:var(--azul); --sobre:#fff} .c-lila{--campo:var(--lila); --sobre:var(--negro)}
+.c-helecho{--campo:var(--helecho); --sobre:var(--negro)} .c-rosado{--campo:var(--rosado); --sobre:var(--negro)} .c-durazno{--campo:var(--durazno); --sobre:var(--negro)}
+.c-negro{--campo:var(--negro); --sobre:#fff} .c-oscuro{--campo:var(--oscuro); --sobre:#fff}
+*{box-sizing:border-box}
+body{margin:0; background:var(--crema); color:var(--negro); font:400 17px/1.55 var(--f-ui); -webkit-font-smoothing:antialiased}
+a{color:inherit}
+.barra{display:flex; align-items:center; justify-content:space-between; padding:18px clamp(20px,4vw,48px); background:var(--crema)}
+.marca{font:400 24px/1 'Anton',sans-serif; color:var(--coral); letter-spacing:.02em; text-transform:uppercase; text-decoration:none}
+.nav{display:flex; gap:24px; font:600 15px/1 var(--f-ui)}
+.nav a{text-decoration:none; padding:6px 0; border-bottom:2px solid transparent}
+.nav a[aria-current]{border-bottom-color:var(--coral)}
+.ancho{max-width:1180px; margin:0 auto; padding:0 clamp(18px,3vw,32px)}
+/* portada */
+.portada{background:var(--coral); color:var(--negro); padding:clamp(40px,6vw,76px) 0 clamp(88px,9vw,112px)}
+.portada .ancho{display:grid; grid-template-columns:minmax(0,1.5fr) minmax(260px,.9fr); gap:clamp(24px,4vw,56px); align-items:end}
+h1{font:400 clamp(52px,8vw,112px)/.98 var(--f-titulo); text-transform:uppercase; margin:0 0 18px; letter-spacing:-.005em}
+.entrada{font:500 clamp(18px,1.7vw,21px)/1.45 var(--f-ui); margin:0; max-width:34em}
+.atajo{background:var(--negro); color:#fff; padding:22px 24px; display:flex; flex-direction:column; gap:14px; align-self:end}
+.atajo p{margin:0; font:500 16px/1.45 var(--f-ui); color:#e9e4da}
+.atajo b{display:block; font:400 26px/1.05 var(--f-titulo); text-transform:uppercase; color:#fff; margin-bottom:6px}
+.atajo a{align-self:flex-start; font:700 15px/1 var(--f-ui); background:var(--helecho); color:var(--negro); padding:13px 18px; border-radius:999px; text-decoration:none; transition:background .2s}
+.atajo a:hover{background:#fff}
+/* filtros */
+.filtros{position:relative; margin:-56px 0 0; display:grid; grid-template-columns:1fr 1fr 1.3fr; gap:12px; padding:18px; background:var(--papel); border:1px solid var(--linea); border-radius:18px; box-shadow:0 18px 40px -28px rgba(21,21,21,.45)}
+.filtros label{display:flex; flex-direction:column; gap:6px; font:700 12px/1.2 var(--f-ui); letter-spacing:.06em; text-transform:uppercase; color:var(--gris)}
+.filtros select,.filtros input{font:500 17px/1.2 var(--f-ui); color:var(--negro); padding:12px 14px; border:1.5px solid var(--linea); background:var(--crema); border-radius:12px; width:100%; text-transform:none; letter-spacing:0}
+.filtros select:focus,.filtros input:focus{outline:3px solid var(--azul); outline-offset:1px}
+.cuenta{font:600 15px/1.4 var(--f-ui); color:var(--gris); margin:26px 0 6px}
+.cuenta b{color:var(--negro)}
+/* filas por desafío */
+.fila{display:grid; grid-template-columns:minmax(200px,280px) minmax(0,1fr); gap:clamp(14px,2vw,24px); padding:22px 0; border-top:1.5px solid var(--negro)}
+.fila:first-child{border-top:0}
+.des{background:var(--campo); color:var(--sobre); border-radius:16px; padding:18px 18px 16px; display:flex; flex-direction:column; justify-content:space-between; gap:14px; text-decoration:none; min-height:100%; transition:transform .25s var(--ease)}
+.des:hover{transform:translateY(-2px)}
+.des h2{font:400 clamp(24px,2.2vw,30px)/1.02 var(--f-titulo); text-transform:uppercase; margin:0}
+.des span{font:600 13px/1.35 var(--f-ui); opacity:.85}
+.accs{display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:12px; align-content:start}
+.acc{position:relative; display:flex; flex-direction:column; gap:6px; padding:16px 16px 40px; background:var(--papel); border:1.5px solid var(--linea); border-radius:14px; text-decoration:none; transition:border-color .2s, background .2s}
+.acc:hover{border-color:var(--negro); background:#fff}
+.acc:focus-visible,.mas:focus-visible,.des:focus-visible{outline:3px solid var(--azul); outline-offset:2px}
+.acc .donde{font:italic 400 15px/1.2 var(--f-texto); color:var(--coral-txt); margin:0}
+.acc h3{font:700 17px/1.28 var(--f-ui); margin:0}
+.acc i{position:absolute; left:16px; bottom:12px; width:26px; height:26px; border-radius:50%; background:var(--negro); color:#fff; display:grid; place-items:center; font:700 14px/1 var(--f-ui); font-style:normal; transition:transform .25s var(--ease)}
+.acc:hover i{transform:translateX(4px)}
+.acc.oculta{display:none}
+.mas{font:700 15px/1.2 var(--f-ui); background:transparent; border:1.5px dashed #bdb3a0; border-radius:14px; padding:16px; cursor:pointer; color:var(--negro); min-height:84px}
+.mas:hover{border-color:var(--negro); background:var(--papel)}
+.vacio{font:500 17px/1.5 var(--f-ui); color:var(--gris); margin:24px 0 0}
+.prep{font:500 15px/1.55 var(--f-ui); color:var(--gris); margin:26px 0 0; padding-top:18px; border-top:1.5px solid var(--negro)}
+.pie-org{margin:44px 0 72px; padding:24px 28px; background:var(--oscuro); color:#fff; border-radius:18px; display:flex; flex-wrap:wrap; gap:14px 28px; align-items:center; justify-content:space-between}
+.pie-org p{margin:0; font:500 18px/1.45 var(--f-ui); max-width:560px}
+.pie-org a{font:700 15px/1 var(--f-ui); background:var(--helecho); color:var(--negro); padding:14px 20px; border-radius:999px; text-decoration:none; white-space:nowrap}
+.pie-org a:hover{background:#fff}
+@media (max-width:980px){.accs{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:860px){.portada .ancho{grid-template-columns:1fr}.fila{grid-template-columns:1fr}.des{min-height:0; flex-direction:row; align-items:center}.filtros{grid-template-columns:1fr; margin-top:-48px}}
+@media (max-width:560px){.accs{grid-template-columns:1fr; gap:8px}.acc{padding:12px 50px 12px 14px; gap:3px}.acc h3{font-size:16px}.acc i{left:auto; right:14px; bottom:auto; top:50%; margin-top:-13px}.fila{padding:16px 0; gap:10px}.des{padding:14px 16px; gap:4px}.mas{min-height:0; padding:12px}.barra{flex-wrap:wrap; row-gap:12px}.nav{width:100%; font-size:14px}.des{flex-direction:column; align-items:flex-start}}
+.nav a{white-space:nowrap}
+@media (max-width:760px){.nav{overflow-x:auto; scrollbar-width:none; gap:18px}.nav::-webkit-scrollbar{display:none}}
+</style>
+</head>
+<body>
+<header class="barra"><a class="marca" href="./#/">Minga Social</a><nav class="nav"><a href="./#/temas">Causas</a><a href="que-puedo-hacer.html" aria-current="page">¿Qué puedo hacer?</a><a href="./#/noticias">Noticias</a><a href="organizaciones.html">Organizaciones</a><a href="./#/buscar">Buscar</a></nav></header>
+<section class="portada"><div class="ancho">
+  <div><h1>¿Qué puedo hacer?</h1><p class="entrada">Todas las acciones de los desafíos, en un solo lugar. Van de lo más simple, algo que puedes hacer esta semana, a lo que se arma con otros. Elige una y empieza.</p></div>
+  <aside class="atajo"><p><b>Súmate a algo que ya existe</b>Hay organizaciones en todo Chile trabajando en estos desafíos, cerca de tu casa.</p><a href="organizaciones.html">Busca organizaciones ›</a></aside>
+</div></section>
+<main class="ancho">
+  <form class="filtros" id="f" role="search" onsubmit="event.preventDefault()">
+    <label>Causa<select id="fa"><option value="">Todas las causas</option></select></label>
+    <label>Desafío<select id="fd"><option value="">Todos los desafíos</option></select></label>
+    <label>Palabra<input id="fq" type="search" autocomplete="off" placeholder="Ej.: colegio, voluntario, barrio"></label>
+  </form>
+  <p class="cuenta" id="cuenta" aria-live="polite"></p>
+  <div id="res"></div>
+  <p class="prep" id="prep"></p>
+  <div class="pie-org"><p>¿Prefieres sumarte a algo que ya existe? Hay organizaciones en todo Chile trabajando en estos desafíos.</p><a href="organizaciones.html">Busca organizaciones ›</a></div>
+</main>
+<script src="js/datos/areas.js?v=42"></script>
+<script src="js/datos/acciones.js?v=1"></script>
+<script>
+(function(){
+  var A=window.ACCIONES||[], AREAS=window.AREAS||[], T={}, AR={};
+  (window.TEMAS_LISTA||[]).forEach(function(t){T[t.id]=t});
+  AREAS.forEach(function(a){AR[a.id]=a});
+  function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
+  function norm(s){return String(s||'').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'')}
+  var fa=document.getElementById('fa'), fd=document.getElementById('fd'), fq=document.getElementById('fq'), res=document.getElementById('res'), cuenta=document.getElementById('cuenta');
+  var temas=[]; A.forEach(function(a){ if(temas.indexOf(a.tema)<0) temas.push(a.tema); });
+  var orden=AREAS.map(function(a){return a.id});
+  temas.sort(function(x,y){ return orden.indexOf((T[x]||{areas:['']}).areas[0]) - orden.indexOf((T[y]||{areas:['']}).areas[0]); });
+  A.forEach(function(a){ var t=T[a.tema]||{n:a.tema,areas:[]}; a.causas=t.areas; a.txt=norm([a.t,a.r,a.donde,t.n].join(' ')); });
+  AREAS.filter(function(ar){ return A.some(function(a){ return a.causas.indexOf(ar.id)>-1; }); }).forEach(function(ar){ fa.insertAdjacentHTML('beforeend','<option value="'+ar.id+'">'+esc(ar.n)+'</option>'); });
+  var abiertos={};
+  function opcionesDesafio(){
+    var c=fa.value, v=fd.value;
+    fd.innerHTML='<option value="">Todos los desafíos</option>'+temas.filter(function(id){ return !c || (T[id]&&T[id].areas.indexOf(c)>-1); }).map(function(id){ return '<option value="'+id+'">'+esc(T[id]?T[id].n:id)+'</option>'; }).join('');
+    if([].some.call(fd.options,function(o){return o.value===v})) fd.value=v;
+  }
+  function pintar(){
+    var c=fa.value, d=fd.value, pal=norm(fq.value).trim().split(/\s+/).filter(Boolean), filtrando=!!(d||pal.length);
+    var ok=A.filter(function(a){ return (!c||a.causas.indexOf(c)>-1) && (!d||a.tema===d) && pal.every(function(w){ return a.txt.indexOf(w)>-1; }); });
+    var ts=temas.filter(function(id){ return ok.some(function(a){return a.tema===id}); });
+    cuenta.innerHTML='<b>'+ok.length+'</b> '+(ok.length===1?'acción':'acciones')+(ok.length?' en '+ts.length+(ts.length===1?' desafío':' desafíos'):'');
+    if(!ok.length){ res.innerHTML='<p class="vacio">No hay acciones con esa búsqueda. Prueba con otra palabra o con otra causa.</p>'; }
+    else res.innerHTML=ts.map(function(id){
+      var t=T[id]||{n:id,areas:[]}, aa=ok.filter(function(a){return a.tema===id}), causa=AR[t.areas[0]]||{c:'coral',n:''};
+      var tope=(filtrando||abiertos[id])?aa.length:3, url=aa[0].url.split('#')[0];
+      return '<section class="fila"><a class="des c-'+causa.c+'" href="'+url+'"><h2>'+esc(t.n)+'</h2><span>'+esc(t.areas.map(function(x){return AR[x]&&AR[x].n}).filter(Boolean).join(' · '))+'</span></a><div class="accs">'+
+        aa.map(function(a,i){ return '<a class="acc'+(i>=tope?' oculta':'')+'" href="'+a.url+'"><p class="donde">'+esc(a.donde)+'</p><h3>'+esc(a.t)+'</h3><i aria-hidden="true">›</i></a>'; }).join('')+
+        (aa.length>tope?'<button type="button" class="mas" data-t="'+id+'">+ '+(aa.length-tope)+(aa.length-tope===1?' acción más':' acciones más')+'</button>':'')+'</div></section>';
+    }).join('');
+    var p=new URLSearchParams(); if(c)p.set('causa',c); if(d)p.set('desafio',d); if(fq.value)p.set('q',fq.value);
+    history.replaceState(null,'',location.pathname+(p.toString()?'?'+p:''));
+  }
+  res.addEventListener('click',function(e){ var b=e.target.closest('.mas'); if(!b) return; abiertos[b.dataset.t]=true; pintar(); });
+  var P=new URLSearchParams(location.search);
+  if(P.get('causa')) fa.value=P.get('causa'); opcionesDesafio();
+  if(P.get('desafio')) fd.value=P.get('desafio'); if(P.get('q')) fq.value=P.get('q');
+  var prep=(window.TEMAS_LISTA||[]).filter(function(t){ return temas.indexOf(t.id)<0; }).length;
+  document.getElementById('prep').textContent='Estamos escribiendo '+prep+' desafíos más. Sus acciones aparecerán aquí a medida que estén listos.';
+  var tm; fa.onchange=function(){ opcionesDesafio(); pintar(); }; fd.onchange=pintar; fq.oninput=function(){ clearTimeout(tm); tm=setTimeout(pintar,150); };
+  pintar();
+})();
+</script>
+<script src="js/menu.js?v=3"></script>
+</body>
+</html>

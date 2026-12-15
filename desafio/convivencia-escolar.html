@@ -151,10 +151,13 @@ blockquote footer{font:500 14px/1.45 var(--f-ui); color:var(--gris)}
 .migas a:hover{color:var(--negro); text-decoration:underline; text-underline-offset:3px}
 .migas [aria-current]{color:var(--negro); overflow:hidden; text-overflow:ellipsis}
 .migas [aria-current] span{overflow:hidden; text-overflow:ellipsis}
+.circulo{scroll-margin-top:64px}
+.nav a{white-space:nowrap}
+@media (max-width:760px){.nav{overflow-x:auto; scrollbar-width:none; gap:18px}.nav::-webkit-scrollbar{display:none}}
 </style>
 </head>
 <body>
-<header class="barra"><a class="marca" href="../#/">Minga Social</a><nav class="nav"><a href="../#/temas">Causas</a><a href="../#/noticias">Noticias</a><a href="../organizaciones.html">Organizaciones</a><a class="nb" href="../#/buscar">Buscar</a></nav></header>
+<header class="barra"><a class="marca" href="../#/">Minga Social</a><nav class="nav"><a href="../#/temas">Causas</a><a href="../que-puedo-hacer.html">¿Qué puedo hacer?</a><a href="../#/noticias">Noticias</a><a href="../organizaciones.html">Organizaciones</a><a class="nb" href="../#/buscar">Buscar</a></nav></header>
 <nav class="migas" aria-label="Estás en"><ol><li><a href="../#/temas">Causas</a></li><li><a href="../#/area/educacion">Educación</a></li><li aria-current="page"><span>Vida escolar</span></li></ol></nav>
 
 <main>
@@ -226,32 +229,32 @@ blockquote footer{font:500 14px/1.45 var(--f-ui); color:var(--gris)}
     <h2><span class="n">3</span>Cómo hacerse cargo</h2>
     <p>La convivencia de un curso la construyen los estudiantes, los profesores y las familias al mismo tiempo. Cada uno tiene una parte que nadie más puede hacer.</p>
     <div class="circulos">
-      <div class="circulo">
+      <div class="circulo" id="hacer-1">
         <p class="donde">En tu casa</p>
         <h3>Preguntar por los recreos, no solo por las notas</h3>
         <p>Con quién almuerza, con quién juega, si hay alguien que lo molesta o alguien a quien molestan. Los cambios de ánimo, no querer ir al colegio o dolores frecuentes antes de clases pueden ser señales. Si te cuenta algo, escúchalo primero y acuerden juntos qué hacer, antes de ir al colegio.</p>
       </div>
-      <div class="circulo">
+      <div class="circulo" id="hacer-2">
         <p class="donde">Como testigo</p>
         <h3>Enseñar a no mirar para el lado</h3>
         <p>La mayoría de los niños no agrede ni es agredido: mira. Conversa con tus hijos sobre lo que pueden hacer cuando ven que molestan a alguien: no reírse, no compartir, acercarse a quien quedó solo y contarle a un adulto. Es la base de los programas que mejor funcionan.</p>
       </div>
-      <div class="circulo">
+      <div class="circulo" id="hacer-3">
         <p class="donde">Si tu hijo es quien molesta</p>
         <h3>No defenderlo de entrada</h3>
         <p>Cuesta escuchar que un hijo hace daño a otro. Antes de negarlo o de culpar al colegio, escucha qué pasó, conversa con él sobre lo que siente el otro niño y acuerden cómo reparar el daño: pedir disculpas de verdad y cambiar la conducta. Busca también qué puede estar pasándole a él. Trabajar junto al colegio, y no en su contra, es lo que más ayuda a los dos niños.</p>
       </div>
-      <div class="circulo">
+      <div class="circulo" id="hacer-4">
         <p class="donde">En los chats</p>
         <h3>Cuidar el chat del curso y el de apoderados</h3>
         <p>No reenviar fotos, audios ni capturas que expongan a un niño o a un profesor. Si en el chat de apoderados un conflicto se pone tenso, llevarlo a una conversación en persona con quien corresponde. Los niños aprenden de cómo escribimos los adultos.</p>
       </div>
-      <div class="circulo">
+      <div class="circulo" id="hacer-5">
         <p class="donde">Con el colegio</p>
         <h3>Participar antes de que haya un problema</h3>
         <p>Ir a las reuniones, conocer al encargado de convivencia y sumarse al centro de padres hace que, cuando aparece un conflicto, ya exista una relación de confianza. Ante un problema, hablar primero con el profesor jefe o con el encargado de convivencia, con calma y por escrito si hace falta.</p>
       </div>
-      <div class="circulo">
+      <div class="circulo" id="hacer-6">
         <p class="donde">Con quien llega</p>
         <h3>Abrir la casa a los compañeros nuevos</h3>
         <p>A los estudiantes migrantes y a los que tienen necesidades educativas especiales les suele costar más hacer amigos. Invitar a un compañero nuevo a la casa, a un cumpleaños o a una actividad del fin de semana cambia mucho su lugar en el curso, y les enseña a tus hijos a hacer lo mismo.</p>

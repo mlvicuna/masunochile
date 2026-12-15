@@ -151,10 +151,13 @@ blockquote footer{font:500 14px/1.45 var(--f-ui); color:var(--gris)}
 .migas a:hover{color:var(--negro); text-decoration:underline; text-underline-offset:3px}
 .migas [aria-current]{color:var(--negro); overflow:hidden; text-overflow:ellipsis}
 .migas [aria-current] span{overflow:hidden; text-overflow:ellipsis}
+.circulo{scroll-margin-top:64px}
+.nav a{white-space:nowrap}
+@media (max-width:760px){.nav{overflow-x:auto; scrollbar-width:none; gap:18px}.nav::-webkit-scrollbar{display:none}}
 </style>
 </head>
 <body>
-<header class="barra"><a class="marca" href="../#/">Minga Social</a><nav class="nav"><a href="../#/temas">Causas</a><a href="../#/noticias">Noticias</a><a href="../organizaciones.html">Organizaciones</a><a class="nb" href="../#/buscar">Buscar</a></nav></header>
+<header class="barra"><a class="marca" href="../#/">Minga Social</a><nav class="nav"><a href="../#/temas">Causas</a><a href="../que-puedo-hacer.html">¿Qué puedo hacer?</a><a href="../#/noticias">Noticias</a><a href="../organizaciones.html">Organizaciones</a><a class="nb" href="../#/buscar">Buscar</a></nav></header>
 <nav class="migas" aria-label="Estás en"><ol><li><a href="../#/temas">Causas</a></li><li><a href="../#/area/ninez">Niñez y juventud</a></li><li aria-current="page"><span>Primera infancia y crianza</span></li></ol></nav>
 
 <main>
@@ -225,32 +228,32 @@ blockquote footer{font:500 14px/1.45 var(--f-ui); color:var(--gris)}
     <h2><span class="n">3</span>Cómo hacerse cargo</h2>
     <p>Lo que más ayuda a un niño pequeño son interacciones simples y repetidas con adultos que lo miran, le responden y lo contienen. Y lo que más ayuda a esos adultos es no estar solos.</p>
     <div class="circulos">
-      <div class="circulo">
+      <div class="circulo" id="hacer-1">
         <p class="donde">Con un niño pequeño</p>
         <h3>Conversar por turnos y leer conversando</h3>
         <p>Responde a sus balbuceos y miradas, nombra lo que ve, espera su respuesta y vuelve a responder. Al leer un cuento, haz preguntas y deja que él cuente lo que ve en las imágenes. Antes de los dos años, la pantalla no reemplaza a una persona que conversa.</p>
       </div>
-      <div class="circulo">
+      <div class="circulo" id="hacer-2">
         <p class="donde">Al poner límites</p>
         <h3>Corregir sin gritos ni palmadas</h3>
         <p>Los límites son necesarios, y se pueden poner con calma: anticipar, explicar, ofrecer alternativas y, si hace falta, alejarse un momento para no reaccionar con rabia. Los talleres gratuitos de crianza de los centros de salud, como «Nadie es Perfecto» o Triple P, enseñan cómo hacerlo, y el Fono Infancia orienta por teléfono.</p>
       </div>
-      <div class="circulo">
+      <div class="circulo" id="hacer-3">
         <p class="donde">En la pareja</p>
         <h3>Repartir de verdad el cuidado</h3>
         <p>Bañar, dormir, llevar al control, quedarse en casa cuando está enfermo. Repartir las tareas de cuidado alivia a quien carga más, y la presencia de ambos padres le hace bien al niño. Si eres padre, el postnatal se puede compartir.</p>
       </div>
-      <div class="circulo">
+      <div class="circulo" id="hacer-4">
         <p class="donde">Con quien acaba de ser madre o padre</p>
         <h3>Acompañar las primeras semanas</h3>
         <p>Llevar comida, cuidar a los hermanos un rato, preguntar cómo duerme y cómo se siente quien cría. Si notas tristeza que no pasa, angustia o desinterés, anímala a contarlo en el control de salud: la depresión posparto es frecuente y tiene tratamiento.</p>
       </div>
-      <div class="circulo">
+      <div class="circulo" id="hacer-5">
         <p class="donde">En tu trabajo</p>
         <h3>Hacer espacio a quienes crían</h3>
         <p>Facilitar que un compañero vaya al control de su hijo, que salga a la hora o que use su permiso sin que le cueste en el equipo. Algunas empresas en Chile ya dan permisos exclusivos para los padres, más allá de lo que exige la ley.<sup><a href="#n36">36</a></sup></p>
       </div>
-      <div class="circulo">
+      <div class="circulo" id="hacer-6">
         <p class="donde">Con otros</p>
         <h3>Acompañar a niños que están solos</h3>
         <p>Fundación Abrázame forma voluntarios para acompañar a guaguas y niños que viven en residencias o están hospitalizados sin su familia. La Escuela de Cuentacuentos de Fundación Mustakis forma gratis a adultos para leer a niños.</p>
