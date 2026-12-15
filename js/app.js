@@ -375,15 +375,39 @@
   /* ======================================================
      NOTICIAS
      ====================================================== */
+  function causasDeNoticia(n){ var cs = []; n.temas.forEach(function(id){ var t = tema(id); if (t) t.areas.forEach(function(a){ if (cs.indexOf(a) < 0) cs.push(a); }); }); return cs; }
   function vistaNoticias(q){
-    var filtro = q.tema || '';
-    var conNoticias = LISTA.filter(function(t){ return noticiasDe(t.id).length; });
-    var ns = filtro ? noticiasDe(filtro) : NOTICIAS;
+    var causas = AREAS.filter(function(a){ return NOTICIAS.some(function(n){ return causasDeNoticia(n).indexOf(a.id) > -1; }); });
     return '<section class="portada envoltura" style="padding-bottom:28px"><h1 class="titulo">Noticias</h1><p class="bajada">Cada noticia lleva a uno o más desafíos, y en cada desafío está lo que puedes hacer.</p></section>' +
-      '<section class="envoltura" style="padding-bottom:96px"><div class="filtros" role="group" aria-label="Filtrar por desafío">' +
-        '<a class="filtro" href="#/noticias" aria-pressed="' + (!filtro) + '">Todas</a>' +
-        conNoticias.map(function(t){ return '<a class="filtro" href="#/noticias?tema=' + t.id + '" aria-pressed="' + (filtro === t.id) + '">' + esc(t.n) + '</a>'; }).join('') +
-      '</div><div class="noticias">' + ns.map(tarjetaNoticia).join('') + '</div></section>';
+      '<section class="envoltura" style="padding-bottom:96px">' +
+        '<form class="buscador-noticias" id="fNot" role="search" onsubmit="return false">' +
+          '<label>Causa<select id="fNotCausa"><option value="">Todas las causas</option>' + causas.map(function(a){ return '<option value="' + a.id + '"' + (q.causa === a.id ? ' selected' : '') + '>' + esc(a.n) + '</option>'; }).join('') + '</select></label>' +
+          '<label>Palabra o desafío<input id="fNotQ" type="search" autocomplete="off" placeholder="Ej.: soledad, colegio, cuidadoras" value="' + esc(q.q || '') + '"></label>' +
+        '</form>' +
+        '<p class="buscador-cuenta" id="fNotCuenta" aria-live="polite"></p>' +
+        '<div class="noticias" id="fNotLista">' + NOTICIAS.map(function(n){
+          var texto = norm([n.t, n.gancho].concat(n.tags || []).concat(n.temas.map(function(id){ var t = tema(id); return t ? t.n : ''; })).join(' '));
+          return tarjetaNoticia(n).replace('<a class="noticia"', '<a class="noticia" data-causas="' + causasDeNoticia(n).join(' ') + '" data-texto="' + esc(texto) + '"');
+        }).join('') + '</div>' +
+        '<p class="buscador-vacio" id="fNotVacio" hidden>No hay noticias con esa búsqueda. Prueba con otra palabra o con otra causa.</p>' +
+      '</section>';
+  }
+  function activarNoticias(){
+    var sel = document.getElementById('fNotCausa'), inp = document.getElementById('fNotQ'), cuenta = document.getElementById('fNotCuenta'), vacio = document.getElementById('fNotVacio'), tm;
+    var tarjetas = [].slice.call(document.querySelectorAll('#fNotLista .noticia'));
+    function pintar(){
+      var c = sel.value, pal = norm(inp.value).trim().split(/\s+/).filter(Boolean), n = 0;
+      tarjetas.forEach(function(el){
+        var ok = (!c || (' ' + el.dataset.causas + ' ').indexOf(' ' + c + ' ') > -1) && pal.every(function(w){ return el.dataset.texto.indexOf(w) > -1; });
+        el.hidden = !ok; if (ok) n++;
+      });
+      cuenta.textContent = (c || pal.length) ? n + (n === 1 ? ' noticia' : ' noticias') : NOTICIAS.length + ' noticias';
+      vacio.hidden = n > 0;
+      var h = '#/noticias' + ((c || inp.value) ? '?' + [c ? 'causa=' + c : '', inp.value ? 'q=' + encodeURIComponent(inp.value) : ''].filter(Boolean).join('&') : '');
+      if (location.hash !== h) history.replaceState(null, '', h);
+    }
+    sel.onchange = pintar; inp.oninput = function(){ clearTimeout(tm); tm = setTimeout(pintar, 150); };
+    pintar();
   }
   function vistaNoticia(id){
     var n = NOTICIAS.find(function(x){ return x.id === id; }); if (!n) return vistaNoEncontrada();
@@ -489,6 +513,7 @@
     main.focus({preventScroll:true});
     if (sec === 'tema' && D[r.p[1]]) activarTema(r.p[1]);
     if (sec === 'buscar') activarBuscar(r.q.q || '');
+    if (sec === 'noticias') activarNoticias();
     if (!sec) activarInicio();
     var btn = document.getElementById('btnHoy');
     btn.setAttribute('href', sec === 'tema' && D[r.p[1]] ? '#hoy' : '#areas');

@@ -655,3 +655,12 @@ html{scrollbar-color:var(--oscuro) var(--crema)}
 .al-cab-2 .titulo-2{font-size:clamp(24px,2.6vw,34px)}
 
 .migas-tema{margin:0 0 clamp(18px,2.6vh,30px)}
+
+.buscador-noticias{display:grid; grid-template-columns:1fr 1.6fr; gap:14px; margin:0 0 14px; padding:22px; background:#fff; border:1px solid var(--linea); border-top:3px solid var(--oscuro)}
+.buscador-noticias label{display:flex; flex-direction:column; gap:6px; font:600 14px/1.2 var(--f-ui); color:var(--gris)}
+.buscador-noticias select,.buscador-noticias input{font:500 17px/1.2 var(--f-ui); color:var(--negro); padding:12px; border:1px solid #cfc6b4; background:var(--crema); border-radius:0; width:100%}
+.buscador-noticias select:focus,.buscador-noticias input:focus{outline:3px solid var(--coral); outline-offset:1px}
+.buscador-cuenta{font:600 14px/1.2 var(--f-ui); color:var(--gris); margin:0 0 22px}
+.buscador-vacio{font:500 17px/1.5 var(--f-ui); color:var(--gris)}
+.noticia[hidden]{display:none}
+@media (max-width:760px){.buscador-noticias{grid-template-columns:1fr}}
