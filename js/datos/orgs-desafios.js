@@ -202,6 +202,12 @@ window.ORGS_DESAFIOS = {
    "dom": "injuv.gob.cl"
   }
  ],
+ "brecha-digital": [
+  {"n": "Fundación Conecta Mayor UC", "url": "https://conectamayor.cl", "dom": "conectamayor.cl"},
+  {"n": "BiblioRedes", "url": "https://www.biblioredes.gob.cl", "dom": "biblioredes.gob.cl"},
+  {"n": "SENAMA", "url": "https://www.senama.gob.cl", "dom": "senama.gob.cl"},
+  {"n": "OpenSeniors, Universidad de Chile", "url": "https://uchile.cl/noticias/243344/fcfm-y-entel-lideran-programa-de-formacion-digital-para-personas-mayores", "dom": "uchile.cl"}
+ ],
  "soledad-mayores": [
   {
    "n": "Fundación Amanoz",

@@ -26,7 +26,7 @@
   function area(id){ id = ALIAS_A[id] || id; return AREAS.find(function(a){ return a.id === id; }); }
   function tema(id){ id = ALIAS_T[id] || id; return LISTA.find(function(t){ return t.id === id; }); }
   /* desafíos reescritos como artículo: se abren en desafio/<archivo>.html (11 dic 2026) */
-  var PAGINAS = {'soledad-mayores':'soledad','edadismo':'edadismo','salud-mental-jovenes':'salud-mental-jovenes','primera-infancia':'primera-infancia','proteccion-infancia':'proteccion-infancia','pantallas':'pantallas','convivencia-escolar':'convivencia-escolar','proyecto-de-vida':'proyecto-de-vida','soledad-adolescentes':'soledad-adolescentes'};
+  var PAGINAS = {'soledad-mayores':'soledad','edadismo':'edadismo','salud-mental-jovenes':'salud-mental-jovenes','primera-infancia':'primera-infancia','proteccion-infancia':'proteccion-infancia','pantallas':'pantallas','convivencia-escolar':'convivencia-escolar','proyecto-de-vida':'proyecto-de-vida','soledad-adolescentes':'soledad-adolescentes','brecha-digital':'brecha-digital'};
   function listo(id){ return !!D[id] || !!PAGINAS[id]; }
   function colorTema(id){ var d = D[id]; if (d && d.color) return d.color; var t = tema(id); return t ? area(t.areas[0]).c : 'coral'; }
   function noticiasDe(id){ return NOTICIAS.filter(function(n){ return n.temas.indexOf(id) > -1; }); }
@@ -435,7 +435,7 @@
           d.capitulos.map(function(c){ return c.titulo + ' ' + c.bloques.map(function(b){ return b.p || (b.lista||[]).join(' ') || (b.cita ? b.cita.t + ' ' + b.cita.quien : '') || (b.cifra ? b.cifra.t : ''); }).join(' '); }).join(' ') + ' ' +
           d.mas.map(function(m){ return m.t + ' ' + m.d; }).join(' ') + ' ' + d.faq.map(function(f){ return f.q + ' ' + f.a; }).join(' ');
       }
-      INDICE.push({tipo:'tema', id:t.id, t:t.n, txt:txt, resumen: d ? d.bajada : 'Desafío en preparación.', url:'#/tema/' + t.id});
+      INDICE.push({tipo:'tema', id:t.id, t:t.n, txt:txt, resumen: d ? d.bajada : (PAGINAS[t.id] ? t.d : 'Desafío en preparación.'), url:'#/tema/' + t.id});
     });
     NOTICIAS.forEach(function(n){ INDICE.push({tipo:'noticia', id:n.id, t:n.t, txt:n.t + ' ' + n.gancho + ' ' + n.que + ' ' + n.hoy, resumen:n.gancho, url:'#/noticia/' + n.id}); });
   }

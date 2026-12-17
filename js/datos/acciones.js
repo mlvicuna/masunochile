@@ -49,6 +49,30 @@ window.ACCIONES = [
   "url": "desafio/edadismo.html#hacer-3"
  },
  {
+  "tema": "brecha-digital",
+  "n": 1,
+  "donde": "Para empezar",
+  "t": "Llevar a una persona mayor de tu barrio a un taller gratuito de inclusión digital",
+  "r": "Casi dos de cada tres personas mayores que no usan internet empezarían si alguien les enseñara, pero solo una de cada veinte ha llegado a un curso.",
+  "url": "desafio/brecha-digital.html#hacer-1"
+ },
+ {
+  "tema": "brecha-digital",
+  "n": 2,
+  "donde": "Con regularidad",
+  "t": "Enseñar como voluntario en un programa de alfabetización digital para personas mayores",
+  "r": "En Chile, Conecta Mayor, OpenSeniors y otras organizaciones reciben voluntarios para enseñar a personas mayores a usar el celular.",
+  "url": "desafio/brecha-digital.html#hacer-2"
+ },
+ {
+  "tema": "brecha-digital",
+  "n": 3,
+  "donde": "Con otros, en tu barrio o tu trabajo",
+  "t": "Armar un taller digital en tu junta de vecinos o en tu trabajo",
+  "r": "Un taller en el lugar donde la gente ya se junta llega a quienes nunca irían a un curso.",
+  "url": "desafio/brecha-digital.html#hacer-3"
+ },
+ {
   "tema": "primera-infancia",
   "n": 1,
   "donde": "Con un niño pequeño",
