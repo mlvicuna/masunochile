@@ -26,7 +26,7 @@
   function area(id){ id = ALIAS_A[id] || id; return AREAS.find(function(a){ return a.id === id; }); }
   function tema(id){ id = ALIAS_T[id] || id; return LISTA.find(function(t){ return t.id === id; }); }
   /* desafíos reescritos como artículo: se abren en desafio/<archivo>.html (11 dic 2026) */
-  var PAGINAS = {'soledad-mayores':'soledad','edadismo':'edadismo','salud-mental-jovenes':'salud-mental-jovenes','primera-infancia':'primera-infancia','proteccion-infancia':'proteccion-infancia','pantallas':'pantallas','convivencia-escolar':'convivencia-escolar','proyecto-de-vida':'proyecto-de-vida','soledad-adolescentes':'soledad-adolescentes','brecha-digital':'brecha-digital'};
+  var PAGINAS = {'soledad-mayores':'soledad','edadismo':'edadismo','salud-mental-jovenes':'salud-mental-jovenes','primera-infancia':'primera-infancia','proteccion-infancia':'proteccion-infancia','pantallas':'pantallas','convivencia-escolar':'convivencia-escolar','proyecto-de-vida':'proyecto-de-vida','soledad-adolescentes':'soledad-adolescentes','brecha-digital':'brecha-digital','proteccion-mayores':'proteccion-mayores'};
   function listo(id){ return !!D[id] || !!PAGINAS[id]; }
   function colorTema(id){ var d = D[id]; if (d && d.color) return d.color; var t = tema(id); return t ? area(t.areas[0]).c : 'coral'; }
   function noticiasDe(id){ return NOTICIAS.filter(function(n){ return n.temas.indexOf(id) > -1; }); }

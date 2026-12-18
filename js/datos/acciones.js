@@ -49,6 +49,30 @@ window.ACCIONES = [
   "url": "desafio/edadismo.html#hacer-3"
  },
  {
+  "tema": "proteccion-mayores",
+  "n": 1,
+  "donde": "Para empezar",
+  "t": "Aprender a reconocer el maltrato y denunciarlo, aunque la persona no sea de tu familia",
+  "r": "Las señales suelen estar a la vista: una persona mayor que deja de salir, que aparece con moretones que no explica, que tiene miedo de quien la cuida, que de pronto no tiene plata para remedios, o que vive en una casa descuidada mientras otro cobra su pensión.",
+  "url": "desafio/proteccion-mayores.html#hacer-1"
+ },
+ {
+  "tema": "proteccion-mayores",
+  "n": 2,
+  "donde": "Con regularidad",
+  "t": "Acompañar como voluntario a una persona mayor que vive sola",
+  "r": "Una persona mayor sin nadie que la llame es más fácil de engañar, de maltratar y de olvidar.",
+  "url": "desafio/proteccion-mayores.html#hacer-2"
+ },
+ {
+  "tema": "proteccion-mayores",
+  "n": 3,
+  "donde": "Con otros, en tu barrio",
+  "t": "Organizar con tus vecinos casas más seguras y un grupo de ejercicio para personas mayores",
+  "r": "Esta es la acción con más respaldo de todas. Revisar la casa de una persona mayor y quitar lo que la hace caer reduce las caídas en un 26%, y en un 38% entre quienes ya se han caído o necesitan ayuda en el día a día.",
+  "url": "desafio/proteccion-mayores.html#hacer-3"
+ },
+ {
   "tema": "brecha-digital",
   "n": 1,
   "donde": "Para empezar",

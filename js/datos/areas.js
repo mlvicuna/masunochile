@@ -28,7 +28,7 @@ window.AREAS = [
 window.TEMAS_LISTA = [
   {id:'soledad-mayores', n:'Soledad en personas mayores', areas:['mayores','cuidados'], listo:true, d:'Casi la mitad de las personas mayores se siente sola.'},
   {id:'edadismo', n:'Edadismo', areas:['mayores','inclusion','trabajo'], listo:true, d:'Los prejuicios sobre la vejez pesan en el trato, el trabajo y la salud.'},
-  {id:'proteccion-mayores', n:'Protección de las personas mayores', areas:['mayores','seguridad'], d:'Maltrato, estafas, caídas y lo que pasa cuando aparece la dependencia.'},
+  {id:'proteccion-mayores', n:'Protección de las personas mayores', areas:['mayores','seguridad'], listo:true, d:'Maltrato, estafas, caídas y lo que pasa cuando aparece la dependencia.'},
   {id:'brecha-digital', n:'La brecha digital', areas:['mayores','educacion','seguridad'], listo:true, d:'Trámites, bancos y salud que pasaron a internet, y quienes quedaron atrás.'},
   {id:'primera-infancia', n:'Primera infancia y crianza', areas:['ninez','cuidados'], listo:true, d:'Los primeros seis años marcan el resto de la vida.'},
   {id:'proteccion-infancia', n:'Protección de la infancia', areas:['ninez','seguridad'], listo:true, d:'La primera protección de un niño son los adultos que tiene cerca.'},

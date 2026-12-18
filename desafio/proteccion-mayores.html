@@ -1,0 +1,412 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Protección de las personas mayores · Minga Social</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@500;600;700;800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+<style>
+:root{--coral:#F0503A; --oscuro:#123F2B; --negro:#151515; --crema:#FBF6EC; --lila:#B8A4F2; --helecho:#70B865; --gris:#5b5750; --coral-txt:#B8321D; --linea:#e4dccb;
+  --f-ui:'Archivo',system-ui,sans-serif; --f-texto:'Source Serif 4',Georgia,serif}
+*{box-sizing:border-box}
+body{margin:0; background:var(--crema); color:var(--negro); font:400 20px/1.65 var(--f-texto); -webkit-font-smoothing:antialiased}
+a{color:inherit}
+.barra{display:flex; align-items:center; justify-content:space-between; padding:18px clamp(20px,4vw,48px); border-bottom:1px solid var(--linea)}
+.marca{font:400 24px/1 'Anton',sans-serif; color:var(--coral); letter-spacing:.02em; text-transform:uppercase; text-decoration:none}
+.nav{display:flex; gap:24px; font:600 15px/1 var(--f-ui)}
+.nav a{text-decoration:none}
+.col{max-width:680px; margin:0 auto; padding:0 22px}
+.cab{padding:clamp(48px,7vw,96px) 0 36px}
+.ruta{font:600 14px/1.4 var(--f-ui); color:var(--gris); margin:0 0 22px}
+.ruta a{text-decoration:none; color:var(--oscuro)}
+h1{font:800 clamp(38px,5.2vw,60px)/1.05 var(--f-ui); letter-spacing:-.025em; margin:0 0 26px; text-wrap:balance}
+.ir{margin:4px 0 14px}
+.ir a{display:inline-flex; align-items:center; gap:18px; padding:10px 10px 10px 24px; background:var(--coral); color:var(--negro); border-radius:999px; text-decoration:none; transition:transform .25s cubic-bezier(.16,1,.3,1), background .2s}
+.ir-txt{display:flex; flex-direction:column; line-height:1.15}
+.ir-txt em{font:italic 400 17px/1.15 var(--f-texto)}
+.ir-txt b{font:800 19px/1.15 var(--f-ui); letter-spacing:-.01em}
+.ir-flecha{display:grid; place-items:center; width:46px; height:46px; border-radius:50%; background:var(--negro); color:#fff; flex:none; transition:transform .25s cubic-bezier(.16,1,.3,1)}
+.ir-flecha svg{width:20px; height:20px; fill:none; stroke:currentColor; stroke-width:2.2; stroke-linecap:round; stroke-linejoin:round}
+.ir a:hover{transform:translateY(-2px); background:#F26A55}
+.ir a:hover .ir-flecha{transform:translateY(3px)}
+.ir a:focus-visible{outline:3px solid var(--negro); outline-offset:3px}
+@media (prefers-reduced-motion:reduce){.ir a,.ir-flecha{transition:none}}
+.entrada{font:400 clamp(21px,2vw,24px)/1.5 var(--f-texto); color:#2b2824; margin:0 0 28px}
+.meta{font:500 14px/1.5 var(--f-ui); color:var(--gris); margin:0; padding-top:18px; border-top:1px solid var(--linea)}
+figure.foto{margin:0 auto 12px; max-width:1100px; padding:0 22px}
+figure.foto img{width:100%; aspect-ratio:16/8; object-fit:cover; display:block}
+figure.foto figcaption{font:500 14px/1.5 var(--f-ui); color:var(--gris); margin-top:10px}
+.indice{margin:56px 0 8px; padding:22px 0; border-top:2px solid var(--negro); border-bottom:1px solid var(--linea); font:600 16px/1.5 var(--f-ui)}
+.indice p{margin:0 0 10px; font:italic 400 18px/1.2 var(--f-texto); color:var(--gris)}
+.indice ol{margin:0; padding-left:22px}
+.indice a{text-decoration:none}
+.indice a:hover{text-decoration:underline}
+section.parte{padding-top:64px}
+h2{font:700 clamp(27px,3vw,34px)/1.15 var(--f-ui); letter-spacing:-.02em; margin:0 0 22px; text-wrap:balance}
+h2:has(.n){display:flex; align-items:center; gap:.42em; font-size:clamp(30px,3.6vw,42px); line-height:1.08}
+h2 .n{flex:none; font:400 1.5em/1 'Anton',Impact,sans-serif; color:var(--coral); letter-spacing:0; padding-right:.36em; border-right:3px solid currentColor}
+h3{font:700 21px/1.3 var(--f-ui); letter-spacing:-.01em; margin:40px 0 10px}
+p{margin:0 0 22px}
+sup a{font:700 12px/1 var(--f-ui); color:var(--coral-txt); text-decoration:none; padding:0 1px}
+.grafico{margin:34px 0 34px; padding:24px 0; border-top:1px solid var(--linea); border-bottom:1px solid var(--linea)}
+.grafico h3{font:700 16px/1.35 var(--f-ui); margin:0 0 18px}
+.barras{display:grid; grid-template-columns:repeat(4,1fr); gap:18px; align-items:end; height:190px}
+.barras div{display:flex; flex-direction:column; justify-content:flex-end; height:100%}
+.barras span{display:block; background:var(--coral); opacity:.45}
+.barras div:last-child span{opacity:1}
+.barras b{font:700 26px/1 var(--f-ui); margin-bottom:8px}
+.barras i{font:500 14px/1 var(--f-ui); font-style:normal; color:var(--gris); margin-top:8px}
+.grafico small{display:block; font:500 13px/1.45 var(--f-ui); color:var(--gris); margin-top:16px}
+blockquote{margin:40px 0; padding:0 0 0 24px; border-left:3px solid var(--coral)}
+blockquote p{font:400 italic 24px/1.45 var(--f-texto); margin:0 0 12px}
+blockquote footer{font:500 14px/1.45 var(--f-ui); color:var(--gris)}
+.tuyo{background:var(--oscuro); color:#fff; margin-top:72px; padding:clamp(56px,7vw,88px) 0}
+.tuyo h2 .n{color:var(--helecho)}
+.tuyo p{color:#eef2ee}
+.tuyo blockquote{border-left-color:var(--helecho)}
+.tuyo blockquote p{color:#fff}
+.tuyo blockquote footer{color:#fff}
+.tuyo sup a{color:var(--helecho)}
+.preguntas{list-style:none; margin:40px 0 0; padding:0; border-top:1px solid rgba(255,255,255,.2)}
+.preguntas li{font:600 clamp(22px,2.4vw,27px)/1.35 var(--f-ui); letter-spacing:-.01em; padding:22px 0; border-bottom:1px solid rgba(255,255,255,.2)}
+.circulos{margin-top:8px}
+.circulos{position:relative}
+.circulos{--col:64px}
+.circulo{position:relative; display:grid; grid-template-columns:var(--col) 1fr; column-gap:22px; padding:0 0 40px}
+.circulo>*{grid-column:2}
+.circulo::before{content:""; grid-column:1; grid-row:1 / span 9; justify-self:center; align-self:start; margin-top:2px; width:var(--d,16px); height:var(--d,16px); border-radius:50%; border:2px solid var(--coral); background:var(--crema); position:relative; z-index:1}
+.circulo:not(:last-child)::after{content:""; position:absolute; left:calc(var(--col) / 2 - 1px); top:calc(var(--d,16px) + 4px); bottom:0; width:2px; background:var(--linea)}
+.circulo:nth-child(1){--d:14px}.circulo:nth-child(2){--d:22px}.circulo:nth-child(3){--d:30px}.circulo:nth-child(4){--d:38px}.circulo:nth-child(5){--d:46px}.circulo:nth-child(6){--d:54px}.circulo:nth-child(n+7){--d:60px}
+.circulo:last-child::before{background:var(--coral)}
+@media (max-width:600px){.circulos{--col:40px}.circulo{column-gap:12px}.circulo:nth-child(n+4){--d:34px}}
+.circulo .donde{font:italic 400 18px/1.2 var(--f-texto); color:var(--coral-txt); margin:0 0 6px}
+.circulo h3{margin:0 0 10px; font-size:24px}
+.circulo p:last-child{margin-bottom:0}
+.org{display:flex; gap:10px; flex-wrap:wrap; margin-top:16px}
+.org a{font:600 15px/1 var(--f-ui); border:1.5px solid var(--negro); border-radius:999px; padding:10px 16px; text-decoration:none}
+.nosabe{background:#f3ecdd; padding:30px 28px; margin-top:28px}
+.nosabe p:last-child{margin:0}
+.profundizar{margin-top:72px}
+.profundizar h3.sub{font:italic 400 22px/1.2 var(--f-texto); color:var(--negro); margin:44px 0 4px; padding-bottom:10px; border-bottom:1px solid var(--linea)}
+.recurso{padding:24px 0; border-bottom:1px solid var(--linea)}
+.recurso:first-of-type{border-top:2px solid var(--negro)}
+.recurso .tipo{font:600 14px/1.4 var(--f-ui); color:var(--gris); margin:0 0 6px}
+.recurso h3{font:700 20px/1.3 var(--f-ui); letter-spacing:-.01em; margin:0 0 4px}
+.recurso h3 a{text-decoration:none} .recurso h3 a:hover{text-decoration:underline}
+.recurso .autor{font:500 15px/1.4 var(--f-ui); margin:0 0 10px}
+.recurso p.r{font-size:18px; margin:0}
+.orgs{margin-top:20px; display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px}
+.orgs a{display:flex; flex-direction:column; gap:12px; padding:22px 22px 20px; background:#fff; border:1px solid var(--linea); border-top:3px solid var(--oscuro); text-decoration:none; color:inherit; transition:border-color .2s}
+.orgs img{width:48px; height:48px; border-radius:50%; background:#fff; border:1px solid var(--linea); padding:9px; flex:none}
+.orgs a>div{display:flex; flex-direction:column; flex:1}
+.orgs h3{font:700 19px/1.25 var(--f-ui); margin:0 0 6px}
+.orgs p{font-size:17px; line-height:1.45; margin:0 0 14px; flex:1}
+.orgs span{font:600 14px/1 var(--f-ui); color:var(--coral-txt)}
+.orgs a:hover{border-top-color:var(--coral)}
+.orgs a:hover h4{text-decoration:underline}
+.orgs a:focus-visible{outline:3px solid var(--coral); outline-offset:2px}
+@media (max-width:560px){.orgs{grid-template-columns:1fr}}
+.buscar-orgs{display:flex; align-items:center; justify-content:space-between; gap:18px; margin-top:16px; padding:22px 24px; background:var(--oscuro); color:#fff; text-decoration:none}
+.buscar-orgs b{display:block; font:700 20px/1.25 var(--f-ui); margin-bottom:4px}
+.buscar-orgs span{display:block; font:500 16px/1.4 var(--f-ui); color:#d9e6dc}
+.buscar-orgs i{font:700 26px/1 var(--f-ui); font-style:normal; flex:none}
+.buscar-orgs:hover b{text-decoration:underline}
+.buscar-orgs:focus-visible{outline:3px solid var(--coral); outline-offset:2px}
+
+.video{position:relative; aspect-ratio:16/9; background:#000; margin:0 0 16px}
+.video iframe{position:absolute; inset:0; width:100%; height:100%; border:0}
+.recurso.lectura{display:flex; gap:20px; align-items:flex-start}
+.mini{flex:none; width:120px; height:90px; object-fit:cover; border:1px solid var(--linea); background:#fff; display:block}
+.mini.tipo-txt{display:flex; flex-direction:column; justify-content:space-between; padding:10px; font:700 13px/1.2 var(--f-ui); color:#fff; text-decoration:none}
+.mini.tipo-txt small{font:600 11px/1.2 var(--f-ui); opacity:.85}
+@media (max-width:640px){.mini{width:88px; height:68px}}
+.ayuda{font:500 16px/1.5 var(--f-ui); border-top:2px solid var(--negro); padding-top:20px; margin-top:64px}
+.ayuda b{font-weight:700}
+.ayuda p{margin:0 0 8px}
+.notas{font:400 15px/1.55 var(--f-ui); color:#3a3631; margin-top:56px; padding:28px 0 96px; border-top:1px solid var(--linea)}
+.notas h2{font-size:20px; margin-bottom:16px}
+.notas ol{padding-left:22px; margin:0}
+.notas li{margin-bottom:8px}
+@media (max-width:640px){body{font-size:18px} .nav{gap:16px; font-size:14px} .nav .nb{display:none} .barra{flex-wrap:wrap; row-gap:12px} .nav{width:100%; justify-content:space-between} figure.foto{padding:0} figure.foto figcaption{padding:0 22px} .barras{height:150px}}
+.puerta{margin:30px 0 34px; padding:20px 22px; background:#f3ecdd; border-left:4px solid var(--coral)}
+.puerta p{font:500 17px/1.5 var(--f-ui); margin:0 0 10px}
+.puerta a{font:700 16px/1.3 var(--f-ui); color:var(--coral-txt); text-underline-offset:3px}
+.puerta a i{font-style:normal}
+.puerta a:hover{color:var(--negro)}
+.puerta a[data-prep] i::after{content:"  En preparación"; font:500 13px/1 var(--f-ui); color:var(--gris)}
+.relacionados{margin:56px 0 0; padding:22px 0 18px; border-top:2px solid var(--negro)}
+.relacionados+.indice{margin-top:28px}
+.relacionados p{margin:0 0 10px; font:italic 400 18px/1.2 var(--f-texto); color:var(--gris)}
+.relacionados ul{list-style:none; margin:0; padding:0; columns:2; column-gap:28px}
+.relacionados li{font:600 16px/1.35 var(--f-ui); padding:5px 0; break-inside:avoid}
+.relacionados a{text-decoration:none}
+.relacionados a:hover{text-decoration:underline}
+.relacionados small{font:500 13px/1 var(--f-ui); color:var(--gris)}
+@media (max-width:560px){.relacionados ul{columns:1}}
+.migas{position:sticky; top:0; z-index:40; background:rgba(251,246,236,.95); -webkit-backdrop-filter:blur(10px); backdrop-filter:blur(10px); border-bottom:1px solid var(--linea); padding:11px clamp(20px,4vw,48px)}
+.migas ol{list-style:none; margin:0; padding:0; display:flex; align-items:center; gap:8px; font:600 14px/1.3 var(--f-ui); color:var(--gris); white-space:nowrap; overflow:hidden}
+.migas li{display:flex; align-items:center; gap:8px; min-width:0}
+.migas li+li::before{content:"›"; color:var(--coral); font-weight:700}
+.migas a{color:var(--gris); text-decoration:none}
+.migas a:hover{color:var(--negro); text-decoration:underline; text-underline-offset:3px}
+.migas [aria-current]{color:var(--negro); overflow:hidden; text-overflow:ellipsis}
+.migas [aria-current] span{overflow:hidden; text-overflow:ellipsis}
+.circulo{scroll-margin-top:64px}
+.nav a{white-space:nowrap}
+@media (max-width:760px){.nav{overflow-x:auto; scrollbar-width:none; gap:18px}.nav::-webkit-scrollbar{display:none}}
+</style>
+</head>
+<body>
+<header class="barra"><a class="marca" href="../#/">Minga Social</a><nav class="nav"><a href="../#/temas">Causas</a><a href="../que-puedo-hacer.html">¿Qué puedo hacer?</a><a href="../#/noticias">Noticias</a><a href="../organizaciones.html">Organizaciones</a><a class="nb" href="../#/buscar">Buscar</a></nav></header>
+<nav class="migas" aria-label="Estás en"><ol><li><a href="../#/temas">Causas</a></li><li><a href="../#/area/mayores">Personas mayores</a></li><li aria-current="page"><span>Protección de las personas mayores</span></li></ol></nav>
+
+<main>
+<div class="col cab">
+  <h1>Protección de las personas mayores</h1>
+  <p class="entrada">El maltrato dentro de la familia, la estafa por teléfono, la caída en el baño y el día en que ya no se puede vivir solo tienen algo en común: llegan cuando nadie está mirando. Chile recibe cada vez más denuncias, pero tiene pocos lugares donde proteger a quien las hace. Lo que más llega a tiempo es alguien cerca.</p>
+  <p class="ir"><a href="#p3"><span class="ir-txt"><em>Esto me importa.</em><b>¿Qué puedo hacer?</b></span><span class="ir-flecha" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 5v14M6 13l6 6 6-6"/></svg></span></a></p>
+</div>
+
+<figure class="foto"><img src="https://images.unsplash.com/photo-1773234005378-ceebf3c877b9?w=1800&q=72&auto=format&fit=crop" style="object-position:50% 50%" alt="Dos manos que se toman con cuidado"><figcaption>La protección de una persona mayor casi siempre empieza en alguien cercano que se da cuenta de que algo anda mal.</figcaption></figure>
+
+<div class="col">
+  <nav class="relacionados" aria-label="Desafíos relacionados"><p>Desafíos relacionados</p><ul><li><a href="soledad.html">Soledad en personas mayores</a></li><li><a href="brecha-digital.html">La brecha digital</a></li><li><a href="edadismo.html">Edadismo</a></li><li><a href="../#/tema/cuidar-a-quien-cuida">Cuidar a quien cuida</a> <small>en preparación</small></li><li><a href="../#/tema/redes-de-cuidado">Redes de cuidado</a> <small>en preparación</small></li></ul></nav>
+  <nav class="indice" aria-label="En este desafío"><p>En este desafío</p><ol>
+    <li><a href="#p1">Lo que está pasando</a></li>
+    <li><a href="#p2">Por qué también es asunto tuyo</a></li>
+    <li><a href="#p3">Cómo hacerse cargo</a></li>
+    <li><a href="#p7">Organizaciones que trabajan en esto</a></li>
+    <li><a href="#p4">Lo que muestra la evidencia</a></li>
+    <li><a href="#p5">Lo que todavía no sabemos</a></li>
+    <li><a href="#p6">Para profundizar</a></li>
+  </ol></nav>
+
+  <section class="parte" id="p1">
+    <h2><span class="n">1</span>Lo que está pasando</h2>
+    <p>Envejecer en Chile se parece cada vez más a envejecer solo. Las familias son más chicas, los hijos viven lejos y muchas personas mayores pasan días enteros sin que nadie entre a su casa. Esa distancia no es peligrosa por sí misma, pero deja un espacio en que el daño puede ocurrir sin testigos: el hijo que se queda con la pensión, el llamado que pide una transferencia urgente, la caída de madrugada, la residencia sin permiso donde nadie pregunta.</p>
+    <p>Proteger a una persona mayor no es tratarla como a un niño. Es lo contrario: cuidar que pueda seguir decidiendo sobre su vida, su plata y su casa, y que cuando ya no pueda hacerlo sola, alguien la acompañe sin pasarle por encima. Chile ha avanzado en leyes, pero faltan personas y lugares para cuidar.</p>
+    <h3>Maltrato y abuso económico</h3>
+    <p>En el mundo, una de cada seis personas de 60 años o más sufrió algún tipo de abuso en el último año. El más común es el psicológico, seguido por el económico: que alguien se apropie de su dinero o sus bienes.<sup><a href="#n1">1</a></sup> Chile no tiene una medición nacional reciente. La única es de 2010 y encontró maltrato en el 7,7% de las personas de 65 años o más.<sup><a href="#n2">2</a></sup></p>
+    <p>Lo que sí hay son denuncias. El Servicio Nacional del Adulto Mayor recibió 4.157 en 2025, y el 43% eran casos de violencia dentro de la familia que no habían llegado a tribunales.<sup><a href="#n3">3</a></sup> Los expertos coinciden en que son muchos menos que los casos reales: quien maltrata suele ser alguien de quien la persona mayor depende, y denunciarlo es perder a quien la cuida.</p>
+    <blockquote><p>Hay una subnotificación de los casos, por lo tanto, hay menos conciencia del problema y menos acción al respecto.</p><footer>Sergio Wehinger, académico de la Universidad de Talca<sup><a href="#n4">4</a></sup></footer></blockquote>
+    <p>El abuso económico es el más difícil de ver. No deja marcas: un poder notarial firmado sin entender, una pensión que cobra otro, una casa traspasada «para que no haya problemas después». No hay cifras chilenas sobre cuánto ocurre. Sí hay ley, más de la que se cree. Desde 2010, un pariente que estafa o despoja a una persona de más de 60 años responde penalmente, aunque entre familiares la regla general sea otra.<sup><a href="#n5">5</a></sup> Y la nueva Ley Integral de Personas Mayores, que rige desde junio de 2027, permite que <em>cualquier persona</em> pida protección a un tribunal de familia, sin formalidades, y que el juez ordene devolverle sus bienes a la persona mayor.<sup><a href="#n6">6</a></sup></p>
+    <p>El problema aparece después de la denuncia. En febrero de 2025, 838 personas esperaban un cupo en una residencia pública, y 510 de ellas habían sido enviadas por tribunales de familia por maltrato o violencia intrafamiliar. En todo 2024 entraron 33.<sup><a href="#n7">7</a></sup></p>
+    <blockquote><p>El tribunal no puede ordenar que una persona mayor ingrese inmediatamente, ya que no hay camas.</p><footer>Jessica Arenas, jueza de familia<sup><a href="#n7">7</a></sup></footer></blockquote>
+    <aside class="puerta"><p>El aislamiento es el terreno donde crece el maltrato. Que una persona mayor tenga a alguien con quien hablar es también una forma de protegerla.</p><a href="soledad.html" data-desafio="soledad-mayores">Ver Soledad en personas mayores <i aria-hidden="true">›</i></a></aside>
+    <h3>Estafas telefónicas y digitales</h3>
+    <p>Las denuncias por estafas contra personas de 66 años o más pasaron de 1.969 en 2018 a 9.180 en 2025: casi cinco veces más.<sup><a href="#n8">8</a></sup></p>
+    <div class="grafico" role="img" aria-label="Denuncias por estafa con víctimas de 66 años o más: 1.969 en 2018 y 9.180 en 2025">
+      <h3>Denuncias por estafa con víctimas de 66 años o más</h3>
+      <div class="barras">
+        <div><b>1.969</b><span style="height:21%"></span><i>2018</i></div>
+        <div><b>9.180</b><span style="height:100%"></span><i>2025</i></div>
+      </div>
+      <small>Son denuncias, no casos: muchas víctimas no denuncian por vergüenza. No hay cifras públicas de los años intermedios.<sup><a href="#n8">8</a></sup></small>
+    </div>
+    <p>Hay dos tipos de estafa que conviene distinguir. Una es masiva y de bajo monto: mensajes de texto para «canjear puntos» o «retirar un paquete», falsos avisos del banco por WhatsApp. La otra es de alto monto y suele terminar en una sucursal: un llamado que inventa un accidente de un familiar, una deuda o un premio, y la persona va al banco sin cortar el teléfono. En abril de 2026, en Talcahuano, Carabineros detuvo a dos mujeres que acompañaban a una mujer de 86 años a sacar más de 20 millones de pesos mientras ella seguía hablando con los estafadores.<sup><a href="#n9">9</a></sup></p>
+    <blockquote><p>Simulan accidentes o emergencias de algún familiar para solicitar transferencias de dinero.</p><footer>Jaime Elgueta, auditor general de Carabineros, ante la Cámara de Diputadas y Diputados<sup><a href="#n10">10</a></sup></footer></blockquote>
+    <p>A veces se dice que estafar a una persona mayor tiene una pena especial. No es así: la pena de la estafa depende del monto. Lo que la ley establece desde 2022 es que cometer cualquier delito contra una persona mayor es una agravante, que el juez debe considerar al fijar la condena.<sup><a href="#n5">5</a></sup> En la Cámara se discute un proyecto para que las víctimas mayores de estafas reciban atención jurídica prioritaria.<sup><a href="#n10">10</a></sup></p>
+    <p>Lo que no existe en Chile es alguien que frene la transferencia en el momento crítico. No hay un protocolo para que el cajero de un banco, si ve a una persona mayor nerviosa retirando una suma grande, pueda llamar a la policía. La Comisión para el Mercado Financiero ha optado por la educación, con una campaña junto al SENAMA en los clubes de personas mayores.<sup><a href="#n11">11</a></sup></p>
+    <aside class="puerta"><p>Quien aprende tarde a usar internet aprende también tarde a desconfiar de él. Enseñar a usar el celular es también enseñar a reconocer una estafa.</p><a href="brecha-digital.html" data-desafio="brecha-digital">Ver La brecha digital <i aria-hidden="true">›</i></a></aside>
+    <h3>Caídas y una casa segura</h3>
+    <p>Alrededor de una de cada tres personas de 60 años o más se cae al menos una vez al año. Es la cifra de la última medición nacional, de 2009 y 2010, y es parecida a la de otros países.<sup><a href="#n12">12</a></sup> En el mundo, las caídas mataron a 842 mil personas en 2023, y siete de cada diez eran mayores de 60.<sup><a href="#n13">13</a></sup></p>
+    <p>Una caída rara vez es solo una caída. La fractura de cadera, su consecuencia más grave, cambia la vida de una persona mayor: muchas no vuelven a caminar como antes, y el miedo a caerse de nuevo las encierra en la casa. Las mujeres, que viven más y tienen huesos más frágiles, son las más afectadas.</p>
+    <p>El riesgo crece cuando la casa no ayuda: una escalera sin pasamanos, un baño sin barras, una alfombra suelta, poca luz en el pasillo. Y crece todavía más cuando nadie se entera. Unas 531 mil personas mayores viven solas en Chile.<sup><a href="#n14">14</a></sup> No hay un programa nacional para adaptar sus viviendas. Los consultorios ofrecen talleres de ejercicio para personas mayores, el programa Más Adultos Mayores Autovalentes, que funciona bien pero llega a una fracción pequeña de quienes podrían usarlo.<sup><a href="#n15">15</a></sup></p>
+    <h3>Cuando aparece la dependencia</h3>
+    <p>Más de 288 mil personas mayores tienen dependencia severa: necesitan ayuda para comer, bañarse o levantarse. Desde los 90 años, son la mitad. Casi siempre las cuida una mujer de la familia: el 96% de quienes cuidan son mujeres, la mayoría vive con la persona cuidada y solo una de cada diez recibe un pago.<sup><a href="#n16">16</a></sup></p>
+    <p>En febrero de 2026, Chile aprobó una ley que reconoce el derecho a cuidar y a ser cuidado y crea un Sistema Nacional de Apoyos y Cuidados, que se implementará de forma gradual.<sup><a href="#n17">17</a></sup> Mientras tanto, cuando la familia ya no puede, la alternativa es una residencia, y no alcanzan. En septiembre de 2026 había 993 residencias autorizadas en todo Chile, la mitad en la Región Metropolitana.<sup><a href="#n18">18</a></sup> El último catastro, de 2021, contó unas 24 mil plazas, y una de cada cuatro residencias funcionaba sin autorización sanitaria.<sup><a href="#n16">16</a></sup></p>
+    <p>Esas residencias informales existen porque se necesitan. El 11 de septiembre de 2026 se incendió un hogar sin autorización en Pitrufquén, y murieron 16 personas mayores.<sup><a href="#n19">19</a></sup></p>
+    <blockquote><p>Nadie las cierra porque las necesitas y al final es eso, son residencias que se necesitan, que se están haciendo cargo de este problema social.</p><footer>Soledad Alcalde, directora de la Red ELEAM<sup><a href="#n16">16</a></sup></footer></blockquote>
+    <p>Dentro de las residencias también hay riesgos. El Comité para la Prevención de la Tortura, que las visita, ha encontrado residentes que no saben por qué ingresaron, que no firmaron su consentimiento y que temen dar su opinión.<sup><a href="#n20">20</a></sup> Y cuando no hay residencia, la persona se queda en el hospital. A mediados de 2025 había 1.159 pacientes con alta médica que nadie había ido a buscar; siete de cada diez eran personas mayores, y algunos llevaban más de mil días hospitalizados.<sup><a href="#n20">20</a></sup></p>
+    <p>La dependencia también plantea una pregunta difícil: quién decide. Ante una demencia, la ley chilena ofrece la interdicción: un juez declara a la persona incapaz y nombra a alguien que decide por ella. Chile ratificó en 2017 la Convención Interamericana sobre los Derechos de las Personas Mayores, que protege su derecho a tomar decisiones y a dar su consentimiento informado.<sup><a href="#n21">21</a></sup> Organismos como el Servicio Nacional de la Discapacidad proponen reemplazar la interdicción por apoyos que la propia persona elige.<sup><a href="#n22">22</a></sup> La Ley Integral avanza en esa dirección: prohíbe exigirle a alguien que acredite su lucidez solo por su edad.<sup><a href="#n6">6</a></sup></p>
+    <aside class="puerta"><p>Detrás de cada persona mayor con dependencia hay casi siempre una mujer que la cuida sin descanso y sin sueldo, y que también necesita apoyo.</p><a href="../#/tema/cuidar-a-quien-cuida" data-desafio="cuidar-a-quien-cuida" data-prep>Ver Cuidar a quien cuida <i aria-hidden="true">›</i></a></aside>
+  </section>
+</div>
+
+<section class="parte tuyo" id="p2">
+  <div class="col">
+    <h2><span class="n">2</span>Por qué también es asunto tuyo</h2>
+    <p>El maltrato a una persona mayor casi siempre ocurre puertas adentro, y por eso depende de que alguien de afuera se dé cuenta y no mire para otro lado. La estafa que vacía la cuenta de una vecina se arma en minutos, y una sola persona que pregunte «¿estás segura?» puede detenerla. La caída que deja a alguien en el suelo toda la noche no se evita con más hospitales, sino con una casa adaptada y con alguien que pase a ver. Y cuando llega la dependencia, el cuidado no puede seguir descansando solo en una hija agotada ni en un hogar sin permiso. Las personas mayores que viven solas en tu barrio no tienen a nadie más cerca que tú. Y la vejez que hoy les toca a ellas es la que nos espera a todos.</p>
+  </div>
+</section>
+
+<div class="col">
+  <section class="parte" id="p3">
+    <h2><span class="n">3</span>Cómo hacerse cargo</h2>
+    <p>La evidencia sobre qué protege a las personas mayores es despareja: muy sólida en caídas, débil en maltrato y estafas. Pero en todos los casos apunta a lo mismo: que haya alguien cerca, que esté atento y que sepa qué hacer. Lo que más cambia las cosas es dejar de pensar que la persona mayor de al lado es asunto de su familia.</p>
+    <div class="circulos">
+      <div class="circulo" id="hacer-1">
+        <p class="donde">Para empezar</p>
+        <h3>Aprender a reconocer el maltrato y denunciarlo, aunque la persona no sea de tu familia</h3>
+        <p>Las señales suelen estar a la vista: una persona mayor que deja de salir, que aparece con moretones que no explica, que tiene miedo de quien la cuida, que de pronto no tiene plata para remedios, o que vive en una casa descuidada mientras otro cobra su pensión. Cualquier persona puede denunciarlo. La denuncia se hace en Carabineros, la PDI, la Fiscalía o un tribunal de familia; el Fono Mayor del SENAMA, 800 400 035, orienta sobre cómo hacerlo.<sup><a href="#n23">23</a></sup> Desde junio de 2027, cualquier persona podrá además pedirle directamente a un tribunal de familia que proteja a una persona mayor abandonada o despojada, sin abogado y sin formalidades.<sup><a href="#n6">6</a></sup> Lo más común es no denunciar por no meterse, y eso es lo que permite que el maltrato siga.<sup><a href="#n4">4</a></sup></p>
+        <blockquote><p>La no acción es un tipo de maltrato, la negligencia.</p><footer>Juan Carlos Molina, geriatra<sup><a href="#n3">3</a></sup></footer></blockquote>
+      </div>
+      <div class="circulo" id="hacer-2">
+        <p class="donde">Con regularidad</p>
+        <h3>Acompañar como voluntario a una persona mayor que vive sola</h3>
+        <p>Una persona mayor sin nadie que la llame es más fácil de engañar, de maltratar y de olvidar. En Chile hay organizaciones que buscan voluntarios para acompañar a personas mayores: Amanoz lo hace por teléfono, con dos llamadas a la semana y capacitación previa, y la Fundación Las Rosas y la Sociedad San Vicente de Paul reciben voluntarios en sus hogares.<sup><a href="#n24">24</a></sup> El acompañamiento sirve también para avisar. En un experimento en Estados Unidos, voluntarios que llamaban a personas mayores que ya habían sido víctimas para advertirles de una estafa concreta redujeron la probabilidad de que cayeran, aunque el efecto duró unas dos semanas.<sup><a href="#n25">25</a></sup> Por eso importa la constancia: contar cuál es la estafa que está circulando ahora, y repetir lo esencial. Nadie de la familia va a pedir una transferencia urgente por teléfono; ante la duda, cortar y llamar a alguien de confianza.</p>
+      </div>
+      <div class="circulo" id="hacer-3">
+        <p class="donde">Con otros, en tu barrio</p>
+        <h3>Organizar con tus vecinos casas más seguras y un grupo de ejercicio para personas mayores</h3>
+        <p>Esta es la acción con más respaldo de todas. Revisar la casa de una persona mayor y quitar lo que la hace caer reduce las caídas en un 26%, y en un 38% entre quienes ya se han caído o necesitan ayuda en el día a día.<sup><a href="#n26">26</a></sup> El ejercicio de equilibrio y fuerza las reduce en un 23%.<sup><a href="#n27">27</a></sup> Una junta de vecinos, una parroquia o un grupo de amigos puede hacer ambas cosas: identificar a las personas mayores del barrio que viven solas, ayudarlas a poner barras en el baño, pasamanos y luz en el pasillo, y acompañarlas a los talleres de ejercicio del consultorio, del programa Más Adultos Mayores Autovalentes, o armar un grupo que camine y haga ejercicio junto.<sup><a href="#n15">15</a></sup> De paso, se teje la red que avisa cuando algo anda mal.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="parte" id="p7">
+    <h2><span class="n">4</span>Organizaciones que trabajan en esto</h2>
+    <p>Hay personas que ya están trabajando en esto. Conoce lo que hacen y, si quieres hacer más, súmate.</p>
+    <div class="orgs"><a href="https://amanoz.cl/voluntariado/"><img src="https://www.google.com/s2/favicons?domain=amanoz.cl&sz=64" alt=""><div><h3>Fundación Amanoz</h3><p>Acompañamiento telefónico y presencial a personas mayores que viven solas, con voluntarios capacitados.</p><span>amanoz.cl</span></div></a><a href="https://www.fundacionlasrosas.cl/voluntariados/"><img src="https://www.google.com/s2/favicons?domain=fundacionlasrosas.cl&sz=64" alt=""><div><h3>Fundación Las Rosas</h3><p>Hogares para personas mayores pobres y dependientes en todo Chile. Recibe voluntarios para acompañar a los residentes.</p><span>fundacionlasrosas.cl</span></div></a><a href="https://www.hogardecristo.cl"><img src="https://www.google.com/s2/favicons?domain=hogardecristo.cl&sz=64" alt=""><div><h3>Hogar de Cristo</h3><p>Atención domiciliaria y residencias para personas mayores en situación de pobreza y abandono.</p><span>hogardecristo.cl</span></div></a><a href="https://ssvp.cl"><img src="https://www.google.com/s2/favicons?domain=ssvp.cl&sz=64" alt=""><div><h3>Sociedad San Vicente de Paul</h3><p>Red de hogares para personas mayores, con voluntarios que acompañan y ayudan en el día a día.</p><span>ssvp.cl</span></div></a><a href="https://www.cajmetro.cl"><img src="https://www.google.com/s2/favicons?domain=cajmetro.cl&sz=64" alt=""><div><h3>Corporación de Asistencia Judicial</h3><p>Asesoría y defensa judicial gratuita, también para personas mayores víctimas de abuso patrimonial o maltrato.</p><span>cajmetro.cl</span></div></a><a href="https://www.senama.gob.cl"><img src="https://www.google.com/s2/favicons?domain=senama.gob.cl&sz=64" alt=""><div><h3>SENAMA</h3><p>Servicio Nacional del Adulto Mayor. Programa de Buen Trato, Fono Mayor y asesoría legal a través del programa Defensor Mayor.</p><span>senama.gob.cl</span></div></a></div>
+    <a class="buscar-orgs" href="../organizaciones.html?area=mayores&amp;desde=proteccion-mayores"><div><b>Busca organizaciones cerca de ti</b><span>Más de 17 mil organizaciones de todo Chile, por región, comuna y causa.</span></div><i aria-hidden="true">›</i></a>
+  </section>
+
+  <div class="ayuda">
+    <p><b>Si sabes de una persona mayor que está siendo maltratada, abandonada o despojada:</b> denuncia en Carabineros (133), Fono Familia de Carabineros (149), la PDI (134), la Fiscalía o el tribunal de familia. Fono Mayor de SENAMA, 800 400 035 (gratis), orienta sobre qué hacer. Si es una estafa en curso, llama de inmediato al banco para bloquear las cuentas.</p>
+  </div>
+
+  <section class="parte" id="p4">
+    <h2><span class="n">5</span>Lo que muestra la evidencia</h2>
+    <h3>Las caídas se pueden prevenir</h3>
+    <p>Es el área con mejor evidencia. Una revisión de 108 ensayos con más de 23 mil personas mayores que viven en sus casas encontró que el ejercicio reduce las caídas en un 23%, con certeza alta. Los más eficaces son los de equilibrio y ejercicios funcionales, como levantarse de una silla o subir un escalón; combinados con fuerza, la reducción probablemente llega a un tercio.<sup><a href="#n27">27</a></sup> Otra revisión encontró que quitar los peligros de la casa reduce las caídas en un 26%, y en un 38% entre las personas con más riesgo. La educación sola, en cambio, tiene un efecto incierto.<sup><a href="#n26">26</a></sup> Las guías mundiales publicadas en 2022 recomiendan que a toda persona mayor se le pregunte por sus caídas y se le aconseje actividad física.<sup><a href="#n28">28</a></sup></p>
+    <h3>El maltrato: poca evidencia sobre qué funciona</h3>
+    <p>Una revisión de la Colaboración Cochrane no encontró evidencia suficiente para saber si alguna intervención reduce el maltrato a personas mayores.<sup><a href="#n29">29</a></sup> La Organización Mundial de la Salud considera prometedores el apoyo a quienes cuidan, los programas para ayudar a manejar el dinero, las líneas de ayuda y los equipos que combinan trabajo social, salud y justicia, pero advierte que faltan estudios.<sup><a href="#n1">1</a></sup> Lo que sí está claro es dónde ocurre: la misma organización estima que, en las residencias, dos de cada tres trabajadores reconocen haber cometido alguna forma de abuso en el último año.<sup><a href="#n1">1</a></sup></p>
+    <blockquote><p>Hoy, no tenemos espacios donde asistir a las personas mayores vulneradas en Chile.</p><footer>Marcelo Saravia, abogado<sup><a href="#n30">30</a></sup></footer></blockquote>
+    <h3>Las estafas: avisar a tiempo e interrumpir</h3>
+    <p>Un metaanálisis de doce estudios con más de 41 mil personas estimó que una de cada dieciocho personas mayores sin deterioro cognitivo es víctima de un fraude cada año.<sup><a href="#n31">31</a></sup> Sobre cómo prevenirlo hay pocos estudios sólidos, pero apuntan en una dirección. Advertir de una estafa concreta reduce la probabilidad de caer, aunque el efecto dura poco.<sup><a href="#n25">25</a></sup> En un ensayo con personas que ya habían sido estafadas por correo, una carta redujo la revictimización en un 9%, y cinco envíos sucesivos, en un 22%.<sup><a href="#n32">32</a></sup> En el Reino Unido, desde 2016, los cajeros de los bancos están entrenados para detectar a un cliente que retira dinero bajo presión y llamar a la policía, que llega de inmediato. El programa reporta haber evitado 116 millones de libras en fraudes hasta 2020, aunque son cifras propias, sin evaluación independiente, y en Chile no existe nada parecido.<sup><a href="#n33">33</a></sup></p>
+    <h3>Residencias y hospitales</h3>
+    <p>Cuando una persona mayor ya no puede vivir sola, el sistema chileno tiene pocas respuestas. Las residencias públicas son 22, con unas 1.250 plazas, y la principal fuente de nuevos cupos son las muertes de quienes ya están.<sup><a href="#n7">7</a></sup> La ministra de Salud, May Chomali, lo resumió ante el Senado al hablar de los pacientes que nadie retira de los hospitales: «Eso es abandono».<sup><a href="#n34">34</a></sup></p>
+  </section>
+
+  <section class="parte" id="p5">
+    <h2><span class="n">6</span>Lo que todavía no sabemos</h2>
+    <p>La última medición nacional del maltrato a personas mayores es de 2010, y la de caídas, de la misma época. Desde entonces el país envejeció, cambiaron las familias y llegaron las estafas digitales, pero nadie ha vuelto a medir cuántas personas mayores sufren maltrato o se caen cada año.</p>
+    <p>Tampoco hay cifras públicas de la Fiscalía sobre delitos contra personas mayores según la edad de la víctima, ni datos sobre el abuso económico dentro de la familia: cuántos poderes se firman sin entender, cuántas pensiones cobra otro, cuántas casas se traspasan. Chile no tiene un registro continuo de residencias, de modo que no se sabe cuántas funcionan sin permiso, y las últimas cifras de interdicciones por demencia son de 2018.</p>
+    <p>No se sabe, tampoco, cuántas personas mayores viven en casas que las ponen en riesgo de caer, ni cuánto le cuestan al país las fracturas de cadera.</p>
+    <div class="nosabe"><p>Nadie sabe cuántas personas mayores son maltratadas en Chile. Las 4.157 denuncias que recibió el SENAMA en 2025 son solo las que llegaron, y si se aplicara la tasa que estima la Organización Mundial de la Salud, serían cientos de miles. La distancia entre ambas cifras es, en sí misma, el problema.<sup><a href="#n3">3</a></sup></p></div>
+  </section>
+
+  <section class="parte profundizar" id="p6">
+    <h2>Para profundizar</h2>
+    <h3 class="sub">Videos</h3>
+    <div class="recurso"><div class="video"><iframe src="https://www.youtube-nocookie.com/embed/_MnRTTNm4vg" title="Reportaje de 24 Horas sobre abuso patrimonial" loading="lazy" allow="autoplay; fullscreen; encrypted-media" allowfullscreen></iframe></div><p class="tipo">24 Horas, TVN · 16 min · 2025</p><h3><a href="https://www.youtube.com/watch?v=_MnRTTNm4vg">Abuso patrimonial: saqueadores de la vejez</a></h3><p class="autor">24 Horas Reportajes, con la Corporación de Asistencia Judicial</p><p class="r">Un reportaje sobre cuidadores e hijos que se apropian de pensiones, casas y terrenos de personas mayores, y sobre cómo se puede recuperar lo perdido. Muestra el abuso más difícil de ver.</p></div>
+    <div class="recurso"><div class="video"><iframe src="https://www.youtube-nocookie.com/embed/vnXAipYzCH0" title="Prevención de caídas en el adulto mayor" loading="lazy" allow="autoplay; fullscreen; encrypted-media" allowfullscreen></iframe></div><p class="tipo">Cápsula de salud · 4 min · 2022</p><h3><a href="https://www.youtube.com/watch?v=vnXAipYzCH0">Prevención de caídas en el adulto mayor</a></h3><p class="autor">CESFAM San Alberto Hurtado</p><p class="r">Un equipo de atención primaria explica por qué se caen las personas mayores, qué consecuencias tiene y qué se puede hacer para evitarlo. Breve y práctico, útil para revisar una casa.</p></div>
+    <div class="recurso"><div class="video"><iframe src="https://www.youtube-nocookie.com/embed/N1F4fQA6Vr8" title="Seminario de la Universidad Católica sobre violencia y maltrato hacia personas mayores" loading="lazy" allow="autoplay; fullscreen; encrypted-media" allowfullscreen></iframe></div><p class="tipo">Seminario · 2 h · 2021</p><h3><a href="https://www.youtube.com/watch?v=N1F4fQA6Vr8">Prevención, atención y apoyo frente a la violencia y maltrato hacia personas mayores</a></h3><p class="autor">Pontificia Universidad Católica de Chile</p><p class="r">Un encuentro de especialistas sobre cómo detectar el maltrato, cómo responder y dónde pedir ayuda en Chile. Largo, para quien quiera entender el tema a fondo.</p></div>
+    <h3 class="sub">Libros</h3>
+    <div class="recurso lectura"><a class="mini tipo-txt" style="background:#123F2B" href="https://repositorio.flacsoandes.edu.ec/bitstream/10469/23962/2/LEXTN-Abusleme-ED-id135894-PUBCOM.pdf">Libro<small>2014</small></a><div><p class="tipo">Libro · SENAMA y FLACSO · 2014 · descarga libre</p><h3><a href="https://repositorio.flacsoandes.edu.ec/bitstream/10469/23962/2/LEXTN-Abusleme-ED-id135894-PUBCOM.pdf">Maltrato a las personas mayores en Chile: haciendo visible lo invisible</a></h3><p class="autor">María Teresa Abusleme y Máximo Caballero (compiladores)</p><p class="r">El libro chileno de referencia sobre maltrato a personas mayores: qué formas toma, quiénes lo ejercen y cómo responden las instituciones. Algunos datos tienen años, pero el análisis sigue vigente.</p></div></div>
+    <div class="recurso lectura"><a class="mini tipo-txt" style="background:#B8321D" href="https://www.casadellibro.com/ebook-ser-mortal/9788416252671/2535228">Libro<small>2015</small></a><div><p class="tipo">Libro · Galaxia Gutenberg · 2015</p><h3><a href="https://www.casadellibro.com/ebook-ser-mortal/9788416252671/2535228">Ser mortal</a></h3><p class="autor">Atul Gawande</p><p class="r">Un cirujano estadounidense reflexiona sobre cómo cuidamos a las personas mayores cuando pierden autonomía, y sobre las residencias que protegen el cuerpo pero olvidan lo que hace valiosa una vida. Un libro que cambia la manera de mirar la dependencia.</p></div></div>
+    <div class="recurso lectura"><a class="mini tipo-txt" style="background:#2459C4" href="https://repositorio.cepal.org/entities/publication/a182ffc1-af7b-4f5a-92f0-f41a46e08bf1/full">CEPAL<small>2012</small></a><div><p class="tipo">Libro · CEPAL · 2012 · descarga libre</p><h3><a href="https://repositorio.cepal.org/entities/publication/a182ffc1-af7b-4f5a-92f0-f41a46e08bf1/full">Los derechos de las personas mayores en el siglo XXI</a></h3><p class="autor">Comisión Económica para América Latina y el Caribe</p><p class="r">Reúne estudios sobre los derechos de las personas mayores en América Latina, con un capítulo sobre el maltrato en Chile. Sirve para entender de dónde viene la Convención Interamericana.</p></div></div>
+    <h3 class="sub">Estudios e informes</h3>
+    <div class="recurso lectura"><a class="mini tipo-txt" style="background:#123F2B" href="https://observatorioenvejecimiento.uc.cl/wp-content/uploads/2023/12/Reporte-Observatorio-Envejecimiento-Dependencia-y-Cuidados-Institucionales.pdf">Observatorio UC<small>2023</small></a><div><p class="tipo">Informe · 2023</p><h3><a href="https://observatorioenvejecimiento.uc.cl/wp-content/uploads/2023/12/Reporte-Observatorio-Envejecimiento-Dependencia-y-Cuidados-Institucionales.pdf">Dependencia y cuidados institucionales</a></h3><p class="autor">Observatorio del Envejecimiento UC-Confuturo</p><p class="r">Reúne las cifras de dependencia de la Encuesta Nacional de Discapacidad y Dependencia, el perfil de quienes cuidan y la situación de las residencias, con la opinión de quienes las dirigen.</p></div></div>
+    <div class="recurso lectura"><a class="mini tipo-txt" style="background:#151515" href="https://www.who.int/es/news-room/fact-sheets/detail/abuse-of-older-people">OMS<small>2024</small></a><div><p class="tipo">Nota descriptiva · 2024</p><h3><a href="https://www.who.int/es/news-room/fact-sheets/detail/abuse-of-older-people">Maltrato de las personas mayores</a></h3><p class="autor">Organización Mundial de la Salud</p><p class="r">Un resumen breve de lo que se sabe en el mundo: cuántas personas mayores sufren maltrato, de qué tipo, por qué ocurre y qué intervenciones parecen prometedoras.</p></div></div>
+    <div class="recurso lectura"><a class="mini tipo-txt" style="background:#B8321D" href="https://academiajudicial.cl/wp-content/uploads/2026/08/Actualizacion_normativa_ley_21822-1.pdf">Academia Judicial<small>2026</small></a><div><p class="tipo">Minuta · 2026</p><h3><a href="https://academiajudicial.cl/wp-content/uploads/2026/08/Actualizacion_normativa_ley_21822-1.pdf">Actualización normativa: Ley 21.822</a></h3><p class="autor">Academia Judicial de Chile</p><p class="r">Explica qué cambia la Ley Integral de Personas Mayores: el abandono social, el nuevo procedimiento de protección en los tribunales de familia y quiénes pueden pedirlo.</p></div></div>
+  </section>
+
+  <section class="notas" id="notas">
+    <h2>Notas y fuentes</h2>
+    <ol>
+      <li id="n1">Organización Mundial de la Salud, «Maltrato de las personas mayores», nota descriptiva (15 de junio de 2024).</li>
+      <li id="n2">Ministerio de Salud, Encuesta Nacional de Salud 2009-2010, citada por CEPAL. Es la única medición nacional publicada.</li>
+      <li id="n3">Denuncias y reclamos recibidos por el Programa Buen Trato del SENAMA, obtenidos por transparencia, en <i>24 Horas</i> (16 de octubre de 2026), con declaraciones de Juan Carlos Molina. No son denuncias penales.</li>
+      <li id="n4">Sergio Wehinger, Facultad de Ciencias de la Salud de la Universidad de Talca, en <i>El Mostrador</i> (27 de julio de 2026).</li>
+      <li id="n5">Código Penal, artículos 12 N° 22 (agravante incorporada por la Ley 21.483 de 2022), 69, 467, 468 y 489 (inciso final incorporado por la Ley 20.427 de 2010).</li>
+      <li id="n6">Ley 21.822, Ley Integral de Personas Mayores, que modifica la Ley 19.968 de tribunales de familia (artículos 102 Ñ a 102 V); minuta de la Academia Judicial (agosto de 2026) y Poder Judicial (17 de agosto de 2026). Entra en vigor el 1 de junio de 2027.</li>
+      <li id="n7"><i>CIPER</i>, «Insuficiencia en hogares de larga estadía: 838 adultos mayores están en lista de espera, 510 derivados desde tribunales por maltrato» (15 de mayo de 2025), con datos del SENAMA y declaraciones de Jessica Arenas.</li>
+      <li id="n8">Subsecretaría de Prevención del Delito, denuncias a Carabineros, citadas por <i>El Mercurio</i> y <i>Diario USACH</i> (16 de marzo de 2026). La Cámara de Diputadas y Diputados cita 9.182 en agosto de 2026.</li>
+      <li id="n9"><i>Sabes.cl</i> (10 de abril de 2026).</li>
+      <li id="n10">Comisión de Personas Mayores y Discapacidad de la Cámara de Diputadas y Diputados, sesión sobre el proyecto de ley boletín 18.511-07, en <i>Publilegales</i> (28 de agosto de 2026).</li>
+      <li id="n11">Comisión para el Mercado Financiero, comunicado sobre la campaña «Cuidemos Nuestro Dinero» con el SENAMA (19 de agosto de 2026).</li>
+      <li id="n12">Análisis de la Encuesta Nacional de Salud 2009-2010 en <i>Revista Médica de Chile</i> (2019), que encontró 37% en personas de 60 años o más; el estudio SABE de Santiago (2001) encontró 34%. Cifras tomadas de los resúmenes publicados.</li>
+      <li id="n13">Organización Mundial de la Salud, «Caídas», nota descriptiva (21 de octubre de 2026).</li>
+      <li id="n14">Encuesta CASEN 2022, en Observatorio del Envejecimiento UC-Confuturo, «Los vínculos sociales de las personas mayores en Chile» (2023).</li>
+      <li id="n15">Dirección de Presupuestos, evaluación del programa Más Adultos Mayores Autovalentes del Ministerio de Salud (2021). La evaluación proyectaba una cobertura de 12% de la población objetivo.</li>
+      <li id="n16">Observatorio del Envejecimiento UC-Confuturo, «Dependencia y cuidados institucionales» (diciembre de 2023), con datos de la Encuesta Nacional de Discapacidad y Dependencia 2022 y del catastro de ELEAM del SENAMA de 2021; incluye declaraciones de Soledad Alcalde.</li>
+      <li id="n17">Ley 21.805, que crea el Sistema Nacional de Apoyos y Cuidados (<i>Diario Oficial</i>, 16 de febrero de 2026).</li>
+      <li id="n18">Ministerio de Salud, listado de establecimientos de larga estadía con autorización sanitaria vigente al 14 de septiembre de 2026, en <i>Emol</i> (16 de septiembre de 2026).</li>
+      <li id="n19"><i>Emol</i> (12 de septiembre de 2026).</li>
+      <li id="n20">Comité para la Prevención de la Tortura, informes de visita al ELEAM Miguel Frank Vega y a las camas sociosanitarias del Hospital de Lautaro (2025).</li>
+      <li id="n21">Convención Interamericana sobre la Protección de los Derechos Humanos de las Personas Mayores (OEA, 2015), artículos 7 y 11; ratificada por Chile en 2017.</li>
+      <li id="n22">Servicio Nacional de la Discapacidad, documento sobre capacidad jurídica e interdicción.</li>
+      <li id="n23">Ventanilla Única Social, fichas «Buen trato al adulto mayor» y «Defensor Mayor» del SENAMA. Según la ficha oficial, Fono Mayor es para orientación, no para denuncias.</li>
+      <li id="n24">Fundación Amanoz, programa de voluntariado; sitios de la Fundación Las Rosas y la Sociedad San Vicente de Paul (revisados en diciembre de 2026).</li>
+      <li id="n25">Scheibe y otros, «Forewarning reduces fraud susceptibility in vulnerable consumers», <i>Basic and Applied Social Psychology</i> 36(3) (2014).</li>
+      <li id="n26">Clemson y otros, «Environmental interventions for preventing falls in older people living in the community», <i>Cochrane Database of Systematic Reviews</i> (2023).</li>
+      <li id="n27">Sherrington y otros, «Exercise for preventing falls in older people living in the community», <i>Cochrane Database of Systematic Reviews</i> (2019).</li>
+      <li id="n28">Montero-Odasso y otros, «World guidelines for falls prevention and management for older adults: a global initiative», <i>Age and Ageing</i> 51(9) (2022).</li>
+      <li id="n29">Baker y otros, «Interventions for preventing abuse in the elderly», <i>Cochrane Database of Systematic Reviews</i>, CD010321 (2016).</li>
+      <li id="n30">Marcelo Saravia, entrevista en <i>Diario Constitucional</i> (21 de junio de 2026).</li>
+      <li id="n31">Burnes y otros, «Prevalence of financial fraud and scams among older adults in the United States: a systematic review and meta-analysis», <i>American Journal of Public Health</i> 107(8) (2017).</li>
+      <li id="n32">DeLiema y otros, ensayo aleatorizado con víctimas de fraude por correo, resumen presentado en congreso, <i>Innovation in Aging</i> (2024). No informa el tamaño de la muestra.</li>
+      <li id="n33">Action Fraud y UK Finance, Banking Protocol (2020). Cifras del propio programa.</li>
+      <li id="n34"><i>CNN Chile</i>, «Ministra de Salud informa que cerca de mil pacientes están abandonados en hospitales del país».</li>
+    </ol>
+  </section>
+</div>
+</main>
+<style id="guia-css">
+.guia{position:fixed; z-index:20; font-family:var(--f-ui); opacity:0; pointer-events:none; transition:opacity .2s}
+.guia.ver{opacity:1; pointer-events:auto}
+.guia ol{list-style:none; margin:0; padding:0}
+.guia a{display:flex; gap:10px; align-items:baseline; text-decoration:none; color:var(--gris); font:500 14px/1.3 var(--f-ui); padding:7px 0 7px 14px; border-left:3px solid var(--linea)}
+.guia a b{font:400 16px/1 'Anton',Impact,sans-serif; color:inherit; min-width:.8em}
+.guia a:hover{color:var(--negro)}
+.guia a.activo{color:var(--negro); font-weight:700; border-left-color:var(--coral)}
+.guia a.activo b{color:var(--coral)}
+.guia .g-tit{font:italic 400 15px/1.2 var(--f-texto); color:var(--gris); margin:0 0 10px}
+.guia-fila{display:none}
+@media (min-width:1180px){
+  .guia{top:110px; left:max(24px, calc(50% - 340px - 250px)); width:210px; background:var(--crema); padding:16px 16px 12px; border:1px solid var(--linea)}
+}
+@media (max-width:1179px){
+  .guia{top:0; left:0; right:0; background:var(--crema); border-bottom:1px solid var(--linea); box-shadow:0 2px 10px rgba(0,0,0,.06)}
+  .guia .g-tit{display:none}
+  .guia-fila{display:flex; align-items:center; gap:4px; padding:0 8px 0 18px; height:52px}
+  .guia-btn{display:flex; align-items:center; gap:10px; flex:1; min-width:0; background:none; border:0; padding:0; font:700 15px/1.2 var(--f-ui); color:var(--negro); text-align:left; cursor:pointer}
+  .guia-btn b{font:400 20px/1 'Anton',Impact,sans-serif; color:var(--coral)}
+  .guia-btn span{overflow:hidden; text-overflow:ellipsis; white-space:nowrap}
+  .guia-btn i{font-style:normal; color:var(--gris); margin-left:auto; transition:transform .2s}
+  .guia.abierta .guia-btn i{transform:rotate(180deg)}
+  .guia-flecha{flex:none; width:40px; height:40px; border:0; background:none; font:700 20px/1 var(--f-ui); color:var(--negro); cursor:pointer}
+  .guia-flecha:disabled{color:var(--linea); cursor:default}
+  .guia ol{display:none; padding:4px 18px 14px}
+  .guia.abierta ol{display:block}
+}
+.parte{scroll-margin-top:72px}
+@media (prefers-reduced-motion:reduce){.guia{transition:none}}
+</style>
+<script>
+(function(){
+  var links=[].slice.call(document.querySelectorAll('.indice ol a'));
+  if(!links.length) return;
+  var items=links.map(function(a,i){return {id:a.getAttribute('href').slice(1), txt:a.textContent, n:i+1}});
+  var nav=document.createElement('nav'); nav.className='guia'; nav.setAttribute('aria-label','Capítulos de este desafío');
+  nav.innerHTML='<div class="guia-fila"><button class="guia-flecha" data-d="-1" aria-label="Capítulo anterior">‹</button><button class="guia-btn" aria-expanded="false"><b></b><span></span><i>▾</i></button><button class="guia-flecha" data-d="1" aria-label="Capítulo siguiente">›</button></div><p class="g-tit">En este desafío</p><ol>'+
+    items.map(function(it){return '<li><a href="#'+it.id+'"><b>'+it.n+'</b>'+it.txt+'</a></li>'}).join('')+'</ol>';
+  document.body.appendChild(nav);
+  var as=[].slice.call(nav.querySelectorAll('ol a')), btn=nav.querySelector('.guia-btn'), actual=0;
+  function ir(i){var el=document.getElementById(items[i].id); if(el) el.scrollIntoView({behavior: matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'}); nav.classList.remove('abierta'); btn.setAttribute('aria-expanded','false');}
+  as.forEach(function(a,i){a.addEventListener('click',function(e){e.preventDefault(); ir(i);})});
+  btn.addEventListener('click',function(){var ab=nav.classList.toggle('abierta'); btn.setAttribute('aria-expanded',ab)});
+  [].forEach.call(nav.querySelectorAll('.guia-flecha'),function(f){f.addEventListener('click',function(){var j=actual+ +f.dataset.d; if(j>=0&&j<items.length) ir(j);})});
+  var indice=document.querySelector('.indice');
+  function marcar(){
+    var y=innerHeight*0.3, k=0;
+    items.forEach(function(it,i){var el=document.getElementById(it.id); if(el && el.getBoundingClientRect().top<=y) k=i;});
+    actual=k;
+    as.forEach(function(a,i){a.classList.toggle('activo',i===k); if(i===k) a.setAttribute('aria-current','true'); else a.removeAttribute('aria-current');});
+    btn.querySelector('b').textContent=items[k].n; btn.querySelector('span').textContent=items[k].txt;
+    var fl=nav.querySelectorAll('.guia-flecha'); fl[0].disabled=k===0; fl[1].disabled=k===items.length-1;
+    var r=indice.getBoundingClientRect(); var notas=document.getElementById('notas');
+    var fin=notas && notas.getBoundingClientRect().top<innerHeight*0.5;
+    nav.classList.toggle('ver', r.bottom<0 && !fin);
+    if(!nav.classList.contains('ver')) nav.classList.remove('abierta');
+  }
+  addEventListener('scroll',marcar,{passive:true}); addEventListener('resize',marcar); marcar();
+})();
+</script>
+<script src="../js/datos/areas.js?v=44"></script>
+<script src="../js/menu.js?v=3" data-base="../"></script>
+</body>
+</html>

@@ -56,6 +56,13 @@ window.RELACIONADOS = {
   "nivelacion",
   "redes-de-cuidado"
  ],
+ "proteccion-mayores": [
+  "soledad-mayores",
+  "brecha-digital",
+  "edadismo",
+  "cuidar-a-quien-cuida",
+  "redes-de-cuidado"
+ ],
  "edadismo": [
   "soledad-mayores",
   "brecha-digital",
