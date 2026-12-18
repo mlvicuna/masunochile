@@ -42,11 +42,11 @@ html{scrollbar-color:var(--oscuro) var(--crema)}
 .nav{display:flex; gap:22px; margin-left:auto; align-items:center}
 .nav a{font:600 15px/1 var(--f-ui); text-decoration:none; padding:8px 2px; border-bottom:2px solid transparent}
 .nav a:hover{border-bottom-color:var(--tinta)}
-.nav a[aria-current="page"]{border-bottom-color:var(--coral)}
+.nav a[aria-current="page"]{border-bottom-color:var(--negro)}
 .nav-buscar{display:flex; align-items:center; gap:6px}
 .nav-buscar svg{width:18px; height:18px; fill:none; stroke:currentColor; stroke-width:2.2; stroke-linecap:round}
-.btn-hoy{font:700 15px/1 var(--f-ui); background:var(--coral); color:var(--negro); text-decoration:none; padding:12px 20px; border-radius:var(--r-pill); white-space:nowrap; transition:background .2s}
-.btn-hoy:hover{background:var(--negro); color:#fff}
+.btn-hoy{font:700 15px/1 var(--f-ui); background:var(--negro); color:#fff; text-decoration:none; padding:12px 20px; border-radius:var(--r-pill); white-space:nowrap; transition:background .2s}
+.btn-hoy:hover{background:var(--helecho); color:var(--negro)}
 @media (max-width:720px){
   .barra{gap:12px; flex-wrap:wrap; row-gap:4px}
   .nav{order:3; flex-basis:100%; margin-left:0; justify-content:space-between}
