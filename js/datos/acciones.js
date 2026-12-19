@@ -123,58 +123,26 @@ window.ACCIONES = [
  {
   "tema": "proteccion-infancia",
   "n": 1,
-  "donde": "Si un niño te cuenta algo",
-  "t": "Creerle y pedir orientación",
-  "r": "Dile «te creo», «no es tu culpa» y «hiciste bien en contarme». No le hagas muchas preguntas ni enfrentes a quien le hizo daño.",
+  "donde": "Cada día, en tu casa",
+  "t": "Criar sin castigo físico",
+  "r": "Ninguna palmada es «leve» para un niño. El castigo físico no mejora la conducta: se asocia con más agresividad, más problemas de salud mental y una peor relación con los padres, y ningún estudio ha encontrado que sirva.",
   "url": "desafio/proteccion-infancia.html#hacer-1"
  },
  {
   "tema": "proteccion-infancia",
   "n": 2,
-  "donde": "En tu familia",
-  "t": "Darles palabras a los niños",
-  "r": "Enséñales los nombres correctos de las partes del cuerpo y la diferencia entre una sorpresa y un secreto: una sorpresa se cuenta pronto y alegra a todos; un secreto que incomoda nunca se guarda.",
+  "donde": "En el colegio de tus hijos",
+  "t": "Proponer en el colegio un programa de autocuidado y prevención del abuso que tenga evidencia",
+  "r": "Todos los colegios y jardines están obligados a tener un protocolo frente al abuso sexual, pero ninguna norma les exige enseñar a los niños a prevenirlo.",
   "url": "desafio/proteccion-infancia.html#hacer-2"
  },
  {
   "tema": "proteccion-infancia",
   "n": 3,
-  "donde": "En internet",
-  "t": "Acompañar lo que hacen en línea",
-  "r": "Conversa con los niños sobre los juegos y redes que usan, y explícales que un adulto que les pide fotos, secretos o encontrarse en persona está haciendo algo que no corresponde, aunque parezca simpático.",
+  "donde": "En tu casa, por un tiempo",
+  "t": "Ser familia de acogida",
+  "r": "Una familia de acogida recibe en su casa a un niño que no puede vivir con sus padres mientras un juez decide si vuelve con ellos o pasa a adopción. Puede acoger una persona sola, una pareja, con o sin hijos, o una persona mayor.",
   "url": "desafio/proteccion-infancia.html#hacer-3"
- },
- {
-  "tema": "proteccion-infancia",
-  "n": 4,
-  "donde": "Al criar",
-  "t": "Poner límites sin golpes",
-  "r": "Cuando sientas que vas a perder el control, aléjate un momento antes de reaccionar.",
-  "url": "desafio/proteccion-infancia.html#hacer-4"
- },
- {
-  "tema": "proteccion-infancia",
-  "n": 5,
-  "donde": "Con quien cría sin ayuda",
-  "t": "Ofrecer un respiro concreto",
-  "r": "Cuidar a los niños una tarde, ir a buscarlos al colegio o acompañar a un control médico. Bajar la carga de quien cría solo es una de las formas más directas de prevenir el maltrato.",
-  "url": "desafio/proteccion-infancia.html#hacer-5"
- },
- {
-  "tema": "proteccion-infancia",
-  "n": 6,
-  "donde": "Donde hay niños",
-  "t": "Proponer reglas simples de cuidado",
-  "r": "En el colegio, el club deportivo, la parroquia o el grupo scout, pregunta cómo evitan que un adulto quede a solas con un niño en un lugar cerrado.",
-  "url": "desafio/proteccion-infancia.html#hacer-6"
- },
- {
-  "tema": "proteccion-infancia",
-  "n": 7,
-  "donde": "Con otros",
-  "t": "Abrir tu casa o tu tiempo",
-  "r": "Puedes postular como familia de acogida externa ante el Servicio de Protección Especializada: no exige estar casado, tener hijos ni una casa grande, y hay capacitación, acompañamiento y apoyo económico.",
-  "url": "desafio/proteccion-infancia.html#hacer-7"
  },
  {
   "tema": "pantallas",

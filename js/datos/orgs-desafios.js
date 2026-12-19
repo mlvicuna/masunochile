@@ -121,14 +121,24 @@ window.ORGS_DESAFIOS = {
    "dom": "amparoyjusticia.cl"
   },
   {
-   "n": "Fundación Abrázame",
-   "url": "https://www.abrazame.cl",
-   "dom": "abrazame.cl"
+   "n": "Servicio de Protección Especializada",
+   "url": "https://www.servicioproteccion.gob.cl/portal/Familias-de-Acogida/-Quiero-ser-Familia-de-Acogida/",
+   "dom": "servicioproteccion.gob.cl"
   },
   {
-   "n": "Proyecto B",
-   "url": "https://www.proyectob.cl",
-   "dom": "proyectob.cl"
+   "n": "Elegimos Acoger",
+   "url": "https://www.elegimosacoger.cl",
+   "dom": "elegimosacoger.cl"
+  },
+  {
+   "n": "Fundación Ciudad del Niño",
+   "url": "https://www.ciudaddelnino.cl",
+   "dom": "ciudaddelnino.cl"
+  },
+  {
+   "n": "ONG Raíces",
+   "url": "https://www.ongraices.org",
+   "dom": "ongraices.org"
   },
   {
    "n": "Fundación Portas",
@@ -136,9 +146,14 @@ window.ORGS_DESAFIOS = {
    "dom": "fundacionportas.cl"
   },
   {
-   "n": "Servicio de Protección Especializada",
-   "url": "https://www.chileatiende.gob.cl/fichas/42116-inscripcion-en-el-programa-familia-de-acogida",
-   "dom": "chileatiende.gob.cl"
+   "n": "Corporación Abriendo Puertas",
+   "url": "https://www.corporacionabriendopuertas.cl",
+   "dom": "corporacionabriendopuertas.cl"
+  },
+  {
+   "n": "Coaniquem",
+   "url": "https://coaniquem.cl",
+   "dom": "coaniquem.cl"
   }
  ],
  "proyecto-de-vida": [

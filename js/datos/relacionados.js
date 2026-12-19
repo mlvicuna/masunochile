@@ -20,10 +20,12 @@ window.RELACIONADOS = {
   "leer-comprender"
  ],
  "proteccion-infancia": [
-  "pantallas",
   "primera-infancia",
+  "pobreza-infantil",
+  "pantallas",
   "convivencia-escolar",
   "salud-mental-jovenes",
+  "riesgos-adolescencia",
   "violencia"
  ],
  "convivencia-escolar": [
