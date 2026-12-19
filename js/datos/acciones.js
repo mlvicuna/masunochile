@@ -99,8 +99,8 @@ window.ACCIONES = [
  {
   "tema": "primera-infancia",
   "n": 1,
-  "donde": "Cada día, en tu casa",
-  "t": "Leerles a tus hijos en voz alta cada día, conversando sobre el cuento",
+  "donde": "Cada día, en tu casa o en tu barrio",
+  "t": "Leerles en voz alta a niños pequeños, conversando sobre el cuento: a tus hijos cada día, o a otros niños en el consultorio o el jardín",
   "r": "Elige un momento fijo, como antes de dormir, y empieza desde que tu hijo es guagua: la Academia Americana de Pediatría recomienda leer desde el nacimiento hasta por lo menos kínder.",
   "url": "desafio/primera-infancia.html#hacer-1"
  },
