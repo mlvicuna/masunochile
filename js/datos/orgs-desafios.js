@@ -1,4 +1,4 @@
-/* Minga Social · organizaciones de cada desafío, sacadas de desafio/*.html (15 dic 2026).
+/* Minga Social · organizaciones de cada desafío. Las genera herramientas/generar_datos.py desde desafio/*.html: no editar a mano.
    Las usa la página de cada causa. */
 window.ORGS_DESAFIOS = {
  "convivencia-escolar": [

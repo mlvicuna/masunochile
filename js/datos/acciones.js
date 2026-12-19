@@ -1,4 +1,4 @@
-/* Minga Social · acciones de cada desafío. Lo genera web-masuno/generador/acciones_minga.py: no editar a mano. */
+/* Minga Social · acciones de cada desafío. Las genera herramientas/generar_datos.py desde desafio/*.html: no editar a mano. */
 window.ACCIONES = [
  {
   "tema": "soledad-mayores",
