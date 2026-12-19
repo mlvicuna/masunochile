@@ -69,5 +69,14 @@ window.RELACIONADOS = {
   "proteccion-mayores",
   "buen-trato-trabajo",
   "cohesion"
+ ],
+ "riesgos-adolescencia": [
+  "salud-mental-jovenes",
+  "proyecto-de-vida",
+  "pantallas",
+  "convivencia-escolar",
+  "adicciones",
+  "seguridad-barrio",
+  "reinsercion"
  ]
 };

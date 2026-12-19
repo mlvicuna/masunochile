@@ -35,6 +35,10 @@
       P('8342278', '60% 40%', 'Una madre acompaña a su hijo con las tareas'),
       U('1758687127405-f45f90509902', '50% 40%', 'Una madre acompaña a su hijo afligido en el sillón')
     ],
+    'riesgos-adolescencia': [
+      U('1596479042353-6c83567a1d00', '50% 30%', 'Un joven con camisa a cuadros mira de frente a la cámara'),
+      U('1760574756267-ad17f96cea76', '50% 45%', 'Tres jóvenes conversan sentados en una escalera')
+    ],
     'proyecto-de-vida': [
       P('9883889', '50% 30%', 'Adolescente sonríe con su mochila al hombro'),
       U('1758270704763-22072a90d3b6', '50% 45%', 'Estudiantes en clases'),

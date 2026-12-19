@@ -203,18 +203,58 @@ window.ORGS_DESAFIOS = {
   }
  ],
  "brecha-digital": [
-  {"n": "Fundación Conecta Mayor UC", "url": "https://conectamayor.cl", "dom": "conectamayor.cl"},
-  {"n": "BiblioRedes", "url": "https://www.biblioredes.gob.cl", "dom": "biblioredes.gob.cl"},
-  {"n": "SENAMA", "url": "https://www.senama.gob.cl", "dom": "senama.gob.cl"},
-  {"n": "OpenSeniors, Universidad de Chile", "url": "https://uchile.cl/noticias/243344/fcfm-y-entel-lideran-programa-de-formacion-digital-para-personas-mayores", "dom": "uchile.cl"}
+  {
+   "n": "Fundación Conecta Mayor UC",
+   "url": "https://conectamayor.cl",
+   "dom": "conectamayor.cl"
+  },
+  {
+   "n": "BiblioRedes",
+   "url": "https://www.biblioredes.gob.cl",
+   "dom": "biblioredes.gob.cl"
+  },
+  {
+   "n": "SENAMA",
+   "url": "https://www.senama.gob.cl",
+   "dom": "senama.gob.cl"
+  },
+  {
+   "n": "OpenSeniors, Universidad de Chile",
+   "url": "https://uchile.cl/noticias/243344/fcfm-y-entel-lideran-programa-de-formacion-digital-para-personas-mayores",
+   "dom": "uchile.cl"
+  }
  ],
  "proteccion-mayores": [
-  {"n": "Fundación Amanoz", "url": "https://amanoz.cl/voluntariado/", "dom": "amanoz.cl"},
-  {"n": "Fundación Las Rosas", "url": "https://www.fundacionlasrosas.cl/voluntariados/", "dom": "fundacionlasrosas.cl"},
-  {"n": "Hogar de Cristo", "url": "https://www.hogardecristo.cl", "dom": "hogardecristo.cl"},
-  {"n": "Sociedad San Vicente de Paul", "url": "https://ssvp.cl", "dom": "ssvp.cl"},
-  {"n": "Corporación de Asistencia Judicial", "url": "https://www.cajmetro.cl", "dom": "cajmetro.cl"},
-  {"n": "SENAMA", "url": "https://www.senama.gob.cl", "dom": "senama.gob.cl"}
+  {
+   "n": "Fundación Amanoz",
+   "url": "https://amanoz.cl/voluntariado/",
+   "dom": "amanoz.cl"
+  },
+  {
+   "n": "Fundación Las Rosas",
+   "url": "https://www.fundacionlasrosas.cl/voluntariados/",
+   "dom": "fundacionlasrosas.cl"
+  },
+  {
+   "n": "Hogar de Cristo",
+   "url": "https://www.hogardecristo.cl",
+   "dom": "hogardecristo.cl"
+  },
+  {
+   "n": "Sociedad San Vicente de Paul",
+   "url": "https://ssvp.cl",
+   "dom": "ssvp.cl"
+  },
+  {
+   "n": "Corporación de Asistencia Judicial",
+   "url": "https://www.cajmetro.cl",
+   "dom": "cajmetro.cl"
+  },
+  {
+   "n": "SENAMA",
+   "url": "https://www.senama.gob.cl",
+   "dom": "senama.gob.cl"
+  }
  ],
  "soledad-mayores": [
   {
@@ -236,6 +276,48 @@ window.ORGS_DESAFIOS = {
    "n": "SENAMA",
    "url": "https://www.senama.gob.cl",
    "dom": "senama.gob.cl"
+  }
+ ],
+ "riesgos-adolescencia": [
+  {
+   "n": "Fundación San Carlos de Maipo",
+   "url": "https://www.fsancarlos.cl",
+   "dom": "fsancarlos.cl"
+  },
+  {
+   "n": "Fundación Paréntesis",
+   "url": "https://parentesis.cl",
+   "dom": "parentesis.cl"
+  },
+  {
+   "n": "Fundación Antonia",
+   "url": "https://www.fundacionantonia.org",
+   "dom": "fundacionantonia.org"
+  },
+  {
+   "n": "Fundación Sembrar Futuro",
+   "url": "https://sembrarfuturo.cl",
+   "dom": "sembrarfuturo.cl"
+  },
+  {
+   "n": "Fundación Súmate",
+   "url": "https://www.hogardecristo.cl/sumate/",
+   "dom": "hogardecristo.cl"
+  },
+  {
+   "n": "Fundación Proyecto B",
+   "url": "https://www.fundacionproyectob.cl",
+   "dom": "fundacionproyectob.cl"
+  },
+  {
+   "n": "Fundación Wenüy",
+   "url": "https://www.fundacionwenuy.cl",
+   "dom": "fundacionwenuy.cl"
+  },
+  {
+   "n": "Fundación Tierra de Esperanza",
+   "url": "https://tdesperanza.cl",
+   "dom": "tdesperanza.cl"
   }
  ]
 };

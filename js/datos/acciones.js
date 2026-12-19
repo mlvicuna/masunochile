@@ -297,6 +297,30 @@ window.ACCIONES = [
   "url": "desafio/salud-mental-jovenes.html#hacer-5"
  },
  {
+  "tema": "riesgos-adolescencia",
+  "n": 1,
+  "donde": "Para empezar",
+  "t": "No darles alcohol a los menores de edad, ni siquiera en la casa, y saber dónde y con quién están",
+  "r": "Está muy extendida la idea de que enseñar a tomar en la casa protege. La evidencia dice lo contrario.",
+  "url": "desafio/riesgos-adolescencia.html#hacer-1"
+ },
+ {
+  "tema": "riesgos-adolescencia",
+  "n": 2,
+  "donde": "Con otros, en el colegio",
+  "t": "Proponer en el colegio un programa de prevención con evidencia",
+  "r": "Lo que funciona no es una charla al año, sino programas que enseñan a manejar emociones, a decir que no y a resistir la presión del grupo, aplicados por los propios profesores durante varios años.",
+  "url": "desafio/riesgos-adolescencia.html#hacer-2"
+ },
+ {
+  "tema": "riesgos-adolescencia",
+  "n": 3,
+  "donde": "Con regularidad, durante un año",
+  "t": "Ser mentor o tutor de un joven que no tiene a un adulto cerca",
+  "r": "Un adulto que no es su padre y que se junta con un joven cada semana, durante mucho tiempo, reduce la delincuencia y mejora el rendimiento escolar. El efecto es modesto pero consistente. La condición es la constancia.",
+  "url": "desafio/riesgos-adolescencia.html#hacer-3"
+ },
+ {
   "tema": "proyecto-de-vida",
   "n": 1,
   "donde": "Con un joven que conoces",
