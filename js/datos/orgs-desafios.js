@@ -319,5 +319,47 @@ window.ORGS_DESAFIOS = {
    "url": "https://tdesperanza.cl",
    "dom": "tdesperanza.cl"
   }
+ ],
+ "pobreza-infantil": [
+  {
+   "n": "TECHO-Chile",
+   "url": "https://cl.techo.org",
+   "dom": "cl.techo.org"
+  },
+  {
+   "n": "Hogar de Cristo",
+   "url": "https://www.hogardecristo.cl",
+   "dom": "hogardecristo.cl"
+  },
+  {
+   "n": "Fundación Superación de la Pobreza",
+   "url": "https://superacionpobreza.cl",
+   "dom": "superacionpobreza.cl"
+  },
+  {
+   "n": "Fundación Letra Libre",
+   "url": "https://www.letralibre.cl",
+   "dom": "letralibre.cl"
+  },
+  {
+   "n": "Conectado Aprendo",
+   "url": "https://www.conectadoaprendo.cl",
+   "dom": "conectadoaprendo.cl"
+  },
+  {
+   "n": "Fundación Giracuentos",
+   "url": "https://giracuentos.cl",
+   "dom": "giracuentos.cl"
+  },
+  {
+   "n": "Red de Alimentos",
+   "url": "https://www.redalimentos.cl",
+   "dom": "redalimentos.cl"
+  },
+  {
+   "n": "Fundación Crecer con Todos",
+   "url": "https://fundacioncrecercontodos.cl",
+   "dom": "fundacioncrecercontodos.cl"
+  }
  ]
 };

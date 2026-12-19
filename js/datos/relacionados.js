@@ -78,5 +78,14 @@ window.RELACIONADOS = {
   "adicciones",
   "seguridad-barrio",
   "reinsercion"
+ ],
+ "pobreza-infantil": [
+  "primera-infancia",
+  "proyecto-de-vida",
+  "riesgos-adolescencia",
+  "fin-de-mes",
+  "calle-vivienda",
+  "leer-comprender",
+  "alimentacion"
  ]
 };

@@ -321,6 +321,30 @@ window.ACCIONES = [
   "url": "desafio/riesgos-adolescencia.html#hacer-3"
  },
  {
+  "tema": "pobreza-infantil",
+  "n": 1,
+  "donde": "Para empezar",
+  "t": "Ayudar a una familia con niños a pedir los apoyos del Estado que le corresponden",
+  "r": "Muchas familias no reciben lo que ya les corresponde, porque no saben que existe o porque el trámite las supera.",
+  "url": "desafio/pobreza-infantil.html#hacer-1"
+ },
+ {
+  "tema": "pobreza-infantil",
+  "n": 2,
+  "donde": "Una vez a la semana",
+  "t": "Leerles a niños pequeños en el consultorio o el jardín de un barrio vulnerable",
+  "r": "Los niños que escuchan cuentos y conversan sobre ellos aprenden más palabras, sobre todo cuando el adulto pregunta, deja que el niño cuente y relaciona la historia con su vida.",
+  "url": "desafio/pobreza-infantil.html#hacer-2"
+ },
+ {
+  "tema": "pobreza-infantil",
+  "n": 3,
+  "donde": "Con regularidad, durante unos meses",
+  "t": "Hacer tutorías a niños de un colegio de un barrio vulnerable",
+  "r": "Las tutorías están entre lo que mejor funciona en educación, sobre todo con varias sesiones a la semana y en los primeros cursos. Los voluntarios logran menos que los profesores, pero logran.",
+  "url": "desafio/pobreza-infantil.html#hacer-3"
+ },
+ {
   "tema": "proyecto-de-vida",
   "n": 1,
   "donde": "Con un joven que conoces",
