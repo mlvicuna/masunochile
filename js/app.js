@@ -151,25 +151,24 @@
     /* 18 dic 2026: abre con las noticias del último día (la principal grande y las demás al lado), una cinta con las anteriores y después las causas */
     var ns = NOTICIAS.slice(), dia = ns.length ? ns[0].iso : '';
     var delDia = ns.filter(function(n){ return n.iso === dia; });
-    var lado = delDia.slice(1); ns.forEach(function(n){ if (lado.length < 4 && n.iso !== dia) lado.push(n); });
+    var lado = delDia.slice(1, 4); ns.forEach(function(n){ if (lado.length < 3 && n.iso !== dia) lado.push(n); });
     var cinta = ns.filter(function(n){ return delDia.indexOf(n) < 0 && lado.indexOf(n) < 0; }).slice(0, 12);
     function causaDe(n){ var t = tema(n.temas[0]); return t ? area(t.areas[0]) : null; }
-    function desafio(n){ var t = tema(n.temas[0]); return t ? '<a class="i2-hd" href="#/tema/' + t.id + '"><small>Es parte del desafío</small><b>' + esc(t.n) + '</b><span class="i2-hd-f" aria-hidden="true">→</span></a>' : ''; }
+    function desafio(n){ var t = tema(n.temas[0]); return t ? '<a class="i2-dp" href="#/tema/' + t.id + '"><small>Desafío</small><b>' + esc(t.n) + '</b><span aria-hidden="true">→</span></a>' : ''; }
     var p = delDia[0];
     var cp = p && causaDe(p);
     /* la noticia y su desafío son dos enlaces distintos: el desafío lleva directo a su página */
     var principal = p ? '<article class="i2-hp i2-a-' + (cp ? cp.c : 'coral') + '"><a class="i2-hp-a" href="#/noticia/' + p.id + '">' +
       '<span class="i2-hp-img"><img src="' + esc(p.img) + '" alt="" loading="eager"><span class="i2-hp-causa">' + esc(cp ? cp.n : '') + '</span></span>' +
       '<span class="i2-hp-txt"><h2 id="hoyTit">' + esc(p.t) + '</h2><span class="i2-hp-g">' + esc(p.gancho) + '</span>' +
-      '</span></a>' + botonQueHacer(destinoQueHacer(p)) + desafio(p) + '</article>' : '';
+      '</span></a><div class="i2-hp-acc">' + botonQueHacer(destinoQueHacer(p)) + desafio(p) + '</div></article>' : '';
     var col = '<div class="i2-hl"><p class="i2-hl-t">' + 'Más noticias' + '</p>' + lado.map(function(n){
       var c = causaDe(n);
-      return '<a class="i2-hl-n" href="#/noticia/' + n.id + '"><img src="' + esc(n.img) + '" alt="" loading="lazy"><span><i class="i2-a-' + (c ? c.c : 'coral') + '">' + esc(c ? c.n : '') + '</i><b>' + esc(n.t) + '</b>' + (n.iso !== dia ? '<em>' + fecha(n.iso) + '</em>' : '') + '</span></a>';
+      return '<a class="i2-hl-n" href="#/noticia/' + n.id + '"><img src="' + esc(n.img) + '" alt="" loading="lazy"><span><i class="i2-a-' + (c ? c.c : 'coral') + '">' + esc(c ? c.n : '') + '</i><b>' + esc(n.t) + '</b></span></a>';
     }).join('') + '<a class="i2-hl-todas" href="#/noticias">Todas las noticias</a></div>';
-    var cab = '<p class="i2-hoy-f"><span class="i2-punto" aria-hidden="true"></span>Lo último en Minga Social · ' + (dia ? fecha(dia) : '') + '</p>';
     var tira = cinta.map(function(n){ return '<a href="#/noticia/' + n.id + '">' + esc(n.t) + '</a><span aria-hidden="true">+1</span>'; }).join('');
     var htmlCinta = cinta.length ? '<nav class="i2-cinta" aria-label="Noticias anteriores"><div class="i2-cinta-in">' + tira + '<span class="i2-cinta-dup" aria-hidden="true">' + tira.replace(/<a /g, '<a tabindex="-1" ') + '</span></div></nav>' : '';
-    return window.INICIO_HTML.replace('<!--LO_ULTIMO-->', cab + '<div class="i2-hoy-grid">' + principal + col + '</div>').replace('<!--CINTA-->', htmlCinta);
+    return window.INICIO_HTML.replace('<!--LO_ULTIMO-->', '<div class="i2-hoy-grid">' + principal + col + '</div>').replace('<!--CINTA-->', htmlCinta);
   }
   function vistaMinga(){ return window.MINGA_HTML || vistaNoEncontrada(); }
   function activarInicio(){
