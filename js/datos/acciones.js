@@ -171,42 +171,26 @@ window.ACCIONES = [
  {
   "tema": "salud-mental-jovenes",
   "n": 1,
-  "donde": "En tu casa",
-  "t": "Tiempo juntos y noches sin pantallas",
-  "r": "Comer juntos es de lo poco que casi todas las familias todavía hacen: el 96,6% de los adolescentes comparte comidas con su familia. Es un buen momento para conversar sin interrogar.",
+  "donde": "Con un joven que tengas cerca",
+  "t": "Preguntarle a un joven que tengas cerca cómo está de verdad, y escucharlo sin juzgar",
+  "r": "Puede ser tu hijo, pero también un sobrino, un nieto, un alumno, un jugador de tu equipo o el hijo de una vecina.",
   "url": "desafio/salud-mental-jovenes.html#hacer-1"
  },
  {
   "tema": "salud-mental-jovenes",
   "n": 2,
-  "donde": "Con el cuerpo",
-  "t": "Dejar de comentar el cuerpo",
-  "r": "El peso, la figura y lo que alguien come o deja de comer no se comentan, ni de los hijos ni de otros, ni en broma.",
+  "donde": "En unas pocas horas, por tu cuenta o con tu colegio",
+  "t": "Hacer un curso de primeros auxilios en salud mental para jóvenes, que enseña a reconocer cuándo un joven lo está pasando mal y cómo ayudarlo a buscar apoyo",
+  "r": "Así como un curso de primeros auxilios enseña qué hacer ante un accidente, estos cursos enseñan a reconocer las señales de ansiedad, depresión o riesgo suicida, a conversar sin miedo y a saber adónde derivar.",
   "url": "desafio/salud-mental-jovenes.html#hacer-2"
  },
  {
   "tema": "salud-mental-jovenes",
   "n": 3,
-  "donde": "Cuando notas algo",
-  "t": "Preguntar directo y acompañar",
-  "r": "Si alguien se aísla, duerme mal, deja lo que le gustaba o habla de no querer estar, pregúntale cómo está, y si ha pensado en hacerse daño. Muchos adultos temen que preguntar ponga la idea en la cabeza. La evidencia dice que no.",
+  "donde": "Una vez a la semana, durante un año",
+  "t": "Ser mentor de un joven durante al menos un año",
+  "r": "Un mentor es un adulto que no es de la familia y que se compromete a acompañar a un joven con regularidad: conversar, ayudarlo con el colegio, mostrarle caminos, estar.",
   "url": "desafio/salud-mental-jovenes.html#hacer-3"
- },
- {
-  "tema": "salud-mental-jovenes",
-  "n": 4,
-  "donde": "Entre amigos",
-  "t": "No guardar un secreto que pone en riesgo",
-  "r": "Muchas veces el primero en saber es un amigo. Si eres joven y alguien te cuenta que quiere hacerse daño, escúchalo y no lo dejes solo con eso: díselo a un adulto de confianza, aunque te pida que no. Cuidar a un amigo también es eso.",
-  "url": "desafio/salud-mental-jovenes.html#hacer-4"
- },
- {
-  "tema": "salud-mental-jovenes",
-  "n": 5,
-  "donde": "Con otros",
-  "t": "Llevar la conversación al colegio y al barrio",
-  "r": "En el centro de padres, en el club deportivo o en la parroquia se puede organizar una charla o un taller.",
-  "url": "desafio/salud-mental-jovenes.html#hacer-5"
  },
  {
   "tema": "riesgos-adolescencia",

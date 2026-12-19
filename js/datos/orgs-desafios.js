@@ -1,6 +1,6 @@
 /* Minga Social · organizaciones de cada desafío, sacadas de desafio/*.html (15 dic 2026).
    Las usa la página de cada causa. */
-window.ORGS_DESAFIOS ={
+window.ORGS_DESAFIOS = {
  "convivencia-escolar": [
   {
    "n": "Programa KiVa",
@@ -216,23 +216,48 @@ window.ORGS_DESAFIOS ={
  "salud-mental-jovenes": [
   {
    "n": "Fundación José Ignacio",
-   "url": "https://www.fundacionjoseignacio.org",
+   "url": "https://fundacionjoseignacio.org",
    "dom": "fundacionjoseignacio.org"
   },
   {
+   "n": "Fundación Summer",
+   "url": "https://fsummer.org",
+   "dom": "fsummer.org"
+  },
+  {
    "n": "Fundación Todo Mejora",
-   "url": "https://www.todomejora.org",
+   "url": "https://todomejora.org",
    "dom": "todomejora.org"
   },
   {
-   "n": "Hablemos de Todo, INJUV",
+   "n": "Línea Libre",
+   "url": "https://www.linealibre.cl",
+   "dom": "linealibre.cl"
+  },
+  {
+   "n": "Hablemos de Todo",
    "url": "https://hablemosdetodo.injuv.gob.cl",
-   "dom": "hablemosdetodo.injuv.gob.cl"
+   "dom": "injuv.gob.cl"
   },
   {
    "n": "Núcleo Milenio Imhay",
    "url": "https://www.imhay.org",
    "dom": "imhay.org"
+  },
+  {
+   "n": "Formando Chile",
+   "url": "https://formandochile.cl/voluntariado1/",
+   "dom": "formandochile.cl"
+  },
+  {
+   "n": "Fundación Sembrar Futuro",
+   "url": "https://sembrarfuturo.cl",
+   "dom": "sembrarfuturo.cl"
+  },
+  {
+   "n": "Fundación Abrázame",
+   "url": "https://abrazame.cl/voluntariados",
+   "dom": "abrazame.cl"
   }
  ],
  "soledad-adolescentes": [
