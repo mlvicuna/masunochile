@@ -15,24 +15,28 @@ Para dos lectores a la vez. Uno lee solo la cabecera y se va: tiene que irse sab
 ### Cabecera (sin número)
 1. **Migas**: Causas › causa principal (la primera de `areas` en `js/datos/areas.js`) › nombre del desafío.
 2. **Título (h1)**: el nombre del desafío tal como está en `areas.js`.
-3. **Entrada** (`p.entrada`): 2 frases, máximo 40 palabras. Es el gancho, no el resumen: una situación reconocible o la cifra que más impacta, y la idea de que esto se puede cambiar.
-4. **«Si solo lees esto»**: el resumen para quien no va a leer más. Ver la sección siguiente.
-5. **Botón** «Esto me importa. ¿Qué puedo hacer?», que lleva a `#p3`.
-6. **Foto** con pie: personas comunes, aspecto chileno o latino. El pie repite la cifra principal. La foto se registra en `js/datos/fotos.js`.
-7. **Desafíos relacionados** (salen de `js/datos/relacionados.js`) y el **índice** «En este desafío».
+3. **«Si solo lees esto»**: reemplaza a la antigua entrada (`p.entrada`), que ya no se usa. Ver la sección siguiente.
+4. **Botón** «Esto me importa. ¿Qué puedo hacer?», que lleva a `#p3`.
+5. **Foto** con pie: personas comunes, aspecto chileno o latino. El pie repite la cifra principal. La foto se registra en `js/datos/fotos.js`.
+6. **Desafíos relacionados** (salen de `js/datos/relacionados.js`) y el **índice** «En este desafío».
 
-### Si solo lees esto: el resumen
-Va después de la entrada y antes del botón, dentro de la cabecera. No lleva número ni aparece en el índice. Solo tiene el título «Si solo lees esto» y, debajo, dos párrafos cortos de texto corrido. **No se repiten los subtítulos de las secciones ni se usan rótulos o viñetas**: el resumen se lee como un texto, no como un índice.
+### Si solo lees esto
+Su trabajo es uno solo: que quien no va a leer nada más quede involucrado y termine pensando «esto me importa, ¿qué puedo hacer?», que es justo lo que dice el botón que va debajo. Es un gancho, no un índice.
 
-- **Primer párrafo**: qué pasa (con una sola cifra), por qué es asunto de cualquiera y, en una frase, lo que todavía no se sabe y por qué igual alcanza para actuar.
-- **Segundo párrafo**: las tres acciones de la sección 3 en una sola frase, cada una enlazada a su `#hacer-n`. Después, las organizaciones de la sección 4, con su número y un enlace a `#p7`. Termina en una invitación a sumarse, como pide minga-tono.
+Va justo debajo del título y antes del botón. No lleva número ni aparece en el índice. Tiene el título «Si solo lees esto» y uno o dos párrafos de texto corrido.
+
+- Toma lo más fuerte de toda la página: las una o dos cifras que más sorprenden de la sección 1, lo que hace que esto sea asunto de cualquiera (sección 2) y el hallazgo de la evidencia que muestra que una persona común sí puede cambiar algo (sección 5).
+- Primer párrafo: el problema, concreto y reconocible. Conviene llevar la cifra a una escala que se vea («en un curso de 40 alumnos, unos diez…»).
+- Segundo párrafo: que una persona común puede hacer algo, y que el lector puede ser esa persona. Termina apuntando al lector, para que el botón de abajo sea la respuesta natural.
+- **No lista las acciones**: esas las responde el botón y la sección 3. Si el bloque ya las dice, el botón sobra.
+- No repite los subtítulos de las secciones ni usa rótulos o viñetas.
+- Frases cortas, con filo, sin asustar ni culpar (minga-tono). Si la evidencia muestra asociación y no causa, el verbo no debe sugerir causa («tienen menos riesgo», no «reduce el riesgo»).
 
 Reglas:
 - Máximo 120 palabras.
 - No trae datos nuevos: toda cifra que aparezca aquí debe estar en el cuerpo, con la misma nota (`<sup>`).
-- No repite la entrada: si la cifra principal ya está en la entrada, aquí se usa otra.
-- Se escribe al final, cuando el resto de la página ya está cerrado, y se revisa cada vez que cambian las acciones.
-- Tiene que entenderse sin haber leído nada más.
+- Se escribe al final, cuando el resto de la página ya está cerrado.
+- Prueba: si alguien lee solo esto, ¿quiere apretar el botón? Si no, se reescribe.
 
 ### 1. Lo que está pasando (`#p1`)
 Unas 1.350 a 1.600 palabras. Un párrafo de apertura con la situación humana, y después 4 a 6 subtemas (h3), cada uno con cifras chilenas primero y comparación internacional después. Lleva 2 gráficos de barras (`.grafico`, con `role="img"` y un `aria-label` que diga todas las cifras, la fuente en `small` y su nota). Agrega 3 a 5 «puertas» (`aside.puerta`) hacia desafíos vecinos: una frase o un dato que conecta y el enlace «Ver [desafío] ›». Si el desafío vecino todavía no tiene página, el enlace va a `../#/tema/<id>` con `data-prep`.
