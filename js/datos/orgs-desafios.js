@@ -69,19 +69,9 @@ window.ORGS_DESAFIOS = {
  ],
  "primera-infancia": [
   {
-   "n": "Fundación Abrázame",
-   "url": "https://www.abrazame.cl",
-   "dom": "abrazame.cl"
-  },
-  {
-   "n": "Fundación Mustakis",
-   "url": "https://www.fundacionmustakis.org",
-   "dom": "fundacionmustakis.org"
-  },
-  {
-   "n": "Leer para hablar",
-   "url": "https://leerparahablar.cl",
-   "dom": "leerparahablar.cl"
+   "n": "Chile Crece Más",
+   "url": "https://www.crececontigo.gob.cl",
+   "dom": "crececontigo.gob.cl"
   },
   {
    "n": "Fundación Integra",
@@ -89,9 +79,34 @@ window.ORGS_DESAFIOS = {
    "dom": "integra.cl"
   },
   {
-   "n": "Chile Crece Más",
-   "url": "https://www.crececontigo.gob.cl",
-   "dom": "crececontigo.gob.cl"
+   "n": "Leer para hablar",
+   "url": "https://leerparahablar.cl",
+   "dom": "leerparahablar.cl"
+  },
+  {
+   "n": "Bibliotecas públicas y guaguatecas",
+   "url": "https://www.bibliotecaspublicas.gob.cl/red-de-guaguatecas",
+   "dom": "bibliotecaspublicas.gob.cl"
+  },
+  {
+   "n": "Fundación La Fuente",
+   "url": "https://www.fundacionlafuente.cl",
+   "dom": "fundacionlafuente.cl"
+  },
+  {
+   "n": "Fundación Mustakis",
+   "url": "https://www.fundacionmustakis.org",
+   "dom": "fundacionmustakis.org"
+  },
+  {
+   "n": "Fundación ChileMujeres",
+   "url": "https://www.chilemujeres.cl",
+   "dom": "chilemujeres.cl"
+  },
+  {
+   "n": "ComunidadMujer",
+   "url": "https://comunidadmujer.cl",
+   "dom": "comunidadmujer.cl"
   }
  ],
  "proteccion-infancia": [

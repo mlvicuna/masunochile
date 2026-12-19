@@ -99,50 +99,26 @@ window.ACCIONES = [
  {
   "tema": "primera-infancia",
   "n": 1,
-  "donde": "Con un niño pequeño",
-  "t": "Conversar por turnos y leer conversando",
-  "r": "Responde a sus balbuceos y miradas, nombra lo que ve, espera su respuesta y vuelve a responder. Al leer un cuento, haz preguntas y deja que él cuente lo que ve en las imágenes.",
+  "donde": "Cada día, en tu casa",
+  "t": "Leerles a tus hijos en voz alta cada día, conversando sobre el cuento",
+  "r": "Elige un momento fijo, como antes de dormir, y empieza desde que tu hijo es guagua: la Academia Americana de Pediatría recomienda leer desde el nacimiento hasta por lo menos kínder.",
   "url": "desafio/primera-infancia.html#hacer-1"
  },
  {
   "tema": "primera-infancia",
   "n": 2,
-  "donde": "Al poner límites",
-  "t": "Corregir sin gritos ni palmadas",
-  "r": "Los límites son necesarios, y se pueden poner con calma: anticipar, explicar, ofrecer alternativas y, si hace falta, alejarse un momento para no reaccionar con rabia.",
+  "donde": "Unas semanas, en grupo",
+  "t": "Hacer un taller de crianza positiva con evidencia",
+  "r": "Nadie nace sabiendo poner límites sin gritar.",
   "url": "desafio/primera-infancia.html#hacer-2"
  },
  {
   "tema": "primera-infancia",
   "n": 3,
-  "donde": "En la pareja",
-  "t": "Repartir de verdad el cuidado",
-  "r": "Bañar, dormir, llevar al control, quedarse en casa cuando está enfermo. Repartir las tareas de cuidado alivia a quien carga más, y la presencia de ambos padres le hace bien al niño. Si eres padre, el postnatal se puede compartir.",
-  "url": "desafio/primera-infancia.html#hacer-3"
- },
- {
-  "tema": "primera-infancia",
-  "n": 4,
-  "donde": "Con quien acaba de ser madre o padre",
-  "t": "Acompañar las primeras semanas",
-  "r": "Llevar comida, cuidar a los hermanos un rato, preguntar cómo duerme y cómo se siente quien cría.",
-  "url": "desafio/primera-infancia.html#hacer-4"
- },
- {
-  "tema": "primera-infancia",
-  "n": 5,
   "donde": "En tu trabajo",
-  "t": "Hacer espacio a quienes crían",
-  "r": "Facilitar que un compañero vaya al control de su hijo, que salga a la hora o que use su permiso sin que le cueste en el equipo. Algunas empresas en Chile ya dan permisos exclusivos para los padres, más allá de lo que exige la ley.",
-  "url": "desafio/primera-infancia.html#hacer-5"
- },
- {
-  "tema": "primera-infancia",
-  "n": 6,
-  "donde": "Con otros",
-  "t": "Acompañar a niños que están solos",
-  "r": "Fundación Abrázame forma voluntarios para acompañar a guaguas y niños que viven en residencias o están hospitalizados sin su familia. La Escuela de Cuentacuentos de Fundación Mustakis forma gratis a adultos para leer a niños.",
-  "url": "desafio/primera-infancia.html#hacer-6"
+  "t": "Promover en tu trabajo que padres y madres usen completo su permiso postnatal para cuidar a su hijo",
+  "r": "Después de las doce semanas de postnatal, la madre tiene otras doce de postnatal parental, o dieciocho a media jornada, y puede traspasar al padre hasta seis.",
+  "url": "desafio/primera-infancia.html#hacer-3"
  },
  {
   "tema": "proteccion-infancia",

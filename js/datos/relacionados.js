@@ -10,13 +10,14 @@ window.RELACIONADOS = {
   "leer-comprender"
  ],
  "primera-infancia": [
+  "pobreza-infantil",
   "proteccion-infancia",
   "pantallas",
   "salud-mental-jovenes",
-  "leer-comprender",
-  "alimentacion",
+  "redes-de-cuidado",
+  "cuidar-a-quien-cuida",
   "duelo",
-  "cuidar-a-quien-cuida"
+  "leer-comprender"
  ],
  "proteccion-infancia": [
   "pantallas",
