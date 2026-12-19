@@ -21,7 +21,7 @@ Para dos lectores a la vez. Uno lee solo la cabecera y se va: tiene que irse sab
 6. **Desafíos relacionados** (salen de `js/datos/relacionados.js`) y el **índice** «En este desafío».
 
 ### La bajada
-Es lo único que lee quien no va a leer nada más. Su trabajo es dejarlo involucrado, pensando «esto me importa, ¿qué puedo hacer?», que es justo lo que dice el botón que va debajo. Va justo debajo del título y antes del botón, con el diseño de `p.entrada`: dos párrafos, sin título, sin recuadro y sin rótulos. Tiene entre 90 y 130 palabras.
+Es lo único que lee quien no va a leer nada más. Su trabajo es dejarlo involucrado, pensando «esto me importa, ¿qué puedo hacer?», que es justo lo que dice el botón que va debajo. Va justo debajo del título y antes del botón, con el diseño de `p.entrada`: dos párrafos, sin título, sin recuadro y sin rótulos. Tiene entre 100 y 160 palabras.
 
 **Primer párrafo: el problema.** Qué pasa, a cuántos afecta y cómo se vive, con la cifra más fuerte y una escena reconocible. Termina en el problema, no en la solución: no adelanta la idea del segundo párrafo.
 
@@ -35,6 +35,7 @@ Reglas:
 - **No se copia la fórmula**: el modelo muestra la estructura, no las palabras. Cada desafío abre y cierra el segundo párrafo a su manera, porque si todos dicen «está al alcance de cualquiera» y «puedes ser tú», al tercer desafío ya no dice nada. Tampoco se repite de un desafío a otro un recurso para ilustrar cifras (como llevarlas a «un curso de 40 alumnos»).
 - No lleva notas, pero toda cifra de la bajada debe estar en el cuerpo con su nota, dicha de la misma forma.
 - Si la evidencia muestra asociación y no causa, el verbo no debe sugerir causa («tienen menos riesgo», no «reduce el riesgo»).
+- Tampoco se repite el cierre: si un desafío termina en «el vecino de al lado», ningún otro debe terminar igual. Antes de escribir, lee cómo cierran las bajadas de los demás desafíos.
 - Frases cortas, sin asustar ni culpar (minga-tono).
 - Prueba: si alguien lee solo la bajada, ¿quiere apretar el botón? Si no, se reescribe.
 
