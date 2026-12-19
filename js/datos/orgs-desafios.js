@@ -1,6 +1,6 @@
 /* Minga Social · organizaciones de cada desafío, sacadas de desafio/*.html (15 dic 2026).
    Las usa la página de cada causa. */
-window.ORGS_DESAFIOS = {
+window.ORGS_DESAFIOS ={
  "convivencia-escolar": [
   {
    "n": "Programa KiVa",
@@ -47,9 +47,14 @@ window.ORGS_DESAFIOS = {
  ],
  "pantallas": [
   {
-   "n": "Convivencia Digital",
+   "n": "Fundación para la Convivencia Digital",
    "url": "https://www.convivenciadigital.cl",
    "dom": "convivenciadigital.cl"
+  },
+  {
+   "n": "Cuidemos la Infancia",
+   "url": "https://www.cuidemoslainfancia.cl",
+   "dom": "cuidemoslainfancia.cl"
   },
   {
    "n": "Fundación para la Confianza",
@@ -57,14 +62,34 @@ window.ORGS_DESAFIOS = {
    "dom": "paralaconfianza.org"
   },
   {
-   "n": "CIAE, Universidad de Chile",
-   "url": "https://ciae.uchile.cl",
-   "dom": "ciae.uchile.cl"
+   "n": "Fundación Amparo y Justicia",
+   "url": "https://amparoyjusticia.cl",
+   "dom": "amparoyjusticia.cl"
   },
   {
-   "n": "Defensoría de la Niñez",
-   "url": "https://www.defensorianinez.cl",
-   "dom": "defensorianinez.cl"
+   "n": "Actuar es Urgente",
+   "url": "https://actuaresurgente.cl",
+   "dom": "actuaresurgente.cl"
+  },
+  {
+   "n": "Fundación Summer",
+   "url": "https://fsummer.org",
+   "dom": "fsummer.org"
+  },
+  {
+   "n": "Fundación Todo Mejora",
+   "url": "https://todomejora.org",
+   "dom": "todomejora.org"
+  },
+  {
+   "n": "Fundación Datos Protegidos",
+   "url": "https://datosprotegidos.org",
+   "dom": "datosprotegidos.org"
+  },
+  {
+   "n": "ONG Amaranta",
+   "url": "https://amarantas.org",
+   "dom": "amarantas.org"
   }
  ],
  "primera-infancia": [

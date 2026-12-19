@@ -1,13 +1,14 @@
 /* Minga Social · desafíos relacionados (14 dic 2026).
    Cada desafío muestra al inicio los desafíos que se cruzan con él.
    Debe seguir siendo JSON válido después del signo igual: lo lee el generador de páginas. */
-window.RELACIONADOS = {
+window.RELACIONADOS ={
  "pantallas": [
   "salud-mental-jovenes",
-  "convivencia-escolar",
   "proteccion-infancia",
-  "violencia-colegios",
-  "leer-comprender"
+  "convivencia-escolar",
+  "riesgos-adolescencia",
+  "pobreza-infantil",
+  "violencia-colegios"
  ],
  "primera-infancia": [
   "pobreza-infantil",

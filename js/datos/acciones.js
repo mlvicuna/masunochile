@@ -147,58 +147,26 @@ window.ACCIONES = [
  {
   "tema": "pantallas",
   "n": 1,
-  "donde": "En la noche",
-  "t": "Que los celulares duerman fuera de la pieza",
-  "r": "Deja un cargador en el living y que todos los celulares de la casa duerman ahí, incluido el tuyo. Es la medida más simple frente a la pérdida de sueño, que es el efecto mejor documentado de las pantallas.",
+  "donde": "Cada noche, en tu casa",
+  "t": "Sacar las pantallas de la pieza de tus hijos en la noche",
+  "r": "De todas las medidas sobre pantallas, esta es la que tiene el respaldo más directo.",
   "url": "desafio/pantallas.html#hacer-1"
  },
  {
   "tema": "pantallas",
   "n": 2,
-  "donde": "En la conversación",
-  "t": "Preguntar con quién hablan en línea",
-  "r": "Pregúntale a tu hijo, a tu sobrino o al niño más cercano a ti con quién conversa o juega en internet, igual que le preguntarías por sus amigos del colegio.",
+  "donde": "En el colegio o el jardín de tus hijos",
+  "t": "Proponer en el colegio o el jardín un taller de varias sesiones para apoderados sobre el uso de pantallas en la familia",
+  "r": "Una charla suelta entrega información, pero rara vez cambia hábitos. Lo que funciona es fijar metas, probarlas en la casa y volver a revisar cómo resultó, y eso requiere varias sesiones.",
   "url": "desafio/pantallas.html#hacer-2"
  },
  {
   "tema": "pantallas",
   "n": 3,
-  "donde": "En la configuración",
-  "t": "Revisar juntos la privacidad",
-  "r": "Siéntense juntos, no a escondidas, a ver quién puede escribirle, quién ve sus fotos y si su ubicación es pública.",
+  "donde": "Con los apoderados del curso",
+  "t": "Ponerte de acuerdo con los demás apoderados del curso para retrasar la entrega del primer celular a los hijos",
+  "r": "Muchas familias entregan el celular antes de lo que querían porque nadie quiere que su hijo sea el único sin uno. Es una trampa colectiva, y solo se sale de ella entre varios.",
   "url": "desafio/pantallas.html#hacer-3"
- },
- {
-  "tema": "pantallas",
-  "n": 4,
-  "donde": "Con los más chicos",
-  "t": "Cambiar la pantalla por conversación",
-  "r": "Para los menores de 2 años, evita las pantallas salvo las videollamadas con familiares. Después, cuando las usen, acompáñalos y conversen sobre lo que ven.",
-  "url": "desafio/pantallas.html#hacer-4"
- },
- {
-  "tema": "pantallas",
-  "n": 5,
-  "donde": "Con otras familias",
-  "t": "Postergar juntos el primer smartphone",
-  "r": "Propón en el grupo de apoderados un acuerdo para esperar juntos el primer smartphone o las redes sociales.",
-  "url": "desafio/pantallas.html#hacer-5"
- },
- {
-  "tema": "pantallas",
-  "n": 6,
-  "donde": "En el colegio",
-  "t": "Llevar el tema al colegio",
-  "r": "Lleva al centro de padres una propuesta de acuerdo colectivo o una charla sobre convivencia digital para estudiantes, apoderados y profesores.",
-  "url": "desafio/pantallas.html#hacer-6"
- },
- {
-  "tema": "pantallas",
-  "n": 7,
-  "donde": "En el barrio",
-  "t": "Abrir un espacio sin pantallas",
-  "r": "Propón en tu junta de vecinos, parroquia o club un lugar para que los niños estén después del colegio, como un taller, una cancha abierta o una biblioteca.",
-  "url": "desafio/pantallas.html#hacer-7"
  },
  {
   "tema": "salud-mental-jovenes",
