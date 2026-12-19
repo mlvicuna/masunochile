@@ -22,19 +22,17 @@ Para dos lectores a la vez. Uno lee solo la cabecera y se va: tiene que irse sab
 7. **Desafíos relacionados** (salen de `js/datos/relacionados.js`) y el **índice** «En este desafío».
 
 ### Si solo lees esto: el resumen
-Va después de la entrada y antes del botón, dentro de la cabecera. No lleva número ni aparece en el índice. Tiene cinco líneas cortas, una por cada parte de la página y en el mismo orden:
+Va después de la entrada y antes del botón, dentro de la cabecera. No lleva número ni aparece en el índice. Solo tiene el título «Si solo lees esto» y, debajo, dos párrafos cortos de texto corrido. **No se repiten los subtítulos de las secciones ni se usan rótulos o viñetas**: el resumen se lee como un texto, no como un índice.
 
-- **Qué pasa**: el problema en una frase, con una sola cifra.
-- **Por qué te toca**: la razón por la que esto es asunto de cualquiera, no solo del Estado o de los expertos.
-- **Qué puedes hacer**: las tres acciones de la sección 3, en una línea cada una, empezando con verbo. Cada una enlaza a su `#hacer-n`.
-- **Quién ya trabaja en esto**: cuántas organizaciones hay y un enlace a `#p7`.
-- **Lo que no sabemos**: la principal duda abierta, en una frase.
+- **Primer párrafo**: qué pasa (con una sola cifra), por qué es asunto de cualquiera y, en una frase, lo que todavía no se sabe y por qué igual alcanza para actuar.
+- **Segundo párrafo**: las tres acciones de la sección 3 en una sola frase, cada una enlazada a su `#hacer-n`. Después, las organizaciones de la sección 4, con su número y un enlace a `#p7`. Termina en una invitación a sumarse, como pide minga-tono.
 
 Reglas:
-- Máximo 120 palabras en total.
+- Máximo 120 palabras.
 - No trae datos nuevos: toda cifra que aparezca aquí debe estar en el cuerpo, con la misma nota (`<sup>`).
+- No repite la entrada: si la cifra principal ya está en la entrada, aquí se usa otra.
 - Se escribe al final, cuando el resto de la página ya está cerrado, y se revisa cada vez que cambian las acciones.
-- Tiene que entenderse sin haber leído nada más. Si una línea necesita contexto para entenderse, hay que reescribirla.
+- Tiene que entenderse sin haber leído nada más.
 
 ### 1. Lo que está pasando (`#p1`)
 Unas 1.350 a 1.600 palabras. Un párrafo de apertura con la situación humana, y después 4 a 6 subtemas (h3), cada uno con cifras chilenas primero y comparación internacional después. Lleva 2 gráficos de barras (`.grafico`, con `role="img"` y un `aria-label` que diga todas las cifras, la fuente en `small` y su nota). Agrega 3 a 5 «puertas» (`aside.puerta`) hacia desafíos vecinos: una frase o un dato que conecta y el enlace «Ver [desafío] ›». Si el desafío vecino todavía no tiene página, el enlace va a `../#/tema/<id>` con `data-prep`.

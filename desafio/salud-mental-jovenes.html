@@ -33,13 +33,9 @@ h1{font:800 clamp(38px,5.2vw,60px)/1.05 var(--f-ui); letter-spacing:-.025em; mar
 .ir a:hover .ir-flecha{transform:translateY(3px)}
 .ir a:focus-visible{outline:3px solid var(--negro); outline-offset:3px}
 @media (prefers-reduced-motion:reduce){.ir a,.ir-flecha{transition:none}}
-.resumen{margin:0 0 30px; padding:22px 24px 8px; background:#fff; border-top:4px solid var(--coral); box-shadow:0 1px 0 var(--linea)}
-.resumen>p{font:800 13px/1 var(--f-ui); letter-spacing:.08em; text-transform:uppercase; color:var(--coral-txt); margin:0 0 14px}
-.resumen dl{margin:0}
-.resumen dt{font:700 15px/1.3 var(--f-ui); margin:0 0 4px}
-.resumen dd{font:400 18px/1.5 var(--f-texto); margin:0 0 16px}
-.resumen ul{margin:0; padding-left:20px}
-.resumen li{margin:0 0 4px}
+.resumen{margin:0 0 30px; padding:22px 24px 4px; background:#fff; border-top:4px solid var(--coral); box-shadow:0 1px 0 var(--linea)}
+.resumen .r-tit{font:800 13px/1 var(--f-ui); letter-spacing:.08em; text-transform:uppercase; color:var(--coral-txt); margin:0 0 14px}
+.resumen p{font:400 19px/1.55 var(--f-texto); margin:0 0 18px}
 .resumen a{text-underline-offset:3px}
 .entrada{font:400 clamp(21px,2vw,24px)/1.5 var(--f-texto); color:#2b2824; margin:0 0 28px}
 .meta{font:500 14px/1.5 var(--f-ui); color:var(--gris); margin:0; padding-top:18px; border-top:1px solid var(--linea)}
@@ -177,17 +173,10 @@ blockquote footer{font:500 14px/1.45 var(--f-ui); color:var(--gris)}
 <div class="col cab">
   <h1>Salud mental en niños y jóvenes</h1>
   <p class="entrada">Uno de cada cuatro adolescentes chilenos tiene síntomas de ansiedad o depresión, y muchos lo viven en silencio. Lo que más los protege está cerca: un adulto que pregunta y escucha, y ese adulto puede ser cualquiera de nosotros.</p>
-  <aside class="resumen" aria-label="Si solo lees esto"><p>Si solo lees esto</p><dl>
-    <dt>Qué pasa</dt><dd>Cerca de la mitad de los problemas de salud mental empieza antes de los 18 años, y muchas veces nadie lo nota.<sup><a href="#n1">1</a></sup></dd>
-    <dt>Por qué te toca</dt><dd>Un joven que lo pasa mal rara vez lo dice. Puede notarlo una tía, un entrenador o una vecina.</dd>
-    <dt>Qué puedes hacer</dt><dd><ul>
-      <li><a href="#hacer-1">Preguntarle a un joven cercano cómo está, y escucharlo.</a></li>
-      <li><a href="#hacer-2">Hacer un curso corto para reconocer señales y saber adónde pedir ayuda.</a></li>
-      <li><a href="#hacer-3">Ser mentor de un joven una vez a la semana durante un año.</a></li>
-    </ul></dd>
-    <dt>Quién ya trabaja en esto</dt><dd><a href="#p7">Nueve organizaciones chilenas</a> ya acompañan a jóvenes.</dd>
-    <dt>Lo que no sabemos</dt><dd>La única medición clínica nacional tiene más de diez años, pero lo que se sabe alcanza para actuar.<sup><a href="#n50">50</a></sup></dd>
-  </dl></aside>
+  <aside class="resumen" aria-label="Si solo lees esto"><p class="r-tit">Si solo lees esto</p>
+    <p>Cerca de la mitad de los problemas de salud mental empieza antes de los 18 años, y muchas veces nadie lo nota.<sup><a href="#n1">1</a></sup> Un joven que lo pasa mal rara vez lo dice, pero puede notarlo una tía, un entrenador o una vecina. Faltan datos recientes, pero lo que se sabe alcanza para actuar.<sup><a href="#n50">50</a></sup></p>
+    <p>Puedes <a href="#hacer-1">preguntarle a un joven cercano cómo está y escucharlo</a>, <a href="#hacer-2">hacer un curso corto para reconocer las señales y saber adónde pedir ayuda</a> o <a href="#hacer-3">ser mentor de un joven una vez a la semana durante un año</a>. Y si quieres hacer más, <a href="#p7">nueve organizaciones chilenas</a> ya trabajan en esto y puedes sumarte.</p>
+  </aside>
   <p class="ir"><a href="#p3"><span class="ir-txt"><em>Esto me importa.</em><b>¿Qué puedo hacer?</b></span><span class="ir-flecha" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 5v14M6 13l6 6 6-6"/></svg></span></a></p>
 </div>
 
