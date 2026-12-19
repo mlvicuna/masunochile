@@ -77,7 +77,7 @@ h1{font:800 clamp(38px,5.2vw,60px)/1.05 var(--f-ui); letter-spacing:-.025em; mar
 <script>
 (function(){
   var CAT=window.MU_CAT, P=new URLSearchParams(location.search);
-  var DESAFIOS={'soledad':'Soledad en personas mayores','edadismo':'Edadismo','salud-mental-jovenes':'Salud mental de los jóvenes','primera-infancia':'Primera infancia','proteccion-infancia':'Protección de la infancia','convivencia-escolar':'Convivencia escolar','proyecto-de-vida':'Proyecto de vida de los jóvenes','soledad-adolescentes':'Soledad en adolescentes','pantallas':'Pantallas y redes sociales'};
+  var DESAFIOS={'soledad':'Soledad en personas mayores','edadismo':'Edadismo','salud-mental-jovenes':'Salud mental de los jóvenes','primera-infancia':'Primera infancia','proteccion-infancia':'Protección de la infancia','convivencia-escolar':'Convivencia escolar','proyecto-de-vida':'Proyecto de vida de los jóvenes','pantallas':'Pantallas y redes sociales'};
   function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
   function norm(s){return String(s||'').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'')}
   var CHICAS={de:1,del:1,la:1,las:1,los:1,el:1,y:1,e:1,en:1,para:1,por:1,con:1,a:1,al:1};
