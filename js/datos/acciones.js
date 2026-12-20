@@ -291,49 +291,25 @@ window.ACCIONES = [
  {
   "tema": "convivencia-escolar",
   "n": 1,
-  "donde": "En tu casa",
-  "t": "Preguntar por los recreos, no solo por las notas",
-  "r": "Con quién almuerza, con quién juega, si hay alguien que lo molesta o alguien a quien molestan. Los cambios de ánimo, no querer ir al colegio o dolores frecuentes antes de clases pueden ser señales.",
+  "donde": "Una mañana, en un liceo de un barrio vulnerable",
+  "t": "Contar lo que haces en tu trabajo y motivar a los alumnos de un colegio de un barrio vulnerable",
+  "r": "Muchos estudiantes no conocen a nadie que haga lo que tú haces, y no se imaginan cómo se llega ahí.",
   "url": "desafio/convivencia-escolar.html#hacer-1"
  },
  {
   "tema": "convivencia-escolar",
   "n": 2,
-  "donde": "Como testigo",
-  "t": "Enseñar a no mirar para el lado",
-  "r": "La mayoría de los niños no agrede ni es agredido: mira. Conversa con tus hijos sobre lo que pueden hacer cuando ven que molestan a alguien: no reírse, no compartir, acercarse a quien quedó solo y contarle a un adulto.",
+  "donde": "Una hora a la semana, durante al menos tres meses",
+  "t": "Hacer tutorías a niños con regularidad",
+  "r": "Una revisión de 89 ensayos encontró que las tutorías mejoran con claridad la lectura y la matemática, sobre todo en los primeros cursos y con varias sesiones a la semana.",
   "url": "desafio/convivencia-escolar.html#hacer-2"
  },
  {
   "tema": "convivencia-escolar",
   "n": 3,
-  "donde": "Si tu hijo es quien molesta",
-  "t": "No defenderlo de entrada",
-  "r": "Cuesta escuchar que un hijo hace daño a otro. Antes de negarlo o de culpar al colegio, escucha qué pasó, conversa con él sobre lo que siente el otro niño y acuerden cómo reparar el daño: pedir disculpas de verdad y cambiar la conducta.",
+  "donde": "Con tu trabajo o tu comunidad, durante todo un año escolar",
+  "t": "Organizar con tu trabajo o tu comunidad un programa de tutorías en un colegio de un barrio vulnerable",
+  "r": "Un grupo puede hacer lo que una persona sola no alcanza: llegar varias veces a la semana.",
   "url": "desafio/convivencia-escolar.html#hacer-3"
- },
- {
-  "tema": "convivencia-escolar",
-  "n": 4,
-  "donde": "En los chats",
-  "t": "Cuidar el chat del curso y el de apoderados",
-  "r": "No reenviar fotos, audios ni capturas que expongan a un niño o a un profesor. Si en el chat de apoderados un conflicto se pone tenso, llevarlo a una conversación en persona con quien corresponde.",
-  "url": "desafio/convivencia-escolar.html#hacer-4"
- },
- {
-  "tema": "convivencia-escolar",
-  "n": 5,
-  "donde": "Con el colegio",
-  "t": "Participar antes de que haya un problema",
-  "r": "Ir a las reuniones, conocer al encargado de convivencia y sumarse al centro de padres hace que, cuando aparece un conflicto, ya exista una relación de confianza.",
-  "url": "desafio/convivencia-escolar.html#hacer-5"
- },
- {
-  "tema": "convivencia-escolar",
-  "n": 6,
-  "donde": "Con quien llega",
-  "t": "Abrir la casa a los compañeros nuevos",
-  "r": "A los estudiantes migrantes y a los que tienen necesidades educativas especiales les suele costar más hacer amigos.",
-  "url": "desafio/convivencia-escolar.html#hacer-6"
  }
 ];

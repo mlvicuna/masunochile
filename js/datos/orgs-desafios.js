@@ -3,24 +3,49 @@
 window.ORGS_DESAFIOS = {
  "convivencia-escolar": [
   {
-   "n": "Programa KiVa",
-   "url": "https://www.kivaprogram.net",
-   "dom": "kivaprogram.net"
+   "n": "Fundación Letra Libre",
+   "url": "https://www.letralibre.cl/tutores-letra-libre",
+   "dom": "letralibre.cl"
   },
   {
-   "n": "Convivencia Digital",
-   "url": "https://www.convivenciadigital.cl",
-   "dom": "convivenciadigital.cl"
+   "n": "Conectado Aprendo",
+   "url": "https://www.conectadoaprendo.cl/tutores",
+   "dom": "conectadoaprendo.cl"
   },
   {
-   "n": "Fundación Todo Mejora",
-   "url": "https://www.todomejora.org",
-   "dom": "todomejora.org"
+   "n": "Junior Achievement Chile",
+   "url": "https://www.jachile.cl",
+   "dom": "jachile.cl"
   },
   {
-   "n": "Superintendencia de Educación",
-   "url": "https://www.supereduc.cl",
-   "dom": "supereduc.cl"
+   "n": "Fundación Belén Educa",
+   "url": "https://www.beleneduca.cl",
+   "dom": "beleneduca.cl"
+  },
+  {
+   "n": "Fundación Portas",
+   "url": "https://fundacionportas.cl/voluntarios/",
+   "dom": "fundacionportas.cl"
+  },
+  {
+   "n": "Fundación Educacional Oportunidad",
+   "url": "https://fundacionoportunidad.cl",
+   "dom": "fundacionoportunidad.cl"
+  },
+  {
+   "n": "Fundación Súmate",
+   "url": "https://www.sumate.cl",
+   "dom": "sumate.cl"
+  },
+  {
+   "n": "Elige Educar",
+   "url": "https://eligeeducar.cl",
+   "dom": "eligeeducar.cl"
+  },
+  {
+   "n": "Enseña Chile",
+   "url": "https://www.ensenachile.cl",
+   "dom": "ensenachile.cl"
   }
  ],
  "edadismo": [
@@ -258,28 +283,6 @@ window.ORGS_DESAFIOS = {
    "n": "Fundación Abrázame",
    "url": "https://abrazame.cl/voluntariados",
    "dom": "abrazame.cl"
-  }
- ],
- "soledad-adolescentes": [
-  {
-   "n": "Fundación para la Confianza",
-   "url": "https://www.paralaconfianza.org",
-   "dom": "paralaconfianza.org"
-  },
-  {
-   "n": "Fundación José Ignacio",
-   "url": "https://www.fundacionjoseignacio.org",
-   "dom": "fundacionjoseignacio.org"
-  },
-  {
-   "n": "Asociación de Guías y Scouts de Chile",
-   "url": "https://www.guiasyscoutschile.cl",
-   "dom": "guiasyscoutschile.cl"
-  },
-  {
-   "n": "Instituto Nacional de la Juventud",
-   "url": "https://www.injuv.gob.cl",
-   "dom": "injuv.gob.cl"
   }
  ],
  "brecha-digital": [
