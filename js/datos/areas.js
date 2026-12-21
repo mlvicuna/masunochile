@@ -38,7 +38,7 @@ window.TEMAS_LISTA = [
   {id:'pobreza-infantil', n:'Pobreza infantil', areas:['ninez','trabajo'], listo:true, d:'Niños que crecen con menos de lo que necesitan para desarrollarse.'},
   {id:'proyecto-de-vida', n:'Proyecto de vida', areas:['ninez','trabajo','seguridad','educacion'], listo:true, d:'Jóvenes con planes grandes a los que les falta un contacto o una guía.'},
   {id:'violencia-colegios', n:'Violencia en los colegios', areas:['educacion','ninez'], d:'Agresiones entre compañeros y entre estudiantes, profesores y apoderados.'},
-  {id:'convivencia-escolar', n:'Vida escolar', areas:['educacion','ninez','inclusion'], listo:true, d:'Faltar a clases, quedarse atrás y la comunidad que sostiene al colegio.'},
+  {id:'convivencia-escolar', n:'Vida escolar', areas:['educacion','ninez','inclusion'], listo:true, d:'La convivencia, el ausentismo, los apoderados y los profesores.'},
   {id:'leer-comprender', n:'Leer y comprender', areas:['educacion','ninez'], d:'Niños y adultos que leen, pero no entienden lo que leen.'},
   {id:'nivelacion', n:'Nivelación de estudios', areas:['educacion','mayores','trabajo'], d:'Adultos que vuelven a terminar el colegio.'},
   {id:'estigma', n:'Salud mental: hablar y acompañar', areas:['salud','trabajo'], d:'Hablar de salud mental sin miedo y saber cómo acompañar.'},
