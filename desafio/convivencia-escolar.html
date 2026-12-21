@@ -52,14 +52,14 @@ p{margin:0 0 22px}
 sup a{font:700 12px/1 var(--f-ui); color:var(--coral-txt); text-decoration:none; padding:0 1px}
 .grafico{margin:34px 0 34px; padding:24px 0; border-top:1px solid var(--linea); border-bottom:1px solid var(--linea)}
 .grafico h3{font:700 16px/1.35 var(--f-ui); margin:0 0 18px}
-.barras{display:grid; grid-template-columns:repeat(4,1fr); gap:18px; align-items:end; height:190px}
-.barras div{display:flex; flex-direction:column; justify-content:flex-end; height:100%}
-.barras span{display:block; background:var(--coral); opacity:.45}
+.barras{display:grid; grid-template-columns:repeat(4,1fr); gap:18px; align-items:end; height:210px}
+.barras div{display:flex; flex-direction:column; justify-content:flex-end; height:calc(100% - 78px)}
+.barras span{display:block; flex:none; background:var(--coral); opacity:.45}
 .barras div:last-child span{opacity:1}
 .barras.tres{grid-template-columns:repeat(3,1fr); max-width:560px}
 .barras.dos{grid-template-columns:repeat(2,1fr); max-width:460px}
 .barras b{font:700 26px/1 var(--f-ui); margin-bottom:8px}
-.barras i{font:500 14px/1 var(--f-ui); font-style:normal; color:var(--gris); margin-top:8px}
+.barras i{font:500 14px/1.25 var(--f-ui); font-style:normal; color:var(--gris); margin-top:8px; height:2.5em; flex:none}
 .grafico small{display:block; font:500 13px/1.45 var(--f-ui); color:var(--gris); margin-top:16px}
 blockquote{margin:40px 0; padding:0 0 0 24px; border-left:3px solid var(--coral)}
 blockquote p{font:400 italic 24px/1.45 var(--f-texto); margin:0 0 12px}
@@ -131,7 +131,7 @@ blockquote footer{font:500 14px/1.45 var(--f-ui); color:var(--gris)}
 .notas h2{font-size:20px; margin-bottom:16px}
 .notas ol{padding-left:22px; margin:0}
 .notas li{margin-bottom:8px}
-@media (max-width:640px){body{font-size:18px} .nav{gap:16px; font-size:14px} .nav .nb{display:none} .barra{flex-wrap:wrap; row-gap:12px} .nav{width:100%; justify-content:space-between} figure.foto{padding:0} figure.foto figcaption{padding:0 22px} .barras{height:150px}}
+@media (max-width:640px){body{font-size:18px} .nav{gap:16px; font-size:14px} .nav .nb{display:none} .barra{flex-wrap:wrap; row-gap:12px} .nav{width:100%; justify-content:space-between} figure.foto{padding:0} figure.foto figcaption{padding:0 22px} .barras{height:180px; margin-bottom:40px}}
 
 .relacionados{margin:56px 0 0; padding:22px 0 18px; border-top:2px solid var(--negro)}
 .relacionados+.indice{margin-top:28px}
@@ -198,10 +198,10 @@ blockquote footer{font:500 14px/1.45 var(--f-ui); color:var(--gris)}
     <div class="grafico" role="img" aria-label="Estudiantes con inasistencia grave, es decir, con asistencia anual menor al 85%: 2019, 28%; 2022, cerca de 38%; 2023, 33%; 2024, 27,7%">
       <h3>Estudiantes que faltaron a más del 15% de las clases del año</h3>
       <div class="barras">
-        <div><b>28%</b><span style="height:50.1%"></span><i>2019</i></div>
-        <div><b>38%</b><span style="height:68%"></span><i>2022</i></div>
-        <div><b>33%</b><span style="height:59.1%"></span><i>2023</i></div>
-        <div><b>27,7%</b><span style="height:49.6%"></span><i>2024</i></div>
+        <div><b>28%</b><span style="height:73.7%"></span><i>2019</i></div>
+        <div><b>38%</b><span style="height:100%"></span><i>2022</i></div>
+        <div><b>33%</b><span style="height:86.8%"></span><i>2023</i></div>
+        <div><b>27,7%</b><span style="height:72.9%"></span><i>2024</i></div>
       </div>
       <small>Centro de Estudios del Ministerio de Educación. Asistencia anual menor al 85%.<sup><a href="#n5">5</a></sup><sup><a href="#n6">6</a></sup><sup><a href="#n7">7</a></sup></small>
     </div>
@@ -225,9 +225,9 @@ blockquote footer{font:500 14px/1.45 var(--f-ui); color:var(--gris)}
     <div class="grafico" role="img" aria-label="Profesores que sienten mucho estrés en su trabajo: promedio OCDE 2024, 19%; Chile 2018, 20%; Chile 2024, 27%">
       <h3>Profesores que sienten mucho estrés en su trabajo</h3>
       <div class="barras tres">
-        <div><b>19%</b><span style="height:47.9%"></span><i>OCDE, 2024</i></div>
-        <div><b>20%</b><span style="height:50.2%"></span><i>Chile, 2018</i></div>
-        <div><b>27%</b><span style="height:68%"></span><i>Chile, 2024</i></div>
+        <div><b>19%</b><span style="height:69.6%"></span><i>OCDE, 2024</i></div>
+        <div><b>20%</b><span style="height:72.9%"></span><i>Chile, 2018</i></div>
+        <div><b>27%</b><span style="height:100%"></span><i>Chile, 2024</i></div>
       </div>
       <small>OCDE, TALIS 2024, nota de país; Centro de Estudios del Ministerio de Educación.<sup><a href="#n34">34</a></sup><sup><a href="#n35">35</a></sup></small>
     </div>

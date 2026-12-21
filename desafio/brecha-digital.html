@@ -52,12 +52,12 @@ p{margin:0 0 22px}
 sup a{font:700 12px/1 var(--f-ui); color:var(--coral-txt); text-decoration:none; padding:0 1px}
 .grafico{margin:34px 0 34px; padding:24px 0; border-top:1px solid var(--linea); border-bottom:1px solid var(--linea)}
 .grafico h3{font:700 16px/1.35 var(--f-ui); margin:0 0 18px}
-.barras{display:grid; grid-template-columns:repeat(4,1fr); gap:18px; align-items:end; height:190px}
-.barras div{display:flex; flex-direction:column; justify-content:flex-end; height:100%}
-.barras span{display:block; background:var(--coral); opacity:.45}
+.barras{display:grid; grid-template-columns:repeat(4,1fr); gap:18px; align-items:end; height:210px}
+.barras div{display:flex; flex-direction:column; justify-content:flex-end; height:calc(100% - 78px)}
+.barras span{display:block; flex:none; background:var(--coral); opacity:.45}
 .barras div:last-child span{opacity:1}
 .barras b{font:700 26px/1 var(--f-ui); margin-bottom:8px}
-.barras i{font:500 14px/1 var(--f-ui); font-style:normal; color:var(--gris); margin-top:8px}
+.barras i{font:500 14px/1.25 var(--f-ui); font-style:normal; color:var(--gris); margin-top:8px; height:2.5em; flex:none}
 .grafico small{display:block; font:500 13px/1.45 var(--f-ui); color:var(--gris); margin-top:16px}
 blockquote{margin:40px 0; padding:0 0 0 24px; border-left:3px solid var(--coral)}
 blockquote p{font:400 italic 24px/1.45 var(--f-texto); margin:0 0 12px}
@@ -129,7 +129,7 @@ blockquote footer{font:500 14px/1.45 var(--f-ui); color:var(--gris)}
 .notas h2{font-size:20px; margin-bottom:16px}
 .notas ol{padding-left:22px; margin:0}
 .notas li{margin-bottom:8px}
-@media (max-width:640px){body{font-size:18px} .nav{gap:16px; font-size:14px} .nav .nb{display:none} .barra{flex-wrap:wrap; row-gap:12px} .nav{width:100%; justify-content:space-between} figure.foto{padding:0} figure.foto figcaption{padding:0 22px} .barras{height:150px}}
+@media (max-width:640px){body{font-size:18px} .nav{gap:16px; font-size:14px} .nav .nb{display:none} .barra{flex-wrap:wrap; row-gap:12px} .nav{width:100%; justify-content:space-between} figure.foto{padding:0} figure.foto figcaption{padding:0 22px} .barras{height:180px; margin-bottom:40px}}
 .puerta{margin:30px 0 34px; padding:20px 22px; background:#f3ecdd; border-left:4px solid var(--coral)}
 .puerta p{font:500 17px/1.5 var(--f-ui); margin:0 0 10px}
 .puerta a{font:700 16px/1.3 var(--f-ui); color:var(--coral-txt); text-underline-offset:3px}
