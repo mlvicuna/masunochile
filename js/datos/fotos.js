@@ -34,6 +34,7 @@
       P('17797691', '50% 35%', 'Adolescente sentada en el pasto mira su celular')
     ],
     'convivencia-escolar': [
+      U('1589206946274-929e4da3996b', '50% 40%', 'Una profesora acompaña a un niño que muestra su cuaderno en la sala de clases'),
       P('17061221', '50% 40%', 'Niña pensativa en su sala de clases'),
       P('8342278', '60% 40%', 'Una madre acompaña a su hijo con las tareas'),
       U('1758687127405-f45f90509902', '50% 40%', 'Una madre acompaña a su hijo afligido en el sillón')
