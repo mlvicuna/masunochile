@@ -320,13 +320,23 @@ window.ORGS_DESAFIOS = {
   },
   {
    "n": "Hogar de Cristo",
-   "url": "https://www.hogardecristo.cl",
+   "url": "https://www.hogardecristo.cl/adultos-mayores/",
    "dom": "hogardecristo.cl"
   },
   {
    "n": "Sociedad San Vicente de Paul",
    "url": "https://ssvp.cl",
    "dom": "ssvp.cl"
+  },
+  {
+   "n": "Fundación Conecta Mayor UC",
+   "url": "https://conectamayor.cl",
+   "dom": "conectamayor.cl"
+  },
+  {
+   "n": "Fundación Míranos",
+   "url": "https://fundacionmiranos.org",
+   "dom": "fundacionmiranos.org"
   },
   {
    "n": "Corporación de Asistencia Judicial",
