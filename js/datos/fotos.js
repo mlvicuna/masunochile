@@ -13,6 +13,9 @@
     'proteccion-mayores': [
       U('1704475686860-ab71b444df6b', '50% 35%', 'Una mujer mayor y una mujer joven trabajan juntas en el jardín')
     ],
+    'brecha-digital': [
+      U('1583777458845-047acbeb7d21', '50% 40%', 'Una mujer joven le muestra a una pareja de personas mayores cómo usar el celular')
+    ],
     'edadismo': [
       P('5710527', '55% 35%', 'Hombre mayor en su casa'),
       P('8441791', '55% 40%', 'Mujer mayor en una entrevista de trabajo'),
