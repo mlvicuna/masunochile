@@ -110,5 +110,12 @@ window.RELACIONADOS = {
   "nivelacion",
   "pantallas",
   "pobreza-infantil"
+ ],
+ "cuidar-a-quien-cuida": [
+  "proteccion-mayores",
+  "soledad-mayores",
+  "primera-infancia",
+  "pobreza-infantil",
+  "edadismo"
  ]
 };

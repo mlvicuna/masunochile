@@ -22,6 +22,9 @@
     'leer-comprender': [
       U('1786293424429-c181dea1d5f3', '50% 45%', 'Una mujer mayor le muestra un libro ilustrado a un grupo de niños')
     ],
+    'cuidar-a-quien-cuida': [
+      U('1764006145420-df3006edf060', '65% 45%', 'Una mujer joven acompaña a un hombre mayor que camina apoyado en una silla de ruedas')
+    ],
     'edadismo': [
       P('5710527', '55% 35%', 'Hombre mayor en su casa'),
       P('8441791', '55% 40%', 'Mujer mayor en una entrevista de trabajo'),
