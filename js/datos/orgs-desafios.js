@@ -615,5 +615,52 @@ window.ORGS_DESAFIOS = {
    "url": "https://www.conectamayor.cl/voluntariado/",
    "dom": "conectamayor.cl"
   }
+ ],
+ "redes-de-cuidado": [
+  {
+   "n": "Santiago Contigo",
+   "url": "https://www.newhealthfoundation.org/santiago-contigo/",
+   "dom": "newhealthfoundation.org"
+  },
+  {
+   "n": "Redes Comunitarias de Cuidado",
+   "url": "https://www.goremagallanes.cl/wp-content/uploads/2026/09/Diptico-cuidados-Punta-Arenas-2026.pdf",
+   "dom": "goremagallanes.cl"
+  },
+  {
+   "n": "Centros Comunitarios de Cuidados",
+   "url": "https://chilecuida.cl/centros-comunitarios.php",
+   "dom": "chilecuida.cl"
+  },
+  {
+   "n": "Fundación Amanoz",
+   "url": "https://www.amanoz.cl/voluntariado/",
+   "dom": "amanoz.cl"
+  },
+  {
+   "n": "Voluntariado País de Mayores",
+   "url": "https://www.chileatiende.gob.cl/fichas/16021-programa-participacion-y-formacion-de-personas-mayores",
+   "dom": "chileatiende.gob.cl"
+  },
+  {
+   "n": "Programa 4 a 7",
+   "url": "https://www.chileatiende.gob.cl/fichas/12255-programa-4-a-7",
+   "dom": "chileatiende.gob.cl"
+  },
+  {
+   "n": "Más Adultos Mayores Autovalentes",
+   "url": "https://diprece.minsal.cl/personas-mayores-comunidad/",
+   "dom": "minsal.cl"
+  },
+  {
+   "n": "Fundación Trascender",
+   "url": "https://www.fundaciontrascender.cl/trascenderconecta/",
+   "dom": "fundaciontrascender.cl"
+  },
+  {
+   "n": "Fundación Junto al Barrio",
+   "url": "https://www.juntoalbarrio.cl/hazte-parte/",
+   "dom": "juntoalbarrio.cl"
+  }
  ]
 };

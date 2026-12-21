@@ -319,5 +319,21 @@ window.ACCIONES = [
   "t": "Organizar con el consultorio o la municipalidad un taller para los cuidadores de tu barrio",
   "r": "Aquí la evidencia es más sólida, siempre que el taller sea de verdad.",
   "url": "desafio/cuidar-a-quien-cuida.html#hacer-2"
+ },
+ {
+  "tema": "redes-de-cuidado",
+  "n": 1,
+  "donde": "En tu cuadra, unas horas a la semana",
+  "t": "Sumarte a una red de vecinos que se turnan para acompañar y ayudar a quien está enfermo o cuidando a alguien",
+  "r": "El respaldo es débil para quien recibe la ayuda. Los ensayos con voluntarios que acompañan a personas mayores, enfermas o a quienes las cuidan casi no muestran efecto en su soledad ni en su ánimo, aunque tampoco han mostrado daños.",
+  "url": "desafio/redes-de-cuidado.html#hacer-1"
+ },
+ {
+  "tema": "redes-de-cuidado",
+  "n": 2,
+  "donde": "Con tu junta de vecinos o tu consultorio, durante al menos un año",
+  "t": "Armar una red así en tu barrio, junto al consultorio o la junta de vecinos",
+  "r": "Aquí el respaldo también es débil. Las «comunidades compasivas», barrios que se organizan para acompañar a enfermos y a quienes los cuidan, se han extendido por muchos países, pero casi no se han evaluado con rigor.",
+  "url": "desafio/redes-de-cuidado.html#hacer-2"
  }
 ];
