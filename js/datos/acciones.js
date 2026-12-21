@@ -303,5 +303,21 @@ window.ACCIONES = [
   "t": "Proponer en tu trabajo horarios flexibles para quienes estudian para terminar el colegio",
   "r": "Aquí la evidencia es más débil, y conviene decirlo. Sabemos que el horario es la principal barrera: en Europa, el 39,6% de los adultos que querían estudiar y no pudieron lo atribuye a que no le calzaban los horarios.",
   "url": "desafio/nivelacion.html#hacer-2"
+ },
+ {
+  "tema": "cuidar-a-quien-cuida",
+  "n": 1,
+  "donde": "Con alguien de tu barrio o de tu trabajo, una vez a la semana",
+  "t": "Preguntarle a quien cuida cómo puedes ayudarle, y ofrecerle una ayuda concreta",
+  "r": "Conviene decirlo desde el principio: el respaldo de esta acción es débil. Lo que se sabe es que quienes se sienten acompañadas viven con menos sobrecarga, pero la cantidad de ayuda que reciben casi no hace diferencia.",
+  "url": "desafio/cuidar-a-quien-cuida.html#hacer-1"
+ },
+ {
+  "tema": "cuidar-a-quien-cuida",
+  "n": 2,
+  "donde": "Con tu consultorio, tu municipalidad o tu junta de vecinos",
+  "t": "Organizar con el consultorio o la municipalidad un taller para los cuidadores de tu barrio",
+  "r": "Aquí la evidencia es más sólida, siempre que el taller sea de verdad.",
+  "url": "desafio/cuidar-a-quien-cuida.html#hacer-2"
  }
 ];

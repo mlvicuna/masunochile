@@ -573,5 +573,47 @@ window.ORGS_DESAFIOS = {
    "url": "https://www.ayudamineduc.cl/ficha/plan-alfabetizacion-contigo-aprendo",
    "dom": "ayudamineduc.cl"
   }
+ ],
+ "cuidar-a-quien-cuida": [
+  {
+   "n": "Centros Comunitarios de Cuidados",
+   "url": "https://chilecuida.cl/centros-comunitarios.php",
+   "dom": "chilecuida.cl"
+  },
+  {
+   "n": "Hogar de Cristo: apoyos domiciliarios",
+   "url": "https://www.hogardecristo.cl/apoyos-domiciliarios-para-personas-mayores-y-personas-con-discapacidad-mental/",
+   "dom": "hogardecristo.cl"
+  },
+  {
+   "n": "Fundación Amanoz",
+   "url": "https://www.amanoz.cl/voluntariado/",
+   "dom": "amanoz.cl"
+  },
+  {
+   "n": "Comunidad Cuídame",
+   "url": "https://comunidadcuidame.org/",
+   "dom": "comunidadcuidame.org"
+  },
+  {
+   "n": "COPRAD",
+   "url": "https://www.coprad.cl/",
+   "dom": "coprad.cl"
+  },
+  {
+   "n": "Fundación Las Rosas",
+   "url": "https://www.fundacionlasrosas.cl/voluntariados/",
+   "dom": "fundacionlasrosas.cl"
+  },
+  {
+   "n": "Fundación Míranos",
+   "url": "https://www.fundacionmiranos.org/que-hacemos/",
+   "dom": "fundacionmiranos.org"
+  },
+  {
+   "n": "Fundación Conecta Mayor",
+   "url": "https://www.conectamayor.cl/voluntariado/",
+   "dom": "conectamayor.cl"
+  }
  ]
 };
