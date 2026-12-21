@@ -489,5 +489,47 @@ window.ORGS_DESAFIOS = {
    "url": "https://fundacioncrecercontodos.cl",
    "dom": "fundacioncrecercontodos.cl"
   }
+ ],
+ "nivelacion": [
+  {
+   "n": "CreceChile",
+   "url": "https://crecechile.cl/se-voluntario/",
+   "dom": "crecechile.cl"
+  },
+  {
+   "n": "Infocap",
+   "url": "https://www.infocap.cl/nivelacion/",
+   "dom": "infocap.cl"
+  },
+  {
+   "n": "Fundación CChC",
+   "url": "https://fundacioncchc.cl/programas/formacion/nivelacion-de-estudios",
+   "dom": "fundacioncchc.cl"
+  },
+  {
+   "n": "Plan Contigo Aprendo",
+   "url": "https://www.ayudamineduc.cl/ficha/plan-alfabetizacion-contigo-aprendo",
+   "dom": "ayudamineduc.cl"
+  },
+  {
+   "n": "Gradúate, Sence",
+   "url": "https://www.chileatiende.gob.cl/fichas/118424-plataforma-graduate",
+   "dom": "sence.gob.cl"
+  },
+  {
+   "n": "Fundación Súmate",
+   "url": "https://www.hogardecristo.cl/wp-content/uploads/2026/05/Reporte-gestion-2025-Sumate.pdf.pdf",
+   "dom": "hogardecristo.cl"
+  },
+  {
+   "n": "En Libertad de Educación, UC",
+   "url": "https://www.uc.cl/noticias/una-oportunidad-de-insercion-para-mujeres-privadas-de-libertad/",
+   "dom": "uc.cl"
+  },
+  {
+   "n": "Programa Adulto Mayor UC",
+   "url": "https://adultomayor.uc.cl/",
+   "dom": "adultomayor.uc.cl"
+  }
  ]
 };

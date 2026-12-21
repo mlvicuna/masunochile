@@ -263,5 +263,21 @@ window.ACCIONES = [
   "t": "Organizar con tu trabajo o tu comunidad un programa de tutorías en un colegio de un barrio vulnerable",
   "r": "Un grupo puede hacer lo que una persona sola no alcanza: llegar varias veces a la semana.",
   "url": "desafio/convivencia-escolar.html#hacer-3"
+ },
+ {
+  "tema": "nivelacion",
+  "n": 1,
+  "donde": "Con un compañero de trabajo o un vecino",
+  "t": "Animar a un compañero de trabajo o a un vecino que no terminó el colegio a inscribirse en un programa de nivelación, y acompañarlo en la inscripción",
+  "r": "Acompañar el trámite funciona mejor que dar información.",
+  "url": "desafio/nivelacion.html#hacer-1"
+ },
+ {
+  "tema": "nivelacion",
+  "n": 2,
+  "donde": "En tu lugar de trabajo",
+  "t": "Proponer en tu trabajo horarios flexibles para quienes estudian para terminar el colegio",
+  "r": "Aquí la evidencia es más débil, y conviene decirlo. Sabemos que el horario es la principal barrera: en Europa, el 39,6% de los adultos que querían estudiar y no pudieron lo atribuye a que no le calzaban los horarios.",
+  "url": "desafio/nivelacion.html#hacer-2"
  }
 ];
