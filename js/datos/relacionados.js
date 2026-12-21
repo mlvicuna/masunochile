@@ -47,9 +47,11 @@ window.RELACIONADOS = {
  ],
  "proyecto-de-vida": [
   "convivencia-escolar",
-  "salud-mental-jovenes",
   "riesgos-adolescencia",
-  "empleo"
+  "salud-mental-jovenes",
+  "pobreza-infantil",
+  "empleo",
+  "calle-vivienda"
  ],
  "soledad-mayores": [
   "brecha-digital",

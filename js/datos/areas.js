@@ -36,7 +36,7 @@ window.TEMAS_LISTA = [
   {id:'salud-mental-jovenes', n:'Salud mental en niños y jóvenes', areas:['ninez','salud','educacion'], listo:true, d:'Ansiedad, depresión y soledad, y cómo acompañar a tiempo.'},
   {id:'riesgos-adolescencia', n:'Riesgos en la adolescencia', areas:['ninez','salud','seguridad'], listo:true, d:'Alcohol, drogas y jóvenes captados por el delito.'},
   {id:'pobreza-infantil', n:'Pobreza infantil', areas:['ninez','trabajo'], listo:true, d:'Niños que crecen con menos de lo que necesitan para desarrollarse.'},
-  {id:'proyecto-de-vida', n:'Proyecto de vida', areas:['ninez','trabajo','seguridad','educacion'], listo:true, d:'Jóvenes con planes grandes a los que les falta un contacto o una guía.'},
+  {id:'proyecto-de-vida', n:'Proyecto de vida', areas:['ninez','trabajo','seguridad','educacion'], listo:true, d:'Elegir qué hacer al salir del colegio, sostener los estudios y encontrar un primer trabajo.'},
   {id:'violencia-colegios', n:'Violencia en los colegios', areas:['educacion','ninez'], d:'Agresiones entre compañeros y entre estudiantes, profesores y apoderados.'},
   {id:'convivencia-escolar', n:'Vida escolar', areas:['educacion','ninez','inclusion'], listo:true, d:'La convivencia, el ausentismo, los apoderados y los profesores.'},
   {id:'leer-comprender', n:'Leer y comprender', areas:['educacion','ninez'], d:'Niños y adultos que leen, pero no entienden lo que leen.'},

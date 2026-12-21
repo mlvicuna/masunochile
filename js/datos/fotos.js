@@ -48,7 +48,8 @@
     'proyecto-de-vida': [
       P('9883889', '50% 30%', 'Adolescente sonríe con su mochila al hombro'),
       U('1758270704763-22072a90d3b6', '50% 45%', 'Estudiantes en clases'),
-      P('37021101', '50% 45%', 'Estudiantes conversan sentados en una escalera')
+      P('37021101', '50% 45%', 'Estudiantes conversan sentados en una escalera'),
+      U('1615657713461-8c4226108a8d', '50% 35%', 'Un joven escucha con atención a una mujer adulta que le habla')
     ],
     'proteccion-infancia': [
       P('7282773', '50% 30%', 'Una madre sostiene a su hijo en brazos'),
