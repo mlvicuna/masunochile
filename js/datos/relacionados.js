@@ -55,6 +55,7 @@ window.RELACIONADOS = {
  ],
  "soledad-mayores": [
   "brecha-digital",
+  "proteccion-mayores",
   "redes-de-cuidado"
  ],
  "brecha-digital": [

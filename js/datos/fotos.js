@@ -10,6 +10,9 @@
       U('1670251684279-67cc41b1758c', '60% 25%', 'Mujer mayor mira por la ventana de su casa'),
       U('1593100126453-19b562a800c1', '50% 35%', 'Una abuela abraza a una niña')
     ],
+    'proteccion-mayores': [
+      U('1704475686860-ab71b444df6b', '50% 35%', 'Una mujer mayor y una mujer joven trabajan juntas en el jardín')
+    ],
     'edadismo': [
       P('5710527', '55% 35%', 'Hombre mayor en su casa'),
       P('8441791', '55% 40%', 'Mujer mayor en una entrevista de trabajo'),
