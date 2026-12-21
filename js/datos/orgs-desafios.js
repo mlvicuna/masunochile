@@ -209,33 +209,48 @@ window.ORGS_DESAFIOS = {
  "proyecto-de-vida": [
   {
    "n": "Fundación Portas",
-   "url": "https://www.fundacionportas.cl",
+   "url": "https://fundacionportas.cl/voluntarios/",
    "dom": "fundacionportas.cl"
   },
   {
-   "n": "Fundación Letra Libre",
-   "url": "https://www.letralibre.cl",
-   "dom": "letralibre.cl"
+   "n": "Fundación Belén Educa",
+   "url": "https://www.beleneduca.cl/voluntariado.php",
+   "dom": "beleneduca.cl"
   },
   {
    "n": "Junior Achievement Chile",
-   "url": "https://jachile.org",
+   "url": "https://www.jachile.org",
    "dom": "jachile.org"
   },
   {
+   "n": "Formando Chile",
+   "url": "https://formandochile.cl/mentorias/",
+   "dom": "formandochile.cl"
+  },
+  {
+   "n": "Fundación Chile Dual",
+   "url": "https://www.chiledual.cl/web2024/",
+   "dom": "chiledual.cl"
+  },
+  {
    "n": "Fundación Emplea",
-   "url": "https://www.fundacionemplea.cl",
+   "url": "https://fundacionemplea.cl/trabajo-con-empresas-2/",
    "dom": "fundacionemplea.cl"
   },
   {
-   "n": "Fundación San Carlos de Maipo",
-   "url": "https://www.fsancarlos.cl",
-   "dom": "fsancarlos.cl"
+   "n": "Fundación Proyecto B",
+   "url": "https://www.fundacionproyectob.cl/empresas/",
+   "dom": "fundacionproyectob.cl"
   },
   {
-   "n": "Proyecto B",
-   "url": "https://www.proyectob.cl",
-   "dom": "proyectob.cl"
+   "n": "Fundación Súmate",
+   "url": "https://www.hogardecristo.cl/sumate/",
+   "dom": "hogardecristo.cl"
+  },
+  {
+   "n": "Fundación Don Bosco",
+   "url": "https://fundaciondonbosco.cl/voluntariado.html",
+   "dom": "fundaciondonbosco.cl"
   }
  ],
  "salud-mental-jovenes": [

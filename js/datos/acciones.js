@@ -227,58 +227,26 @@ window.ACCIONES = [
  {
   "tema": "proyecto-de-vida",
   "n": 1,
-  "donde": "Con un joven que conoces",
-  "t": "Contarle tu trabajo",
-  "r": "Ofrécele a un sobrino, al hijo de un vecino o de un colega una conversación sobre lo que haces: qué estudiaste, cómo conseguiste tu primer trabajo, qué te habría servido saber a su edad. Si puedes, invítalo a ver tu lugar de trabajo un día.",
+  "donde": "Una mañana, con un curso de tercero o cuarto medio",
+  "t": "Contarles tu trabajo a estudiantes de un liceo",
+  "r": "En tercero y cuarto medio, los jóvenes eligen carrera, instituto u oficio con muy poca información, y suelen sobrestimar cuánto ganan los egresados de las carreras que eligen.",
   "url": "desafio/proyecto-de-vida.html#hacer-1"
  },
  {
   "tema": "proyecto-de-vida",
   "n": 2,
-  "donde": "Si dejó el colegio",
-  "t": "Mostrarle que puede terminarlo",
-  "r": "Cuéntale que existen escuelas de reingreso, educación para jóvenes y adultos y exámenes libres para validar estudios. Ofrécete a averiguar con él o con ella en epja.mineduc.cl o a acompañarlo a la primera inscripción.",
+  "donde": "Una vez al mes o más, durante al menos un año",
+  "t": "Ser mentor de un joven durante al menos un año",
+  "r": "Una revisión de 70 evaluaciones con más de 25 mil jóvenes encontró que la mentoría tiene un efecto positivo y consistente, modesto en tamaño, en la escuela, la conducta y la salud emocional.",
   "url": "desafio/proyecto-de-vida.html#hacer-2"
  },
  {
   "tema": "proyecto-de-vida",
   "n": 3,
-  "donde": "Con quien cuida",
-  "t": "Dar un respiro para estudiar",
-  "r": "Si conoces a una mujer joven que dejó de estudiar o trabajar para cuidar a un hijo o a un familiar, ofrécete a cuidar unas tardes a la semana o a buscar con ella una sala cuna o un apoyo cercano.",
+  "donde": "En tu trabajo, durante tres meses a un año",
+  "t": "Recibir aprendices en tu trabajo y enseñarles el oficio",
+  "r": "Aprender trabajando con alguien que sabe es de las pocas cosas que cambian el sueldo de un joven años después.",
   "url": "desafio/proyecto-de-vida.html#hacer-3"
- },
- {
-  "tema": "proyecto-de-vida",
-  "n": 4,
-  "donde": "Con un niño que está aprendiendo",
-  "t": "Ser tutor de lectura",
-  "r": "Las tutorías de voluntarios evaluadas en Chile bajaron la deserción de los alumnos con más riesgo años después. Fundación Letra Libre conecta a voluntarios con niños de primeros años de básica en sesiones en línea.",
-  "url": "desafio/proyecto-de-vida.html#hacer-4"
- },
- {
-  "tema": "proyecto-de-vida",
-  "n": 5,
-  "donde": "Durante un año",
-  "t": "Ser mentor",
-  "r": "Elige un programa con metas concretas, como terminar el colegio, entrar a la educación superior o conseguir el primer trabajo, y comprométete por al menos doce meses.",
-  "url": "desafio/proyecto-de-vida.html#hacer-5"
- },
- {
-  "tema": "proyecto-de-vida",
-  "n": 6,
-  "donde": "En tu trabajo",
-  "t": "Abrir una práctica o un trabajo de verano",
-  "r": "Pregunta en tu empresa si pueden recibir a un joven en práctica o en un trabajo de temporada, y propón reservar un cupo para alguien sin contactos.",
-  "url": "desafio/proyecto-de-vida.html#hacer-6"
- },
- {
-  "tema": "proyecto-de-vida",
-  "n": 7,
-  "donde": "En tu barrio",
-  "t": "Ordenar la semana de un adolescente",
-  "r": "Entrena un equipo, apoya un taller o ayuda en un club de tu junta de vecinos o parroquia. Una actividad semanal con un adulto a cargo es de lo que más protege a un adolescente: le da un lugar, un horario y alguien que nota si no llega.",
-  "url": "desafio/proyecto-de-vida.html#hacer-7"
  },
  {
   "tema": "convivencia-escolar",
