@@ -25,6 +25,7 @@
     'cuidar-a-quien-cuida': [
       U('1764006145420-df3006edf060', '65% 45%', 'Una mujer joven acompaña a un hombre mayor que camina apoyado en una silla de ruedas')
     ],
+    'redes-de-cuidado': [ U('1562709911-a355229de124', '55% 40%', 'Un hombre joven le entrega fruta a una mujer mayor en la puerta de su casa') ],
     'edadismo': [
       P('5710527', '55% 35%', 'Hombre mayor en su casa'),
       P('8441791', '55% 40%', 'Mujer mayor en una entrevista de trabajo'),
@@ -83,8 +84,6 @@
     'duelo': [U('1484973768669-7fb6b5451095', '50% 45%', 'Una persona consuela a otra en un sillón')],
     'donacion': [U('1615461066159-fea0960485d5', '50% 50%', 'Una persona dona sangre')],
     'trato-digno': [P('10029828', '50% 40%', 'Dos jóvenes conversan en lengua de señas')],
-    'cuidar-a-quien-cuida': [P('6957113', '50% 35%', 'Una mujer cuida a una persona mayor en su casa')],
-    'redes-de-cuidado': [P('3428295', '35% 40%', 'Una pareja de personas mayores camina por su barrio')],
     'calle-vivienda': [U('1610396453031-c64b629c4b58', '50% 45%', 'Un hombre en situación de calle sentado en la vereda')],
     'empleo': [U('1769353086138-19ee65291a04', '50% 40%', 'Un hombre trabaja en su taller')],
     'emprendedores': [U('1753351052363-53ce102830eb', '50% 35%', 'Una mujer en el café que abrió')],

@@ -54,7 +54,7 @@ window.TEMAS_LISTA = [
   {id:'trato-digno', n:'Personas con discapacidad', areas:['inclusion','trabajo','ninez'], d:'Barreras que se quitan con información y buena disposición.'},
   {id:'neurodivergencias', n:'Neurodivergencias', areas:['inclusion','educacion','ninez'], d:'Autismo, TDAH y otras formas de aprender, en todas las edades.'},
   {id:'cuidar-a-quien-cuida', n:'Cuidar a quien cuida', areas:['cuidados','mayores','inclusion','ninez'], d:'Quienes cuidan a un familiar, muchas veces sin descanso.', listo:true},
-  {id:'redes-de-cuidado', n:'Redes de cuidado', areas:['cuidados','mayores','ninez'], d:'Vecinos y comunidades que se organizan para cuidar.'},
+  {id:'redes-de-cuidado', n:'Redes de cuidado', areas:['cuidados','mayores','ninez'], d:'Vecinos y comunidades que se organizan para cuidar.', listo:true},
   {id:'empleo', n:'Capacitación y empleo', areas:['trabajo','ninez','mayores','inclusion','seguridad'], d:'Aprender un oficio y encontrar una primera oportunidad.'},
   {id:'emprendedores', n:'Emprendedores', areas:['trabajo','inclusion'], d:'Pequeños negocios que sostienen a familias y barrios.'},
   {id:'buen-trato-trabajo', n:'Buen trato en el trabajo', areas:['trabajo','salud','inclusion','cuidados'], d:'Acoso laboral, salud mental y cómo conciliar trabajo y cuidados.'},

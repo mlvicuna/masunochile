@@ -1,0 +1,449 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Redes de cuidado · Minga Social</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@500;600;700;800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+<style>
+:root{--coral:#F0503A; --oscuro:#123F2B; --negro:#151515; --crema:#FBF6EC; --lila:#B8A4F2; --helecho:#70B865; --gris:#5b5750; --coral-txt:#B8321D; --linea:#e4dccb;
+  --f-ui:'Archivo',system-ui,sans-serif; --f-texto:'Source Serif 4',Georgia,serif}
+*{box-sizing:border-box}
+body{margin:0; background:var(--crema); color:var(--negro); font:400 20px/1.65 var(--f-texto); -webkit-font-smoothing:antialiased}
+a{color:inherit}
+.barra{display:flex; align-items:center; justify-content:space-between; padding:18px clamp(20px,4vw,48px); border-bottom:1px solid var(--linea)}
+.marca{font:400 24px/1 'Anton',sans-serif; color:var(--coral); letter-spacing:.02em; text-transform:uppercase; text-decoration:none}
+.nav{display:flex; gap:24px; font:600 15px/1 var(--f-ui)}
+.nav a{text-decoration:none}
+.col{max-width:680px; margin:0 auto; padding:0 22px}
+.cab{padding-top:clamp(48px,7vw,96px); padding-bottom:36px}
+.ruta{font:600 14px/1.4 var(--f-ui); color:var(--gris); margin:0 0 22px}
+.ruta a{text-decoration:none; color:var(--oscuro)}
+h1{font:800 clamp(38px,5.2vw,60px)/1.05 var(--f-ui); letter-spacing:-.025em; margin:0 0 26px; text-wrap:balance}
+.ir{margin:4px 0 14px}
+.ir a{display:inline-flex; align-items:center; gap:18px; padding:10px 10px 10px 24px; background:var(--coral); color:var(--negro); border-radius:999px; text-decoration:none; transition:transform .25s cubic-bezier(.16,1,.3,1), background .2s}
+.ir-txt{display:flex; flex-direction:column; line-height:1.15}
+.ir-txt em{font:italic 400 17px/1.15 var(--f-texto)}
+.ir-txt b{font:800 19px/1.15 var(--f-ui); letter-spacing:-.01em}
+.ir-flecha{display:grid; place-items:center; width:46px; height:46px; border-radius:50%; background:var(--negro); color:#fff; flex:none; transition:transform .25s cubic-bezier(.16,1,.3,1)}
+.ir-flecha svg{width:20px; height:20px; fill:none; stroke:currentColor; stroke-width:2.2; stroke-linecap:round; stroke-linejoin:round}
+.ir a:hover{transform:translateY(-2px); background:#F26A55}
+.ir a:hover .ir-flecha{transform:translateY(3px)}
+.ir a:focus-visible{outline:3px solid var(--negro); outline-offset:3px}
+@media (prefers-reduced-motion:reduce){.ir a,.ir-flecha{transition:none}}
+.entrada{font:400 clamp(21px,2vw,24px)/1.5 var(--f-texto); color:#2b2824; margin:0 0 28px}
+.meta{font:500 14px/1.5 var(--f-ui); color:var(--gris); margin:0; padding-top:18px; border-top:1px solid var(--linea)}
+figure.foto{margin:0 auto 12px; max-width:1100px; padding:0 22px}
+figure.foto img{width:100%; aspect-ratio:16/8; object-fit:cover; display:block}
+figure.foto figcaption{font:500 14px/1.5 var(--f-ui); color:var(--gris); margin-top:10px}
+.indice{margin:56px 0 8px; padding:22px 0; border-top:2px solid var(--negro); border-bottom:1px solid var(--linea); font:600 16px/1.5 var(--f-ui)}
+.indice p{margin:0 0 10px; font:italic 400 18px/1.2 var(--f-texto); color:var(--gris)}
+.indice ol{margin:0; padding-left:22px}
+.indice a{text-decoration:none}
+.indice a:hover{text-decoration:underline}
+section.parte{padding-top:64px}
+h2{font:700 clamp(27px,3vw,34px)/1.15 var(--f-ui); letter-spacing:-.02em; margin:0 0 22px; text-wrap:balance}
+h2:has(.n){display:flex; align-items:center; gap:.42em; font-size:clamp(30px,3.6vw,42px); line-height:1.08}
+h2 .n{flex:none; font:400 1.5em/1 'Anton',Impact,sans-serif; color:var(--coral); letter-spacing:0; padding-right:.36em; border-right:3px solid currentColor}
+h3{font:700 21px/1.3 var(--f-ui); letter-spacing:-.01em; margin:40px 0 10px}
+p{margin:0 0 22px}
+sup a{font:700 12px/1 var(--f-ui); color:var(--coral-txt); text-decoration:none; padding:0 1px}
+.grafico{margin:34px 0 34px; padding:24px 0; border-top:1px solid var(--linea); border-bottom:1px solid var(--linea)}
+.grafico h3{font:700 16px/1.35 var(--f-ui); margin:0 0 18px}
+.barras{display:grid; grid-template-columns:repeat(4,1fr); gap:18px; align-items:end; height:210px}
+.barras div{display:flex; flex-direction:column; justify-content:flex-end; height:calc(100% - 78px)}
+.barras span{display:block; flex:none; background:var(--coral); opacity:.45}
+.barras div:last-child span{opacity:1}
+.barras.tres{grid-template-columns:repeat(3,1fr); max-width:560px}
+.barras.dos{grid-template-columns:repeat(2,1fr); max-width:460px}
+.barras b{font:700 26px/1 var(--f-ui); margin-bottom:8px}
+.barras i{font:500 14px/1.25 var(--f-ui); font-style:normal; color:var(--gris); margin-top:8px; height:2.5em; flex:none}
+.grafico small{display:block; font:500 13px/1.45 var(--f-ui); color:var(--gris); margin-top:16px}
+blockquote{margin:40px 0; padding:0 0 0 24px; border-left:3px solid var(--coral)}
+blockquote p{font:400 italic 24px/1.45 var(--f-texto); margin:0 0 12px}
+blockquote footer{font:500 14px/1.45 var(--f-ui); color:var(--gris)}
+.tuyo{background:var(--oscuro); color:#fff; margin-top:72px; padding:clamp(56px,7vw,88px) 0}
+.tuyo h2 .n{color:var(--helecho)}
+.tuyo p{color:#eef2ee}
+.tuyo blockquote{border-left-color:var(--helecho)}
+.tuyo blockquote p{color:#fff}
+.tuyo blockquote footer{color:#fff}
+.tuyo sup a{color:var(--helecho)}
+.preguntas{list-style:none; margin:40px 0 0; padding:0; border-top:1px solid rgba(255,255,255,.2)}
+.preguntas li{font:600 clamp(22px,2.4vw,27px)/1.35 var(--f-ui); letter-spacing:-.01em; padding:22px 0; border-bottom:1px solid rgba(255,255,255,.2)}
+.circulos{margin-top:8px}
+.circulos{position:relative}
+.circulos{--col:64px}
+.circulo{position:relative; display:grid; grid-template-columns:var(--col) 1fr; column-gap:22px; padding:0 0 40px}
+.circulo>*{grid-column:2}
+.circulo::before{content:""; grid-column:1; grid-row:1 / span 9; justify-self:center; align-self:start; margin-top:2px; width:var(--d,16px); height:var(--d,16px); border-radius:50%; border:2px solid var(--coral); background:var(--crema); position:relative; z-index:1}
+.circulo:not(:last-child)::after{content:""; position:absolute; left:calc(var(--col) / 2 - 1px); top:calc(var(--d,16px) + 4px); bottom:0; width:2px; background:var(--linea)}
+.circulo:nth-child(1){--d:14px}.circulo:nth-child(2){--d:22px}.circulo:nth-child(3){--d:30px}.circulo:nth-child(4){--d:38px}.circulo:nth-child(5){--d:46px}.circulo:nth-child(6){--d:54px}.circulo:nth-child(n+7){--d:60px}
+.circulo:last-child::before{background:var(--coral)}
+@media (max-width:600px){.circulos{--col:40px}.circulo{column-gap:12px}.circulo:nth-child(n+4){--d:34px}}
+.circulo .donde{font:italic 400 18px/1.2 var(--f-texto); color:var(--coral-txt); margin:0 0 6px}
+.circulo h3{margin:0 0 10px; font-size:24px}
+.circulo p:last-child{margin-bottom:0}
+.org{display:flex; gap:10px; flex-wrap:wrap; margin-top:16px}
+.org a{font:600 15px/1 var(--f-ui); border:1.5px solid var(--negro); border-radius:999px; padding:10px 16px; text-decoration:none}
+.nosabe{background:#f3ecdd; padding:30px 28px; margin-top:28px}
+.nosabe p:last-child{margin:0}
+.profundizar{margin-top:72px}
+.profundizar h3.sub{font:italic 400 22px/1.2 var(--f-texto); color:var(--negro); margin:44px 0 4px; padding-bottom:10px; border-bottom:1px solid var(--linea)}
+.recurso{padding:24px 0; border-bottom:1px solid var(--linea)}
+.recurso:first-of-type{border-top:2px solid var(--negro)}
+.recurso .tipo{font:600 14px/1.4 var(--f-ui); color:var(--gris); margin:0 0 6px}
+.recurso h3{font:700 20px/1.3 var(--f-ui); letter-spacing:-.01em; margin:0 0 4px}
+.recurso h3 a{text-decoration:none} .recurso h3 a:hover{text-decoration:underline}
+.recurso .autor{font:500 15px/1.4 var(--f-ui); margin:0 0 10px}
+.recurso p.r{font-size:18px; margin:0}
+.orgs{margin-top:20px; display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px}
+.orgs a{display:flex; flex-direction:column; gap:12px; padding:22px 22px 20px; background:#fff; border:1px solid var(--linea); border-top:3px solid var(--oscuro); text-decoration:none; color:inherit; transition:border-color .2s}
+.orgs img{width:48px; height:48px; border-radius:50%; background:#fff; border:1px solid var(--linea); padding:9px; flex:none}
+.orgs a>div{display:flex; flex-direction:column; flex:1}
+.orgs h3{font:700 19px/1.25 var(--f-ui); margin:0 0 6px}
+.orgs p{font-size:17px; line-height:1.45; margin:0 0 14px; flex:1}
+.orgs span{font:600 14px/1 var(--f-ui); color:var(--coral-txt)}
+.orgs a:hover{border-top-color:var(--coral)}
+.orgs a:hover h4{text-decoration:underline}
+.orgs a:focus-visible{outline:3px solid var(--coral); outline-offset:2px}
+@media (max-width:560px){.orgs{grid-template-columns:1fr}}
+.buscar-orgs{display:flex; align-items:center; justify-content:space-between; gap:18px; margin-top:16px; padding:22px 24px; background:var(--oscuro); color:#fff; text-decoration:none}
+.buscar-orgs b{display:block; font:700 20px/1.25 var(--f-ui); margin-bottom:4px}
+.buscar-orgs span{display:block; font:500 16px/1.4 var(--f-ui); color:#d9e6dc}
+.buscar-orgs i{font:700 26px/1 var(--f-ui); font-style:normal; flex:none}
+.buscar-orgs:hover b{text-decoration:underline}
+.buscar-orgs:focus-visible{outline:3px solid var(--coral); outline-offset:2px}
+
+.video{position:relative; aspect-ratio:16/9; background:#000; margin:0 0 16px}
+.video iframe{position:absolute; inset:0; width:100%; height:100%; border:0}
+.recurso.lectura{display:flex; gap:20px; align-items:flex-start}
+.mini{flex:none; width:120px; height:90px; object-fit:cover; border:1px solid var(--linea); background:#fff; display:block}
+.mini.tipo-txt{display:flex; flex-direction:column; justify-content:space-between; padding:10px; font:700 13px/1.2 var(--f-ui); color:#fff; text-decoration:none}
+.mini.tipo-txt small{font:600 11px/1.2 var(--f-ui); opacity:.85}
+@media (max-width:640px){.mini{width:88px; height:68px}}
+.ayuda{font:500 16px/1.5 var(--f-ui); border-top:2px solid var(--negro); padding-top:20px; margin-top:64px}
+.ayuda b{font-weight:700}
+.ayuda p{margin:0 0 8px}
+.notas{font:400 15px/1.55 var(--f-ui); color:#3a3631; margin-top:56px; padding:28px 0 96px; border-top:1px solid var(--linea)}
+.notas h2{font-size:20px; margin-bottom:16px}
+.notas ol{padding-left:22px; margin:0}
+.notas li{margin-bottom:8px}
+@media (max-width:640px){body{font-size:18px} .nav{gap:16px; font-size:14px} .nav .nb{display:none} .barra{flex-wrap:wrap; row-gap:12px} .nav{width:100%; justify-content:space-between} figure.foto{padding:0} figure.foto figcaption{padding:0 22px} .barras{height:180px; margin-bottom:40px}}
+
+.relacionados{margin:56px 0 0; padding:22px 0 18px; border-top:2px solid var(--negro)}
+.relacionados+.indice{margin-top:28px}
+.relacionados p{margin:0 0 10px; font:italic 400 18px/1.2 var(--f-texto); color:var(--gris)}
+.relacionados ul{list-style:none; margin:0; padding:0; columns:2; column-gap:28px}
+.relacionados li{font:600 16px/1.35 var(--f-ui); padding:5px 0; break-inside:avoid}
+.relacionados a{text-decoration:none}
+.relacionados a:hover{text-decoration:underline}
+.relacionados small{font:500 13px/1 var(--f-ui); color:var(--gris)}
+@media (max-width:560px){.relacionados ul{columns:1}}
+.migas{position:sticky; top:0; z-index:40; background:rgba(251,246,236,.95); -webkit-backdrop-filter:blur(10px); backdrop-filter:blur(10px); border-bottom:1px solid var(--linea); padding:11px clamp(20px,4vw,48px)}
+.migas ol{list-style:none; margin:0; padding:0; display:flex; align-items:center; gap:8px; font:600 14px/1.3 var(--f-ui); color:var(--gris); white-space:nowrap; overflow:hidden}
+.migas li{display:flex; align-items:center; gap:8px; min-width:0}
+.migas li:not([aria-current]){flex:none}
+.migas li+li::before{content:"›"; color:var(--coral); font-weight:700}
+.migas a{color:var(--gris); text-decoration:none}
+.migas a:hover{color:var(--negro); text-decoration:underline; text-underline-offset:3px}
+.migas [aria-current]{color:var(--negro); overflow:hidden; text-overflow:ellipsis}
+.migas [aria-current] span{overflow:hidden; text-overflow:ellipsis}
+.circulo{scroll-margin-top:64px}
+.nav a{white-space:nowrap}
+@media (max-width:760px){.nav{overflow-x:auto; scrollbar-width:none; gap:18px}.nav::-webkit-scrollbar{display:none}}
+.puerta{margin:30px 0 34px; padding:20px 22px; background:#f3ecdd; border-left:4px solid var(--coral)}
+.puerta p{font:500 17px/1.5 var(--f-ui); margin:0 0 10px}
+.puerta a{font:700 16px/1.3 var(--f-ui); color:var(--coral-txt); text-underline-offset:3px}
+.puerta a i{font-style:normal}
+.puerta a:hover{color:var(--negro)}
+.puerta a[data-prep] i::after{content:"  En preparación"; font:500 13px/1 var(--f-ui); color:var(--gris)}
+</style>
+</head>
+
+<body>
+<header class="barra"><a class="marca" href="../#/">Minga Social</a><nav class="nav"><a href="../#/temas">Causas</a><a href="../que-puedo-hacer.html">¿Qué puedo hacer?</a><a href="../#/noticias">Noticias</a><a href="../organizaciones.html">Organizaciones</a><a href="../#/minga">¿Qué es una minga?</a><a class="nb" href="../#/buscar">Buscar</a></nav></header>
+<nav class="migas" aria-label="Estás en"><ol><li><a href="../#/temas">Causas</a></li><li><a href="../#/area/cuidados">Cuidados</a></li><li aria-current="page"><span>Redes de cuidado</span></li></ol></nav>
+<main>
+<div class="col cab">
+  <h1>Redes de cuidado</h1>
+  <p class="entrada">Cuando alguien ya no puede valerse solo, casi siempre lo cuida una sola persona de su familia. En Chile, dos de cada tres personas mayores con dependencia que reciben ayuda tienen a un solo cuidador. Solo el 3,5% tiene a un vecino o a un amigo entre quienes las ayudan. Y quienes más ayuda necesitan son quienes más difícil ven pedírsela a la cuadra. Mientras tanto, muchos niños pasan la tarde solos esperando que alguien vuelva del trabajo.</p>
+  <p class="entrada">Un barrio puede cambiar eso sin esperar a nadie. En Chile, cuando se sortearon los cupos de un programa de cuidado en las tardes, los niños que antes estaban solos fueron más al colegio y subieron sus notas: lo que hizo la diferencia fue tener un adulto cerca. Ese adulto puede ser una vecina jubilada, el papá de un compañero o tú. Quien acompaña también gana: se siente menos solo. La lista de turnos de tu cuadra todavía está en blanco.</p>
+  <p class="ir"><a href="#p3"><span class="ir-txt"><em>Esto me importa.</em><b>¿Qué puedo hacer?</b></span><span class="ir-flecha" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 5v14M6 13l6 6 6-6"/></svg></span></a></p>
+</div>
+<figure class="foto"><img src="https://images.unsplash.com/photo-1562709911-a355229de124?w=1800&q=72&auto=format&fit=crop" style="object-position:55% 40%" alt="Un hombre joven le entrega fruta a una mujer mayor en la puerta de su casa"><figcaption>Solo el 3,5% de las personas mayores con dependencia tiene a un vecino o a un amigo entre quienes las cuidan.</figcaption></figure>
+<div class="col">
+  <nav class="relacionados" aria-label="Desafíos relacionados"><p>Desafíos relacionados</p><ul><li><a href="cuidar-a-quien-cuida.html">Cuidar a quien cuida</a></li><li><a href="soledad.html">Soledad en personas mayores</a></li><li><a href="proteccion-mayores.html">Protección de las personas mayores</a></li><li><a href="primera-infancia.html">Primera infancia y crianza</a></li><li><a href="pobreza-infantil.html">Pobreza infantil</a></li></ul></nav>
+  <nav class="indice" aria-label="En este desafío"><p>En este desafío</p><ol>
+    <li><a href="#p1">Lo que está pasando</a></li>
+    <li><a href="#p2">Por qué también es asunto tuyo</a></li>
+    <li><a href="#p3">Cómo hacerse cargo</a></li>
+    <li><a href="#p7">Organizaciones que trabajan en esto</a></li>
+    <li><a href="#p4">Lo que muestra la evidencia</a></li>
+    <li><a href="#p5">Lo que todavía no sabemos</a></li>
+    <li><a href="#p6">Para profundizar</a></li>
+  </ol></nav>
+  <section class="parte" id="p1">
+    <h2><span class="n">1</span>Lo que está pasando</h2>
+    <p>Don Héctor tiene 84 años y vive solo desde que murió su señora. Su hija viene los sábados, le deja la comida congelada y le ordena los remedios en una caja con los días de la semana. De lunes a viernes, nadie entra a su casa. La vecina de enfrente lo ve abrir la cortina cada mañana y eso la deja tranquila; si un día no la abriera, no sabría a quién llamar. A dos cuadras, una niña de diez años llega del colegio, calienta el almuerzo y espera sola a que su mamá vuelva a las ocho. Las dos casas están rodeadas de gente, y en las dos el cuidado depende de una sola persona.</p>
+    <h3>Vecinos que se organizan para cuidar</h3>
+    <p>En Chile, cuidar es casi siempre un asunto de familia. De las personas de 60 años o más que tienen dependencia y reciben ayuda permanente, el 94,9% tiene a un familiar entre quienes la cuidan. Solo el 3,5% tiene a un vecino o a un amigo, y apenas el 2,2% tiene a un vecino o amigo como cuidador principal.<sup><a href="#n1">1</a></sup> La encuesta Casen llega a lo mismo por otro camino: cerca del 4% de las personas con dependencia recibe ayuda de alguien de fuera de su casa que no es de la familia.<sup><a href="#n2">2</a></sup></p>
+    <div class="grafico" role="img" aria-label="Quiénes ayudan a las personas de 60 años o más con dependencia que reciben cuidado, en 2022: algún familiar, 94,9%; alguien pagado, 8,2%; un vecino o amigo, 3,5%. Una persona puede tener más de un tipo de cuidador.">
+      <h3>Personas mayores con dependencia: quiénes están entre sus cuidadores</h3>
+      <div class="barras tres">
+        <div><b>94,9%</b><span style="height:100%"></span><i>Familia</i></div>
+        <div><b>8,2%</b><span style="height:8.6%"></span><i>Pagado</i></div>
+        <div><b>3,5%</b><span style="height:3.7%"></span><i>Vecino o amigo</i></div>
+      </div>
+      <small>Cálculo propio con la ENDIDE 2022. Una persona puede tener más de un tipo de cuidador.<sup><a href="#n1">1</a></sup></small>
+    </div>
+    <p>No es que falten vecinos dispuestos. A más de la mitad de los adultos, el 55,7%, le sería fácil conseguir ayuda práctica de sus vecinos si la necesitara. Pero entre las personas con dependencia, solo al 40,8% le resultaría fácil y al 41,3% le resultaría difícil: quienes más ayuda necesitan son quienes más lejos sienten la puerta de al lado.<sup><a href="#n3">3</a></sup> La organización existe en el papel. Hay más de 400 mil organizaciones inscritas en Chile, y tres de cada cuatro son juntas de vecinos u otras organizaciones comunitarias, aunque muchas no tienen su directiva al día.<sup><a href="#n4">4</a></sup> Solo una de cada diez personas adultas participa en una junta de vecinos,<sup><a href="#n5">5</a></sup> y el 62% no participa activamente en ningún grupo; entre los jóvenes de 18 a 24 años, el 76%.<sup><a href="#n6">6</a></sup></p>
+    <p>Cuando hace falta, los barrios sí se organizan. Durante la pandemia, en 2020, funcionaron cerca de 1.336 ollas comunes solo en la Región Metropolitana, y en buena parte de las que se estudiaron, la organizaba la junta de vecinos. Pero un año después habían caído casi un 60%: la ayuda que nace de una emergencia tiende a apagarse cuando la emergencia baja.<sup><a href="#n7">7</a></sup> En el mundo, los chilenos ayudan a desconocidos más o menos como el promedio: el 66% lo hizo el mes anterior, frente al 76% en Estados Unidos y el 60% en España. Pero solo el 17% hizo voluntariado, menos de la mitad que en Estados Unidos.<sup><a href="#n8">8</a></sup></p>
+    <aside class="puerta"><p>Una red de vecinos también sirve para que quien cuida a un familiar pueda descansar unas horas. Lo que más agradecen es una ayuda concreta y fija.</p><a href="cuidar-a-quien-cuida.html" data-desafio="cuidar-a-quien-cuida">Ver Cuidar a quien cuida <i aria-hidden="true">›</i></a></aside>
+    <h3>Niños solos después del colegio</h3>
+    <p>Muchos niños salen del colegio a las tres o cuatro de la tarde y sus papás vuelven del trabajo a las siete u ocho. Qué pasa en esas horas en Chile casi no se sabe: no hay una cifra oficial publicada de cuántos niños las pasan solos. Con datos de la Encuesta de Vulnerabilidad de Junaeb se ha estimado que en 1° medio son más del 40%, pero la tabla original no es pública.<sup><a href="#n9">9</a></sup> Lo que sí se sabe es que los adolescentes quedan casi sin red: el 83,8% de quienes están a cargo de un joven de 14 a 18 años no cuenta con nadie que le ayude a cuidarlo.<sup><a href="#n10">10</a></sup></p>
+    <p>El Estado tiene un programa para esas horas, el 4 a 7, que ofrece talleres en el colegio de 16:00 a 19:00 para los hijos de madres que trabajan. En 2023 funcionó en 187 comunas, con 13.806 niños. Es una ayuda real, pero su población objetivo son casi 1,3 millones de madres, y el programa llega a cerca del 1% de ellas.<sup><a href="#n11">11</a></sup> En Estados Unidos, donde sí se mide, el 15% de los niños en edad escolar pasa la tarde solo, el 8% queda con un hermano y el 13% va a un programa después del colegio.<sup><a href="#n12">12</a></sup> Allá, los estudios muestran que el riesgo aparece sobre todo con muchas horas: los adolescentes que pasan once horas o más a la semana sin un adulto tienen cerca del doble de riesgo de consumir alcohol, tabaco o marihuana.<sup><a href="#n13">13</a></sup></p>
+    <aside class="puerta"><p>Los hogares con menos ingresos son los que menos ayuda tienen para cuidar a sus hijos: el 87,4% de los que crían a un adolescente no cuenta con nadie.<sup><a href="#n10">10</a></sup></p><a href="pobreza-infantil.html" data-desafio="pobreza-infantil">Ver Pobreza infantil <i aria-hidden="true">›</i></a></aside>
+    <h3>Cuidar entre varios a una persona mayor</h3>
+    <p>Cuando una persona mayor pierde autonomía, el cuidado suele caer sobre una sola espalda. De las personas de 60 años o más con dependencia que tienen quien las cuide, dos de cada tres, el 67,7%, tienen a una sola persona; cuando la dependencia es severa, el 70,7%. Lo más común es que sea una hija o un hijo, y después la pareja.<sup><a href="#n14">14</a></sup> Y eso es entre quienes tienen ayuda: de todos los adultos con dependencia, el 41,3% no tiene a nadie que lo ayude de forma permanente.<sup><a href="#n15">15</a></sup> Muchas veces, además, la cuidadora es otra persona mayor: el 43,5% de quienes cuidan a una persona mayor en su casa también tiene 60 años o más.<sup><a href="#n16">16</a></sup></p>
+    <p>Cada vez más personas mayores viven solas. El censo de 2024 contó 597.696 personas de 60 años o más que viven solas, el 16,5%.<sup><a href="#n17">17</a></sup> Cerca de 85 mil hogares están formados por una sola persona con dependencia, y seis de cada diez de ellas tienen 75 años o más.<sup><a href="#n18">18</a></sup> La idea de que cuidar es tarea de la familia sigue firme: cerca de ocho de cada diez personas mayores creen que ayudar a bañarse o vestirse a una persona mayor es responsabilidad principal o total de los suyos.<sup><a href="#n19">19</a></sup> Pero cuando la familia es una sola hija que trabaja, o no existe, esa idea deja a mucha gente sin nadie.</p>
+    <aside class="puerta"><p>Vivir solo no es lo mismo que sentirse solo, pero las dos cosas van juntas más seguido de lo que parece. Un vecino que pasa a saludar puede ser la única visita de la semana.</p><a href="soledad.html" data-desafio="soledad-mayores">Ver Soledad en personas mayores <i aria-hidden="true">›</i></a></aside>
+    <h3>Sin plata, cuida la familia</h3>
+    <p>Pagar por ayuda es cosa de quienes pueden. En el 20% de hogares con menos ingresos, solo el 5,4% de las personas dependientes tiene a alguien pagado entre sus cuidadores; en el 20% con más ingresos, el 17,8%.<sup><a href="#n20">20</a></sup> Lo mismo pasa con la ayuda de fuera para la casa y el cuidado: la recibe el 4,1% de los hogares más pobres y el 16,2% de los más ricos.<sup><a href="#n21">21</a></sup> Por eso, en los hogares más pobres el cuidado queda más encerrado: el 53,9% de las personas dependientes es cuidada solo por gente de su propia casa, frente al 40,4% en los más ricos.<sup><a href="#n22">22</a></sup></p>
+    <div class="grafico" role="img" aria-label="Personas con dependencia que tienen algún cuidador pagado, según el ingreso de su hogar, en 2022: 20% más pobre, 5,4%; 20% más rico, 17,8%">
+      <h3>Personas con dependencia que tienen algún cuidador pagado, según el ingreso del hogar</h3>
+      <div class="barras dos">
+        <div><b>5,4%</b><span style="height:30.3%"></span><i>Más pobres</i></div>
+        <div><b>17,8%</b><span style="height:100%"></span><i>Más ricos</i></div>
+      </div>
+      <small>Cálculo propio con la ENDIDE 2022; quintiles de ingreso I y V.<sup><a href="#n20">20</a></sup></small>
+    </div>
+    <p>Pero la plata no explica todo. Incluso en los hogares con más ingresos, el 82% de las personas dependientes no tiene a nadie pagado: en todos los niveles, cuida la familia. Y los vecinos casi no aparecen en ningún grupo; tampoco ayudan más en los barrios pobres que en los ricos.<sup><a href="#n20">20</a></sup> Donde sí hay una brecha grande es en el cuidado de los niños pequeños: usa algún servicio de cuidado el 14,9% de los hogares más pobres con niños de 0 a 4 años y el 38,5% de los más ricos.<sup><a href="#n21">21</a></sup> Una red de vecinos no reemplaza esos servicios, pero es lo único que muchos hogares tienen a mano.</p>
+    <h3>Turnos y bancos de tiempo</h3>
+    <p>En otros países, los vecinos han inventado formas de repartirse el cuidado por turnos. La más conocida es el banco de tiempo: cada hora que alguien dedica a ayudar a otro, sea acompañar a una persona mayor al médico o cuidar a un niño una tarde, queda anotada, y esa persona puede pedir después una hora de ayuda a cualquier otro miembro. En el Reino Unido, 25.723 personas intercambian tiempo en más de cien bancos, que ya suman más de seis millones de horas.<sup><a href="#n23">23</a></sup> En España se contaban entre 200 y 328 bancos de tiempo hacia 2014.<sup><a href="#n24">24</a></sup> En Japón, el sistema Fureai Kippu, pensado para el cuidado de personas mayores, tiene unas 400 sedes, aunque los voluntarios no crecen tan rápido como quienes piden ayuda.<sup><a href="#n25">25</a></sup></p>
+    <p>En Chile no encontramos ningún banco de tiempo activo al que se pueda ir. Lo más parecido son los Centros Comunitarios de Cuidados, que el Estado abrió en 57 comunas con talleres, grupos de apoyo y relevo para quienes cuidan.<sup><a href="#n26">26</a></sup> Su evaluación muestra el desafío de fondo: la asistencia a las actividades comunitarias casi nunca supera el 20%.<sup><a href="#n27">27</a></sup> Abrir un espacio no basta para que la gente llegue. Lo que todavía falta en la mayoría de los barrios es más simple: que alguien proponga una lista de turnos y que alguien más se anote.</p>
+    <aside class="puerta"><p>Una red de vecinos que conoce a las personas mayores de la cuadra también es la primera en notar una caída, un abuso o un abandono.</p><a href="proteccion-mayores.html" data-desafio="proteccion-mayores">Ver Protección de las personas mayores <i aria-hidden="true">›</i></a></aside>
+  </section>
+</div>
+<section class="parte tuyo" id="p2">
+  <div class="col">
+    <h2><span class="n">2</span>Por qué también es asunto tuyo</h2>
+    <p>Nadie elige quedarse sin red. A la vecina que cuida sola a su papá no le faltó cariño de sus hermanos: le faltó que alguien más pusiera el hombro. El niño que espera solo frente a la tele no tiene una mamá descuidada, tiene una mamá que trabaja hasta tarde. El señor que vive solo y no sabe a quién llamar si se cae no es un caso raro: es lo que pasa cuando cada casa se las arregla por su cuenta. Todos vamos a necesitar, alguna vez, que alguien de afuera se haga cargo de un rato de nuestra vida. Lo que hoy hagamos en la cuadra decide si esa ayuda va a existir. Un barrio que se turna para cuidar no le quita nada a nadie: reparte un peso que hoy cargan pocos, y hace que la palabra «vecino» signifique algo más que vivir cerca.</p>
+  </div>
+</section>
+<div class="col">
+  <section class="parte" id="p3">
+    <h2><span class="n">3</span>Cómo hacerse cargo</h2>
+    <p>Hay dos formas de empezar. La más cercana es sumarte a una red que ya existe, o a lo que ya hacen dos o tres vecinos, para acompañar a alguien una vez a la semana. La que pide más compromiso es armar una red nueva en tu barrio, con la junta de vecinos o el consultorio. Conviene decirlo desde el principio: ninguna de las dos tiene estudios rigurosos que prueben que mejora la salud de quien recibe la ayuda. Las incluimos porque no hacen daño, porque quien ayuda sí se beneficia, y porque son lo que la gente que cuida pide.</p>
+    <div class="circulos">
+      <div class="circulo" id="hacer-1">
+        <p class="donde">En tu cuadra, unas horas a la semana</p>
+        <h3>Sumarte a una red de vecinos que se turnan para acompañar y ayudar a quien está enfermo o cuidando a alguien</h3>
+        <p>El respaldo es débil para quien recibe la ayuda. Los ensayos con voluntarios que acompañan a personas mayores, enfermas o a quienes las cuidan casi no muestran efecto en su soledad ni en su ánimo,<sup><a href="#n28">28</a></sup><sup><a href="#n29">29</a></sup> aunque tampoco han mostrado daños.<sup><a href="#n29">29</a></sup> El respaldo es mejor para quien ayuda: en Hong Kong, personas de 50 a 70 años que se sentían solas y se sumaron a acompañar a personas mayores bajaron su propia soledad, siempre que siguieran participando.<sup><a href="#n30">30</a></sup> Cómo hacerlo: antes de ofrecer, pregunta qué necesita la persona, porque muchos no piden ayuda aunque se la ofrezcan.<sup><a href="#n31">31</a></sup> Comprométete con algo fijo y pequeño, como acompañar a la señora del frente al consultorio los martes o quedarte con un vecino enfermo el sábado en la tarde para que su hija salga. Sé constante: la ayuda que va y viene sirve menos. No compartas diagnósticos, direcciones ni horarios fuera del grupo. Si se trata de niños, que sean adultos que la familia conoce, con acuerdos claros, y nunca un adulto a solas con un niño que no sea de confianza directa. Dónde sumarte: en Puente Alto, Santiago Contigo forma vecinos para acompañar a personas con enfermedad avanzada;<sup><a href="#n32">32</a></sup> en Magallanes hay redes de cuidado armadas con las juntas de vecinos;<sup><a href="#n33">33</a></sup> y si eres una persona mayor, el Voluntariado País de Mayores busca personas que ayuden con las tareas a niños de 1° a 6° básico.<sup><a href="#n34">34</a></sup></p>
+      </div>
+      <div class="circulo" id="hacer-2">
+        <p class="donde">Con tu junta de vecinos o tu consultorio, durante al menos un año</p>
+        <h3>Armar una red así en tu barrio, junto al consultorio o la junta de vecinos</h3>
+        <p>Aquí el respaldo también es débil. Las «comunidades compasivas», barrios que se organizan para acompañar a enfermos y a quienes los cuidan, se han extendido por muchos países, pero casi no se han evaluado con rigor.<sup><a href="#n35">35</a></sup> El caso más citado, un consultorio de Frome, en Inglaterra, vio bajar los ingresos de urgencia al hospital, pero no se puede saber si fue por la red de vecinos o por otros cambios.<sup><a href="#n36">36</a></sup> El mayor riesgo es que la red se apague: en Inglaterra, un ensayo con mayores de 75 años tuvo que cerrarse porque no se consiguieron voluntarios.<sup><a href="#n37">37</a></sup> Por eso, cómo hacerlo importa. Parte chico: cinco a diez vecinos y una lista de quiénes necesitan ayuda en la cuadra. Nombra a alguien que coordine y que no cuide a la vez. Apóyate en una institución: en el consultorio, el programa Más Adultos Mayores Autovalentes capacita a líderes de las organizaciones de personas mayores,<sup><a href="#n38">38</a></sup> y la municipalidad puede conectar a quienes cuidan con la Red Local de Apoyos y Cuidados.<sup><a href="#n39">39</a></sup> Para financiar materiales o traslados, la junta de vecinos puede postular al fondo vecinal de su municipalidad<sup><a href="#n40">40</a></sup> o al Fondo Social Presidente de la República,<sup><a href="#n41">41</a></sup> y un club de adulto mayor, al Fondo Nacional del Adulto Mayor, de hasta $1.100.000.<sup><a href="#n42">42</a></sup> Busca de forma activa a quienes no van a pedir ayuda: las personas con dependencia y los hogares más pobres. Anota desde el primer día quién pide y quién recibe ayuda, para saber si la red sirve. Y no la vendas como reemplazo del cuidado público: es un complemento.</p>
+      </div>
+    </div>
+  </section>
+  <section class="parte" id="p7">
+    <h2><span class="n">4</span>Organizaciones que trabajan en esto</h2>
+    <p>Hay personas que ya están trabajando en esto. Conoce lo que hacen y, si quieres hacer más, súmate.</p>
+    <div class="orgs">
+      <a href="https://www.newhealthfoundation.org/santiago-contigo/"><img src="https://www.google.com/s2/favicons?domain=newhealthfoundation.org&sz=64" alt=""><div><h3>Santiago Contigo</h3><p>La primera ciudad compasiva de Chile: forma vecinos y voluntarios que acompañan a personas con enfermedad avanzada y a sus familias en Puente Alto, junto al Cesfam.</p><span>newhealthfoundation.org</span></div></a>
+      <a href="https://www.goremagallanes.cl/wp-content/uploads/2026/09/Diptico-cuidados-Punta-Arenas-2026.pdf"><img src="https://www.google.com/s2/favicons?domain=goremagallanes.cl&sz=64" alt=""><div><h3>Redes Comunitarias de Cuidado</h3><p>Piloto del Gobierno Regional de Magallanes que arma redes de cuidado con las juntas de vecinos de Punta Arenas y Puerto Natales.</p><span>goremagallanes.cl</span></div></a>
+      <a href="https://chilecuida.cl/centros-comunitarios.php"><img src="https://www.google.com/s2/favicons?domain=chilecuida.cl&sz=64" alt=""><div><h3>Centros Comunitarios de Cuidados</h3><p>Espacios municipales de Chile Cuida con talleres, grupos de autoayuda y relevo para quienes cuidan. Tiene un buscador por región.</p><span>chilecuida.cl</span></div></a>
+      <a href="https://www.amanoz.cl/voluntariado/"><img src="https://www.google.com/s2/favicons?domain=amanoz.cl&sz=64" alt=""><div><h3>Fundación Amanoz</h3><p>Voluntarios capacitados que visitan o llaman cada semana a personas mayores. Busca voluntarios.</p><span>amanoz.cl</span></div></a>
+      <a href="https://www.chileatiende.gob.cl/fichas/16021-programa-participacion-y-formacion-de-personas-mayores"><img src="https://www.google.com/s2/favicons?domain=chileatiende.gob.cl&sz=64" alt=""><div><h3>Voluntariado País de Mayores</h3><p>Programa de SENAMA en que personas mayores voluntarias apoyan en sus estudios a niños de 1° a 6° básico.</p><span>chileatiende.gob.cl</span></div></a>
+      <a href="https://www.chileatiende.gob.cl/fichas/12255-programa-4-a-7"><img src="https://www.google.com/s2/favicons?domain=chileatiende.gob.cl&sz=64" alt=""><div><h3>Programa 4 a 7</h3><p>Talleres y cuidado en el colegio, de 16:00 a 19:00, para niños de 6 a 13 años cuyas madres trabajan, estudian o buscan empleo.</p><span>chileatiende.gob.cl</span></div></a>
+      <a href="https://diprece.minsal.cl/personas-mayores-comunidad/"><img src="https://www.google.com/s2/favicons?domain=minsal.cl&sz=64" alt=""><div><h3>Más Adultos Mayores Autovalentes</h3><p>Programa del Cesfam que hace talleres para personas mayores y capacita a líderes de sus organizaciones para que sigan solos.</p><span>diprece.minsal.cl</span></div></a>
+      <a href="https://www.fundaciontrascender.cl/trascenderconecta/"><img src="https://www.google.com/s2/favicons?domain=fundaciontrascender.cl&sz=64" alt=""><div><h3>Fundación Trascender</h3><p>Conecta a voluntarios con organizaciones sociales y ayuda gratis a juntas de vecinos y agrupaciones a ordenarse y crecer.</p><span>fundaciontrascender.cl</span></div></a>
+      <a href="https://www.juntoalbarrio.cl/hazte-parte/"><img src="https://www.google.com/s2/favicons?domain=juntoalbarrio.cl&sz=64" alt=""><div><h3>Fundación Junto al Barrio</h3><p>Trabaja con organizaciones vecinales en proyectos comunitarios y en la formación de dirigentes.</p><span>juntoalbarrio.cl</span></div></a>
+    </div>
+    <a class="buscar-orgs" href="../organizaciones.html?area=cuidados&amp;desde=redes-de-cuidado"><div><b>Busca organizaciones cerca de ti</b><span>Más de 17 mil organizaciones de todo Chile, por región, comuna y causa.</span></div><i aria-hidden="true">›</i></a>
+  </section>
+  <div class="ayuda">
+    <p><b>Para inscribir a un niño en el programa 4 a 7:</b> se postula en persona en el colegio donde funciona, cada año; tu municipalidad te dice qué colegios lo tienen.<sup><a href="#n43">43</a></sup> <b>Si una persona con dependencia de tu barrio necesita apoyo:</b> pregunta en la municipalidad por la Red Local de Apoyos y Cuidados, o llama a ChileAtiende, 101.<sup><a href="#n39">39</a></sup> <b>Para personas mayores:</b> Fono Mayor de SENAMA, 800 400 035.</p>
+  </div>
+  <section class="parte" id="p4">
+    <h2><span class="n">5</span>Lo que muestra la evidencia</h2>
+    <h3>Acompañar a alguien no basta para quitarle la soledad</h3>
+    <p>Los ensayos que sortean quién recibe la visita de un voluntario dan resultados pobres. Un metaanálisis de ensayos con personas de 65 años o más encontró que las intervenciones sociales en la comunidad, como un acompañante voluntario o un grupo, no redujeron la soledad.<sup><a href="#n28">28</a></sup> Otro, con 14 ensayos de «amistad» con voluntarios, encontró un efecto pequeño y en el límite de lo que se puede distinguir del azar,<sup><a href="#n44">44</a></sup> y una revisión de las visitas amistosas a personas mayores califica la evidencia de muy baja certeza.<sup><a href="#n45">45</a></sup> En Inglaterra, voluntarios que acompañaban a personas en su último año de vida no mejoraron su calidad de vida a las cuatro semanas, aunque con más horas de acompañamiento su salud física cayó menos.<sup><a href="#n29">29</a></sup></p>
+    <h3>Tampoco hace daño</h3>
+    <p>En ese mismo ensayo inglés no se reportó ningún efecto adverso.<sup><a href="#n29">29</a></sup> Es un punto a favor: acompañar a un vecino puede no cambiar su salud, pero no le quita nada, y puede ser lo que permite que quien lo cuida salga una tarde.</p>
+    <h3>Quien ayuda también gana</h3>
+    <p>La mejor evidencia está del lado del voluntario. En Hong Kong, un ensayo con 375 personas de 50 a 70 años que se sentían solas las capacitó para acompañar por teléfono a personas mayores pobres. A los seis meses, su propia soledad había bajado; a los doce, el efecto se mantenía solo en quienes seguían participando.<sup><a href="#n30">30</a></sup> En Estados Unidos, personas mayores que ayudaban en escuelas durante dos años sintieron más que aportaban a otros.<sup><a href="#n46">46</a></sup></p>
+    <h3>Las comunidades compasivas crecen más rápido que su evidencia</h3>
+    <p>Las revisiones coinciden: hay muchas iniciativas y casi ninguna bien evaluada. De 63 artículos sobre comunidades compasivas, solo el 30% informa alguna evaluación, y la comunidad suele participar como usuaria y no como protagonista.<sup><a href="#n47">47</a></sup> En Sevilla, con una red de este tipo, las personas que participaban en cada cuidado subieron de 3,6 a 6,1 en promedio y la soledad mejoró en la mitad de los evaluados, pero sin un grupo con el que comparar.<sup><a href="#n48">48</a></sup> La baja de hospitalizaciones en Frome es una asociación, no una prueba.<sup><a href="#n36">36</a></sup></p>
+    <h3>Un barrio unido se asocia a vivir más</h3>
+    <p>Las personas con relaciones sociales más fuertes tienen 50% más probabilidad de seguir vivas años después, según un metaanálisis de 148 estudios.<sup><a href="#n49">49</a></sup> En Tokio, los hombres mayores que vivían en barrios más cohesionados tuvieron 8% menos riesgo de morir.<sup><a href="#n50">50</a></sup> Son asociaciones: no prueban que armar una red cause esos beneficios, pero muestran por qué vale la pena intentarlo.</p>
+    <h3>Un adulto en la tarde importa más que el programa</h3>
+    <p>En Chile, un ensayo que sorteó los cupos del programa 4 a 7 encontró que las madres trabajaron más: su participación laboral subió 4,3 puntos.<sup><a href="#n51">51</a></sup> En los niños no hubo efecto promedio, pero en los que antes pasaban la tarde sin un adulto subió la asistencia y mejoraron las notas.<sup><a href="#n52">52</a></sup> En Estados Unidos, los niños con supervisión adulta en la tarde faltan menos al colegio y consumen menos alcohol y marihuana.<sup><a href="#n53">53</a></sup> Pero los programas después del colegio, por sí solos, tienen efectos pequeños y variables: funcionan los que tienen actividades ordenadas y objetivos claros,<sup><a href="#n54">54</a></sup> y muchos otros no cambian la asistencia ni la conducta.<sup><a href="#n55">55</a></sup><sup><a href="#n56">56</a></sup></p>
+    <h3>Las redes se apagan si nadie las sostiene</h3>
+    <p>El problema más repetido no es que las redes hagan mal, sino que desaparecen. Un ensayo inglés se cerró porque no logró reunir voluntarios,<sup><a href="#n37">37</a></sup> y en Kerala, en la India, donde existe la red vecinal de cuidados paliativos más grande del mundo, faltan voluntarios en zonas rurales.<sup><a href="#n57">57</a></sup> Además, muchos no piden la ayuda que se les ofrece: en un ensayo con cuidadoras, menos de la mitad pidió un acompañante.<sup><a href="#n31">31</a></sup></p>
+    <h3>Las redes llegan menos a quien más las necesita</h3>
+    <p>En Estados Unidos, las redes vecinales para envejecer en casa reúnen sobre todo a personas blancas, dueñas de su casa y con menos necesidades de cuidado.<sup><a href="#n58">58</a></sup> Una revisión encontró que quienes más podrían ganar con el voluntariado son quienes menos participan.<sup><a href="#n59">59</a></sup> De los bancos de tiempo solo hay encuestas, sin grupos de comparación: sus miembros dicen sentirse mejor, pero no se ha medido su efecto.<sup><a href="#n60">60</a></sup><sup><a href="#n61">61</a></sup></p>
+  </section>
+  <section class="parte" id="p5">
+    <h2><span class="n">6</span>Lo que todavía no sabemos</h2>
+    <p>En Chile no sabemos cuántos niños pasan la tarde solos: la Encuesta de Vulnerabilidad de Junaeb lo pregunta, pero sus resultados no se han publicado. Tampoco hay ninguna evaluación con grupo de comparación de una red de vecinos que cuide, ni de las comunidades compasivas de Puente Alto o de Magallanes. No encontramos un banco de tiempo chileno activo, así que no sabemos cómo funcionaría aquí. Los datos sobre quién cuida a las personas dependientes vienen de una encuesta de 2022, y nuestros cálculos sobre vecinos y quintiles se basan en pocos casos, por lo que las diferencias pequeñas deben leerse con cuidado. Afuera, la mayoría de los estudios sobre redes vecinales son descripciones sin grupo de control, y casi ninguno mide si la red sigue viva después de dos o tres años. Tampoco hay estudios sobre cuánto se cansan quienes coordinan, ni sobre cómo cuidar la privacidad de las personas que reciben ayuda.</p>
+    <div class="nosabe"><p>Faltan datos, pero lo que se sabe alcanza para actuar. Acompañar a un vecino no le hace daño, a quien acompaña le hace bien, y para un niño solo en la tarde tener un adulto cerca sí cambia las cosas. Lo que hay que cuidar es que la red no dependa de una sola persona y que llegue a quienes no van a pedir ayuda.</p></div>
+  </section>
+  <section class="parte profundizar" id="p6">
+    <h2>Para profundizar</h2>
+    <h3 class="sub">Charlas</h3>
+    <div class="recurso"><div class="video"><iframe src="https://www.youtube.com/embed/jwFhKineYLQ" title="Vecinos que acompañan con compasión" loading="lazy" allow="autoplay; fullscreen; encrypted-media" allowfullscreen></iframe></div><p class="tipo">Video · 4 min · en español</p><h3><a href="https://www.youtube.com/watch?v=jwFhKineYLQ">Vecinos que acompañan con compasión</a></h3><p class="autor">Fundación Elisabeth Kübler-Ross Chile (2026)</p><p class="r">El lanzamiento de una iniciativa chilena en que vecinos se preparan para acompañar a otros vecinos enfermos o solos. Sirve para ver cómo se ve una red así en un barrio de aquí.</p></div>
+    <div class="recurso"><div class="video"><iframe src="https://www.youtube.com/embed/3BikgjjME68" title="Comunidades compasivas, una apuesta" loading="lazy" allow="autoplay; fullscreen; encrypted-media" allowfullscreen></iframe></div><p class="tipo">TEDxUniversidad El Bosque · 13 min · en español</p><h3><a href="https://www.youtube.com/watch?v=3BikgjjME68">Comunidades compasivas, una apuesta</a></h3><p class="autor">Constanza González, Colombia</p><p class="r">Explica en lenguaje simple qué es una comunidad compasiva y por qué el cuidado al final de la vida no puede quedar solo en la familia ni en el hospital. Ayuda a convencer a otros vecinos de partir.</p></div>
+    <div class="recurso"><div class="video"><iframe src="https://www.youtube.com/embed/C3nRX9USD70" title="Redes vecinales para envejecer sin soledad" loading="lazy" allow="autoplay; fullscreen; encrypted-media" allowfullscreen></iframe></div><p class="tipo">Video · 3 min · en español</p><h3><a href="https://www.youtube.com/watch?v=C3nRX9USD70">Redes vecinales para envejecer sin soledad</a></h3><p class="autor">Fundación Grandes Amigos, España</p><p class="r">Muestra cómo vecinos de un mismo edificio o barrio se organizan para acompañar a personas mayores que viven solas. Es corto y se puede mostrar en una reunión de la junta de vecinos.</p></div>
+    <div class="recurso"><div class="video"><iframe src="https://www.youtube.com/embed/60Xju_XBSnE" title="Las 5 mejores prácticas para bancos de tiempo" loading="lazy" allow="autoplay; fullscreen; encrypted-media" allowfullscreen></iframe></div><p class="tipo">Charla · 13 min · en español</p><h3><a href="https://www.youtube.com/watch?v=60Xju_XBSnE">Las 5 mejores prácticas para bancos de tiempo</a></h3><p class="autor">Asociación para el Desarrollo de los Bancos de Tiempo, España</p><p class="r">Una guía práctica de quienes llevan años armando bancos de tiempo: cómo partir, cómo registrar las horas y qué hace que la gente siga participando.</p></div>
+    <h3 class="sub">Libros</h3>
+    <div class="recurso lectura"><a class="mini tipo-txt" style="background:#B8321D" href="https://www.marcialpons.es/libros/vivir-sin-empleo/9788493703882/">Lince<small>2010</small></a><div><p class="tipo">Libro · Los Libros del Lince, 2010 · en español</p><h3><a href="https://www.marcialpons.es/libros/vivir-sin-empleo/9788493703882/">Vivir sin empleo: trueque, bancos de tiempo, monedas sociales y otras alternativas</a></h3><p class="autor">Julio Gisbert Quero</p><p class="r">El libro de referencia en español sobre bancos de tiempo, escrito por uno de sus impulsores en España. Está agotado en librerías, pero se encuentra en bibliotecas y usado; sirve para entender cómo funcionan antes de armar uno.</p></div></div>
+    <div class="recurso lectura"><a class="mini tipo-txt" style="background:#2459C4" href="https://traficantes.net/libros/subversi%C3%B3n-feminista-de-la-econom%C3%ADa">Traficantes<small>2014</small></a><div><p class="tipo">Libro · Traficantes de Sueños, 2014 · en español · PDF gratuito</p><h3><a href="https://traficantes.net/libros/subversi%C3%B3n-feminista-de-la-econom%C3%ADa">Subversión feminista de la economía</a></h3><p class="autor">Amaia Pérez Orozco</p><p class="r">Explica por qué el cuidado de la vida recae casi entero en las familias, y sobre todo en las mujeres, y qué significaría repartirlo. Es más teórico, pero da el marco para entender por qué una red de vecinos importa.</p></div></div>
+    <h3 class="sub">Guías</h3>
+    <div class="recurso lectura"><a class="mini tipo-txt" style="background:#123F2B" href="https://www.undp.org/sites/g/files/zskgke326/files/2026-02/territorios_que_cuidan_pdf.pdf">PNUD<small>2026</small></a><div><p class="tipo">Guía · gratuita · PDF</p><h3><a href="https://www.undp.org/sites/g/files/zskgke326/files/2026-02/territorios_que_cuidan_pdf.pdf">Territorios que cuidan</a></h3><p class="autor">Ministerio de Vivienda y Urbanismo y PNUD (2026)</p><p class="r">Lo que se aprendió al instalar los Centros Comunitarios de Cuidados en Chile. Útil para una junta de vecinos que quiera conversar con su municipalidad sobre cuidados en el barrio.</p></div></div>
+    <div class="recurso lectura"><a class="mini tipo-txt" style="background:#B8321D" href="https://palliativzentrum.insel.ch/fileadmin/Palliativzentrum/Dokumente/Publikationen/CompassionateCommunities_manual_digital_es.pdf">Manual<small>en español</small></a><div><p class="tipo">Guía · gratuita · PDF</p><h3><a href="https://palliativzentrum.insel.ch/fileadmin/Palliativzentrum/Dokumente/Publikationen/CompassionateCommunities_manual_digital_es.pdf">Beneficios esenciales de las comunidades compasivas</a></h3><p class="autor">Consenso internacional con equipos de Berna, Buenos Aires y Medellín</p><p class="r">Un manual corto sobre qué debe lograr una comunidad compasiva y cómo saber si lo está logrando. Ayuda a no perder el foco y a registrar desde el inicio.</p></div></div>
+    <div class="recurso lectura"><a class="mini tipo-txt" style="background:#2459C4" href="https://laaventuradeaprender.intef.es/wp-content/uploads/2023/06/Guia-LADA_Como-hacer-un-banco-de-tiempo.pdf">INTEF<small>2023</small></a><div><p class="tipo">Guía · gratuita · PDF</p><h3><a href="https://laaventuradeaprender.intef.es/wp-content/uploads/2023/06/Guia-LADA_Como-hacer-un-banco-de-tiempo.pdf">Cómo hacer un banco de tiempo</a></h3><p class="autor">Julio Gisbert y Sara San Gregorio, Ministerio de Educación de España</p><p class="r">Un paso a paso de 31 páginas para armar un banco de tiempo: cómo convocar, cómo registrar las horas y cómo resolver los problemas típicos.</p></div></div>
+  </section>
+  <section class="notas" id="notas">
+    <h2>Notas y fuentes</h2>
+    <ol>
+
+      <li id="n1">Cálculo propio con la <a href="https://observatorio.ministeriodesarrollosocial.gob.cl/storage/docs/endide/230630_Base_de_datos_ENDIDE_2022_adultos_cuidadores_y_NNA.dta.dta.zip">base de datos de la Encuesta Nacional de Discapacidad y Dependencia (ENDIDE) 2022</a>, Ministerio de Desarrollo Social y Familia, con los factores de expansión de la encuesta. No se corrigió por el diseño muestral, así que las diferencias de pocos puntos son aproximadas. Personas de 60 años o más con dependencia que tienen al menos una persona que las ayuda de forma permanente (n = 1.409): algún cuidador es familiar, 94,9%; algún cuidador recibe pago, 8,2%; algún cuidador es vecino o amigo, 3,5% (vecino, 1,8%). El cuidador principal es un vecino o amigo en el 2,2% de los casos.</li>
+      <li id="n2">Ministerio de Desarrollo Social y Familia, Observatorio Social, <a href="https://observatorio.ministeriodesarrollosocial.gob.cl/storage/docs/casen/2024/Dependencia_y_Cuidados_Casen2024.pdf">Dependencia y cuidados en los hogares de Chile. Serie Resultados Casen 2024</a> (2026). El 28,6% de las personas con dependencia recibe ayuda de alguien de fuera del hogar; de esa ayuda, el 73,6% viene de familiares, el 14,9% de amigos, vecinos u otras personas no familiares, y el 19,8% es pagada (p. 27). Que eso equivalga a cerca del 4% de las personas dependientes es cálculo propio (28,6% × 14,9%).</li>
+      <li id="n3">Cálculo propio con la <a href="https://observatorio.ministeriodesarrollosocial.gob.cl/storage/docs/endide/230630_Base_de_datos_ENDIDE_2022_adultos_cuidadores_y_NNA.dta.dta.zip">base de datos de la Encuesta Nacional de Discapacidad y Dependencia (ENDIDE) 2022</a>, Ministerio de Desarrollo Social y Familia, con los factores de expansión de la encuesta. No se corrigió por el diseño muestral, así que las diferencias de pocos puntos son aproximadas. Pregunta «¿Qué tan fácil o difícil le sería conseguir ayuda práctica de sus vecinos si la necesitara?». Adultos (n = 29.649): fácil o muy fácil, 55,7%; difícil o muy difícil, 25,8%. Personas con dependencia (n = 3.234): fácil, 40,8%; difícil, 41,3%. Conseguir ayuda de la familia: fácil para el 75,9% de los adultos y el 61,5% de las personas con dependencia.</li>
+      <li id="n4">Irarrázaval, Keim y Orta, Centro de Políticas Públicas UC, <a href="https://www.cemefi.org/centrodedocumentacion/11955.pdf">Mapa de las Organizaciones de la Sociedad Civil 2023</a> (agosto de 2024). 403.159 organizaciones inscritas a diciembre de 2023, el 74,3% comunitarias (gráfico 3, p. 23); con directiva vigente, según el criterio, entre 146.040 (36,2%) y 279.169 (69,2%) (tabla 7, p. 23).</li>
+      <li id="n5">Cálculo propio con la <a href="https://observatorio.ministeriodesarrollosocial.gob.cl/storage/docs/endide/230630_Base_de_datos_ENDIDE_2022_adultos_cuidadores_y_NNA.dta.dta.zip">base de datos de la Encuesta Nacional de Discapacidad y Dependencia (ENDIDE) 2022</a>, Ministerio de Desarrollo Social y Familia, con los factores de expansión de la encuesta. No se corrigió por el diseño muestral, así que las diferencias de pocos puntos son aproximadas. Participación en los últimos 12 meses, adultos (n = 29.855): en alguna organización, 37,1%; en una junta de vecinos u organización territorial, 10,4%; en un grupo de voluntariado, 1,2%. Personas de 60 años o más: junta de vecinos, 13,5%; club de adulto mayor, 8,5%.</li>
+      <li id="n6">Pontificia Universidad Católica de Chile, <a href="https://encuestabicentenario.uc.cl/content/uploads/2025/11/Bicentenario-2025_Resultados.pdf">Encuesta Nacional Bicentenario UC 2025. Resultados</a> (noviembre de 2025). El 62% no participa activamente en ninguna asociación, grupo o club (68% en 2023); entre quienes tienen 18 a 24 años, el 76% (pp. 63 y 68 del PDF).</li>
+      <li id="n7">Fuentes, Jiménez y Mlynarz, Rimisp, <a href="https://rimisp.org/wp-content/uploads/2025/02/OLLAS-COMUNES-INICIATIVAS-DE-RESPUESTA-COMUNITARIA-ANTE-EL-HAMBRE-EN-SANTIAGO-DE-CHILE-EN-EL-CONTEXTO-DE-PANDEMIA-POR-COVID-19_compressed-2.pdf">Ollas comunes: iniciativas de respuesta comunitaria ante el hambre en Santiago de Chile en el contexto de pandemia por COVID-19</a>, Documento de Trabajo 294 (octubre de 2022). Cerca de 1.336 ollas comunes en la Región Metropolitana entre abril y octubre de 2020; a junio de 2021 habían caído casi un 60% (p. 24 del PDF); de 40 ollas encuestadas, 19 las organizaba una junta de vecinos (p. 27).</li>
+      <li id="n8">Charities Aid Foundation, <a href="https://www.heakodanik.ee/ru/wp-content/uploads/sites/3/2024/09/wgi_2024_report.pdf">World Giving Index 2024</a> (2024), con datos de la encuesta mundial de Gallup de 2023. Ayudó a un desconocido el mes anterior: Chile 66%, Estados Unidos 76%, España 60%, Japón 24%. Hizo voluntariado: Chile 17%, Estados Unidos 39%, España 19% (tabla de resultados, p. 17 del PDF).</li>
+      <li id="n9">No hay una cifra oficial publicada. La estimación de más del 40% en 1° medio, con datos de la Encuesta de Vulnerabilidad Estudiantil 2024 de Junaeb, se difundió en Anne Traub, <a href="https://www.elmostrador.cl/noticias/opinion/columnas/2026/02/15/ninos-solos-en-vacaciones/">Niños solos en vacaciones</a>, El Mostrador (15 de febrero de 2026). No pudimos revisar la tabla original.</li>
+      <li id="n10">Ministerio de Desarrollo Social y Familia, Observatorio Social, <a href="https://observatorio.ministeriodesarrollosocial.gob.cl/storage/docs/elpi/2024/Resultados_Transversales-ELPI.pdf">Encuesta Longitudinal de Primera Infancia. Resultados corte transversal, ronda 2024</a> (noviembre de 2025). Adolescentes de 14 a 18 años: el 83,8% de sus responsables no cuenta con ningún apoyo para cuidarlos; 87,4% en el quintil de menores ingresos y 71,0% en el de mayores (pp. 63-64 del PDF).</li>
+      <li id="n11">Dirección de Presupuestos, <a href="https://www.dipres.gob.cl/597/articles-341647_doc_pdf.pdf">Evaluación ex ante, formulación presupuestaria 2025: Programa 4 a 7</a>. En 2023, el programa funcionó en 187 comunas y 315 establecimientos, con 10.581 mujeres y 13.806 niños y adolescentes; su población objetivo son 1.268.864 mujeres a cargo de niños de 6 a 13 años, por lo que la meta de 2025 cubre cerca del 1%.</li>
+      <li id="n12">Afterschool Alliance, <a href="https://afterschoolalliance.org/documents/AA3PM-2025/AA3PM-Topline-2025.pdf">America After 3PM 2025: Topline Questionnaire</a> (2025), encuesta a 30.515 apoderados de Estados Unidos. Entre las 15:00 y las 18:00, el 15% de los niños en edad escolar se cuida solo, el 8% queda con un hermano y el 13% va a un programa después del colegio.</li>
+      <li id="n13">Jean L. Richardson y otros, <a href="https://doi.org/10.1542/peds.84.3.556">Substance Use Among Eighth-Grade Students Who Take Care of Themselves After School</a>, Pediatrics 84(3) (1989). Estudio de asociación con 4.932 estudiantes de California: con 11 horas o más a la semana sin un adulto, el riesgo de consumir alcohol, tabaco o marihuana era cerca del doble.</li>
+      <li id="n14">Cálculo propio con la <a href="https://observatorio.ministeriodesarrollosocial.gob.cl/storage/docs/endide/230630_Base_de_datos_ENDIDE_2022_adultos_cuidadores_y_NNA.dta.dta.zip">base de datos de la Encuesta Nacional de Discapacidad y Dependencia (ENDIDE) 2022</a>, Ministerio de Desarrollo Social y Familia, con los factores de expansión de la encuesta. No se corrigió por el diseño muestral, así que las diferencias de pocos puntos son aproximadas. Personas de 60 años o más con dependencia y al menos un cuidador (n = 1.409): tiene un solo cuidador el 67,7% y dos o más el 32,3%. Con dependencia severa (n = 638): un solo cuidador, 70,7%. Cuidador principal: hijo o hija, 47,3%; cónyuge o pareja, 27,5%; hermano, cuñado o nieto, 10,6%.</li>
+      <li id="n15">Ministerio de Desarrollo Social y Familia, Observatorio Social, <a href="https://observatorio.ministeriodesarrollosocial.gob.cl/storage/docs/endide/20230530_Resultados_Personas_Dependientes_Necesidades_Cuidado.pdf">Presentación de resultados: personas dependientes y necesidades de cuidado. ENDIDE 2022</a> (mayo de 2023). De los adultos con dependencia, el 41,3% no tiene a nadie que lo ayude de forma permanente y el 38,4% tiene a una sola persona (gráfico 5.1, p. 29).</li>
+      <li id="n16">Ministerio de Desarrollo Social y Familia, Observatorio Social, <a href="https://observatorio.ministeriodesarrollosocial.gob.cl/storage/docs/casen/2024/Dependencia_y_Cuidados_Casen2024.pdf">Dependencia y cuidados en los hogares de Chile. Serie Resultados Casen 2024</a> (2026). Personas con dependencia severa: el 58,6% solo tiene cuidadores de su propio hogar, el 9,4% solo de fuera y el 26,8% de dentro y fuera (gráfico 11, p. 25). El 43,5% de quienes cuidan a personas mayores en el hogar también tiene 60 años o más (p. 26).</li>
+      <li id="n17">Instituto Nacional de Estadísticas y Servicio Nacional del Adulto Mayor, <a href="https://www.ine.gob.cl/docs/default-source/demografia-y-migracion/documentos-de-trabajo/documentos/envejecimiento-y-situación-de-las-personas-mayores-según-el-censo-2024.pdf">Envejecimiento y situación de las personas mayores en Chile según el Censo de Población y Vivienda 2024</a> (septiembre de 2026). 597.696 personas de 60 años o más viven solas, el 16,5% (tabla 31, p. 91).</li>
+      <li id="n18">Ministerio de Desarrollo Social y Familia, Observatorio Social, <a href="https://observatorio.ministeriodesarrollosocial.gob.cl/storage/docs/casen/2024/Dependencia_y_Cuidados_Casen2024.pdf">Dependencia y cuidados en los hogares de Chile. Serie Resultados Casen 2024</a> (2026). Cerca de 85 mil hogares están formados por una sola persona con dependencia; el 61,1% de ellas tiene 75 años o más (p. 18).</li>
+      <li id="n19">Pontificia Universidad Católica y Caja Los Andes, <a href="https://encuestacalidaddevidaenlavejez.uc.cl/wp-content/uploads/2023/08/Cap-6-Relaciones-familiares-.pdf">Sexta Encuesta Nacional Calidad de Vida en la Vejez 2022, capítulo 6: relaciones familiares</a> (agosto de 2023). Cerca de ocho de cada diez personas mayores creen que ayudar a bañarse o vestirse a una persona mayor es responsabilidad principal o total de la familia (p. 104).</li>
+      <li id="n20">Cálculo propio con la <a href="https://observatorio.ministeriodesarrollosocial.gob.cl/storage/docs/endide/230630_Base_de_datos_ENDIDE_2022_adultos_cuidadores_y_NNA.dta.dta.zip">base de datos de la Encuesta Nacional de Discapacidad y Dependencia (ENDIDE) 2022</a>, Ministerio de Desarrollo Social y Familia, con los factores de expansión de la encuesta. No se corrigió por el diseño muestral, así que las diferencias de pocos puntos son aproximadas. Personas dependientes de 18 años o más con al menos un cuidador: tiene algún cuidador pagado el 5,4% en el quintil de menores ingresos y el 17,8% en el de mayores (este último con pocos casos, n = 250); en el quintil de mayores ingresos, el 82% no tiene a nadie pagado. Tiene a un vecino o amigo entre sus cuidadores el 3,5% en el quintil de menores ingresos y el 6,6% en el de mayores.</li>
+      <li id="n21">Instituto Nacional de Estadísticas, <a href="https://www.ine.gob.cl/docs/default-source/uso-del-tiempo-tiempo-libre/publicaciones-y-anuarios/ii-enut/20260928_informe-tematico-tcnr.pdf?sfvrsn=aca23832_4">Caracterización de personas cuidadoras no remuneradas. II Encuesta Nacional sobre Uso del Tiempo</a>, documento de trabajo (septiembre de 2026). Hogares que recibieron ayuda de fuera, pagada o no, con el trabajo de la casa o de cuidado el día de referencia: 4,1% en el quintil de menores ingresos y 16,2% en el de mayores (figura 20). Uso de servicios en hogares con una persona dependiente: entre 31,9% y 46,6% según quintil, sin diferencias significativas (figura 24). Hogares con niños de 0 a 4 años que usan servicios de cuidado: 14,9% en el quintil de menores ingresos y 38,5% en el de mayores (figura 29).</li>
+      <li id="n22">Ministerio de Desarrollo Social y Familia, Observatorio Social, <a href="https://observatorio.ministeriodesarrollosocial.gob.cl/storage/docs/casen/2024/Dependencia_y_Cuidados_Casen2024.pdf">Dependencia y cuidados en los hogares de Chile. Serie Resultados Casen 2024</a> (2026). Personas con dependencia cuidadas solo por gente de su propio hogar: 53,9% en el quintil de menores ingresos y 40,4% en el de mayores (gráfico 12, p. 25).</li>
+      <li id="n23">Timebanking UK, <a href="https://timebanking.org/wp-content/uploads/2026/03/YEAR-IN-REVIEW-2025-for-print.pdf">Year in Review 2025</a> (marzo de 2026). 25.723 personas intercambian tiempo en 104 bancos de tiempo, más 61 en formación; 6.805.104 horas acumuladas (p. 7).</li>
+      <li id="n24">Carmen Valor e Eleni Papaoikonomou, <a href="https://doi.org/10.3989/ris.2016.74.1.028">Bancos de tiempo en España. Una exploración de su estructura, gestión y perfil de usuarios</a>, Revista Internacional de Sociología 74(1) (2016). Recoge estimaciones de entre 200 y 328 bancos de tiempo en España hacia 2012-2014.</li>
+      <li id="n25">Universidad de Sheffield, proyecto MoPAct, <a href="https://mopact.sites.sheffield.ac.uk/research-fields/social-support-and-long-term-care/innovations/fureai-kippu-ticket-for-a-caring-relationship">Fureai Kippu: ticket for a caring relationship</a>. Unas 400 sedes en Japón; los usuarios aumentan más rápido que los voluntarios.</li>
+      <li id="n26">Chile Cuida, <a href="https://chilecuida.cl/centros-comunitarios.php">Centros Comunitarios de Cuidados</a>. El directorio lista 57 centros en 15 regiones (conteo propio, 21 de diciembre de 2026).</li>
+      <li id="n27">Dirección de Presupuestos, <a href="https://www.dipres.gob.cl/597/articles-406490_r_ejecutivo_institucional.pdf">Evaluación focalizada de ámbito: Programa Centros Comunitarios de Cuidados. Resumen ejecutivo</a> (enero de 2026). Asistencia promedio: 52,8% a los grupos de autoayuda y 20,8% a los talleres; la asistencia a actividades comunitarias nunca supera el 20%, salvo en Puerto Saavedra (pp. 1-3).</li>
+      <li id="n28">Peter Hoang y otros, <a href="https://doi.org/10.1001/jamanetworkopen.2022.36676">Interventions Associated With Reduced Loneliness and Social Isolation in Older Adults: A Systematic Review and Meta-analysis</a>, JAMA Network Open 5(10) (2022). Metaanálisis de ensayos con personas de 65 años o más: las intervenciones sociales en la comunidad, como un acompañante voluntario o grupos sociales, no tuvieron efecto significativo en la soledad (ES −0,02; IC95% −0,21 a 0,17).</li>
+      <li id="n29">Catherine Walshe y otros, <a href="https://doi.org/10.1186/s12916-016-0746-8">How effective are volunteers at supporting people in their last year of life? A pragmatic randomised wait-list trial in palliative care (ELSA)</a>, BMC Medicine 14 (2016). 196 personas en Inglaterra: sin diferencias significativas a las 4 semanas; con más horas de voluntariado, la calidad de vida física cayó menos. No se reportaron efectos adversos.</li>
+      <li id="n30">Dannii Yuen-Lan Yeung y otros, <a href="https://doi.org/10.1016/j.lanhl.2024.100664">The effects of volunteering on loneliness among lonely older adults: the HEAL-HOA dual randomised controlled trial</a>, The Lancet Healthy Longevity 6(1) (2025). 375 voluntarios de 50 a 70 años en Hong Kong: su soledad bajó a los 6 meses; a los 12 meses el efecto se mantenía solo en quienes seguían dando más de dos horas a la semana.</li>
+      <li id="n31">Georgina Charlesworth y otros, <a href="https://doi.org/10.1136/bmj.39549.548831.AE">Befriending carers of people with dementia: randomised controlled trial</a>, BMJ 336 (2008). Sin efecto en el ánimo de quienes cuidan; solo el 48% pidió un acompañante.</li>
+      <li id="n32">New Health Foundation, <a href="https://www.newhealthfoundation.org/santiago-contigo/">Santiago Contigo, ciudad compasiva</a>. Red de vecinos y voluntarios que acompañan a personas con enfermedad avanzada y a sus familias en Puente Alto, con derivación desde el Cesfam.</li>
+      <li id="n33">Gobierno Regional de Magallanes, <a href="https://www.goremagallanes.cl/wp-content/uploads/2026/09/Diptico-cuidados-Punta-Arenas-2026.pdf">Programa Redes Comunitarias de Cuidado</a> (2026). Piloto con juntas de vecinos del barrio 18 de Septiembre, en Punta Arenas, y de la población Nueva Patagonia, en Puerto Natales.</li>
+      <li id="n34">ChileAtiende, <a href="https://www.chileatiende.gob.cl/fichas/16021-programa-participacion-y-formacion-de-personas-mayores">Programa participación y formación de personas mayores</a> (ficha 16021), que incluye el Voluntariado País de Mayores. Fono Mayor de SENAMA: 800 400 035.</li>
+      <li id="n35">Silvia Librada-Flores y otros, <a href="https://doi.org/10.3390/ijerph17176271">Implementation Models of Compassionate Communities and Compassionate Cities at the End of Life: A Systematic Review</a>, International Journal of Environmental Research and Public Health 17(17) (2020). 31 artículos: la evidencia sobre su implementación y evaluación es escasa y de calidad baja o muy baja.</li>
+      <li id="n36">Julian Abel y otros, <a href="https://doi.org/10.3399/bjgp18X699437">Reducing emergency hospital admissions: a population health complex intervention of an enhanced model of primary care and compassionate communities</a>, British Journal of General Practice 68(676) (2018). Estudio de un consultorio en Frome, Inglaterra, comparado con el resto del condado: los ingresos de urgencia bajaron 14% mientras en el condado subían 28,5%. Es una asociación: no hubo sorteo y otros programas cambiaron al mismo tiempo.</li>
+      <li id="n37">Gail Mountain y otros, <a href="https://doi.org/10.1111/hsc.12285">Only available to a selected few? Is it feasible to rely on a volunteer workforce for complex intervention delivery?</a>, Health &amp; Social Care in the Community 25(1) (2017). Un ensayo de grupos telefónicos de amistad para mayores de 75 años se cerró antes de tiempo porque no se lograron reclutar ni retener voluntarios.</li>
+      <li id="n38">Ministerio de Salud, <a href="https://diprece.minsal.cl/personas-mayores-comunidad/">Programa Más Adultos Mayores Autovalentes</a>. Talleres de tres meses en el Cesfam para personas de 60 años o más; incluye un diagnóstico con las organizaciones de personas mayores y la capacitación de líderes comunitarios.</li>
+      <li id="n39">ChileAtiende, <a href="https://www.chileatiende.gob.cl/fichas/60238-programa-red-local-apoyos-y-cuidados">Programa Red Local de Apoyos y Cuidados</a> (ficha 60238). Evalúa y deriva a personas con dependencia moderada o severa y a quienes las cuidan; se accede a través de la municipalidad.</li>
+      <li id="n40">Municipalidad de Ñuñoa, <a href="https://www.nunoa.cl/app/uploads/2026/05/BASES-FONDEVE-2026-OK.pdf">Bases FONDEVE 2026</a>. Ejemplo de fondo vecinal municipal: hasta $5.000.000 por proyecto de junta de vecinos. Cada comuna fija sus montos y plazos.</li>
+      <li id="n41">ChileAtiende, <a href="https://www.chileatiende.gob.cl/fichas/3754-fondo-social-presidente-de-la-republica">Fondo Social Presidente de la República</a> (ficha 3754). Para organizaciones con personalidad jurídica y al menos dos años de antigüedad; equipamiento, entre $300.000 y $1.500.000.</li>
+      <li id="n42">ChileAtiende, <a href="https://www.chileatiende.gob.cl/fichas/9548-fondo-nacional-del-adulto-mayor-para-organizaciones-de-personas-mayores-proyectos-autogestionados">Fondo Nacional del Adulto Mayor: proyectos autogestionados</a> (ficha 9548). Hasta $1.100.000 por club y $2.200.000 por unión comunal; la postulación 2026 cerró el 8 de mayo.</li>
+      <li id="n43">ChileAtiende, <a href="https://www.chileatiende.gob.cl/fichas/12255-programa-4-a-7">Programa 4 a 7</a> (ficha 12255). Para niños de 6 a 13 años, de 16:00 a 19:00; se postula en persona en el colegio donde funciona, cada año, y el hogar debe estar dentro del 80% más vulnerable del Registro Social de Hogares.</li>
+      <li id="n44">Joyce Siette, Megan Cassidy y Stefan Priebe, <a href="https://doi.org/10.1136/bmjopen-2016-014304">Effectiveness of befriending interventions: a systematic review and meta-analysis</a>, BMJ Open 7(4) (2017). 14 ensayos, 2.411 participantes: efecto combinado de 0,18 (IC95% −0,002 a 0,36), sin beneficio significativo en soledad, depresión ni calidad de vida por separado.</li>
+      <li id="n45">Jorien Laermans y otros, <a href="https://doi.org/10.1002/cl2.1359">Friendly visiting by a volunteer for reducing loneliness or social isolation in older adults: A systematic review</a>, Campbell Systematic Reviews 19(4) (2023). Certeza de la evidencia muy baja en soledad, aislamiento y bienestar.</li>
+      <li id="n46">Tara L. Gruenewald y otros, <a href="https://doi.org/10.1093/geronb/gbv005">The Baltimore Experience Corps Trial: Enhancing Generativity via Intergenerational Activity Engagement in Later Life</a>, The Journals of Gerontology: Series B 71(4) (2016). Ensayo de dos años: las personas mayores que ayudaban en escuelas sintieron más que aportaban a otros, y el efecto creció con el tiempo de participación.</li>
+      <li id="n47">Katia Dumont y otros, <a href="https://doi.org/10.1186/s12904-022-01021-3">How compassionate communities are implemented and evaluated in practice: a scoping review</a>, BMC Palliative Care 21 (2022). Solo el 30% de 63 artículos informa alguna evaluación; suelen liderarlas los servicios de salud y la comunidad participa sobre todo como usuaria.</li>
+      <li id="n48">Silvia Librada-Flores y otros, <a href="https://doi.org/10.3390/ijerph20032234">«Compassionate City» in Patients with Advanced Illnesses and at the End of Life: A Pilot Study</a>, International Journal of Environmental Research and Public Health 20(3) (2023). Sevilla Contigo, 83 personas, sin grupo de comparación: las personas que participaban en el cuidado subieron de 3,6 a 6,1 en promedio y la soledad mejoró en 13 de 24 evaluados.</li>
+      <li id="n49">Julianne Holt-Lunstad, Timothy B. Smith y J. Bradley Layton, <a href="https://doi.org/10.1371/journal.pmed.1000316">Social Relationships and Mortality Risk: A Meta-analytic Review</a>, PLoS Medicine 7(7) (2010). 148 estudios de observación, 308.849 personas: con relaciones sociales más fuertes, 50% más probabilidad de sobrevivir en el período estudiado (OR 1,50).</li>
+      <li id="n50">Hiroshi Murayama y otros, <a href="https://doi.org/10.2188/jea.JE20240277">Community Social Capital and All-cause Mortality in Japan: Findings From the Adachi Cohort Study</a>, Journal of Epidemiology 35(6) (2025). 75.338 personas de 65 años o más en Tokio: en barrios más cohesionados, los hombres tuvieron 8% menos riesgo de morir en el seguimiento; en las mujeres no hubo diferencia.</li>
+      <li id="n51">Claudia Martínez A. y Marcela Perticará, <a href="https://doi.org/10.1016/j.jdeveco.2017.01.001">Childcare effects on maternal employment: Evidence from Chile</a>, Journal of Development Economics 126 (2017). Ensayo con sorteo de cupos del programa 4 a 7 en 25 escuelas, con 2.110 mujeres: la participación laboral subió 4,3 puntos, desde 60,5%.</li>
+      <li id="n52">Claudia Martínez A. y Marcela Perticará, <a href="https://doi.org/10.1016/j.ijer.2020.101601">Home alone versus after-school programs: The effects of adult supervision on child academic outcomes</a>, International Journal of Educational Research 104 (2020). Mismo ensayo, con 2.566 niños: sin efecto promedio; en quienes antes pasaban la tarde sin supervisión, la asistencia subió 3 puntos y el promedio de notas 0,14.</li>
+      <li id="n53">Anna Aizer, <a href="https://doi.org/10.1016/s0047-2727(03)00022-7">Home alone: supervision after school and child behavior</a>, Journal of Public Economics 88(9-10) (2004). Siguiendo a los mismos niños en el tiempo, cuando tenían supervisión adulta faltaban menos al colegio, consumían menos alcohol y marihuana, y robaban y lastimaban a otros con menos frecuencia.</li>
+      <li id="n54">Joseph A. Durlak, Roger P. Weissberg y Molly Pachan, <a href="https://doi.org/10.1007/s10464-010-9300-6">A Meta-Analysis of After-School Programs That Seek to Promote Personal and Social Skills in Children and Adolescents</a>, American Journal of Community Psychology 45(3-4) (2010). 68 estudios: los programas con actividades secuenciadas, activas y con objetivos explícitos mejoraron la conducta; los demás casi no tuvieron efecto.</li>
+      <li id="n55">Kristen P. Kremer y otros, <a href="https://doi.org/10.1007/s10964-014-0226-4">Effects of After-School Programs with At-Risk Youth on Attendance and Externalizing Behaviors: A Systematic Review and Meta-Analysis</a>, Journal of Youth and Adolescence 44(3) (2015). 24 estudios: sin efecto significativo en asistencia escolar (g = 0,04) ni en problemas de conducta (g = 0,11).</li>
+      <li id="n56">Susanne James-Burdumy, Mark Dynarski y John Deke, <a href="https://doi.org/10.3102/0162373707309077">When Elementary Schools Stay Open Late: Results From the National Evaluation of the 21st Century Community Learning Centers Program</a>, Educational Evaluation and Policy Analysis 29(4) (2007). Ensayo con 2.308 escolares de Estados Unidos: los niños se sintieron más seguros, pero no mejoraron sus notas.</li>
+      <li id="n57">Anjum John y otros, <a href="https://doi.org/10.1093/intqhc/mzaf079">Voices from homes: a mixed methods study on gaps in palliative care for patients and their families in rural Alappuzha, Kerala</a>, International Journal for Quality in Health Care 37(3) (2025). Entre las brechas de la red vecinal de cuidados paliativos de Kerala: escasez de voluntarios capacitados y visitas irregulares.</li>
+      <li id="n58">A. Scharlach, C. Graham y A. Lehning, <a href="https://doi.org/10.1093/geront/gnr083">The «Village» Model: A Consumer-Driven Approach for Aging in Place</a>, The Gerontologist 52(3) (2012). Encuesta a 30 redes vecinales de Estados Unidos: sus miembros son sobre todo blancos, dueños de su casa y con menos necesidades de cuidado que el promedio.</li>
+      <li id="n59">Kris Southby, Jane South y Anne-Marie Bagnall, <a href="https://doi.org/10.1007/s11266-019-00119-2">A Rapid Review of Barriers to Volunteering for Potentially Disadvantaged Groups and Implications for Health Inequalities</a>, Voluntas 30 (2019). Quienes más podrían ganar con el voluntariado son quienes menos participan, por barreras de tiempo, dinero y salud.</li>
+      <li id="n60">Judith Lasker y otros, <a href="https://doi.org/10.1177/1524839909353022">Time Banking and Health: The Role of a Community Currency Organization in Enhancing Well-Being</a>, Health Promotion Practice 12(1) (2011). Encuesta a 160 miembros de un banco de tiempo de Estados Unidos, sin grupo de comparación: quienes más intercambiaban decían sentirse mejor.</li>
+      <li id="n61">Hui Ding y Hui-Ling Li, <a href="https://doi.org/10.1093/geroni/igac059.2358">The application of time banking in elderly caring: a mixed-studies systematic review</a>, Innovation in Aging 6(Suppl 1) (2022). 22 estudios de calidad media: beneficios sociales consistentes, pero sin acuerdo sobre su efecto en las personas mayores.</li>
+    </ol>
+  </section>
+</div>
+</main>
+
+
+<style id="guia-css">
+.guia{position:fixed; z-index:20; font-family:var(--f-ui); opacity:0; pointer-events:none; transition:opacity .2s}
+.guia.ver{opacity:1; pointer-events:auto}
+.guia ol{list-style:none; margin:0; padding:0}
+.guia a{display:flex; gap:10px; align-items:baseline; text-decoration:none; color:var(--gris); font:500 14px/1.3 var(--f-ui); padding:7px 0 7px 14px; border-left:3px solid var(--linea)}
+.guia a b{font:400 16px/1 'Anton',Impact,sans-serif; color:inherit; min-width:.8em}
+.guia a:hover{color:var(--negro)}
+.guia a.activo{color:var(--negro); font-weight:700; border-left-color:var(--coral)}
+.guia a.activo b{color:var(--coral)}
+.guia .g-tit{font:italic 400 15px/1.2 var(--f-texto); color:var(--gris); margin:0 0 10px}
+.guia-fila{display:none}
+@media (min-width:1180px){
+  .guia{top:110px; left:max(24px, calc(50% - 340px - 250px)); width:210px; background:var(--crema); padding:16px 16px 12px; border:1px solid var(--linea)}
+}
+@media (max-width:1179px){
+  .guia{top:var(--guia-top,0px); left:0; right:0; background:var(--crema); border-bottom:1px solid var(--linea); box-shadow:0 2px 10px rgba(0,0,0,.06)}
+  .guia .g-tit{display:none}
+  .cab{padding-top:calc(clamp(48px,7vw,96px) + 52px)}
+  .guia-fila{display:flex; align-items:center; gap:4px; padding:0 8px 0 18px; height:52px}
+  .guia-btn{display:flex; align-items:center; gap:10px; flex:1; min-width:0; background:none; border:0; padding:0; font:700 15px/1.2 var(--f-ui); color:var(--negro); text-align:left; cursor:pointer}
+  .guia-btn b{font:400 20px/1 'Anton',Impact,sans-serif; color:var(--coral)}
+  .guia-btn span{overflow:hidden; text-overflow:ellipsis; white-space:nowrap}
+  .guia-btn i{font-style:normal; color:var(--gris); margin-left:auto; transition:transform .2s}
+  .guia.abierta .guia-btn i{transform:rotate(180deg)}
+  .guia-flecha{flex:none; width:40px; height:40px; border:0; background:none; font:700 20px/1 var(--f-ui); color:var(--negro); cursor:pointer}
+  .guia-flecha:disabled{color:var(--linea); cursor:default}
+  .guia ol{display:none; padding:4px 18px 14px}
+  .guia.abierta ol{display:block}
+}
+.parte{scroll-margin-top:72px}
+@media (prefers-reduced-motion:reduce){.guia{transition:none}}
+</style>
+<script>
+(function(){
+  var links=[].slice.call(document.querySelectorAll('.indice ol a'));
+  if(!links.length) return;
+  var items=links.map(function(a,i){return {id:a.getAttribute('href').slice(1), txt:a.textContent, n:i+1}});
+  var nav=document.createElement('nav'); nav.className='guia'; nav.setAttribute('aria-label','Capítulos de este desafío');
+  nav.innerHTML='<div class="guia-fila"><button class="guia-flecha" data-d="-1" aria-label="Capítulo anterior">‹</button><button class="guia-btn" aria-expanded="false"><b></b><span></span><i>▾</i></button><button class="guia-flecha" data-d="1" aria-label="Capítulo siguiente">›</button></div><p class="g-tit">En este desafío</p><ol>'+
+    items.map(function(it){return '<li><a href="#'+it.id+'"><b>'+it.n+'</b>'+it.txt+'</a></li>'}).join('')+'</ol>';
+  document.body.appendChild(nav);
+  var as=[].slice.call(nav.querySelectorAll('ol a')), btn=nav.querySelector('.guia-btn'), actual=0;
+  function ir(i){var el=document.getElementById(items[i].id); if(el) el.scrollIntoView({behavior: matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'}); nav.classList.remove('abierta'); btn.setAttribute('aria-expanded','false');}
+  as.forEach(function(a,i){a.addEventListener('click',function(e){e.preventDefault(); ir(i);})});
+  btn.addEventListener('click',function(){var ab=nav.classList.toggle('abierta'); btn.setAttribute('aria-expanded',ab)});
+  [].forEach.call(nav.querySelectorAll('.guia-flecha'),function(f){f.addEventListener('click',function(){var j=actual+ +f.dataset.d; if(j>=0&&j<items.length) ir(j);})});
+  var indice=document.querySelector('.indice');
+  function marcar(){
+    var y=innerHeight*0.3, k=0;
+    items.forEach(function(it,i){var el=document.getElementById(it.id); if(el && el.getBoundingClientRect().top<=y) k=i;});
+    actual=k;
+    as.forEach(function(a,i){a.classList.toggle('activo',i===k); if(i===k) a.setAttribute('aria-current','true'); else a.removeAttribute('aria-current');});
+    btn.querySelector('b').textContent=items[k].n; btn.querySelector('span').textContent=items[k].txt;
+    var fl=nav.querySelectorAll('.guia-flecha'); fl[0].disabled=k===0; fl[1].disabled=k===items.length-1;
+    var r=indice.getBoundingClientRect(); var notas=document.getElementById('notas');
+    var fin=notas && notas.getBoundingClientRect().top<innerHeight*0.5;
+    var mg=document.querySelector('.migas'); nav.style.setProperty('--guia-top', (mg ? Math.max(0, Math.round(mg.getBoundingClientRect().bottom)) : 0)+'px');
+    var movil=matchMedia('(max-width:1179px)').matches; /* en móvil la barra se ve desde el inicio */
+    nav.classList.toggle('ver', (movil || r.bottom<0) && !fin);
+    if(!nav.classList.contains('ver')) nav.classList.remove('abierta');
+  }
+  addEventListener('scroll',marcar,{passive:true}); addEventListener('resize',marcar); marcar();
+})();
+</script>
+<script src="../js/datos/areas.js?v=44"></script>
+<script src="../js/menu.js?v=5" data-base="../"></script>
+</body>
+</html>

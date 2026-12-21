@@ -117,5 +117,12 @@ window.RELACIONADOS = {
   "primera-infancia",
   "pobreza-infantil",
   "edadismo"
+ ],
+ "redes-de-cuidado": [
+  "cuidar-a-quien-cuida",
+  "soledad-mayores",
+  "proteccion-mayores",
+  "primera-infancia",
+  "pobreza-infantil"
  ]
 };
