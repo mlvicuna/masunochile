@@ -51,10 +51,18 @@ window.ACCIONES = [
  {
   "tema": "proteccion-mayores",
   "n": 1,
+  "donde": "En su casa, una tarde",
+  "t": "Revisar con una persona mayor que ya se cayó, o que tiene más riesgo de caer, su casa para quitar lo que la hace tropezar",
+  "r": "Arreglar la casa reduce las caídas cuando la persona tiene más riesgo de caer, y una tarde basta para hacerlo.",
+  "url": "desafio/proteccion-mayores.html#hacer-1"
+ },
+ {
+  "tema": "proteccion-mayores",
+  "n": 2,
   "donde": "En su casa, dos o tres veces por semana",
   "t": "Ayudar a tu papá o tu mamá mayor a hacer ejercicios de equilibrio y fuerza, que previenen las caídas",
   "r": "El ejercicio es lo que más reduce las caídas de las personas mayores, y se puede hacer en la casa con alguien al lado.",
-  "url": "desafio/proteccion-mayores.html#hacer-1"
+  "url": "desafio/proteccion-mayores.html#hacer-2"
  },
  {
   "tema": "brecha-digital",
