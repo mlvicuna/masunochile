@@ -265,6 +265,30 @@ window.ACCIONES = [
   "url": "desafio/convivencia-escolar.html#hacer-3"
  },
  {
+  "tema": "leer-comprender",
+  "n": 1,
+  "donde": "En tu casa, cada día",
+  "t": "Leerles a tus hijos en voz alta cada día, conversando sobre el cuento",
+  "r": "Es la acción con mejor respaldo.",
+  "url": "desafio/leer-comprender.html#hacer-1"
+ },
+ {
+  "tema": "leer-comprender",
+  "n": 2,
+  "donde": "Una o dos veces a la semana, durante todo el año escolar",
+  "t": "Ser tutor de lectura voluntario cada semana",
+  "r": "En Chile hay un ensayo con 6.129 alumnos de cuarto básico de 85 escuelas. Los niños de las escuelas sorteadas tuvieron tutorías de lectura con universitarios voluntarios durante tres meses.",
+  "url": "desafio/leer-comprender.html#hacer-2"
+ },
+ {
+  "tema": "leer-comprender",
+  "n": 3,
+  "donde": "Con tu trabajo, tu junta de vecinos o tu comunidad",
+  "t": "Organizar con tu trabajo o tu comunidad un programa de tutores de lectura",
+  "r": "Aquí la evidencia es más débil, y conviene decirlo. Hay ensayos de programas organizados con voluntarios que funcionaron, pero solo cuando tenían material preparado, un coordinador y tutores estables.",
+  "url": "desafio/leer-comprender.html#hacer-3"
+ },
+ {
   "tema": "nivelacion",
   "n": 1,
   "donde": "Con un compañero de trabajo o un vecino",

@@ -531,5 +531,47 @@ window.ORGS_DESAFIOS = {
    "url": "https://adultomayor.uc.cl/",
    "dom": "adultomayor.uc.cl"
   }
+ ],
+ "leer-comprender": [
+  {
+   "n": "Fundación Letra Libre",
+   "url": "https://www.letralibre.cl/tutores-letra-libre",
+   "dom": "letralibre.cl"
+  },
+  {
+   "n": "Conectado Aprendo",
+   "url": "https://www.conectadoaprendo.cl/tutores",
+   "dom": "conectadoaprendo.cl"
+  },
+  {
+   "n": "Leer es Poderoso",
+   "url": "https://www.familiasprimero.cl/leer-es-poderoso",
+   "dom": "familiasprimero.cl"
+  },
+  {
+   "n": "Clubes de lectura de las bibliotecas públicas",
+   "url": "https://www.bibliotecaspublicas.gob.cl/clubes-de-lectura",
+   "dom": "bibliotecaspublicas.gob.cl"
+  },
+  {
+   "n": "Red de guaguatecas",
+   "url": "https://www.bibliotecaspublicas.gob.cl/red-de-guaguatecas",
+   "dom": "bibliotecaspublicas.gob.cl"
+  },
+  {
+   "n": "Biblioteca Pública Digital",
+   "url": "https://www.bpdigital.cl/",
+   "dom": "bpdigital.cl"
+  },
+  {
+   "n": "Fundación La Fuente",
+   "url": "https://www.fundacionlafuente.cl/recursos/",
+   "dom": "fundacionlafuente.cl"
+  },
+  {
+   "n": "Plan Contigo Aprendo",
+   "url": "https://www.ayudamineduc.cl/ficha/plan-alfabetizacion-contigo-aprendo",
+   "dom": "ayudamineduc.cl"
+  }
  ]
 };
