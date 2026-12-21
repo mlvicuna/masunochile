@@ -39,7 +39,7 @@ window.TEMAS_LISTA = [
   {id:'proyecto-de-vida', n:'Proyecto de vida', areas:['ninez','trabajo','seguridad','educacion'], listo:true, d:'Elegir qué hacer al salir del colegio, sostener los estudios y encontrar un primer trabajo.'},
   {id:'violencia-colegios', n:'Violencia en los colegios', areas:['educacion','ninez'], d:'Agresiones entre compañeros y entre estudiantes, profesores y apoderados.'},
   {id:'convivencia-escolar', n:'Vida escolar', areas:['educacion','ninez','inclusion'], listo:true, d:'La convivencia, el ausentismo, los apoderados y los profesores.'},
-  {id:'leer-comprender', n:'Leer y comprender', areas:['educacion','ninez'], d:'Niños y adultos que leen, pero no entienden lo que leen.'},
+  {id:'leer-comprender', n:'Leer y comprender', areas:['educacion','ninez'], listo:true, d:'Niños y adultos que leen, pero no entienden lo que leen.'},
   {id:'nivelacion', n:'Nivelación de estudios', areas:['educacion','mayores','trabajo'], listo:true, d:'Adultos que vuelven a terminar el colegio.'},
   {id:'estigma', n:'Salud mental: hablar y acompañar', areas:['salud','trabajo'], d:'Hablar de salud mental sin miedo y saber cómo acompañar.'},
   {id:'suicidio', n:'Suicidio y prevención', areas:['salud','ninez'], d:'Saber ver las señales y acompañar a quien está en riesgo.'},

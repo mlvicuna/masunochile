@@ -103,5 +103,12 @@ window.RELACIONADOS = {
   "calle-vivienda",
   "leer-comprender",
   "alimentacion"
+ ],
+ "leer-comprender": [
+  "primera-infancia",
+  "convivencia-escolar",
+  "nivelacion",
+  "pantallas",
+  "pobreza-infantil"
  ]
 };

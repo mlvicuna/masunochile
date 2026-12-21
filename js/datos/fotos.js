@@ -19,6 +19,9 @@
     'nivelacion': [
       P('35703821', '50% 40%', 'Un hombre mayor escribe en un cuaderno en su casa')
     ],
+    'leer-comprender': [
+      U('1786293424429-c181dea1d5f3', '50% 45%', 'Una mujer mayor le muestra un libro ilustrado a un grupo de niños')
+    ],
     'edadismo': [
       P('5710527', '55% 35%', 'Hombre mayor en su casa'),
       P('8441791', '55% 40%', 'Mujer mayor en una entrevista de trabajo'),
