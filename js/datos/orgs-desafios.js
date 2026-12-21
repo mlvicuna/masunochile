@@ -303,23 +303,43 @@ window.ORGS_DESAFIOS = {
  "brecha-digital": [
   {
    "n": "Fundación Conecta Mayor UC",
-   "url": "https://conectamayor.cl",
+   "url": "https://conectamayor.cl/voluntariado/",
    "dom": "conectamayor.cl"
   },
   {
-   "n": "BiblioRedes",
-   "url": "https://www.biblioredes.gob.cl",
-   "dom": "biblioredes.gob.cl"
+   "n": "60+Digital",
+   "url": "https://60masdigital.uc.cl/",
+   "dom": "60masdigital.uc.cl"
   },
   {
-   "n": "SENAMA",
-   "url": "https://www.senama.gob.cl",
-   "dom": "senama.gob.cl"
+   "n": "Programa Adulto Mayor UC",
+   "url": "https://adultomayor.uc.cl",
+   "dom": "adultomayor.uc.cl"
   },
   {
    "n": "OpenSeniors, Universidad de Chile",
    "url": "https://uchile.cl/noticias/243344/fcfm-y-entel-lideran-programa-de-formacion-digital-para-personas-mayores",
    "dom": "uchile.cl"
+  },
+  {
+   "n": "BiblioRedes",
+   "url": "https://www.chileatiende.gob.cl/fichas/11459-capacitacion-gratuita-de-biblioredes",
+   "dom": "biblioredes.gob.cl"
+  },
+  {
+   "n": "Servicio Nacional del Adulto Mayor",
+   "url": "https://www.senama.gob.cl",
+   "dom": "senama.gob.cl"
+  },
+  {
+   "n": "Fundación Amanoz",
+   "url": "https://www.amanoz.cl/voluntariado/",
+   "dom": "amanoz.cl"
+  },
+  {
+   "n": "Hogar de Cristo",
+   "url": "https://www.hogardecristo.cl/voluntariado/",
+   "dom": "hogardecristo.cl"
   }
  ],
  "proteccion-mayores": [
