@@ -16,6 +16,9 @@
     'brecha-digital': [
       U('1583777458845-047acbeb7d21', '50% 40%', 'Una mujer joven le muestra a una pareja de personas mayores cómo usar el celular')
     ],
+    'nivelacion': [
+      P('35703821', '50% 40%', 'Un hombre mayor escribe en un cuaderno en su casa')
+    ],
     'edadismo': [
       P('5710527', '55% 35%', 'Hombre mayor en su casa'),
       P('8441791', '55% 40%', 'Mujer mayor en una entrevista de trabajo'),

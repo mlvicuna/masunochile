@@ -58,6 +58,13 @@ window.RELACIONADOS = {
   "proteccion-mayores",
   "redes-de-cuidado"
  ],
+ "nivelacion": [
+  "leer-comprender",
+  "brecha-digital",
+  "proyecto-de-vida",
+  "pobreza-infantil",
+  "empleo"
+ ],
  "brecha-digital": [
   "soledad-mayores",
   "edadismo",
