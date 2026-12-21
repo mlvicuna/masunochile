@@ -34,7 +34,6 @@
       P('17797691', '50% 35%', 'Adolescente sentada en el pasto mira su celular')
     ],
     'convivencia-escolar': [
-      U('1589206946274-929e4da3996b', '50% 40%', 'Una profesora acompaña a un niño que muestra su cuaderno en la sala de clases'),
       P('17061221', '50% 40%', 'Niña pensativa en su sala de clases'),
       P('8342278', '60% 40%', 'Una madre acompaña a su hijo con las tareas'),
       U('1758687127405-f45f90509902', '50% 40%', 'Una madre acompaña a su hijo afligido en el sillón')
@@ -57,6 +56,7 @@
       U('1705598141124-3feb2b46ba5b', '50% 50%', 'Una mujer conversa con un niño en un banco')
     ],
     /* Desafíos en preparación: una foto para su baldosa en la página del área. */
+    'soledad-adolescentes': [P('29765590', '50% 35%', 'Una niña camina sola al colegio con su mochila')],
     'ciberacoso': [U('1477773265277-18890e138cfe', '50% 50%', 'Un niño sentado solo en una escalera mira su celular')],
     'abuso-en-linea': [U('1778097106215-29eb1d87a01f', '50% 45%', 'Un niño mira una tableta en una pieza a oscuras')],
     'contenido-temprano': [U('1771185716729-721013147a15', '50% 40%', 'Un niño concentrado en una tableta')],

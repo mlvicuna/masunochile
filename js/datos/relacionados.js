@@ -30,13 +30,11 @@ window.RELACIONADOS = {
   "violencia"
  ],
  "convivencia-escolar": [
-  "violencia-colegios",
-  "leer-comprender",
-  "neurodivergencias",
   "pantallas",
-  "pobreza-infantil",
-  "proyecto-de-vida",
-  "salud-mental-jovenes"
+  "salud-mental-jovenes",
+  "neurodivergencias",
+  "violencia-colegios",
+  "leer-comprender"
  ],
  "salud-mental-jovenes": [
   "pantallas",
