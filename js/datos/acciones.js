@@ -361,6 +361,30 @@ window.ACCIONES = [
   "url": "desafio/suicidio.html#hacer-2"
  },
  {
+  "tema": "adicciones",
+  "n": 1,
+  "donde": "En tu familia, durante algunas semanas",
+  "t": "Aprender cómo acercar a un familiar a un tratamiento, con un método para familias como CRAFT",
+  "r": "En los estudios reunidos en 2010, cerca de dos tercios de las personas que rechazaban tratarse terminaron aceptando, después de cuatro a seis sesiones con su familia. En Europa, los resultados han sido más modestos: cerca de un tercio.",
+  "url": "desafio/adicciones.html#hacer-1"
+ },
+ {
+  "tema": "adicciones",
+  "n": 2,
+  "donde": "Una tarde, con un compañero o un vecino",
+  "t": "Acompañar a un compañero o un vecino a un grupo de ayuda mutua o a tratamiento",
+  "r": "Llegar solo la primera vez cuesta.",
+  "url": "desafio/adicciones.html#hacer-2"
+ },
+ {
+  "tema": "adicciones",
+  "n": 3,
+  "donde": "Cada semana, mientras dure el tratamiento",
+  "t": "Acompañar con frecuencia a alguien que conoces que está en tratamiento y, cuando estés con él, no consumir",
+  "r": "El grupo de amigos pesa. En un estudio con 655 personas que se trataron por alcohol, quienes tenían menos bebedores fuertes en su círculo, y más gente que las animaba a beber menos, estaban más a menudo sin beber uno y tres años después.",
+  "url": "desafio/adicciones.html#hacer-3"
+ },
+ {
   "tema": "cuidar-a-quien-cuida",
   "n": 1,
   "donde": "Con alguien de tu barrio o de tu trabajo, una vez a la semana",

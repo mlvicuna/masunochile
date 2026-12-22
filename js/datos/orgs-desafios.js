@@ -803,5 +803,52 @@ window.ORGS_DESAFIOS = {
    "url": "https://psiconecta.org",
    "dom": "psiconecta.org"
   }
+ ],
+ "adicciones": [
+  {
+   "n": "Alcohólicos Anónimos de Chile",
+   "url": "https://www.alcoholicosanonimos.cl",
+   "dom": "alcoholicosanonimos.cl"
+  },
+  {
+   "n": "Narcóticos Anónimos Chile",
+   "url": "https://nachile.cl",
+   "dom": "nachile.cl"
+  },
+  {
+   "n": "Jugadores Anónimos Chile",
+   "url": "https://www.jugadoresanonimoschile.cl",
+   "dom": "jugadoresanonimoschile.cl"
+  },
+  {
+   "n": "Hogar de Cristo",
+   "url": "https://www.hogardecristo.cl/centros-terapeuticos/",
+   "dom": "hogardecristo.cl"
+  },
+  {
+   "n": "Fundación Paréntesis",
+   "url": "https://parentesis.cl",
+   "dom": "parentesis.cl"
+  },
+  {
+   "n": "Fundación Puerta Abierta",
+   "url": "https://fundacionpuertaabierta.cl",
+   "dom": "fundacionpuertaabierta.cl"
+  },
+  {
+   "n": "Dianova Chile",
+   "url": "https://www.dianova.cl",
+   "dom": "dianova.cl"
+  },
+  {
+   "n": "Fundación Tierra de Esperanza",
+   "url": "https://tdesperanza.cl",
+   "dom": "tdesperanza.cl"
+  },
+  {
+   "n": "Programa de Adicciones, Hospital Clínico de la Universidad de Chile",
+   "url": "https://www.redclinica.cl/plantilla/programas-y-centros/programa-de-adicciones.aspx",
+   "dom": "redclinica.cl"
+  }
  ]
 };
