@@ -1028,5 +1028,52 @@ window.ORGS_DESAFIOS = {
    "url": "https://inta.uchile.cl",
    "dom": "inta.uchile.cl"
   }
+ ],
+ "cohesion": [
+  {
+   "n": "Ciudad Emergente",
+   "url": "https://ciudademergente.org",
+   "dom": "ciudademergente.org"
+  },
+  {
+   "n": "Corporación 3xi",
+   "url": "https://3xi.cl",
+   "dom": "3xi.cl"
+  },
+  {
+   "n": "Tenemos que Hablar de Chile",
+   "url": "https://www.tenemosquehablardechile.cl",
+   "dom": "tenemosquehablardechile.cl"
+  },
+  {
+   "n": "Fundación Clubes",
+   "url": "https://www.fundacionclubes.org",
+   "dom": "fundacionclubes.org"
+  },
+  {
+   "n": "Fundación Trascender",
+   "url": "https://www.fundaciontrascender.cl",
+   "dom": "fundaciontrascender.cl"
+  },
+  {
+   "n": "TECHO-Chile",
+   "url": "https://cl.techo.org",
+   "dom": "cl.techo.org"
+  },
+  {
+   "n": "Fundación Junto al Barrio",
+   "url": "https://juntoalbarrio.cl",
+   "dom": "juntoalbarrio.cl"
+  },
+  {
+   "n": "Servicio País",
+   "url": "https://www.superacionpobreza.cl",
+   "dom": "superacionpobreza.cl"
+  },
+  {
+   "n": "Fundación Todo Mejora",
+   "url": "https://todomejora.org",
+   "dom": "todomejora.org"
+  }
  ]
 };

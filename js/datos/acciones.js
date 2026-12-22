@@ -473,6 +473,22 @@ window.ACCIONES = [
   "url": "desafio/alimentacion.html#hacer-3"
  },
  {
+  "tema": "cohesion",
+  "n": 1,
+  "donde": "Una vez a la semana, en un grupo que ya existe",
+  "t": "Participar en una actividad con personas distintas a ti",
+  "r": "Compartir una actividad es la manera más sencilla de conocer a quien no te habrías topado. Una revisión de 515 estudios encontró que el contacto entre personas de grupos distintos por lo general va de la mano con menos prejuicios.",
+  "url": "desafio/cohesion.html#hacer-1"
+ },
+ {
+  "tema": "cohesion",
+  "n": 2,
+  "donde": "Una primera vez, y después cada mes o cada estación",
+  "t": "Organizar un encuentro en tu barrio o tu trabajo",
+  "r": "Los programas que reúnen en la vida real a personas de distinto origen étnico mejoran la manera en que se miran, y en los que volvieron a medir, el cambio seguía al menos un mes después. En Chile hay un formato listo para usar.",
+  "url": "desafio/cohesion.html#hacer-2"
+ },
+ {
   "tema": "cuidar-a-quien-cuida",
   "n": 1,
   "donde": "Con alguien de tu barrio o de tu trabajo, una vez a la semana",
