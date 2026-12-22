@@ -185,5 +185,12 @@ window.RELACIONADOS = {
   "soledad-mayores",
   "convivencia-escolar",
   "redes-de-cuidado"
+ ],
+ "cohesion": [
+  "edadismo",
+  "migrantes",
+  "trato-digno",
+  "convivencia-escolar",
+  "redes-de-cuidado"
  ]
 };

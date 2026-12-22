@@ -1,0 +1,479 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tolerancia y diversidad · Minga Social</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@500;600;700;800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+<style>
+:root{--coral:#F0503A; --oscuro:#123F2B; --negro:#151515; --crema:#FBF6EC; --lila:#B8A4F2; --helecho:#70B865; --gris:#5b5750; --coral-txt:#B8321D; --linea:#e4dccb;
+  --f-ui:'Archivo',system-ui,sans-serif; --f-texto:'Source Serif 4',Georgia,serif}
+*{box-sizing:border-box}
+body{margin:0; background:var(--crema); color:var(--negro); font:400 20px/1.65 var(--f-texto); -webkit-font-smoothing:antialiased}
+a{color:inherit}
+.barra{display:flex; align-items:center; justify-content:space-between; padding:18px clamp(20px,4vw,48px); border-bottom:1px solid var(--linea)}
+.marca{font:400 24px/1 'Anton',sans-serif; color:var(--coral); letter-spacing:.02em; text-transform:uppercase; text-decoration:none}
+.nav{display:flex; gap:24px; font:600 15px/1 var(--f-ui)}
+.nav a{text-decoration:none}
+.col{max-width:680px; margin:0 auto; padding:0 22px}
+.cab{padding-top:clamp(48px,7vw,96px); padding-bottom:36px}
+.ruta{font:600 14px/1.4 var(--f-ui); color:var(--gris); margin:0 0 22px}
+.ruta a{text-decoration:none; color:var(--oscuro)}
+h1{font:800 clamp(38px,5.2vw,60px)/1.05 var(--f-ui); letter-spacing:-.025em; margin:0 0 26px; text-wrap:balance}
+.ir{margin:4px 0 14px}
+.ir a{display:inline-flex; align-items:center; gap:18px; padding:10px 10px 10px 24px; background:var(--coral); color:var(--negro); border-radius:999px; text-decoration:none; transition:transform .25s cubic-bezier(.16,1,.3,1), background .2s}
+.ir-txt{display:flex; flex-direction:column; line-height:1.15}
+.ir-txt em{font:italic 400 17px/1.15 var(--f-texto)}
+.ir-txt b{font:800 19px/1.15 var(--f-ui); letter-spacing:-.01em}
+.ir-flecha{display:grid; place-items:center; width:46px; height:46px; border-radius:50%; background:var(--negro); color:#fff; flex:none; transition:transform .25s cubic-bezier(.16,1,.3,1)}
+.ir-flecha svg{width:20px; height:20px; fill:none; stroke:currentColor; stroke-width:2.2; stroke-linecap:round; stroke-linejoin:round}
+.ir a:hover{transform:translateY(-2px); background:#F26A55}
+.ir a:hover .ir-flecha{transform:translateY(3px)}
+.ir a:focus-visible{outline:3px solid var(--negro); outline-offset:3px}
+@media (prefers-reduced-motion:reduce){.ir a,.ir-flecha{transition:none}}
+.entrada{font:400 clamp(21px,2vw,24px)/1.5 var(--f-texto); color:#2b2824; margin:0 0 28px}
+.meta{font:500 14px/1.5 var(--f-ui); color:var(--gris); margin:0; padding-top:18px; border-top:1px solid var(--linea)}
+figure.foto{margin:0 auto 12px; max-width:1100px; padding:0 22px}
+figure.foto img{width:100%; aspect-ratio:16/8; object-fit:cover; display:block}
+figure.foto figcaption{font:500 14px/1.5 var(--f-ui); color:var(--gris); margin-top:10px}
+.indice{margin:56px 0 8px; padding:22px 0; border-top:2px solid var(--negro); border-bottom:1px solid var(--linea); font:600 16px/1.5 var(--f-ui)}
+.indice p{margin:0 0 10px; font:italic 400 18px/1.2 var(--f-texto); color:var(--gris)}
+.indice ol{margin:0; padding-left:22px}
+.indice a{text-decoration:none}
+.indice a:hover{text-decoration:underline}
+section.parte{padding-top:64px}
+h2{font:700 clamp(27px,3vw,34px)/1.15 var(--f-ui); letter-spacing:-.02em; margin:0 0 22px; text-wrap:balance}
+h2:has(.n){display:flex; align-items:center; gap:.42em; font-size:clamp(30px,3.6vw,42px); line-height:1.08}
+h2 .n{flex:none; font:400 1.5em/1 'Anton',Impact,sans-serif; color:var(--coral); letter-spacing:0; padding-right:.36em; border-right:3px solid currentColor}
+h3{font:700 21px/1.3 var(--f-ui); letter-spacing:-.01em; margin:40px 0 10px}
+p{margin:0 0 22px}
+sup a{font:700 12px/1 var(--f-ui); color:var(--coral-txt); text-decoration:none; padding:0 1px}
+.grafico{margin:34px 0 34px; padding:24px 0; border-top:1px solid var(--linea); border-bottom:1px solid var(--linea)}
+.grafico h3{font:700 16px/1.35 var(--f-ui); margin:0 0 18px}
+.barras{display:grid; grid-template-columns:repeat(4,1fr); gap:18px; align-items:end; height:210px}
+.barras div{display:flex; flex-direction:column; justify-content:flex-end; height:calc(100% - 78px)}
+.barras span{display:block; flex:none; background:var(--coral); opacity:.45}
+.barras div:last-child span{opacity:1}
+.barras.tres{grid-template-columns:repeat(3,1fr); max-width:560px}
+.barras.dos{grid-template-columns:repeat(2,1fr); max-width:460px}
+.barras b{font:700 26px/1 var(--f-ui); margin-bottom:8px}
+.barras i{font:500 14px/1.25 var(--f-ui); font-style:normal; color:var(--gris); margin-top:8px; height:2.5em; flex:none}
+.grafico small{display:block; font:500 13px/1.45 var(--f-ui); color:var(--gris); margin-top:16px}
+blockquote{margin:40px 0; padding:0 0 0 24px; border-left:3px solid var(--coral)}
+blockquote p{font:400 italic 24px/1.45 var(--f-texto); margin:0 0 12px}
+blockquote footer{font:500 14px/1.45 var(--f-ui); color:var(--gris)}
+.tuyo{background:var(--oscuro); color:#fff; margin-top:72px; padding:clamp(56px,7vw,88px) 0}
+.tuyo h2 .n{color:var(--helecho)}
+.tuyo p{color:#eef2ee}
+.tuyo blockquote{border-left-color:var(--helecho)}
+.tuyo blockquote p{color:#fff}
+.tuyo blockquote footer{color:#fff}
+.tuyo sup a{color:var(--helecho)}
+.preguntas{list-style:none; margin:40px 0 0; padding:0; border-top:1px solid rgba(255,255,255,.2)}
+.preguntas li{font:600 clamp(22px,2.4vw,27px)/1.35 var(--f-ui); letter-spacing:-.01em; padding:22px 0; border-bottom:1px solid rgba(255,255,255,.2)}
+.circulos{margin-top:8px}
+.circulos{position:relative}
+.circulos{--col:64px}
+.circulo{position:relative; display:grid; grid-template-columns:var(--col) 1fr; column-gap:22px; padding:0 0 40px}
+.circulo>*{grid-column:2}
+.circulo::before{content:""; grid-column:1; grid-row:1 / span 9; justify-self:center; align-self:start; margin-top:2px; width:var(--d,16px); height:var(--d,16px); border-radius:50%; border:2px solid var(--coral); background:var(--crema); position:relative; z-index:1}
+.circulo:not(:last-child)::after{content:""; position:absolute; left:calc(var(--col) / 2 - 1px); top:calc(var(--d,16px) + 4px); bottom:0; width:2px; background:var(--linea)}
+.circulo:nth-child(1){--d:14px}.circulo:nth-child(2){--d:22px}.circulo:nth-child(3){--d:30px}.circulo:nth-child(4){--d:38px}.circulo:nth-child(5){--d:46px}.circulo:nth-child(6){--d:54px}.circulo:nth-child(n+7){--d:60px}
+.circulo:last-child::before{background:var(--coral)}
+@media (max-width:600px){.circulos{--col:40px}.circulo{column-gap:12px}.circulo:nth-child(n+4){--d:34px}}
+.circulo .donde{font:italic 400 18px/1.2 var(--f-texto); color:var(--coral-txt); margin:0 0 6px}
+.circulo h3{margin:0 0 10px; font-size:24px}
+.circulo p:last-child{margin-bottom:0}
+.org{display:flex; gap:10px; flex-wrap:wrap; margin-top:16px}
+.org a{font:600 15px/1 var(--f-ui); border:1.5px solid var(--negro); border-radius:999px; padding:10px 16px; text-decoration:none}
+.nosabe{background:#f3ecdd; padding:30px 28px; margin-top:28px}
+.nosabe p:last-child{margin:0}
+.profundizar{margin-top:72px}
+.profundizar h3.sub{font:italic 400 22px/1.2 var(--f-texto); color:var(--negro); margin:44px 0 4px; padding-bottom:10px; border-bottom:1px solid var(--linea)}
+.recurso{padding:24px 0; border-bottom:1px solid var(--linea)}
+.recurso:first-of-type{border-top:2px solid var(--negro)}
+.recurso .tipo{font:600 14px/1.4 var(--f-ui); color:var(--gris); margin:0 0 6px}
+.recurso h3{font:700 20px/1.3 var(--f-ui); letter-spacing:-.01em; margin:0 0 4px}
+.recurso h3 a{text-decoration:none} .recurso h3 a:hover{text-decoration:underline}
+.recurso .autor{font:500 15px/1.4 var(--f-ui); margin:0 0 10px}
+.recurso p.r{font-size:18px; margin:0}
+.orgs{margin-top:20px; display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px}
+.orgs a{display:flex; flex-direction:column; gap:12px; padding:22px 22px 20px; background:#fff; border:1px solid var(--linea); border-top:3px solid var(--oscuro); text-decoration:none; color:inherit; transition:border-color .2s}
+.orgs img{width:48px; height:48px; border-radius:50%; background:#fff; border:1px solid var(--linea); padding:9px; flex:none}
+.orgs a>div{display:flex; flex-direction:column; flex:1}
+.orgs h3{font:700 19px/1.25 var(--f-ui); margin:0 0 6px}
+.orgs p{font-size:17px; line-height:1.45; margin:0 0 14px; flex:1}
+.orgs span{font:600 14px/1 var(--f-ui); color:var(--coral-txt)}
+.orgs a:hover{border-top-color:var(--coral)}
+.orgs a:hover h4{text-decoration:underline}
+.orgs a:focus-visible{outline:3px solid var(--coral); outline-offset:2px}
+@media (max-width:560px){.orgs{grid-template-columns:1fr}}
+.buscar-orgs{display:flex; align-items:center; justify-content:space-between; gap:18px; margin-top:16px; padding:22px 24px; background:var(--oscuro); color:#fff; text-decoration:none}
+.buscar-orgs b{display:block; font:700 20px/1.25 var(--f-ui); margin-bottom:4px}
+.buscar-orgs span{display:block; font:500 16px/1.4 var(--f-ui); color:#d9e6dc}
+.buscar-orgs i{font:700 26px/1 var(--f-ui); font-style:normal; flex:none}
+.buscar-orgs:hover b{text-decoration:underline}
+.buscar-orgs:focus-visible{outline:3px solid var(--coral); outline-offset:2px}
+
+.video{position:relative; aspect-ratio:16/9; background:#000; margin:0 0 16px}
+.video iframe{position:absolute; inset:0; width:100%; height:100%; border:0}
+.recurso.lectura{display:flex; gap:20px; align-items:flex-start}
+.mini{flex:none; width:120px; height:90px; object-fit:cover; border:1px solid var(--linea); background:#fff; display:block}
+.mini.tipo-txt{display:flex; flex-direction:column; justify-content:space-between; padding:10px; font:700 13px/1.2 var(--f-ui); color:#fff; text-decoration:none}
+.mini.tipo-txt small{font:600 11px/1.2 var(--f-ui); opacity:.85}
+@media (max-width:640px){.mini{width:88px; height:68px}}
+.ayuda{font:500 16px/1.5 var(--f-ui); border-top:2px solid var(--negro); padding-top:20px; margin-top:64px}
+.ayuda b{font-weight:700}
+.ayuda p{margin:0 0 8px}
+.notas{font:400 15px/1.55 var(--f-ui); color:#3a3631; margin-top:56px; padding:28px 0 96px; border-top:1px solid var(--linea)}
+.notas h2{font-size:20px; margin-bottom:16px}
+.notas ol{padding-left:22px; margin:0}
+.notas li{margin-bottom:8px}
+@media (max-width:640px){body{font-size:18px} .nav{gap:16px; font-size:14px} .nav .nb{display:none} .barra{flex-wrap:wrap; row-gap:12px} .nav{width:100%; justify-content:space-between} figure.foto{padding:0} figure.foto figcaption{padding:0 22px} .barras{height:180px; margin-bottom:40px}}
+
+.relacionados{margin:56px 0 0; padding:22px 0 18px; border-top:2px solid var(--negro)}
+.relacionados+.indice{margin-top:28px}
+.relacionados p{margin:0 0 10px; font:italic 400 18px/1.2 var(--f-texto); color:var(--gris)}
+.relacionados ul{list-style:none; margin:0; padding:0; columns:2; column-gap:28px}
+.relacionados li{font:600 16px/1.35 var(--f-ui); padding:5px 0; break-inside:avoid}
+.relacionados a{text-decoration:none}
+.relacionados a:hover{text-decoration:underline}
+.relacionados small{font:500 13px/1 var(--f-ui); color:var(--gris)}
+@media (max-width:560px){.relacionados ul{columns:1}}
+.migas{position:sticky; top:0; z-index:40; background:rgba(251,246,236,.95); -webkit-backdrop-filter:blur(10px); backdrop-filter:blur(10px); border-bottom:1px solid var(--linea); padding:11px clamp(20px,4vw,48px)}
+.migas ol{list-style:none; margin:0; padding:0; display:flex; align-items:center; gap:8px; font:600 14px/1.3 var(--f-ui); color:var(--gris); white-space:nowrap; overflow:hidden}
+.migas li{display:flex; align-items:center; gap:8px; min-width:0}
+.migas li:not([aria-current]){flex:none}
+.migas li+li::before{content:"›"; color:var(--coral); font-weight:700}
+.migas a{color:var(--gris); text-decoration:none}
+.migas a:hover{color:var(--negro); text-decoration:underline; text-underline-offset:3px}
+.migas [aria-current]{color:var(--negro); overflow:hidden; text-overflow:ellipsis}
+.migas [aria-current] span{overflow:hidden; text-overflow:ellipsis}
+.circulo{scroll-margin-top:64px}
+.nav a{white-space:nowrap}
+@media (max-width:760px){.nav{overflow-x:auto; scrollbar-width:none; gap:18px}.nav::-webkit-scrollbar{display:none}}
+.puerta{margin:30px 0 34px; padding:20px 22px; background:#f3ecdd; border-left:4px solid var(--coral)}
+.puerta p{font:500 17px/1.5 var(--f-ui); margin:0 0 10px}
+.puerta a{font:700 16px/1.3 var(--f-ui); color:var(--coral-txt); text-underline-offset:3px}
+.puerta a i{font-style:normal}
+.puerta a:hover{color:var(--negro)}
+.puerta a[data-prep] i::after{content:"  En preparación"; font:500 13px/1 var(--f-ui); color:var(--gris)}
+</style>
+</head>
+<body>
+<header class="barra"><a class="marca" href="../#/">Minga Social</a><nav class="nav"><a href="../#/temas">Causas</a><a href="../que-puedo-hacer.html">¿Qué puedo hacer?</a><a href="../#/noticias">Noticias</a><a href="../organizaciones.html">Organizaciones</a><a href="../#/minga">¿Qué es una minga?</a><a class="nb" href="../#/buscar">Buscar</a></nav></header>
+<nav class="migas" aria-label="Estás en"><ol><li><a href="../#/temas">Causas</a></li><li><a href="../#/area/inclusion">Inclusión</a></li><li aria-current="page"><span>Tolerancia y diversidad</span></li></ol></nav>
+<main>
+<div class="col cab">
+  <h1>Tolerancia y diversidad</h1>
+  <p class="entrada">El 73% de las personas en Chile dice haberse sentido discriminada al menos una vez en el último año. El motivo que más se repite es la situación económica, y le sigue la apariencia. A veces son momentos cortos: atienden primero al que llegó después o un guardia te sigue por la tienda. Muchas personas, además, prefieren quedarse calladas. El 59% se guardó una opinión por temor a que la entendieran mal.</p>
+  <p class="entrada">Las distancias se acortan haciendo cosas juntos. Una revisión de 515 estudios encontró que, cuando personas de grupos distintos se conocen, por lo general hay menos prejuicios entre ellas. Un club, una feria o un almuerzo en el pasaje sirven para eso, y a cada uno lo echó a andar alguien que un día invitó a los demás: la señora del almacén, un compañero de trabajo, el que recién llegó al edificio. ¿A quién ves todas las semanas y todavía no sabes cómo se llama?</p>
+  <p class="ir"><a href="#p3"><span class="ir-txt"><em>Esto me importa.</em><b>¿Qué puedo hacer?</b></span><span class="ir-flecha" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 5v14M6 13l6 6 6-6"/></svg></span></a></p>
+</div>
+<figure class="foto"><img src="https://images.unsplash.com/photo-1660847426374-d0bbab07e1f0?w=1800&q=72&auto=format&fit=crop" style="object-position:50% 30%" alt="Tres jóvenes conversan y se ríen al aire libre"><figcaption>El 73% de las personas en Chile dice haberse sentido discriminada al menos una vez en el último año.</figcaption></figure>
+<div class="col">
+  <nav class="relacionados" aria-label="Desafíos relacionados"><p>Desafíos relacionados</p><ul><li><a href="edadismo.html">Edadismo</a></li><li><a href="../#/tema/migrantes">Migrantes <small>en preparación</small></a></li><li><a href="../#/tema/trato-digno">Personas con discapacidad <small>en preparación</small></a></li><li><a href="convivencia-escolar.html">Vida escolar</a></li><li><a href="redes-de-cuidado.html">Redes de cuidado</a></li></ul></nav>
+  <nav class="indice" aria-label="En este desafío"><p>En este desafío</p><ol>
+    <li><a href="#p1">Lo que está pasando</a></li>
+    <li><a href="#p2">Por qué también es asunto tuyo</a></li>
+    <li><a href="#p3">Cómo hacerse cargo</a></li>
+    <li><a href="#p7">Organizaciones que trabajan en esto</a></li>
+    <li><a href="#p4">Lo que muestra la evidencia</a></li>
+    <li><a href="#p5">Lo que todavía no sabemos</a></li>
+    <li><a href="#p6">Para profundizar</a></li>
+  </ol></nav>
+
+  <section class="parte" id="p1">
+    <h2><span class="n">1</span>Lo que está pasando</h2>
+    <p>Una persona entra a una tienda, a una oficina o a una sala de espera y en pocos segundos percibe cómo la están mirando. A veces la reciben con un saludo. Otras veces siente que tiene que demostrar algo antes de que la atiendan. De esos momentos está hecha buena parte de la convivencia: del trato que damos en el mesón, en el ascensor, en el chat de vecinos y en la mesa familiar.</p>
+
+    <h3>La discriminación en el trato de todos los días</h3>
+    <p>En octubre de 2026, el 73% de las personas encuestadas por la Universidad Diego Portales dijo haberse sentido discriminada al menos una vez en el último año. Al 10% le pasa con frecuencia.<sup><a href="#n1">1</a></sup> Entre los motivos, el primero es la situación económica. Después vienen la apariencia física, que pesa más entre los jóvenes, y la edad, que pesa más desde los 50 años.<sup><a href="#n2">2</a></sup></p>
+    <div class="grafico" role="img" aria-label="Motivos más mencionados entre las personas que se sintieron discriminadas en Chile en el último año, 2026: situación económica 39%, apariencia física 34% y edad 24%.">
+      <h3>Por qué se sintieron discriminadas</h3>
+      <div class="barras">
+        <div><b>39%</b><span style="height:100%"></span><i>Situación económica</i></div>
+        <div><b>34%</b><span style="height:87.2%"></span><i>Apariencia física</i></div>
+        <div><b>24%</b><span style="height:61.5%"></span><i>Edad</i></div>
+      </div>
+      <small>Entre quienes se sintieron discriminados en el último año, los tres motivos más mencionados. Universidad Diego Portales, octubre de 2026.<sup><a href="#n2">2</a></sup></small>
+    </div>
+    <p>La misma encuesta preguntó por situaciones concretas. Al 55% lo ignoraron o no lo atendieron cuando le tocaba, al 47% lo miraron con desconfianza o lo siguieron en una tienda y al 46% lo trataron como si fuera menos capaz. A quienes tienen menos ingresos les ocurre bastante más. El 65% de ellos vivió la primera de esas situaciones, frente al 41% de quienes tienen más.<sup><a href="#n3">3</a></sup></p>
+    <p>El tema viene de antes. En 2016, cuando Naciones Unidas preguntó por malos tratos en Chile, las dos razones más nombradas fueron la clase social y ser mujer. Más de una cuarta parte mencionó el lugar donde vive.<sup><a href="#n4">4</a></sup> En una encuesta de Cadem de 2026, tres de cada diez personas dijeron que ellas o un familiar habían sido discriminados, y ahí la apariencia quedó en primer lugar.<sup><a href="#n5">5</a></sup></p>
+    <p>A las mujeres les pasa más que las traten como menos capaces: 50%, frente a 42% de los hombres.<sup><a href="#n3">3</a></sup> Entre las que respondieron una consulta en línea del Sernac, el 53% se sintió discriminada por ser mujer al comprar o contratar algo durante el último año. Lo más común fue que las atendieran como si no supieran del tema.<sup><a href="#n6">6</a></sup></p>
+    <p>El origen también cuenta. Un 76% cree que en Chile se discrimina mucho a los inmigrantes latinoamericanos.<sup><a href="#n7">7</a></sup> Al mismo tiempo, el 43% tiene una relación cercana con vecinos migrantes, y otro 43%, con compañeros de trabajo o estudio que llegaron de otro país.<sup><a href="#n8">8</a></sup> Sobre el trato por motivos religiosos hay pocas cifras recientes. Lo que se sabe es que el 23% de las personas siente que pertenece a un grupo al que se menosprecia o se le falta el respeto, sea cual sea el motivo.<sup><a href="#n9">9</a></sup></p>
+    <aside class="puerta"><p>La edad es el tercer motivo de discriminación más mencionado en Chile, y desde los 50 años pasa a pesar mucho más.</p><a href="edadismo.html" data-desafio="edadismo">Ver Edadismo <i aria-hidden="true">›</i></a></aside>
+    <aside class="puerta"><p>A veces, en un mesón, le preguntan todo al acompañante y nada a la persona con discapacidad. Hablarle a ella es un buen comienzo.</p><a href="../#/tema/trato-digno" data-desafio="trato-digno" data-prep>Ver Personas con discapacidad <i aria-hidden="true">›</i></a></aside>
+
+    <h3>Diversidad sexual: el trato a personas por su orientación sexual o su identidad de género</h3>
+    <p>En 2025, el Instituto Nacional de Estadísticas invitó a las personas de las diversidades sexuales y de género a contar cómo las tratan. Respondieron más de 17 mil. El 85,4% había vivido alguna discriminación. Como participó quien quiso, la cifra no representa a todo el grupo, pero muestra qué viven muchas de ellas.<sup><a href="#n10">10</a></sup></p>
+    <p>Lo que más cuentan ocurre cerca. El 60,2% enfrentó rechazo, cuestionamientos o violencia de sus propios familiares. La mitad vivió discriminación en lugares de estudio y un 34,7%, en el trabajo. Las burlas y los comentarios ofensivos son lo más frecuente.<sup><a href="#n11">11</a></sup></p>
+    <p>Para la mayoría de los chilenos, se trata de gente conocida. El 57% tiene un familiar, un amigo o un colega gay o lesbiana, y siete de cada diez creen que nadie debería ser discriminado por eso en un trabajo, una vivienda o un local.<sup><a href="#n12">12</a></sup></p>
+    <aside class="puerta"><p>De quienes sufrieron burlas o insultos por este motivo, el 62,1% señaló a compañeros de escuela o liceo.<sup><a href="#n13">13</a></sup></p><a href="convivencia-escolar.html" data-desafio="convivencia-escolar">Ver Vida escolar <i aria-hidden="true">›</i></a></aside>
+
+    <h3>Conversar con quien piensa distinto</h3>
+    <p>El 59% de las personas calló una opinión en el último año por temor a que la malinterpretaran. Entre las mujeres fue el 65%. Muchos dudan incluso en lo más simple: el 63% no supo si una broma podía ofender y el 51% no supo si saludar de beso, de mano o de lejos.<sup><a href="#n14">14</a></sup> Además, el 61% siente que hoy hay menos respeto que hace diez años por quienes piensan distinto.<sup><a href="#n15">15</a></sup></p>
+    <p>Hay un contraste interesante. El 53% dice que conversa seguido con personas que no piensan igual, pero solo el 34% cree que en Chile sabemos escucharlas y respetarlas.<sup><a href="#n16">16</a></sup> Parece que juzgamos a los demás con más dureza que a nosotros mismos. También nos equivocamos al adivinar qué piensan. En un estudio de 2026, las mujeres calcularon que el 60% de los hombres cree que criar a los niños le corresponde sobre todo a la madre. Lo creía el 30%.<sup><a href="#n17">17</a></sup></p>
+    <p>Las ganas de entenderse existen. Para el 59%, compartir ideas políticas no es importante a la hora de hacerse amigos.<sup><a href="#n18">18</a></sup> Y las personas con alta disposición a dialogar subieron un poco, de 34% a 36% en un año.<sup><a href="#n19">19</a></sup></p>
+
+    <h3>Confiar en quien no conocemos</h3>
+    <p>Menos de una de cada cuatro personas en Chile cree que se puede confiar en la mayoría de la gente. La cifra subió desde 2019, cuando era 15%, pero todavía está por debajo de 2016.<sup><a href="#n20">20</a></sup></p>
+    <div class="grafico" role="img" aria-label="Personas en Chile que creen que se puede confiar en la mayor parte de la gente: 12% en 2006, 30% en 2016, 15% en 2019 y 23% en 2025.">
+      <h3>Creen que se puede confiar en la mayoría</h3>
+      <div class="barras">
+        <div><b>12%</b><span style="height:40%"></span><i>2006</i></div>
+        <div><b>30%</b><span style="height:100%"></span><i>2016</i></div>
+        <div><b>15%</b><span style="height:50%"></span><i>2019</i></div>
+        <div><b>23%</b><span style="height:76.7%"></span><i>2025</i></div>
+      </div>
+      <small>Personas que están de acuerdo con que se puede confiar en la mayor parte de la gente. Encuesta Nacional Bicentenario UC.<sup><a href="#n20">20</a></sup></small>
+    </div>
+    <p>Otro estudio, que sigue a las mismas personas durante años, muestra un panorama más bajo: solo el 8% confiaba en desconocidos en 2023.<sup><a href="#n21">21</a></sup> Cada encuesta pregunta a su manera, y todas coinciden en que confiamos poco. En la comparación internacional, Chile tiene un 13%, cerca de Uruguay. En España es un 41% y en Noruega, un 72%.<sup><a href="#n22">22</a></sup></p>
+    <p>Dónde vivimos influye en a quién conocemos. En Santiago, los datos de los celulares muestran que las personas se cruzan durante el día con gente más diversa que la de su propio barrio. Las zonas de mayores ingresos son las que menos se mezclan.<sup><a href="#n23">23</a></sup> Pasa también en los centros comerciales, donde hay mezcla, aunque cada uno tiende a ir al que se parece a su nivel económico.<sup><a href="#n24">24</a></sup> Cruzarse, eso sí, es distinto de conocerse. Entre el 40% y el 45% de los conocidos de una persona son de su misma clase social, y la proporción es más alta en los dos extremos.<sup><a href="#n25">25</a></sup></p>
+    <aside class="puerta"><p>A quienes tienen menos ingresos los tratan mal más seguido, y quienes tienen más son los que menos se mezclan con el resto. Los niños crecen con esa distancia alrededor.</p><a href="pobreza-infantil.html" data-desafio="pobreza-infantil">Ver Pobreza infantil <i aria-hidden="true">›</i></a></aside>
+
+    <h3>La vida de barrio y la junta de vecinos</h3>
+    <p>Con los vecinos confiamos bastante más. El 77% cree que el suyo lo ayudaría en una emergencia y el 59% dice que se lleva bien con ellos, aunque menos de la mitad conoce a varios.<sup><a href="#n26">26</a></sup> En Talca, tres de cada cuatro personas los saludan todos los días.<sup><a href="#n27">27</a></sup> La cautela aparece un paso después: el 42% prefiere no meterse con ellos para evitar problemas.<sup><a href="#n28">28</a></sup></p>
+    <p>Lo que cuesta es pasar del saludo a hacer algo en común. Solo el 6,5% participa en su junta de vecinos.<sup><a href="#n29">29</a></sup></p>
+    <aside class="puerta"><p>El 77% confía en que un vecino lo ayudaría en una emergencia. Esa confianza también sirve para cuidar la cuadra entre todos.</p><a href="../#/tema/seguridad-barrio" data-desafio="seguridad-barrio" data-prep>Ver Seguridad en el barrio <i aria-hidden="true">›</i></a></aside>
+
+    <h3>Voluntariado y participación</h3>
+    <p>El 62% de las personas no participa en ninguna asociación, grupo o club. Es menos que en 2023, cuando era el 68%. Entre los 18 y los 24 años llega al 76%. Tener más o menos dinero casi no hace diferencia.<sup><a href="#n30">30</a></sup></p>
+    <p>Cuando se pregunta qué impide participar en los asuntos de la comuna, lo primero es la falta de tiempo. Después, un 30% dice que desconfía de quienes organizan y un 29%, que prefiere evitar discusiones políticas.<sup><a href="#n31">31</a></sup> Un grupo que se junta a jugar, a cocinar o a plantar esquiva buena parte de esos problemas.</p>
+    <p>El voluntariado, en cambio, crece. En 2025, el 30,3% había hecho alguno en los últimos doce meses, y entre los menores de 30 años, el 41%.<sup><a href="#n32">32</a></sup> Quienes no lo hicieron dan una razón fácil de resolver: casi la mitad no sabía dónde ni cómo. Más de la mitad de los que sí lo hicieron fue con vecinos, familiares o amigos.<sup><a href="#n33">33</a></sup> A veces falta solo que alguien invite.</p>
+  </section>
+</div>
+
+<section class="parte tuyo" id="p2">
+  <div class="col">
+    <h2><span class="n">2</span>Por qué también es asunto tuyo</h2>
+    <p>Todos hemos estado en los dos lados. Alguna vez nos miraron en menos por la ropa, por el apellido o por el barrio, y alguna vez miramos así a otra persona sin darnos cuenta. Quien se rio de un chiste sobre un primo que no estaba en la mesa también ayudó a que ese primo no contara algo importante. Nadie maneja solo el ánimo de un país, pero cada uno decide cómo saluda en la escalera, a quién le hace un espacio y qué tan rápido da por perdida una conversación. Esas decisiones van armando el lugar donde vivimos, y en ese lugar van a crecer tus hijos, a envejecer tus papás y a llegar tú mismo algún día como el nuevo. El vecino al que hoy no conoces puede ser quien te abra la puerta cuando lo necesites. También puede estar esperando, igual que tú, a que otro dé el primer paso.</p>
+  </div>
+</section>
+
+<div class="col">
+  <section class="parte" id="p3">
+    <h2><span class="n">3</span>Cómo hacerse cargo</h2>
+    <p>Las diferencias pesan menos cuando hay algo en común que hacer. De eso tratan las dos acciones que siguen, que van de menor a mayor compromiso. La primera es sumarte a un grupo que ya existe. La segunda es crear el encuentro que falta donde vives o trabajas. Ninguna exige saber mucho del tema ni tener una personalidad extrovertida. Se puede partir por la primera y llegar a la segunda con el tiempo.</p>
+    <div class="circulos">
+      <div class="circulo" id="hacer-1">
+        <p class="donde">Una vez a la semana, en un grupo que ya existe</p>
+        <h3>Participar en una actividad con personas distintas a ti</h3>
+        <p>Compartir una actividad es la manera más sencilla de conocer a quien no te habrías topado. Una revisión de 515 estudios encontró que el contacto entre personas de grupos distintos por lo general va de la mano con menos prejuicios.<sup><a href="#n34">34</a></sup> Importa cómo sea ese contacto. En India se repartió al azar a hombres de distintas castas en equipos de críquet. Los que jugaron en un mismo equipo terminaron con más amigos de otra casta. Enfrentarse como rivales, en cambio, los alejó un poco. En total, la liga dejó más acercamiento que distancia.<sup><a href="#n35">35</a></sup></p>
+        <p><b>Cómo elegir.</b> Busca un grupo que se junte seguido, que tenga una tarea común y donde no todos se parezcan a ti: un club deportivo, un coro, un huerto, un taller de la biblioteca, un voluntariado. En Chile, más de un millón de personas participa en clubes deportivos.<sup><a href="#n36">36</a></sup> Fundación Trascender y TECHO reciben voluntarios, y la junta de vecinos queda a pocas cuadras. Si te da vergüenza ir solo, invita a alguien.</p>
+        <p><b>Cuando estés ahí.</b> Quédate al café del final. Lo que más se asocia con mirar mejor a los otros es pasar tiempo juntos y contarse cosas personales.<sup><a href="#n37">37</a></sup> Pregunta por su historia y cuenta la tuya. Y no te desanimes si sientes que caíste mal: después de una primera conversación, solemos gustar más de lo que creemos.<sup><a href="#n38">38</a></sup></p>
+        <p><b>Qué cuidar.</b> Una mala experiencia pesa más que una buena.<sup><a href="#n39">39</a></sup> Trata a cada persona por lo que es, sin pedirle que hable a nombre de todo un grupo. Si el ambiente es hostil contigo o con otros, busca otro lugar.</p>
+      </div>
+      <div class="circulo" id="hacer-2">
+        <p class="donde">Una primera vez, y después cada mes o cada estación</p>
+        <h3>Organizar un encuentro en tu barrio o tu trabajo</h3>
+        <p>Los programas que reúnen en la vida real a personas de distinto origen étnico mejoran la manera en que se miran, y en los que volvieron a medir, el cambio seguía al menos un mes después.<sup><a href="#n40">40</a></sup> En Chile hay un formato listo para usar. Desde 2012, Ciudad Emergente ha impulsado más de 500 malones, comidas en la calle donde cada uno lleva algo.<sup><a href="#n41">41</a></sup> En los de 2017, tres de cada cuatro organizadores nunca habían estado en un encuentro ciudadano, y el 72% dijo que hubo colaboración entre los vecinos.<sup><a href="#n42">42</a></sup> Son respuestas de quienes organizaron, no una medición independiente.</p>
+        <p><b>En tu barrio.</b> Los pasos son cinco: busca dos o tres vecinos aliados, elijan lugar y hora, descarguen el kit gratuito, inviten puerta a puerta o por WhatsApp, y saquen la mesa. El kit trae una guía, recetas y una carta para pedir el permiso municipal.<sup><a href="#n43">43</a></sup> Con cuatro personas ya es un malón, y también se puede hacer en un edificio.<sup><a href="#n44">44</a></sup> Toca el timbre de quienes casi no salen y de quienes llegaron hace poco.</p>
+        <p><b>En tu trabajo.</b> Propón un almuerzo fijo al mes con mesas sorteadas, para que se siente junta gente de áreas, edades y orígenes distintos. Mejor en grupos chicos y con algo que hacer: cocinar, preparar una actividad, armar un equipo.</p>
+        <p><b>Para ir más lejos.</b> La Corporación 3xi reúne a personas que normalmente no se encontrarían, y se le puede escribir para participar.<sup><a href="#n45">45</a></sup> En Rancagua, un grupo local trabajó cuatro meses con ella para juntar a 350 personas en la medialuna.<sup><a href="#n46">46</a></sup></p>
+        <p><b>Qué cuidar.</b> Una sola vez sirve para conocerse. Repetirlo es lo que da tiempo a que nazca una amistad, así que antes de levantar la mesa pongan la próxima fecha. Si es en la calle, lleva la carta con algunas firmas a tu municipalidad un par de semanas antes.<sup><a href="#n43">43</a></sup> Y empiecen por lo que tienen en común. Los temas que dividen se conversan mejor cuando ya hay confianza.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="parte" id="p7">
+    <h2><span class="n">4</span>Organizaciones que trabajan en esto</h2>
+    <p>Hay personas que ya están trabajando en esto. Conoce lo que hacen y, si quieres hacer más, súmate.</p>
+    <div class="orgs">
+      <a href="https://ciudademergente.org"><img src="https://www.google.com/s2/favicons?domain=ciudademergente.org&sz=64" alt=""><div><h3>Ciudad Emergente</h3><p>Impulsa El Gran Malón, la comida de vecinos en la calle, y entrega gratis el material para organizar una.</p><span>ciudademergente.org</span></div></a>
+      <a href="https://3xi.cl"><img src="https://www.google.com/s2/favicons?domain=3xi.cl&sz=64" alt=""><div><h3>Corporación 3xi</h3><p>Reúne a personas de orígenes y ámbitos distintos para que se conozcan y conversen.</p><span>3xi.cl</span></div></a>
+      <a href="https://www.tenemosquehablardechile.cl"><img src="https://www.google.com/s2/favicons?domain=tenemosquehablardechile.cl&sz=64" alt=""><div><h3>Tenemos que Hablar de Chile</h3><p>Plataforma de diálogo ciudadano en la que han participado más de 300 mil personas de todo el país.</p><span>tenemosquehablardechile.cl</span></div></a>
+      <a href="https://www.fundacionclubes.org"><img src="https://www.google.com/s2/favicons?domain=fundacionclubes.org&sz=64" alt=""><div><h3>Fundación Clubes</h3><p>Trabaja con clubes deportivos de barrio y ofrece cursos y talleres a sus dirigentes.</p><span>fundacionclubes.org</span></div></a>
+      <a href="https://www.fundaciontrascender.cl"><img src="https://www.google.com/s2/favicons?domain=fundaciontrascender.cl&sz=64" alt=""><div><h3>Fundación Trascender</h3><p>Conecta a voluntarios profesionales con organizaciones sociales que necesitan su ayuda.</p><span>fundaciontrascender.cl</span></div></a>
+      <a href="https://cl.techo.org"><img src="https://www.google.com/s2/favicons?domain=cl.techo.org&sz=64" alt=""><div><h3>TECHO-Chile</h3><p>Trabaja con familias de campamentos y recibe voluntarios para sus proyectos comunitarios.</p><span>cl.techo.org</span></div></a>
+      <a href="https://juntoalbarrio.cl"><img src="https://www.google.com/s2/favicons?domain=juntoalbarrio.cl&sz=64" alt=""><div><h3>Fundación Junto al Barrio</h3><p>Promueve desde 2010 el desarrollo de barrios, con los vecinos como protagonistas.</p><span>juntoalbarrio.cl</span></div></a>
+      <a href="https://www.superacionpobreza.cl"><img src="https://www.google.com/s2/favicons?domain=superacionpobreza.cl&sz=64" alt=""><div><h3>Servicio País</h3><p>Lleva a jóvenes profesionales a vivir y trabajar con comunidades, y ofrece prácticas y voluntariado.</p><span>superacionpobreza.cl</span></div></a>
+      <a href="https://todomejora.org"><img src="https://www.google.com/s2/favicons?domain=todomejora.org&sz=64" alt=""><div><h3>Fundación Todo Mejora</h3><p>Crea espacios seguros para niños y jóvenes LGBT+ y ofrece capacitaciones.</p><span>todomejora.org</span></div></a>
+    </div>
+    <a class="buscar-orgs" href="../organizaciones.html?area=inclusion&amp;desde=cohesion"><div><b>Busca organizaciones cerca de ti</b><span>Más de 17 mil organizaciones de todo Chile, por región, comuna y causa.</span></div><i aria-hidden="true">›</i></a>
+  </section>
+
+  <section class="parte" id="p4">
+    <h2><span class="n">5</span>Lo que muestra la evidencia</h2>
+    <h3>Conocerse va de la mano con menos prejuicios</h3>
+    <p>Es una de las ideas más estudiadas sobre la convivencia. A la revisión de 515 estudios<sup><a href="#n34">34</a></sup> se sumó otra que reunió solo experimentos con asignación al azar. Eran 27 y apuntaron en la misma dirección, aunque el efecto fue más débil cuando se trataba de prejuicios por origen étnico.<sup><a href="#n47">47</a></sup> La relación se mantiene incluso entre personas que se sienten amenazadas por el otro grupo o discriminadas por él, según datos de 19 países.<sup><a href="#n48">48</a></sup> En Chile, dos encuestas a personas mapuche encontraron que el contacto con personas no indígenas se asociaba con conocerlas más, sentir menos ansiedad y tener menos prejuicios.<sup><a href="#n49">49</a></sup></p>
+    <h3>Jugar en el mismo equipo acerca</h3>
+    <p>En Irak, después de la guerra, se formaron equipos de fútbol de cristianos con y sin compañeros musulmanes. Los de equipos mixtos se inscribieron más en equipos mezclados para la temporada siguiente, y seis meses después entrenaban más con musulmanes. Fuera de la cancha casi no hubo cambios.<sup><a href="#n50">50</a></sup> La amistad con el compañero es alcanzable. Que se extienda a todo un grupo toma más tiempo.</p>
+    <h3>Un amigo tuyo también abre camino</h3>
+    <p>Saber que alguien de tu grupo tiene un amigo de otro grupo ya se asocia con una mejor opinión sobre ese grupo, según 115 estudios.<sup><a href="#n51">51</a></sup> Cuando llevas a un amigo nuevo al asado, los demás también lo conocen.</p>
+    <h3>Contar historias llega donde los argumentos no llegan</h3>
+    <p>En Estados Unidos se comparó, puerta a puerta, dos maneras de hablar sobre temas delicados. Dar solo argumentos no cambió nada. Intercambiar historias personales, sin juzgar, redujo el rechazo hacia otros grupos por al menos cuatro meses. El efecto fue pequeño.<sup><a href="#n52">52</a></sup> En otro experimento, dos desconocidos de partidos opuestos conversaron sobre cómo sería su día perfecto y se cayeron mucho mejor, aunque con el tiempo ese efecto se fue apagando. Hablar de sus desacuerdos no los acercó.<sup><a href="#n53">53</a></sup></p>
+    <h3>Nos imaginamos a los demás peor de lo que son</h3>
+    <p>En Estados Unidos, los votantes de cada partido creían que el otro los despreciaba cerca del doble de lo que realmente ocurría.<sup><a href="#n54">54</a></sup> Algo parecido pasa entre extraños. A pasajeros de tren y de bus se les pidió conversar con la persona de al lado, y lo pasaron mejor que quienes viajaron en silencio. Otros pasajeros, a los que solo se les preguntó qué esperaban, predijeron lo contrario.<sup><a href="#n55">55</a></sup> Incluso los contactos breves con conocidos se relacionan con más bienestar y más sentido de pertenencia.<sup><a href="#n56">56</a></sup></p>
+    <h3>Las amistades entre clases sociales importan</h3>
+    <p>En Estados Unidos, los niños de familias con menos dinero que crecen donde hay más amistades entre personas de distinta situación económica llegan a ganar más de adultos. Es una asociación, y de las más fuertes que se han encontrado sobre este tema.<sup><a href="#n57">57</a></sup> Cerca de la mitad de la distancia entre clases se explica porque no comparten los mismos lugares. La otra mitad, porque aun compartiéndolos no se hacen amigos, y eso pasa más en los grupos grandes.<sup><a href="#n58">58</a></sup></p>
+    <h3>Quien presencia un mal trato también puede ayudar</h3>
+    <p>Una revisión sobre personas que intervienen ante un comentario racista encontró señales de efectos favorables para quien lo recibe, para quien interviene y también para quien lo dijo. Se puede hacer con firmeza o con diplomacia, según el momento y la relación.<sup><a href="#n59">59</a></sup></p>
+  </section>
+
+  <section class="parte" id="p5">
+    <h2><span class="n">6</span>Lo que todavía no sabemos</h2>
+    <p>Varias de las encuestas chilenas de esta página se responden en línea y no eligen a las personas al azar. Sirven para ver el problema, y sus porcentajes exactos hay que leerlos con cautela. Sobre discriminación por religión casi no encontramos cifras recientes.</p>
+    <p>Sentirse discriminado y serlo tampoco se miden igual. En un experimento de 2008 se enviaron currículos ficticios a avisos de trabajo en Santiago, iguales en todo salvo el sexo, el apellido o la comuna. No hubo diferencias claras en las llamadas.<sup><a href="#n60">60</a></sup> No conocemos una repetición reciente.</p>
+    <p>Quienes participan en organizaciones confían más, pero sobre todo porque las personas confiadas son las que se suman.<sup><a href="#n61">61</a></sup> Tampoco sabemos cuánto dura el efecto de un encuentro breve: de 418 experimentos revisados, tres de cada cuatro probaron intervenciones cortas, con resultados poco claros a largo plazo.<sup><a href="#n62">62</a></sup> En Chile, nadie ha medido con un grupo de comparación qué cambia en un pasaje después de un malón, hasta donde pudimos ver.</p>
+    <div class="nosabe"><p>Aun así, lo que se sabe alcanza para empezar. Conocerse en torno a algo compartido suele acercar a las personas, cuesta poco y se puede probar este mismo mes, con tres vecinos y una mesa.</p></div>
+  </section>
+
+  <section class="parte profundizar" id="p6">
+    <h2>Para profundizar</h2>
+    <h3 class="sub">Charlas</h3>
+    <div class="recurso"><div class="video"><iframe src="https://www.youtube.com/embed/ESwDIXXyh_Y" title="Cómo hablar con otros que piensan distinto" loading="lazy" allow="autoplay; fullscreen; encrypted-media" allowfullscreen></iframe></div><p class="tipo">TEDxRíodelaPlata · 14 min · en español</p><h3><a href="https://www.youtube.com/watch?v=ESwDIXXyh_Y">Cómo hablar con otros que piensan distinto</a></h3><p class="autor">Guadalupe Nogués</p><p class="r">La bióloga argentina explica por qué cuesta tanto conversar cuando no estamos de acuerdo y propone separar las ideas de las personas. Recuerda que conversar también es escuchar, y no solo esperar el turno para hablar. Sirve para preparar esa conversación pendiente con un familiar o un colega.</p></div>
+    <div class="recurso"><div class="video"><iframe src="https://www.youtube.com/embed/fltS-lRHYHs" title="El Gran Malón en Teletrece" loading="lazy" allow="autoplay; fullscreen; encrypted-media" allowfullscreen></iframe></div><p class="tipo">Teletrece · 4 min · en español</p><h3><a href="https://www.youtube.com/watch?v=fltS-lRHYHs">El Gran Malón en Teletrece</a></h3><p class="autor">Ciudad Emergente</p><p class="r">Un reportaje de televisión sobre los vecinos que sacan la mesa a la calle. Dura poco y es fácil de compartir en el grupo del edificio cuando quieras proponer el primero.</p></div>
+    <div class="recurso"><div class="video"><iframe src="https://embed.ted.com/talks/lang/es/chimamanda_ngozi_adichie_the_danger_of_a_single_story" title="Charla TED" loading="lazy" allow="autoplay; fullscreen; encrypted-media" allowfullscreen></iframe></div><p class="tipo">TED · 19 min · subtítulos en español</p><h3><a href="https://www.ted.com/talks/chimamanda_ngozi_adichie_the_danger_of_a_single_story">El peligro de la historia única</a></h3><p class="autor">Chimamanda Ngozi Adichie</p><p class="r">La escritora nigeriana cuenta qué pasa cuando conocemos un solo relato sobre una persona o un país, y reconoce las veces en que ella hizo lo mismo. Sirve para preguntarnos qué sabemos de verdad sobre las personas de las que opinamos, y quién nos lo contó.</p></div>
+    <div class="recurso"><div class="video"><iframe src="https://embed.ted.com/talks/lang/es/kio_stark_why_you_should_talk_to_strangers" title="Charla TED" loading="lazy" allow="autoplay; fullscreen; encrypted-media" allowfullscreen></iframe></div><p class="tipo">TED · 12 min · subtítulos en español</p><h3><a href="https://www.ted.com/talks/kio_stark_why_you_should_talk_to_strangers">Por qué hablar con extraños</a></h3><p class="autor">Kio Stark</p><p class="r">Una defensa de las conversaciones breves con desconocidos, con ideas para iniciarlas sin incomodar. Sirve para practicar desde hoy, en la fila o en el ascensor.</p></div>
+    <h3 class="sub">Libros</h3>
+    <div class="recurso lectura"><span class="mini tipo-txt" style="background:#B8321D">Planeta<small>2024</small></span><div><p class="tipo">Crónica · Planeta, 2024 (primera edición de 2008)</p><h3>Siútico. Arribismo, abajismo y vida social en Chile</h3><p class="autor">Óscar Contardo</p><p class="r">Un retrato de la vida social chilena, desde los apellidos antiguos hasta quienes trabajan en el comercio.<sup><a href="#n63">63</a></sup> Ayuda a reconocer juicios que hacemos en segundos y que parecen naturales.</p></div></div>
+    <div class="recurso lectura"><a class="mini tipo-txt" style="background:#123F2B" href="https://elgatoylacaja.com/libros/pensar-con-otros">El Gato y la Caja<small>2018</small></a><div><p class="tipo">Ensayo · El Gato y la Caja, 2018 · se lee gratis en línea</p><h3><a href="https://elgatoylacaja.com/libros/pensar-con-otros">Pensar con otros. Una guía de supervivencia en tiempos de posverdad</a></h3><p class="autor">Guadalupe Nogués</p><p class="r">De la misma autora de la charla. Trata sobre la posverdad, las evidencias y cómo conversar con quienes tienen otras.<sup><a href="#n64">64</a></sup> Sirve para revisar las propias antes de discutir las ajenas.</p></div></div>
+    <h3 class="sub">Guías</h3>
+    <div class="recurso lectura"><a class="mini tipo-txt" style="background:#123F2B" href="https://www.elgranmalon.cl/organiza-tu-malon">Gran Malón<small>2026</small></a><div><p class="tipo">Kit · gratuito · Chile · en línea</p><h3><a href="https://www.elgranmalon.cl/organiza-tu-malon">Organiza tu malón</a></h3><p class="autor">Ciudad Emergente</p><p class="r">Los cinco pasos, las preguntas frecuentes y la Cajita Malonera para descargar. Trae juegos y preguntas para romper el hielo entre personas que no se conocen. Sirve para pasar de la idea a la mesa puesta, y su método es abierto: cualquier vecino lo puede usar.</p></div></div>
+    <div class="recurso lectura"><a class="mini tipo-txt" style="background:#B8321D" href="https://grupoeducar.cl/articulo/3-pasos-para-conversar-con-quienes-piensan-distinto/">Grupo Educar<small>Revista</small></a><div><p class="tipo">Artículo · gratuito · Chile · en línea</p><h3><a href="https://grupoeducar.cl/articulo/3-pasos-para-conversar-con-quienes-piensan-distinto/">3 pasos para conversar con quienes piensan distinto</a></h3><p class="autor">Grupo Educar</p><p class="r">Resume en una página los consejos de Guadalupe Nogués para la sala de clases.<sup><a href="#n65">65</a></sup> Se puede leer en voz alta antes de una reunión de curso, de vecinos o de equipo.</p></div></div>
+  </section>
+  <section class="notas" id="notas">
+    <h2>Notas y fuentes</h2>
+    <ol>
+      <li id="n1">Instituto de Investigación en Ciencias Sociales y Observatorio de Desigualdades, Universidad Diego Portales, <a href="https://portalinnova.cl/convivencia-en-chile-malestar-con-el-trato-y-demandas-de-respeto-educacion-y-seguridad/">«Convivir sin manual»</a>, encuesta en línea a 1.500 personas en octubre de 2026, difundida por Portal Innova (2026). El 73% se sintió discriminado al menos alguna vez en el último año y el 10%, con frecuencia o mucha frecuencia. La muestra no es probabilística.</li>
+      <li id="n2">Universidad Diego Portales, <a href="https://portalinnova.cl/convivencia-en-chile-malestar-con-el-trato-y-demandas-de-respeto-educacion-y-seguridad/">«Convivir sin manual»</a> (2026). Motivos más mencionados entre quienes se sintieron discriminados: condición socioeconómica (39%), apariencia física (34%) y edad (24%). La apariencia llega a 43% entre los menores de 30 años y la edad, a 46% entre los mayores de 50.</li>
+      <li id="n3">Universidad Diego Portales, <a href="https://portalinnova.cl/convivencia-en-chile-malestar-con-el-trato-y-demandas-de-respeto-educacion-y-seguridad/">«Convivir sin manual»</a> (2026). Experiencias de trato en el último año, por nivel de ingresos y por sexo.</li>
+      <li id="n4">Programa de las Naciones Unidas para el Desarrollo, <a href="https://noticias.ubiobio.cl/wp-content/uploads//undp_cl_pobreza-libro-DESIGUALES_Sintesis.pdf">«Desiguales. Orígenes, cambios y desafíos de la brecha social en Chile», síntesis</a> (2017). Encuesta de 2016: el 41% tuvo alguna experiencia de malos tratos en el último año. Entre ellos, 43% la atribuyó a su clase social, 41% a ser mujer y 28% al lugar donde vive.</li>
+      <li id="n5">Cadem, Plaza Pública, difundida por El Boyaldía, <a href="https://www.elboyaldia.cl/noticia/sociedad/tres-de-cada-diez-chilenos-ha-sufrido-discriminacion-y-mayoria-ve-al-racismo-en-aum">«Tres de cada diez chilenos ha sufrido discriminación»</a> (2026). Motivos: apariencia personal (36%), situación socioeconómica (34%) y ser mujer (27%).</li>
+      <li id="n6">Servicio Nacional del Consumidor, <a href="https://g5noticias.cl/2026/06/03/resultado-encuesta-mujer-y-consumo-del-sernac-un-53-de-las-mujeres-afirma-haber-sido-discriminada-en-el-comercio-en-el-ultimo-ano/">«Encuesta Mujer y Consumo 2026»</a>, difundida por G5noticias (2026). La respondieron en línea, por decisión propia, mujeres que entraron al sitio del servicio, así que no representa a todas.</li>
+      <li id="n7">Cadem, Plaza Pública, difundida por El Boyaldía, <a href="https://www.elboyaldia.cl/noticia/sociedad/tres-de-cada-diez-chilenos-ha-sufrido-discriminacion-y-mayoria-ve-al-racismo-en-aum">«Tres de cada diez chilenos ha sufrido discriminación»</a> (2026). El 76% cree que se discrimina mucho a los inmigrantes latinoamericanos y el 70%, a las personas pobres.</li>
+      <li id="n8">Centro UC Encuesta Nacional Bicentenario, <a href="https://encuestabicentenario.uc.cl/content/uploads/2025/11/Bicentenario-2025_Resultados.pdf">«Resultados 2025»</a> (2025). Tiene una relación cercana con migrantes que son compañeros de trabajo o estudio (43%), vecinos (43%) o familiares (16%).</li>
+      <li id="n9">Centro UC Encuesta Nacional Bicentenario, <a href="https://encuestabicentenario.uc.cl/content/uploads/2025/11/Bicentenario-2025_Resultados.pdf">«Resultados 2025»</a>, Universidad Católica (2025). Encuesta a 1.611 personas. El 23% se siente parte de un grupo discriminado, menospreciado o al que se le falta el respeto.</li>
+      <li id="n10">Instituto Nacional de Estadísticas, Encuesta Web Diversidades, difundida por El Periodista, <a href="https://www.elperiodista.cl/2026/03/encuesta-del-ine-revela-que-854-de-personas-de-diversidades-sexuales-y-de-genero-ha-sufrido-discriminacion/">«Encuesta del INE revela que 85,4% de personas de diversidades sexuales y de género ha sufrido discriminación»</a> (2026). La respondieron 17.048 personas de 14 años o más entre julio y octubre de 2025. Es voluntaria y sus resultados no se pueden extender a toda la población.</li>
+      <li id="n11">Instituto Nacional de Estadísticas, Encuesta Web Diversidades, difundida por <a href="https://www.elperiodista.cl/2026/03/encuesta-del-ine-revela-que-854-de-personas-de-diversidades-sexuales-y-de-genero-ha-sufrido-discriminacion/">El Periodista</a> (2026). Rechazo, cuestionamientos o violencia de familiares: 60,2%. Discriminación en la educación: 50,7%. En el trabajo: 34,7%. Comentarios ofensivos o ridiculización: 60,9%.</li>
+      <li id="n12">Ipsos, LGBT+ Pride 2024, difundido por T13, <a href="https://www.t13.cl/noticia/nacional/ultimo-estudio-global-ipsos-11-dice-ser-parte-comunidad-lgbt-chile-19-6-2024">«Último estudio global de Ipsos: 11% dice ser parte de la comunidad LGBT+ en Chile»</a> (2024). El 57% tiene un familiar, amigo o colega gay o lesbiana. El 73% cree que las personas LGBT+ deben estar protegidas de la discriminación en el empleo, la vivienda y el comercio.</li>
+      <li id="n13">Instituto Nacional de Estadísticas, Encuesta Web Diversidades, difundida por <a href="https://www.elperiodista.cl/2026/03/encuesta-del-ine-revela-que-854-de-personas-de-diversidades-sexuales-y-de-genero-ha-sufrido-discriminacion/">El Periodista</a> (2026). El 62,1% de quienes vivieron violencia psicológica o verbal señaló a compañeros de escuela o liceo, y el 31,7%, a familiares.</li>
+      <li id="n14">Universidad Diego Portales, <a href="https://portalinnova.cl/convivencia-en-chile-malestar-con-el-trato-y-demandas-de-respeto-educacion-y-seguridad/">«Convivir sin manual»</a> (2026). Calló una opinión por temor a ser malinterpretado: 59% (65% de las mujeres y 53% de los hombres). No supo si una broma podía ofender: 63%. No supo cómo saludar: 51%.</li>
+      <li id="n15">Universidad Diego Portales, <a href="https://portalinnova.cl/convivencia-en-chile-malestar-con-el-trato-y-demandas-de-respeto-educacion-y-seguridad/">«Convivir sin manual»</a> (2026). Comparación con el trato de hace diez años y prioridades para mejorar la convivencia.</li>
+      <li id="n16"><a href="https://www.elmostrador.cl/noticias/opinion/columnas/2026/11/23/la-democracia-de-los-demas/">«La democracia de los demás»</a>, El Mostrador (2026), con una encuesta a más de mil personas de octubre de 2026. El 53% conversa con frecuencia con personas que no piensan igual y el 34% cree que en Chile escuchamos y respetamos a quienes piensan distinto.</li>
+      <li id="n17">Criteria y Corporación 3xi, Estudio Nacional de Encuentro y Polarizaciones 2026, difundido por <a href="https://www.pauta.cl/actualidad/2026/11/25/estudio-sobre-polarizacion-en-chile-persiste-la-brecha-entre-izquierda-y-derecha-pero-crece-la-disposicion-al-dialogo.html">Pauta</a> (2026). Encuesta en línea no probabilística a 3.015 personas. Las mujeres estiman que el 60% de los hombres cree que el cuidado de los niños corresponde sobre todo a la madre. De acuerdo estuvo el 30% de los hombres.</li>
+      <li id="n18">Encuesta Nacional Bicentenario UC 2026, citada en <a href="https://www.elmostrador.cl/noticias/opinion/columnas/2026/11/23/la-democracia-de-los-demas/">«La democracia de los demás»</a>, El Mostrador (2026).</li>
+      <li id="n19">Criteria y Corporación 3xi, Estudio Nacional de Encuentro y Polarizaciones 2026, difundido por <a href="https://www.pauta.cl/actualidad/2026/11/25/estudio-sobre-polarizacion-en-chile-persiste-la-brecha-entre-izquierda-y-derecha-pero-crece-la-disposicion-al-dialogo.html">Pauta</a> (2026). La alta disposición al diálogo pasó de 34% en 2025 a 36% en 2026.</li>
+      <li id="n20">Centro UC Encuesta Nacional Bicentenario, <a href="https://encuestabicentenario.uc.cl/content/uploads/2025/11/Bicentenario-2025_Resultados.pdf">«Resultados 2025»</a> (2025). Porcentaje que está de acuerdo o muy de acuerdo con que se puede confiar en la mayor parte de las personas: 12% (2006), 23% (2015), 30% (2016), 16% (2017), 15% (2018 y 2019), 19% (2023) y 23% (2025).</li>
+      <li id="n21"><a href="https://www.ciperchile.cl/2026/07/19/el-gran-descampado-la-precariedad-asociativa-en-chile/">«El gran descampado: la precariedad asociativa en Chile»</a>, CIPER (2026), con datos del Estudio Longitudinal Social de Chile. La confianza en personas desconocidas pasó de 19% en 2016 a 8% en 2023.</li>
+      <li id="n22">Encuesta Mundial de Valores y Encuesta Europea de Valores, en Our World in Data, <a href="https://ourworldindata.org/grapher/self-reported-trust-attitudes">«Share of people agreeing with the statement “most people can be trusted”»</a> (2024). Última ronda disponible: Chile 12,9%, Uruguay 14,5%, España 41,0% y Noruega 72,1%.</li>
+      <li id="n23">Correa Deisler, S., <a href="https://repositorio.uchile.cl/handle/2250/199104">«Segregación espacial en la Región Metropolitana»</a>, tesis, Universidad de Chile (2023). Con datos de teléfonos celulares de Santiago entre marzo de 2020 y julio de 2022.</li>
+      <li id="n24">Beiró, M. y otros, <a href="https://doi.org/10.1140/epjds/s13688-018-0157-5">«Shopping mall attraction and social mixing at a city scale»</a>, <i>EPJ Data Science</i> (2018). Con registros de 387.152 teléfonos en 16 centros comerciales de Santiago.</li>
+      <li id="n25">Otero, G., Plaza, A. y Zavala, I., <a href="https://doi.org/10.3389/fsoc.2026.1782127">«Social mobility and class segregation in personal networks over time»</a>, <i>Frontiers in Sociology</i> (2026). Con cuatro rondas del Estudio Longitudinal Social de Chile, entre 2016 y 2023.</li>
+      <li id="n26">Cadem, difundida por <a href="https://g5noticias.cl/2026/02/07/menos-estres-y-mas-cerveza-el-verano-dispara-la-felicidad-en-chile-y-revela-que-marcas-dominan-la-mente-de-los-consumidores/">G5noticias</a> (2026). El 45% conoce a varios de sus vecinos, el 59% dice tener buena relación con ellos y el 77% confía en que lo ayudarían en una emergencia.</li>
+      <li id="n27"><a href="https://www.ciperchile.cl/2026/07/19/el-gran-descampado-la-precariedad-asociativa-en-chile/">«El gran descampado: la precariedad asociativa en Chile»</a>, CIPER (2026). En 2023, el 86% realizó acciones de apoyo a otros, como prestar dinero o acompañar a alguien en problemas. En Talca, el 75% saluda todos los días a sus vecinos y el 66% considera buena o muy buena la relación con ellos.</li>
+      <li id="n28">Cadem, difundida por <a href="https://g5noticias.cl/2026/02/07/menos-estres-y-mas-cerveza-el-verano-dispara-la-felicidad-en-chile-y-revela-que-marcas-dominan-la-mente-de-los-consumidores/">G5noticias</a> (2026). El 42% considera mejor no meterse con los vecinos para evitar conflictos, el 58% ha participado en un grupo de WhatsApp con ellos y el 9% evita saludarlos.</li>
+      <li id="n29">Universidad Católica del Maule, <a href="https://www.ucm.cl/noticias/opinion-retomar-la-reforma-la-ley-juntas-vecinos-organizaciones-comunitarias/">columna sobre juntas de vecinos y organizaciones comunitarias</a>, con datos de la encuesta Casen 2022.</li>
+      <li id="n30">Centro UC Encuesta Nacional Bicentenario, <a href="https://encuestabicentenario.uc.cl/content/uploads/2025/11/Bicentenario-2025_Resultados.pdf">«Resultados 2025»</a> (2025). No participa activamente en ninguna asociación, grupo o club: 68% en 2023 y 62% en 2025. Por edad, 76% entre los 18 y los 24 años y 53% desde los 55. Por nivel socioeconómico, 62% en el alto, 61% en el medio y 63% en el bajo.</li>
+      <li id="n31"><a href="https://www.elmostrador.cl/noticias/opinion/columnas/2026/11/23/la-democracia-de-los-demas/">«La democracia de los demás»</a>, El Mostrador (2026). Qué impide participar en los asuntos de la comuna: falta de tiempo (35%), desconfianza hacia quienes organizan (30%) y deseo de evitar discusiones políticas (29%).</li>
+      <li id="n32">Fundación Trascender, <a href="https://www.ciperchile.cl/wp-content/uploads/Informe-ENVS-2025-Fundacion-Trascender.pdf">«Encuesta Nacional de Voluntariado y Solidaridad 2025»</a> (2025). Encuesta a 2.001 personas. Hizo voluntariado en los últimos 12 meses el 30,3%, frente a 25,8% en 2024. Entre los 18 y los 29 años, el 41%.</li>
+      <li id="n33">Fundación Trascender, <a href="https://www.ciperchile.cl/wp-content/uploads/Informe-ENVS-2025-Fundacion-Trascender.pdf">«Encuesta Nacional de Voluntariado y Solidaridad 2025»</a> (2025). Razones para no hacer voluntariado: no saber dónde o cómo (47,2%) y falta de tiempo (44%). El 55,5% de quienes sí lo hicieron participó con vecinos, familiares o amigos.</li>
+      <li id="n34">Pettigrew, T. y Tropp, L., <a href="https://doi.org/10.1037/0022-3514.90.5.751">«A meta-analytic test of intergroup contact theory»</a>, <i>Journal of Personality and Social Psychology</i> (2006). Revisión de 515 estudios con 713 muestras.</li>
+      <li id="n35">Lowe, M., <a href="https://doi.org/10.1257/aer.20191780">«Types of contact: a field experiment on collaborative and adversarial caste integration»</a>, <i>American Economic Review</i> (2021).</li>
+      <li id="n36">Fundación Clubes, <a href="https://www.fundacionclubes.org/casen-2024-m%C3%A1s-de-un-mill%C3%B3n-de-personas-participan-en-clubes-deportivos-en-chile">«Casen 2024: más de un millón de personas participan en clubes deportivos en Chile»</a> (2026).</li>
+      <li id="n37">Davies, K. y otros, <a href="https://doi.org/10.1177/1088868311411103">«Cross-group friendships and intergroup attitudes: a meta-analytic review»</a>, <i>Personality and Social Psychology Review</i> (2011).</li>
+      <li id="n38">Boothby, E. y otros, <a href="https://doi.org/10.1177/0956797618783714">«The liking gap in conversations: do people like us more than we think?»</a>, <i>Psychological Science</i> (2018).</li>
+      <li id="n39">Paolini, S. y otros, <a href="https://doi.org/10.1037/bul0000439">«Negativity bias in intergroup contact: meta-analytical evidence that bad is stronger than good»</a>, <i>Psychological Bulletin</i> (2024). Con 238 muestras y 152.985 personas.</li>
+      <li id="n40">Lemmer, G. y Wagner, U., <a href="https://doi.org/10.1002/ejsp.2079">«Can we really reduce ethnic prejudice outside the lab?»</a>, <i>European Journal of Social Psychology</i> (2015). Metaanálisis con 11.371 participantes y 123 comparaciones.</li>
+      <li id="n41">Hogar de Cristo, <a href="https://www.hogardecristo.cl/entrevistas/javier-vergara-invitamos-a-los-narcos-o-a-los-ladrones/">entrevista a Javier Vergara, director ejecutivo de Ciudad Emergente</a> (2026).</li>
+      <li id="n42">Ciudad Emergente, <a href="https://static1.squarespace.com/static/5a657d43bff200b621e34a72/t/5b5b4e8e575d1fe9901378f4/1532710575642/Reporte+Final_GM_Correccio%CC%81n.compressed.pdf">«Reporte final El Gran Malón»</a> (2017). Encuesta a organizadores de la versión de 2017: el 25,3% había participado antes en un encuentro local autoconvocado, el 72% dijo que hubo colaboración entre vecinos y el 97,3% participaría de nuevo.</li>
+      <li id="n43">Ciudad Emergente, El Gran Malón, <a href="https://www.elgranmalon.cl/organiza-tu-malon">«Organiza tu malón»</a> (2026). Los cinco pasos, el kit gratuito y las preguntas frecuentes.</li>
+      <li id="n44">Ciudad Emergente, El Gran Malón, <a href="https://www.elgranmalon.cl/organiza-tu-malon">«Organiza tu malón»</a> (2026). Un malón puede ser de 4 a 400 personas, se puede hacer en un condominio o edificio y más de la mitad los organizan vecinos sin personalidad jurídica.</li>
+      <li id="n45">Corporación 3xi, <a href="https://3xi.cl/cultura-del-encuentro/">«Cultura del encuentro»</a> (consultado en diciembre de 2026).</li>
+      <li id="n46">El Tipógrafo, <a href="https://eltipografo.cl/2026/12/encuentro-3xi-quebro-barreras-sociales-en-rancagua">«Encuentro 3xi quebró barreras sociales en Rancagua»</a> (2026).</li>
+      <li id="n47">Paluck, E., Green, S. y Green, D., <a href="https://doi.org/10.1017/bpp.2018.25">«The contact hypothesis re-evaluated»</a>, <i>Behavioural Public Policy</i> (2018). Revisión de 27 estudios con asignación al azar y medición posterior.</li>
+      <li id="n48">Van Assche, J. y otros, <a href="https://doi.org/10.1037/amp0001144">«Intergroup contact is reliably associated with reduced prejudice, even in the face of group threat and discrimination»</a>, <i>American Psychologist</i> (2023). Con 34 estudios y 63.945 personas de 19 países.</li>
+      <li id="n49">Zagefka, H. y otros, <a href="https://doi.org/10.1002/ijop.12229">«To know you is to love you: effects of intergroup contact and knowledge on intergroup anxiety and prejudice among indigenous Chileans»</a>, <i>International Journal of Psychology</i> (2015). Dos encuestas a personas mapuche, con 573 y 198 participantes.</li>
+      <li id="n50">Mousa, S., <a href="https://doi.org/10.1126/science.abb3153">«Building social cohesion between Christians and Muslims through soccer in post-ISIS Iraq»</a>, <i>Science</i> (2020).</li>
+      <li id="n51">Zhou, S. y otros, <a href="https://doi.org/10.1177/1088868318762647">«The extended contact hypothesis: a meta-analysis on 20 years of research»</a>, <i>Personality and Social Psychology Review</i> (2018). Revisión de 115 estudios.</li>
+      <li id="n52">Kalla, J. y Broockman, D., <a href="https://doi.org/10.1017/s0003055419000923">«Reducing exclusionary attitudes through interpersonal conversation: evidence from three field experiments»</a>, <i>American Political Science Review</i> (2020). Con 6.869 participantes.</li>
+      <li id="n53">Santoro, E. y Broockman, D., <a href="https://doi.org/10.1126/sciadv.abn5515">«The promise and pitfalls of cross-partisan conversations for reducing affective polarization»</a>, <i>Science Advances</i> (2022).</li>
+      <li id="n54">Moore-Berg, S. y otros, <a href="https://doi.org/10.1073/pnas.2001263117">«Exaggerated meta-perceptions predict intergroup hostility between American political partisans»</a>, <i>Proceedings of the National Academy of Sciences</i> (2020).</li>
+      <li id="n55">Epley, N. y Schroeder, J., <a href="https://doi.org/10.1037/a0037323">«Mistakenly seeking solitude»</a>, <i>Journal of Experimental Psychology: General</i> (2014).</li>
+      <li id="n56">Sandstrom, G. y Dunn, E., <a href="https://doi.org/10.1177/0146167214529799">«Social interactions and well-being: the surprising power of weak ties»</a>, <i>Personality and Social Psychology Bulletin</i> (2014).</li>
+      <li id="n57">Chetty, R. y otros, <a href="https://doi.org/10.1038/s41586-022-04996-4">«Social capital I: measurement and associations with economic mobility»</a>, <i>Nature</i> (2022).</li>
+      <li id="n58">Chetty, R. y otros, <a href="https://doi.org/10.1038/s41586-022-04997-3">«Social capital II: determinants of economic connectedness»</a>, <i>Nature</i> (2022).</li>
+      <li id="n59">Nelson, J., Dunn, K. y Paradies, Y., <a href="https://doi.org/10.1111/j.1530-2415.2011.01274.x">«Bystander anti-racism: a review of the literature»</a>, <i>Analyses of Social Issues and Public Policy</i> (2011).</li>
+      <li id="n60">Bravo, D., Sanhueza, C. y Urzúa, S., <a href="https://doi.org/10.18235/0011269">«An experimental study of labor market discrimination: gender, social class and neighborhood in Chile»</a>, Banco Interamericano de Desarrollo (2008).</li>
+      <li id="n61">Van Ingen, E. y Bekkers, R., <a href="https://doi.org/10.1111/pops.12105">«Generalized trust through civic engagement? Evidence from five national panel studies»</a>, <i>Political Psychology</i> (2015).</li>
+      <li id="n62">Paluck, E. y otros, <a href="https://doi.org/10.1146/annurev-psych-071620-030619">«Prejudice reduction: progress and challenges»</a>, <i>Annual Review of Psychology</i> (2021). Revisión de 418 experimentos.</li>
+      <li id="n63">Planeta, <a href="https://www.planetadelibros.com/libro-siutico/407307">ficha de «Siútico»</a> (2024).</li>
+      <li id="n64">El Gato y la Caja, <a href="https://elgatoylacaja.com/libros/pensar-con-otros">«Pensar con otros»</a> (2018). El sitio ofrece el libro completo para leer gratis.</li>
+      <li id="n65">Grupo Educar, <a href="https://grupoeducar.cl/articulo/3-pasos-para-conversar-con-quienes-piensan-distinto/">«3 pasos para conversar con quienes piensan distinto»</a>, revista Educar.</li>
+    </ol>
+  </section>
+</div>
+</main>
+
+
+<style id="guia-css">
+.guia{position:fixed; z-index:20; font-family:var(--f-ui); opacity:0; pointer-events:none; transition:opacity .2s}
+.guia.ver{opacity:1; pointer-events:auto}
+.guia ol{list-style:none; margin:0; padding:0}
+.guia a{display:flex; gap:10px; align-items:baseline; text-decoration:none; color:var(--gris); font:500 14px/1.3 var(--f-ui); padding:7px 0 7px 14px; border-left:3px solid var(--linea)}
+.guia a b{font:400 16px/1 'Anton',Impact,sans-serif; color:inherit; min-width:.8em}
+.guia a:hover{color:var(--negro)}
+.guia a.activo{color:var(--negro); font-weight:700; border-left-color:var(--coral)}
+.guia a.activo b{color:var(--coral)}
+.guia .g-tit{font:italic 400 15px/1.2 var(--f-texto); color:var(--gris); margin:0 0 10px}
+.guia-fila{display:none}
+@media (min-width:1180px){
+  .guia{top:110px; left:max(24px, calc(50% - 340px - 250px)); width:210px; background:var(--crema); padding:16px 16px 12px; border:1px solid var(--linea)}
+}
+@media (max-width:1179px){
+  .guia{top:var(--guia-top,0px); left:0; right:0; background:var(--crema); border-bottom:1px solid var(--linea); box-shadow:0 2px 10px rgba(0,0,0,.06)}
+  .guia .g-tit{display:none}
+  .cab{padding-top:calc(clamp(48px,7vw,96px) + 52px)}
+  .guia-fila{display:flex; align-items:center; gap:4px; padding:0 8px 0 18px; height:52px}
+  .guia-btn{display:flex; align-items:center; gap:10px; flex:1; min-width:0; background:none; border:0; padding:0; font:700 15px/1.2 var(--f-ui); color:var(--negro); text-align:left; cursor:pointer}
+  .guia-btn b{font:400 20px/1 'Anton',Impact,sans-serif; color:var(--coral)}
+  .guia-btn span{overflow:hidden; text-overflow:ellipsis; white-space:nowrap}
+  .guia-btn i{font-style:normal; color:var(--gris); margin-left:auto; transition:transform .2s}
+  .guia.abierta .guia-btn i{transform:rotate(180deg)}
+  .guia-flecha{flex:none; width:40px; height:40px; border:0; background:none; font:700 20px/1 var(--f-ui); color:var(--negro); cursor:pointer}
+  .guia-flecha:disabled{color:var(--linea); cursor:default}
+  .guia ol{display:none; padding:4px 18px 14px}
+  .guia.abierta ol{display:block}
+}
+.parte{scroll-margin-top:72px}
+@media (prefers-reduced-motion:reduce){.guia{transition:none}}
+</style>
+<script>
+(function(){
+  var links=[].slice.call(document.querySelectorAll('.indice ol a'));
+  if(!links.length) return;
+  var items=links.map(function(a,i){return {id:a.getAttribute('href').slice(1), txt:a.textContent, n:i+1}});
+  var nav=document.createElement('nav'); nav.className='guia'; nav.setAttribute('aria-label','Capítulos de este desafío');
+  nav.innerHTML='<div class="guia-fila"><button class="guia-flecha" data-d="-1" aria-label="Capítulo anterior">‹</button><button class="guia-btn" aria-expanded="false"><b></b><span></span><i>▾</i></button><button class="guia-flecha" data-d="1" aria-label="Capítulo siguiente">›</button></div><p class="g-tit">En este desafío</p><ol>'+
+    items.map(function(it){return '<li><a href="#'+it.id+'"><b>'+it.n+'</b>'+it.txt+'</a></li>'}).join('')+'</ol>';
+  document.body.appendChild(nav);
+  var as=[].slice.call(nav.querySelectorAll('ol a')), btn=nav.querySelector('.guia-btn'), actual=0;
+  function ir(i){var el=document.getElementById(items[i].id); if(el) el.scrollIntoView({behavior: matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'}); nav.classList.remove('abierta'); btn.setAttribute('aria-expanded','false');}
+  as.forEach(function(a,i){a.addEventListener('click',function(e){e.preventDefault(); ir(i);})});
+  btn.addEventListener('click',function(){var ab=nav.classList.toggle('abierta'); btn.setAttribute('aria-expanded',ab)});
+  [].forEach.call(nav.querySelectorAll('.guia-flecha'),function(f){f.addEventListener('click',function(){var j=actual+ +f.dataset.d; if(j>=0&&j<items.length) ir(j);})});
+  var indice=document.querySelector('.indice');
+  function marcar(){
+    var y=innerHeight*0.3, k=0;
+    items.forEach(function(it,i){var el=document.getElementById(it.id); if(el && el.getBoundingClientRect().top<=y) k=i;});
+    actual=k;
+    as.forEach(function(a,i){a.classList.toggle('activo',i===k); if(i===k) a.setAttribute('aria-current','true'); else a.removeAttribute('aria-current');});
+    btn.querySelector('b').textContent=items[k].n; btn.querySelector('span').textContent=items[k].txt;
+    var fl=nav.querySelectorAll('.guia-flecha'); fl[0].disabled=k===0; fl[1].disabled=k===items.length-1;
+    var r=indice.getBoundingClientRect(); var notas=document.getElementById('notas');
+    var fin=notas && notas.getBoundingClientRect().top<innerHeight*0.5;
+    var mg=document.querySelector('.migas'); nav.style.setProperty('--guia-top', (mg ? Math.max(0, Math.round(mg.getBoundingClientRect().bottom)) : 0)+'px');
+    var movil=matchMedia('(max-width:1179px)').matches; /* en móvil la barra se ve desde el inicio */
+    nav.classList.toggle('ver', (movil || r.bottom<0) && !fin);
+    if(!nav.classList.contains('ver')) nav.classList.remove('abierta');
+  }
+  addEventListener('scroll',marcar,{passive:true}); addEventListener('resize',marcar); marcar();
+})();
+</script>
+<script src="../js/datos/areas.js?v=44"></script>
+<script src="../js/menu.js?v=5" data-base="../"></script>
+</body>
+</html>
