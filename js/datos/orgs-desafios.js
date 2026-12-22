@@ -1449,5 +1449,52 @@ window.ORGS_DESAFIOS = {
    "url": "https://reinventarse.cl/",
    "dom": "reinventarse.cl"
   }
+ ],
+ "emprendedores": [
+  {
+   "n": "Co-Emprende",
+   "url": "https://coemprende.cl/",
+   "dom": "coemprende.cl"
+  },
+  {
+   "n": "Simón de Cirene",
+   "url": "https://simondecirene.cl/",
+   "dom": "simondecirene.cl"
+  },
+  {
+   "n": "Acción Emprendedora",
+   "url": "https://www.accionemprendedora.org/",
+   "dom": "accionemprendedora.org"
+  },
+  {
+   "n": "TECHO-Chile",
+   "url": "https://cl.techo.org/",
+   "dom": "cl.techo.org"
+  },
+  {
+   "n": "Fondo Esperanza",
+   "url": "https://www.fondoesperanza.cl/",
+   "dom": "fondoesperanza.cl"
+  },
+  {
+   "n": "ASOF",
+   "url": "https://asof.cl/",
+   "dom": "asof.cl"
+  },
+  {
+   "n": "ASECH",
+   "url": "https://www.asech.cl/",
+   "dom": "asech.cl"
+  },
+  {
+   "n": "PRODEMU",
+   "url": "https://www.prodemu.cl/",
+   "dom": "prodemu.cl"
+  },
+  {
+   "n": "Mi Barrio Financiero",
+   "url": "https://mibarriofinanciero.cl/",
+   "dom": "mibarriofinanciero.cl"
+  }
  ]
 };

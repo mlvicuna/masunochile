@@ -641,6 +641,30 @@ window.ACCIONES = [
   "url": "desafio/empleo.html#hacer-3"
  },
  {
+  "tema": "emprendedores",
+  "n": 1,
+  "donde": "Con tus vecinos, una vez al mes",
+  "t": "Promover en tu barrio que los vecinos les compren a los emprendedores del sector",
+  "r": "Una venta más se nota en un negocio chico. En Ghana, las dueñas de pequeños talleres produjeron y ganaron más cuando recibieron pedidos que se repartieron por sorteo. A los hombres no les cambió el resultado.",
+  "url": "desafio/emprendedores.html#hacer-1"
+ },
+ {
+  "tema": "emprendedores",
+  "n": 2,
+  "donde": "Con una persona de tu barrio, lo que dure el curso",
+  "t": "Acompañar a un emprendedor de tu barrio a inscribirse en un curso de gestión de negocios",
+  "r": "Ir con alguien puede cambiar el resultado. En India, dos días de asesoría aumentaron la actividad de los negocios solo entre las mujeres que asistieron con una amiga.",
+  "url": "desafio/emprendedores.html#hacer-2"
+ },
+ {
+  "tema": "emprendedores",
+  "n": 3,
+  "donde": "Con la municipalidad o tu trabajo, durante algunos meses",
+  "t": "Organizar con la municipalidad o tu trabajo un curso de gestión o de iniciativa personal para emprendedores del barrio",
+  "r": "La iniciativa personal es la costumbre de adelantarse: probar algo distinto, ponerse una meta e insistir. En Togo, un curso que la enseñaba aumentó las ganancias de los negocios en 30%.",
+  "url": "desafio/emprendedores.html#hacer-3"
+ },
+ {
   "tema": "buen-trato-trabajo",
   "n": 1,
   "donde": "En tu trabajo, el mismo día en que lo veas",
