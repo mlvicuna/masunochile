@@ -60,7 +60,7 @@ window.TEMAS_LISTA = [
   {id:'emprendedores', n:'Emprendedores', areas:['trabajo','inclusion'], listo:true, d:'Pequeños negocios que sostienen a familias y barrios.'},
   {id:'buen-trato-trabajo', n:'Buen trato en el trabajo', areas:['trabajo','salud','inclusion','cuidados'], d:'Acoso laboral, salud mental y cómo conciliar trabajo y cuidados, desde lo que puede hacer un compañero.', listo:true},
   {id:'fin-de-mes', n:'Llegar a fin de mes', areas:['trabajo','ninez','ambiente'], listo:true, d:'Hogares donde no alcanza la comida, deudas que crecen y vergüenza de pedir ayuda.'},
-  {id:'calle-vivienda', n:'Calle y vivienda', areas:['trabajo','salud','ninez','inclusion'], d:'Personas en situación de calle, campamentos y familias allegadas.'},
+  {id:'calle-vivienda', n:'Vivienda y situación de calle', areas:['trabajo','salud','ninez','inclusion'], listo:true, d:'Personas en situación de calle, campamentos y familias que viven hacinadas o allegadas.'},
   {id:'violencia', n:'Violencia y apoyo a víctimas', areas:['seguridad','ninez','inclusion'], d:'Acompañar a quienes sufren violencia para que salgan adelante.'},
   {id:'reinsercion', n:'Reinserción', areas:['seguridad','ninez','trabajo'], d:'Una segunda oportunidad después de la cárcel.'},
   {id:'seguridad-barrio', n:'Seguridad en el barrio', areas:['seguridad','inclusion','ninez'], d:'Lo que los vecinos pueden hacer juntos para cuidar su cuadra.'},

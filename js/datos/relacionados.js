@@ -282,5 +282,13 @@ window.RELACIONADOS = {
   "calle-vivienda",
   "soledad-mayores",
   "estigma"
+ ],
+ "calle-vivienda": [
+  "fin-de-mes",
+  "adicciones",
+  "estigma",
+  "pobreza-infantil",
+  "migrantes",
+  "empleo"
  ]
 };

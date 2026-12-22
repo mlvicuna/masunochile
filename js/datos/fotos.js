@@ -94,7 +94,7 @@
     'trastornos-alimentarios': [U('1727819291553-58e42c71f5d8', '50% 60%', 'Dos jóvenes conversan sentados en una banca')],
     'buen-trato-trabajo': [U('1719329468392-2a1a5687a3a4', '50% 30%', 'Tres compañeros de trabajo en la cocina de un restaurante')],
     'trato-digno': [U('1772723246506-6fd0892fbb9a', '50% 25%', 'Dos amigas sonríen apoyadas una en la otra')],
-    'calle-vivienda': [U('1610396453031-c64b629c4b58', '50% 45%', 'Un hombre en situación de calle sentado en la vereda')],
+    'calle-vivienda': [U('1649887221640-481c952df72e', '50% 35%', 'Dos mujeres ordenan ropa sobre una mesa larga')],
     'empleo': [U('1769353086138-19ee65291a04', '50% 40%', 'Un hombre trabaja en su taller')],
     'fin-de-mes': [U('1710092784814-4a6f158913b8', '50% 0%', 'Una mujer le entrega un plato de comida a otra')],
     'emprendedores': [U('1543746664-014668858688', '50% 60%', 'Dos mujeres junto a un puesto de frutas y verduras')],
