@@ -553,6 +553,22 @@ window.ACCIONES = [
   "url": "desafio/indigenas.html#hacer-3"
  },
  {
+  "tema": "trato-digno",
+  "n": 1,
+  "donde": "En tu tiempo libre, una vez a la semana o al mes",
+  "t": "Participar en actividades inclusivas junto a personas con discapacidad",
+  "r": "El trato directo cambia la mirada. En una revisión de doce estudios en colegios, pasar tiempo con personas con discapacidad mejoró la actitud de los niños. Verlas en un video no alcanzó.",
+  "url": "desafio/discapacidad.html#hacer-1"
+ },
+ {
+  "tema": "trato-digno",
+  "n": 2,
+  "donde": "En tu trabajo, durante los próximos meses",
+  "t": "Promover en tu trabajo el empleo con apoyo para personas con discapacidad",
+  "r": "En el empleo con apoyo, la persona entra a un trabajo común, con contrato, y un preparador laboral la acompaña a ella y al equipo mientras aprende. Se busca primero el puesto y se aprende ahí.",
+  "url": "desafio/discapacidad.html#hacer-2"
+ },
+ {
   "tema": "neurodivergencias",
   "n": 1,
   "donde": "En tu trabajo, desde esta semana",

@@ -1308,5 +1308,52 @@ window.ORGS_DESAFIOS = {
    "url": "https://disfam.org/chile/",
    "dom": "disfam.org"
   }
+ ],
+ "trato-digno": [
+  {
+   "n": "Olimpiadas Especiales Chile",
+   "url": "https://www.olimpiadasespecialeschile.org/",
+   "dom": "olimpiadasespecialeschile.org"
+  },
+  {
+   "n": "Best Buddies Chile",
+   "url": "https://bestbuddieschile.org/",
+   "dom": "bestbuddieschile.org"
+  },
+  {
+   "n": "Fundación Coanil",
+   "url": "https://coanil.cl/",
+   "dom": "coanil.cl"
+  },
+  {
+   "n": "Fundación Avanzar",
+   "url": "https://www.fundacionavanzar.cl/",
+   "dom": "fundacionavanzar.cl"
+  },
+  {
+   "n": "Fundación ConTrabajo",
+   "url": "https://fundacioncontrabajo.cl/",
+   "dom": "fundacioncontrabajo.cl"
+  },
+  {
+   "n": "Comité Paralímpico de Chile",
+   "url": "https://paralimpico.cl/",
+   "dom": "paralimpico.cl"
+  },
+  {
+   "n": "Fundación Luz",
+   "url": "https://www.fundacionluz.cl/",
+   "dom": "fundacionluz.cl"
+  },
+  {
+   "n": "Corporación Ciudad Accesible",
+   "url": "https://www.ciudadaccesible.cl/",
+   "dom": "ciudadaccesible.cl"
+  },
+  {
+   "n": "Fundación LSCh",
+   "url": "https://fundacionlsch.cl/",
+   "dom": "fundacionlsch.cl"
+  }
  ]
 };
