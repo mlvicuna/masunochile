@@ -8,7 +8,8 @@ window.RELACIONADOS = {
   "convivencia-escolar",
   "riesgos-adolescencia",
   "pobreza-infantil",
-  "violencia-colegios"
+  "violencia-colegios",
+  "trastornos-alimentarios"
  ],
  "primera-infancia": [
   "pobreza-infantil",
@@ -43,7 +44,8 @@ window.RELACIONADOS = {
   "convivencia-escolar",
   "pobreza-infantil",
   "suicidio",
-  "estigma"
+  "estigma",
+  "trastornos-alimentarios"
  ],
  "proyecto-de-vida": [
   "convivencia-escolar",
@@ -184,7 +186,8 @@ window.RELACIONADOS = {
   "primera-infancia",
   "soledad-mayores",
   "convivencia-escolar",
-  "redes-de-cuidado"
+  "redes-de-cuidado",
+  "trastornos-alimentarios"
  ],
  "cohesion": [
   "edadismo",
@@ -206,5 +209,13 @@ window.RELACIONADOS = {
   "convivencia-escolar",
   "pobreza-infantil",
   "leer-comprender"
+ ],
+ "trastornos-alimentarios": [
+  "salud-mental-jovenes",
+  "alimentacion",
+  "pantallas",
+  "estigma",
+  "cuidar-a-quien-cuida",
+  "pobreza-infantil"
  ]
 };

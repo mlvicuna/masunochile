@@ -48,6 +48,7 @@ window.TEMAS_LISTA = [
   {id:'donacion', n:'Donación de sangre y órganos', areas:['salud'], d:'Un gesto que salva vidas y que todavía muchos no conocen.', listo:true},
   {id:'ninos-hospitalizados', n:'Niños hospitalizados y enfermedades graves', areas:['salud','ninez','cuidados'], d:'Las familias que acompañan en el hospital y la vuelta a la vida diaria.', listo:true},
   {id:'alimentacion', n:'Alimentación y actividad física', areas:['salud','ninez'], d:'Comer bien y moverse, en la casa, el barrio y el colegio.', listo:true},
+  {id:'trastornos-alimentarios', n:'Trastornos alimentarios', areas:['salud','ninez'], d:'Notar las señales a tiempo, cuidar lo que se dice del cuerpo y acompañar a quien lo vive.', listo:true},
   {id:'cohesion', n:'Tolerancia y diversidad', areas:['inclusion','seguridad'], d:'El trato de todos los días a quien es o piensa distinto.', listo:true},
   {id:'migrantes', n:'Migrantes', areas:['inclusion','ninez','trabajo'], d:'Familias que llegaron a Chile y buscan su lugar.', listo:true},
   {id:'indigenas', n:'Pueblos indígenas', areas:['inclusion','ninez','educacion'], d:'Conocer y valorar las culturas y lenguas de los pueblos originarios.', listo:true},

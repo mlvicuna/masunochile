@@ -1,0 +1,473 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Trastornos alimentarios · Minga Social</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@500;600;700;800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+<style>
+:root{--coral:#F0503A; --oscuro:#123F2B; --negro:#151515; --crema:#FBF6EC; --lila:#B8A4F2; --helecho:#70B865; --gris:#5b5750; --coral-txt:#B8321D; --linea:#e4dccb;
+  --f-ui:'Archivo',system-ui,sans-serif; --f-texto:'Source Serif 4',Georgia,serif}
+*{box-sizing:border-box}
+body{margin:0; background:var(--crema); color:var(--negro); font:400 20px/1.65 var(--f-texto); -webkit-font-smoothing:antialiased}
+a{color:inherit}
+.barra{display:flex; align-items:center; justify-content:space-between; padding:18px clamp(20px,4vw,48px); border-bottom:1px solid var(--linea)}
+.marca{font:400 24px/1 'Anton',sans-serif; color:var(--coral); letter-spacing:.02em; text-transform:uppercase; text-decoration:none}
+.nav{display:flex; gap:24px; font:600 15px/1 var(--f-ui)}
+.nav a{text-decoration:none}
+.col{max-width:680px; margin:0 auto; padding:0 22px}
+.cab{padding-top:clamp(48px,7vw,96px); padding-bottom:36px}
+.ruta{font:600 14px/1.4 var(--f-ui); color:var(--gris); margin:0 0 22px}
+.ruta a{text-decoration:none; color:var(--oscuro)}
+h1{font:800 clamp(38px,5.2vw,60px)/1.05 var(--f-ui); letter-spacing:-.025em; margin:0 0 26px; text-wrap:balance}
+.ir{margin:4px 0 14px}
+.ir a{display:inline-flex; align-items:center; gap:18px; padding:10px 10px 10px 24px; background:var(--coral); color:var(--negro); border-radius:999px; text-decoration:none; transition:transform .25s cubic-bezier(.16,1,.3,1), background .2s}
+.ir-txt{display:flex; flex-direction:column; line-height:1.15}
+.ir-txt em{font:italic 400 17px/1.15 var(--f-texto)}
+.ir-txt b{font:800 19px/1.15 var(--f-ui); letter-spacing:-.01em}
+.ir-flecha{display:grid; place-items:center; width:46px; height:46px; border-radius:50%; background:var(--negro); color:#fff; flex:none; transition:transform .25s cubic-bezier(.16,1,.3,1)}
+.ir-flecha svg{width:20px; height:20px; fill:none; stroke:currentColor; stroke-width:2.2; stroke-linecap:round; stroke-linejoin:round}
+.ir a:hover{transform:translateY(-2px); background:#F26A55}
+.ir a:hover .ir-flecha{transform:translateY(3px)}
+.ir a:focus-visible{outline:3px solid var(--negro); outline-offset:3px}
+@media (prefers-reduced-motion:reduce){.ir a,.ir-flecha{transition:none}}
+.entrada{font:400 clamp(21px,2vw,24px)/1.5 var(--f-texto); color:#2b2824; margin:0 0 28px}
+.meta{font:500 14px/1.5 var(--f-ui); color:var(--gris); margin:0; padding-top:18px; border-top:1px solid var(--linea)}
+figure.foto{margin:0 auto 12px; max-width:1100px; padding:0 22px}
+figure.foto img{width:100%; aspect-ratio:16/8; object-fit:cover; display:block}
+figure.foto figcaption{font:500 14px/1.5 var(--f-ui); color:var(--gris); margin-top:10px}
+.indice{margin:56px 0 8px; padding:22px 0; border-top:2px solid var(--negro); border-bottom:1px solid var(--linea); font:600 16px/1.5 var(--f-ui)}
+.indice p{margin:0 0 10px; font:italic 400 18px/1.2 var(--f-texto); color:var(--gris)}
+.indice ol{margin:0; padding-left:22px}
+.indice a{text-decoration:none}
+.indice a:hover{text-decoration:underline}
+section.parte{padding-top:64px}
+h2{font:700 clamp(27px,3vw,34px)/1.15 var(--f-ui); letter-spacing:-.02em; margin:0 0 22px; text-wrap:balance}
+h2:has(.n){display:flex; align-items:center; gap:.42em; font-size:clamp(30px,3.6vw,42px); line-height:1.08}
+h2 .n{flex:none; font:400 1.5em/1 'Anton',Impact,sans-serif; color:var(--coral); letter-spacing:0; padding-right:.36em; border-right:3px solid currentColor}
+h3{font:700 21px/1.3 var(--f-ui); letter-spacing:-.01em; margin:40px 0 10px}
+p{margin:0 0 22px}
+sup a{font:700 12px/1 var(--f-ui); color:var(--coral-txt); text-decoration:none; padding:0 1px}
+.grafico{margin:34px 0 34px; padding:24px 0; border-top:1px solid var(--linea); border-bottom:1px solid var(--linea)}
+.grafico h3{font:700 16px/1.35 var(--f-ui); margin:0 0 18px}
+.barras{display:grid; grid-template-columns:repeat(4,1fr); gap:18px; align-items:end; height:210px}
+.barras div{display:flex; flex-direction:column; justify-content:flex-end; height:calc(100% - 78px)}
+.barras span{display:block; flex:none; background:var(--coral); opacity:.45}
+.barras div:last-child span{opacity:1}
+.barras.tres{grid-template-columns:repeat(3,1fr); max-width:560px}
+.barras.dos{grid-template-columns:repeat(2,1fr); max-width:460px}
+.barras b{font:700 26px/1 var(--f-ui); margin-bottom:8px}
+.barras i{font:500 14px/1.25 var(--f-ui); font-style:normal; color:var(--gris); margin-top:8px; height:2.5em; flex:none}
+.grafico small{display:block; font:500 13px/1.45 var(--f-ui); color:var(--gris); margin-top:16px}
+blockquote{margin:40px 0; padding:0 0 0 24px; border-left:3px solid var(--coral)}
+blockquote p{font:400 italic 24px/1.45 var(--f-texto); margin:0 0 12px}
+blockquote footer{font:500 14px/1.45 var(--f-ui); color:var(--gris)}
+.tuyo{background:var(--oscuro); color:#fff; margin-top:72px; padding:clamp(56px,7vw,88px) 0}
+.tuyo h2 .n{color:var(--helecho)}
+.tuyo p{color:#eef2ee}
+.tuyo blockquote{border-left-color:var(--helecho)}
+.tuyo blockquote p{color:#fff}
+.tuyo blockquote footer{color:#fff}
+.tuyo sup a{color:var(--helecho)}
+.preguntas{list-style:none; margin:40px 0 0; padding:0; border-top:1px solid rgba(255,255,255,.2)}
+.preguntas li{font:600 clamp(22px,2.4vw,27px)/1.35 var(--f-ui); letter-spacing:-.01em; padding:22px 0; border-bottom:1px solid rgba(255,255,255,.2)}
+.circulos{margin-top:8px}
+.circulos{position:relative}
+.circulos{--col:64px}
+.circulo{position:relative; display:grid; grid-template-columns:var(--col) 1fr; column-gap:22px; padding:0 0 40px}
+.circulo>*{grid-column:2}
+.circulo::before{content:""; grid-column:1; grid-row:1 / span 9; justify-self:center; align-self:start; margin-top:2px; width:var(--d,16px); height:var(--d,16px); border-radius:50%; border:2px solid var(--coral); background:var(--crema); position:relative; z-index:1}
+.circulo:not(:last-child)::after{content:""; position:absolute; left:calc(var(--col) / 2 - 1px); top:calc(var(--d,16px) + 4px); bottom:0; width:2px; background:var(--linea)}
+.circulo:nth-child(1){--d:14px}.circulo:nth-child(2){--d:22px}.circulo:nth-child(3){--d:30px}.circulo:nth-child(4){--d:38px}.circulo:nth-child(5){--d:46px}.circulo:nth-child(6){--d:54px}.circulo:nth-child(n+7){--d:60px}
+.circulo:last-child::before{background:var(--coral)}
+@media (max-width:600px){.circulos{--col:40px}.circulo{column-gap:12px}.circulo:nth-child(n+4){--d:34px}}
+.circulo .donde{font:italic 400 18px/1.2 var(--f-texto); color:var(--coral-txt); margin:0 0 6px}
+.circulo h3{margin:0 0 10px; font-size:24px}
+.circulo p:last-child{margin-bottom:0}
+.org{display:flex; gap:10px; flex-wrap:wrap; margin-top:16px}
+.org a{font:600 15px/1 var(--f-ui); border:1.5px solid var(--negro); border-radius:999px; padding:10px 16px; text-decoration:none}
+.nosabe{background:#f3ecdd; padding:30px 28px; margin-top:28px}
+.nosabe p:last-child{margin:0}
+.profundizar{margin-top:72px}
+.profundizar h3.sub{font:italic 400 22px/1.2 var(--f-texto); color:var(--negro); margin:44px 0 4px; padding-bottom:10px; border-bottom:1px solid var(--linea)}
+.recurso{padding:24px 0; border-bottom:1px solid var(--linea)}
+.recurso:first-of-type{border-top:2px solid var(--negro)}
+.recurso .tipo{font:600 14px/1.4 var(--f-ui); color:var(--gris); margin:0 0 6px}
+.recurso h3{font:700 20px/1.3 var(--f-ui); letter-spacing:-.01em; margin:0 0 4px}
+.recurso h3 a{text-decoration:none} .recurso h3 a:hover{text-decoration:underline}
+.recurso .autor{font:500 15px/1.4 var(--f-ui); margin:0 0 10px}
+.recurso p.r{font-size:18px; margin:0}
+.orgs{margin-top:20px; display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px}
+.orgs a{display:flex; flex-direction:column; gap:12px; padding:22px 22px 20px; background:#fff; border:1px solid var(--linea); border-top:3px solid var(--oscuro); text-decoration:none; color:inherit; transition:border-color .2s}
+.orgs img{width:48px; height:48px; border-radius:50%; background:#fff; border:1px solid var(--linea); padding:9px; flex:none}
+.orgs a>div{display:flex; flex-direction:column; flex:1}
+.orgs h3{font:700 19px/1.25 var(--f-ui); margin:0 0 6px}
+.orgs p{font-size:17px; line-height:1.45; margin:0 0 14px; flex:1}
+.orgs span{font:600 14px/1 var(--f-ui); color:var(--coral-txt)}
+.orgs a:hover{border-top-color:var(--coral)}
+.orgs a:hover h4{text-decoration:underline}
+.orgs a:focus-visible{outline:3px solid var(--coral); outline-offset:2px}
+@media (max-width:560px){.orgs{grid-template-columns:1fr}}
+.buscar-orgs{display:flex; align-items:center; justify-content:space-between; gap:18px; margin-top:16px; padding:22px 24px; background:var(--oscuro); color:#fff; text-decoration:none}
+.buscar-orgs b{display:block; font:700 20px/1.25 var(--f-ui); margin-bottom:4px}
+.buscar-orgs span{display:block; font:500 16px/1.4 var(--f-ui); color:#d9e6dc}
+.buscar-orgs i{font:700 26px/1 var(--f-ui); font-style:normal; flex:none}
+.buscar-orgs:hover b{text-decoration:underline}
+.buscar-orgs:focus-visible{outline:3px solid var(--coral); outline-offset:2px}
+
+.video{position:relative; aspect-ratio:16/9; background:#000; margin:0 0 16px}
+.video iframe{position:absolute; inset:0; width:100%; height:100%; border:0}
+.recurso.lectura{display:flex; gap:20px; align-items:flex-start}
+.mini{flex:none; width:120px; height:90px; object-fit:cover; border:1px solid var(--linea); background:#fff; display:block}
+.mini.tipo-txt{display:flex; flex-direction:column; justify-content:space-between; padding:10px; font:700 13px/1.2 var(--f-ui); color:#fff; text-decoration:none}
+.mini.tipo-txt small{font:600 11px/1.2 var(--f-ui); opacity:.85}
+@media (max-width:640px){.mini{width:88px; height:68px}}
+.ayuda{font:500 16px/1.5 var(--f-ui); border-top:2px solid var(--negro); padding-top:20px; margin-top:64px}
+.ayuda b{font-weight:700}
+.ayuda p{margin:0 0 8px}
+.notas{font:400 15px/1.55 var(--f-ui); color:#3a3631; margin-top:56px; padding:28px 0 96px; border-top:1px solid var(--linea)}
+.notas h2{font-size:20px; margin-bottom:16px}
+.notas ol{padding-left:22px; margin:0}
+.notas li{margin-bottom:8px}
+@media (max-width:640px){body{font-size:18px} .nav{gap:16px; font-size:14px} .nav .nb{display:none} .barra{flex-wrap:wrap; row-gap:12px} .nav{width:100%; justify-content:space-between} figure.foto{padding:0} figure.foto figcaption{padding:0 22px} .barras{height:180px; margin-bottom:40px}}
+
+.relacionados{margin:56px 0 0; padding:22px 0 18px; border-top:2px solid var(--negro)}
+.relacionados+.indice{margin-top:28px}
+.relacionados p{margin:0 0 10px; font:italic 400 18px/1.2 var(--f-texto); color:var(--gris)}
+.relacionados ul{list-style:none; margin:0; padding:0; columns:2; column-gap:28px}
+.relacionados li{font:600 16px/1.35 var(--f-ui); padding:5px 0; break-inside:avoid}
+.relacionados a{text-decoration:none}
+.relacionados a:hover{text-decoration:underline}
+.relacionados small{font:500 13px/1 var(--f-ui); color:var(--gris)}
+@media (max-width:560px){.relacionados ul{columns:1}}
+.migas{position:sticky; top:0; z-index:40; background:rgba(251,246,236,.95); -webkit-backdrop-filter:blur(10px); backdrop-filter:blur(10px); border-bottom:1px solid var(--linea); padding:11px clamp(20px,4vw,48px)}
+.migas ol{list-style:none; margin:0; padding:0; display:flex; align-items:center; gap:8px; font:600 14px/1.3 var(--f-ui); color:var(--gris); white-space:nowrap; overflow:hidden}
+.migas li{display:flex; align-items:center; gap:8px; min-width:0}
+.migas li:not([aria-current]){flex:none}
+.migas li+li::before{content:"›"; color:var(--coral); font-weight:700}
+.migas a{color:var(--gris); text-decoration:none}
+.migas a:hover{color:var(--negro); text-decoration:underline; text-underline-offset:3px}
+.migas [aria-current]{color:var(--negro); overflow:hidden; text-overflow:ellipsis}
+.migas [aria-current] span{overflow:hidden; text-overflow:ellipsis}
+.circulo{scroll-margin-top:64px}
+.nav a{white-space:nowrap}
+@media (max-width:760px){.nav{overflow-x:auto; scrollbar-width:none; gap:18px}.nav::-webkit-scrollbar{display:none}}
+.puerta{margin:30px 0 34px; padding:20px 22px; background:#f3ecdd; border-left:4px solid var(--coral)}
+.puerta p{font:500 17px/1.5 var(--f-ui); margin:0 0 10px}
+.puerta a{font:700 16px/1.3 var(--f-ui); color:var(--coral-txt); text-underline-offset:3px}
+.puerta a i{font-style:normal}
+.puerta a:hover{color:var(--negro)}
+.puerta a[data-prep] i::after{content:"  En preparación"; font:500 13px/1 var(--f-ui); color:var(--gris)}
+</style>
+</head>
+<body>
+<header class="barra"><a class="marca" href="../#/">Minga Social</a><nav class="nav"><a href="../#/temas">Causas</a><a href="../que-puedo-hacer.html">¿Qué puedo hacer?</a><a href="../#/noticias">Noticias</a><a href="../organizaciones.html">Organizaciones</a><a href="../#/minga">¿Qué es una minga?</a><a class="nb" href="../#/buscar">Buscar</a></nav></header>
+<nav class="migas" aria-label="Estás en"><ol><li><a href="../#/temas">Causas</a></li><li><a href="../#/area/salud">Salud y salud mental</a></li><li aria-current="page"><span>Trastornos alimentarios</span></li></ol></nav>
+<main>
+<div class="col cab">
+  <h1>Trastornos alimentarios</h1>
+  <p class="entrada">En 2015 hubo en Chile 148 hospitalizaciones de adolescentes por un trastorno alimentario. En 2024 fueron 377. Antes del hospital hay meses, a veces años, en que la vida de una casa se va ordenando en torno a la comida. Alguien dice que ya almorzó. Alguien deja de ir a los cumpleaños. Los demás lo notan, no saben si es una etapa y temen empeorar las cosas si preguntan.</p>
+  <p class="entrada">Quien está cerca puede verlo antes que un médico. En un estudio hecho en Santiago con pacientes, familiares y profesionales, entre lo que más facilitó empezar un tratamiento estuvo la familia: alguien reconoció los síntomas y tomó la iniciativa. También puede ser una prima, la profesora jefe, el entrenador o un compañero de trabajo. Y consultar pronto se relaciona con una mejor recuperación. ¿Quién ha dejado de sentarse a la mesa contigo?</p>
+  <p class="ir"><a href="#p3"><span class="ir-txt"><em>Esto me importa.</em><b>¿Qué puedo hacer?</b></span><span class="ir-flecha" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 5v14M6 13l6 6 6-6"/></svg></span></a></p>
+</div>
+<figure class="foto"><img src="https://images.unsplash.com/photo-1727819291553-58e42c71f5d8?w=1800&q=72&auto=format&fit=crop" style="object-position:50% 45%" alt="Dos jóvenes conversan sentados en una banca, vistos desde arriba"><figcaption>En 2024 hubo 377 hospitalizaciones de adolescentes por un trastorno alimentario, más del doble que en 2015. Conversarlo a tiempo ayuda a consultar antes.</figcaption></figure>
+<div class="col">
+  <div class="ayuda">
+    <p><b>Si crees que tú o alguien cercano tiene un trastorno alimentario:</b> pide una hora en tu consultorio o con un médico, y cuenta lo que has visto. Salud Responde orienta las 24 horas, en el 600 360 7777.<sup><a href="#n1">1</a></sup><sup><a href="#n2">2</a></sup> Fundación Petra responde dudas de familias y ayuda a encontrar dónde tratarse, en contacto@fundacionpetra.cl.<sup><a href="#n3">3</a></sup> <b>Si hay un desmayo, dolor en el pecho o confusión:</b> ambulancia, 131, o la urgencia más cercana.<sup><a href="#n4">4</a></sup> <b>Si alguien piensa en quitarse la vida:</b> *4141 desde un celular.<sup><a href="#n5">5</a></sup></p>
+  </div>
+  <nav class="relacionados" aria-label="Desafíos relacionados"><p>Desafíos relacionados</p><ul><li><a href="salud-mental-jovenes.html">Salud mental en niños y jóvenes</a></li><li><a href="alimentacion.html">Alimentación y actividad física</a></li><li><a href="pantallas.html">Pantallas y redes</a></li><li><a href="estigma.html">Salud mental: hablar y acompañar</a></li><li><a href="cuidar-a-quien-cuida.html">Cuidar a quien cuida</a></li><li><a href="pobreza-infantil.html">Pobreza infantil</a></li></ul></nav>
+  <nav class="indice" aria-label="En este desafío"><p>En este desafío</p><ol>
+    <li><a href="#p1">Lo que está pasando</a></li>
+    <li><a href="#p2">Por qué también es asunto tuyo</a></li>
+    <li><a href="#p3">Cómo hacerse cargo</a></li>
+    <li><a href="#p7">Organizaciones que trabajan en esto</a></li>
+    <li><a href="#p4">Lo que muestra la evidencia</a></li>
+    <li><a href="#p5">Lo que todavía no sabemos</a></li>
+    <li><a href="#p6">Para profundizar</a></li>
+  </ol></nav>
+  <section class="parte" id="p1">
+    <h2><span class="n">1</span>Lo que está pasando</h2>
+    <p>Un trastorno alimentario es una enfermedad de salud mental. Cambia la relación de una persona con la comida y con su cuerpo, y puede dañar mucho su salud. La anorexia y la bulimia son las más conocidas. El trastorno por atracón, en que alguien come sin sentir que puede parar y después lo pasa mal, se nombra menos.<sup><a href="#n6">6</a></sup> Nadie elige tenerlo. Intervienen la genética, la historia de cada uno y lo que pasa alrededor, y por eso no tiene sentido buscar un culpable en la casa.<sup><a href="#n6">6</a></sup><sup><a href="#n7">7</a></sup></p>
+    <p>En esta página no vas a encontrar pesos, medidas ni detalles de lo que hace alguien enfermo. Esa información no ayuda a acompañar, y a una persona que lo está pasando mal puede hacerle daño.</p>
+
+    <h3>Las señales</h3>
+    <p>Entre 2015 y 2019 las hospitalizaciones de adolescentes de 10 a 19 años por estas causas se mantuvieron entre 148 y 193 al año. Después de 2020 saltaron, y desde entonces no han bajado de 370. En esos diez años sumaron 2.587.<sup><a href="#n8">8</a></sup> También crecieron las consultas: las atenciones sin hospitalización se duplicaron entre 2018 y 2024.<sup><a href="#n9">9</a></sup> Una parte del aumento puede deberse a que hoy se reconoce y se registra más.</p>
+    <div class="grafico" role="img" aria-label="Hospitalizaciones de adolescentes de 10 a 19 años por trastornos alimentarios en Chile: 148 en 2015, 193 en 2019, 423 en 2022 y 377 en 2024">
+      <h3>Hospitalizaciones de adolescentes por trastornos alimentarios, en Chile</h3>
+      <div class="barras"><div><b>148</b><span style="height:35%"></span><i>2015</i></div><div><b>193</b><span style="height:46%"></span><i>2019</i></div><div><b>423</b><span style="height:100%"></span><i>2022</i></div><div><b>377</b><span style="height:89%"></span><i>2024</i></div></div>
+      <small>De 10 a 19 años. Con datos del Ministerio de Salud.<sup><a href="#n8">8</a></sup></small>
+    </div>
+    <p>Casi siempre empieza de a poco. Alguien se pone a comer «más sano», deja grupos completos de alimentos y evita los almuerzos con otra gente. Habla mucho de su cuerpo, o deja de hablar del todo. Se irrita a la hora de comer, se aísla, hace ejercicio aunque esté lesionado. Una señal suelta puede tener otra explicación. Varias juntas, que se mantienen en el tiempo, son motivo para conversar y consultar.<sup><a href="#n10">10</a></sup></p>
+    <p>Hay situaciones en que vale la pena estar más atento: cuando alguien hace dieta, cuando recibe burlas por su cuerpo, cuando practica ballet u otra disciplina que premia la delgadez, o cuando vive con diabetes tipo 1 o celiaquía y tiene que estar pendiente de todo lo que come.<sup><a href="#n11">11</a></sup></p>
+    <p>Cuesta verlo por dos razones. Quien lo vive muchas veces lo esconde, o no siente que esté enfermo.<sup><a href="#n12">12</a></sup> Y los demás esperan ver a alguien muy delgado, cuando la mayoría de las veces la apariencia es normal.<sup><a href="#n7">7</a></sup> En un estudio en Estados Unidos, adolescentes hospitalizados con un peso considerado normal tenían pensamientos tan intensos sobre la comida y el cuerpo como los que habían llegado muy delgados, o más.<sup><a href="#n13">13</a></sup></p>
+    <p>Nueve de cada diez hospitalizaciones de adolescentes son de mujeres. Pero los hombres pasaron de 17 casos en 2015 a 55 en 2024.<sup><a href="#n14">14</a></sup> A ellos les cuesta más pedir ayuda: sienten vergüenza, y su entorno tarda en darse cuenta.<sup><a href="#n15">15</a></sup> En muchos hombres la preocupación va por tener más músculo.<sup><a href="#n16">16</a></sup> También hay adultos que se enferman, o que llevan años sin contarlo. Mientras mayor es la persona, más tiempo suele pasar antes de que reciba tratamiento.<sup><a href="#n17">17</a></sup></p>
+    <aside class="puerta"><p>La ansiedad y la depresión acompañan muchas veces a un trastorno alimentario. Aquí están las señales y cómo hablar de ellas.</p><a href="salud-mental-jovenes.html" data-desafio="salud-mental-jovenes">Ver Salud mental en niños y jóvenes <i aria-hidden="true">›</i></a></aside>
+
+    <h3>Cómo se habla del cuerpo y la comida en la casa</h3>
+    <p>«Estás más flaquita, qué bien». «Mañana parto la dieta». «¿Vas a repetirte?». Son frases de cualquier almuerzo familiar, y casi siempre se dicen con cariño. Una paciente chilena contó que sus papás la felicitaron cuando empezó a comer menos, porque así se veía más linda. Por eso le costó tanto decirles que se sentía mal.<sup><a href="#n18">18</a></sup></p>
+    <p>En Estados Unidos encuestaron a 2.793 adolescentes y a sus papás. Donde se hablaba del peso, los hijos hacían más dietas y tenían más atracones. Donde se hablaba solo de comer bien, los adolescentes con sobrepeso hacían menos dietas.<sup><a href="#n19">19</a></sup> Otro estudio siguió durante cinco años a 2.036 niñas. Las que a los 14 habían escuchado que estaban «demasiado gordas» terminaron con más conductas dañinas con la comida, pesaran lo que pesaran. El comentario parecía pesar más cuando venía de la familia.<sup><a href="#n20">20</a></sup></p>
+    <p>También cuenta lo que uno dice de su propio cuerpo. Los estudios que reúnen esas conversaciones encuentran que hablar mal del cuerpo y sentirse mal con él van de la mano, y los pocos que siguieron a las personas en el tiempo sugieren que lo primero alimenta lo segundo.<sup><a href="#n21">21</a></sup><sup><a href="#n22">22</a></sup> Una niña aprende a mirarse escuchando cómo se mira su mamá en el probador.</p>
+    <p>Nada de esto significa que una frase enferme a alguien. Son varios factores a la vez, y la conversación de la casa es uno de los que está más a mano cambiar.</p>
+    <aside class="puerta"><p>Comer bien y moverse se puede cuidar entre todos sin hablar del peso de nadie.</p><a href="alimentacion.html" data-desafio="alimentacion">Ver Alimentación y actividad física <i aria-hidden="true">›</i></a></aside>
+
+    <h3>Las redes y la comparación</h3>
+    <p>En las redes el cuerpo de los demás está siempre a la vista, editado y elegido. Una revisión de 83 estudios encontró que quienes más se comparan en ellas tienen más preocupación por su cuerpo y más síntomas de trastornos alimentarios.<sup><a href="#n23">23</a></sup> En La Araucanía, un estudio con 370 adultos jóvenes vio que seguir a influencers de comida se relacionaba con más riesgo.<sup><a href="#n24">24</a></sup> La relación puede ir en los dos sentidos, porque quien ya está preocupado de su cuerpo también busca más esas imágenes.</p>
+    <aside class="puerta"><p>Cómo acordar en familia el uso del celular, y qué hacer con lo que muestran las redes.</p><a href="pantallas.html" data-desafio="pantallas">Ver Pantallas y redes <i aria-hidden="true">›</i></a></aside>
+
+    <h3>Acompañar a quien está en tratamiento</h3>
+    <p>El tratamiento suele durar años, y la mayor parte ocurre en la casa.<sup><a href="#n7">7</a></sup> Cuando la persona es adolescente, los papás quedan a cargo de las comidas, con la guía del equipo médico. Las recomendaciones chilenas piden decirles algo antes que nada: que no son la causa de la enfermedad y que su papel es clave para salir de ella.<sup><a href="#n25">25</a></sup> Muchos llegan con culpa. «Nos trataron mal como papás, porque sentí que nos culpaban», contó un familiar en Santiago.<sup><a href="#n26">26</a></sup></p>
+    <p>Los hermanos quedan en un lugar difícil. En los estudios cuentan que la familia se divide y que ellos terminan haciendo de adultos. A veces sienten celos de tanta atención.<sup><a href="#n27">27</a></sup> Un tío que los lleva al estadio un sábado hace más de lo que parece.</p>
+    <p>Los amigos a veces se alejan porque no saben qué decir. El servicio de salud británico recomienda seguir invitando a la persona aunque diga que no, y escucharla sin llenarla de consejos.<sup><a href="#n28">28</a></sup> Ayuda hablar de lo de siempre: la serie, el trabajo, la pelea con la hermana. Un «ya te ves mejor», dicho con la mejor intención, puede caerle mal.<sup><a href="#n29">29</a></sup></p>
+    <p>La vuelta al colegio también necesita gente alrededor. Se hace por etapas, cuando el equipo de salud lo indica, y así van volviendo la educación física, las salidas y las comidas con amigos.<sup><a href="#n30">30</a></sup> Ayuda que un profesor de confianza sepa lo que pasa y que los compañeros reciban a la persona sin comentar cómo se ve.</p>
+    <p>La recuperación es lenta y es frecuente. Al reunir 415 estudios de distintos países, el 42% de las personas estaba recuperado antes de los dos años. Entre quienes fueron seguidos diez años o más, el 67%.<sup><a href="#n31">31</a></sup> Puede haber recaídas, sin que se pierda todo lo avanzado.</p>
+    <div class="grafico" role="img" aria-label="Personas recuperadas de un trastorno alimentario según los años de seguimiento: 42% con menos de 2 años, 54% entre 4 y 6 años, 64% entre 8 y 10 años y 67% con 10 años o más">
+      <h3>Personas recuperadas, según los años de seguimiento</h3>
+      <div class="barras"><div><b>42%</b><span style="height:63%"></span><i>Menos de 2</i></div><div><b>54%</b><span style="height:81%"></span><i>De 4 a 6</i></div><div><b>64%</b><span style="height:96%"></span><i>De 8 a 10</i></div><div><b>67%</b><span style="height:100%"></span><i>10 o más</i></div></div>
+      <small>Reúne estudios de todos los continentes menos África. Cada barra junta estudios distintos.<sup><a href="#n31">31</a></sup></small>
+    </div>
+    <aside class="puerta"><p>Quien cuida a otra persona por meses también se agota. Hay formas concretas de darle un respiro.</p><a href="cuidar-a-quien-cuida.html" data-desafio="cuidar-a-quien-cuida">Ver Cuidar a quien cuida <i aria-hidden="true">›</i></a></aside>
+
+    <h3>Cuando falta la plata</h3>
+    <p>Existe la idea de que estas enfermedades son de familias con dinero. Una revisión de 62 estudios no encontró esa relación: aparecen en todos los niveles de ingreso.<sup><a href="#n32">32</a></sup> En Santiago, casi el 4% de un grupo de adolescentes de familias de ingresos medios y bajos había tenido un diagnóstico.<sup><a href="#n33">33</a></sup> Casi ocho de cada diez hospitalizaciones de adolescentes son de personas de Fonasa.<sup><a href="#n34">34</a></sup> En Antofagasta, el riesgo era mayor en los colegios públicos.<sup><a href="#n35">35</a></sup> Y en otros países, los adultos a quienes a veces les falta comida tienen más atracones que el resto.<sup><a href="#n36">36</a></sup></p>
+    <p>Lo que sí cambia con los ingresos es llegar al tratamiento, que es largo y necesita varios especialistas. En las entrevistas hechas en Santiago, el costo apareció como obstáculo en ocho de cada diez. También la distancia: ocho de los 22 pacientes venían de otras regiones a tratarse.<sup><a href="#n37">37</a></sup> Esa creencia tiene además otro efecto. En una casa donde se piensa que «eso aquí no pasa», nadie lo está mirando.</p>
+    <aside class="puerta"><p>Crecer con menos cambia la salud, la comida y el tiempo que los adultos tienen para mirar.</p><a href="pobreza-infantil.html" data-desafio="pobreza-infantil">Ver Pobreza infantil <i aria-hidden="true">›</i></a></aside>
+  </section>
+</div>
+<section class="parte tuyo" id="p2"><div class="col">
+  <h2><span class="n">2</span>Por qué también es asunto tuyo</h2>
+  <p>En una sobremesa alguien comenta lo bien que se ve una prima, y otra persona responde que ella debería hacer lo mismo. La conversación sigue con otra cosa. Al otro lado de la mesa hay alguien de trece años que escuchó, y que esa noche se va a mirar al espejo con esa frase adentro. Nadie quiso hacerle daño. Los que hablamos del cuerpo de otros casi nunca sabemos quién está oyendo, ni en qué momento de su vida lo pilla. Lo mismo pasa con el silencio. Quien nota que un amigo ya no come con el grupo y se lo calla por respeto lo deja solo con eso. Entre todos armamos el aire que respira una persona que está empezando a sentirse mal con su cuerpo: en la mesa, en el camarín, en los comentarios de una foto. Tú estás en alguno de esos lugares esta semana. Lo que digas ahí, y lo que decidas no decir, le llega a alguien.</p>
+</div></section>
+<div class="col">
+  <section class="parte" id="p3">
+    <h2><span class="n">3</span>Cómo hacerse cargo</h2>
+    <p>La primera acción se hace en tu propia casa, desde el próximo almuerzo. La segunda es para cuando alguien te preocupa. La tercera necesita a otros apoderados y al colegio. Ninguna te pide diagnosticar a nadie ni estar pendiente de su plato: de eso se encargan los especialistas.</p>
+    <div class="circulos">
+      <div class="circulo" id="hacer-1">
+        <p class="donde">En tu casa, todos los días</p>
+        <h3>Dejar de comentar el cuerpo, el peso y las dietas, los tuyos y los de otros</h3>
+        <p>Una revisión de 42 estudios encontró que criticar el peso de un hijo, o animarlo a bajarlo, se relaciona con que se sienta peor con su cuerpo y coma de forma más dañina. Animarlo a tener hábitos sanos sin nombrar el peso se relaciona con más bienestar.<sup><a href="#n38">38</a></sup></p>
+        <p>Parte por lo que dices de ti: «me veo pésimo», «hoy me porté mal con la comida». Siguen los elogios, que también enseñan a mirar el cuerpo. En vez de «qué flaca estás», prueba con «qué bueno verte» o pregunta por lo que está haciendo. En la mesa habla del día. La comida no necesita buenos ni malos.</p>
+        <p>Después pídeselo a los demás. Antes del almuerzo del domingo, díselo a la abuela y a los tíos en privado: «en la casa acordamos no hablar del cuerpo de nadie». Si el comentario sale igual, cambia de tema ahí mismo y habla con esa persona más tarde.</p>
+        <p><b>Qué cuidar.</b> Dejar de comentar no significa dejar de mirar. Si te preocupa la salud de alguien, eso se conversa a solas, y el paso siguiente está aquí abajo.</p>
+      </div>
+      <div class="circulo" id="hacer-2">
+        <p class="donde">Con alguien que te preocupa, esta semana</p>
+        <h3>Hablar a tiempo con quien te preocupa y acompañarlo a consultar</h3>
+        <p>Una de las razones por las que la gente no pide ayuda es que nadie la anima a hacerlo.<sup><a href="#n39">39</a></sup> Tú puedes ser quien lo haga. En Australia, 73 personas tomaron un curso de cuatro horas para aprender esta conversación. En los seis meses siguientes, veinte apoyaron a alguien, y siete de esas personas consultaron a un profesional.<sup><a href="#n40">40</a></sup></p>
+        <p>Una guía hecha para el público recomienda lo siguiente.<sup><a href="#n41">41</a></sup></p>
+        <p><b>Antes.</b> Elige un lugar tranquilo y un momento sin apuro, lejos de la comida. Que hable una sola persona, la que tenga más confianza.</p>
+        <p><b>Al hablar.</b> Parte por ti y por lo que has notado: «Estoy preocupado por ti. Hace semanas que no almuerzas con nosotros y te veo triste». Pregunta cómo está y escucha. No nombres una enfermedad, no discutas sobre su cuerpo y no trates de que coma en ese momento.</p>
+        <p><b>Después.</b> Ofrece algo concreto: pedir la hora, acompañar, esperar afuera. Lleva anotado lo que has visto. Si el médico no conoce el tema o le resta importancia, pide otra opinión. En Fundación Petra pueden orientarte sobre dónde ir.<sup><a href="#n3">3</a></sup></p>
+        <p><b>Qué cuidar.</b> Puede enojarse o decir que no pasa nada. Es común. Dile que sigues ahí y vuelve a intentarlo. No prometas guardar el secreto. Si es menor de edad, su papá, su mamá o quien lo cuida tiene que saberlo, y la decisión de consultar es de los adultos.<sup><a href="#n42">42</a></sup></p>
+      </div>
+      <div class="circulo" id="hacer-3">
+        <p class="donde">Con otros apoderados, durante el año escolar</p>
+        <h3>Proponer en el colegio un taller de prevención probado</h3>
+        <p>Los talleres con mejor respaldo enseñan a mirar con ojo crítico los mensajes sobre el cuerpo que llegan por las redes, la publicidad y los amigos. Al reunir 12 estudios en colegios, con 7.935 estudiantes, se vio un efecto entre pequeño y mediano al terminar, que no siempre se mantuvo meses después.<sup><a href="#n43">43</a></sup> Ayuda, aunque no resuelve el problema por sí solo.</p>
+        <p>Plantéalo en la reunión de apoderados y llévalo al orientador o al encargado de convivencia. En Chile hay a quién llamar. Fundación Petra trabajó con especialistas de la Universidad Adolfo Ibáñez en la Escuela Claudio Arrau de Codigua, en Melipilla: capacitaron a los profesores, se reunieron con los apoderados y dejaron una guía para actuar cuando un alumno preocupa.<sup><a href="#n44">44</a></sup> El centro de esa universidad, CECA, prepara además a profesionales para dictar Body Image Program, la versión latinoamericana del taller con más estudios en el mundo.<sup><a href="#n45">45</a></sup><sup><a href="#n46">46</a></sup></p>
+        <p>Pidan que empiece por los adultos. Un profesor que sabe qué decir, y qué no, está ahí todo el año.</p>
+        <p><b>Qué cuidar.</b> Lo tiene que dictar alguien con formación en el tema. Una charla que muestra fotos o detalla lo que hace una persona enferma puede dar ideas a quien ya está en riesgo.<sup><a href="#n47">47</a></sup> Tampoco pesen a los niños ni comparen cuerpos en clases.</p>
+      </div>
+    </div>
+  </section>
+  <section class="parte" id="p7">
+    <h2><span class="n">4</span>Organizaciones que trabajan en esto</h2>
+    <p>Hay personas que ya están trabajando en esto. Conoce lo que hacen y, si quieres hacer más, súmate.</p>
+    <div class="orgs">
+      <a href="https://fundacionpetra.cl"><img src="https://www.google.com/s2/favicons?domain=fundacionpetra.cl&sz=64" alt=""><div><h3>Fundación Petra</h3><p>Educa sobre los trastornos alimentarios en colegios y equipos de salud, y orienta a las familias que buscan ayuda.</p><span>fundacionpetra.cl</span></div></a>
+      <a href="https://www.uai.cl/psicologia/ceca"><img src="https://www.google.com/s2/favicons?domain=uai.cl&sz=64" alt=""><div><h3>CECA, Universidad Adolfo Ibáñez</h3><p>Centro que investiga la conducta alimentaria, atiende pacientes y forma a profesionales en prevención.</p><span>uai.cl</span></div></a>
+      <a href="https://terapiafamiliar.cl/trastornos-de-la-conducta-alimentaria-tca/"><img src="https://www.google.com/s2/favicons?domain=terapiafamiliar.cl&sz=64" alt=""><div><h3>Instituto Chileno de Terapia Familiar</h3><p>Tiene un equipo que trata estos trastornos junto con la familia o la pareja, en niños, adolescentes y adultos.</p><span>terapiafamiliar.cl</span></div></a>
+      <a href="https://www.caddasaludmental.com/"><img src="https://www.google.com/s2/favicons?domain=caddasaludmental.com&sz=64" alt=""><div><h3>Centro CADDA</h3><p>Centro de día para adolescentes y adultos que necesitan un tratamiento intensivo sin quedar hospitalizados. Atención particular.</p><span>caddasaludmental.com</span></div></a>
+      <a href="https://centroaida.cl"><img src="https://www.google.com/s2/favicons?domain=centroaida.cl&sz=64" alt=""><div><h3>Centro AIDA</h3><p>Equipo especializado que atiende en Santiago y en línea, con talleres mensuales para familiares y cuidadores. Atención particular.</p><span>centroaida.cl</span></div></a>
+      <a href="https://www.tcaconcepcion.cl"><img src="https://www.google.com/s2/favicons?domain=tcaconcepcion.cl&sz=64" alt=""><div><h3>TCA Concepción</h3><p>Equipo de salud que trata trastornos alimentarios en el Biobío y hace talleres de prevención. Atención particular.</p><span>tcaconcepcion.cl</span></div></a>
+      <a href="https://www.linealibre.cl"><img src="https://www.google.com/s2/favicons?domain=linealibre.cl&sz=64" alt=""><div><h3>Línea Libre</h3><p>Psicólogos que atienden gratis por teléfono y chat a niños y jóvenes. Es parte de la Fundación para la Confianza.</p><span>linealibre.cl</span></div></a>
+      <a href="https://www.imhay.org"><img src="https://www.google.com/s2/favicons?domain=imhay.org&sz=64" alt=""><div><h3>Núcleo Milenio Imhay</h3><p>Investiga la salud mental de adolescentes y jóvenes en Chile y publica materiales para familias y colegios.</p><span>imhay.org</span></div></a>
+    </div>
+    <a class="buscar-orgs" href="../organizaciones.html?area=salud&amp;desde=trastornos-alimentarios"><div><b>Busca organizaciones cerca de ti</b><span>Más de 17 mil organizaciones de todo Chile, por región, comuna y causa.</span></div><i aria-hidden="true">›</i></a>
+  </section>
+  <section class="parte" id="p4">
+    <h2><span class="n">5</span>Lo que muestra la evidencia</h2>
+    <h3>Mientras antes se trata, mejor</h3>
+    <p>Una revisión de 25 estudios, con más de 21 mil pacientes, encontró que pasar más tiempo sin tratamiento se relaciona con cuadros más graves y con peores resultados, sobre todo en la anorexia.<sup><a href="#n48">48</a></sup> En promedio, en el mundo pasan casi dos años entre los primeros síntomas y el tratamiento.<sup><a href="#n17">17</a></sup> En el estudio de Santiago fue bastante más: para la mitad de los pacientes, casi seis años o más. Contaron desde la primera vez que se sintieron muy mal con su cuerpo o hicieron dieta, así que las dos cifras no se comparan directamente.<sup><a href="#n49">49</a></sup></p>
+    <h3>La familia ayuda a llegar al tratamiento</h3>
+    <p>En esas mismas entrevistas, entre lo que más facilitó empezar un tratamiento estuvo la familia: que reconociera los síntomas, tomara la iniciativa y recibiera información. De los 22 pacientes, solo uno no nombró a su mamá como alguien importante en el proceso.<sup><a href="#n50">50</a></sup></p>
+    <h3>Tratar a la familia junta funciona en adolescentes</h3>
+    <p>El tratamiento en que los papás participan en las comidas y se retiran de a poco dio mejores resultados que el individual entre seis y doce meses después de terminar.<sup><a href="#n51">51</a></sup> Un análisis de 2025 con 13 estudios confirma que sirve en la anorexia adolescente, aunque cada estudio midió la mejoría a su manera.<sup><a href="#n52">52</a></sup></p>
+    <h3>Quienes cuidan también mejoran con apoyo</h3>
+    <p>Los programas que enseñan a los familiares a acompañar mejoran su ánimo y sus habilidades. En los pacientes no se ha visto una diferencia clara.<sup><a href="#n53">53</a></sup> Al reunir lo que cuentan 239 personas que viven con alguien enfermo, la mayoría de los estudios encontró que sus propias necesidades no estaban cubiertas.<sup><a href="#n54">54</a></sup></p>
+    <h3>Comer juntos se relaciona con menos riesgo</h3>
+    <p>En 2.516 adolescentes de Minnesota, las mujeres que comían en familia cinco o más veces por semana tenían, cinco años después, menos conductas extremas para controlar el peso. En los hombres no se vio diferencia.<sup><a href="#n55">55</a></sup> Otro estudio encontró que esa relación es más fuerte cuando en la mesa los papás no hablan de su propio peso.<sup><a href="#n56">56</a></sup></p>
+    <h3>La prevención sirve más con quienes ya están incómodos con su cuerpo</h3>
+    <p>En un ensayo con 481 adolescentes descontentas con su cuerpo, un taller breve en que ellas mismas cuestionaban el ideal de delgadez bajó en 60% el riesgo de enfermarse durante los tres años siguientes.<sup><a href="#n57">57</a></sup> En grupos completos, sin elegir a nadie, los efectos son más modestos.<sup><a href="#n58">58</a></sup></p>
+    <h3>Bajar el uso de redes mejora un poco cómo se ven</h3>
+    <p>En un experimento con 220 jóvenes de 17 a 25 años que lo estaban pasando mal, quienes limitaron las redes a una hora diaria durante tres semanas se sintieron mejor con su apariencia. El cambio fue pequeño.<sup><a href="#n59">59</a></sup> En adolescentes, 45 estudios muestran que más uso va con más preocupación por el cuerpo, también al seguirlos en el tiempo.<sup><a href="#n60">60</a></sup></p>
+    <h3>La recuperación puede llegar después de muchos años</h3>
+    <p>Un estudio siguió a 228 mujeres con anorexia o bulimia. A los nueve años se había recuperado cerca de un tercio de las que tenían anorexia. A los 22 años, casi dos de cada tres.<sup><a href="#n61">61</a></sup> La anorexia es una enfermedad grave, con una mortalidad bastante mayor que la del resto de la población.<sup><a href="#n62">62</a></sup> Por eso importa insistir, y por eso también hay razones para no perder la esperanza.</p>
+  </section>
+  <section class="parte" id="p5">
+    <h2><span class="n">6</span>Lo que todavía no sabemos</h2>
+    <p>En Chile no hay un registro nacional de cuántas personas tienen un trastorno alimentario.<sup><a href="#n63">63</a></sup> Se cuentan las hospitalizaciones y las atenciones, que muestran solo a quienes llegaron. Los estudios en colegios usan cuestionarios que miden riesgo, y varios ya son antiguos: el único con una muestra nacional es de 2007 a 2009.<sup><a href="#n64">64</a></sup></p>
+    <p>El estudio sobre las barreras se hizo con 40 entrevistas en dos centros de Santiago. La mayoría de esos pacientes tenía seguro privado, así que falta escuchar a quienes no han logrado tratarse.<sup><a href="#n65">65</a></sup> Sabemos poco de los hombres, de los adultos mayores y de las regiones extremas.</p>
+    <p>Tampoco está claro cuánto del aumento desde 2020 son más casos y cuánto es que se detectan mejor. El programa de Melipilla no tiene, hasta donde encontramos, una evaluación publicada de sus resultados. Y no hallamos estudios chilenos que midan qué pasa en una familia cuando deja de hablar del peso: lo que se sabe viene de otros países y casi todo muestra relaciones, sin probar que una cosa cause la otra.</p>
+    <div class="nosabe"><p>Aun así, hay suficiente para actuar. Cuidar lo que se dice en la mesa no tiene costo ni riesgo, y preguntarle a alguien cómo está puede adelantar una consulta que, en esta enfermedad, importa mucho que llegue pronto.</p></div>
+  </section>
+  <section class="parte profundizar" id="p6">
+    <h2>Para profundizar</h2>
+    <h3 class="sub">Charlas</h3>
+    <div class="recurso"><div class="video"><iframe src="https://www.youtube.com/embed/gnPfDsJUhYg" title="Cómo afrontar un trastorno alimentario en la adolescencia" loading="lazy" allow="autoplay; fullscreen; encrypted-media" allowfullscreen></iframe></div><p class="tipo">Entrevista · 8 min · en español</p><h3><a href="https://www.youtube.com/watch?v=gnPfDsJUhYg">Cómo afrontar un trastorno alimentario en la adolescencia</a></h3><p class="autor">Montse Sánchez Povedano, Aprendemos Juntos (BBVA)</p><p class="r">Una psicóloga española que lleva más de treinta años tratando a pacientes y familias conversa con una mamá de dos adolescentes. Explica que la comida es la parte visible de un sufrimiento más hondo. Sirve para preparar lo que vas a decir.</p></div>
+    <div class="recurso"><div class="video"><iframe src="https://www.youtube.com/embed/ru77Omox_UE" title="Deconstruyendo el concepto de belleza" loading="lazy" allow="autoplay; fullscreen; encrypted-media" allowfullscreen></iframe></div><p class="tipo">TEDx · 13 min · en español</p><h3><a href="https://www.youtube.com/watch?v=ru77Omox_UE">Deconstruyendo el concepto de belleza</a></h3><p class="autor">Candela Yatche, TEDxRosario</p><p class="r">Una psicóloga argentina, fundadora de Bellamente, habla de cómo se arma nuestra idea de un cuerpo bonito. Buena para verla con adolescentes y conversar después sobre los comentarios que cada uno ha recibido.</p></div>
+    <div class="recurso"><div class="video"><iframe src="https://www.youtube.com/embed/_vu5OUnFlxE" title="El papel de la familia en la recuperación de los trastornos alimentarios" loading="lazy" allow="autoplay; fullscreen; encrypted-media" allowfullscreen></iframe></div><p class="tipo">Video · 2 min · en español</p><h3><a href="https://www.youtube.com/watch?v=_vu5OUnFlxE">El papel de la familia en la recuperación de los trastornos alimentarios</a></h3><p class="autor">Douglas Bunnell, Child Mind Institute</p><p class="r">Un especialista estadounidense explica por qué la familia tiene que ser parte del tratamiento. Deja una pista útil para elegir dónde tratarse: desconfía de quien no quiera incluir a los papás.</p></div>
+    <h3 class="sub">Libros</h3>
+    <div class="recurso lectura"><span class="mini tipo-txt" style="background:#B8321D">Forja<small>2025</small></span><div><p class="tipo">Testimonio · Chile · Editorial Forja, 2025</p><h3>Peso ciego. Testimonio de una madre frente a la anorexia de sus hijos</h3><p class="autor">Violeta Price</p><p class="r">Una mamá chilena, periodista y fotógrafa, cuenta cómo acompañó primero a una hija y después a un hijo. Está escrito para papás, abuelos y hermanos: muestra que se puede salir, y lo que cuesta.<sup><a href="#n66">66</a></sup></p></div></div>
+    <div class="recurso lectura"><span class="mini tipo-txt" style="background:#1F3A5F">Sonepsyn</span><div><p class="tipo">Manual · Chile · Ediciones Sonepsyn</p><h3>El camino para la recuperación de un trastorno alimentario</h3><p class="autor">Varios autores, con prólogo de la psiquiatra Daniela Gómez</p><p class="r">Manual para padres, cuidadores y seres queridos. Enseña a reconocer las señales y a acompañar, y tiene un capítulo completo sobre cómo hablar con una hija de lo que te preocupa.<sup><a href="#n67">67</a></sup></p></div></div>
+    <h3 class="sub">Guías</h3>
+    <div class="recurso lectura"><a class="mini tipo-txt" style="background:#123F2B" href="https://fundacionpetra.cl/faq/">Petra</a><div><p class="tipo">Preguntas y respuestas · gratuitas · Chile · en línea</p><h3><a href="https://fundacionpetra.cl/faq/">Preguntas frecuentes sobre los trastornos alimentarios</a></h3><p class="autor">Fundación Petra</p><p class="r">Responde en pocas líneas lo que más preguntan las familias, como cuánto dura el tratamiento o qué hacer si sospechas de tu hijo. Es un buen primer enlace para mandarle a la otra persona que cuida en tu casa.</p></div></div>
+    <div class="recurso lectura"><a class="mini tipo-txt" style="background:#6B4A12" href="https://www.nimh.nih.gov/health/publications/espanol/los-trastornos-de-la-alimentacion">NIMH</a><div><p class="tipo">Guía · gratuita · en español · en línea</p><h3><a href="https://www.nimh.nih.gov/health/publications/espanol/los-trastornos-de-la-alimentacion">Los trastornos de la alimentación</a></h3><p class="autor">Instituto Nacional de la Salud Mental de Estados Unidos</p><p class="r">Explica cada trastorno y sus tratamientos. Pensada para adultos que acompañan: describe síntomas, así que léela tú antes de compartirla con la persona que te preocupa. Los teléfonos que trae son de Estados Unidos.</p></div></div>
+    <div class="recurso lectura"><a class="mini tipo-txt" style="background:#4A2545" href="https://sonepsyn.cl/web/docs/recomendaciones_final.pdf">Sonepsyn</a><div><p class="tipo">Recomendaciones · gratuitas · Chile · PDF</p><h3><a href="https://sonepsyn.cl/web/docs/recomendaciones_final.pdf">Diagnóstico y tratamiento de los trastornos de la conducta alimentaria en Chile</a></h3><p class="autor">Sociedad de Neurología, Psiquiatría y Neurocirugía</p><p class="r">Está escrita para equipos de salud y trae cifras clínicas, por lo que no es una lectura para alguien que lo está pasando mal. Puedes mencionársela al médico de tu consultorio si no ha tratado estos casos.</p></div></div>
+  </section>
+  <section class="notas" id="notas">
+    <h2>Notas y fuentes</h2>
+    <ol>
+      <li id="n1">Ministerio de Salud, <a href="https://saludresponde.minsal.cl/que-es-salud-responde/">«¿Qué es Salud Responde?»</a>. Atiende las 24 horas, todo el año.</li>
+      <li id="n2">El teléfono lo publica también ChileAtiende, <a href="https://www.chileatiende.gob.cl/hito-vida/Enfrentar+la+muerte+de+un+familiar/Encuentra+apoyo+para+vivir+el+duelo">«Encuentra apoyo para vivir el duelo»</a>.</li>
+      <li id="n3">Fundación Petra, <a href="https://fundacionpetra.cl/contacto/">contacto</a> y <a href="https://fundacionpetra.cl/centros-tratamiento/">centros de tratamiento</a>. La fundación orienta e informa; no da tratamiento.</li>
+      <li id="n4">Mental Health First Aid Australia, <a href="https://www.mhfa.com.au/wp-content/uploads/2023/12/MHFA_Eating-Disorders-Guidelines.pdf">«Eating Disorders: Mental Health First Aid Guidelines»</a> (2023), en inglés. Lista los síntomas que necesitan atención de urgencia, sin importar cómo se vea la persona.</li>
+      <li id="n5">Ministerio de Salud, <a href="https://www.minsal.cl/?p=157613">información sobre la línea *4141</a> (8 de septiembre de 2026).</li>
+      <li id="n6">Instituto Nacional de la Salud Mental de Estados Unidos, <a href="https://www.nimh.nih.gov/health/publications/espanol/los-trastornos-de-la-alimentacion">«Los trastornos de la alimentación»</a>, en español.</li>
+      <li id="n7">Fundación Petra, <a href="https://fundacionpetra.cl/faq/">preguntas frecuentes</a>.</li>
+      <li id="n8">Arancibia-Osorio y Araya-Galleguillos, Universidad de Atacama, <a href="https://doi.org/10.17605/OSF.IO/MTCNV">estudio de los egresos hospitalarios de adolescentes por trastornos alimentarios, 2015 a 2024</a> (2026), con datos del Ministerio de Salud. Trabajo enviado a una revista, todavía sin publicar. Una misma persona puede haber sido hospitalizada más de una vez.</li>
+      <li id="n9">Torres, K., <a href="https://www.pudahuel.cl/noticias/2026/11/alerta-en-chile-por-alza-de-trastornos-alimentarios-en-ninos-y-jovenes-como-identificar-las-senales-a-tiempo">nota sobre el alza de los trastornos alimentarios</a>, <i>Pudahuel.cl</i> (26 de noviembre de 2026), con datos del Ministerio de Salud recopilados por la Universidad Diego Portales.</li>
+      <li id="n10">Mental Health First Aid Australia, <a href="https://www.mhfa.com.au/wp-content/uploads/2023/12/MHFA_Eating-Disorders-Guidelines.pdf">«Eating Disorders: Mental Health First Aid Guidelines»</a> (2023), en inglés. Lista de señales tempranas.</li>
+      <li id="n11">Sociedad de Neurología, Psiquiatría y Neurocirugía de Chile, <a href="https://sonepsyn.cl/web/docs/recomendaciones_final.pdf">«Recomendaciones para el diagnóstico y tratamiento de los trastornos de la conducta alimentaria en Chile»</a>. Son factores que se asocian a más riesgo; no quieren decir que la persona se vaya a enfermar.</li>
+      <li id="n12">Sociedad de Neurología, Psiquiatría y Neurocirugía de Chile, <a href="https://sonepsyn.cl/web/docs/recomendaciones_final.pdf">«Recomendaciones para el diagnóstico y tratamiento de los trastornos de la conducta alimentaria en Chile»</a>. Señala que quienes lo padecen tienden a negarlo o esconderlo, y que eso retrasa el diagnóstico.</li>
+      <li id="n13">Garber, A. y otros, <a href="https://doi.org/10.1542/peds.2019-2339">«Weight loss and illness severity in adolescents with atypical anorexia nervosa»</a>, <i>Pediatrics</i> (2019). 116 pacientes de 12 a 24 años.</li>
+      <li id="n14">Arancibia-Osorio y Araya-Galleguillos, Universidad de Atacama, <a href="https://doi.org/10.17605/OSF.IO/MTCNV">estudio de los egresos hospitalarios de adolescentes por trastornos alimentarios, 2015 a 2024</a> (2026), con datos del Ministerio de Salud. El 90,1% de los 2.587 egresos fue de mujeres. Los hombres pasaron de cerca del 11% al 15% del total de cada año.</li>
+      <li id="n15">Bomben, R., Robertson, N. y Allan, S., <a href="https://doi.org/10.1037/men0000382">«Barriers to help-seeking for eating disorders in men: a mixed-methods systematic review»</a>, <i>Psychology of Men &amp; Masculinities</i> (2022). Ocho estudios.</li>
+      <li id="n16">Sociedad de Neurología, Psiquiatría y Neurocirugía de Chile, <a href="https://sonepsyn.cl/web/docs/recomendaciones_final.pdf">«Recomendaciones para el diagnóstico y tratamiento de los trastornos de la conducta alimentaria en Chile»</a>. Exceptúa a los hombres con anorexia.</li>
+      <li id="n17">De Geus, G. y otros, <a href="https://doi.org/10.1186/s40337-026-01731-6">«Duration of untreated illness in eating disorders: a comprehensive systematic review and meta-regression»</a>, <i>Journal of Eating Disorders</i> (2026). 29 estudios, 17.433 personas, 21,9 meses en promedio. Los resultados varían mucho entre estudios.</li>
+      <li id="n18">Castañeda, F. y otros, <a href="https://doi.org/10.1186/s40337-024-01104-x">«Facilitators of and barriers to treating patients with eating disorders in Chile»</a>, <i>Journal of Eating Disorders</i> (2024). Paciente 19.</li>
+      <li id="n19">Berge, J. y otros, <a href="https://doi.org/10.1001/jamapediatrics.2013.78">«Parent conversations about healthful eating and weight: associations with adolescent disordered eating behaviors»</a>, <i>JAMA Pediatrics</i> (2013). Encuesta de un solo momento: muestra una relación, sin probar la causa.</li>
+      <li id="n20">Hunger, J. y Tomiyama, A., <a href="https://doi.org/10.1016/j.jadohealth.2017.12.016">«Weight labeling and disordered eating among adolescent girls»</a>, <i>Journal of Adolescent Health</i> (2018).</li>
+      <li id="n21">Sharpe, H. y otros, <a href="https://doi.org/10.1002/eat.22151">«Is fat talking a causal risk factor for body dissatisfaction? A systematic review and meta-analysis»</a>, <i>International Journal of Eating Disorders</i> (2013). 24 estudios.</li>
+      <li id="n22">Mills, J. y Fuller-Tyszkiewicz, M., <a href="https://doi.org/10.1177/0361684316675317">«Fat talk and body image disturbance: a systematic review and meta-analysis»</a>, <i>Psychology of Women Quarterly</i> (2016). 35 estudios.</li>
+      <li id="n23">Bonfanti, R. y otros, <a href="https://doi.org/10.1016/j.bodyim.2024.101841">«The association between social comparison in social media, body image concerns and eating disorder symptoms»</a>, <i>Body Image</i> (2024). 55.440 participantes.</li>
+      <li id="n24">Leonario-Rodríguez, M. y otros, <a href="https://doi.org/10.20960/nh.04765">estudio sobre riesgo de trastornos alimentarios e influencers de alimentación en La Araucanía</a>, <i>Nutrición Hospitalaria</i> (2024). El 12,9% estaba en riesgo.</li>
+      <li id="n25">Sociedad de Neurología, Psiquiatría y Neurocirugía de Chile, <a href="https://sonepsyn.cl/web/docs/recomendaciones_final.pdf">«Recomendaciones para el diagnóstico y tratamiento de los trastornos de la conducta alimentaria en Chile»</a>. Capítulo sobre intervenciones psicológicas en adolescentes.</li>
+      <li id="n26">Castañeda, F. y otros, <a href="https://doi.org/10.1186/s40337-024-01104-x">«Facilitators of and barriers to treating patients with eating disorders in Chile»</a>, <i>Journal of Eating Disorders</i> (2024). Familiar 3.</li>
+      <li id="n27">Heneghan, A. y otros, <a href="https://doi.org/10.1002/erv.3051">«The experiences of having a sibling with an eating disorder: a systematic review of the literature»</a>, <i>European Eating Disorders Review</i> (2023). 21 estudios.</li>
+      <li id="n28">Servicio Nacional de Salud del Reino Unido (NHS), <a href="https://www.nhs.uk/mental-health/advice-for-life-situations-and-events/how-to-help-someone-with-eating-disorder/">«How to help someone with an eating disorder»</a>, en inglés.</li>
+      <li id="n29">Mental Health First Aid Australia, <a href="https://www.mhfa.com.au/wp-content/uploads/2023/12/MHFA_Eating-Disorders-Guidelines.pdf">«Eating Disorders: Mental Health First Aid Guidelines»</a> (2023), en inglés. Recomienda no comentar el peso ni la apariencia, tampoco para felicitar.</li>
+      <li id="n30">Sociedad de Neurología, Psiquiatría y Neurocirugía de Chile, <a href="https://sonepsyn.cl/web/docs/recomendaciones_final.pdf">«Recomendaciones para el diagnóstico y tratamiento de los trastornos de la conducta alimentaria en Chile»</a>. Recomienda devolver la autonomía de manera progresiva, según la etapa y cuando la persona esté en condiciones.</li>
+      <li id="n31">Solmi, M. y otros, <a href="https://doi.org/10.1002/wps.21182">«Outcomes in people with eating disorders: a transdiagnostic and disorder-specific systematic review, meta-analysis and multivariable meta-regression analysis»</a>, <i>World Psychiatry</i> (2024). 88.372 personas. En el total de los estudios se recuperó el 46%. A niños y adolescentes les fue mejor que a los adultos.</li>
+      <li id="n32">Huryk, K., Drury, C. y Loeb, K., <a href="https://doi.org/10.1016/j.eatbeh.2021.101548">«Diseases of affluence? A systematic review of the literature on socioeconomic diversity in eating disorders»</a>, <i>Eating Behaviors</i> (2021).</li>
+      <li id="n33">Granillo, M. T. y otros, <a href="https://doi.org/10.1111/j.1532-7795.2010.00733.x">«Eating disorders among a community-based sample of Chilean female adolescents»</a>, <i>Journal of Research on Adolescence</i> (2011). 420 mujeres adolescentes. Las recomendaciones chilenas describen la muestra como de nivel medio a bajo.</li>
+      <li id="n34">Arancibia-Osorio y Araya-Galleguillos, Universidad de Atacama, <a href="https://doi.org/10.17605/OSF.IO/MTCNV">estudio de los egresos hospitalarios de adolescentes por trastornos alimentarios, 2015 a 2024</a> (2026), con datos del Ministerio de Salud. Fonasa, 77,8%; isapres, 17,7%.</li>
+      <li id="n35">Urzúa, A. y otros, <a href="https://doi.org/10.4067/s0717-75182011000200003">«Prevalencia de riesgo de trastornos alimentarios en adolescentes escolarizados del norte de Chile»</a>, <i>Revista Chilena de Nutrición</i> (2011). 1.429 estudiantes; el 7,4% estaba en riesgo.</li>
+      <li id="n36">Abene, J. y otros, <a href="https://doi.org/10.1002/eat.23956">«Food insecurity and binge eating: a systematic review and meta-analysis»</a>, <i>International Journal of Eating Disorders</i> (2023).</li>
+      <li id="n37">Castañeda, F. y otros, <a href="https://doi.org/10.1186/s40337-024-01104-x">«Facilitators of and barriers to treating patients with eating disorders in Chile»</a>, <i>Journal of Eating Disorders</i> (2024). El costo apareció en el 77,5% de las 40 entrevistas y la ubicación de los servicios, en el 47,5%.</li>
+      <li id="n38">Gillison, F. y otros, <a href="https://doi.org/10.1016/j.ypmed.2016.10.010">«Can it be harmful for parents to talk to their child about their weight? A meta-analysis»</a>, <i>Preventive Medicine</i> (2016). Son 38 estudios de asociación y 4 de intervención. El efecto de hablar de hábitos sin nombrar el peso se midió solo en dos.</li>
+      <li id="n39">Ali, K. y otros, <a href="https://doi.org/10.1002/eat.22598">«Perceived barriers and facilitators towards help-seeking for eating disorders: a systematic review»</a>, <i>International Journal of Eating Disorders</i> (2016). También pesan la vergüenza y no ver la gravedad.</li>
+      <li id="n40">Hart, L., Jorm, A. y Paxton, S., <a href="https://doi.org/10.1186/1471-244x-12-98">«Mental health first aid for eating disorders: pilot evaluation of a training program for the public»</a>, <i>BMC Psychiatry</i> (2012). Estudio piloto, sin grupo de comparación.</li>
+      <li id="n41">Mental Health First Aid Australia, <a href="https://www.mhfa.com.au/wp-content/uploads/2023/12/MHFA_Eating-Disorders-Guidelines.pdf">«Eating Disorders: Mental Health First Aid Guidelines»</a> (2023), en inglés. Los pasos son un resumen nuestro.</li>
+      <li id="n42">Mental Health First Aid Australia, <a href="https://www.mhfa.com.au/wp-content/uploads/2023/12/MHFA_Eating-Disorders-Guidelines.pdf">«Eating Disorders: Mental Health First Aid Guidelines»</a> (2023), en inglés. Sección para padres.</li>
+      <li id="n43">Berry, S. y otros, <a href="https://doi.org/10.1002/erv.3149">«A systematic review and meta-analysis of eating disorder preventative interventions in schools»</a>, <i>European Eating Disorders Review</i> (2024).</li>
+      <li id="n44">Fundación Petra, <a href="https://fundacionpetra.cl/melipilla-impulsa-programa-pionero-de-prevencionde-trastornos-alimentarios-en-escolares/">«Melipilla impulsa programa pionero de prevención de trastornos alimentarios en escolares»</a>.</li>
+      <li id="n45">Universidad Adolfo Ibáñez, <a href="https://www.uai.cl/noticias/psicologia/uai-dicta-programa-unico-en-chile-sobre-prevencion-de-trastornos-alimentarios">«UAI dicta programa único en Chile sobre prevención de trastornos alimentarios»</a>.</li>
+      <li id="n46">Universidad de Concepción, <a href="https://noticias.udec.cl/body-image-program-intervencion-contra-los-estereotipos-corporales-llega-a-la-udec/">«Body Image Program: intervención contra los estereotipos corporales llega a la UdeC»</a> (2023). Ahí se ha hecho con estudiantes y funcionarias de la universidad.</li>
+      <li id="n47">Fundación Petra, <a href="https://fundacionpetra.cl/prevencion-tca/">«Prevención de los TCA»</a>.</li>
+      <li id="n48">Menescal, L. y otros, <a href="https://doi.org/10.1016/j.psycom.2026.100275">«Duration of untreated eating disorders and its impact on outcomes: an updated systematic review»</a>, <i>Psychiatry Research Communications</i> (2026). 21.270 pacientes.</li>
+      <li id="n49">Castañeda, F. y otros, <a href="https://doi.org/10.1186/s40337-024-01104-x">«Facilitators of and barriers to treating patients with eating disorders in Chile»</a>, <i>Journal of Eating Disorders</i> (2024). Mediana de 70 meses y promedio de 91,4.</li>
+      <li id="n50">Castañeda, F. y otros, <a href="https://doi.org/10.1186/s40337-024-01104-x">«Facilitators of and barriers to treating patients with eating disorders in Chile»</a>, <i>Journal of Eating Disorders</i> (2024). 22 pacientes, 10 familiares y 8 profesionales.</li>
+      <li id="n51">Couturier, J., Kimber, M. y Szatmari, P., <a href="https://doi.org/10.1002/eat.22042">«Efficacy of family-based treatment for adolescents with eating disorders: a systematic review and meta-analysis»</a>, <i>International Journal of Eating Disorders</i> (2012). Tres ensayos. Al terminar el tratamiento no había diferencia.</li>
+      <li id="n52">Benedictson, J. y otros, <a href="https://doi.org/10.1002/anzf.70001">«Family-based treatment for adolescent anorexia nervosa: a meta-analysis»</a>, <i>Australian and New Zealand Journal of Family Therapy</i> (2025).</li>
+      <li id="n53">Quiles, Y. y otros, <a href="https://doi.org/10.1002/erv.70078">«Effectiveness of family intervention programs based on the interpersonal cognitive model of anorexia: systematic review and meta-analysis»</a>, <i>European Eating Disorders Review</i> (2026). 15 estudios.</li>
+      <li id="n54">Fox, J., Dean, M. y Whittlesea, A., <a href="https://doi.org/10.1002/cpp.1984">«The experience of caring for or living with an individual with an eating disorder: a meta-synthesis of qualitative studies»</a>, <i>Clinical Psychology &amp; Psychotherapy</i> (2015). 20 estudios.</li>
+      <li id="n55">Neumark-Sztainer, D. y otros, <a href="https://doi.org/10.1001/archpediatrics.2007.9">«Family meals and disordered eating in adolescents: longitudinal findings from Project EAT»</a>, <i>Archives of Pediatrics &amp; Adolescent Medicine</i> (2008).</li>
+      <li id="n56">Sabelli, R. y otros, <a href="https://doi.org/10.1016/j.jand.2025.07.007">«Cross-sectional associations between family dinner frequency and quality, self-directed parental weight talk during meals, and disordered eating behaviors in adolescents»</a>, <i>Journal of the Academy of Nutrition and Dietetics</i> (2025). 2.090 familias de Estados Unidos.</li>
+      <li id="n57">Stice, E. y otros, <a href="https://doi.org/10.1037/0022-006x.76.2.329">«Dissonance and healthy weight eating disorder prevention programs: long-term effects from a randomized efficacy trial»</a>, <i>Journal of Consulting and Clinical Psychology</i> (2008). Comparado con quienes solo respondieron encuestas.</li>
+      <li id="n58">Watson, H. y otros, <a href="https://doi.org/10.1002/eat.22577">«Prevention of eating disorders: a systematic review of randomized, controlled trials»</a>, <i>International Journal of Eating Disorders</i> (2016).</li>
+      <li id="n59">Thai, H. y otros, <a href="https://doi.org/10.1037/ppm0000460">«Reducing social media use improves appearance and weight esteem in youth with emotional distress»</a>, <i>Psychology of Popular Media</i> (2024).</li>
+      <li id="n60">Fortunato, L. y otros, <a href="https://doi.org/10.1007/s40894-026-00285-7">«Relation between social media use and body image concerns and disordered eating in adolescence: a systematic review and meta-analysis»</a>, <i>Adolescent Research Review</i> (2026). 33.086 adolescentes.</li>
+      <li id="n61">Eddy, K. y otros, <a href="https://doi.org/10.4088/jcp.15m10393">«Recovery from anorexia nervosa and bulimia nervosa at 22-year follow-up»</a>, <i>The Journal of Clinical Psychiatry</i> (2016). En la anorexia, 31,4% a los nueve años y 62,8% a los 22. En la bulimia, 68,2% en los dos momentos.</li>
+      <li id="n62">Krug, I. y otros, <a href="https://doi.org/10.1016/j.cpr.2025.102547">metaanálisis de la mortalidad en los trastornos alimentarios</a>, <i>Clinical Psychology Review</i> (2025). En la anorexia es cerca de cinco veces la esperada.</li>
+      <li id="n63">Fundación Petra, <a href="https://fundacionpetra.cl/el-vacio-estadistico-de-los-tca-en-chile/">«El vacío estadístico de los TCA en Chile»</a>.</li>
+      <li id="n64">Sociedad de Neurología, Psiquiatría y Neurocirugía de Chile, <a href="https://sonepsyn.cl/web/docs/recomendaciones_final.pdf">«Recomendaciones para el diagnóstico y tratamiento de los trastornos de la conducta alimentaria en Chile»</a>. Resume los estudios chilenos. El nacional encontró 0,3% en el último año, entre los 12 y los 18 años.</li>
+      <li id="n65">Castañeda, F. y otros, <a href="https://doi.org/10.1186/s40337-024-01104-x">«Facilitators of and barriers to treating patients with eating disorders in Chile»</a>, <i>Journal of Eating Disorders</i> (2024). El 68% tenía seguro privado, frente al 16,9% de la población.</li>
+      <li id="n66">Editorial Forja, <a href="https://www.editorialforja.cl/producto/peso-ciego-testimonio-de-una-madre-frente-a-la-anorexia-de-sus-hijos/">ficha del libro</a>, y <a href="https://www.semanariolocal.cl/?p=31368">reseña en Semanario Local</a> (7 de octubre de 2025).</li>
+      <li id="n67">Sonepsyn, <a href="https://www.sonepsyn.cl/web/libro.php?id=42">ficha del libro</a>, con el índice.</li>
+    </ol>
+  </section>
+</div>
+</main>
+
+
+<style id="guia-css">
+.guia{position:fixed; z-index:20; font-family:var(--f-ui); opacity:0; pointer-events:none; transition:opacity .2s}
+.guia.ver{opacity:1; pointer-events:auto}
+.guia ol{list-style:none; margin:0; padding:0}
+.guia a{display:flex; gap:10px; align-items:baseline; text-decoration:none; color:var(--gris); font:500 14px/1.3 var(--f-ui); padding:7px 0 7px 14px; border-left:3px solid var(--linea)}
+.guia a b{font:400 16px/1 'Anton',Impact,sans-serif; color:inherit; min-width:.8em}
+.guia a:hover{color:var(--negro)}
+.guia a.activo{color:var(--negro); font-weight:700; border-left-color:var(--coral)}
+.guia a.activo b{color:var(--coral)}
+.guia .g-tit{font:italic 400 15px/1.2 var(--f-texto); color:var(--gris); margin:0 0 10px}
+.guia-fila{display:none}
+@media (min-width:1180px){
+  .guia{top:110px; left:max(24px, calc(50% - 340px - 250px)); width:210px; background:var(--crema); padding:16px 16px 12px; border:1px solid var(--linea)}
+}
+@media (max-width:1179px){
+  .guia{top:var(--guia-top,0px); left:0; right:0; background:var(--crema); border-bottom:1px solid var(--linea); box-shadow:0 2px 10px rgba(0,0,0,.06)}
+  .guia .g-tit{display:none}
+  .cab{padding-top:calc(clamp(48px,7vw,96px) + 52px)}
+  .guia-fila{display:flex; align-items:center; gap:4px; padding:0 8px 0 18px; height:52px}
+  .guia-btn{display:flex; align-items:center; gap:10px; flex:1; min-width:0; background:none; border:0; padding:0; font:700 15px/1.2 var(--f-ui); color:var(--negro); text-align:left; cursor:pointer}
+  .guia-btn b{font:400 20px/1 'Anton',Impact,sans-serif; color:var(--coral)}
+  .guia-btn span{overflow:hidden; text-overflow:ellipsis; white-space:nowrap}
+  .guia-btn i{font-style:normal; color:var(--gris); margin-left:auto; transition:transform .2s}
+  .guia.abierta .guia-btn i{transform:rotate(180deg)}
+  .guia-flecha{flex:none; width:40px; height:40px; border:0; background:none; font:700 20px/1 var(--f-ui); color:var(--negro); cursor:pointer}
+  .guia-flecha:disabled{color:var(--linea); cursor:default}
+  .guia ol{display:none; padding:4px 18px 14px}
+  .guia.abierta ol{display:block}
+}
+.parte{scroll-margin-top:72px}
+@media (prefers-reduced-motion:reduce){.guia{transition:none}}
+</style>
+<script>
+(function(){
+  var links=[].slice.call(document.querySelectorAll('.indice ol a'));
+  if(!links.length) return;
+  var items=links.map(function(a,i){return {id:a.getAttribute('href').slice(1), txt:a.textContent, n:i+1}});
+  var nav=document.createElement('nav'); nav.className='guia'; nav.setAttribute('aria-label','Capítulos de este desafío');
+  nav.innerHTML='<div class="guia-fila"><button class="guia-flecha" data-d="-1" aria-label="Capítulo anterior">‹</button><button class="guia-btn" aria-expanded="false"><b></b><span></span><i>▾</i></button><button class="guia-flecha" data-d="1" aria-label="Capítulo siguiente">›</button></div><p class="g-tit">En este desafío</p><ol>'+
+    items.map(function(it){return '<li><a href="#'+it.id+'"><b>'+it.n+'</b>'+it.txt+'</a></li>'}).join('')+'</ol>';
+  document.body.appendChild(nav);
+  var as=[].slice.call(nav.querySelectorAll('ol a')), btn=nav.querySelector('.guia-btn'), actual=0;
+  function ir(i){var el=document.getElementById(items[i].id); if(el) el.scrollIntoView({behavior: matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'}); nav.classList.remove('abierta'); btn.setAttribute('aria-expanded','false');}
+  as.forEach(function(a,i){a.addEventListener('click',function(e){e.preventDefault(); ir(i);})});
+  btn.addEventListener('click',function(){var ab=nav.classList.toggle('abierta'); btn.setAttribute('aria-expanded',ab)});
+  [].forEach.call(nav.querySelectorAll('.guia-flecha'),function(f){f.addEventListener('click',function(){var j=actual+ +f.dataset.d; if(j>=0&&j<items.length) ir(j);})});
+  var indice=document.querySelector('.indice');
+  function marcar(){
+    var y=innerHeight*0.3, k=0;
+    items.forEach(function(it,i){var el=document.getElementById(it.id); if(el && el.getBoundingClientRect().top<=y) k=i;});
+    actual=k;
+    as.forEach(function(a,i){a.classList.toggle('activo',i===k); if(i===k) a.setAttribute('aria-current','true'); else a.removeAttribute('aria-current');});
+    btn.querySelector('b').textContent=items[k].n; btn.querySelector('span').textContent=items[k].txt;
+    var fl=nav.querySelectorAll('.guia-flecha'); fl[0].disabled=k===0; fl[1].disabled=k===items.length-1;
+    var r=indice.getBoundingClientRect(); var notas=document.getElementById('notas');
+    var fin=notas && notas.getBoundingClientRect().top<innerHeight*0.5;
+    var mg=document.querySelector('.migas'); nav.style.setProperty('--guia-top', (mg ? Math.max(0, Math.round(mg.getBoundingClientRect().bottom)) : 0)+'px');
+    var movil=matchMedia('(max-width:1179px)').matches; /* en móvil la barra se ve desde el inicio */
+    nav.classList.toggle('ver', (movil || r.bottom<0) && !fin);
+    if(!nav.classList.contains('ver')) nav.classList.remove('abierta');
+  }
+  addEventListener('scroll',marcar,{passive:true}); addEventListener('resize',marcar); marcar();
+})();
+</script>
+<script src="../js/datos/areas.js?v=44"></script>
+<script src="../js/menu.js?v=5" data-base="../"></script>
+</body>
+</html>
