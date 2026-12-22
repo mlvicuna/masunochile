@@ -662,5 +662,52 @@ window.ORGS_DESAFIOS = {
    "url": "https://www.juntoalbarrio.cl/hazte-parte/",
    "dom": "juntoalbarrio.cl"
   }
+ ],
+ "violencia-colegios": [
+  {
+   "n": "Fundación Volando en V",
+   "url": "https://volandoenv.cl",
+   "dom": "volandoenv.cl"
+  },
+  {
+   "n": "Fundación Valientes",
+   "url": "https://www.fundacionvalientes.org",
+   "dom": "fundacionvalientes.org"
+  },
+  {
+   "n": "ISME, Universidad de los Andes",
+   "url": "https://www.ismeuandes.cl",
+   "dom": "ismeuandes.cl"
+  },
+  {
+   "n": "Centro de Investigación para la Educación Inclusiva",
+   "url": "https://eduinclusiva.cl",
+   "dom": "eduinclusiva.cl"
+  },
+  {
+   "n": "Valoras UC",
+   "url": "https://valoras.uc.cl",
+   "dom": "valoras.uc.cl"
+  },
+  {
+   "n": "Fundación Todo Mejora",
+   "url": "https://todomejora.org",
+   "dom": "todomejora.org"
+  },
+  {
+   "n": "Fundación Semilla",
+   "url": "https://www.fundacionsemilla.cl",
+   "dom": "fundacionsemilla.cl"
+  },
+  {
+   "n": "Fundación Trabün",
+   "url": "https://www.fundaciontrabun.cl",
+   "dom": "fundaciontrabun.cl"
+  },
+  {
+   "n": "Grupo Educar",
+   "url": "https://www.grupoeducar.cl",
+   "dom": "grupoeducar.cl"
+  }
  ]
 };

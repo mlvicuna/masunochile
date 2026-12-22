@@ -241,6 +241,22 @@ window.ACCIONES = [
   "url": "desafio/proyecto-de-vida.html#hacer-3"
  },
  {
+  "tema": "violencia-colegios",
+  "n": 1,
+  "donde": "Unas pocas tardes al año, en el colegio de tus hijos o nietos",
+  "t": "Participar como apoderado en las reuniones y formaciones del programa contra el acoso",
+  "r": "Los programas contra el acoso que incluyen a las familias logran bajarlo un poco: así lo muestra una revisión de 22 estudios con más de 212 mil estudiantes.",
+  "url": "desafio/violencia-colegios.html#hacer-1"
+ },
+ {
+  "tema": "violencia-colegios",
+  "n": 2,
+  "donde": "Con otros apoderados, durante un año escolar",
+  "t": "Proponer en el colegio un programa contra el acoso escolar que enseñe a los testigos a defender",
+  "r": "Una revisión de 100 evaluaciones encontró que estos programas reducen el acoso: cerca de 20% menos estudiantes que agreden y 15% menos que lo sufren.",
+  "url": "desafio/violencia-colegios.html#hacer-2"
+ },
+ {
   "tema": "convivencia-escolar",
   "n": 1,
   "donde": "Una mañana, en un liceo de un barrio vulnerable",
