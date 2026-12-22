@@ -1585,5 +1585,52 @@ window.ORGS_DESAFIOS = {
    "url": "https://fundacionemplea.cl/",
    "dom": "fundacionemplea.cl"
   }
+ ],
+ "violencia": [
+  {
+   "n": "Fundación Antonia",
+   "url": "https://www.fundacionantonia.org/",
+   "dom": "fundacionantonia.org"
+  },
+  {
+   "n": "Fundación Cicatrices",
+   "url": "https://fundacioncicatrices.cl/",
+   "dom": "fundacioncicatrices.cl"
+  },
+  {
+   "n": "Fundación No Me Olvides",
+   "url": "https://www.fundacionnomeolvides.cl/",
+   "dom": "fundacionnomeolvides.cl"
+  },
+  {
+   "n": "Centro CIVIS",
+   "url": "https://centrocivis.cl/",
+   "dom": "centrocivis.cl"
+  },
+  {
+   "n": "Fundación Honra",
+   "url": "https://fundacionhonra.cl/",
+   "dom": "fundacionhonra.cl"
+  },
+  {
+   "n": "Corporación La Morada",
+   "url": "https://corporacionlamorada.cl/",
+   "dom": "corporacionlamorada.cl"
+  },
+  {
+   "n": "Fundación PRODEMU",
+   "url": "https://www.prodemu.cl/",
+   "dom": "prodemu.cl"
+  },
+  {
+   "n": "Fundación para la Confianza",
+   "url": "https://www.paralaconfianza.org/",
+   "dom": "paralaconfianza.org"
+  },
+  {
+   "n": "Programa Apoyo a Víctimas",
+   "url": "https://www.apoyovictimas.cl/",
+   "dom": "apoyovictimas.cl"
+  }
  ]
 };

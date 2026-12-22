@@ -735,5 +735,21 @@ window.ACCIONES = [
   "t": "Dar trabajo a quien está saliendo de la calle, a través de un programa que lo acompaña",
   "r": "Ramón tiene 54 años y vive bajo un puente en Quinta Normal. «Quiero trabajar, aunque sea por el mínimo, y cambiar mi vida», dice.",
   "url": "desafio/calle-vivienda.html#hacer-3"
+ },
+ {
+  "tema": "violencia",
+  "n": 1,
+  "donde": "En tu casa, en el trabajo y en la calle, todos los días",
+  "t": "Ser ejemplo en el trato con los demás: mantener la calma, tratar con respeto a todos y respetar la fila y las normas de convivencia",
+  "r": "El trato se contagia. En tres estudios, quien recibía una grosería pasaba a tratar peor a los siguientes, y bastaba con una sola vez. También ocurre al revés. Al reunir 88 estudios, ver a alguien ayudar hizo que otros ayudaran más.",
+  "url": "desafio/violencia.html#hacer-1"
+ },
+ {
+  "tema": "violencia",
+  "n": 2,
+  "donde": "Unas horas a la semana, durante varios meses",
+  "t": "Ser voluntario en una organización que acompaña a víctimas",
+  "r": "En Melbourne, unas madres sin formación profesional recibieron cinco días de preparación y el apoyo permanente de un equipo. Después acompañaron hasta por un año a otras madres que vivían violencia o estaban en riesgo.",
+  "url": "desafio/violencia.html#hacer-2"
  }
 ];
