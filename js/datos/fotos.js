@@ -97,7 +97,7 @@
     'emprendedores': [U('1753351052363-53ce102830eb', '50% 35%', 'Una mujer en el café que abrió')],
     'cohesion': [U('1660847426374-d0bbab07e1f0', '50% 30%', 'Tres jóvenes conversan y se ríen al aire libre')],
     'migrantes': [U('1534818113099-dbe2b2e800ae', '50% 35%', 'Una mujer joven y una niña se abrazan y sonríen')],
-    'indigenas': [U('1635894452975-a74dffebc0d0', '50% 50%', 'Mujeres con ropa tradicional andina')],
+    'indigenas': [U('1578314874366-1975eac6e32a', '50% 50%', 'Manos tejiendo a telar una tela de colores')],
     'reinsercion': [P('11839979', '50% 40%', 'Manos que escriben en un cuaderno')],
     'violencia': [U('1609703244163-8a9b0056e2a3', '50% 35%', 'Una mujer joven, seria, mira a la cámara')],
     'incendios': [P('19894924', '50% 45%', 'Un carro de bomberos frente a un incendio en Linares')],

@@ -199,5 +199,12 @@ window.RELACIONADOS = {
   "convivencia-escolar",
   "redes-de-cuidado",
   "empleo"
+ ],
+ "indigenas": [
+  "cohesion",
+  "migrantes",
+  "convivencia-escolar",
+  "pobreza-infantil",
+  "leer-comprender"
  ]
 };
