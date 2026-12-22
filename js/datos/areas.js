@@ -59,7 +59,7 @@ window.TEMAS_LISTA = [
   {id:'empleo', n:'Capacitación y empleo', areas:['trabajo','ninez','mayores','inclusion','seguridad'], listo:true, d:'Buscar trabajo cuesta más a los jóvenes, a los mayores de 50 y a quien vuelve después de una pausa.'},
   {id:'emprendedores', n:'Emprendedores', areas:['trabajo','inclusion'], listo:true, d:'Pequeños negocios que sostienen a familias y barrios.'},
   {id:'buen-trato-trabajo', n:'Buen trato en el trabajo', areas:['trabajo','salud','inclusion','cuidados'], d:'Acoso laboral, salud mental y cómo conciliar trabajo y cuidados, desde lo que puede hacer un compañero.', listo:true},
-  {id:'fin-de-mes', n:'Llegar a fin de mes', areas:['trabajo','ninez','ambiente'], d:'Hogares donde no alcanza la comida y deudas que ahogan.'},
+  {id:'fin-de-mes', n:'Llegar a fin de mes', areas:['trabajo','ninez','ambiente'], listo:true, d:'Hogares donde no alcanza la comida, deudas que crecen y vergüenza de pedir ayuda.'},
   {id:'calle-vivienda', n:'Calle y vivienda', areas:['trabajo','salud','ninez','inclusion'], d:'Personas en situación de calle, campamentos y familias allegadas.'},
   {id:'violencia', n:'Violencia y apoyo a víctimas', areas:['seguridad','ninez','inclusion'], d:'Acompañar a quienes sufren violencia para que salgan adelante.'},
   {id:'reinsercion', n:'Reinserción', areas:['seguridad','ninez','trabajo'], d:'Una segunda oportunidad después de la cárcel.'},

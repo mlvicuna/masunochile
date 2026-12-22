@@ -274,5 +274,13 @@ window.RELACIONADOS = {
   "cuidar-a-quien-cuida",
   "migrantes",
   "cohesion"
+ ],
+ "fin-de-mes": [
+  "pobreza-infantil",
+  "empleo",
+  "emprendedores",
+  "calle-vivienda",
+  "soledad-mayores",
+  "estigma"
  ]
 };

@@ -96,6 +96,7 @@
     'trato-digno': [U('1772723246506-6fd0892fbb9a', '50% 25%', 'Dos amigas sonríen apoyadas una en la otra')],
     'calle-vivienda': [U('1610396453031-c64b629c4b58', '50% 45%', 'Un hombre en situación de calle sentado en la vereda')],
     'empleo': [U('1769353086138-19ee65291a04', '50% 40%', 'Un hombre trabaja en su taller')],
+    'fin-de-mes': [U('1710092784814-4a6f158913b8', '50% 0%', 'Una mujer le entrega un plato de comida a otra')],
     'emprendedores': [U('1543746664-014668858688', '50% 60%', 'Dos mujeres junto a un puesto de frutas y verduras')],
     'cohesion': [U('1660847426374-d0bbab07e1f0', '50% 30%', 'Tres jóvenes conversan y se ríen al aire libre')],
     'migrantes': [U('1534818113099-dbe2b2e800ae', '50% 35%', 'Una mujer joven y una niña se abrazan y sonríen')],
