@@ -301,7 +301,7 @@ window.ACCIONES = [
   "n": 3,
   "donde": "Con tu trabajo, tu junta de vecinos o tu comunidad",
   "t": "Organizar con tu trabajo o tu comunidad un programa de tutores de lectura",
-  "r": "Aquí la evidencia es más débil, y conviene decirlo. Hay ensayos de programas organizados con voluntarios que funcionaron, pero solo cuando tenían material preparado, un coordinador y tutores estables.",
+  "r": "Aquí la evidencia es más débil. Hay ensayos de programas organizados con voluntarios que funcionaron, pero solo cuando tenían material preparado, un coordinador y tutores estables.",
   "url": "desafio/leer-comprender.html#hacer-3"
  },
  {
@@ -317,7 +317,7 @@ window.ACCIONES = [
   "n": 2,
   "donde": "En tu lugar de trabajo",
   "t": "Proponer en tu trabajo horarios flexibles para quienes estudian para terminar el colegio",
-  "r": "Aquí la evidencia es más débil, y conviene decirlo. Sabemos que el horario es la principal barrera: en Europa, el 39,6% de los adultos que querían estudiar y no pudieron lo atribuye a que no le calzaban los horarios.",
+  "r": "Aquí la evidencia es más débil. Sabemos que el horario es la principal barrera: en Europa, el 39,6% de los adultos que querían estudiar y no pudieron lo atribuye a que no le calzaban los horarios.",
   "url": "desafio/nivelacion.html#hacer-2"
  },
  {
@@ -557,7 +557,7 @@ window.ACCIONES = [
   "n": 1,
   "donde": "Con alguien de tu barrio o de tu trabajo, una vez a la semana",
   "t": "Preguntarle a quien cuida cómo puedes ayudarle, y ofrecerle una ayuda concreta",
-  "r": "Conviene decirlo desde el principio: el respaldo de esta acción es débil. Lo que se sabe es que quienes se sienten acompañadas viven con menos sobrecarga, pero la cantidad de ayuda que reciben casi no hace diferencia.",
+  "r": "El respaldo de esta acción es débil. Lo que se sabe es que quienes se sienten acompañadas viven con menos sobrecarga, pero la cantidad de ayuda que reciben casi no hace diferencia.",
   "url": "desafio/cuidar-a-quien-cuida.html#hacer-1"
  },
  {
