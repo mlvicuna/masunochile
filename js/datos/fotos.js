@@ -65,6 +65,9 @@
       P('37021101', '50% 45%', 'Estudiantes conversan sentados en una escalera'),
       U('1615657713461-8c4226108a8d', '50% 35%', 'Un joven escucha con atención a una mujer adulta que le habla')
     ],
+    'violencia-colegios': [
+      U('1552869094-903012a0c862', '50% 62%', 'Tres compañeras con mochila se encuentran camino a casa y una le tiende la mano a otra')
+    ],
     'proteccion-infancia': [
       P('7282773', '50% 30%', 'Una madre sostiene a su hijo en brazos'),
       U('1568295448224-f5c0aad9ddc4', '50% 30%', 'Una abuela abraza a una guagua dormida'),

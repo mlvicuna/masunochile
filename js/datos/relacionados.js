@@ -124,5 +124,13 @@ window.RELACIONADOS = {
   "proteccion-mayores",
   "primera-infancia",
   "pobreza-infantil"
+ ],
+ "violencia-colegios": [
+  "convivencia-escolar",
+  "pantallas",
+  "salud-mental-jovenes",
+  "proteccion-infancia",
+  "pobreza-infantil",
+  "riesgos-adolescencia"
  ]
 };
