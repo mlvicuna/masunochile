@@ -35,7 +35,8 @@ window.RELACIONADOS = {
   "salud-mental-jovenes",
   "neurodivergencias",
   "violencia-colegios",
-  "leer-comprender"
+  "leer-comprender",
+  "trastornos-alimentarios"
  ],
  "salud-mental-jovenes": [
   "pantallas",
@@ -133,7 +134,8 @@ window.RELACIONADOS = {
   "salud-mental-jovenes",
   "proteccion-infancia",
   "pobreza-infantil",
-  "riesgos-adolescencia"
+  "riesgos-adolescencia",
+  "trastornos-alimentarios"
  ],
  "suicidio": [
   "estigma",
@@ -141,7 +143,8 @@ window.RELACIONADOS = {
   "soledad-mayores",
   "cuidar-a-quien-cuida",
   "adicciones",
-  "redes-de-cuidado"
+  "redes-de-cuidado",
+  "trastornos-alimentarios"
  ],
  "estigma": [
   "salud-mental-jovenes",
@@ -179,7 +182,8 @@ window.RELACIONADOS = {
   "cuidar-a-quien-cuida",
   "pobreza-infantil",
   "convivencia-escolar",
-  "duelo"
+  "duelo",
+  "trastornos-alimentarios"
  ],
  "alimentacion": [
   "pobreza-infantil",
