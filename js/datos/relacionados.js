@@ -290,5 +290,13 @@ window.RELACIONADOS = {
   "pobreza-infantil",
   "migrantes",
   "empleo"
+ ],
+ "violencia": [
+  "proteccion-infancia",
+  "riesgos-adolescencia",
+  "proteccion-mayores",
+  "fin-de-mes",
+  "estigma",
+  "cohesion"
  ]
 };
