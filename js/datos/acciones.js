@@ -425,6 +425,22 @@ window.ACCIONES = [
   "url": "desafio/donacion.html#hacer-3"
  },
  {
+  "tema": "ninos-hospitalizados",
+  "n": 1,
+  "donde": "Una mañana, dos o tres veces al año",
+  "t": "Donar sangre o plaquetas para niños en tratamiento",
+  "r": "La quimioterapia frena por un tiempo la fábrica de sangre del cuerpo. Un niño con leucemia aguda necesita en promedio 8 transfusiones de glóbulos rojos y 25 de plaquetas, que son las que detienen las hemorragias.",
+  "url": "desafio/ninos-hospitalizados.html#hacer-1"
+ },
+ {
+  "tema": "ninos-hospitalizados",
+  "n": 2,
+  "donde": "Un par de horas a la semana, durante un año",
+  "t": "Ser voluntario de acompañamiento y juego con niños hospitalizados",
+  "r": "En un ensayo con 81 niños de cuidados intensivos, media hora de cuento bajó el dolor y la hormona del estrés más que media hora de adivinanzas con la misma persona.",
+  "url": "desafio/ninos-hospitalizados.html#hacer-2"
+ },
+ {
   "tema": "cuidar-a-quien-cuida",
   "n": 1,
   "donde": "Con alguien de tu barrio o de tu trabajo, una vez a la semana",

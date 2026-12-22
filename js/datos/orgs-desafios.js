@@ -934,5 +934,52 @@ window.ORGS_DESAFIOS = {
    "url": "https://www.sociedaddetrasplante.cl",
    "dom": "sociedaddetrasplante.cl"
   }
+ ],
+ "ninos-hospitalizados": [
+  {
+   "n": "COAR",
+   "url": "https://coar.cl",
+   "dom": "coar.cl"
+  },
+  {
+   "n": "Fundación Casa Familia",
+   "url": "https://www.casafamilia.cl",
+   "dom": "casafamilia.cl"
+  },
+  {
+   "n": "Casa Ronald McDonald Chile",
+   "url": "https://casaronaldmcdonald.cl",
+   "dom": "casaronaldmcdonald.cl"
+  },
+  {
+   "n": "Fundación Guillermo Luksic Craig",
+   "url": "https://fundacionglc.cl",
+   "dom": "fundacionglc.cl"
+  },
+  {
+   "n": "Fundación La Familia de María",
+   "url": "https://familiademaria.cl",
+   "dom": "familiademaria.cl"
+  },
+  {
+   "n": "Fundación Nuestros Hijos",
+   "url": "https://fnh.cl",
+   "dom": "fnh.cl"
+  },
+  {
+   "n": "CONILE",
+   "url": "https://www.conile.cl",
+   "dom": "conile.cl"
+  },
+  {
+   "n": "Fundación Giracuentos",
+   "url": "https://giracuentos.cl",
+   "dom": "giracuentos.cl"
+  },
+  {
+   "n": "Fundación DKMS Chile",
+   "url": "https://www.dkms.cl",
+   "dom": "dkms.cl"
+  }
  ]
 };
