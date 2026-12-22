@@ -56,7 +56,7 @@ window.TEMAS_LISTA = [
   {id:'neurodivergencias', n:'Neurodivergencias', areas:['inclusion','educacion','ninez'], d:'Autismo, TDAH y otras formas de aprender, en todas las edades.', listo:true},
   {id:'cuidar-a-quien-cuida', n:'Cuidar a quien cuida', areas:['cuidados','mayores','inclusion','ninez'], d:'Quienes cuidan a un familiar, muchas veces sin descanso.', listo:true},
   {id:'redes-de-cuidado', n:'Redes de cuidado', areas:['cuidados','mayores','ninez'], d:'Vecinos y comunidades que se organizan para cuidar.', listo:true},
-  {id:'empleo', n:'Capacitación y empleo', areas:['trabajo','ninez','mayores','inclusion','seguridad'], d:'Aprender un oficio y encontrar una primera oportunidad.'},
+  {id:'empleo', n:'Capacitación y empleo', areas:['trabajo','ninez','mayores','inclusion','seguridad'], listo:true, d:'Buscar trabajo cuesta más a los jóvenes, a los mayores de 50 y a quien vuelve después de una pausa.'},
   {id:'emprendedores', n:'Emprendedores', areas:['trabajo','inclusion'], d:'Pequeños negocios que sostienen a familias y barrios.'},
   {id:'buen-trato-trabajo', n:'Buen trato en el trabajo', areas:['trabajo','salud','inclusion','cuidados'], d:'Acoso laboral, salud mental y cómo conciliar trabajo y cuidados, desde lo que puede hacer un compañero.', listo:true},
   {id:'fin-de-mes', n:'Llegar a fin de mes', areas:['trabajo','ninez','ambiente'], d:'Hogares donde no alcanza la comida y deudas que ahogan.'},

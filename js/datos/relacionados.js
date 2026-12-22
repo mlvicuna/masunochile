@@ -257,5 +257,13 @@ window.RELACIONADOS = {
   "edadismo",
   "migrantes",
   "neurodivergencias"
+ ],
+ "empleo": [
+  "proyecto-de-vida",
+  "nivelacion",
+  "edadismo",
+  "migrantes",
+  "buen-trato-trabajo",
+  "reinsercion"
  ]
 };
