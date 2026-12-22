@@ -627,9 +627,17 @@ window.ACCIONES = [
  {
   "tema": "buen-trato-trabajo",
   "n": 2,
+  "donde": "En tu trabajo, una vez al mes",
+  "t": "Cubrir a un compañero que cuida a alguien, y ofrecerlo antes de que lo pida",
+  "r": "Una hora cubierta puede ser el control médico de una mamá o la reunión del colegio de un hijo.",
+  "url": "desafio/buen-trato.html#hacer-2"
+ },
+ {
+  "tema": "buen-trato-trabajo",
+  "n": 3,
   "donde": "Con tu equipo, durante unos seis meses",
   "t": "Proponer en tu trabajo un programa de buen trato para los equipos",
   "r": "El programa más estudiado acompaña a cada equipo durante unos seis meses para que defina cómo se quiere tratar.",
-  "url": "desafio/buen-trato.html#hacer-2"
+  "url": "desafio/buen-trato.html#hacer-3"
  }
 ];
