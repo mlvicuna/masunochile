@@ -1,0 +1,458 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Niños hospitalizados y enfermedades graves · Minga Social</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@500;600;700;800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+<style>
+:root{--coral:#F0503A; --oscuro:#123F2B; --negro:#151515; --crema:#FBF6EC; --lila:#B8A4F2; --helecho:#70B865; --gris:#5b5750; --coral-txt:#B8321D; --linea:#e4dccb;
+  --f-ui:'Archivo',system-ui,sans-serif; --f-texto:'Source Serif 4',Georgia,serif}
+*{box-sizing:border-box}
+body{margin:0; background:var(--crema); color:var(--negro); font:400 20px/1.65 var(--f-texto); -webkit-font-smoothing:antialiased}
+a{color:inherit}
+.barra{display:flex; align-items:center; justify-content:space-between; padding:18px clamp(20px,4vw,48px); border-bottom:1px solid var(--linea)}
+.marca{font:400 24px/1 'Anton',sans-serif; color:var(--coral); letter-spacing:.02em; text-transform:uppercase; text-decoration:none}
+.nav{display:flex; gap:24px; font:600 15px/1 var(--f-ui)}
+.nav a{text-decoration:none}
+.col{max-width:680px; margin:0 auto; padding:0 22px}
+.cab{padding-top:clamp(48px,7vw,96px); padding-bottom:36px}
+.ruta{font:600 14px/1.4 var(--f-ui); color:var(--gris); margin:0 0 22px}
+.ruta a{text-decoration:none; color:var(--oscuro)}
+h1{font:800 clamp(38px,5.2vw,60px)/1.05 var(--f-ui); letter-spacing:-.025em; margin:0 0 26px; text-wrap:balance}
+.ir{margin:4px 0 14px}
+.ir a{display:inline-flex; align-items:center; gap:18px; padding:10px 10px 10px 24px; background:var(--coral); color:var(--negro); border-radius:999px; text-decoration:none; transition:transform .25s cubic-bezier(.16,1,.3,1), background .2s}
+.ir-txt{display:flex; flex-direction:column; line-height:1.15}
+.ir-txt em{font:italic 400 17px/1.15 var(--f-texto)}
+.ir-txt b{font:800 19px/1.15 var(--f-ui); letter-spacing:-.01em}
+.ir-flecha{display:grid; place-items:center; width:46px; height:46px; border-radius:50%; background:var(--negro); color:#fff; flex:none; transition:transform .25s cubic-bezier(.16,1,.3,1)}
+.ir-flecha svg{width:20px; height:20px; fill:none; stroke:currentColor; stroke-width:2.2; stroke-linecap:round; stroke-linejoin:round}
+.ir a:hover{transform:translateY(-2px); background:#F26A55}
+.ir a:hover .ir-flecha{transform:translateY(3px)}
+.ir a:focus-visible{outline:3px solid var(--negro); outline-offset:3px}
+@media (prefers-reduced-motion:reduce){.ir a,.ir-flecha{transition:none}}
+.entrada{font:400 clamp(21px,2vw,24px)/1.5 var(--f-texto); color:#2b2824; margin:0 0 28px}
+.meta{font:500 14px/1.5 var(--f-ui); color:var(--gris); margin:0; padding-top:18px; border-top:1px solid var(--linea)}
+figure.foto{margin:0 auto 12px; max-width:1100px; padding:0 22px}
+figure.foto img{width:100%; aspect-ratio:16/8; object-fit:cover; display:block}
+figure.foto figcaption{font:500 14px/1.5 var(--f-ui); color:var(--gris); margin-top:10px}
+.indice{margin:56px 0 8px; padding:22px 0; border-top:2px solid var(--negro); border-bottom:1px solid var(--linea); font:600 16px/1.5 var(--f-ui)}
+.indice p{margin:0 0 10px; font:italic 400 18px/1.2 var(--f-texto); color:var(--gris)}
+.indice ol{margin:0; padding-left:22px}
+.indice a{text-decoration:none}
+.indice a:hover{text-decoration:underline}
+section.parte{padding-top:64px}
+h2{font:700 clamp(27px,3vw,34px)/1.15 var(--f-ui); letter-spacing:-.02em; margin:0 0 22px; text-wrap:balance}
+h2:has(.n){display:flex; align-items:center; gap:.42em; font-size:clamp(30px,3.6vw,42px); line-height:1.08}
+h2 .n{flex:none; font:400 1.5em/1 'Anton',Impact,sans-serif; color:var(--coral); letter-spacing:0; padding-right:.36em; border-right:3px solid currentColor}
+h3{font:700 21px/1.3 var(--f-ui); letter-spacing:-.01em; margin:40px 0 10px}
+p{margin:0 0 22px}
+sup a{font:700 12px/1 var(--f-ui); color:var(--coral-txt); text-decoration:none; padding:0 1px}
+.grafico{margin:34px 0 34px; padding:24px 0; border-top:1px solid var(--linea); border-bottom:1px solid var(--linea)}
+.grafico h3{font:700 16px/1.35 var(--f-ui); margin:0 0 18px}
+.barras{display:grid; grid-template-columns:repeat(4,1fr); gap:18px; align-items:end; height:210px}
+.barras div{display:flex; flex-direction:column; justify-content:flex-end; height:calc(100% - 78px)}
+.barras span{display:block; flex:none; background:var(--coral); opacity:.45}
+.barras div:last-child span{opacity:1}
+.barras.tres{grid-template-columns:repeat(3,1fr); max-width:560px}
+.barras.dos{grid-template-columns:repeat(2,1fr); max-width:460px}
+.barras b{font:700 26px/1 var(--f-ui); margin-bottom:8px}
+.barras i{font:500 14px/1.25 var(--f-ui); font-style:normal; color:var(--gris); margin-top:8px; height:2.5em; flex:none}
+.grafico small{display:block; font:500 13px/1.45 var(--f-ui); color:var(--gris); margin-top:16px}
+blockquote{margin:40px 0; padding:0 0 0 24px; border-left:3px solid var(--coral)}
+blockquote p{font:400 italic 24px/1.45 var(--f-texto); margin:0 0 12px}
+blockquote footer{font:500 14px/1.45 var(--f-ui); color:var(--gris)}
+.tuyo{background:var(--oscuro); color:#fff; margin-top:72px; padding:clamp(56px,7vw,88px) 0}
+.tuyo h2 .n{color:var(--helecho)}
+.tuyo p{color:#eef2ee}
+.tuyo blockquote{border-left-color:var(--helecho)}
+.tuyo blockquote p{color:#fff}
+.tuyo blockquote footer{color:#fff}
+.tuyo sup a{color:var(--helecho)}
+.preguntas{list-style:none; margin:40px 0 0; padding:0; border-top:1px solid rgba(255,255,255,.2)}
+.preguntas li{font:600 clamp(22px,2.4vw,27px)/1.35 var(--f-ui); letter-spacing:-.01em; padding:22px 0; border-bottom:1px solid rgba(255,255,255,.2)}
+.circulos{margin-top:8px}
+.circulos{position:relative}
+.circulos{--col:64px}
+.circulo{position:relative; display:grid; grid-template-columns:var(--col) 1fr; column-gap:22px; padding:0 0 40px}
+.circulo>*{grid-column:2}
+.circulo::before{content:""; grid-column:1; grid-row:1 / span 9; justify-self:center; align-self:start; margin-top:2px; width:var(--d,16px); height:var(--d,16px); border-radius:50%; border:2px solid var(--coral); background:var(--crema); position:relative; z-index:1}
+.circulo:not(:last-child)::after{content:""; position:absolute; left:calc(var(--col) / 2 - 1px); top:calc(var(--d,16px) + 4px); bottom:0; width:2px; background:var(--linea)}
+.circulo:nth-child(1){--d:14px}.circulo:nth-child(2){--d:22px}.circulo:nth-child(3){--d:30px}.circulo:nth-child(4){--d:38px}.circulo:nth-child(5){--d:46px}.circulo:nth-child(6){--d:54px}.circulo:nth-child(n+7){--d:60px}
+.circulo:last-child::before{background:var(--coral)}
+@media (max-width:600px){.circulos{--col:40px}.circulo{column-gap:12px}.circulo:nth-child(n+4){--d:34px}}
+.circulo .donde{font:italic 400 18px/1.2 var(--f-texto); color:var(--coral-txt); margin:0 0 6px}
+.circulo h3{margin:0 0 10px; font-size:24px}
+.circulo p:last-child{margin-bottom:0}
+.org{display:flex; gap:10px; flex-wrap:wrap; margin-top:16px}
+.org a{font:600 15px/1 var(--f-ui); border:1.5px solid var(--negro); border-radius:999px; padding:10px 16px; text-decoration:none}
+.nosabe{background:#f3ecdd; padding:30px 28px; margin-top:28px}
+.nosabe p:last-child{margin:0}
+.profundizar{margin-top:72px}
+.profundizar h3.sub{font:italic 400 22px/1.2 var(--f-texto); color:var(--negro); margin:44px 0 4px; padding-bottom:10px; border-bottom:1px solid var(--linea)}
+.recurso{padding:24px 0; border-bottom:1px solid var(--linea)}
+.recurso:first-of-type{border-top:2px solid var(--negro)}
+.recurso .tipo{font:600 14px/1.4 var(--f-ui); color:var(--gris); margin:0 0 6px}
+.recurso h3{font:700 20px/1.3 var(--f-ui); letter-spacing:-.01em; margin:0 0 4px}
+.recurso h3 a{text-decoration:none} .recurso h3 a:hover{text-decoration:underline}
+.recurso .autor{font:500 15px/1.4 var(--f-ui); margin:0 0 10px}
+.recurso p.r{font-size:18px; margin:0}
+.orgs{margin-top:20px; display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px}
+.orgs a{display:flex; flex-direction:column; gap:12px; padding:22px 22px 20px; background:#fff; border:1px solid var(--linea); border-top:3px solid var(--oscuro); text-decoration:none; color:inherit; transition:border-color .2s}
+.orgs img{width:48px; height:48px; border-radius:50%; background:#fff; border:1px solid var(--linea); padding:9px; flex:none}
+.orgs a>div{display:flex; flex-direction:column; flex:1}
+.orgs h3{font:700 19px/1.25 var(--f-ui); margin:0 0 6px}
+.orgs p{font-size:17px; line-height:1.45; margin:0 0 14px; flex:1}
+.orgs span{font:600 14px/1 var(--f-ui); color:var(--coral-txt)}
+.orgs a:hover{border-top-color:var(--coral)}
+.orgs a:hover h4{text-decoration:underline}
+.orgs a:focus-visible{outline:3px solid var(--coral); outline-offset:2px}
+@media (max-width:560px){.orgs{grid-template-columns:1fr}}
+.buscar-orgs{display:flex; align-items:center; justify-content:space-between; gap:18px; margin-top:16px; padding:22px 24px; background:var(--oscuro); color:#fff; text-decoration:none}
+.buscar-orgs b{display:block; font:700 20px/1.25 var(--f-ui); margin-bottom:4px}
+.buscar-orgs span{display:block; font:500 16px/1.4 var(--f-ui); color:#d9e6dc}
+.buscar-orgs i{font:700 26px/1 var(--f-ui); font-style:normal; flex:none}
+.buscar-orgs:hover b{text-decoration:underline}
+.buscar-orgs:focus-visible{outline:3px solid var(--coral); outline-offset:2px}
+
+.video{position:relative; aspect-ratio:16/9; background:#000; margin:0 0 16px}
+.video iframe{position:absolute; inset:0; width:100%; height:100%; border:0}
+.recurso.lectura{display:flex; gap:20px; align-items:flex-start}
+.mini{flex:none; width:120px; height:90px; object-fit:cover; border:1px solid var(--linea); background:#fff; display:block}
+.mini.tipo-txt{display:flex; flex-direction:column; justify-content:space-between; padding:10px; font:700 13px/1.2 var(--f-ui); color:#fff; text-decoration:none}
+.mini.tipo-txt small{font:600 11px/1.2 var(--f-ui); opacity:.85}
+@media (max-width:640px){.mini{width:88px; height:68px}}
+.ayuda{font:500 16px/1.5 var(--f-ui); border-top:2px solid var(--negro); padding-top:20px; margin-top:64px}
+.ayuda b{font-weight:700}
+.ayuda p{margin:0 0 8px}
+.notas{font:400 15px/1.55 var(--f-ui); color:#3a3631; margin-top:56px; padding:28px 0 96px; border-top:1px solid var(--linea)}
+.notas h2{font-size:20px; margin-bottom:16px}
+.notas ol{padding-left:22px; margin:0}
+.notas li{margin-bottom:8px}
+@media (max-width:640px){body{font-size:18px} .nav{gap:16px; font-size:14px} .nav .nb{display:none} .barra{flex-wrap:wrap; row-gap:12px} .nav{width:100%; justify-content:space-between} figure.foto{padding:0} figure.foto figcaption{padding:0 22px} .barras{height:180px; margin-bottom:40px}}
+
+.relacionados{margin:56px 0 0; padding:22px 0 18px; border-top:2px solid var(--negro)}
+.relacionados+.indice{margin-top:28px}
+.relacionados p{margin:0 0 10px; font:italic 400 18px/1.2 var(--f-texto); color:var(--gris)}
+.relacionados ul{list-style:none; margin:0; padding:0; columns:2; column-gap:28px}
+.relacionados li{font:600 16px/1.35 var(--f-ui); padding:5px 0; break-inside:avoid}
+.relacionados a{text-decoration:none}
+.relacionados a:hover{text-decoration:underline}
+.relacionados small{font:500 13px/1 var(--f-ui); color:var(--gris)}
+@media (max-width:560px){.relacionados ul{columns:1}}
+.migas{position:sticky; top:0; z-index:40; background:rgba(251,246,236,.95); -webkit-backdrop-filter:blur(10px); backdrop-filter:blur(10px); border-bottom:1px solid var(--linea); padding:11px clamp(20px,4vw,48px)}
+.migas ol{list-style:none; margin:0; padding:0; display:flex; align-items:center; gap:8px; font:600 14px/1.3 var(--f-ui); color:var(--gris); white-space:nowrap; overflow:hidden}
+.migas li{display:flex; align-items:center; gap:8px; min-width:0}
+.migas li:not([aria-current]){flex:none}
+.migas li+li::before{content:"›"; color:var(--coral); font-weight:700}
+.migas a{color:var(--gris); text-decoration:none}
+.migas a:hover{color:var(--negro); text-decoration:underline; text-underline-offset:3px}
+.migas [aria-current]{color:var(--negro); overflow:hidden; text-overflow:ellipsis}
+.migas [aria-current] span{overflow:hidden; text-overflow:ellipsis}
+.circulo{scroll-margin-top:64px}
+.nav a{white-space:nowrap}
+@media (max-width:760px){.nav{overflow-x:auto; scrollbar-width:none; gap:18px}.nav::-webkit-scrollbar{display:none}}
+.puerta{margin:30px 0 34px; padding:20px 22px; background:#f3ecdd; border-left:4px solid var(--coral)}
+.puerta p{font:500 17px/1.5 var(--f-ui); margin:0 0 10px}
+.puerta a{font:700 16px/1.3 var(--f-ui); color:var(--coral-txt); text-underline-offset:3px}
+.puerta a i{font-style:normal}
+.puerta a:hover{color:var(--negro)}
+.puerta a[data-prep] i::after{content:"  En preparación"; font:500 13px/1 var(--f-ui); color:var(--gris)}
+</style>
+</head>
+<body>
+<header class="barra"><a class="marca" href="../#/">Minga Social</a><nav class="nav"><a href="../#/temas">Causas</a><a href="../que-puedo-hacer.html">¿Qué puedo hacer?</a><a href="../#/noticias">Noticias</a><a href="../organizaciones.html">Organizaciones</a><a href="../#/minga">¿Qué es una minga?</a><a class="nb" href="../#/buscar">Buscar</a></nav></header>
+<nav class="migas" aria-label="Estás en"><ol><li><a href="../#/temas">Causas</a></li><li><a href="../#/area/salud">Salud y salud mental</a></li><li aria-current="page"><span>Niños hospitalizados y enfermedades graves</span></li></ol></nav>
+<main>
+<div class="col cab">
+  <h1>Niños hospitalizados y enfermedades graves</h1>
+  <p class="entrada">Una niña de nueve años arma su mochila: el pijama, un cuaderno, el conejo de género. Mañana viaja con su mamá a Santiago para seguir su tratamiento, y nadie sabe decirle cuándo vuelve. En la casa quedan su papá y sus hermanos. En Chile, seis de cada diez niños con cáncer reciben parte de su atención en la Región Metropolitana. Muchos llegan desde lejos, y su familia tiene que encontrar dónde dormir durante meses.</p>
+  <p class="entrada">Media hora de cuento le cambia la tarde a un niño que está en cama. En hospitales de Brasil, los que escucharon una historia terminaron con menos dolor y menos estrés que los que jugaron a las adivinanzas. Quien llega con el libro puede ser una profesora jubilada, un contador o tu hija que está en la universidad. Y cada bolsa de sangre que ese niño recibe salió del brazo de alguien sano. Al lado de esa cama hay una silla, y a veces está vacía.</p>
+  <p class="ir"><a href="#p3"><span class="ir-txt"><em>Esto me importa.</em><b>¿Qué puedo hacer?</b></span><span class="ir-flecha" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 5v14M6 13l6 6 6-6"/></svg></span></a></p>
+</div>
+<figure class="foto"><img src="https://images.unsplash.com/photo-1723031840495-57a7154b191b?w=1800&q=72&auto=format&fit=crop" style="object-position:60% 70%" alt="Una niña pequeña, con la mano vendada, de pie en su cama de hospital"><figcaption>En Chile, seis de cada diez niños con cáncer reciben parte de su atención en la Región Metropolitana. Muchos viven lejos.</figcaption></figure>
+<div class="col">
+  <nav class="relacionados" aria-label="Desafíos relacionados"><p>Desafíos relacionados</p><ul><li><a href="donacion.html">Donación de sangre y órganos</a></li><li><a href="cuidar-a-quien-cuida.html">Cuidar a quien cuida</a></li><li><a href="pobreza-infantil.html">Pobreza infantil</a></li><li><a href="convivencia-escolar.html">Vida escolar</a></li><li><a href="duelo.html">Duelo y fin de la vida</a></li></ul></nav>
+  <nav class="indice" aria-label="En este desafío"><p>En este desafío</p><ol>
+    <li><a href="#p1">Lo que está pasando</a></li>
+    <li><a href="#p2">Por qué también es asunto tuyo</a></li>
+    <li><a href="#p3">Cómo hacerse cargo</a></li>
+    <li><a href="#p7">Organizaciones que trabajan en esto</a></li>
+    <li><a href="#p4">Lo que muestra la evidencia</a></li>
+    <li><a href="#p5">Lo que todavía no sabemos</a></li>
+    <li><a href="#p6">Para profundizar</a></li>
+  </ol></nav>
+  <section class="parte" id="p1">
+    <h2><span class="n">1</span>Lo que está pasando</h2>
+    <p>Cuando un niño se enferma de gravedad, la vida de toda su casa cambia en una semana. Alguien deja de ir al trabajo, los hermanos pasan a almorzar donde la abuela y el colegio sigue sin él. Buena parte de lo que se ha medido en Chile trata del cáncer, y por eso aparece tanto en esta página. Pero muchas de las cosas que cuenta les pasan también a los niños que esperan un trasplante, a los que están en cuidados intensivos y a los que viven entrando y saliendo del hospital.</p>
+    <p>Hay una buena noticia de fondo. Cada año se diagnostican entre 500 y 600 cánceres en niños,<sup><a href="#n1">1</a></sup> y cada vez más de ellos viven. De los que enfermaron entre 2007 y 2011, el 71% seguía vivo cinco años después. Para los que enfermaron entre 2020 y 2023, la estimación es de 80%.<sup><a href="#n2">2</a></sup> Eso significa tratamientos largos, familias que acompañan durante meses y muchos niños que después tienen que retomar su vida.</p>
+    <div class="grafico" role="img" aria-label="Niños con cáncer en Chile que siguen vivos cinco años después del diagnóstico: 71,4% de los diagnosticados entre 2007 y 2011; 80,5% de los diagnosticados entre 2020 y 2023">
+      <h3>Niños con cáncer que siguen vivos cinco años después, en Chile</h3>
+      <div class="barras dos">
+        <div><b>71%</b><span style="height:88.7%"></span><i>2007-2011</i></div>
+        <div><b>80%</b><span style="height:100%"></span><i>2020-2023</i></div>
+      </div>
+      <small>Según el año del diagnóstico. Niños de 0 a 14 años. La cifra más reciente es una estimación.<sup><a href="#n2">2</a></sup></small>
+    </div>
+    <h3>La familia que acompaña en el hospital</h3>
+    <p>Desde 2021, la Ley Mila establece que un niño hospitalizado tiene derecho a estar acompañado por su mamá, su papá u otra persona importante para él.<sup><a href="#n3">3</a></sup> En 2025, el 89% de los hospitales públicos que se revisaron decía cumplirlo.<sup><a href="#n4">4</a></sup> Estar ahí, eso sí, supone poder llegar y tener dónde quedarse.</p>
+    <p>Ese es uno de los problemas más grandes, y se nota poco desde afuera. Los tratamientos más complejos se hacen en unas pocas ciudades. Seis de cada diez niños con cáncer reciben algún tipo de atención en la Región Metropolitana, donde están seis de los once centros públicos más completos.<sup><a href="#n5">5</a></sup> Para una familia de Calama o de Chiloé, eso quiere decir mudarse, muchas veces de un día para otro y sin saber por cuánto tiempo.</p>
+    <p>¿Dónde viven mientras tanto? Un estudio se lo preguntó a 104 familias de cuatro hospitales públicos de Santiago. Una de cada tres estaba en una casa de acogida. Otro 23% vivía de allegado, en la casa de un pariente o un conocido, y un 19% pagaba un arriendo además de su casa de origen.<sup><a href="#n6">6</a></sup> Para un niño con las defensas bajas, la diferencia es enorme. Puede volver de la quimioterapia a una pieza tranquila, o a un living prestado.</p>
+    <div class="grafico" role="img" aria-label="Dónde vivían los niños con cáncer durante su tratamiento, en cuatro hospitales públicos de Santiago: 33% en una casa de acogida, 23% de allegados, 19% en un arriendo adicional">
+      <h3>Dónde vivían los niños con cáncer durante su tratamiento</h3>
+      <div class="barras">
+        <div><b>33%</b><span style="height:100%"></span><i>Casa de acogida</i></div>
+        <div><b>23%</b><span style="height:69.7%"></span><i>De allegados</i></div>
+        <div><b>19%</b><span style="height:57.6%"></span><i>Arriendo extra</i></div>
+      </div>
+      <small>Cuatro hospitales públicos de Santiago, 2019-2020. De un 15% no hubo información.<sup><a href="#n6">6</a></sup></small>
+    </div>
+    <p>Las casas de acogida nacieron en 2001, justamente para las familias que tenían que viajar y arrendar.<sup><a href="#n7">7</a></sup> Muchas las levantaron fundaciones, algunas creadas por padres que habían pasado por lo mismo. La del Hospital Roberto del Río ha recibido a más de 22 mil personas.<sup><a href="#n8">8</a></sup> Casa Familia acoge en Santiago a más de cien familias al año.<sup><a href="#n9">9</a></sup> Junto al Hospital Van Buren, en Valparaíso, la Casa Ronald McDonald tiene cinco habitaciones.<sup><a href="#n10">10</a></sup> La Fundación Guillermo Luksic Craig recibe a niños de regiones y los lleva a sus controles.<sup><a href="#n11">11</a></sup> En ellas hay una cama, y también una cocina, otros niños con quienes jugar y adultos que entienden sin que haya que explicarles.</p>
+    <p>El problema está lejos de resolverse. En la casa del Roberto del Río se entra solo si hay cupo, y los cupos no se pueden reservar.<sup><a href="#n12">12</a></sup> Una entrevista de este año a Casa Ronald McDonald lo dice con claridad: las familias necesitan más de lo que hoy se les puede ofrecer.<sup><a href="#n13">13</a></sup> En Valdivia, cinco familias del sur crearon Oncosur, que abre de día una casa cerca del hospital; en mayo de 2026 avisaron que los recursos no les alcanzaban para mantenerla.<sup><a href="#n14">14</a></sup> También hay avances que acortan la distancia, como el centro que abrió este año en Temuco para que los niños de La Araucanía no tengan que viajar.<sup><a href="#n15">15</a></sup></p>
+    <aside class="puerta"><p>Un niño con leucemia aguda necesita, en promedio, más de treinta transfusiones. La sangre viene siempre de otra persona.</p><a href="donacion.html" data-desafio="donacion">Ver Donación de sangre y órganos <i aria-hidden="true">›</i></a></aside>
+    <h3>Los hermanos y el resto de la familia</h3>
+    <p>Las casas de acogida suelen recibir al niño con uno solo de sus padres.<sup><a href="#n12">12</a></sup> El otro se queda con el trabajo, la casa y los demás hijos. En La Serena, una mamá contaba en 2022 que cada semana tomaba el bus a Santiago con su hijo de cuatro años. En esa ciudad, una agrupación de familias lo resume así: los papás se separan para repartirse las tareas y hay que mantener dos casas.<sup><a href="#n16">16</a></sup></p>
+    <p>Los hermanos lo viven a su manera. Cuando la enfermedad es un cáncer, los estudios describen preocupación, tristeza, rabia y culpa, y la sensación de haber perdido la atención de sus papás.<sup><a href="#n17">17</a></sup> Faltan más a clases y les va algo peor que a sus compañeros.<sup><a href="#n18">18</a></sup> En el estudio de los hospitales de Santiago, cuando alguien de la red ayudaba en lo práctico, más de la mitad de las veces era cuidando a los hermanos.<sup><a href="#n6">6</a></sup> Es una ayuda que casi cualquiera puede dar: ir a buscarlos al colegio, llevarlos al cumpleaños al que estaban invitados, preguntarles por ellos antes que por el enfermo.</p>
+    <aside class="puerta"><p>Quien pasa meses al lado de una cama también necesita que alguien le pregunte si durmió.</p><a href="cuidar-a-quien-cuida.html" data-desafio="cuidar-a-quien-cuida">Ver Cuidar a quien cuida <i aria-hidden="true">›</i></a></aside>
+    <h3>El trabajo y los gastos de los padres</h3>
+    <p>En nueve de cada diez casos, quien cuida al niño con cáncer es la mamá.<sup><a href="#n6">6</a></sup> Muchas dejan lo que estaban haciendo. Una revisión de 35 estudios de distintos países encontró que es frecuente que los padres renuncien o pierdan el empleo, sobre todo ellas, y que los ingresos caigan justo cuando suben los gastos.<sup><a href="#n19">19</a></sup></p>
+    <p>Chile tiene una ayuda que no todos conocen. La Ley SANNA paga una licencia a la mamá y al papá que trabajan y cotizan, para que puedan acompañar a un hijo con cáncer, un trasplante u otra condición muy grave. En cáncer son hasta 180 días para cada uno en el primer año y 90 en el segundo.<sup><a href="#n20">20</a></sup> En ocho años la han usado 5.079 personas, y el 62% son mujeres.<sup><a href="#n21">21</a></sup> No llega a quien trabaja sin cotizar, que suele ser quien menos ahorros tiene.</p>
+    <p>Por eso una enfermedad así golpea distinto según la casa. De las 104 familias del estudio, casi siete de cada diez estaban en los tramos de menores ingresos de Fonasa, y una de cada cinco cuidadoras se encontraba cesante.<sup><a href="#n6">6</a></sup> El tratamiento está cubierto.<sup><a href="#n6">6</a></sup> Quedan por cuenta de la familia los pasajes, las comidas fuera de casa, el arriendo y los días sin sueldo. La misma revisión internacional encontró que las que ya tenían menos corren más riesgo de quedar en una situación difícil,<sup><a href="#n19">19</a></sup> y en Australia eran ellas las que seguían con problemas cuando el tratamiento ya había terminado.<sup><a href="#n22">22</a></sup></p>
+    <aside class="puerta"><p>Cuando en una casa el dinero ya faltaba, una enfermedad larga puede llevarla al límite.</p><a href="pobreza-infantil.html" data-desafio="pobreza-infantil">Ver Pobreza infantil <i aria-hidden="true">›</i></a></aside>
+    <h3>Volver al colegio después de una enfermedad</h3>
+    <p>En Chile un niño puede seguir estudiando dentro del hospital. Hay 73 escuelas hospitalarias, repartidas por todo el país, con clases en una sala, junto a la cama o en la casa.<sup><a href="#n23">23</a></sup> En 2024, casi 14 mil niños y adolescentes pasaron por las 68 que respondieron una encuesta. Lo que más se repite entre sus alumnos son los problemas de salud mental.<sup><a href="#n24">24</a></sup></p>
+    <p>Lo que cuesta es el regreso. Vuelven con menos energía, a veces sin pelo o con otro cuerpo, a un curso que siguió adelante. Una enfermera chilena que acompaña esa etapa cuenta que los reciben con sobreprotección, con desconocimiento y, en algunos casos, con rechazo.<sup><a href="#n25">25</a></sup> En Corea, tres de cada diez niños que habían tenido cáncer contaron que sufrieron burlas o acoso, y uno de cada cinco, que le faltaban amigos.<sup><a href="#n26">26</a></sup> No encontramos una medición así en Chile.</p>
+    <aside class="puerta"><p>Un curso que espera a su compañero y le guarda el puesto se construye desde antes.</p><a href="convivencia-escolar.html" data-desafio="convivencia-escolar">Ver Vida escolar <i aria-hidden="true">›</i></a></aside>
+    <h3>Quienes tuvieron cáncer de niños y sus secuelas</h3>
+    <p>Hoy hay miles de jóvenes y adultos que tuvieron cáncer cuando eran niños. El tratamiento que los salvó puede dejar secuelas en el cuerpo y también en la forma de aprender.<sup><a href="#n25">25</a></sup> En Santiago, el centro de rehabilitación de la Fundación Nuestros Hijos atendió a 267 niños en 2025.<sup><a href="#n27">27</a></sup> En regiones esa atención es más escasa.<sup><a href="#n1">1</a></sup></p>
+    <p>Muchos ni siquiera saben qué tienen que vigilar. De 119 personas que habían tenido leucemia o linfoma en Chile, el 90% desconocía que pueden aparecer efectos años más tarde, y la mitad no sabía a qué especialista ir.<sup><a href="#n28">28</a></sup></p>
+    <p>Algunos tratamientos afectan la posibilidad de tener hijos.<sup><a href="#n29">29</a></sup> A veces se puede guardar tejido o células antes de empezar, pero hay que conversarlo en los primeros días, cuando la familia apenas entiende el diagnóstico. En los estudios internacionales lo hizo el 45% de los niños y el 23% de las niñas.<sup><a href="#n30">30</a></sup> En Chile sigue siendo una tarea pendiente, según quienes hacen el seguimiento.<sup><a href="#n25">25</a></sup></p>
+    <p>Después vienen los trámites de la vida adulta. Desde febrero de 2024 existe el derecho al olvido oncológico. Si pasaron cinco años desde el fin del tratamiento y no hubo recaída, ninguna isapre, seguro o banco puede preguntar por ese cáncer ni cobrar más por él. También protege al hijo que es carga en el plan de salud de sus padres.<sup><a href="#n31">31</a></sup> Mucha gente todavía no lo sabe. Contárselo a alguien que tuvo cáncer de niño puede abrirle una puerta.</p>
+  </section>
+</div>
+<section class="parte tuyo" id="p2">
+  <div class="col">
+    <h2><span class="n">2</span>Por qué también es asunto tuyo</h2>
+    <p>Un niño enfermo parece un asunto de sus padres y de los médicos. Sin embargo, casi todo lo que rodea esa cama depende de otras personas. Alguien recoge del colegio al hermano chico. Un jefe guarda un puesto de trabajo, o lo deja ir. Un pariente ofrece la pieza de atrás a una familia que llegó con dos bolsos a una ciudad que no conoce. El curso decide, sin votarlo, si el compañero que vuelve con gorro va a jugar o a mirar. Y años más tarde alguien contrata, o descarta, a un adulto que contó que de niño estuvo grave. Ninguno de ellos puede curar esa enfermedad, y todos influyen en cómo se atraviesa. Hoy te puede tocar ser cualquiera de ellos: vecino, compañera de oficina, apoderado del mismo curso. Lo que hagas ese día va a formar parte de lo que ese niño recuerde.</p>
+  </div>
+</section>
+<div class="col">
+  <section class="parte" id="p3">
+    <h2><span class="n">3</span>Cómo hacerse cargo</h2>
+    <p>Son dos caminos. El primero toma una mañana y puedes repetirlo dos o tres veces al año, sin conocer nunca al niño que ayudaste. El segundo es un compromiso más largo: un rato fijo cada semana, con él o con su familia. Los dos sirven a cualquier niño hospitalizado, sea cual sea su enfermedad.</p>
+    <div class="circulos">
+      <div class="circulo" id="hacer-1">
+        <p class="donde">Una mañana, dos o tres veces al año</p>
+        <h3>Donar sangre o plaquetas para niños en tratamiento</h3>
+        <p>La quimioterapia frena por un tiempo la fábrica de sangre del cuerpo. Un niño con leucemia aguda necesita en promedio 8 transfusiones de glóbulos rojos y 25 de plaquetas, que son las que detienen las hemorragias. Uno trasplantado recibe unas 50 en los dos primeros meses.<sup><a href="#n32">32</a></sup> Las plaquetas duran tan poco que un hospital solo puede juntar para dos o tres días,<sup><a href="#n33">33</a></sup> así que hacen falta donantes todas las semanas.</p>
+        <p>Cuando no los hay, los busca la familia. En agosto de 2026, los papás de un niño de cuatro años de Santa Bárbara, en el Biobío, pedían donantes de plaquetas en Santiago, a cientos de kilómetros de sus amigos y parientes.<sup><a href="#n34">34</a></sup> Si donas antes de que te lo pidan, alguien se ahorra esa búsqueda.</p>
+        <p><b>Revisa si puedes.</b> Tienes que tener entre 18 y 60 años, pesar más de 50 kilos y sentirte bien. Lleva tu cédula y anda desayunado.<sup><a href="#n35">35</a></sup></p>
+        <p><b>Elige dónde.</b> Puedes ir a la casa del donante o al hospital más cercano; el Ministerio de Salud publica los lugares y horarios de cada región.<sup><a href="#n36">36</a></sup> De una donación común se separan glóbulos rojos, plasma y plaquetas,<sup><a href="#n35">35</a></sup> y pueden llegar a un niño. Si vives cerca de un hospital de niños, pregunta en su banco de sangre si reciben donación solo de plaquetas y qué piden para hacerla. El Calvo Mackenna, en Santiago, la recibe.<sup><a href="#n34">34</a></sup></p>
+        <p><b>Deja puesta la próxima.</b> Los hombres pueden volver a los tres meses y las mujeres a los cuatro.<sup><a href="#n35">35</a></sup> Invita a alguien de tu trabajo o de tu curso. Si conoces a una familia con un niño en tratamiento, pregúntale en qué hospital está y ofrécete para organizar el grupo que irá a donar.</p>
+        <p><b>Qué cuidar.</b> A una o dos de cada cien personas les viene un mareo u otra molestia, casi siempre leve.<sup><a href="#n37">37</a></sup> Si ese día no puedes donar, igual puedes llevar a otro.</p>
+      </div>
+      <div class="circulo" id="hacer-2">
+        <p class="donde">Un par de horas a la semana, durante un año</p>
+        <h3>Ser voluntario de acompañamiento y juego con niños hospitalizados</h3>
+        <p>En un ensayo con 81 niños de cuidados intensivos, media hora de cuento bajó el dolor y la hormona del estrés más que media hora de adivinanzas con la misma persona. Eran narradores con experiencia, y por eso las fundaciones preparan a quienes parten.<sup><a href="#n38">38</a></sup><sup><a href="#n39">39</a></sup> Varias revisiones encuentran que el juego y los payasos de hospital alivian el miedo.<sup><a href="#n40">40</a></sup><sup><a href="#n41">41</a></sup> Mientras tú estás ahí, además, la mamá puede ducharse, comer algo caliente o llamar a sus otros hijos.</p>
+        <p><b>Si te gusta leer.</b> Fundación Giracuentos lleva libros a los niños de los hospitales Roberto del Río y Calvo Mackenna, en oncología, cirugía, quemados y diálisis, entre otros servicios. Pide dos horas a la semana, quedarse al menos un año, una entrevista y un taller de diez horas.<sup><a href="#n39">39</a></sup></p>
+        <p><b>Si prefieres acompañar a las familias.</b> Casa Ronald McDonald recibe voluntarios sin experiencia previa, con horario flexible, en sus salas dentro de hospitales de Santiago y Rancagua, y en Valparaíso.<sup><a href="#n42">42</a></sup> En la casa de acogida del Roberto del Río puedes ofrecer tu tiempo para hacer actividades con los papás que se alojan ahí.<sup><a href="#n8">8</a></sup> En Temuco, los voluntarios de CONILE acompañan a los niños en el hospital y en la casa de acogida.<sup><a href="#n43">43</a></sup></p>
+        <p><b>Si vives en otra ciudad.</b> Llama al hospital y pregunta por su voluntariado. En el Gustavo Fricke, de Viña del Mar, participan más de 200 personas de 19 organizaciones.<sup><a href="#n44">44</a></sup></p>
+        <p><b>Qué cuidar.</b> No vayas si estás resfriado: para un niño con las defensas bajas es un riesgo. Sigue siempre las indicaciones del equipo. Pregúntale a él si quiere compañía y acepta que diga que no, porque es de las pocas cosas que puede decidir ese día. No saques fotos ni cuentes su historia en redes. Y no prometas volver si no estás seguro. Partir con dos horas y cumplirlas vale más que ofrecer mucho y desaparecer en marzo.</p>
+      </div>
+    </div>
+  </section>
+  <section class="parte" id="p7">
+    <h2><span class="n">4</span>Organizaciones que trabajan en esto</h2>
+    <p>Hay personas que ya están trabajando en esto. Conoce lo que hacen y, si quieres hacer más, súmate.</p>
+    <div class="orgs">
+      <a href="https://coar.cl"><img src="https://www.google.com/s2/favicons?domain=coar.cl&sz=64" alt=""><div><h3>COAR</h3><p>Corporación de Amigos del Hospital Roberto del Río. Tiene una casa de acogida para niños de regiones y una sala de juegos.</p><span>coar.cl</span></div></a>
+      <a href="https://www.casafamilia.cl"><img src="https://www.google.com/s2/favicons?domain=casafamilia.cl&sz=64" alt=""><div><h3>Fundación Casa Familia</h3><p>Acoge en Santiago a niños de regiones en tratamiento, y en Casa de Luz a los que reciben cuidados paliativos.</p><span>casafamilia.cl</span></div></a>
+      <a href="https://casaronaldmcdonald.cl"><img src="https://www.google.com/s2/favicons?domain=casaronaldmcdonald.cl&sz=64" alt=""><div><h3>Casa Ronald McDonald Chile</h3><p>Tiene salas para las familias dentro de hospitales públicos y una casa junto al Hospital Van Buren, en Valparaíso.</p><span>casaronaldmcdonald.cl</span></div></a>
+      <a href="https://fundacionglc.cl"><img src="https://www.google.com/s2/favicons?domain=fundacionglc.cl&sz=64" alt=""><div><h3>Fundación Guillermo Luksic Craig</h3><p>Su casa de acogida recibe a niños de regiones que se tratan en Santiago.</p><span>fundacionglc.cl</span></div></a>
+      <a href="https://familiademaria.cl"><img src="https://www.google.com/s2/favicons?domain=familiademaria.cl&sz=64" alt=""><div><h3>Fundación La Familia de María</h3><p>Aloja en Providencia a personas que viajan a Santiago por salud, niños y adultos.</p><span>familiademaria.cl</span></div></a>
+      <a href="https://fnh.cl"><img src="https://www.google.com/s2/favicons?domain=fnh.cl&sz=64" alt=""><div><h3>Fundación Nuestros Hijos</h3><p>Acompaña a niños con cáncer con casa de acogida, colegios y un centro de rehabilitación.</p><span>fnh.cl</span></div></a>
+      <a href="https://www.conile.cl"><img src="https://www.google.com/s2/favicons?domain=conile.cl&sz=64" alt=""><div><h3>CONILE</h3><p>Apoya desde Temuco a niños con cáncer de La Araucanía, con visitas, casa de acogida y talleres para profesores.</p><span>conile.cl</span></div></a>
+      <a href="https://giracuentos.cl"><img src="https://www.google.com/s2/favicons?domain=giracuentos.cl&sz=64" alt=""><div><h3>Fundación Giracuentos</h3><p>Voluntarios que leen a los niños en los hospitales Roberto del Río y Calvo Mackenna.</p><span>giracuentos.cl</span></div></a>
+      <a href="https://www.dkms.cl"><img src="https://www.google.com/s2/favicons?domain=dkms.cl&sz=64" alt=""><div><h3>Fundación DKMS Chile</h3><p>Busca donantes de médula para personas con cáncer de la sangre, muchas de ellas niños.</p><span>dkms.cl</span></div></a>
+    </div>
+    <a class="buscar-orgs" href="../organizaciones.html?area=salud&amp;desde=ninos-hospitalizados"><div><b>Busca organizaciones cerca de ti</b><span>Más de 17 mil organizaciones de todo Chile, por región, comuna y causa.</span></div><i aria-hidden="true">›</i></a>
+  </section>
+  <section class="parte" id="p4">
+    <h2><span class="n">5</span>Lo que muestra la evidencia</h2>
+    <h3>Un cuento alivia más que un pasatiempo</h3>
+    <p>En Brasil se sorteó a 81 niños hospitalizados en cuidados intensivos. A unos les contaron una historia durante cerca de media hora; con los otros jugaron a las adivinanzas. Los dos grupos terminaron mejor, y el del cuento, bastante más. En promedio su dolor bajó de 3,9 a 1,2 puntos, y el del otro grupo, de 3,7 a 2,2. También cayó más la hormona del estrés, y al hablar del hospital usaron palabras más alegres. Leían seis narradores con más de diez años de experiencia en hospitales. Los autores creen que no hace falta una técnica especial, aunque eso no lo probaron. El efecto se midió el mismo día, y no se sabe cuánto dura.<sup><a href="#n38">38</a></sup></p>
+    <h3>Jugar y reír bajan el miedo</h3>
+    <p>Una revisión de 19 ensayos encontró que los payasos de hospital disminuyen la ansiedad de los niños y también la de sus padres.<sup><a href="#n40">40</a></sup> Otra, con 2.252 niños, vio además menos llanto.<sup><a href="#n45">45</a></sup> Del juego, una revisión de 36 estudios hechos en Turquía describe sobre todo resultados buenos.<sup><a href="#n41">41</a></sup> No siempre funciona: en un ensayo, jugar libremente bajó el estrés de los niños de 7 a 11 años, y en los más chicos no se vio con claridad.<sup><a href="#n46">46</a></sup> En otro, con apenas 28 niños, no hubo diferencia.<sup><a href="#n47">47</a></sup></p>
+    <h3>Dormir cerca ayuda a estar presente</h3>
+    <p>En diez hospitales de Canadá, los padres que se alojaban en una casa Ronald McDonald contaban que participaban más en el cuidado de su hijo que los que dormían en otra parte. La opinión general sobre el hospital no cambiaba según el alojamiento.<sup><a href="#n48">48</a></sup> En Estados Unidos, las familias que pudieron quedarse juntas creían con más fuerza que estar cerca ayudó a la recuperación del niño.<sup><a href="#n49">49</a></sup> Es lo que ellas perciben. Estos estudios no midieron si el niño sanaba antes. Un espacio de juego dentro del hospital también ayuda: en Australia, los padres lo valoraban porque les permitía descansar y conversar con otros.<sup><a href="#n50">50</a></sup></p>
+    <h3>La mayoría de los hermanos sale adelante</h3>
+    <p>Una revisión de 102 estudios encontró que, en promedio, los hermanos de niños con cáncer no tienen más ansiedad ni depresión que otros niños. Sí son frecuentes los síntomas de estrés por lo vivido, y les va peor a los que tienen menos apoyo de otras personas, aunque los resultados varían.<sup><a href="#n18">18</a></sup> Quienes visitaron a un hermano en cuidados intensivos contaron que los ayudó el respaldo de amigos, familiares y su comunidad.<sup><a href="#n51">51</a></sup> Los grupos y talleres para ellos se asocian con menos ansiedad.<sup><a href="#n52">52</a></sup> Una revisión anterior consideraba que las pruebas todavía no bastaban.<sup><a href="#n53">53</a></sup></p>
+    <h3>Volver a clases se da mejor con apoyo</h3>
+    <p>En países de ingresos altos, quienes tuvieron cáncer de niños necesitan más del doble de apoyos especiales en el colegio y terminan un poco menos la educación superior. La diferencia se concentra en los que tuvieron tumores cerebrales; los demás llegan a la universidad en proporciones parecidas al resto.<sup><a href="#n54">54</a></sup> Otra revisión, con 14 estudios, encontró resultados más mezclados.<sup><a href="#n55">55</a></sup> El apoyo de la familia y los amigos se asocia con un mejor regreso y menos angustia, pero suele disminuir cuando termina el tratamiento, y los años siguientes también son difíciles.<sup><a href="#n56">56</a></sup></p>
+    <p>Mantener el contacto ayuda. En Dinamarca, tres adolescentes siguieron sus clases por medio de un pequeño robot con cámara puesto en su banco, y contaron que se sentían menos solos.<sup><a href="#n57">57</a></sup> En Turquía, otros once hablaron de lo que les costó volver: verse distintos, rehacer amistades, aguantar burlas.<sup><a href="#n58">58</a></sup></p>
+    <h3>Curarse trae controles para toda la vida</h3>
+    <p>Un seguimiento a más de 10 mil sobrevivientes en Norteamérica encontró que, treinta años después del diagnóstico, cerca de tres de cada cuatro tenía alguna enfermedad crónica.<sup><a href="#n59">59</a></sup> Fueron tratados entre 1970 y 1986, con terapias más duras que muchas de las actuales, así que la cifra no se puede trasladar a un niño de hoy. Sí muestra por qué los controles importan. En Suiza, otros contaron las trabas que tuvieron, ya adultos, con seguros y trabajo.<sup><a href="#n60">60</a></sup></p>
+  </section>
+  <section class="parte" id="p5">
+    <h2><span class="n">6</span>Lo que todavía no sabemos</h2>
+    <p>No encontramos cuántas familias se quedan cada año sin lugar en una casa de acogida, ni cuántas camas hay en total. Sabemos que falta espacio porque lo dicen quienes las manejan. El estudio sobre dónde viven los niños se hizo en cuatro hospitales de Santiago, antes de la pandemia, y solo con familias que enfrentaban un cáncer. No hay datos parecidos de Concepción, Valdivia o Temuco, ni de otras enfermedades.</p>
+    <p>Tampoco sabemos cuántas mamás y papás dejan de trabajar en Chile por la enfermedad de un hijo, cómo les va a los hermanos ni qué pasa con los niños cuando vuelven a clases. Los estudios sobre esos temas vienen de otros países. Y de los voluntariados de hospital chilenos no encontramos ninguna evaluación que mida qué cambia para los niños.</p>
+    <div class="nosabe"><p>Aun así, lo que se sabe alcanza para actuar. Un niño en tratamiento necesita sangre que solo puede venir de otra persona. Un rato de cuento o de juego alivia, y eso está medido. Y sus papás aguantan mejor si alguien los releva un momento. Ninguna de esas tres cosas tiene que esperar a que aparezca el dato que falta.</p></div>
+  </section>
+  <section class="parte profundizar" id="p6">
+    <h2>Para profundizar</h2>
+    <h3 class="sub">Charlas</h3>
+    <div class="recurso"><div class="video"><iframe src="https://www.youtube.com/embed/sfXD1mVzuuU" title="Reinserción escolar" loading="lazy" allow="autoplay; fullscreen; encrypted-media" allowfullscreen></iframe></div><p class="tipo">Video · 8 min · chileno</p><h3><a href="https://www.youtube.com/watch?v=sfXD1mVzuuU">Reinserción escolar</a></h3><p class="autor">Fundación Nuestros Hijos</p><p class="r">Una fundación chilena que acompaña a niños con cáncer habla de la vuelta al colegio. Sirve para profesores y apoderados que tendrán en su curso a un niño que regresa después de una enfermedad.</p></div>
+    <div class="recurso"><div class="video"><iframe src="https://www.youtube.com/embed/8qoKbfQS6Uw" title="Los hermanos también viven el cáncer" loading="lazy" allow="autoplay; fullscreen; encrypted-media" allowfullscreen></iframe></div><p class="tipo">TEDx · 11 min · en inglés</p><h3><a href="https://www.youtube.com/watch?v=8qoKbfQS6Uw">Los hermanos también viven el cáncer</a></h3><p class="autor">Ella Crowley, TEDxRansomEvergladesSchool</p><p class="r">Cuenta la enfermedad desde el lugar de los hermanos, a los que se suele mirar menos. Ayuda a saber qué preguntarle a un niño que tiene un hermano en el hospital.</p></div>
+    <div class="recurso"><div class="video"><iframe src="https://www.youtube.com/embed/XSSn2gtyR9w" title="Una pregunta para ver más allá del diagnóstico" loading="lazy" allow="autoplay; fullscreen; encrypted-media" allowfullscreen></iframe></div><p class="tipo">TEDx · 12 min · en inglés</p><h3><a href="https://www.youtube.com/watch?v=XSSn2gtyR9w">Una pregunta para ver más allá del diagnóstico</a></h3><p class="autor">Sidney Kushner, TEDxPittsburgh</p><p class="r">Propone hacerles a los niños y jóvenes con cáncer una pregunta que mire al futuro, y rodearlos de mentores. Sirve si no sabes de qué hablarle a un niño enfermo.</p></div>
+    <div class="recurso"><div class="video"><iframe src="https://www.youtube.com/embed/2t_UPjarotc" title="La mirada de una payasa de hospital" loading="lazy" allow="autoplay; fullscreen; encrypted-media" allowfullscreen></iframe></div><p class="tipo">TEDx · 20 min · en español</p><h3><a href="https://www.youtube.com/watch?v=2t_UPjarotc">La mirada de una payasa de hospital</a></h3><p class="autor">Magali Sánchez, TEDxMarDelPlata</p><p class="r">Una trabajadora social argentina que visita hospitales como payasa habla de su oficio. Es útil antes de decidir si quieres acompañar a niños internados, porque muestra el trabajo desde adentro.</p></div>
+    <h3 class="sub">Libros</h3>
+    <div class="recurso lectura"><span class="mini tipo-txt" style="background:#2459C4">Obelisco<small>2005</small></span><div><p class="tipo">Novela breve · Obelisco, 2005</p><h3>Oscar y Mamie Rose</h3><p class="autor">Éric-Emmanuel Schmitt</p><p class="r">Un niño de diez años con leucemia escribe cartas desde el hospital, animado por la señora que lo visita.<sup><a href="#n61">61</a></sup> Muestra lo que puede significar una visita para un niño que ya sabe lo que le pasa. Es triste, y también tiene humor.</p></div></div>
+    <div class="recurso lectura"><span class="mini tipo-txt" style="background:#B8321D">Mondadori<small>2008</small></span><div><p class="tipo">Testimonio · Mondadori, 2008</p><h3>El mundo amarillo</h3><p class="autor">Albert Espinosa</p><p class="r">El autor tuvo cáncer desde los 13 años y cuenta lo que aprendió en ese tiempo.<sup><a href="#n62">62</a></sup> Sirve para entender a un adolescente enfermo, que quiere que lo traten como a los demás.</p></div></div>
+    <h3 class="sub">Guías</h3>
+    <div class="recurso lectura"><a class="mini tipo-txt" style="background:#123F2B" href="https://www.superdesalud.gob.cl/ley-de-olvido-oncologico/">SuperSalud<small>2026</small></a><div><p class="tipo">Guía en línea · gratuita · Chile</p><h3><a href="https://www.superdesalud.gob.cl/ley-de-olvido-oncologico/">Derecho al olvido oncológico</a></h3><p class="autor">Superintendencia de Salud</p><p class="r">Explica, con ejemplos, desde cuándo se aplica y cómo reclamar. Mándasela a quien tuvo cáncer de niño y está por contratar un seguro, un plan de salud o un crédito.</p></div></div>
+    <div class="recurso lectura"><a class="mini tipo-txt" style="background:#7A4B00" href="https://cancerinfantil.org/wp-content/uploads/2022/09/Federacion-NCC_guia-para-docentes_digital_alumnado_cancer_2022.pdf">Niños con Cáncer<small>2022</small></a><div><p class="tipo">Guía · gratuita · España · PDF</p><h3><a href="https://cancerinfantil.org/wp-content/uploads/2022/09/Federacion-NCC_guia-para-docentes_digital_alumnado_cancer_2022.pdf">Alumnado con cáncer: guía para docentes</a></h3><p class="autor">Federación Española de Padres de Niños con Cáncer</p><p class="r">Dice qué hacer en el curso desde el diagnóstico hasta la vuelta a clases, y qué necesita saber cada edad. Entrégasela al profesor jefe antes de que el niño regrese.</p></div></div>
+    <div class="recurso lectura"><a class="mini tipo-txt" style="background:#5B2A6E" href="https://www.fundacionflexer.org/libros/cuando-tu-hermano-o-hermana-tiene-cancer">Fundación Flexer</a><div><p class="tipo">Libro para niños · gratuito · Argentina · PDF</p><h3><a href="https://www.fundacionflexer.org/libros/cuando-tu-hermano-o-hermana-tiene-cancer">Cuando tu hermano o hermana tiene cáncer</a></h3><p class="autor">Fundación Natalí Dafne Flexer</p><p class="r">Ayuda a los hermanos a entender lo que sienten durante el tratamiento. Léelo con ellos y deja que pregunten. No hace falta tener todas las respuestas.</p></div></div>
+  </section>
+  <section class="notas" id="notas">
+    <h2>Notas y fuentes</h2>
+    <ol>
+      <li id="n1">El Mostrador, <a href="https://www.elmostrador.cl/agenda-pais/vida-en-linea/2026/02/15/cancer-infantil-chile-alcanza-80-de-sobrevida-pero-sigue-brecha-de-rehabilitacion-en-regiones/">«Cáncer infantil: Chile alcanza 80% de sobrevida, pero sigue brecha de rehabilitación en regiones»</a> (15 de febrero de 2026).</li>
+      <li id="n2">P. Cerda y otros, <a href="https://doi.org/10.1016/j.lana.2026.101588">«The National Childhood Cancer Registry of Chile»</a>, <i>The Lancet Regional Health – Americas</i> (2026). Niños de 0 a 14 años. Entre 2007 y 2023 se registraron 8.821 casos.</li>
+      <li id="n3">Ministerio de Salud, <a href="https://www.minsal.cl/ley-mila/">Ley Mila</a> (revisado en diciembre de 2026). Ley 21.372.</li>
+      <li id="n4">Ministerio de Salud, <a href="https://www.minsal.cl/a-cinco-anos-de-su-promulgacion-minsal-muestra-avances-de-ley-mila-en-hospitales-e-implementa-sello-en-recintos/">«A cinco años de su promulgación: Minsal muestra avances de Ley Mila en hospitales»</a> (octubre de 2026). 162 de 182 establecimientos.</li>
+      <li id="n5">Ministerio de Salud, <a href="https://www.iccp-portal.org/sites/default/files/plans/Plan-Nacional-de-Ca%CC%81ncer-Infantoadolescente-2023-2028.pdf">Plan Nacional de Cáncer Infantoadolescente 2023-2028</a>. El 62,1% de los menores de 15 años con cáncer recibe algún tipo de atención en la Región Metropolitana. Ocho agrupaciones tienen casas de acogida y una, departamentos.</li>
+      <li id="n6">C. Prieto y otros, <a href="https://doi.org/10.32641/andespediatr.v94i2.4041">«Factores de riesgos asociados a la adherencia al tratamiento médico oncológico en pediatría»</a>, <i>Andes Pediatrica</i> (2023). 104 familias de los hospitales Calvo Mackenna, Exequiel González Cortés, Roberto del Río y Sótero del Río, entre agosto de 2019 y marzo de 2020. Un 15% quedó sin información sobre dónde vivía.</li>
+      <li id="n7">Ministerio de Salud, <a href="https://www.minsal.cl/subsecretaria-daza-destaca-la-importancia-de-las-casas-de-acogida-en-el-tratamiento-del-cancer-infantil/">«Subsecretaria Daza destaca la importancia de las casas de acogida en el tratamiento del cáncer infantil»</a> (13 de febrero de 2019).</li>
+      <li id="n8">Corporación de Amigos del Hospital Roberto del Río, <a href="https://coar.cl/">página principal</a> (revisado en diciembre de 2026). 22.424 personas atendidas entre 2001 y 2026.</li>
+      <li id="n9">Radio Agricultura, <a href="https://www.radioagricultura.cl/noticias/nacional/subasta-online-de-fundacion-casa-familia-mas-de-80-artistas-apoyan-a-ninos-con-cancer-y-otras-enfermedades-graves_20250829/">«Subasta online de Fundación Casa Familia»</a> (29 de agosto de 2025).</li>
+      <li id="n10">Chilevisión, <a href="https://www.chilevision.cl/noticias/presentados-por/abren-la-primera-casa-ronald-para-que-familias-puedan-acompanar-a-hijos-en-tratamientos-medicos-largos/">«Abren la primera Casa Ronald para que familias puedan acompañar a hijos en tratamientos médicos largos»</a> (30 de agosto de 2022). Nota patrocinada.</li>
+      <li id="n11">Fundación Guillermo Luksic Craig, <a href="https://fundacionglc.cl/casa-de-acogida/">Casa de Acogida</a> (revisado en diciembre de 2026).</li>
+      <li id="n12">Corporación de Amigos del Hospital Roberto del Río, <a href="https://coar.cl/casa-de-acogida/">Casa de Acogida</a> (revisado en diciembre de 2026).</li>
+      <li id="n13">Fundación Enlace Social, <a href="https://enlacesocial.cl/vitrina-social-episodio-17-casa-ronald-mcdonald/">Vitrina Social, episodio 17: Casa Ronald McDonald</a> (2026).</li>
+      <li id="n14">Diario Paillaco, <a href="https://www.diariopaillaco.cl/noticia/salud/2026/05/oncosur-requiere-apoyo-solidario-permanente-para-continuar-su-labor">«Oncosur requiere apoyo solidario permanente para continuar su labor»</a> (26 de mayo de 2026).</li>
+      <li id="n15">24 Horas, <a href="https://www.24horas.cl/regiones/zona-sur/araucania/inauguran-centro-oncopediatrico-en-temuco-que-evitara-traslados-santiago">«Inauguran centro oncopediátrico en Temuco que evitará traslados a Santiago para niños con cáncer»</a> (29 de abril de 2026).</li>
+      <li id="n16">El Mostrador, <a href="https://www.elmostrador.cl/agenda-pais/2022/06/03/ser-nino-o-nina-y-vivir-con-cancer-en-region-una-familia-mil-luchas/">«Ser niño o niña y vivir con cáncer en región: una familia, mil luchas»</a> (3 de junio de 2022).</li>
+      <li id="n17">M. A. Alderfer y otros, <a href="https://doi.org/10.1002/pon.1638">«Psychosocial adjustment of siblings of children with cancer: a systematic review»</a>, <i>Psycho-Oncology</i> (2010). 65 estudios.</li>
+      <li id="n18">K. A. Long y otros, <a href="https://doi.org/10.1002/pon.4669">«Psychosocial functioning and risk factors among siblings of children with cancer: An updated systematic review»</a>, <i>Psycho-Oncology</i> (2018). 102 estudios.</li>
+      <li id="n19">K. Roser y otros, <a href="https://doi.org/10.1002/pon.5088">«The impact of childhood cancer on parents’ socio-economic situation—A systematic review»</a>, <i>Psycho-Oncology</i> (2019). 35 estudios.</li>
+      <li id="n20">ChileAtiende, <a href="https://www.chileatiende.gob.cl/fichas/53276">Ley SANNA</a> (revisado en diciembre de 2026). Incluye los requisitos y los plazos de cada caso.</li>
+      <li id="n21">Superintendencia de Seguridad Social, <a href="https://www.suseso.gob.cl/607/articles-775108_archivo_01.pdf">Ocho años de vigencia del Seguro para el Acompañamiento de Niños y Niñas (SANNA)</a> (2026). 5.079 beneficiarios hasta diciembre de 2025; 3.034 de ellos por cáncer.</li>
+      <li id="n22">L. Kelada y otros, <a href="https://doi.org/10.1002/pbc.28345">«Financial toxicity of childhood cancer and changes to parents’ employment after treatment completion»</a>, <i>Pediatric Blood &amp; Cancer</i> (2020). 56 madres y padres.</li>
+      <li id="n23">Ministerio de Salud, <a href="https://www.minsal.cl/escuelas-hospitalarias/">Escuelas Hospitalarias</a> (revisado en diciembre de 2026). 73 escuelas hasta marzo de 2026.</li>
+      <li id="n24">Ministerio de Salud, <a href="https://www.minsal.cl/wp-content/uploads/2026/01/INFORME-DE-SITUACION-DE-LAS-ESCUELAS-HOSPITALARIAS-EN-CHILE-2024.pdf">Informe de situación de las escuelas hospitalarias en Chile 2024</a> (2026). Datos de las 68 escuelas que respondieron.</li>
+      <li id="n25">C. Bastías, <a href="https://seoc.cl/publicaciones/cancer-infantil-en-chile-la-importancia-del-seguimiento/">«Cáncer infantil en Chile: la importancia del seguimiento»</a>, Sociedad Chilena de Enfermería Oncológica (16 de febrero de 2026).</li>
+      <li id="n26">M. Park y otros, <a href="https://doi.org/10.1002/pon.4819">«School performance of childhood cancer survivors in Korea»</a>, <i>Psycho-Oncology</i> (2018). 241 niños de 15 centros.</li>
+      <li id="n27">G5noticias, <a href="https://g5noticias.cl/2026/03/28/chile-eleva-la-sobrevida-en-cancer-infantil-y-desplaza-el-foco-hacia-calidad-de-vida/">«Chile eleva la sobrevida en cáncer infantil y desplaza el foco hacia calidad de vida»</a> (28 de marzo de 2026). 6.723 atenciones.</li>
+      <li id="n28">A. Becker y otros, <a href="https://doi.org/10.1007/s00520-021-06741-5">«Childhood leukemia and non-Hodgkin’s lymphoma survivors lack knowledge about their past disease and possible late effects»</a>, <i>Supportive Care in Cancer</i> (2022). 119 participantes de Chile y 52 de Croacia.</li>
+      <li id="n29">M. Wang y otros, <a href="https://doi.org/10.1186/s12885-026-15670-7">«Impact of cancer treatment on fertility in female childhood and adolescent cancer survivors»</a>, <i>BMC Cancer</i> (2026). 20 estudios con 7.217 pacientes.</li>
+      <li id="n30">K. El Alaoui-Lasmaili y otros, <a href="https://doi.org/10.1002/cam4.5339">«Fertility discussions and concerns in childhood cancer survivors, a systematic review for updated practice»</a>, <i>Cancer Medicine</i> (2022). 59 estudios.</li>
+      <li id="n31">Superintendencia de Salud, <a href="https://www.superdesalud.gob.cl/ley-de-olvido-oncologico/">Derecho al olvido oncológico: guía práctica para sobrevivientes de cáncer</a> (revisado en diciembre de 2026). Ley 21.656, vigente desde el 13 de febrero de 2024.</li>
+      <li id="n32">Dona Sangre Concepción, <a href="https://donasangreconcepcion.cl/pacientes-oncologicos/">Dona por los niños y niñas con cáncer</a> (revisado en diciembre de 2026).</li>
+      <li id="n33">Ministerio de Salud, <a href="https://www.minsal.cl/wp-content/uploads/2026/09/31-RPE-Donacion-de-sangre-y-terapia-transfusional.pdf">Donación de sangre y terapia transfusional</a>, documento de planificación N° 31 (2026). 18,4 donaciones por mil, calculadas sobre las personas de Fonasa; 121.088 altruistas, de las que 54.500 fueron de donantes nuevos.</li>
+      <li id="n34">La Tribuna, <a href="https://www.latribuna.cl/cronica-ciudadana/2026/08/07/familia-de-santa-barbara-busca-donantes-de-plaquetas-para-su-hijo-de-cuatro-anos-internado-en-santiago.html">«Familia de Santa Bárbara busca donantes de plaquetas para su hijo de cuatro años internado en Santiago»</a> (7 de agosto de 2026).</li>
+      <li id="n35">Ministerio de Salud, <a href="https://www.minsal.cl/donemos-sangre/">Donemos sangre</a> (revisado en diciembre de 2026). Incluye requisitos, mitos y direcciones.</li>
+      <li id="n36">Ministerio de Salud, <a href="https://www.minsal.cl/dona-sangre/lugares-y-horarios-para-donar-sangre/">Lugares y horarios para donar sangre</a> (revisado en diciembre de 2026).</li>
+      <li id="n37">Universidad de Chile, <a href="https://uchile.cl/noticias/241458/hospital-clinico-u-de-chile-llama-a-reforzar-la-donacion-de-sangre">Hospital Clínico U. de Chile llama a reforzar la donación de sangre</a> (16 de junio de 2026).</li>
+      <li id="n38">G. Brockington y otros, <a href="https://doi.org/10.1073/pnas.2018409118">«Storytelling increases oxytocin and positive emotions and decreases cortisol and pain in hospitalized children»</a>, <i>PNAS</i> (2021). 81 niños: 41 escucharon un cuento y 40 jugaron a las adivinanzas.</li>
+      <li id="n39">Fundación Giracuentos, <a href="https://giracuentos.cl/voluntario.html">Ser voluntario</a> (revisado en diciembre de 2026).</li>
+      <li id="n40">K. Sridharan y G. Sivaramakrishnan, <a href="https://doi.org/10.1007/s00431-016-2764-0">«Therapeutic clowns in pediatrics: a systematic review and meta-analysis of randomized controlled trials»</a>, <i>European Journal of Pediatrics</i> (2016). 19 ensayos.</li>
+      <li id="n41">G. Kapkın y otros, <a href="https://doi.org/10.14744/etd.2019.94940">«Effect of therapeutic play methods on hospitalized children in Turkey: Systematic review»</a>, <i>Journal of Clinical Practice and Research</i> (2020). 36 estudios, 25 de ellos ensayos.</li>
+      <li id="n42">Casa Ronald McDonald Chile, <a href="https://casaronaldmcdonald.cl/involucrate/voluntariado/">Voluntariado</a> (revisado en diciembre de 2026).</li>
+      <li id="n43">CONILE, <a href="https://www.conile.cl/nuestro-aporte/">Nuestro aporte</a> (revisado en diciembre de 2026).</li>
+      <li id="n44">G5noticias, <a href="https://g5noticias.cl/2024/12/07/la-solidaridad-mostro-todos-sus-colores-en-el-dia-del-voluntariado-del-hospital-dr-gustavo-fricke/">«La solidaridad mostró todos sus colores en el Día del Voluntariado del Hospital Dr. Gustavo Fricke»</a> (7 de diciembre de 2024).</li>
+      <li id="n45">L. Wang y otros, <a href="https://doi.org/10.3389/fped.2024.1324283">«Clown care in the clinical nursing of children: a meta-analysis and systematic review»</a>, <i>Frontiers in Pediatrics</i> (2024). 15 ensayos.</li>
+      <li id="n46">C. Potasz y otros, <a href="https://doi.org/10.3109/11038128.2012.729087">«Effect of play activities on hospitalized children’s stress: a randomized clinical trial»</a>, <i>Scandinavian Journal of Occupational Therapy</i> (2012).</li>
+      <li id="n47">S. G. T. da Silva y otros, <a href="https://doi.org/10.1590/0034-7167-2016-0353">«Influence of Therapeutic Play on the anxiety of hospitalized school-age children: Clinical trial»</a>, <i>Revista Brasileira de Enfermagem</i> (2017).</li>
+      <li id="n48">L. S. Franck y otros, <a href="https://doi.org/10.1186/s12913-017-2529-0">«The influence of family accommodation on pediatric hospital experience in Canada»</a>, <i>BMC Health Services Research</i> (2017). 1.240 madres y padres de diez hospitales.</li>
+      <li id="n49">L. S. Franck y otros, <a href="https://doi.org/10.1037/a0033556">«Accommodating families during a child’s hospital stay»</a>, <i>Families, Systems, &amp; Health</i> (2013). 2.081 respuestas.</li>
+      <li id="n50">L. Kelada y otros, <a href="https://doi.org/10.1016/j.pedn.2021.05.017">«Evaluation of an In-Hospital Recreation Room for Hospitalised Children and Their Families»</a>, <i>Journal of Pediatric Nursing</i> (2021). 123 madres y padres.</li>
+      <li id="n51">K. M. Abela y otros, <a href="https://doi.org/10.1016/j.pedn.2022.02.008">«Siblings’ experience during pediatric intensive care hospitalization»</a>, <i>Journal of Pediatric Nursing</i> (2022). 16 hermanos de 9 a 17 años.</li>
+      <li id="n52">A. Akça Sümengen y otros, <a href="https://doi.org/10.1016/j.pedn.2026.09.053">«Clinical outcomes of psychosocial interventions for healthy siblings of children with cancer»</a>, <i>Journal of Pediatric Nursing</i> (2026). 22 estudios.</li>
+      <li id="n53">T. Guan y otros, <a href="https://doi.org/10.1002/pon.5684">«Psychosocial interventions for siblings of children with cancer: A mixed methods systematic review»</a>, <i>Psycho-Oncology</i> (2021). 19 publicaciones.</li>
+      <li id="n54">D. Saatci y otros, <a href="https://doi.org/10.1136/archdischild-2019-317594">«Educational attainment in childhood cancer survivors: a meta-analysis»</a>, <i>Archives of Disease in Childhood</i> (2019). 26 estudios.</li>
+      <li id="n55">M. Molcho y otros, <a href="https://doi.org/10.1002/cam4.2154">«Educational attainment of childhood cancer survivors: A systematic review»</a>, <i>Cancer Medicine</i> (2019). 14 estudios.</li>
+      <li id="n56">A. Deegan y otros, <a href="https://doi.org/10.1002/pon.6128">«Social support and childhood cancer survivors: A systematic review (2006–2022)»</a>, <i>Psycho-Oncology</i> (2023). 10 estudios.</li>
+      <li id="n57">M. Weibel y otros, <a href="https://doi.org/10.1002/nop2.471">«Back to school with telepresence robot technology»</a>, <i>Nursing Open</i> (2020). Estudio piloto en Dinamarca.</li>
+      <li id="n58">E. H. Savaş y otros, <a href="https://doi.org/10.1016/j.pedn.2025.07.023">«Not like it used to be, but a new life: Social reintegration of adolescents after childhood cancer treatment»</a>, <i>Journal of Pediatric Nursing</i> (2025). 11 entrevistas.</li>
+      <li id="n59">K. C. Oeffinger y otros, <a href="https://doi.org/10.1056/NEJMsa060185">«Chronic Health Conditions in Adult Survivors of Childhood Cancer»</a>, <i>New England Journal of Medicine</i> (2006). 10.397 sobrevivientes tratados entre 1970 y 1986, comparados con 3.034 hermanos.</li>
+      <li id="n60">M. Ospelt y otros, <a href="https://doi.org/10.1186/s12913-026-15738-x">«And then there’s that… Insurance, legal, and financial hardships among childhood cancer survivors»</a>, <i>BMC Health Services Research</i> (2026). 29 participantes en Suiza.</li>
+      <li id="n61">Lecturalia, <a href="https://www.lecturalia.com/libro/20525/oscar-y-mamie-rose">ficha de «Oscar y Mamie Rose»</a>.</li>
+      <li id="n62">Lecturalia, <a href="https://www.lecturalia.com/libro/19282/el-mundo-amarillo-si-crees-en-los-suenos-ellos-se-crearan">ficha de «El mundo amarillo»</a>.</li>
+    </ol>
+  </section>
+</div>
+</main>
+
+
+<style id="guia-css">
+.guia{position:fixed; z-index:20; font-family:var(--f-ui); opacity:0; pointer-events:none; transition:opacity .2s}
+.guia.ver{opacity:1; pointer-events:auto}
+.guia ol{list-style:none; margin:0; padding:0}
+.guia a{display:flex; gap:10px; align-items:baseline; text-decoration:none; color:var(--gris); font:500 14px/1.3 var(--f-ui); padding:7px 0 7px 14px; border-left:3px solid var(--linea)}
+.guia a b{font:400 16px/1 'Anton',Impact,sans-serif; color:inherit; min-width:.8em}
+.guia a:hover{color:var(--negro)}
+.guia a.activo{color:var(--negro); font-weight:700; border-left-color:var(--coral)}
+.guia a.activo b{color:var(--coral)}
+.guia .g-tit{font:italic 400 15px/1.2 var(--f-texto); color:var(--gris); margin:0 0 10px}
+.guia-fila{display:none}
+@media (min-width:1180px){
+  .guia{top:110px; left:max(24px, calc(50% - 340px - 250px)); width:210px; background:var(--crema); padding:16px 16px 12px; border:1px solid var(--linea)}
+}
+@media (max-width:1179px){
+  .guia{top:var(--guia-top,0px); left:0; right:0; background:var(--crema); border-bottom:1px solid var(--linea); box-shadow:0 2px 10px rgba(0,0,0,.06)}
+  .guia .g-tit{display:none}
+  .cab{padding-top:calc(clamp(48px,7vw,96px) + 52px)}
+  .guia-fila{display:flex; align-items:center; gap:4px; padding:0 8px 0 18px; height:52px}
+  .guia-btn{display:flex; align-items:center; gap:10px; flex:1; min-width:0; background:none; border:0; padding:0; font:700 15px/1.2 var(--f-ui); color:var(--negro); text-align:left; cursor:pointer}
+  .guia-btn b{font:400 20px/1 'Anton',Impact,sans-serif; color:var(--coral)}
+  .guia-btn span{overflow:hidden; text-overflow:ellipsis; white-space:nowrap}
+  .guia-btn i{font-style:normal; color:var(--gris); margin-left:auto; transition:transform .2s}
+  .guia.abierta .guia-btn i{transform:rotate(180deg)}
+  .guia-flecha{flex:none; width:40px; height:40px; border:0; background:none; font:700 20px/1 var(--f-ui); color:var(--negro); cursor:pointer}
+  .guia-flecha:disabled{color:var(--linea); cursor:default}
+  .guia ol{display:none; padding:4px 18px 14px}
+  .guia.abierta ol{display:block}
+}
+.parte{scroll-margin-top:72px}
+@media (prefers-reduced-motion:reduce){.guia{transition:none}}
+</style>
+<script>
+(function(){
+  var links=[].slice.call(document.querySelectorAll('.indice ol a'));
+  if(!links.length) return;
+  var items=links.map(function(a,i){return {id:a.getAttribute('href').slice(1), txt:a.textContent, n:i+1}});
+  var nav=document.createElement('nav'); nav.className='guia'; nav.setAttribute('aria-label','Capítulos de este desafío');
+  nav.innerHTML='<div class="guia-fila"><button class="guia-flecha" data-d="-1" aria-label="Capítulo anterior">‹</button><button class="guia-btn" aria-expanded="false"><b></b><span></span><i>▾</i></button><button class="guia-flecha" data-d="1" aria-label="Capítulo siguiente">›</button></div><p class="g-tit">En este desafío</p><ol>'+
+    items.map(function(it){return '<li><a href="#'+it.id+'"><b>'+it.n+'</b>'+it.txt+'</a></li>'}).join('')+'</ol>';
+  document.body.appendChild(nav);
+  var as=[].slice.call(nav.querySelectorAll('ol a')), btn=nav.querySelector('.guia-btn'), actual=0;
+  function ir(i){var el=document.getElementById(items[i].id); if(el) el.scrollIntoView({behavior: matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'}); nav.classList.remove('abierta'); btn.setAttribute('aria-expanded','false');}
+  as.forEach(function(a,i){a.addEventListener('click',function(e){e.preventDefault(); ir(i);})});
+  btn.addEventListener('click',function(){var ab=nav.classList.toggle('abierta'); btn.setAttribute('aria-expanded',ab)});
+  [].forEach.call(nav.querySelectorAll('.guia-flecha'),function(f){f.addEventListener('click',function(){var j=actual+ +f.dataset.d; if(j>=0&&j<items.length) ir(j);})});
+  var indice=document.querySelector('.indice');
+  function marcar(){
+    var y=innerHeight*0.3, k=0;
+    items.forEach(function(it,i){var el=document.getElementById(it.id); if(el && el.getBoundingClientRect().top<=y) k=i;});
+    actual=k;
+    as.forEach(function(a,i){a.classList.toggle('activo',i===k); if(i===k) a.setAttribute('aria-current','true'); else a.removeAttribute('aria-current');});
+    btn.querySelector('b').textContent=items[k].n; btn.querySelector('span').textContent=items[k].txt;
+    var fl=nav.querySelectorAll('.guia-flecha'); fl[0].disabled=k===0; fl[1].disabled=k===items.length-1;
+    var r=indice.getBoundingClientRect(); var notas=document.getElementById('notas');
+    var fin=notas && notas.getBoundingClientRect().top<innerHeight*0.5;
+    var mg=document.querySelector('.migas'); nav.style.setProperty('--guia-top', (mg ? Math.max(0, Math.round(mg.getBoundingClientRect().bottom)) : 0)+'px');
+    var movil=matchMedia('(max-width:1179px)').matches; /* en móvil la barra se ve desde el inicio */
+    nav.classList.toggle('ver', (movil || r.bottom<0) && !fin);
+    if(!nav.classList.contains('ver')) nav.classList.remove('abierta');
+  }
+  addEventListener('scroll',marcar,{passive:true}); addEventListener('resize',marcar); marcar();
+})();
+</script>
+<script src="../js/datos/areas.js?v=44"></script>
+<script src="../js/menu.js?v=5" data-base="../"></script>
+</body>
+</html>

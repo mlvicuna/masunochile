@@ -171,5 +171,12 @@ window.RELACIONADOS = {
   "cuidar-a-quien-cuida",
   "redes-de-cuidado",
   "soledad-mayores"
+ ],
+ "ninos-hospitalizados": [
+  "donacion",
+  "cuidar-a-quien-cuida",
+  "pobreza-infantil",
+  "convivencia-escolar",
+  "duelo"
  ]
 };
