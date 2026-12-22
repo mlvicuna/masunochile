@@ -1075,5 +1075,52 @@ window.ORGS_DESAFIOS = {
    "url": "https://todomejora.org",
    "dom": "todomejora.org"
   }
+ ],
+ "migrantes": [
+  {
+   "n": "Servicio Jesuita a Migrantes",
+   "url": "https://sjmchile.org",
+   "dom": "sjmchile.org"
+  },
+  {
+   "n": "INCAMI",
+   "url": "https://incami.cl",
+   "dom": "incami.cl"
+  },
+  {
+   "n": "Fundación Scalabrini",
+   "url": "https://fundacionscalabrini.cl",
+   "dom": "fundacionscalabrini.cl"
+  },
+  {
+   "n": "Corporación La Matriz",
+   "url": "https://corporacionlamatriz.cl",
+   "dom": "corporacionlamatriz.cl"
+  },
+  {
+   "n": "Fundación Madre Josefa",
+   "url": "https://fundacionmadrejosefa.cl",
+   "dom": "fundacionmadrejosefa.cl"
+  },
+  {
+   "n": "Infomigra",
+   "url": "https://www.infomigra.org",
+   "dom": "infomigra.org"
+  },
+  {
+   "n": "FASIC",
+   "url": "http://fasic.cl/wp/",
+   "dom": "fasic.cl"
+  },
+  {
+   "n": "Cáritas Chile",
+   "url": "https://www.caritaschile.org",
+   "dom": "caritaschile.org"
+  },
+  {
+   "n": "Fundación Emplea",
+   "url": "https://www.fundacionemplea.cl",
+   "dom": "fundacionemplea.cl"
+  }
  ]
 };

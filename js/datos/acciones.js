@@ -489,6 +489,22 @@ window.ACCIONES = [
   "url": "desafio/cohesion.html#hacer-2"
  },
  {
+  "tema": "migrantes",
+  "n": 1,
+  "donde": "Un par de horas a la semana, durante unos tres meses",
+  "t": "Enseñar español como voluntario a personas migrantes",
+  "r": "En Massachusetts, unas clases de inglés para adultos tenían más interesados que cupos y se hizo un sorteo. Eso permitió medir su efecto con precisión: tomarlas aumentó en 56% los ingresos anuales.",
+  "url": "desafio/migrantes.html#hacer-1"
+ },
+ {
+  "tema": "migrantes",
+  "n": 2,
+  "donde": "Cuando necesites contratar a alguien",
+  "t": "Contratar a personas migrantes con contrato",
+  "r": "Un contrato tiene efectos desde el primer mes: da cobertura de salud, licencias médicas, cotizaciones para la pensión, seguro de cesantía y protección si hay un accidente. También ayuda a otros.",
+  "url": "desafio/migrantes.html#hacer-2"
+ },
+ {
   "tema": "cuidar-a-quien-cuida",
   "n": 1,
   "donde": "Con alguien de tu barrio o de tu trabajo, una vez a la semana",
