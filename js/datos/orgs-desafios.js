@@ -479,12 +479,12 @@ window.ORGS_DESAFIOS = {
   },
   {
    "n": "Fundación Súmate",
-   "url": "https://www.hogardecristo.cl/sumate/",
-   "dom": "hogardecristo.cl"
+   "url": "https://www.hogardecristo.cl/sumate",
+   "dom": "hogardecristo.cl/sumate"
   },
   {
    "n": "Fundación Proyecto B",
-   "url": "https://www.fundacionproyectob.cl",
+   "url": "https://fundacionproyectob.cl",
    "dom": "fundacionproyectob.cl"
   },
   {
@@ -494,7 +494,7 @@ window.ORGS_DESAFIOS = {
   },
   {
    "n": "Fundación Tierra de Esperanza",
-   "url": "https://tdesperanza.cl",
+   "url": "https://www.tdesperanza.cl",
    "dom": "tdesperanza.cl"
   }
  ],

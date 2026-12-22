@@ -179,9 +179,9 @@ window.ACCIONES = [
  {
   "tema": "riesgos-adolescencia",
   "n": 1,
-  "donde": "Para empezar",
+  "donde": "En tu casa y en cada celebración",
   "t": "No darles alcohol a los menores de edad, ni siquiera en la casa, y saber dónde y con quién están",
-  "r": "Está muy extendida la idea de que enseñar a tomar en la casa protege. La evidencia dice lo contrario.",
+  "r": "Mucha gente cree que enseñar a tomar en la casa protege.",
   "url": "desafio/riesgos-adolescencia.html#hacer-1"
  },
  {
@@ -189,15 +189,15 @@ window.ACCIONES = [
   "n": 2,
   "donde": "Con otros, en el colegio",
   "t": "Proponer en el colegio un programa de prevención con evidencia",
-  "r": "Lo que funciona no es una charla al año, sino programas que enseñan a manejar emociones, a decir que no y a resistir la presión del grupo, aplicados por los propios profesores durante varios años.",
+  "r": "Los programas que enseñan a manejar emociones, a decir que no y a resistir la presión del grupo previenen más que la charla anual. El efecto es pequeño, y alcanza a todo un curso.",
   "url": "desafio/riesgos-adolescencia.html#hacer-2"
  },
  {
   "tema": "riesgos-adolescencia",
   "n": 3,
-  "donde": "Con regularidad, durante un año",
+  "donde": "Con regularidad, durante al menos un año",
   "t": "Ser mentor o tutor de un joven que no tiene a un adulto cerca",
-  "r": "Un adulto que no es su padre y que se junta con un joven cada semana, durante mucho tiempo, reduce la delincuencia y mejora el rendimiento escolar. El efecto es modesto pero consistente. La condición es la constancia.",
+  "r": "Una revisión de 46 estudios con jóvenes en riesgo encontró que quienes tuvieron un mentor cometieron menos delitos, fueron menos agresivos y consumieron menos drogas.",
   "url": "desafio/riesgos-adolescencia.html#hacer-3"
  },
  {
