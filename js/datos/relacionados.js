@@ -156,5 +156,13 @@ window.RELACIONADOS = {
   "cuidar-a-quien-cuida",
   "salud-mental-jovenes",
   "seguridad-barrio"
+ ],
+ "duelo": [
+  "suicidio",
+  "estigma",
+  "cuidar-a-quien-cuida",
+  "primera-infancia",
+  "soledad-mayores",
+  "fin-de-mes"
  ]
 };

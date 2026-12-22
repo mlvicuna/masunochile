@@ -87,7 +87,7 @@
       U('1758274252296-a63b1d7d4bb8', '50% 40%', 'Dos mujeres conversan en una mesa al aire libre')
     ],
     'adicciones': [U('1654432008892-5cf90d13df6b', '50% 40%', 'Dos hombres jóvenes conversan sentados al aire libre'), P('3760284', '55% 30%', 'Un hombre mira su celular en su pieza')],
-    'duelo': [U('1484973768669-7fb6b5451095', '50% 45%', 'Una persona consuela a otra en un sillón')],
+    'duelo': [U('1505189014261-0148f9aefa85', '50% 35%', 'Un hombre mayor abraza a una mujer en un parque'), U('1484973768669-7fb6b5451095', '50% 45%', 'Una persona consuela a otra en un sillón')],
     'donacion': [U('1615461066159-fea0960485d5', '50% 50%', 'Una persona dona sangre')],
     'trato-digno': [P('10029828', '50% 40%', 'Dos jóvenes conversan en lengua de señas')],
     'calle-vivienda': [U('1610396453031-c64b629c4b58', '50% 45%', 'Un hombre en situación de calle sentado en la vereda')],
