@@ -36,7 +36,8 @@ window.RELACIONADOS = {
   "neurodivergencias",
   "violencia-colegios",
   "leer-comprender",
-  "trastornos-alimentarios"
+  "trastornos-alimentarios",
+  "trato-digno"
  ],
  "salud-mental-jovenes": [
   "pantallas",
@@ -87,7 +88,8 @@ window.RELACIONADOS = {
   "brecha-digital",
   "proteccion-mayores",
   "buen-trato-trabajo",
-  "cohesion"
+  "cohesion",
+  "trato-digno"
  ],
  "riesgos-adolescencia": [
   "salud-mental-jovenes",
@@ -121,7 +123,8 @@ window.RELACIONADOS = {
   "primera-infancia",
   "pobreza-infantil",
   "edadismo",
-  "neurodivergencias"
+  "neurodivergencias",
+  "trato-digno"
  ],
  "redes-de-cuidado": [
   "cuidar-a-quien-cuida",
@@ -232,6 +235,15 @@ window.RELACIONADOS = {
   "cuidar-a-quien-cuida",
   "pobreza-infantil",
   "salud-mental-jovenes",
-  "cohesion"
+  "cohesion",
+  "trato-digno"
+ ],
+ "trato-digno": [
+  "cuidar-a-quien-cuida",
+  "neurodivergencias",
+  "cohesion",
+  "edadismo",
+  "convivencia-escolar",
+  "pobreza-infantil"
  ]
 };
