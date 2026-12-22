@@ -711,5 +711,29 @@ window.ACCIONES = [
   "t": "Ofrecer en tu trabajo asesoría sobre deudas a los trabajadores",
   "r": "Recibir orientación en un lugar al que uno ya va facilita las cosas.",
   "url": "desafio/fin-de-mes.html#hacer-3"
+ },
+ {
+  "tema": "calle-vivienda",
+  "n": 1,
+  "donde": "En tu casa, antes de que empiece el frío",
+  "t": "Donar a una organización la ropa y las cosas que ya no usas y están en buen estado",
+  "r": "El efecto es directo: quien se moja puede cambiarse. Los zapatos son especialmente útiles.",
+  "url": "desafio/calle-vivienda.html#hacer-1"
+ },
+ {
+  "tema": "calle-vivienda",
+  "n": 2,
+  "donde": "Una vez a la semana o cada quince días, con un equipo",
+  "t": "Ser voluntario en un programa que acompaña a personas en situación de calle y las ayuda a llegar a salud, a hacer trámites o a encontrar un lugar donde vivir",
+  "r": "Acompañar de cerca funciona. Una revisión de 56 estudios encontró que las personas con un apoyo intensivo pasaron menos días en la calle. Con un apoyo más débil, los cambios fueron pocos y duraron menos. Esos equipos eran profesionales.",
+  "url": "desafio/calle-vivienda.html#hacer-2"
+ },
+ {
+  "tema": "calle-vivienda",
+  "n": 3,
+  "donde": "En tu empresa, tu taller o tu negocio",
+  "t": "Dar trabajo a quien está saliendo de la calle, a través de un programa que lo acompaña",
+  "r": "Ramón tiene 54 años y vive bajo un puente en Quinta Normal. «Quiero trabajar, aunque sea por el mínimo, y cambiar mi vida», dice.",
+  "url": "desafio/calle-vivienda.html#hacer-3"
  }
 ];

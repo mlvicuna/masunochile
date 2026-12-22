@@ -1538,5 +1538,52 @@ window.ORGS_DESAFIOS = {
    "url": "https://nuestracalle.org/",
    "dom": "nuestracalle.org"
   }
+ ],
+ "calle-vivienda": [
+  {
+   "n": "Hogar de Cristo",
+   "url": "https://www.hogardecristo.cl/",
+   "dom": "hogardecristo.cl"
+  },
+  {
+   "n": "Corporación Nuestra Casa",
+   "url": "https://www.nuestra-casa.cl/",
+   "dom": "nuestra-casa.cl"
+  },
+  {
+   "n": "Corporación Moviliza",
+   "url": "https://movilizachile.org/",
+   "dom": "movilizachile.org"
+  },
+  {
+   "n": "Salud Calle",
+   "url": "https://saludcalle.cl/",
+   "dom": "saludcalle.cl"
+  },
+  {
+   "n": "Fundación Cristo Vive",
+   "url": "https://fcristovive.cl/calle",
+   "dom": "fcristovive.cl"
+  },
+  {
+   "n": "Ejército de Salvación",
+   "url": "https://www.ejercitodesalvacion.cl/",
+   "dom": "ejercitodesalvacion.cl"
+  },
+  {
+   "n": "Fundación Banco de Ropa",
+   "url": "https://www.bancoderopa.cl/",
+   "dom": "bancoderopa.cl"
+  },
+  {
+   "n": "TECHO-Chile",
+   "url": "https://cl.techo.org/",
+   "dom": "cl.techo.org"
+  },
+  {
+   "n": "Fundación Emplea",
+   "url": "https://fundacionemplea.cl/",
+   "dom": "fundacionemplea.cl"
+  }
  ]
 };
