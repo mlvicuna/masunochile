@@ -27,25 +27,25 @@ window.ACCIONES = [
  {
   "tema": "edadismo",
   "n": 1,
-  "donde": "En tu trabajo o tu comunidad",
+  "donde": "En tu trabajo o tu comunidad, una tarde",
   "t": "Hacer un taller sobre edadismo",
-  "r": "Una revisión de 63 estudios, con más de seis mil participantes, encontró que las actividades para reducir el edadismo mejoran las actitudes hacia las personas mayores, lo que se sabe sobre la vejez y la comodidad para relacionarse con ellas.",
+  "r": "Entender mejor la vejez ya cambia algo. La revisión de 63 estudios, con más de seis mil participantes, encontró que la educación y el contacto entre generaciones mejoran las actitudes hacia las personas mayores.",
   "url": "desafio/edadismo.html#hacer-1"
  },
  {
   "tema": "edadismo",
   "n": 2,
-  "donde": "Con otros, con regularidad",
+  "donde": "Dos veces a la semana, durante varios meses",
   "t": "Participar como voluntario en un programa que reúne a jóvenes y personas mayores",
-  "r": "En Fundación Amanoz, jóvenes voluntarios llaman cada semana a personas mayores que viven solas.",
+  "r": "En Renca, Paine y Melipilla se midieron los prejuicios de 68 voluntarios antes y después de acompañar por teléfono a personas mayores.",
   "url": "desafio/edadismo.html#hacer-2"
  },
  {
   "tema": "edadismo",
   "n": 3,
-  "donde": "En un colegio o en tu barrio",
+  "donde": "En un colegio o en tu barrio, durante un año",
   "t": "Organizar un programa que reúna a jóvenes y personas mayores",
-  "r": "Combinar información con contacto real es lo que más cambia las actitudes, y funciona mejor cuando la persona mayor tiene un papel de verdad.",
+  "r": "El ejemplo más estudiado partió en escuelas públicas de Baltimore, en Estados Unidos, donde personas mayores ayudaban a leer a los niños varias veces por semana.",
   "url": "desafio/edadismo.html#hacer-3"
  },
  {

@@ -55,14 +55,39 @@ window.ORGS_DESAFIOS = {
    "dom": "amanoz.cl"
   },
   {
+   "n": "Fundación Familias Primero",
+   "url": "https://www.familiasprimero.cl",
+   "dom": "familiasprimero.cl"
+  },
+  {
+   "n": "Gerópolis, Universidad de Valparaíso",
+   "url": "https://geropolis.uv.cl",
+   "dom": "geropolis.uv.cl"
+  },
+  {
+   "n": "Fundación GeroCultura",
+   "url": "https://gerocultura.cl",
+   "dom": "gerocultura.cl"
+  },
+  {
+   "n": "Fundación GeroActivismo",
+   "url": "https://geroactivismo.com",
+   "dom": "geroactivismo.com"
+  },
+  {
+   "n": "Fundación Conecta Mayor UC",
+   "url": "https://conectamayor.cl/voluntariado/",
+   "dom": "conectamayor.cl"
+  },
+  {
    "n": "Fundación Las Rosas",
    "url": "https://www.fundacionlasrosas.cl",
    "dom": "fundacionlasrosas.cl"
   },
   {
-   "n": "Observatorio del Envejecimiento UC-Confuturo",
-   "url": "https://observatorioenvejecimiento.uc.cl",
-   "dom": "observatorioenvejecimiento.uc.cl"
+   "n": "SeniorLab UC",
+   "url": "https://seniorlab.uc.cl",
+   "dom": "seniorlab.uc.cl"
   },
   {
    "n": "SENAMA",
