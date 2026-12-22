@@ -148,5 +148,13 @@ window.RELACIONADOS = {
   "cuidar-a-quien-cuida",
   "suicidio",
   "buen-trato-trabajo"
+ ],
+ "adicciones": [
+  "riesgos-adolescencia",
+  "estigma",
+  "suicidio",
+  "cuidar-a-quien-cuida",
+  "salud-mental-jovenes",
+  "seguridad-barrio"
  ]
 };
