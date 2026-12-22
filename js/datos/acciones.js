@@ -615,5 +615,21 @@ window.ACCIONES = [
   "t": "Armar una red así en tu barrio, junto al consultorio o la junta de vecinos",
   "r": "Aquí el respaldo también es débil. Las «comunidades compasivas», barrios que se organizan para acompañar a enfermos y a quienes los cuidan, se han extendido por muchos países, pero casi no se han evaluado con rigor.",
   "url": "desafio/redes-de-cuidado.html#hacer-2"
+ },
+ {
+  "tema": "buen-trato-trabajo",
+  "n": 1,
+  "donde": "En tu trabajo, el mismo día en que lo veas",
+  "t": "Apoyar a quien es maltratado en tu trabajo y no quedarte callado",
+  "r": "En equipos donde más personas defendían al afectado, el acoso se asociaba menos con perder las ganas de trabajar. Donde más gente miraba sin hacer nada, se asociaba más. A muchos los frena el temor a ser los siguientes.",
+  "url": "desafio/buen-trato.html#hacer-1"
+ },
+ {
+  "tema": "buen-trato-trabajo",
+  "n": 2,
+  "donde": "Con tu equipo, durante unos seis meses",
+  "t": "Proponer en tu trabajo un programa de buen trato para los equipos",
+  "r": "El programa más estudiado acompaña a cada equipo durante unos seis meses para que defina cómo se quiere tratar.",
+  "url": "desafio/buen-trato.html#hacer-2"
  }
 ];

@@ -1355,5 +1355,52 @@ window.ORGS_DESAFIOS = {
    "url": "https://fundacionlsch.cl/",
    "dom": "fundacionlsch.cl"
   }
+ ],
+ "buen-trato-trabajo": [
+  {
+   "n": "Instituto de Seguridad Laboral",
+   "url": "https://www.isl.gob.cl/",
+   "dom": "isl.gob.cl"
+  },
+  {
+   "n": "Buen Trato, de la ACHS",
+   "url": "https://www.achs.cl/buentrato",
+   "dom": "achs.cl"
+  },
+  {
+   "n": "Instituto de Seguridad del Trabajo",
+   "url": "https://ist.cl/",
+   "dom": "ist.cl"
+  },
+  {
+   "n": "Fundación CChC",
+   "url": "https://www.fundacioncchc.cl/",
+   "dom": "fundacioncchc.cl"
+  },
+  {
+   "n": "ChileMujeres",
+   "url": "https://www.chilemujeres.cl/",
+   "dom": "chilemujeres.cl"
+  },
+  {
+   "n": "ComunidadMujer",
+   "url": "https://comunidadmujer.cl/",
+   "dom": "comunidadmujer.cl"
+  },
+  {
+   "n": "Fundación Chile Unido",
+   "url": "https://www.chileunido.cl/",
+   "dom": "chileunido.cl"
+  },
+  {
+   "n": "Labofam",
+   "url": "https://labofam.cl/",
+   "dom": "labofam.cl"
+  },
+  {
+   "n": "Fundación Descúbreme",
+   "url": "https://www.descubreme.cl/",
+   "dom": "descubreme.cl"
+  }
  ]
 };
