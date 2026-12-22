@@ -449,6 +449,30 @@ window.ACCIONES = [
   "url": "desafio/ninos-hospitalizados.html#hacer-3"
  },
  {
+  "tema": "alimentacion",
+  "n": 1,
+  "donde": "Una o dos veces a la semana, cerca de tu casa o de tu trabajo",
+  "t": "Sumarte a un grupo de caminata en tu barrio o tu trabajo",
+  "r": "Una revisión de 42 estudios siguió a personas que entraron a un grupo de caminata. Al terminar tenían la presión más baja, menos síntomas de depresión y más resistencia. Pocos se retiraron.",
+  "url": "desafio/alimentacion.html#hacer-1"
+ },
+ {
+  "tema": "alimentacion",
+  "n": 2,
+  "donde": "Un día fijo a la semana, durante tres meses para empezar",
+  "t": "Organizar un grupo de caminata",
+  "r": "No necesitas ser profesor de educación física. Al comparar 19 estudios, los grupos guiados por profesionales y los guiados por personas comunes tuvieron resultados parecidos.",
+  "url": "desafio/alimentacion.html#hacer-2"
+ },
+ {
+  "tema": "alimentacion",
+  "n": 3,
+  "donde": "Con el colegio más cercano, durante un año escolar y su verano",
+  "t": "Proponer un huerto en el colegio del barrio",
+  "r": "En 16 escuelas de Texas, los niños que tuvieron un huerto y clases de cocina durante un año escolar comieron más verduras que los demás. El aumento fue modesto y su peso no cambió.",
+  "url": "desafio/alimentacion.html#hacer-3"
+ },
+ {
   "tema": "cuidar-a-quien-cuida",
   "n": 1,
   "donde": "Con alguien de tu barrio o de tu trabajo, una vez a la semana",

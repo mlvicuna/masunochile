@@ -981,5 +981,52 @@ window.ORGS_DESAFIOS = {
    "url": "https://www.dkms.cl",
    "dom": "dkms.cl"
   }
+ ],
+ "alimentacion": [
+  {
+   "n": "Fundación Caminatas",
+   "url": "https://caminatas.cl",
+   "dom": "caminatas.cl"
+  },
+  {
+   "n": "Camina 60+",
+   "url": "https://camina60mas.uc.cl",
+   "dom": "camina60mas.uc.cl"
+  },
+  {
+   "n": "Fundación Huertas Comunitarias",
+   "url": "https://huertascomunitarias.cl",
+   "dom": "huertascomunitarias.cl"
+  },
+  {
+   "n": "Corporación Cultiva",
+   "url": "https://www.cultiva.cl",
+   "dom": "cultiva.cl"
+  },
+  {
+   "n": "Fundación La Milpa",
+   "url": "https://fundacionlamilpa.cl",
+   "dom": "fundacionlamilpa.cl"
+  },
+  {
+   "n": "Fundación Mi Parque",
+   "url": "https://miparque.cl",
+   "dom": "miparque.cl"
+  },
+  {
+   "n": "Fútbol Más",
+   "url": "https://futbolmas.org",
+   "dom": "futbolmas.org"
+  },
+  {
+   "n": "5 al día Chile",
+   "url": "https://5aldia.cl",
+   "dom": "5aldia.cl"
+  },
+  {
+   "n": "INTA, Universidad de Chile",
+   "url": "https://inta.uchile.cl",
+   "dom": "inta.uchile.cl"
+  }
  ]
 };
