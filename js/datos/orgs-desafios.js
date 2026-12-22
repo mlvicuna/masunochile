@@ -756,5 +756,52 @@ window.ORGS_DESAFIOS = {
    "url": "https://sochitab.cl",
    "dom": "sochitab.cl"
   }
+ ],
+ "suicidio": [
+  {
+   "n": "Fundación José Ignacio",
+   "url": "https://fundacionjoseignacio.org",
+   "dom": "fundacionjoseignacio.org"
+  },
+  {
+   "n": "Fundación Míranos",
+   "url": "https://www.fundacionmiranos.org",
+   "dom": "fundacionmiranos.org"
+  },
+  {
+   "n": "Fundación Duelo Contigo",
+   "url": "https://www.clinicadeduelo.cl/fundacion/",
+   "dom": "clinicadeduelo.cl"
+  },
+  {
+   "n": "Fundación Todo Mejora",
+   "url": "https://todomejora.org",
+   "dom": "todomejora.org"
+  },
+  {
+   "n": "Fundación Summer",
+   "url": "https://fsummer.org",
+   "dom": "fsummer.org"
+  },
+  {
+   "n": "Núcleo Milenio Imhay",
+   "url": "https://www.imhay.org",
+   "dom": "imhay.org"
+  },
+  {
+   "n": "Fundación Amanoz",
+   "url": "https://www.amanoz.cl",
+   "dom": "amanoz.cl"
+  },
+  {
+   "n": "Línea Libre",
+   "url": "https://www.linealibre.cl",
+   "dom": "linealibre.cl"
+  },
+  {
+   "n": "PsiConecta",
+   "url": "https://psiconecta.org",
+   "dom": "psiconecta.org"
+  }
  ]
 };

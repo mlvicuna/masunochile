@@ -345,6 +345,22 @@ window.ACCIONES = [
   "url": "desafio/estigma.html#hacer-3"
  },
  {
+  "tema": "suicidio",
+  "n": 1,
+  "donde": "Hoy, con alguien de tu trabajo o de tu barrio",
+  "t": "Acercarte a alguien que te preocupa, preguntarle cómo está y ayudarlo a buscar apoyo",
+  "r": "Sentirse acompañado protege. En diez ensayos, entre quienes participaron en programas de apoyo social hubo cerca de la mitad de muertes por suicidio, aunque los intentos no bajaron con claridad.",
+  "url": "desafio/suicidio.html#hacer-1"
+ },
+ {
+  "tema": "suicidio",
+  "n": 2,
+  "donde": "Unas horas, en línea o con tu organización",
+  "t": "Hacer un curso de prevención del suicidio para saber orientar a otros",
+  "r": "Estos cursos enseñan a reconocer señales, preguntar y conectar a la persona con la ayuda. En inglés, a quien los hace se le llama gatekeeper, algo así como «guardián».",
+  "url": "desafio/suicidio.html#hacer-2"
+ },
+ {
   "tema": "cuidar-a-quien-cuida",
   "n": 1,
   "donde": "Con alguien de tu barrio o de tu trabajo, una vez a la semana",
