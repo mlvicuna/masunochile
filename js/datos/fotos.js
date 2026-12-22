@@ -81,7 +81,7 @@
     'ia-ninez': [U('1759646827278-27c5733e0cee', '50% 50%', 'Las manos de un niño escriben en el teclado de un computador')],
     'desercion': [P('33940741', '50% 40%', 'Una persona estudia de noche con una lámpara')],
     'neurodivergencias': [U('1494451930944-8998635c2123', '50% 40%', 'Una madre junta su cara con la de su hijo')],
-    'suicidio': [P('20459084', '50% 35%', 'Dos personas conversan sentadas a una mesa')],
+    'suicidio': [U('1544486927-c903fcc7dcc3', '50% 40%', 'Dos hombres conversan sentados frente a frente en la mesa de un café'), P('20459084', '50% 35%', 'Dos personas conversan sentadas a una mesa')],
     'estigma': [
       U('1760976353573-c1cbf1b74bc3', '50% 45%', 'Dos personas sentadas de espaldas en la banca de una plaza; una abraza a la otra por los hombros'),
       U('1758274252296-a63b1d7d4bb8', '50% 40%', 'Dos mujeres conversan en una mesa al aire libre')

@@ -42,7 +42,7 @@ window.TEMAS_LISTA = [
   {id:'leer-comprender', n:'Leer y comprender', areas:['educacion','ninez'], listo:true, d:'Niños y adultos que leen, pero no entienden lo que leen.'},
   {id:'nivelacion', n:'Nivelación de estudios', areas:['educacion','mayores','trabajo'], listo:true, d:'Adultos que vuelven a terminar el colegio.'},
   {id:'estigma', n:'Salud mental: hablar y acompañar', areas:['salud','trabajo'], d:'Hablar de salud mental sin miedo y saber cómo acompañar.', listo:true},
-  {id:'suicidio', n:'Suicidio y prevención', areas:['salud','ninez'], d:'Saber ver las señales y acompañar a quien está en riesgo.'},
+  {id:'suicidio', n:'Suicidio y prevención', areas:['salud','ninez'], d:'Saber ver las señales y acompañar a quien está en riesgo.', listo:true},
   {id:'adicciones', n:'Adicciones', areas:['salud','ninez','seguridad'], d:'Alcohol, drogas y apuestas en línea, y el apoyo a las familias.'},
   {id:'duelo', n:'Duelo y fin de la vida', areas:['salud','cuidados','ninez'], d:'Acompañar el final de la vida y a quienes quedan.'},
   {id:'donacion', n:'Donación de sangre y órganos', areas:['salud'], d:'Un gesto que salva vidas y que todavía muchos no conocen.'},

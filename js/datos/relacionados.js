@@ -133,6 +133,14 @@ window.RELACIONADOS = {
   "pobreza-infantil",
   "riesgos-adolescencia"
  ],
+ "suicidio": [
+  "estigma",
+  "salud-mental-jovenes",
+  "soledad-mayores",
+  "cuidar-a-quien-cuida",
+  "adicciones",
+  "fin-de-mes"
+ ],
  "estigma": [
   "salud-mental-jovenes",
   "soledad-mayores",
