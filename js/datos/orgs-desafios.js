@@ -412,7 +412,7 @@ window.ORGS_DESAFIOS = {
  "soledad-mayores": [
   {
    "n": "Fundación Amanoz",
-   "url": "https://amanoz.cl/voluntariado/",
+   "url": "https://www.amanoz.cl/voluntariado/",
    "dom": "amanoz.cl"
   },
   {
@@ -424,6 +424,31 @@ window.ORGS_DESAFIOS = {
    "n": "Hogar de Cristo",
    "url": "https://www.hogardecristo.cl",
    "dom": "hogardecristo.cl"
+  },
+  {
+   "n": "Fundación Conecta Mayor UC",
+   "url": "https://conectamayor.cl/voluntariado/",
+   "dom": "conectamayor.cl"
+  },
+  {
+   "n": "Fundación Familias Primero",
+   "url": "https://www.familiasprimero.cl",
+   "dom": "familiasprimero.cl"
+  },
+  {
+   "n": "Gerópolis, Universidad de Valparaíso",
+   "url": "https://geropolis.uv.cl",
+   "dom": "geropolis.uv.cl"
+  },
+  {
+   "n": "Fundación GeroCultura",
+   "url": "https://gerocultura.cl",
+   "dom": "gerocultura.cl"
+  },
+  {
+   "n": "Caritas Chile",
+   "url": "https://www.caritaschile.org",
+   "dom": "caritaschile.org"
   },
   {
    "n": "SENAMA",

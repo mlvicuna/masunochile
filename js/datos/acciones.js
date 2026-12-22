@@ -3,25 +3,25 @@ window.ACCIONES = [
  {
   "tema": "soledad-mayores",
   "n": 1,
-  "donde": "Esta semana",
+  "donde": "Una vez a la semana, el mismo día",
   "t": "Llamar cada semana a una persona mayor que vive sola",
-  "r": "Elige a alguien: tu abuela, una tía, el vecino del tercer piso. Llámalo el mismo día cada semana y deja que elija de qué hablar.",
+  "r": "En un ensayo hecho en Texas, jóvenes sin formación clínica llamaron a personas que casi no salían de su casa.",
   "url": "desafio/soledad.html#hacer-1"
  },
  {
   "tema": "soledad-mayores",
   "n": 2,
-  "donde": "Con otros, con regularidad",
+  "donde": "Con un grupo, varias veces al mes",
   "t": "Sumarte como voluntario a un grupo de actividades y acompañamiento",
-  "r": "Lo que mejor funciona contra la soledad son las actividades en grupo sostenidas en el tiempo.",
+  "r": "Los grupos suelen dar mejores resultados que el acompañamiento de a uno. En una revisión de 32 estudios, el 79% de las intervenciones en grupo mejoró en algo la vida de los participantes, frente al 55% de las individuales.",
   "url": "desafio/soledad.html#hacer-2"
  },
  {
   "tema": "soledad-mayores",
   "n": 3,
-  "donde": "En tu barrio",
-  "t": "Organizar un club o un grupo de actividades",
-  "r": "Un grupo de personas mayores funciona mejor cuando son ellas quienes deciden qué hacer.",
+  "donde": "En tu barrio, durante un año",
+  "t": "Organizar en tu barrio un club o grupo en que las personas mayores decidan qué hacer",
+  "r": "La clave está en quién decide. Más del 80% de los programas en que las personas mayores participaban activamente tuvo buenos resultados, frente al 44% de aquellos en que solo recibían algo.",
   "url": "desafio/soledad.html#hacer-3"
  },
  {
