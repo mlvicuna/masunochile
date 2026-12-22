@@ -178,5 +178,12 @@ window.RELACIONADOS = {
   "pobreza-infantil",
   "convivencia-escolar",
   "duelo"
+ ],
+ "alimentacion": [
+  "pobreza-infantil",
+  "primera-infancia",
+  "soledad-mayores",
+  "convivencia-escolar",
+  "redes-de-cuidado"
  ]
 };
