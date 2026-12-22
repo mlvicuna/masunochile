@@ -82,7 +82,10 @@
     'desercion': [P('33940741', '50% 40%', 'Una persona estudia de noche con una lámpara')],
     'neurodivergencias': [U('1494451930944-8998635c2123', '50% 40%', 'Una madre junta su cara con la de su hijo')],
     'suicidio': [P('20459084', '50% 35%', 'Dos personas conversan sentadas a una mesa')],
-    'estigma': [U('1758274252296-a63b1d7d4bb8', '50% 40%', 'Dos mujeres conversan en una mesa al aire libre')],
+    'estigma': [
+      U('1760976353573-c1cbf1b74bc3', '50% 45%', 'Dos personas sentadas de espaldas en la banca de una plaza; una abraza a la otra por los hombros'),
+      U('1758274252296-a63b1d7d4bb8', '50% 40%', 'Dos mujeres conversan en una mesa al aire libre')
+    ],
     'adicciones': [P('3760284', '55% 30%', 'Un hombre mira su celular en su pieza')],
     'duelo': [U('1484973768669-7fb6b5451095', '50% 45%', 'Una persona consuela a otra en un sillón')],
     'donacion': [U('1615461066159-fea0960485d5', '50% 50%', 'Una persona dona sangre')],

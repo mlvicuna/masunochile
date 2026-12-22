@@ -132,5 +132,13 @@ window.RELACIONADOS = {
   "proteccion-infancia",
   "pobreza-infantil",
   "riesgos-adolescencia"
+ ],
+ "estigma": [
+  "salud-mental-jovenes",
+  "soledad-mayores",
+  "primera-infancia",
+  "cuidar-a-quien-cuida",
+  "suicidio",
+  "buen-trato-trabajo"
  ]
 };

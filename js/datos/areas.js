@@ -41,7 +41,7 @@ window.TEMAS_LISTA = [
   {id:'convivencia-escolar', n:'Vida escolar', areas:['educacion','ninez','inclusion'], listo:true, d:'La convivencia, el ausentismo, los apoderados y los profesores.'},
   {id:'leer-comprender', n:'Leer y comprender', areas:['educacion','ninez'], listo:true, d:'Niños y adultos que leen, pero no entienden lo que leen.'},
   {id:'nivelacion', n:'Nivelación de estudios', areas:['educacion','mayores','trabajo'], listo:true, d:'Adultos que vuelven a terminar el colegio.'},
-  {id:'estigma', n:'Salud mental: hablar y acompañar', areas:['salud','trabajo'], d:'Hablar de salud mental sin miedo y saber cómo acompañar.'},
+  {id:'estigma', n:'Salud mental: hablar y acompañar', areas:['salud','trabajo'], d:'Hablar de salud mental sin miedo y saber cómo acompañar.', listo:true},
   {id:'suicidio', n:'Suicidio y prevención', areas:['salud','ninez'], d:'Saber ver las señales y acompañar a quien está en riesgo.'},
   {id:'adicciones', n:'Adicciones', areas:['salud','ninez','seguridad'], d:'Alcohol, drogas y apuestas en línea, y el apoyo a las familias.'},
   {id:'duelo', n:'Duelo y fin de la vida', areas:['salud','cuidados','ninez'], d:'Acompañar el final de la vida y a quienes quedan.'},
