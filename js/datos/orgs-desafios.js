@@ -1122,5 +1122,52 @@ window.ORGS_DESAFIOS = {
    "url": "https://www.fundacionemplea.cl",
    "dom": "fundacionemplea.cl"
   }
+ ],
+ "indigenas": [
+  {
+   "n": "Fundación Chol-Chol",
+   "url": "https://cholchol.org",
+   "dom": "cholchol.org"
+  },
+  {
+   "n": "ONG Toki Rapa Nui",
+   "url": "https://tokirapanui.org",
+   "dom": "tokirapanui.org"
+  },
+  {
+   "n": "Fundación Artesanías de Chile",
+   "url": "https://artesaniasdechile.cl",
+   "dom": "artesaniasdechile.cl"
+  },
+  {
+   "n": "Museo Chileno de Arte Precolombino",
+   "url": "https://museo.precolombino.cl",
+   "dom": "museo.precolombino.cl"
+  },
+  {
+   "n": "Museo Mapuche de Cañete",
+   "url": "https://www.museomapuchecanete.gob.cl",
+   "dom": "museomapuchecanete.gob.cl"
+  },
+  {
+   "n": "Museo Territorial Yagan Usi",
+   "url": "https://www.museoyaganusi.gob.cl",
+   "dom": "museoyaganusi.gob.cl"
+  },
+  {
+   "n": "CIIR",
+   "url": "https://ciir.cl",
+   "dom": "ciir.cl"
+  },
+  {
+   "n": "Pueblos Indígenas, Universidad de Chile",
+   "url": "https://pueblosindigenas.ing.uchile.cl",
+   "dom": "pueblosindigenas.ing.uchile.cl"
+  },
+  {
+   "n": "Subdirección Nacional de Pueblos Originarios",
+   "url": "https://www.pueblosoriginarios.gob.cl",
+   "dom": "pueblosoriginarios.gob.cl"
+  }
  ]
 };

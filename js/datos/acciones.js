@@ -505,6 +505,30 @@ window.ACCIONES = [
   "url": "desafio/migrantes.html#hacer-2"
  },
  {
+  "tema": "indigenas",
+  "n": 1,
+  "donde": "En tu casa, diez minutos al día",
+  "t": "Conocer más de su cultura: su historia, sus fiestas y algunas palabras de su lengua",
+  "r": "Cuando se preguntó a personas mapuche del sur qué es lo más importante para mantener su cultura, las dos respuestas más frecuentes fueron conocer la historia de su pueblo y hablar la lengua. Es algo que cualquiera puede acompañar.",
+  "url": "desafio/indigenas.html#hacer-1"
+ },
+ {
+  "tema": "indigenas",
+  "n": 2,
+  "donde": "En el trabajo, en la mesa o en un chat",
+  "t": "No repetir estereotipos sobre los pueblos indígenas y corregirlos con respeto cuando aparecen en tu trabajo o tu grupo",
+  "r": "Es la acción con mejor respaldo de las tres. Una revisión que reunió 91 comparaciones encontró que, cuando a alguien le hacen ver que usó un estereotipo, después lo usa menos.",
+  "url": "desafio/indigenas.html#hacer-2"
+ },
+ {
+  "tema": "indigenas",
+  "n": 3,
+  "donde": "Una o dos veces al año, y ojalá más",
+  "t": "Participar en actividades y encuentros con comunidades indígenas de tu ciudad",
+  "r": "Conocer a alguien enseña cosas que no están en un libro. En general, las personas que tienen trato con otro grupo muestran menos prejuicios hacia él.",
+  "url": "desafio/indigenas.html#hacer-3"
+ },
+ {
   "tema": "cuidar-a-quien-cuida",
   "n": 1,
   "donde": "Con alguien de tu barrio o de tu trabajo, una vez a la semana",
