@@ -617,6 +617,30 @@ window.ACCIONES = [
   "url": "desafio/redes-de-cuidado.html#hacer-2"
  },
  {
+  "tema": "empleo",
+  "n": 1,
+  "donde": "Con alguien que conozcas, una vez a la semana",
+  "t": "Acompañar a alguien que busca trabajo con tus contactos y tu apoyo",
+  "r": "En Chile, más de una de cada cuatro personas consiguió su empleo por conexiones personales o recomendaciones. Los programas que enseñan a buscar y además mantienen el ánimo aumentan la probabilidad de encontrar.",
+  "url": "desafio/empleo.html#hacer-1"
+ },
+ {
+  "tema": "empleo",
+  "n": 2,
+  "donde": "Algunas horas al mes, en un programa que ya funciona",
+  "t": "Ser voluntario en un programa de capacitación para adultos",
+  "r": "Una evaluación hecha en la Universidad Católica comparó a egresados de los cursos de oficio de Infocap con personas parecidas que no los habían hecho. Después, los egresados estaban ocupados con más frecuencia y cotizaban más.",
+  "url": "desafio/empleo.html#hacer-2"
+ },
+ {
+  "tema": "empleo",
+  "n": 3,
+  "donde": "En tu negocio o tu empresa, durante los primeros meses",
+  "t": "Contratar, con capacitación en el trabajo, a quien más le cuesta encontrar empleo",
+  "r": "Una primera oportunidad deja huella. En un experimento, contratar a personas sin experiencia para tareas cortas y dejar una evaluación de lo que hicieron mejoró sus empleos posteriores.",
+  "url": "desafio/empleo.html#hacer-3"
+ },
+ {
   "tema": "buen-trato-trabajo",
   "n": 1,
   "donde": "En tu trabajo, el mismo día en que lo veas",

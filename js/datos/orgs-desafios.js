@@ -1402,5 +1402,52 @@ window.ORGS_DESAFIOS = {
    "url": "https://www.descubreme.cl/",
    "dom": "descubreme.cl"
   }
+ ],
+ "empleo": [
+  {
+   "n": "Fundación Emplea",
+   "url": "https://fundacionemplea.cl/",
+   "dom": "fundacionemplea.cl"
+  },
+  {
+   "n": "INFOCAP",
+   "url": "https://www.infocap.cl/",
+   "dom": "infocap.cl"
+  },
+  {
+   "n": "Generation Chile",
+   "url": "https://chile.generation.org/",
+   "dom": "chile.generation.org"
+  },
+  {
+   "n": "Fundación Soymás",
+   "url": "https://soymas.cl/",
+   "dom": "soymas.cl"
+  },
+  {
+   "n": "ChileMujeres",
+   "url": "https://www.chilemujeres.cl/",
+   "dom": "chilemujeres.cl"
+  },
+  {
+   "n": "SeniorLab UC",
+   "url": "https://seniorlab.uc.cl/",
+   "dom": "seniorlab.uc.cl"
+  },
+  {
+   "n": "INCAMI",
+   "url": "https://incami.cl/",
+   "dom": "incami.cl"
+  },
+  {
+   "n": "Juntos por la Reinserción",
+   "url": "https://www.juntosporlareinsercion.cl/",
+   "dom": "juntosporlareinsercion.cl"
+  },
+  {
+   "n": "Fundación Reinventarse",
+   "url": "https://reinventarse.cl/",
+   "dom": "reinventarse.cl"
+  }
  ]
 };
