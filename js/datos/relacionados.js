@@ -112,14 +112,16 @@ window.RELACIONADOS = {
   "convivencia-escolar",
   "nivelacion",
   "pantallas",
-  "pobreza-infantil"
+  "pobreza-infantil",
+  "neurodivergencias"
  ],
  "cuidar-a-quien-cuida": [
   "proteccion-mayores",
   "soledad-mayores",
   "primera-infancia",
   "pobreza-infantil",
-  "edadismo"
+  "edadismo",
+  "neurodivergencias"
  ],
  "redes-de-cuidado": [
   "cuidar-a-quien-cuida",
@@ -220,6 +222,16 @@ window.RELACIONADOS = {
   "pantallas",
   "estigma",
   "cuidar-a-quien-cuida",
-  "pobreza-infantil"
+  "pobreza-infantil",
+  "neurodivergencias"
+ ],
+ "neurodivergencias": [
+  "convivencia-escolar",
+  "leer-comprender",
+  "trastornos-alimentarios",
+  "cuidar-a-quien-cuida",
+  "pobreza-infantil",
+  "salud-mental-jovenes",
+  "cohesion"
  ]
 };
