@@ -260,10 +260,19 @@ window.RELACIONADOS = {
  ],
  "empleo": [
   "proyecto-de-vida",
+  "emprendedores",
   "nivelacion",
   "edadismo",
   "migrantes",
   "buen-trato-trabajo",
   "reinsercion"
+ ],
+ "emprendedores": [
+  "empleo",
+  "fin-de-mes",
+  "brecha-digital",
+  "cuidar-a-quien-cuida",
+  "migrantes",
+  "cohesion"
  ]
 };
