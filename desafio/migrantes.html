@@ -1,0 +1,473 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Migrantes · Minga Social</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@500;600;700;800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+<style>
+:root{--coral:#F0503A; --oscuro:#123F2B; --negro:#151515; --crema:#FBF6EC; --lila:#B8A4F2; --helecho:#70B865; --gris:#5b5750; --coral-txt:#B8321D; --linea:#e4dccb;
+  --f-ui:'Archivo',system-ui,sans-serif; --f-texto:'Source Serif 4',Georgia,serif}
+*{box-sizing:border-box}
+body{margin:0; background:var(--crema); color:var(--negro); font:400 20px/1.65 var(--f-texto); -webkit-font-smoothing:antialiased}
+a{color:inherit}
+.barra{display:flex; align-items:center; justify-content:space-between; padding:18px clamp(20px,4vw,48px); border-bottom:1px solid var(--linea)}
+.marca{font:400 24px/1 'Anton',sans-serif; color:var(--coral); letter-spacing:.02em; text-transform:uppercase; text-decoration:none}
+.nav{display:flex; gap:24px; font:600 15px/1 var(--f-ui)}
+.nav a{text-decoration:none}
+.col{max-width:680px; margin:0 auto; padding:0 22px}
+.cab{padding-top:clamp(48px,7vw,96px); padding-bottom:36px}
+.ruta{font:600 14px/1.4 var(--f-ui); color:var(--gris); margin:0 0 22px}
+.ruta a{text-decoration:none; color:var(--oscuro)}
+h1{font:800 clamp(38px,5.2vw,60px)/1.05 var(--f-ui); letter-spacing:-.025em; margin:0 0 26px; text-wrap:balance}
+.ir{margin:4px 0 14px}
+.ir a{display:inline-flex; align-items:center; gap:18px; padding:10px 10px 10px 24px; background:var(--coral); color:var(--negro); border-radius:999px; text-decoration:none; transition:transform .25s cubic-bezier(.16,1,.3,1), background .2s}
+.ir-txt{display:flex; flex-direction:column; line-height:1.15}
+.ir-txt em{font:italic 400 17px/1.15 var(--f-texto)}
+.ir-txt b{font:800 19px/1.15 var(--f-ui); letter-spacing:-.01em}
+.ir-flecha{display:grid; place-items:center; width:46px; height:46px; border-radius:50%; background:var(--negro); color:#fff; flex:none; transition:transform .25s cubic-bezier(.16,1,.3,1)}
+.ir-flecha svg{width:20px; height:20px; fill:none; stroke:currentColor; stroke-width:2.2; stroke-linecap:round; stroke-linejoin:round}
+.ir a:hover{transform:translateY(-2px); background:#F26A55}
+.ir a:hover .ir-flecha{transform:translateY(3px)}
+.ir a:focus-visible{outline:3px solid var(--negro); outline-offset:3px}
+@media (prefers-reduced-motion:reduce){.ir a,.ir-flecha{transition:none}}
+.entrada{font:400 clamp(21px,2vw,24px)/1.5 var(--f-texto); color:#2b2824; margin:0 0 28px}
+.meta{font:500 14px/1.5 var(--f-ui); color:var(--gris); margin:0; padding-top:18px; border-top:1px solid var(--linea)}
+figure.foto{margin:0 auto 12px; max-width:1100px; padding:0 22px}
+figure.foto img{width:100%; aspect-ratio:16/8; object-fit:cover; display:block}
+figure.foto figcaption{font:500 14px/1.5 var(--f-ui); color:var(--gris); margin-top:10px}
+.indice{margin:56px 0 8px; padding:22px 0; border-top:2px solid var(--negro); border-bottom:1px solid var(--linea); font:600 16px/1.5 var(--f-ui)}
+.indice p{margin:0 0 10px; font:italic 400 18px/1.2 var(--f-texto); color:var(--gris)}
+.indice ol{margin:0; padding-left:22px}
+.indice a{text-decoration:none}
+.indice a:hover{text-decoration:underline}
+section.parte{padding-top:64px}
+h2{font:700 clamp(27px,3vw,34px)/1.15 var(--f-ui); letter-spacing:-.02em; margin:0 0 22px; text-wrap:balance}
+h2:has(.n){display:flex; align-items:center; gap:.42em; font-size:clamp(30px,3.6vw,42px); line-height:1.08}
+h2 .n{flex:none; font:400 1.5em/1 'Anton',Impact,sans-serif; color:var(--coral); letter-spacing:0; padding-right:.36em; border-right:3px solid currentColor}
+h3{font:700 21px/1.3 var(--f-ui); letter-spacing:-.01em; margin:40px 0 10px}
+p{margin:0 0 22px}
+sup a{font:700 12px/1 var(--f-ui); color:var(--coral-txt); text-decoration:none; padding:0 1px}
+.grafico{margin:34px 0 34px; padding:24px 0; border-top:1px solid var(--linea); border-bottom:1px solid var(--linea)}
+.grafico h3{font:700 16px/1.35 var(--f-ui); margin:0 0 18px}
+.barras{display:grid; grid-template-columns:repeat(4,1fr); gap:18px; align-items:end; height:210px}
+.barras div{display:flex; flex-direction:column; justify-content:flex-end; height:calc(100% - 78px)}
+.barras span{display:block; flex:none; background:var(--coral); opacity:.45}
+.barras div:last-child span{opacity:1}
+.barras.tres{grid-template-columns:repeat(3,1fr); max-width:560px}
+.barras.dos{grid-template-columns:repeat(2,1fr); max-width:460px}
+.barras b{font:700 26px/1 var(--f-ui); margin-bottom:8px}
+.barras i{font:500 14px/1.25 var(--f-ui); font-style:normal; color:var(--gris); margin-top:8px; height:2.5em; flex:none}
+.grafico small{display:block; font:500 13px/1.45 var(--f-ui); color:var(--gris); margin-top:16px}
+blockquote{margin:40px 0; padding:0 0 0 24px; border-left:3px solid var(--coral)}
+blockquote p{font:400 italic 24px/1.45 var(--f-texto); margin:0 0 12px}
+blockquote footer{font:500 14px/1.45 var(--f-ui); color:var(--gris)}
+.tuyo{background:var(--oscuro); color:#fff; margin-top:72px; padding:clamp(56px,7vw,88px) 0}
+.tuyo h2 .n{color:var(--helecho)}
+.tuyo p{color:#eef2ee}
+.tuyo blockquote{border-left-color:var(--helecho)}
+.tuyo blockquote p{color:#fff}
+.tuyo blockquote footer{color:#fff}
+.tuyo sup a{color:var(--helecho)}
+.preguntas{list-style:none; margin:40px 0 0; padding:0; border-top:1px solid rgba(255,255,255,.2)}
+.preguntas li{font:600 clamp(22px,2.4vw,27px)/1.35 var(--f-ui); letter-spacing:-.01em; padding:22px 0; border-bottom:1px solid rgba(255,255,255,.2)}
+.circulos{margin-top:8px}
+.circulos{position:relative}
+.circulos{--col:64px}
+.circulo{position:relative; display:grid; grid-template-columns:var(--col) 1fr; column-gap:22px; padding:0 0 40px}
+.circulo>*{grid-column:2}
+.circulo::before{content:""; grid-column:1; grid-row:1 / span 9; justify-self:center; align-self:start; margin-top:2px; width:var(--d,16px); height:var(--d,16px); border-radius:50%; border:2px solid var(--coral); background:var(--crema); position:relative; z-index:1}
+.circulo:not(:last-child)::after{content:""; position:absolute; left:calc(var(--col) / 2 - 1px); top:calc(var(--d,16px) + 4px); bottom:0; width:2px; background:var(--linea)}
+.circulo:nth-child(1){--d:14px}.circulo:nth-child(2){--d:22px}.circulo:nth-child(3){--d:30px}.circulo:nth-child(4){--d:38px}.circulo:nth-child(5){--d:46px}.circulo:nth-child(6){--d:54px}.circulo:nth-child(n+7){--d:60px}
+.circulo:last-child::before{background:var(--coral)}
+@media (max-width:600px){.circulos{--col:40px}.circulo{column-gap:12px}.circulo:nth-child(n+4){--d:34px}}
+.circulo .donde{font:italic 400 18px/1.2 var(--f-texto); color:var(--coral-txt); margin:0 0 6px}
+.circulo h3{margin:0 0 10px; font-size:24px}
+.circulo p:last-child{margin-bottom:0}
+.org{display:flex; gap:10px; flex-wrap:wrap; margin-top:16px}
+.org a{font:600 15px/1 var(--f-ui); border:1.5px solid var(--negro); border-radius:999px; padding:10px 16px; text-decoration:none}
+.nosabe{background:#f3ecdd; padding:30px 28px; margin-top:28px}
+.nosabe p:last-child{margin:0}
+.profundizar{margin-top:72px}
+.profundizar h3.sub{font:italic 400 22px/1.2 var(--f-texto); color:var(--negro); margin:44px 0 4px; padding-bottom:10px; border-bottom:1px solid var(--linea)}
+.recurso{padding:24px 0; border-bottom:1px solid var(--linea)}
+.recurso:first-of-type{border-top:2px solid var(--negro)}
+.recurso .tipo{font:600 14px/1.4 var(--f-ui); color:var(--gris); margin:0 0 6px}
+.recurso h3{font:700 20px/1.3 var(--f-ui); letter-spacing:-.01em; margin:0 0 4px}
+.recurso h3 a{text-decoration:none} .recurso h3 a:hover{text-decoration:underline}
+.recurso .autor{font:500 15px/1.4 var(--f-ui); margin:0 0 10px}
+.recurso p.r{font-size:18px; margin:0}
+.orgs{margin-top:20px; display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px}
+.orgs a{display:flex; flex-direction:column; gap:12px; padding:22px 22px 20px; background:#fff; border:1px solid var(--linea); border-top:3px solid var(--oscuro); text-decoration:none; color:inherit; transition:border-color .2s}
+.orgs img{width:48px; height:48px; border-radius:50%; background:#fff; border:1px solid var(--linea); padding:9px; flex:none}
+.orgs a>div{display:flex; flex-direction:column; flex:1}
+.orgs h3{font:700 19px/1.25 var(--f-ui); margin:0 0 6px}
+.orgs p{font-size:17px; line-height:1.45; margin:0 0 14px; flex:1}
+.orgs span{font:600 14px/1 var(--f-ui); color:var(--coral-txt)}
+.orgs a:hover{border-top-color:var(--coral)}
+.orgs a:hover h4{text-decoration:underline}
+.orgs a:focus-visible{outline:3px solid var(--coral); outline-offset:2px}
+@media (max-width:560px){.orgs{grid-template-columns:1fr}}
+.buscar-orgs{display:flex; align-items:center; justify-content:space-between; gap:18px; margin-top:16px; padding:22px 24px; background:var(--oscuro); color:#fff; text-decoration:none}
+.buscar-orgs b{display:block; font:700 20px/1.25 var(--f-ui); margin-bottom:4px}
+.buscar-orgs span{display:block; font:500 16px/1.4 var(--f-ui); color:#d9e6dc}
+.buscar-orgs i{font:700 26px/1 var(--f-ui); font-style:normal; flex:none}
+.buscar-orgs:hover b{text-decoration:underline}
+.buscar-orgs:focus-visible{outline:3px solid var(--coral); outline-offset:2px}
+
+.video{position:relative; aspect-ratio:16/9; background:#000; margin:0 0 16px}
+.video iframe{position:absolute; inset:0; width:100%; height:100%; border:0}
+.recurso.lectura{display:flex; gap:20px; align-items:flex-start}
+.mini{flex:none; width:120px; height:90px; object-fit:cover; border:1px solid var(--linea); background:#fff; display:block}
+.mini.tipo-txt{display:flex; flex-direction:column; justify-content:space-between; padding:10px; font:700 13px/1.2 var(--f-ui); color:#fff; text-decoration:none}
+.mini.tipo-txt small{font:600 11px/1.2 var(--f-ui); opacity:.85}
+@media (max-width:640px){.mini{width:88px; height:68px}}
+.ayuda{font:500 16px/1.5 var(--f-ui); border-top:2px solid var(--negro); padding-top:20px; margin-top:64px}
+.ayuda b{font-weight:700}
+.ayuda p{margin:0 0 8px}
+.notas{font:400 15px/1.55 var(--f-ui); color:#3a3631; margin-top:56px; padding:28px 0 96px; border-top:1px solid var(--linea)}
+.notas h2{font-size:20px; margin-bottom:16px}
+.notas ol{padding-left:22px; margin:0}
+.notas li{margin-bottom:8px}
+@media (max-width:640px){body{font-size:18px} .nav{gap:16px; font-size:14px} .nav .nb{display:none} .barra{flex-wrap:wrap; row-gap:12px} .nav{width:100%; justify-content:space-between} figure.foto{padding:0} figure.foto figcaption{padding:0 22px} .barras{height:180px; margin-bottom:40px}}
+
+.relacionados{margin:56px 0 0; padding:22px 0 18px; border-top:2px solid var(--negro)}
+.relacionados+.indice{margin-top:28px}
+.relacionados p{margin:0 0 10px; font:italic 400 18px/1.2 var(--f-texto); color:var(--gris)}
+.relacionados ul{list-style:none; margin:0; padding:0; columns:2; column-gap:28px}
+.relacionados li{font:600 16px/1.35 var(--f-ui); padding:5px 0; break-inside:avoid}
+.relacionados a{text-decoration:none}
+.relacionados a:hover{text-decoration:underline}
+.relacionados small{font:500 13px/1 var(--f-ui); color:var(--gris)}
+@media (max-width:560px){.relacionados ul{columns:1}}
+.migas{position:sticky; top:0; z-index:40; background:rgba(251,246,236,.95); -webkit-backdrop-filter:blur(10px); backdrop-filter:blur(10px); border-bottom:1px solid var(--linea); padding:11px clamp(20px,4vw,48px)}
+.migas ol{list-style:none; margin:0; padding:0; display:flex; align-items:center; gap:8px; font:600 14px/1.3 var(--f-ui); color:var(--gris); white-space:nowrap; overflow:hidden}
+.migas li{display:flex; align-items:center; gap:8px; min-width:0}
+.migas li:not([aria-current]){flex:none}
+.migas li+li::before{content:"›"; color:var(--coral); font-weight:700}
+.migas a{color:var(--gris); text-decoration:none}
+.migas a:hover{color:var(--negro); text-decoration:underline; text-underline-offset:3px}
+.migas [aria-current]{color:var(--negro); overflow:hidden; text-overflow:ellipsis}
+.migas [aria-current] span{overflow:hidden; text-overflow:ellipsis}
+.circulo{scroll-margin-top:64px}
+.nav a{white-space:nowrap}
+@media (max-width:760px){.nav{overflow-x:auto; scrollbar-width:none; gap:18px}.nav::-webkit-scrollbar{display:none}}
+.puerta{margin:30px 0 34px; padding:20px 22px; background:#f3ecdd; border-left:4px solid var(--coral)}
+.puerta p{font:500 17px/1.5 var(--f-ui); margin:0 0 10px}
+.puerta a{font:700 16px/1.3 var(--f-ui); color:var(--coral-txt); text-underline-offset:3px}
+.puerta a i{font-style:normal}
+.puerta a:hover{color:var(--negro)}
+.puerta a[data-prep] i::after{content:"  En preparación"; font:500 13px/1 var(--f-ui); color:var(--gris)}
+</style>
+</head>
+<body>
+<header class="barra"><a class="marca" href="../#/">Minga Social</a><nav class="nav"><a href="../#/temas">Causas</a><a href="../que-puedo-hacer.html">¿Qué puedo hacer?</a><a href="../#/noticias">Noticias</a><a href="../organizaciones.html">Organizaciones</a><a href="../#/minga">¿Qué es una minga?</a><a class="nb" href="../#/buscar">Buscar</a></nav></header>
+<nav class="migas" aria-label="Estás en"><ol><li><a href="../#/temas">Causas</a></li><li><a href="../#/area/inclusion">Inclusión</a></li><li aria-current="page"><span>Migrantes</span></li></ol></nav>
+<main>
+<div class="col cab">
+  <h1>Migrantes</h1>
+  <p class="entrada">Más de 1,6 millones de personas que viven en Chile nacieron en otro país. Son el 8,8% de la población: la cajera del supermercado, el compañero nuevo del curso, la familia del tercer piso. Casi la mitad de los encuestados en un estudio de 2026 se topa con vecinos migrantes varias veces por semana. Aun así, el 87% dice que nunca o pocas veces ve a chilenos y extranjeros organizar algo juntos en su barrio.</p>
+  <p class="entrada">Lo que tú aprendiste de niño, otra persona lo está aprendiendo ahora. En Estados Unidos se repartieron por sorteo los cupos de unas clases de inglés para adultos, y tomarlas aumentó en 56% lo que ganaban al año. En Chile hay voluntarios que enseñan español, y puede hacerlo una estudiante, un jubilado o el vecino que tiene libre la tarde del sábado. También abre camino quien ofrece un trabajo con contrato. Tú ya conoces las palabras, los trámites y las calles.</p>
+  <p class="ir"><a href="#p3"><span class="ir-txt"><em>Esto me importa.</em><b>¿Qué puedo hacer?</b></span><span class="ir-flecha" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 5v14M6 13l6 6 6-6"/></svg></span></a></p>
+</div>
+<figure class="foto"><img src="https://images.unsplash.com/photo-1534818113099-dbe2b2e800ae?w=1800&q=72&auto=format&fit=crop" style="object-position:50% 35%" alt="Una mujer joven y una niña se abrazan y sonríen"><figcaption>Más de 1,6 millones de personas que viven en Chile nacieron en otro país.</figcaption></figure>
+<div class="col">
+  <nav class="relacionados" aria-label="Desafíos relacionados"><p>Desafíos relacionados</p><ul><li><a href="cohesion.html">Tolerancia y diversidad</a></li><li><a href="../#/tema/indigenas">Pueblos indígenas <small>en preparación</small></a></li><li><a href="convivencia-escolar.html">Vida escolar</a></li><li><a href="redes-de-cuidado.html">Redes de cuidado</a></li><li><a href="../#/tema/empleo">Capacitación y empleo <small>en preparación</small></a></li></ul></nav>
+  <nav class="indice" aria-label="En este desafío"><p>En este desafío</p><ol>
+    <li><a href="#p1">Lo que está pasando</a></li>
+    <li><a href="#p2">Por qué también es asunto tuyo</a></li>
+    <li><a href="#p3">Cómo hacerse cargo</a></li>
+    <li><a href="#p7">Organizaciones que trabajan en esto</a></li>
+    <li><a href="#p4">Lo que muestra la evidencia</a></li>
+    <li><a href="#p5">Lo que todavía no sabemos</a></li>
+    <li><a href="#p6">Para profundizar</a></li>
+  </ol></nav>
+
+  <section class="parte" id="p1">
+    <h2><span class="n">1</span>Lo que está pasando</h2>
+    <p>Llegar a otro país es volver a aprender lo que antes salía solo: qué micro tomar, cómo se pide hora en el consultorio, qué significa que alguien diga «ya, nos vemos». Se deja una casa, un oficio y a la gente que uno conocía. Quienes ya vivimos aquí también aprendemos, porque cambian el curso de los hijos, el equipo de trabajo y el pasillo del edificio.</p>
+
+    <h3>Recibir a una familia que llega</h3>
+    <p>El censo de 2024 contó a 1.608.650 personas nacidas en otro país, el 8,8% de la población. En 2017 eran el 4,4%.<sup><a href="#n1">1</a></sup> Cuatro de cada diez vienen de Venezuela. Después están Perú, Colombia, Bolivia y Haití.<sup><a href="#n2">2</a></sup> Es gente en edad de trabajar: ocho de cada diez tienen entre 15 y 59 años.<sup><a href="#n3">3</a></sup> En Tarapacá son casi uno de cada cuatro habitantes y en la Región Metropolitana, uno de cada ocho.<sup><a href="#n4">4</a></sup> El cambio fue rápido, aunque otros países tienen una proporción bastante mayor.</p>
+    <div class="grafico" role="img" aria-label="Personas nacidas en otro país como porcentaje de la población en 2024, según Naciones Unidas: Argentina 4,3%, España 18,5%, Alemania 19,8% y Chile 7,8%.">
+      <h3>Personas nacidas en otro país</h3>
+      <div class="barras">
+        <div><b>4,3%</b><span style="height:21.7%"></span><i>Argentina</i></div>
+        <div><b>18,5%</b><span style="height:93.4%"></span><i>España</i></div>
+        <div><b>19,8%</b><span style="height:100%"></span><i>Alemania</i></div>
+        <div><b>7,8%</b><span style="height:39.4%"></span><i>Chile</i></div>
+      </div>
+      <small>Porcentaje de la población de cada país en 2024. Estimación de Naciones Unidas, publicada por Our World in Data. El censo chileno da 8,8%.<sup><a href="#n5">5</a></sup></small>
+    </div>
+    <p>Muchas familias ya son de los dos lados. En casi 350 mil hogares viven juntas personas nacidas en Chile y en el extranjero. Entre los hogares formados solo por inmigrantes, en cambio, uno de cada tres es de una persona que vive sola.<sup><a href="#n6">6</a></sup></p>
+    <p>Los primeros días dependen mucho de a quién se conoce. En una encuesta de 2019, el 77% había llegado a vivir donde un amigo, un conocido o un familiar.<sup><a href="#n7">7</a></sup> Después viene el arriendo, y ahí suelen pedir aval, historial bancario e ingresos estables, que casi nadie tiene recién llegado.<sup><a href="#n8">8</a></sup> En barrios de Santiago y Antofagasta, familias y organizaciones cuentan que se piden varios meses por adelantado y que hay quien se niega a arrendar al saber de qué país viene la persona.<sup><a href="#n9">9</a></sup></p>
+    <p>Por eso muchas terminan en viviendas sin un contrato que las respalde. Les pasa a tres de cada diez hogares de inmigrantes.<sup><a href="#n10">10</a></sup></p>
+    <div class="grafico" role="img" aria-label="Hogares que viven en una vivienda sin respaldo, es decir, arrendada sin contrato, ocupada de hecho o en litigio, según el Censo 2024: 29,2% de los hogares de inmigrantes, 17,4% de los hogares mixtos y 8,5% de los hogares de personas nacidas en Chile.">
+      <h3>Hogares en una vivienda sin respaldo</h3>
+      <div class="barras">
+        <div><b>8,5%</b><span style="height:29.1%"></span><i>Chilenos</i></div>
+        <div><b>17,4%</b><span style="height:59.6%"></span><i>Mixtos</i></div>
+        <div><b>29,2%</b><span style="height:100%"></span><i>Inmigrantes</i></div>
+      </div>
+      <small>Viviendas arrendadas sin contrato, ocupadas de hecho o en sucesión o litigio, según quiénes forman el hogar. Censo 2024.<sup><a href="#n10">10</a></sup></small>
+    </div>
+    <p>El espacio también falta. El 18% de los migrantes vive con hacinamiento, y entre los niños llega al 31,9%.<sup><a href="#n11">11</a></sup> Casi todos viven en una casa o un departamento. En esos hogares, lo que falta es dormitorios para la cantidad de personas. La pobreza entre los migrantes ha bajado, de 34,4% en 2020 a 23,4% en 2024.<sup><a href="#n12">12</a></sup> A los niños les toca bastante más.</p>
+    <aside class="puerta"><p>El 51% de los niños migrantes vive en pobreza. Entre los nacidos en Chile es el 25,3%.<sup><a href="#n13">13</a></sup></p><a href="pobreza-infantil.html" data-desafio="pobreza-infantil">Ver Pobreza infantil <i aria-hidden="true">›</i></a></aside>
+    <aside class="puerta"><p>Cuatro de cada diez familias que viven en campamentos son de origen migrante.<sup><a href="#n14">14</a></sup></p><a href="../#/tema/calle-vivienda" data-desafio="calle-vivienda" data-prep>Ver Calle y vivienda <i aria-hidden="true">›</i></a></aside>
+    <p>Nos vemos a diario. El 48% de los encuestados por la Universidad Diego Portales tiene contacto con vecinos de otros países todos los días o varias veces por semana, y el 39%, con compañeros de trabajo.<sup><a href="#n15">15</a></sup> Tres de cada diez tienen un amigo cercano que migró.<sup><a href="#n16">16</a></sup> Al evaluar esas experiencias, las opiniones se reparten: un 34% las describe como positivas, un 27% como negativas y el resto queda en el medio.<sup><a href="#n17">17</a></sup></p>
+    <p>Lo que casi no hay son instancias compartidas. El 87% nunca o pocas veces ha visto a vecinos chilenos y extranjeros organizar algo juntos en el último año. Que se ayuden entre sí lo ve seguido el 28%.<sup><a href="#n18">18</a></sup> Del otro lado, en un grupo pequeño de migrantes consultados, el 73% dijo haberse sentido discriminado alguna vez en Chile y tres de cada diez, que integrarse les fue fácil.<sup><a href="#n19">19</a></sup></p>
+    <aside class="puerta"><p>Una lista de turnos, un grupo de vecinos o un dato de trabajo ayudan a cualquiera. A quien no tiene familia cerca le ayudan más.</p><a href="redes-de-cuidado.html" data-desafio="redes-de-cuidado">Ver Redes de cuidado <i aria-hidden="true">›</i></a></aside>
+
+    <h3>El idioma</h3>
+    <p>La mayoría de quienes llegan ya habla español. Para ellos lo nuevo son las expresiones, la velocidad y los nombres de las cosas. Para quienes vienen de Haití, y también para para algunas de Brasil, Palestina o Italia, es una lengua que se aprende desde cero mientras se trabaja para mantener a la familia.<sup><a href="#n20">20</a></sup> La comunidad haitiana es también la que tiene más pobreza, 42,4%, y el idioma es solo una de las razones.<sup><a href="#n21">21</a></sup></p>
+    <p>Sin el idioma, las cosas simples se vuelven difíciles. Una revisión de siete estudios sobre personas haitianas en la salud chilena encontró que la barrera del idioma dificulta la atención, y que ayuda contar con facilitadores que hablan las dos lenguas.<sup><a href="#n22">22</a></sup> «Necesito hablar. Necesito aprender. Permiso, trabajo, amigos», resumía Evens, de 37 años, un sábado en que llegó a clases a una biblioteca de Pedro Aguirre Cerda.<sup><a href="#n23">23</a></sup></p>
+    <p>En el barrio, el 18% de los encuestados nota seguido problemas para comunicarse por el idioma.<sup><a href="#n24">24</a></sup> Ya hay quienes enseñan. En Valparaíso, la Corporación La Matriz comenzó a darlas en 2015, cuando llegaron las primeras familias haitianas al Barrio Puerto. Mykenley, a quien le dicen Tiken, aprendió ahí y hoy trabaja en la universidad que apoya el programa.<sup><a href="#n25">25</a></sup> En Rancagua, seis estudiantes de pedagogía hicieron el curso de este año, que terminaron 38 personas. Empezó en 2024 con 20 alumnos, y al año siguiente los hubo de 6 a 60 años.<sup><a href="#n26">26</a></sup></p>
+
+    <h3>Niños migrantes en el colegio y el barrio</h3>
+    <p>En 2023 había 267 mil estudiantes extranjeros, el 7,4% de la matrícula. Más de la mitad venía de Venezuela.<sup><a href="#n27">27</a></sup> En la última década, esa matrícula creció a más de cuatro veces lo que era.<sup><a href="#n28">28</a></sup> El colegio es, para muchos, el lugar donde empieza la vida en Chile. «Todos los amigos que yo tengo en Chile son todos del colegio», contó un adolescente venezolano. En la calle cuesta más: «Allá tenía amigos, amigos de barrio, que te apoyan harto, y aquí no», dijo uno peruano.<sup><a href="#n29">29</a></sup></p>
+    <p>En la sala hay buenas noticias. En barrios con mucha migración, el 96% de los niños que llegaron de otro país tiene amigos chilenos, y el 83% de los chilenos tiene amigos extranjeros.<sup><a href="#n30">30</a></sup> Los adolescentes migrantes sienten que pertenecen a su colegio tanto como los demás, y se sienten algo más apoyados por sus profesores. Donde quedan un poco atrás es en la facilidad para hacer amigos.<sup><a href="#n31">31</a></sup></p>
+    <p>También les va bien en los estudios. Los hijos de migrantes nacidos en Chile obtienen mejores resultados en el Simce que sus compañeros. Los que nacieron afuera parten con rezago, pero cuando se compara a niños de un mismo colegio, la diferencia desaparece o se da vuelta a su favor.<sup><a href="#n28">28</a></sup></p>
+    <p>Compartir sala, eso sí, puede no ser suficiente. En siete liceos de la Región Metropolitana, una investigadora observó que los estudiantes migrantes tendían a quedar sentados y agrupados aparte.<sup><a href="#n32">32</a></sup> Una invitación a trabajar juntos o a un cumpleaños cambia eso para un niño en particular.</p>
+    <p>El primer obstáculo puede ser un papel. Un niño que todavía no tiene RUN chileno puede estudiar con un identificador provisorio, que le permite matricularse, recibir alimentación y textos escolares, y certificar sus cursos.<sup><a href="#n33">33</a></sup> Una familia recién llegada puede no saberlo, y cualquier apoderado se lo puede contar.</p>
+    <aside class="puerta"><p>Cómo se trata un curso depende de los niños, de los profesores y también de los apoderados.</p><a href="convivencia-escolar.html" data-desafio="convivencia-escolar">Ver Vida escolar <i aria-hidden="true">›</i></a></aside>
+
+    <h3>Trabajo y trámites</h3>
+    <p>La mayoría de los migrantes trabaja. Tiene empleo el 75% de los mayores de 15 años, frente al 55,9% de los chilenos, en parte porque hay más personas en edad de trabajar. Su desempleo también es menor.<sup><a href="#n34">34</a></sup> Lo que falta es seguridad: en 2026, tres de cada diez estaban en un trabajo informal.<sup><a href="#n35">35</a></sup> Sin contrato no hay cotizaciones ni seguro de cesantía, y un accidente queda sin cobertura.<sup><a href="#n36">36</a></sup></p>
+    <p>Tienen, en promedio, más años de estudio que los nacidos en Chile: 13,1 contra 11,9.<sup><a href="#n37">37</a></sup> Muchas veces eso no se nota en el puesto que consiguen. En 2022, una de cada cinco mujeres migrantes trabajaba por debajo de su formación.<sup><a href="#n38">38</a></sup> El sueldo a fin de mes se siente en la mesa: el 44,1% de los migrantes tuvo algún grado de dificultad para alimentarse bien en el último año, más que el resto de la población.<sup><a href="#n39">39</a></sup></p>
+    <p>Los trámites pesan en todo lo demás. Entre las empresas que no tienen trabajadores extranjeros, tres de cada diez dicen que a los postulantes les faltan documentos. Solo una de cada diez dice que prefiere a chilenos.<sup><a href="#n40">40</a></sup> Dos de cada tres empresas consultadas ya tienen a alguien que migró en su equipo.<sup><a href="#n41">41</a></sup></p>
+    <aside class="puerta"><p>El trato entre compañeros define cómo es el día de quien recién entra a un equipo.</p><a href="../#/tema/buen-trato-trabajo" data-desafio="buen-trato-trabajo" data-prep>Ver Buen trato en el trabajo <i aria-hidden="true">›</i></a></aside>
+  </section>
+</div>
+
+<section class="parte tuyo" id="p2">
+  <div class="col">
+    <h2><span class="n">2</span>Por qué también es asunto tuyo</h2>
+    <p>Casi todas las familias tienen una historia de llegada. Un abuelo que bajó del norte con una maleta, una tía que se fue a trabajar a otro país, un hermano que vive lejos y al que alguien le explicó cómo tomar el metro. Esa persona que ayudó probablemente no lo recuerda, y tu hermano sí. Hoy ese papel lo puedes tener tú. La mujer que atiende el almacén busca una palabra y tú la sabes. El niño que entró a mitad de año mira desde la reja cómo juegan los otros, y uno de ellos es tu hijo. El hombre que pinta tu casa pregunta si puede haber un papel firmado. Son momentos cortos y pasan delante de ti, sin que los hayas buscado. Lo que ocurra en ellos decide si esa familia va a sentirse de paso o en su casa, y si tú vas a tener por vecinos a unos desconocidos o a gente que también se preocupa por la cuadra.</p>
+  </div>
+</section>
+
+<div class="col">
+  <section class="parte" id="p3">
+    <h2><span class="n">3</span>Cómo hacerse cargo</h2>
+    <p>Hablar español y tener un trabajo en regla le cambian la vida a quien llega, y las dos cosas pueden pasar por ti. La primera acción pide un par de horas a la semana. La segunda es para quien necesita contratar a alguien, sea para una empresa, un taller o su propia casa. Si hoy no estás en ese caso, puedes pasarle el dato a quien sí lo esté.</p>
+    <div class="circulos">
+      <div class="circulo" id="hacer-1">
+        <p class="donde">Un par de horas a la semana, durante unos tres meses</p>
+        <h3>Enseñar español como voluntario a personas migrantes</h3>
+        <p>En Massachusetts, unas clases de inglés para adultos tenían más interesados que cupos y se hizo un sorteo. Eso permitió medir su efecto con precisión: tomarlas aumentó en 56% los ingresos anuales.<sup><a href="#n42">42</a></sup> En Dinamarca, cien horas más de clases mejoraron el manejo del idioma y ayudaron a que las personas se quedaran en la comunidad donde habían llegado.<sup><a href="#n43">43</a></sup> Esos cursos los daban programas formales. Un taller de voluntarios es más corto y nadie ha medido tanto su efecto, pero trabaja sobre lo mismo.</p>
+        <p><b>Dónde hacerlo.</b> La Universidad Católica del Maule tiene un programa gratuito de doce semanas, con clases en Curicó y en línea, que nació como voluntariado de estudiantes.<sup><a href="#n20">20</a></sup> La Matriz enseña en Valparaíso,<sup><a href="#n25">25</a></sup> y en Rancagua hay un curso a cargo de estudiantes de la Universidad de O’Higgins.<sup><a href="#n26">26</a></sup> En otras ciudades, pregunta en la oficina de migrantes de tu municipalidad, en la biblioteca, en la parroquia o en el colegio de tus hijos. Infomigra publica un directorio de organizaciones por región.<sup><a href="#n44">44</a></sup></p>
+        <p><b>Cómo empezar.</b> No necesitas ser profesor. Una estudiante de Ingeniería Comercial apoyó durante tres semestres a alumnos migrantes del Colegio San Alberto, en su primer voluntariado. Al principio «nos hablaban con mucha vergüenza», recuerda, y al final eran ellos quienes se acercaban a pedir ayuda.<sup><a href="#n45">45</a></sup> Parte por lo que la persona va a usar esa semana: pedir una hora, leer un aviso, presentarse en una entrevista. Hay un cuadernillo chileno, gratuito, con ejercicios listos.<sup><a href="#n23">23</a></sup></p>
+        <p><b>Qué cuidar.</b> Comprométete con un horario que puedas cumplir, porque la constancia vale más que una clase brillante. Habla claro y a velocidad normal, sin subir la voz. Pide que también te enseñen algo de su idioma: en el Maule los voluntarios aprendieron creole.<sup><a href="#n20">20</a></sup> Y no preguntes de entrada por qué dejaron su país. Si quieren, te lo van a contar.</p>
+      </div>
+      <div class="circulo" id="hacer-2">
+        <p class="donde">Cuando necesites contratar a alguien</p>
+        <h3>Contratar a personas migrantes con contrato</h3>
+        <p>Un contrato tiene efectos desde el primer mes: da cobertura de salud, licencias médicas, cotizaciones para la pensión, seguro de cesantía y protección si hay un accidente.<sup><a href="#n36">36</a></sup> También ayuda a otros. En Suiza, los refugiados que vivían cerca de más compatriotas encontraron trabajo con más facilidad, en parte porque se pasaban los datos.<sup><a href="#n46">46</a></sup> Es probable que una persona bien contratada le avise a la siguiente.</p>
+        <p><b>Cómo encontrar a alguien.</b> Publica el aviso donde lo vean también quienes llegaron hace poco, como la oficina municipal de empleo o las organizaciones de la sección que sigue. Pide solo lo que el puesto necesita. Si la persona tiene un título de su país, pregúntale qué sabe hacer y ofrécele una prueba pagada.</p>
+        <p><b>Cómo hacerlo bien.</b> Son cuatro pasos. Primero, revisa que tenga permiso para trabajar: desde agosto de 2026 la persona puede sacar gratis, en línea, un certificado con código QR que lo demuestra.<sup><a href="#n47">47</a></sup> Segundo, firmen un contrato escrito con el sueldo, la jornada y las tareas. Tercero, regístralo en la Dirección del Trabajo. Cuarto, paga sus cotizaciones de pensión y de salud. En las empresas con más de 25 trabajadores, además, al menos el 85% debe ser chileno.<sup><a href="#n36">36</a></sup></p>
+        <p><b>Si es para tu casa.</b> Las mismas reglas valen para quien limpia, cocina o cuida a un niño. El contrato se registra dentro de los 15 días siguientes a la firma, y hay modelos listos para llenar.<sup><a href="#n48">48</a></sup></p>
+        <p><b>Qué cuidar.</b> Paga lo mismo que le pagarías a cualquiera por ese trabajo. Lee el contrato en voz alta con la persona, sobre todo si el español no es su primera lengua, y entrégale una copia. Si todavía no tiene permiso, oriéntala hacia una organización que la ayude con el trámite. Y el primer día preséntala al equipo por su nombre.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="parte" id="p7">
+    <h2><span class="n">4</span>Organizaciones que trabajan en esto</h2>
+    <p>Hay personas que ya están trabajando en esto. Conoce lo que hacen y, si quieres hacer más, súmate.</p>
+    <div class="orgs">
+      <a href="https://sjmchile.org"><img src="https://www.google.com/s2/favicons?domain=sjmchile.org&sz=64" alt=""><div><h3>Servicio Jesuita a Migrantes</h3><p>Da orientación legal y social en Arica, Tarapacá, Santiago y Biobío, y publica estudios sobre migración.</p><span>sjmchile.org</span></div></a>
+      <a href="https://incami.cl"><img src="https://www.google.com/s2/favicons?domain=incami.cl&sz=64" alt=""><div><h3>INCAMI</h3><p>El Instituto Católico Chileno de Migración apoya desde 1955 a quienes llegan, con asesoría legal presencial y capacitación.</p><span>incami.cl</span></div></a>
+      <a href="https://fundacionscalabrini.cl"><img src="https://www.google.com/s2/favicons?domain=fundacionscalabrini.cl&sz=64" alt=""><div><h3>Fundación Scalabrini</h3><p>Acompaña a personas migrantes y refugiadas a instalarse en el país, y recibe voluntarios.</p><span>fundacionscalabrini.cl</span></div></a>
+      <a href="https://corporacionlamatriz.cl"><img src="https://www.google.com/s2/favicons?domain=corporacionlamatriz.cl&sz=64" alt=""><div><h3>Corporación La Matriz</h3><p>Enseña español y acompaña a familias haitianas en el Barrio Puerto de Valparaíso.</p><span>corporacionlamatriz.cl</span></div></a>
+      <a href="https://fundacionmadrejosefa.cl"><img src="https://www.google.com/s2/favicons?domain=fundacionmadrejosefa.cl&sz=64" alt=""><div><h3>Fundación Madre Josefa</h3><p>Orienta a personas migrantes en Iquique, La Serena, Santiago, Talca y Temuco.</p><span>fundacionmadrejosefa.cl</span></div></a>
+      <a href="https://www.infomigra.org"><img src="https://www.google.com/s2/favicons?domain=infomigra.org&sz=64" alt=""><div><h3>Infomigra</h3><p>Explica en palabras simples los trámites y publica un directorio de organizaciones por región.</p><span>infomigra.org</span></div></a>
+      <a href="http://fasic.cl/wp/"><img src="https://www.google.com/s2/favicons?domain=fasic.cl&sz=64" alt=""><div><h3>FASIC</h3><p>Entrega orientación jurídica y capacitación a personas migrantes y refugiadas.</p><span>fasic.cl</span></div></a>
+      <a href="https://www.caritaschile.org"><img src="https://www.google.com/s2/favicons?domain=caritaschile.org&sz=64" alt=""><div><h3>Cáritas Chile</h3><p>Apoya a personas que migran y necesitan ser acogidas e integradas, entre otros programas sociales.</p><span>caritaschile.org</span></div></a>
+      <a href="https://www.fundacionemplea.cl"><img src="https://www.google.com/s2/favicons?domain=fundacionemplea.cl&sz=64" alt=""><div><h3>Fundación Emplea</h3><p>Capacita y acompaña a personas que han quedado fuera del mercado laboral, y trabaja con empresas.</p><span>fundacionemplea.cl</span></div></a>
+    </div>
+    <a class="buscar-orgs" href="../organizaciones.html?area=inclusion&amp;desde=migrantes"><div><b>Busca organizaciones cerca de ti</b><span>Más de 17 mil organizaciones de todo Chile, por región, comuna y causa.</span></div><i aria-hidden="true">›</i></a>
+  </section>
+
+  <section class="parte" id="p4">
+    <h2><span class="n">5</span>Lo que muestra la evidencia</h2>
+    <h3>Aprender el idioma mejora los ingresos</h3>
+    <p>El sorteo de Massachusetts es la prueba más clara, porque quienes entraron y quienes quedaron fuera eran personas parecidas. Además de ganar más, el doble participó en las elecciones.<sup><a href="#n42">42</a></sup> En Dinamarca, un cambio que amplió las clases de danés para refugiados elevó sus ingresos de manera permanente.<sup><a href="#n49">49</a></sup> En Alemania, un curso de alemán para el trabajo aumentó en más de nueve puntos la probabilidad de tener empleo dos años después.<sup><a href="#n50">50</a></sup></p>
+    <h3>Hablar la lengua del lugar abre la puerta del trabajo</h3>
+    <p>Suiza ha distribuido a los solicitantes de asilo al azar entre regiones donde se habla francés, alemán o italiano. A quienes les tocó una región cuya lengua ya conocían les fue bastante mejor buscando empleo. Los demás pudieron compensar esa desventaja con cursos.<sup><a href="#n51">51</a></sup> Una revisión de 63 estudios europeos llega a algo parecido: los programas bien hechos ayudan a encontrar trabajo antes y a que sea mejor.<sup><a href="#n52">52</a></sup></p>
+    <h3>Tener una persona de confianza ayuda a sentirse parte</h3>
+    <p>En Alemania, una organización juntó a refugiados con vecinos voluntarios para que se hicieran amigos. Entre los 30 que más se vieron con su pareja, creció la vida social y la satisfacción con su vivienda. El estudio no encontró un efecto directo en el empleo, y el grupo es chico.<sup><a href="#n53">53</a></sup> En Canadá, los refugiados recibidos por grupos de ciudadanos tenían más empleo y mejores ingresos hasta 15 años después que los que llegaron con apoyo del gobierno. Es una comparación, y parte de la diferencia puede deberse a quiénes eligió cada programa.<sup><a href="#n54">54</a></sup></p>
+    <h3>Conocer compatriotas también sirve</h3>
+    <p>A veces se piensa que juntarse con gente del mismo país retrasa la integración. El estudio suizo sobre refugiados encontró lo contrario en el empleo, con un efecto más fuerte cerca de los tres años de llegada.<sup><a href="#n46">46</a></sup> Un grupo de venezolanos o de haitianos en el barrio puede ser un buen aliado para organizar algo entre todos.</p>
+    <h3>Los niños aprenden a ponerse en el lugar del otro</h3>
+    <p>En escuelas de Turquía que recibieron a muchos niños sirios se probó un programa para entrenar esa habilidad. Hubo menos violencia, menos niños excluidos y más amistades entre turcos y sirios.<sup><a href="#n55">55</a></sup> Los colegios chilenos con más experiencia hacen cosas que van en esa línea: nivelan el español, organizan actividades de encuentro y acompañan a la familia que llega.<sup><a href="#n56">56</a></sup></p>
+    <h3>Los compañeros pueden ganar, si hay apoyo</h3>
+    <p>En Florida, compartir escuela con niños inmigrantes tuvo un efecto positivo en las notas de los nacidos en Estados Unidos, sobre todo en los de familias con menos recursos.<sup><a href="#n57">57</a></sup> En Chile, el resultado fue distinto. Un estudio encontró una baja pequeña en las pruebas de los estudiantes chilenos, algo mayor en lectura cuando los nuevos compañeros no hablaban español. Los autores la relacionan con la falta de recursos para atender necesidades nuevas y con cambios de colegio.<sup><a href="#n58">58</a></sup> Es una razón más para enseñar el idioma pronto.</p>
+    <h3>El contacto va de la mano con menos prejuicios</h3>
+    <p>Lo muestra una revisión de 515 estudios<sup><a href="#n59">59</a></sup> y se vio también aquí. Entre 300 personas peruanas y 300 chilenas, haber tenido contacto con el otro grupo fue de lo que más se relacionó con tener menos prejuicios, en ambas direcciones.<sup><a href="#n60">60</a></sup></p>
+  </section>
+
+  <section class="parte" id="p5">
+    <h2><span class="n">6</span>Lo que todavía no sabemos</h2>
+    <p>No encontramos ninguna evaluación chilena que mida qué pasa con las personas después de un curso voluntario de español. Los estudios más sólidos vienen de países donde el idioma, las leyes y los programas son otros, y varios tratan solo de refugiados.</p>
+    <p>Tampoco sabemos cuánto pesa el origen al postular a un trabajo en Chile. En nueve países de Europa y Norteamérica se han hecho 97 experimentos con postulaciones ficticias para medirlo.<sup><a href="#n61">61</a></sup> De Chile no conocemos uno con personas migrantes.</p>
+    <p>Las encuestas que preguntan a los propios migrantes suelen ser pequeñas, y varias de las que citamos se responden en línea. El estudio más completo sobre niños migrantes es de 2020 y se hizo en barrios de solo dos ciudades, elegidos por tener muchas familias migrantes. Tampoco hay una cifra confiable de cuántas personas necesitan aprender español ni de cuántos cupos gratuitos existen en el país.</p>
+    <div class="nosabe"><p>Aun así, lo que se sabe alcanza para actuar. El idioma ayuda a encontrar trabajo, y un contrato protege desde el primer mes. Las dos cosas están hechas de pasos conocidos, y en Chile hay organizaciones que pueden acompañarte a darlos.</p></div>
+  </section>
+
+  <section class="parte profundizar" id="p6">
+    <h2>Para profundizar</h2>
+    <h3 class="sub">Charlas</h3>
+    <div class="recurso"><div class="video"><iframe src="https://www.youtube.com/embed/tq-jCvT5F7c" title="Clases de español junto a un grupo de haitianos" loading="lazy" allow="autoplay; fullscreen; encrypted-media" allowfullscreen></iframe></div><p class="tipo">La Tercera · 6 min · en español</p><h3><a href="https://www.youtube.com/watch?v=tq-jCvT5F7c">Clases de español junto a un grupo de haitianos</a></h3><p class="autor">La Tercera</p><p class="r">Un reportaje chileno que entra a una sala donde un grupo de personas haitianas aprende español. Su título original empieza con una frase que lo explica todo, «No idioma, no vive». Sirve para hacerse una idea de cómo es una clase antes de ofrecerse como voluntario.</p></div>
+    <div class="recurso"><div class="video"><iframe src="https://www.youtube.com/embed/rB2cTpcyxNw" title="Ariadna, una niña venezolana en Chile" loading="lazy" allow="autoplay; fullscreen; encrypted-media" allowfullscreen></iframe></div><p class="tipo">CNTV Infantil · 8 min · en español</p><h3><a href="https://www.youtube.com/watch?v=rB2cTpcyxNw">Ariadna, una niña venezolana en Chile</a></h3><p class="autor">Serie Pichintún</p><p class="r">Ariadna cuenta cómo era Venezuela, qué encontró distinto en Chile y cómo mantiene sus tradiciones. Mezcla documental y animación y está hecho para niños. Sirve para verlo en familia o en el curso y conversar después sobre el compañero que recién llegó.</p></div>
+    <div class="recurso"><div class="video"><iframe src="https://embed.ted.com/talks/lang/es/luma_mufleh_don_t_feel_sorry_for_refugees_believe_in_them" title="Charla TED" loading="lazy" allow="autoplay; fullscreen; encrypted-media" allowfullscreen></iframe></div><p class="tipo">TED · 14 min · subtítulos en español</p><h3><a href="https://www.ted.com/talks/luma_mufleh_don_t_feel_sorry_for_refugees_believe_in_them">No sientas lástima por los refugiados, cree en ellos</a></h3><p class="autor">Luma Mufleh</p><p class="r">La entrenadora jordana que fundó una escuela para niños refugiados en Estados Unidos relata historias de esfuerzo y propone cambiar la lástima por confianza. Sirve para revisar con qué actitud nos acercamos a ayudar.</p></div>
+    <div class="recurso"><div class="video"><iframe src="https://www.youtube.com/embed/vNGUF67BXd8" title="La comida reconstruye la historia de los migrantes" loading="lazy" allow="autoplay; fullscreen; encrypted-media" allowfullscreen></iframe></div><p class="tipo">TEDxBucaramanga Women · 11 min · en español</p><h3><a href="https://www.youtube.com/watch?v=vNGUF67BXd8">La comida reconstruye la historia de los migrantes</a></h3><p class="autor">Alba Pereira</p><p class="r">La cocinera que creó una fundación para migrantes en Bucaramanga, Colombia, habla de la comida como una forma de contar de dónde se viene. Sirve para animarse a compartir una receta con los vecinos nuevos y pedirles la suya.</p></div>
+    <h3 class="sub">Libros</h3>
+    <div class="recurso lectura"><span class="mini tipo-txt" style="background:#B8321D">Catalonia<small>2021</small></span><div><p class="tipo">Crónica · Catalonia y Periodismo UDP, 2021</p><h3>Nosotros no estamos acá. Crónicas de migrantes en Chile</h3><p class="autor">Jorge Rojas</p><p class="r">Cuatro historias largas, contadas después de acompañar por dos años a sus protagonistas.<sup><a href="#n62">62</a></sup> Permite conocer con nombre y tiempo lo que las cifras resumen en un porcentaje.</p></div></div>
+    <div class="recurso lectura"><span class="mini tipo-txt" style="background:#123F2B">Zig-Zag<small>2019</small></span><div><p class="tipo">Infantil · Zig-Zag, 2019 · en español y creole</p><h3>Beto y Bella llegan a Chile</h3><p class="autor">Gary Ramos, con ilustraciones de Marianela Frank</p><p class="r">Dos guacamayos del Amazonas llegan a Chile y buscan su lugar.<sup><a href="#n63">63</a></sup> Como está en dos idiomas, un niño chileno y uno haitiano lo pueden leer juntos, cada uno en el suyo.</p></div></div>
+    <h3 class="sub">Guías</h3>
+    <div class="recurso lectura"><a class="mini tipo-txt" style="background:#123F2B" href="https://razacomica.cl/sitio/2025/04/19/lenguaje-para-la-inclusion-una-experiencia-de-talleres-de-espanol-con-vecinos-haitianos/">Cuadernillo<small>2018</small></a><div><p class="tipo">Cuadernillo · gratuito · Chile · PDF</p><h3><a href="https://razacomica.cl/sitio/2025/04/19/lenguaje-para-la-inclusion-una-experiencia-de-talleres-de-espanol-con-vecinos-haitianos/">Lenguaje para la inclusión</a></h3><p class="autor">Teatro Niño Proletario</p><p class="r">Ejercicios y actividades para empezar a enseñar español, reunidos después de dos años de talleres con vecinos haitianos. Se puede fotocopiar y compartir. Sirve para preparar tu primera clase sin partir de cero.</p></div></div>
+    <div class="recurso lectura"><a class="mini tipo-txt" style="background:#B8321D" href="https://cotizate.cl/eres-empleador-asi-puedes-contratar-legalmente-a-una-persona-extranjera/">Cotízate<small>2026</small></a><div><p class="tipo">Guía · gratuita · Chile · en línea</p><h3><a href="https://cotizate.cl/eres-empleador-asi-puedes-contratar-legalmente-a-una-persona-extranjera/">Así puedes contratar legalmente a una persona extranjera</a></h3><p class="autor">Cotízate</p><p class="r">Explica qué documentos revisar, qué debe decir el contrato y qué cotizaciones se pagan. Responde también las dudas más comunes. Sirve para tenerla a mano el día de la firma.</p></div></div>
+    <div class="recurso lectura"><a class="mini tipo-txt" style="background:#123F2B" href="https://www.infomigra.org/aprende-infomigra/">Infomigra<small>2026</small></a><div><p class="tipo">Curso · gratuito · Chile · en línea</p><h3><a href="https://www.infomigra.org/aprende-infomigra/">Aprende.Infomigra</a></h3><p class="autor">Fundación Familia Migrante, Infomigra</p><p class="r">Dos capacitaciones para personas migrantes, sobre trámites migratorios y sobre trabajo y emprendimiento, que cada uno hace a su ritmo. Sirve para compartirla con un vecino o un colega que tiene dudas.</p></div></div>
+  </section>
+  <section class="notas" id="notas">
+    <h2>Notas y fuentes</h2>
+    <ol>
+      <li id="n1">Instituto Nacional de Estadísticas, <a href="https://www.ine.gob.cl/docs/default-source/demografia-y-migracion/publicaciones-y-anuarios/migraci%C3%B3n-internacional/censo-2024-inmigraci%C3%B3n-internacional/inmigraci%C3%B3n-internacional-en-chile---censo-2024.pdf?sfvrsn=785a1be5_6">«Inmigración internacional en Chile. Censo 2024»</a> (2026). 1.608.650 personas nacidas en otro país, 8,8% de la población. En 2017 eran el 4,4%.</li>
+      <li id="n2">Instituto Nacional de Estadísticas, <a href="https://www.ine.gob.cl/docs/default-source/demografia-y-migracion/publicaciones-y-anuarios/migraci%C3%B3n-internacional/censo-2024-inmigraci%C3%B3n-internacional/inmigraci%C3%B3n-internacional-en-chile---censo-2024.pdf?sfvrsn=785a1be5_6">«Inmigración internacional en Chile. Censo 2024»</a> (2026). Venezuela 41,7%, Perú 14,5%, Colombia 12,3%, Bolivia 10,5%, Haití 5,0% y Argentina 4,4%.</li>
+      <li id="n3">Instituto Nacional de Estadísticas, <a href="https://www.ine.gob.cl/docs/default-source/demografia-y-migracion/publicaciones-y-anuarios/migraci%C3%B3n-internacional/censo-2024-inmigraci%C3%B3n-internacional/inmigraci%C3%B3n-internacional-en-chile---censo-2024.pdf?sfvrsn=785a1be5_6">«Inmigración internacional en Chile. Censo 2024»</a> (2026). El 80,6% tiene entre 15 y 59 años, frente al 60,7% de los nacidos en Chile. Hay 215.354 niños de 0 a 14 años nacidos en el extranjero.</li>
+      <li id="n4">Instituto Nacional de Estadísticas, <a href="https://www.ine.gob.cl/docs/default-source/demografia-y-migracion/publicaciones-y-anuarios/migraci%C3%B3n-internacional/censo-2024-inmigraci%C3%B3n-internacional/inmigraci%C3%B3n-internacional-en-chile---censo-2024.pdf?sfvrsn=785a1be5_6">«Inmigración internacional en Chile. Censo 2024»</a> (2026). Tarapacá 23,2%, Antofagasta 19,7%, Arica y Parinacota 14,9% y Región Metropolitana 13,1%.</li>
+      <li id="n5">Our World in Data, <a href="https://ourworldindata.org/grapher/migrant-stock-share">«Share of the population that was born in another country»</a>, con datos de Naciones Unidas (2024). Chile 7,8%, Argentina 4,3%, España 18,5%, Alemania 19,8% y Canadá 22,2%. Para Chile, la estimación internacional es algo menor que la del censo.</li>
+      <li id="n6">Instituto Nacional de Estadísticas, <a href="https://www.ine.gob.cl/docs/default-source/demografia-y-migracion/publicaciones-y-anuarios/migraci%C3%B3n-internacional/censo-2024-inmigraci%C3%B3n-internacional/inmigraci%C3%B3n-internacional-en-chile---censo-2024.pdf?sfvrsn=785a1be5_6">«Inmigración internacional en Chile. Censo 2024»</a> (2026). 349.605 hogares mixtos y 388.155 hogares formados solo por personas inmigrantes. De estos últimos, el 33,1% es unipersonal.</li>
+      <li id="n7">Servicio Jesuita a Migrantes, <a href="https://sjmchile.org/wp-content/uploads/2024/01/Informe-3-Vivienda-2020.pdf">«Informe 3: Vivienda»</a> (2020). Encuesta de 2019: el 77% residió, al llegar, donde un amigo, un conocido o un familiar.</li>
+      <li id="n8">Servicio Jesuita a Migrantes, <a href="https://sjmchile.org/wp-content/uploads/2024/01/Informe-3-Vivienda-2020.pdf">«Informe 3: Vivienda»</a> (2020). Reúne estudios sobre las barreras para arrendar: historial bancario, aval e ingresos permanentes.</li>
+      <li id="n9">UNICEF, Pontificia Universidad Católica, Colunga y World Vision, <a href="https://www.unicef.org/chile/media/4361/file/Estudio%20exploratorio%20de%20caracterizaci%C3%B3n%20de%20ni%C3%B1os,%20ni%C3%B1as%20y%20adolescentes%20migrantes%20de%20Am%C3%A9rica%20Latina%20y%20el%20Caribe%20y%20sus%20familias%20en%20Chile.pdf">«Estudio exploratorio de caracterización de niños, niñas y adolescentes migrantes»</a> (2020). Entrevistas a familias de barrios con muchos migrantes en Santiago y Antofagasta. Arrienda sin contrato el 37% de las familias migrantes y el 12% de las chilenas. Recoge también relatos de pagos por adelantado y rechazos por la nacionalidad.</li>
+      <li id="n10">Instituto Nacional de Estadísticas, <a href="https://www.ine.gob.cl/docs/default-source/demografia-y-migracion/publicaciones-y-anuarios/migraci%C3%B3n-internacional/censo-2024-inmigraci%C3%B3n-internacional/inmigraci%C3%B3n-internacional-en-chile---censo-2024.pdf?sfvrsn=785a1be5_6">«Inmigración internacional en Chile. Censo 2024»</a> (2026). Viviendas arrendadas sin contrato, ocupadas de hecho o en sucesión o litigio: 29,2% de los hogares inmigrantes, 17,4% de los mixtos y 8,5% de los hogares de personas nacidas en Chile.</li>
+      <li id="n11">Centro de Estudios Migratorios, Universidad de Santiago, <a href="https://cem.usach.cl/wp-content/uploads/2026/09/Informe_CEM-USACH_Vol-I_N-15_2026.pdf">«Condiciones habitacionales de los migrantes»</a>, con datos de Casen 2024 (2026). Hacinamiento de cualquier grado: 18% de los migrantes y 31,9% de los que tienen entre 0 y 14 años.</li>
+      <li id="n12">La Tercera, <a href="https://www.latercera.com/pulso/noticia/casen-2024-comunidades-de-haiti-y-bolivia-tienen-las-mayores-tasas-de-pobreza-pero-venezolanos-lideran-en-numero/">«Casen 2024: comunidades de Haití y Bolivia tienen las mayores tasas de pobreza»</a> (2026). Pobreza de las personas nacidas fuera de Chile: 34,4% en 2020, 25,6% en 2022 y 23,4% en 2024.</li>
+      <li id="n13">La Tercera, <a href="https://www.latercera.com/pulso/noticia/casen-2024-comunidades-de-haiti-y-bolivia-tienen-las-mayores-tasas-de-pobreza-pero-venezolanos-lideran-en-numero/">análisis de la encuesta Casen 2024</a> (2026). Pobreza infantil: 51% entre los niños migrantes y 25,3% entre los nacidos en Chile.</li>
+      <li id="n14">Centro de Estudios Migratorios, Universidad de Santiago, <a href="https://cem.usach.cl/wp-content/uploads/2026/09/Informe_CEM-USACH_Vol-I_N-15_2026.pdf">«Condiciones habitacionales de los migrantes»</a> (2026). Cita el Catastro Nacional de Campamentos 2024-2025 de TECHO-Chile: 39,3% de las familias.</li>
+      <li id="n15">Universidad Diego Portales, <a href="https://democracia.udp.cl/cms/wp-content/uploads/2026/09/Informe-Estudio-Migracion-Democracia-UDP-2026.pdf">«Estudio Migración»</a> (2026). Encuesta en línea a 2.011 personas en agosto de 2026. Contacto todos los días o varias veces por semana: vecinos 48%, clientes o personas a las que atienden 46% y compañeros de trabajo 39%.</li>
+      <li id="n16">Universidad Diego Portales, <a href="https://democracia.udp.cl/cms/wp-content/uploads/2026/09/Informe-Estudio-Migracion-Democracia-UDP-2026.pdf">«Estudio Migración»</a> (2026). El 30% tiene una amistad cercana con una persona migrante.</li>
+      <li id="n17">Universidad Diego Portales, <a href="https://democracia.udp.cl/cms/wp-content/uploads/2026/09/Informe-Estudio-Migracion-Democracia-UDP-2026.pdf">«Estudio Migración»</a> (2026). Experiencias con personas migrantes: 34% positivas o muy positivas, 27% negativas o muy negativas y 33% ni lo uno ni lo otro.</li>
+      <li id="n18">Universidad Diego Portales, <a href="https://democracia.udp.cl/cms/wp-content/uploads/2026/09/Informe-Estudio-Migracion-Democracia-UDP-2026.pdf">«Estudio Migración»</a> (2026). El 87% dice que en los últimos doce meses nunca o con poca frecuencia vio a vecinos chilenos y de otros países organizar actividades en conjunto. El 28% los vio ayudarse con alguna o mucha frecuencia.</li>
+      <li id="n19">Ipsos, Claves 2026, difundida por Poder y Liderazgo, <a href="https://www.poderyliderazgo.cl/claves-ipsos-73-de-migrantes-declara-sufrir-discriminacion-en-chile/">«73% de migrantes declara sufrir discriminación en Chile»</a> (2026). El 73% se ha sentido discriminado alguna vez. Integrarse fue fácil o muy fácil para el 30%, difícil o muy difícil para el 24% y ni lo uno ni lo otro para el 43%. Son solo 102 personas migrantes, así que sirve como señal.</li>
+      <li id="n20">Universidad Católica del Maule, <a href="https://www.ucm.cl/noticias/ucm-inicio-la-novena-version-del-programa-espanol-migrantes-la-inclusion-comienza-lenguaje/">«UCM inició la novena versión del programa de Español para Migrantes»</a> (2025).</li>
+      <li id="n21">La Tercera, <a href="https://www.latercera.com/pulso/noticia/casen-2024-comunidades-de-haiti-y-bolivia-tienen-las-mayores-tasas-de-pobreza-pero-venezolanos-lideran-en-numero/">análisis de la encuesta Casen 2024</a> (2026). Pobreza por país de origen: Haití 42,4%, Bolivia 38,6%, Perú 26,7%, Colombia 23,4% y Venezuela 20%.</li>
+      <li id="n22">Labraña, V. y otros, <a href="https://doi.org/10.56294/saludcyt20251106">«Barreras idiomáticas en la atención de salud de personas haitianas»</a>, <i>Salud, Ciencia y Tecnología</i> (2025). Revisión de siete estudios.</li>
+      <li id="n23">Teatro Niño Proletario, <a href="https://razacomica.cl/sitio/2025/04/19/lenguaje-para-la-inclusion-una-experiencia-de-talleres-de-espanol-con-vecinos-haitianos/">«Lenguaje para la inclusión: una experiencia de talleres de español con vecinos haitianos»</a>, Raza Cómica (2025). Los talleres son de 2017 y 2018.</li>
+      <li id="n24">Universidad Diego Portales, <a href="https://democracia.udp.cl/cms/wp-content/uploads/2026/09/Informe-Estudio-Migracion-Democracia-UDP-2026.pdf">«Estudio Migración»</a> (2026). El 18% observa con alguna o mucha frecuencia dificultades de comunicación por el idioma en su barrio.</li>
+      <li id="n25">Pontificia Universidad Católica de Valparaíso, <a href="https://pucv.cl/pucv/noticias/destacadas/onu-distinguira-trabajo-de-la-corporacion-la-matriz-y-la-pucv-con">«ONU distinguirá trabajo de la Corporación La Matriz y la PUCV»</a> (2026).</li>
+      <li id="n26">El Rancagüino, <a href="https://www.elrancaguino.cl/2026/10/30/uoh-y-municipalidad-de-rancagua-certifican-a-38-migrantes-haitianos-en-tercera-version-de-curso-de-espanol/">«UOH y Municipalidad de Rancagua certifican a 38 migrantes haitianos»</a> (2026).</li>
+      <li id="n27">La Tercera, <a href="https://www.latercera.com/nacional/noticia/poblacion-migrante-estudiantil-aumento-un-206-en-siete-anos/BZLMAEKBCVE6RJISFFUBJAWZ7A/">«Población migrante estudiantil aumentó un 206% en siete años»</a>, con datos del Ministerio de Educación de 2023. 267.339 estudiantes extranjeros, 7,4% de la matrícula. El 54,6% es venezolano.</li>
+      <li id="n28">Ortega, L. y Morawietz, L., Universidad de Chile, <a href="https://uchile.cl/noticias/237434/estudio-u-de-chile-estudiantes-migrantes-rinden-igual-o-mejor">«Estudiantes migrantes rinden igual o mejor que sus pares»</a> (2026). Resultados del Simce entre 2017 y 2023, por encargo de la Agencia de Calidad de la Educación.</li>
+      <li id="n29">UNICEF y otros, <a href="https://www.unicef.org/chile/media/4361/file/Estudio%20exploratorio%20de%20caracterizaci%C3%B3n%20de%20ni%C3%B1os,%20ni%C3%B1as%20y%20adolescentes%20migrantes%20de%20Am%C3%A9rica%20Latina%20y%20el%20Caribe%20y%20sus%20familias%20en%20Chile.pdf">«Estudio exploratorio de caracterización de niños, niñas y adolescentes migrantes»</a> (2020). Testimonios de un adolescente venezolano de 15 años y de uno peruano de 17.</li>
+      <li id="n30">UNICEF y otros, <a href="https://www.unicef.org/chile/media/4361/file/Estudio%20exploratorio%20de%20caracterizaci%C3%B3n%20de%20ni%C3%B1os,%20ni%C3%B1as%20y%20adolescentes%20migrantes%20de%20Am%C3%A9rica%20Latina%20y%20el%20Caribe%20y%20sus%20familias%20en%20Chile.pdf">«Estudio exploratorio de caracterización de niños, niñas y adolescentes migrantes»</a> (2020). El 96% de los niños migrantes tiene amigos chilenos y el 83% de los chilenos, amigos de otro país. Son barrios elegidos por tener muchos migrantes.</li>
+      <li id="n31">UNICEF, <a href="https://www.unicef.org/chile/media/13176/file/SITAN%202025.pdf">«Análisis de la situación de la niñez y adolescencia en Chile, SITAN 2025»</a> (2025). Tabla 27, con datos de PISA 2022. Sentido de pertenencia: 75,0% y 72,4%. Capacidad de hacer amigos: 59,4% y 63,7%. Apoyo de los profesores: 82,6% y 78,0%.</li>
+      <li id="n32">Valenzuela-Vergara, E., <a href="https://doi.org/10.1080/02680939.2026.2689377">«The invisible re-segregation of immigrant students at Chilean high schools»</a>, <i>Journal of Education Policy</i> (2026). Siete liceos de la Región Metropolitana, 75 entrevistas y 46 observaciones de clases.</li>
+      <li id="n33">ChileAtiende, <a href="https://www.chileatiende.gob.cl/fichas/49443-identificador-provisorio-escolar-ipe-e-identificador-provisorio-del-apoderado-ipa-para-personas-extranjeras">«Identificador Provisorio Escolar»</a> (2026).</li>
+      <li id="n34">La Tercera, <a href="https://www.latercera.com/pulso/noticia/casen-2024-comunidades-de-haiti-y-bolivia-tienen-las-mayores-tasas-de-pobreza-pero-venezolanos-lideran-en-numero/">análisis de la encuesta Casen 2024</a> (2026). Tienen trabajo el 75% de los extranjeros y el 55,9% de los nacionales de 15 años o más. Desocupación: 6,3% y 9,1%.</li>
+      <li id="n35">Instituto Nacional de Estadísticas, <a href="https://www.ine.gob.cl/sala-de-prensa/prensa/general/noticia/2026/09/01/la-tasa-de-desocupaci%C3%B3n-de-la-poblaci%C3%B3n-extranjera-fue-6-5-en-el-trimestre-mayo-julio-de-2026">boletín de empleo de la población extranjera</a> (2026). Trimestre de mayo a julio de 2026: ocupación informal de 30,1%.</li>
+      <li id="n36">Cotízate, <a href="https://cotizate.cl/eres-empleador-asi-puedes-contratar-legalmente-a-una-persona-extranjera/">«¿Eres empleador? Así puedes contratar legalmente a una persona extranjera»</a> (consultado en 2026).</li>
+      <li id="n37">Instituto Nacional de Estadísticas, <a href="https://www.ine.gob.cl/docs/default-source/demografia-y-migracion/publicaciones-y-anuarios/migraci%C3%B3n-internacional/censo-2024-inmigraci%C3%B3n-internacional/inmigraci%C3%B3n-internacional-en-chile---censo-2024.pdf?sfvrsn=785a1be5_6">«Inmigración internacional en Chile. Censo 2024»</a> (2026). Escolaridad promedio de 13,1 años entre los inmigrantes y 11,9 entre los nacidos en Chile.</li>
+      <li id="n38">Servicio Jesuita a Migrantes, <a href="https://sjmchile.org/wp-content/uploads/2025/07/Anuario-Estadistico-de-Movilidad-Humana-en-Chile-2024.pdf">«Anuario estadístico de movilidad humana en Chile 2024»</a> (2025). En 2022, el 19,7% de las mujeres migrantes y el 15,7% de los hombres trabajaban por debajo de su formación, según Casen.</li>
+      <li id="n39">Centro de Estudios Migratorios, Universidad de Santiago, <a href="https://cem.usach.cl/wp-content/uploads/2026/07/Informe_CEM-USACH_Vol-I_N-6_2026.pdf">«Pobreza severa e inseguridad alimentaria en la población migrante»</a>, con datos de Casen 2024 (2026). El 44,1% tiene algún grado de inseguridad alimentaria, frente a cerca del 37% de los nacidos en Chile.</li>
+      <li id="n40">Cámara Nacional de Comercio, <a href="https://cnc.cl/wp-content/uploads/2026/02/Desafios-y-Oportunidades-para-la-inclusion-laboral-de-personas-refugiadas-y-migrantes-en-Chile-Octubre-2025.pdf">«Desafíos y oportunidades para la inclusión laboral»</a> (2025). Razones de 68 empresas que no tienen trabajadores extranjeros: sin postulantes con el perfil (32,4%), sin la documentación (30,9%) y preferencia por chilenos (10,3%).</li>
+      <li id="n41">Cámara Nacional de Comercio, <a href="https://cnc.cl/wp-content/uploads/2026/02/Desafios-y-Oportunidades-para-la-inclusion-laboral-de-personas-refugiadas-y-migrantes-en-Chile-Octubre-2025.pdf">«Desafíos y oportunidades para la inclusión laboral de personas refugiadas y migrantes en Chile»</a> (2025). Encuesta a 204 empresas. El 66,7% tiene trabajadores migrantes o refugiados.</li>
+      <li id="n42">Heller, B. y Mumma, K., <a href="https://doi.org/10.1257/pol.20210336">«Immigrant integration in the United States: the role of adult English language training»</a>, <i>American Economic Journal: Economic Policy</i> (2023). Aumento de 2.400 dólares en los ingresos anuales, un 56%.</li>
+      <li id="n43">Foged, M. y Van der Werf, C., <a href="https://doi.org/10.1016/j.labeco.2023.102366">«Access to language training and the local integration of refugees»</a>, <i>Labour Economics</i> (2023).</li>
+      <li id="n44">Infomigra, <a href="https://www.infomigra.org/mapa-y-directorio-infomigra-pro-migrantes/">«Mapa y directorio de organizaciones pro migrantes»</a> (2026).</li>
+      <li id="n45">Universidad Alberto Hurtado, <a href="https://fen.uahurtado.cl/2026/noticias/estudiante-de-ingenieria-comercial-recibe-sello-hurtadiano-por-su-compromiso-con-el-voluntariado-y-la-inclusion-de-estudiantes-migrantes/">«Estudiante de Ingeniería Comercial recibe Sello Hurtadiano»</a> (2026).</li>
+      <li id="n46">Martén, L., Hainmueller, J. y Hangartner, D., <a href="https://doi.org/10.1073/pnas.1820345116">«Ethnic networks can foster the economic integration of refugees»</a>, <i>PNAS</i> (2019).</li>
+      <li id="n47">Servicio Nacional de Migraciones, <a href="https://serviciomigraciones.cl/conoce-el-paso-a-paso-del-tramite-de-habilitacion-laboral/">«Conoce el paso a paso del trámite de Habilitación Laboral»</a> (2026).</li>
+      <li id="n48">ChileAtiende, <a href="https://www.chileatiende.gob.cl/fichas/38919-registro-del-contrato-de-una-o-un-trabajador-de-casa-particular">«Registro del contrato de una o un trabajador de casa particular»</a> (2026).</li>
+      <li id="n49">Arendt, J. y otros, <a href="https://doi.org/10.3386/w26834">«Language training and refugees’ integration»</a>, National Bureau of Economic Research (2020).</li>
+      <li id="n50">Lang, J., <a href="https://doi.org/10.1007/s00148-021-00832-7">«Employment effects of language training for unemployed immigrants»</a>, <i>Journal of Population Economics</i> (2021).</li>
+      <li id="n51">Auer, D., <a href="https://doi.org/10.1080/1369183x.2017.1304208">«Language roulette: the effect of random placement on refugees’ labour market integration»</a>, <i>Journal of Ethnic and Migration Studies</i> (2017).</li>
+      <li id="n52">Kiviholma, S. y Karhunen, H., <a href="https://doi.org/10.1111/joes.70010">«Labor policies and immigrant employment»</a>, <i>Journal of Economic Surveys</i> (2025). Revisión de 63 estudios.</li>
+      <li id="n53">Jaschke, P. y otros, <a href="https://doi.org/10.1080/1369183x.2022.2058918">«Mentoring as a grassroots effort for integrating refugees»</a>, <i>Journal of Ethnic and Migration Studies</i> (2022). Participaron 446 personas y se formaron 85 parejas.</li>
+      <li id="n54">Kaida, L., Hou, F. y Stick, M., <a href="https://doi.org/10.1080/1369183x.2019.1623017">«The long-term economic integration of resettled refugees in Canada»</a>, <i>Journal of Ethnic and Migration Studies</i> (2019).</li>
+      <li id="n55">Alan, S. y otros, <a href="https://doi.org/10.1093/qje/qjab009">«Building social cohesion in ethnically mixed schools»</a>, <i>The Quarterly Journal of Economics</i> (2021).</li>
+      <li id="n56">Universidad de Chile, <a href="https://uchile.cl/noticias/237434/estudio-u-de-chile-estudiantes-migrantes-rinden-igual-o-mejor">«Estudiantes migrantes rinden igual o mejor que sus pares»</a> (2026). Prácticas de colegios con muchos estudiantes migrantes.</li>
+      <li id="n57">Figlio, D. y otros, <a href="https://doi.org/10.1093/restud/rdad047">«Diversity in schools: immigrants and the educational performance of U.S.-born students»</a>, <i>The Review of Economic Studies</i> (2023).</li>
+      <li id="n58">Contreras, D. y Gallardo, S., <a href="https://doi.org/10.1016/j.econedurev.2022.102314">«The effects of mass migration on the academic performance of native students. Evidence from Chile»</a>, <i>Economics of Education Review</i> (2022).</li>
+      <li id="n59">Pettigrew, T. y Tropp, L., <a href="https://doi.org/10.1037/0022-3514.90.5.751">«A meta-analytic test of intergroup contact theory»</a>, <i>Journal of Personality and Social Psychology</i> (2006). Revisión de 515 estudios con 713 muestras.</li>
+      <li id="n60">González, R., Sirlopú, D. y Kessler, T., <a href="https://doi.org/10.1111/j.1540-4560.2010.01676.x">«Prejudice among Peruvians and Chileans»</a>, <i>Journal of Social Issues</i> (2010). 300 personas peruanas y 300 chilenas.</li>
+      <li id="n61">Quillian, L. y otros, <a href="https://doi.org/10.15195/v6.a18">«Do some countries discriminate more than others?»</a>, <i>Sociological Science</i> (2019). 97 experimentos con más de 200 mil postulaciones en nueve países.</li>
+      <li id="n62">El Desconcierto, <a href="https://eldesconcierto.cl/2021/09/30/adelanto-cuantas-cosas-caben-en-un-bolso-las-cronicas-migrantes-de-jorge-rojas">«Las crónicas migrantes de Jorge Rojas»</a> (2021).</li>
+      <li id="n63">Emol, <a href="https://www.emol.com/noticias/Espectaculos/2019/01/19/934863/Beto-y-Bella-llegan-a-Chile-El-nuevo-libro-infantil-sobre-la-migracion-que-esta-narrado-en-espanol-y-creole.html">«Beto y Bella llegan a Chile»</a> (2019).</li>
+    </ol>
+  </section>
+</div>
+</main>
+
+
+<style id="guia-css">
+.guia{position:fixed; z-index:20; font-family:var(--f-ui); opacity:0; pointer-events:none; transition:opacity .2s}
+.guia.ver{opacity:1; pointer-events:auto}
+.guia ol{list-style:none; margin:0; padding:0}
+.guia a{display:flex; gap:10px; align-items:baseline; text-decoration:none; color:var(--gris); font:500 14px/1.3 var(--f-ui); padding:7px 0 7px 14px; border-left:3px solid var(--linea)}
+.guia a b{font:400 16px/1 'Anton',Impact,sans-serif; color:inherit; min-width:.8em}
+.guia a:hover{color:var(--negro)}
+.guia a.activo{color:var(--negro); font-weight:700; border-left-color:var(--coral)}
+.guia a.activo b{color:var(--coral)}
+.guia .g-tit{font:italic 400 15px/1.2 var(--f-texto); color:var(--gris); margin:0 0 10px}
+.guia-fila{display:none}
+@media (min-width:1180px){
+  .guia{top:110px; left:max(24px, calc(50% - 340px - 250px)); width:210px; background:var(--crema); padding:16px 16px 12px; border:1px solid var(--linea)}
+}
+@media (max-width:1179px){
+  .guia{top:var(--guia-top,0px); left:0; right:0; background:var(--crema); border-bottom:1px solid var(--linea); box-shadow:0 2px 10px rgba(0,0,0,.06)}
+  .guia .g-tit{display:none}
+  .cab{padding-top:calc(clamp(48px,7vw,96px) + 52px)}
+  .guia-fila{display:flex; align-items:center; gap:4px; padding:0 8px 0 18px; height:52px}
+  .guia-btn{display:flex; align-items:center; gap:10px; flex:1; min-width:0; background:none; border:0; padding:0; font:700 15px/1.2 var(--f-ui); color:var(--negro); text-align:left; cursor:pointer}
+  .guia-btn b{font:400 20px/1 'Anton',Impact,sans-serif; color:var(--coral)}
+  .guia-btn span{overflow:hidden; text-overflow:ellipsis; white-space:nowrap}
+  .guia-btn i{font-style:normal; color:var(--gris); margin-left:auto; transition:transform .2s}
+  .guia.abierta .guia-btn i{transform:rotate(180deg)}
+  .guia-flecha{flex:none; width:40px; height:40px; border:0; background:none; font:700 20px/1 var(--f-ui); color:var(--negro); cursor:pointer}
+  .guia-flecha:disabled{color:var(--linea); cursor:default}
+  .guia ol{display:none; padding:4px 18px 14px}
+  .guia.abierta ol{display:block}
+}
+.parte{scroll-margin-top:72px}
+@media (prefers-reduced-motion:reduce){.guia{transition:none}}
+</style>
+<script>
+(function(){
+  var links=[].slice.call(document.querySelectorAll('.indice ol a'));
+  if(!links.length) return;
+  var items=links.map(function(a,i){return {id:a.getAttribute('href').slice(1), txt:a.textContent, n:i+1}});
+  var nav=document.createElement('nav'); nav.className='guia'; nav.setAttribute('aria-label','Capítulos de este desafío');
+  nav.innerHTML='<div class="guia-fila"><button class="guia-flecha" data-d="-1" aria-label="Capítulo anterior">‹</button><button class="guia-btn" aria-expanded="false"><b></b><span></span><i>▾</i></button><button class="guia-flecha" data-d="1" aria-label="Capítulo siguiente">›</button></div><p class="g-tit">En este desafío</p><ol>'+
+    items.map(function(it){return '<li><a href="#'+it.id+'"><b>'+it.n+'</b>'+it.txt+'</a></li>'}).join('')+'</ol>';
+  document.body.appendChild(nav);
+  var as=[].slice.call(nav.querySelectorAll('ol a')), btn=nav.querySelector('.guia-btn'), actual=0;
+  function ir(i){var el=document.getElementById(items[i].id); if(el) el.scrollIntoView({behavior: matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'}); nav.classList.remove('abierta'); btn.setAttribute('aria-expanded','false');}
+  as.forEach(function(a,i){a.addEventListener('click',function(e){e.preventDefault(); ir(i);})});
+  btn.addEventListener('click',function(){var ab=nav.classList.toggle('abierta'); btn.setAttribute('aria-expanded',ab)});
+  [].forEach.call(nav.querySelectorAll('.guia-flecha'),function(f){f.addEventListener('click',function(){var j=actual+ +f.dataset.d; if(j>=0&&j<items.length) ir(j);})});
+  var indice=document.querySelector('.indice');
+  function marcar(){
+    var y=innerHeight*0.3, k=0;
+    items.forEach(function(it,i){var el=document.getElementById(it.id); if(el && el.getBoundingClientRect().top<=y) k=i;});
+    actual=k;
+    as.forEach(function(a,i){a.classList.toggle('activo',i===k); if(i===k) a.setAttribute('aria-current','true'); else a.removeAttribute('aria-current');});
+    btn.querySelector('b').textContent=items[k].n; btn.querySelector('span').textContent=items[k].txt;
+    var fl=nav.querySelectorAll('.guia-flecha'); fl[0].disabled=k===0; fl[1].disabled=k===items.length-1;
+    var r=indice.getBoundingClientRect(); var notas=document.getElementById('notas');
+    var fin=notas && notas.getBoundingClientRect().top<innerHeight*0.5;
+    var mg=document.querySelector('.migas'); nav.style.setProperty('--guia-top', (mg ? Math.max(0, Math.round(mg.getBoundingClientRect().bottom)) : 0)+'px');
+    var movil=matchMedia('(max-width:1179px)').matches; /* en móvil la barra se ve desde el inicio */
+    nav.classList.toggle('ver', (movil || r.bottom<0) && !fin);
+    if(!nav.classList.contains('ver')) nav.classList.remove('abierta');
+  }
+  addEventListener('scroll',marcar,{passive:true}); addEventListener('resize',marcar); marcar();
+})();
+</script>
+<script src="../js/datos/areas.js?v=44"></script>
+<script src="../js/menu.js?v=5" data-base="../"></script>
+</body>
+</html>

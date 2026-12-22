@@ -96,7 +96,7 @@
     'empleo': [U('1769353086138-19ee65291a04', '50% 40%', 'Un hombre trabaja en su taller')],
     'emprendedores': [U('1753351052363-53ce102830eb', '50% 35%', 'Una mujer en el café que abrió')],
     'cohesion': [U('1660847426374-d0bbab07e1f0', '50% 30%', 'Tres jóvenes conversan y se ríen al aire libre')],
-    'migrantes': [U('1495802515684-de80695df90e', '50% 35%', 'Retrato de una mujer haitiana')],
+    'migrantes': [U('1534818113099-dbe2b2e800ae', '50% 35%', 'Una mujer joven y una niña se abrazan y sonríen')],
     'indigenas': [U('1635894452975-a74dffebc0d0', '50% 50%', 'Mujeres con ropa tradicional andina')],
     'reinsercion': [P('11839979', '50% 40%', 'Manos que escriben en un cuaderno')],
     'violencia': [U('1609703244163-8a9b0056e2a3', '50% 35%', 'Una mujer joven, seria, mira a la cámara')],

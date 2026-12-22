@@ -49,7 +49,7 @@ window.TEMAS_LISTA = [
   {id:'ninos-hospitalizados', n:'Niños hospitalizados y enfermedades graves', areas:['salud','ninez','cuidados'], d:'Las familias que acompañan en el hospital y la vuelta a la vida diaria.', listo:true},
   {id:'alimentacion', n:'Alimentación y actividad física', areas:['salud','ninez'], d:'Comer bien y moverse, en la casa, el barrio y el colegio.', listo:true},
   {id:'cohesion', n:'Tolerancia y diversidad', areas:['inclusion','seguridad'], d:'El trato de todos los días a quien es o piensa distinto.', listo:true},
-  {id:'migrantes', n:'Migrantes', areas:['inclusion','ninez','trabajo'], d:'Familias que llegaron a Chile y buscan su lugar.'},
+  {id:'migrantes', n:'Migrantes', areas:['inclusion','ninez','trabajo'], d:'Familias que llegaron a Chile y buscan su lugar.', listo:true},
   {id:'indigenas', n:'Pueblos indígenas', areas:['inclusion','ninez','educacion'], d:'Conocer y valorar las culturas y lenguas de los pueblos originarios.'},
   {id:'trato-digno', n:'Personas con discapacidad', areas:['inclusion','trabajo','ninez'], d:'Barreras que se quitan con información y buena disposición.'},
   {id:'neurodivergencias', n:'Neurodivergencias', areas:['inclusion','educacion','ninez'], d:'Autismo, TDAH y otras formas de aprender, en todas las edades.'},

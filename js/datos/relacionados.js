@@ -192,5 +192,12 @@ window.RELACIONADOS = {
   "trato-digno",
   "convivencia-escolar",
   "redes-de-cuidado"
+ ],
+ "migrantes": [
+  "cohesion",
+  "indigenas",
+  "convivencia-escolar",
+  "redes-de-cuidado",
+  "empleo"
  ]
 };
