@@ -124,7 +124,8 @@ window.RELACIONADOS = {
   "pobreza-infantil",
   "edadismo",
   "neurodivergencias",
-  "trato-digno"
+  "trato-digno",
+  "buen-trato-trabajo"
  ],
  "redes-de-cuidado": [
   "cuidar-a-quien-cuida",
@@ -210,7 +211,8 @@ window.RELACIONADOS = {
   "indigenas",
   "convivencia-escolar",
   "redes-de-cuidado",
-  "empleo"
+  "empleo",
+  "buen-trato-trabajo"
  ],
  "indigenas": [
   "cohesion",
@@ -236,7 +238,8 @@ window.RELACIONADOS = {
   "pobreza-infantil",
   "salud-mental-jovenes",
   "cohesion",
-  "trato-digno"
+  "trato-digno",
+  "buen-trato-trabajo"
  ],
  "trato-digno": [
   "cuidar-a-quien-cuida",
@@ -244,6 +247,15 @@ window.RELACIONADOS = {
   "cohesion",
   "edadismo",
   "convivencia-escolar",
-  "pobreza-infantil"
+  "pobreza-infantil",
+  "buen-trato-trabajo"
+ ],
+ "buen-trato-trabajo": [
+  "estigma",
+  "cuidar-a-quien-cuida",
+  "trato-digno",
+  "edadismo",
+  "migrantes",
+  "neurodivergencias"
  ]
 };

@@ -92,6 +92,7 @@
     'ninos-hospitalizados': [U('1723031840495-57a7154b191b', '60% 70%', 'Una niña pequeña de pie en su cama de hospital'), U('1745556376741-0633dae55f7a', '60% 40%', 'Un hombre le lee un cuento a una niña')],
     'alimentacion': [U('1782218950117-e47d3b455938', '50% 72%', 'Un grupo de vecinos camina por el sendero de un parque de barrio')],
     'trastornos-alimentarios': [U('1727819291553-58e42c71f5d8', '50% 60%', 'Dos jóvenes conversan sentados en una banca')],
+    'buen-trato-trabajo': [U('1719329468392-2a1a5687a3a4', '50% 30%', 'Tres compañeros de trabajo en la cocina de un restaurante')],
     'trato-digno': [U('1772723246506-6fd0892fbb9a', '50% 25%', 'Dos amigas sonríen apoyadas una en la otra')],
     'calle-vivienda': [U('1610396453031-c64b629c4b58', '50% 45%', 'Un hombre en situación de calle sentado en la vereda')],
     'empleo': [U('1769353086138-19ee65291a04', '50% 40%', 'Un hombre trabaja en su taller')],

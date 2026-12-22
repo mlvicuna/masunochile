@@ -58,7 +58,7 @@ window.TEMAS_LISTA = [
   {id:'redes-de-cuidado', n:'Redes de cuidado', areas:['cuidados','mayores','ninez'], d:'Vecinos y comunidades que se organizan para cuidar.', listo:true},
   {id:'empleo', n:'Capacitación y empleo', areas:['trabajo','ninez','mayores','inclusion','seguridad'], d:'Aprender un oficio y encontrar una primera oportunidad.'},
   {id:'emprendedores', n:'Emprendedores', areas:['trabajo','inclusion'], d:'Pequeños negocios que sostienen a familias y barrios.'},
-  {id:'buen-trato-trabajo', n:'Buen trato en el trabajo', areas:['trabajo','salud','inclusion','cuidados'], d:'Acoso laboral, salud mental y cómo conciliar trabajo y cuidados.'},
+  {id:'buen-trato-trabajo', n:'Buen trato en el trabajo', areas:['trabajo','salud','inclusion','cuidados'], d:'Acoso laboral, salud mental y cómo conciliar trabajo y cuidados, desde lo que puede hacer un compañero.', listo:true},
   {id:'fin-de-mes', n:'Llegar a fin de mes', areas:['trabajo','ninez','ambiente'], d:'Hogares donde no alcanza la comida y deudas que ahogan.'},
   {id:'calle-vivienda', n:'Calle y vivienda', areas:['trabajo','salud','ninez','inclusion'], d:'Personas en situación de calle, campamentos y familias allegadas.'},
   {id:'violencia', n:'Violencia y apoyo a víctimas', areas:['seguridad','ninez','inclusion'], d:'Acompañar a quienes sufren violencia para que salgan adelante.'},
