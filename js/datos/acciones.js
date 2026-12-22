@@ -473,6 +473,30 @@ window.ACCIONES = [
   "url": "desafio/alimentacion.html#hacer-3"
  },
  {
+  "tema": "trastornos-alimentarios",
+  "n": 1,
+  "donde": "En tu casa, todos los días",
+  "t": "Dejar de comentar el cuerpo, el peso y las dietas, los tuyos y los de otros",
+  "r": "Una revisión de 42 estudios encontró que criticar el peso de un hijo, o animarlo a bajarlo, se relaciona con que se sienta peor con su cuerpo y coma de forma más dañina.",
+  "url": "desafio/trastornos-alimentarios.html#hacer-1"
+ },
+ {
+  "tema": "trastornos-alimentarios",
+  "n": 2,
+  "donde": "Con alguien que te preocupa, esta semana",
+  "t": "Hablar a tiempo con quien te preocupa y acompañarlo a consultar",
+  "r": "Una de las razones por las que la gente no pide ayuda es que nadie la anima a hacerlo. Tú puedes ser quien lo haga. En Australia, 73 personas tomaron un curso de cuatro horas para aprender esta conversación.",
+  "url": "desafio/trastornos-alimentarios.html#hacer-2"
+ },
+ {
+  "tema": "trastornos-alimentarios",
+  "n": 3,
+  "donde": "Con otros apoderados, durante el año escolar",
+  "t": "Proponer en el colegio un taller de prevención probado",
+  "r": "Los talleres con mejor respaldo enseñan a mirar con ojo crítico los mensajes sobre el cuerpo que llegan por las redes, la publicidad y los amigos.",
+  "url": "desafio/trastornos-alimentarios.html#hacer-3"
+ },
+ {
   "tema": "cohesion",
   "n": 1,
   "donde": "Una vez a la semana, en un grupo que ya existe",

@@ -1169,5 +1169,47 @@ window.ORGS_DESAFIOS = {
    "url": "https://www.pueblosoriginarios.gob.cl",
    "dom": "pueblosoriginarios.gob.cl"
   }
+ ],
+ "trastornos-alimentarios": [
+  {
+   "n": "Fundación Petra",
+   "url": "https://fundacionpetra.cl",
+   "dom": "fundacionpetra.cl"
+  },
+  {
+   "n": "CECA, Universidad Adolfo Ibáñez",
+   "url": "https://www.uai.cl/psicologia/ceca",
+   "dom": "uai.cl"
+  },
+  {
+   "n": "Instituto Chileno de Terapia Familiar",
+   "url": "https://terapiafamiliar.cl/trastornos-de-la-conducta-alimentaria-tca/",
+   "dom": "terapiafamiliar.cl"
+  },
+  {
+   "n": "Centro CADDA",
+   "url": "https://www.caddasaludmental.com/",
+   "dom": "caddasaludmental.com"
+  },
+  {
+   "n": "Centro AIDA",
+   "url": "https://centroaida.cl",
+   "dom": "centroaida.cl"
+  },
+  {
+   "n": "TCA Concepción",
+   "url": "https://www.tcaconcepcion.cl",
+   "dom": "tcaconcepcion.cl"
+  },
+  {
+   "n": "Línea Libre",
+   "url": "https://www.linealibre.cl",
+   "dom": "linealibre.cl"
+  },
+  {
+   "n": "Núcleo Milenio Imhay",
+   "url": "https://www.imhay.org",
+   "dom": "imhay.org"
+  }
  ]
 };
