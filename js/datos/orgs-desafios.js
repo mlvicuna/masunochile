@@ -709,5 +709,52 @@ window.ORGS_DESAFIOS = {
    "url": "https://www.grupoeducar.cl",
    "dom": "grupoeducar.cl"
   }
+ ],
+ "estigma": [
+  {
+   "n": "Fundación Círculo Polar",
+   "url": "https://circulopolar.cl",
+   "dom": "circulopolar.cl"
+  },
+  {
+   "n": "Fundación SomosTAB",
+   "url": "https://www.somostab.cl",
+   "dom": "somostab.cl"
+  },
+  {
+   "n": "Fundación Ailu",
+   "url": "https://www.fundacionailu.cl",
+   "dom": "fundacionailu.cl"
+  },
+  {
+   "n": "Fundación Cambia tu Mente",
+   "url": "https://www.cambiatumente.org",
+   "dom": "cambiatumente.org"
+  },
+  {
+   "n": "Comadres Chile",
+   "url": "https://comadreschile.cl",
+   "dom": "comadreschile.cl"
+  },
+  {
+   "n": "Hogar de Cristo",
+   "url": "https://www.hogardecristo.cl/discapacidad-mental/",
+   "dom": "hogardecristo.cl"
+  },
+  {
+   "n": "Fundación Templanza",
+   "url": "https://fundaciontemplanza.cl",
+   "dom": "fundaciontemplanza.cl"
+  },
+  {
+   "n": "MIDAP",
+   "url": "https://midap.org",
+   "dom": "midap.org"
+  },
+  {
+   "n": "Sociedad Chilena de Trastornos Bipolares",
+   "url": "https://sochitab.cl",
+   "dom": "sochitab.cl"
+  }
  ]
 };

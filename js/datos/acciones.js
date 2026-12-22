@@ -321,6 +321,30 @@ window.ACCIONES = [
   "url": "desafio/nivelacion.html#hacer-2"
  },
  {
+  "tema": "estigma",
+  "n": 1,
+  "donde": "Esta semana, con alguien de tu trabajo o de tu barrio",
+  "t": "Preguntar y escuchar sin juzgar a un compañero o un vecino que está mal, y acompañarlo a pedir ayuda",
+  "r": "Muchos no se acercan por miedo a decir algo torpe. En una serie de experimentos, quienes daban apoyo creían que sería peor recibido de lo que fue. Se fijaban en encontrar las palabras correctas, y el otro valoraba sobre todo el cariño.",
+  "url": "desafio/estigma.html#hacer-1"
+ },
+ {
+  "tema": "estigma",
+  "n": 2,
+  "donde": "Unas horas, en línea o en tu trabajo",
+  "t": "Hacer un curso de primeros auxilios en salud mental, que enseña a reconocer cuándo alguien lo está pasando mal y cómo ayudarlo a buscar apoyo",
+  "r": "Una revisión de 18 ensayos, con casi seis mil personas, encontró que quienes hacen el curso internacional de primeros auxilios en salud mental saben más, se sienten más seguros y ayudan algo más que antes, hasta seis meses después.",
+  "url": "desafio/estigma.html#hacer-2"
+ },
+ {
+  "tema": "estigma",
+  "n": 3,
+  "donde": "Unas horas de formación, y después cada semana con tu equipo",
+  "t": "Si tienes gente a cargo, formarte en salud mental para jefaturas",
+  "r": "Una revisión de diez ensayos encontró que las jefaturas que se forman saben más, tienen menos prejuicios y dicen apoyar mejor a su gente.",
+  "url": "desafio/estigma.html#hacer-3"
+ },
+ {
   "tema": "cuidar-a-quien-cuida",
   "n": 1,
   "donde": "Con alguien de tu barrio o de tu trabajo, una vez a la semana",
