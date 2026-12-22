@@ -401,6 +401,30 @@ window.ACCIONES = [
   "url": "desafio/duelo.html#hacer-2"
  },
  {
+  "tema": "donacion",
+  "n": 1,
+  "donde": "En tu casa, en una comida cualquiera",
+  "t": "Decirle a tu familia que quieres ser donante de órganos",
+  "r": "En Chile la familia siempre responde, aunque la ley te considere donante. En el Reino Unido, con una ley parecida, acepta el 87% de las familias cuando la persona dejó dicho que quería donar, y el 48% cuando no dijo nada.",
+  "url": "desafio/donacion.html#hacer-1"
+ },
+ {
+  "tema": "donacion",
+  "n": 2,
+  "donde": "En una Casa del Donante o un hospital, dos o tres veces al año",
+  "t": "Donar sangre con regularidad",
+  "r": "De una donación salen glóbulos rojos, plaquetas y plasma, que pueden ir a pacientes distintos. Quienes donan sin que se lo pidan, y vuelven, dan la sangre más segura y la más estable durante el año.",
+  "url": "desafio/donacion.html#hacer-2"
+ },
+ {
+  "tema": "donacion",
+  "n": 3,
+  "donde": "Una vez, y quedas disponible hasta los 61 años",
+  "t": "Inscribirte como donante de médula",
+  "r": "Cuando Chile tuvo su propio registro, los trasplantes con donantes sin parentesco pasaron de 16 en tres años a 124 en los tres siguientes. Lo más probable es que nunca te llamen: resulta compatible cerca de uno de cada mil inscritos.",
+  "url": "desafio/donacion.html#hacer-3"
+ },
+ {
   "tema": "cuidar-a-quien-cuida",
   "n": 1,
   "donde": "Con alguien de tu barrio o de tu trabajo, una vez a la semana",

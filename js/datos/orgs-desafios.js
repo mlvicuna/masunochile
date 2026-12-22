@@ -892,5 +892,47 @@ window.ORGS_DESAFIOS = {
    "url": "https://cuidadospaliativos.uc.cl",
    "dom": "cuidadospaliativos.uc.cl"
   }
+ ],
+ "donacion": [
+  {
+   "n": "Fundación DKMS Chile",
+   "url": "https://www.dkms.cl",
+   "dom": "dkms.cl"
+  },
+  {
+   "n": "Fundación Suma Esperanza",
+   "url": "https://sumaesperanza.cl",
+   "dom": "sumaesperanza.cl"
+  },
+  {
+   "n": "Cambiemos la Historia",
+   "url": "https://cambiemoslahistoria.cl",
+   "dom": "cambiemoslahistoria.cl"
+  },
+  {
+   "n": "Fundación Profesora Jenny Manzo Cortés",
+   "url": "https://fundacionjennymanzo.cl/nuevaweb/",
+   "dom": "fundacionjennymanzo.cl"
+  },
+  {
+   "n": "ASODI",
+   "url": "https://asodi.cl",
+   "dom": "asodi.cl"
+  },
+  {
+   "n": "Dona Sangre Concepción",
+   "url": "https://donasangreconcepcion.cl",
+   "dom": "donasangreconcepcion.cl"
+  },
+  {
+   "n": "Centro de Sangre Austral",
+   "url": "https://app.ssdr.gob.cl/centrodesangreaustral/",
+   "dom": "ssdr.gob.cl"
+  },
+  {
+   "n": "Sociedad Chilena de Trasplante",
+   "url": "https://www.sociedaddetrasplante.cl",
+   "dom": "sociedaddetrasplante.cl"
+  }
  ]
 };
