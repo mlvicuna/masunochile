@@ -1496,5 +1496,47 @@ window.ORGS_DESAFIOS = {
    "url": "https://mibarriofinanciero.cl/",
    "dom": "mibarriofinanciero.cl"
   }
+ ],
+ "fin-de-mes": [
+  {
+   "n": "Red de Alimentos",
+   "url": "https://redalimentos.cl/",
+   "dom": "redalimentos.cl"
+  },
+  {
+   "n": "Banco de Alimentos Biobío Solidario",
+   "url": "https://biobiosolidario.cl/",
+   "dom": "biobiosolidario.cl"
+  },
+  {
+   "n": "El Cucharón Solidario",
+   "url": "https://elcucharonsolidario.cl/",
+   "dom": "elcucharonsolidario.cl"
+  },
+  {
+   "n": "Hogar de Cristo",
+   "url": "https://www.hogardecristo.cl/formas-de-involucrarse/",
+   "dom": "hogardecristo.cl"
+  },
+  {
+   "n": "Hermanas de la Providencia",
+   "url": "https://hermanasdelaprovidencia.cl/",
+   "dom": "hermanasdelaprovidencia.cl"
+  },
+  {
+   "n": "Cáritas Chile",
+   "url": "https://www.caritaschile.org/",
+   "dom": "caritaschile.org"
+  },
+  {
+   "n": "Un Plato para Todos",
+   "url": "https://redprevenimos.cl/",
+   "dom": "redprevenimos.cl"
+  },
+  {
+   "n": "Fundación Nuestra Calle",
+   "url": "https://nuestracalle.org/",
+   "dom": "nuestracalle.org"
+  }
  ]
 };

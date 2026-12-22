@@ -687,5 +687,29 @@ window.ACCIONES = [
   "t": "Proponer en tu trabajo un programa de buen trato para los equipos",
   "r": "El programa más estudiado acompaña a cada equipo durante unos seis meses para que defina cómo se quiere tratar.",
   "url": "desafio/buen-trato.html#hacer-3"
+ },
+ {
+  "tema": "fin-de-mes",
+  "n": 1,
+  "donde": "Una vez a la semana, cerca de tu casa",
+  "t": "Ser voluntario con regularidad en un comedor o un banco de alimentos",
+  "r": "Lo regular importa. En Estados Unidos, un experimento con 626 personas mayores comparó recibir comida todos los días con recibirla una vez por semana. Las que veían a alguien a diario contaron con más frecuencia que eso alivió su soledad.",
+  "url": "desafio/fin-de-mes.html#hacer-1"
+ },
+ {
+  "tema": "fin-de-mes",
+  "n": 2,
+  "donde": "Con amigos o vecinos, una vez al mes o más",
+  "t": "Cocinar para una organización que reparte platos preparados a quienes lo necesitan",
+  "r": "El efecto es directo: esa noche alguien come caliente. En San Carlos, tres amigas partieron en la pandemia con 87 colaciones. Después cocinaban todos los sábados y repartían 240, a veces con la ayuda de otros voluntarios.",
+  "url": "desafio/fin-de-mes.html#hacer-2"
+ },
+ {
+  "tema": "fin-de-mes",
+  "n": 3,
+  "donde": "En tu trabajo, dos o tres veces al año",
+  "t": "Ofrecer en tu trabajo asesoría sobre deudas a los trabajadores",
+  "r": "Recibir orientación en un lugar al que uno ya va facilita las cosas.",
+  "url": "desafio/fin-de-mes.html#hacer-3"
  }
 ];
