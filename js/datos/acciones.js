@@ -553,6 +553,22 @@ window.ACCIONES = [
   "url": "desafio/indigenas.html#hacer-3"
  },
  {
+  "tema": "neurodivergencias",
+  "n": 1,
+  "donde": "En tu trabajo, desde esta semana",
+  "t": "Hacer en tu trabajo los ajustes que necesita una persona neurodivergente",
+  "r": "Una revisión de diez estudios encontró que los ajustes se relacionan con mantenerse en el trabajo y estar más satisfecho en él, sobre todo cuando se acuerdan con cada persona y hay una buena relación con la jefatura.",
+  "url": "desafio/neurodivergencias.html#hacer-1"
+ },
+ {
+  "tema": "neurodivergencias",
+  "n": 2,
+  "donde": "Con otros apoderados y el colegio, durante un semestre",
+  "t": "Proponer en el colegio un programa en que los compañeros apoyan a estudiantes autistas",
+  "r": "Es la acción con mejor respaldo. En 30 colegios de Estados Unidos, un adulto enseñó a tres compañeros de cada niño autista a invitar, conversar y jugar con quien se queda aparte. Fueron 12 sesiones en seis semanas.",
+  "url": "desafio/neurodivergencias.html#hacer-2"
+ },
+ {
   "tema": "cuidar-a-quien-cuida",
   "n": 1,
   "donde": "Con alguien de tu barrio o de tu trabajo, una vez a la semana",

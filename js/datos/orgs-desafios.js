@@ -1261,5 +1261,52 @@ window.ORGS_DESAFIOS = {
    "url": "https://www.imhay.org",
    "dom": "imhay.org"
   }
+ ],
+ "neurodivergencias": [
+  {
+   "n": "Fundación Apoyo Autismo Chile",
+   "url": "https://www.apoyoautismochileepaa.cl/hazte-socio-o-voluntario/",
+   "dom": "apoyoautismochileepaa.cl"
+  },
+  {
+   "n": "Fundación Unión Autismo y Neurodiversidad",
+   "url": "https://fuan.cl/",
+   "dom": "fuan.cl"
+  },
+  {
+   "n": "Federación Nacional de Autismo",
+   "url": "https://www.fenaut.cl/",
+   "dom": "fenaut.cl"
+  },
+  {
+   "n": "ASPAUT",
+   "url": "https://www.aspaut.cl/",
+   "dom": "aspaut.cl"
+  },
+  {
+   "n": "Fundación Neurodiversa Chile",
+   "url": "https://fndc.cl/",
+   "dom": "fndc.cl"
+  },
+  {
+   "n": "Fundación Wazú",
+   "url": "https://fundacionwazu.cl/",
+   "dom": "fundacionwazu.cl"
+  },
+  {
+   "n": "Fundación Autismo365",
+   "url": "https://www.autismo365.cl/",
+   "dom": "autismo365.cl"
+  },
+  {
+   "n": "Fundación Descúbreme",
+   "url": "https://www.descubreme.cl/",
+   "dom": "descubreme.cl"
+  },
+  {
+   "n": "Disfam Chile",
+   "url": "https://disfam.org/chile/",
+   "dom": "disfam.org"
+  }
  ]
 };
