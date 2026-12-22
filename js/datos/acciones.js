@@ -69,15 +69,15 @@ window.ACCIONES = [
   "n": 1,
   "donde": "Una vez a la semana, durante varios meses",
   "t": "Enseñar con regularidad como voluntario en un programa de alfabetización digital para personas mayores",
-  "r": "Enseñar a usar internet está entre lo que mejor resulta para que las personas mayores se sientan menos solas, con un efecto modesto pero comprobado en ensayos.",
+  "r": "Enseñar a usar internet está entre lo que mejor resulta para que las personas mayores se sientan menos solas. El efecto es modesto y aparece en varios ensayos. Lo que más cuenta es seguir yendo.",
   "url": "desafio/brecha-digital.html#hacer-1"
  },
  {
   "tema": "brecha-digital",
   "n": 2,
   "donde": "Con tus vecinos o tus compañeros de trabajo",
-  "t": "Armar un taller digital para personas mayores en la junta de vecinos de tu barrio o en tu trabajo",
-  "r": "Un taller donde la gente ya se junta llega a quienes nunca irían solos a un curso, y suma el efecto de estar con otros: las actividades en grupo también reducen la soledad de las personas mayores, con certeza moderada.",
+  "t": "Armar un taller digital para personas mayores en la junta de vecinos o en tu trabajo",
+  "r": "Un taller en un lugar conocido llega a quienes no se inscribirían en un curso, y suma la compañía, porque las actividades en grupo también reducen la soledad.",
   "url": "desafio/brecha-digital.html#hacer-2"
  },
  {
