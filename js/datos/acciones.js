@@ -747,9 +747,17 @@ window.ACCIONES = [
  {
   "tema": "violencia",
   "n": 2,
+  "donde": "Con alguien cercano, el tiempo que haga falta",
+  "t": "Acompañar a quien vive violencia a pedir ayuda y salir de forma segura",
+  "r": "Escuchar no detiene la violencia. Sirve para que la persona confíe y dé el paso con ayuda. En Chile, el consejo de familiares y amigos está entre lo que llevó a varias mujeres a pedirla.",
+  "url": "desafio/violencia.html#hacer-2"
+ },
+ {
+  "tema": "violencia",
+  "n": 3,
   "donde": "Unas horas a la semana, durante varios meses",
   "t": "Ser voluntario en una organización que acompaña a víctimas",
   "r": "En Melbourne, unas madres sin formación profesional recibieron cinco días de preparación y el apoyo permanente de un equipo. Después acompañaron hasta por un año a otras madres que vivían violencia o estaban en riesgo.",
-  "url": "desafio/violencia.html#hacer-2"
+  "url": "desafio/violencia.html#hacer-3"
  }
 ];
