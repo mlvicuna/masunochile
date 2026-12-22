@@ -850,5 +850,47 @@ window.ORGS_DESAFIOS = {
    "url": "https://www.redclinica.cl/plantilla/programas-y-centros/programa-de-adicciones.aspx",
    "dom": "redclinica.cl"
   }
+ ],
+ "duelo": [
+  {
+   "n": "Fundación Duelo Contigo",
+   "url": "https://www.clinicadeduelo.cl/fundacion/",
+   "dom": "clinicadeduelo.cl"
+  },
+  {
+   "n": "Fundación Amparos",
+   "url": "https://amparos.cl",
+   "dom": "amparos.cl"
+  },
+  {
+   "n": "Clínica Familia",
+   "url": "https://www.clinicafamilia.cl",
+   "dom": "clinicafamilia.cl"
+  },
+  {
+   "n": "Fundación Casa Familia",
+   "url": "https://www.casafamilia.cl",
+   "dom": "casafamilia.cl"
+  },
+  {
+   "n": "Fundación Emilia",
+   "url": "https://www.fundacionemilia.cl",
+   "dom": "fundacionemilia.cl"
+  },
+  {
+   "n": "Fundación José Ignacio",
+   "url": "https://fundacionjoseignacio.org",
+   "dom": "fundacionjoseignacio.org"
+  },
+  {
+   "n": "Fundación Amparo y Justicia",
+   "url": "https://amparoyjusticia.cl",
+   "dom": "amparoyjusticia.cl"
+  },
+  {
+   "n": "Cuidados Paliativos UC",
+   "url": "https://cuidadospaliativos.uc.cl",
+   "dom": "cuidadospaliativos.uc.cl"
+  }
  ]
 };

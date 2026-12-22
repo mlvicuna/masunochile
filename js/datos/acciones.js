@@ -385,6 +385,14 @@ window.ACCIONES = [
   "url": "desafio/adicciones.html#hacer-3"
  },
  {
+  "tema": "duelo",
+  "n": 1,
+  "donde": "Con un compañero o un vecino, muchos meses después de la pérdida",
+  "t": "Acompañar a un compañero de trabajo o un vecino que sigue muy afectado muchos meses después de una pérdida a buscar una terapia especializada en duelo",
+  "r": "En un ensayo con personas de 50 años o más, siete de cada diez mejoraron con una terapia especializada en duelo, frente a tres de cada diez con una terapia para la depresión. El problema es llegar.",
+  "url": "desafio/duelo.html#hacer-1"
+ },
+ {
   "tema": "cuidar-a-quien-cuida",
   "n": 1,
   "donde": "Con alguien de tu barrio o de tu trabajo, una vez a la semana",
