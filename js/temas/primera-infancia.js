@@ -1,7 +1,7 @@
 /* Tema: Primera infancia y crianza. Fuente de fondo: artifact «Primera infancia y crianza» (dic 2026), revisado. */
 (window.TEMA_DATA = window.TEMA_DATA || {})['primera-infancia'] = {
   color: 'helecho',
-  bajada: 'Lo que vive un niño en sus primeros años marca cómo aprende y cómo se relaciona después. Lo que más lo ayuda no cuesta plata: adultos que le conversan, le leen y que no crían solos.',
+  bajada: 'Lo que vive un niño en sus primeros años marca cómo aprende y cómo se relaciona después. Lo que más lo ayuda no cuesta dinero: adultos que le conversan, le leen y que no crían solos.',
   cifra: { n: '25,7%', t: 'de los niños de 0 a 3 años vive en pobreza. Es el grupo de edad con más pobreza del país; en toda la población, la cifra es 17,3%.', f: 'Casen 2024, Ministerio de Desarrollo Social y Familia' },
 
   hoy: [

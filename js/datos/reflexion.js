@@ -33,7 +33,7 @@ window.REFLEXION = {
   'primera-infancia': {
     escena: [
       'Uno de cada cuatro niños de 0 a 3 años en Chile vive en pobreza.',
-      'Es justo la edad en que el cerebro se forma más rápido que en cualquier otro momento de la vida. Lo que más lo ayuda no cuesta plata: alguien que le hable, le lea y lo mire a los ojos.'
+      'Es justo la edad en que el cerebro se forma más rápido que en cualquier otro momento de la vida. Lo que más lo ayuda no cuesta dinero: alguien que le hable, le lea y lo mire a los ojos.'
     ],
     cita: { t: 'Muchas de las cosas que necesitamos pueden esperar. El niño no puede. A él no podemos responderle «mañana». Él se llama «hoy».', quien: 'Gabriela Mistral', obra: 'Su nombre es Hoy' },
     llamado: 'Estos niños te necesitan ahora.',
