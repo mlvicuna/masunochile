@@ -203,17 +203,17 @@ window.ACCIONES = [
  {
   "tema": "pobreza-infantil",
   "n": 1,
-  "donde": "Una vez a la semana",
+  "donde": "Una vez a la semana, cerca de tu casa",
   "t": "Leerles a niños pequeños en el consultorio o el jardín de un barrio vulnerable",
-  "r": "Los niños que escuchan cuentos y conversan sobre ellos aprenden más palabras, sobre todo cuando el adulto pregunta, deja que el niño cuente y relaciona la historia con su vida.",
+  "r": "Los niños aprenden más palabras cuando el adulto que lee también pregunta, los deja contar y relaciona la historia con su vida. El efecto es modesto y depende de la constancia: con pocas sesiones casi no se nota.",
   "url": "desafio/pobreza-infantil.html#hacer-1"
  },
  {
   "tema": "pobreza-infantil",
   "n": 2,
-  "donde": "Con regularidad, durante unos meses",
+  "donde": "Con regularidad, durante al menos unos meses",
   "t": "Hacer tutorías a niños de un colegio de un barrio vulnerable",
-  "r": "Las tutorías están entre lo que mejor funciona en educación, sobre todo con varias sesiones a la semana y en los primeros cursos. Los voluntarios logran menos que los profesores, pero logran.",
+  "r": "Las tutorías están entre lo que mejor funciona en educación, sobre todo en los primeros cursos y con varias sesiones por semana.",
   "url": "desafio/pobreza-infantil.html#hacer-2"
  },
  {
