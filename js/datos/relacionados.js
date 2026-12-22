@@ -99,7 +99,7 @@ window.RELACIONADOS = {
   "primera-infancia",
   "proyecto-de-vida",
   "riesgos-adolescencia",
-  "fin-de-mes",
+  "redes-de-cuidado",
   "calle-vivienda",
   "leer-comprender",
   "alimentacion"
@@ -139,7 +139,7 @@ window.RELACIONADOS = {
   "soledad-mayores",
   "cuidar-a-quien-cuida",
   "adicciones",
-  "fin-de-mes"
+  "redes-de-cuidado"
  ],
  "estigma": [
   "salud-mental-jovenes",
@@ -163,6 +163,6 @@ window.RELACIONADOS = {
   "cuidar-a-quien-cuida",
   "primera-infancia",
   "soledad-mayores",
-  "fin-de-mes"
+  "redes-de-cuidado"
  ]
 };
