@@ -435,10 +435,18 @@ window.ACCIONES = [
  {
   "tema": "ninos-hospitalizados",
   "n": 2,
+  "donde": "Una tarde fija a la semana, con una familia que conoces",
+  "t": "Hacerse cargo de los hermanos un día fijo a la semana",
+  "r": "Mientras un hijo está en el hospital, los otros siguen teniendo tareas, entrenamientos y hambre a las siete. Cuando alguien se encarga de ellos una tarde, sus papás pueden estar en el hospital sin ese pendiente.",
+  "url": "desafio/ninos-hospitalizados.html#hacer-2"
+ },
+ {
+  "tema": "ninos-hospitalizados",
+  "n": 3,
   "donde": "Un par de horas a la semana, durante un año",
   "t": "Ser voluntario de acompañamiento y juego con niños hospitalizados",
   "r": "En un ensayo con 81 niños de cuidados intensivos, media hora de cuento bajó el dolor y la hormona del estrés más que media hora de adivinanzas con la misma persona.",
-  "url": "desafio/ninos-hospitalizados.html#hacer-2"
+  "url": "desafio/ninos-hospitalizados.html#hacer-3"
  },
  {
   "tema": "cuidar-a-quien-cuida",
