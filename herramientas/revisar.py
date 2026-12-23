@@ -26,6 +26,9 @@ SECCIONES = ['p1', 'p2', 'p3', 'p7', 'p4', 'p5', 'p6']
 SECCIONES_DOS_PUERTAS = ['p2', 'p3', 'p7', 'p1', 'p4', 'p5', 'p6']
 LARGOS = {'p1': (1350, 1850), 'p2': (120, 190), 'p3': (400, 600), 'p4': (500, 1100), 'p5': (190, 265), 'p6': (450, 550)}
 MARGEN = 0.1
+# Manera de abrir «Lo que está pasando» (data-apertura en #p1). Ninguna se usa en más de MAX_APERTURA desafíos.
+APERTURAS = {'supuesto', 'directa', 'historia', 'recorrido', 'escena', 'pregunta', 'contraste', 'objeto', 'voz', 'antes-y-ahora'}
+MAX_APERTURA = 5
 
 
 def limpio(html):
@@ -93,6 +96,16 @@ def pagina(ruta):
     return err, avi, tit
 
 
+def aperturas():
+    """Qué desafíos usan cada manera de abrir. Solo la llevan las páginas ya reescritas."""
+    d = {}
+    for r in sorted(glob.glob(os.path.join(RAIZ, 'desafio', '*.html'))):
+        m = re.search(r'id="p1" data-apertura="([^"]*)"', open(r, encoding='utf-8').read())
+        if m:
+            d.setdefault(m[1], []).append(os.path.basename(r)[:-5])
+    return d
+
+
 def main():
     args = sys.argv[1:]
     gancho = '--antes-de-publicar' in args
@@ -131,6 +144,13 @@ def main():
             json.loads(rel[rel.index('=') + 1:].strip().rstrip(';'))
         except ValueError:
             errores += 1; salida.append('\njs/datos/relacionados.js\n  ERROR  dejó de ser JSON válido')
+    if not gancho:
+        salida.append('\nAperturas usadas, para no repetirlas:')
+        for k, v in sorted(aperturas().items()):
+            salida.append(f'    · {k} ({len(v)}): ' + ', '.join(v))
+            if k not in APERTURAS or len(v) > MAX_APERTURA:
+                avisos += 1
+                salida.append(f'  AVISO  la apertura «{k}» ' + ('no está en la lista' if k not in APERTURAS else f'se repite en más de {MAX_APERTURA} desafíos'))
     salida.append(f'\n{errores} errores, {avisos} avisos.')
     if gancho:
         if errores:
