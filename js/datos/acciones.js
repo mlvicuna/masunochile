@@ -759,5 +759,29 @@ window.ACCIONES = [
   "t": "Ser voluntario en una organización que acompaña a víctimas",
   "r": "En Melbourne, unas madres sin formación profesional recibieron cinco días de preparación y el apoyo permanente de un equipo. Después acompañaron hasta por un año a otras madres que vivían violencia o estaban en riesgo.",
   "url": "desafio/violencia.html#hacer-3"
+ },
+ {
+  "tema": "reinsercion",
+  "n": 1,
+  "donde": "Unas horas a la semana o al mes, durante un año",
+  "t": "Ser voluntario en un programa que visita y acompaña a personas privadas de libertad",
+  "r": "Menos de la mitad de los presos en Chile recibe visitas, según un trabajo de la Fundación Paz Ciudadana. Un estudio en Minnesota siguió a 836 personas que salieron de la cárcel.",
+  "url": "desafio/reinsercion.html#hacer-1"
+ },
+ {
+  "tema": "reinsercion",
+  "n": 2,
+  "donde": "Una clase o un taller, durante algunos meses",
+  "t": "Ser voluntario en un programa de educación o capacitación dentro de la cárcel",
+  "r": "Una revisión de 57 estudios encontró que quienes estudiaron en la cárcel tenían un 28% menos de probabilidad de reincidir, al mirar solo los trabajos más rigurosos.",
+  "url": "desafio/reinsercion.html#hacer-2"
+ },
+ {
+  "tema": "reinsercion",
+  "n": 3,
+  "donde": "En tu empresa, tu local o tu taller",
+  "t": "Dar trabajo a quien salió de la cárcel, a través de un programa que lo acompaña",
+  "r": "Un puesto con acompañamiento puede cambiar el resultado. En un piloto chileno, un grupo de mujeres recibió capacitación, ayuda para trabajar o emprender y seguimiento al salir. A los dos años, el 13,1% tenía una nueva condena.",
+  "url": "desafio/reinsercion.html#hacer-3"
  }
 ];

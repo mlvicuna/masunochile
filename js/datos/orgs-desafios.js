@@ -1632,5 +1632,52 @@ window.ORGS_DESAFIOS = {
    "url": "https://www.apoyovictimas.cl/",
    "dom": "apoyovictimas.cl"
   }
+ ],
+ "reinsercion": [
+  {
+   "n": "Fundación Mujer Levántate",
+   "url": "https://mujerlevantate.cl/",
+   "dom": "mujerlevantate.cl"
+  },
+  {
+   "n": "Corporación Abriendo Puertas",
+   "url": "https://www.corporacionabriendopuertas.cl/",
+   "dom": "corporacionabriendopuertas.cl"
+  },
+  {
+   "n": "Juntos por la Reinserción",
+   "url": "https://www.juntosporlareinsercion.cl/",
+   "dom": "juntosporlareinsercion.cl"
+  },
+  {
+   "n": "Fundación Invictus",
+   "url": "https://www.fundacioninvictus.cl/",
+   "dom": "fundacioninvictus.cl"
+  },
+  {
+   "n": "Fundación Paternitas",
+   "url": "https://paternitas.cl/",
+   "dom": "paternitas.cl"
+  },
+  {
+   "n": "Fundación Proyecto B",
+   "url": "https://www.fundacionproyectob.cl/",
+   "dom": "fundacionproyectob.cl"
+  },
+  {
+   "n": "Fundación Reinventarse",
+   "url": "https://www.reinventarse.cl/",
+   "dom": "reinventarse.cl"
+  },
+  {
+   "n": "Fundación Itaca",
+   "url": "https://fundacionitaca.cl/",
+   "dom": "fundacionitaca.cl"
+  },
+  {
+   "n": "Fundación Tierra de Esperanza",
+   "url": "https://tdesperanza.cl/",
+   "dom": "tdesperanza.cl"
+  }
  ]
 };
