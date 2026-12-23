@@ -65,13 +65,13 @@ window.NOTICIAS=[
 "temas": [
 "seguridad-barrio"
 ],
-"gancho": "A los 90 años, una vecina de Valparaíso propone recuperar el puerto persona a persona.",
-"que": "Una vecina de 90 años escribió a El Mercurio sobre el abandono que ve en Valparaíso. En su carta pide dejar de buscar culpables y que cada uno coopere, persona a persona, en recuperar el puerto. La idea sirve para cualquier barrio con una plaza, una escalera o una vereda que nadie cuida.",
+"gancho": "«No busquemos culpables», pide una mujer de 90 años que quiere recobrar Valparaíso.",
+"que": "Una mujer de 90 años, nacida en un cerro de Valparaíso, escribió a El Mercurio sobre su puerto. Reconoce que está abandonado en muchas partes, pero pide no buscar culpables, «porque es entorpecer lo que se puede empezar». En lugar de lamentos, propone que cada uno coopere en recobrarlo, con las autoridades, las empresas y los barrios, y también persona a persona.",
 "fuente": {
-"n": "El Mercurio, Cartas",
+"n": "El Mercurio, «Valparaíso, el puerto de Chile» (carta)",
 "u": "https://digital.elmercurio.com/2026/12/06/A/A44MRG59/734MRGML.2"
 },
-"importa": "El lugar donde vives también lo hacen quienes pasan por él todos los días. En un rincón cuidado es más fácil detenerse a conversar. Y no hace falta arreglar el barrio entero: entre dos o tres casas pueden hacerse cargo de un jardín, una escalera o una esquina.",
+"importa": "Lo que ella pide para su puerto sirve para cualquier barrio, porque el lugar donde vives también lo hacen quienes pasan por él todos los días. Y no hace falta arreglarlo entero. Entre dos o tres casas pueden hacerse cargo de un jardín, una escalera o una esquina.",
 "hoy": "Habla hoy con dos vecinos y elijan un rincón del barrio para limpiarlo, plantarlo y mantenerlo juntos.",
 "como": "Partan por un lugar pequeño. Saquen la basura, planten algo que resista con poca agua y fijen un día al mes para mantenerlo. Si el terreno no es de ustedes, pidan permiso antes.",
 "evidencia": {
