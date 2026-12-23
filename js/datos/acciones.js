@@ -85,7 +85,7 @@ window.ACCIONES = [
   "n": 1,
   "donde": "Cada día, en tu casa o en tu barrio",
   "t": "Leerles en voz alta a niños pequeños, conversando sobre el cuento: a tus hijos cada día, o a otros niños en el consultorio o el jardín",
-  "r": "Leer conversando sobre el cuento mejora sobre todo las palabras que el niño usa, y el efecto es mayor en los más pequeños. La Academia Americana de Pediatría recomienda leer desde el nacimiento hasta por lo menos kínder.",
+  "r": "Conversar sobre el cuento ayuda a que los niños usen más palabras, sobre todo a los dos y tres años. Los pediatras de Estados Unidos recomiendan leerles desde que nacen.",
   "url": "desafio/primera-infancia.html#hacer-1"
  },
  {
@@ -93,7 +93,7 @@ window.ACCIONES = [
   "n": 2,
   "donde": "Unas semanas, en grupo",
   "t": "Hacer un taller de crianza positiva con evidencia",
-  "r": "Nadie nace sabiendo poner límites sin gritar.",
+  "r": "Poner límites sin gritar se aprende practicando. En Chile, los hijos de familias invitadas a un taller de este tipo tenían mejor vocabulario casi tres años después.",
   "url": "desafio/primera-infancia.html#hacer-2"
  },
  {
@@ -101,7 +101,7 @@ window.ACCIONES = [
   "n": 3,
   "donde": "En tu trabajo",
   "t": "Promover en tu trabajo que padres y madres usen completo su permiso postnatal para cuidar a su hijo",
-  "r": "La madre puede traspasar al padre hasta seis semanas de su postnatal parental, y casi ningún padre lo usa.",
+  "r": "La madre puede traspasar al padre hasta seis semanas de su postnatal parental, y casi nadie lo usa.",
   "url": "desafio/primera-infancia.html#hacer-3"
  },
  {
@@ -789,7 +789,7 @@ window.ACCIONES = [
   "n": 1,
   "donde": "Unas horas a la semana o al mes, durante un año",
   "t": "Ser voluntario en un programa que visita y acompaña a personas privadas de libertad",
-  "r": "Menos de la mitad de los presos en Chile recibe visitas, según un trabajo de la Fundación Paz Ciudadana. Un estudio en Minnesota siguió a 836 personas que salieron de la cárcel.",
+  "r": "Menos de la mitad de los presos en Chile recibe visitas. En Minnesota, quienes recibieron a voluntarios, mentores o religiosos reincidieron menos, y los autores proponen llegar sobre todo a quienes no tienen a nadie.",
   "url": "desafio/reinsercion.html#hacer-1"
  },
  {
@@ -797,7 +797,7 @@ window.ACCIONES = [
   "n": 2,
   "donde": "Una clase o un taller, durante algunos meses",
   "t": "Ser voluntario en un programa de educación o capacitación dentro de la cárcel",
-  "r": "Una revisión de 57 estudios encontró que quienes estudiaron en la cárcel tenían un 28% menos de probabilidad de reincidir, al mirar solo los trabajos más rigurosos.",
+  "r": "Quienes estudiaron en la cárcel tenían un 28% menos de probabilidad de reincidir, según los trabajos más rigurosos de una revisión de 57.",
   "url": "desafio/reinsercion.html#hacer-2"
  },
  {
@@ -805,7 +805,7 @@ window.ACCIONES = [
   "n": 3,
   "donde": "En tu empresa, tu local o tu taller",
   "t": "Dar trabajo a quien salió de la cárcel, a través de un programa que lo acompaña",
-  "r": "Un puesto con acompañamiento puede cambiar el resultado. En un piloto chileno, un grupo de mujeres recibió capacitación, ayuda para trabajar o emprender y seguimiento al salir. A los dos años, el 13,1% tenía una nueva condena.",
+  "r": "En un piloto chileno, un grupo de mujeres recibió capacitación, ayuda para trabajar y seguimiento al salir. A los dos años tenía una nueva condena el 13,1%, frente al 26,7% de otras parecidas que no participaron.",
   "url": "desafio/reinsercion.html#hacer-3"
  },
  {
@@ -853,7 +853,7 @@ window.ACCIONES = [
   "n": 1,
   "donde": "En tu cocina, desde esta semana",
   "t": "Hacer compost en tu casa y no botar comida",
-  "r": "Más de la mitad de la basura municipal son restos orgánicos, así que aquí una casa puede hacer un cambio importante.",
+  "r": "Los restos orgánicos son más de la mitad de la basura municipal, así que aquí una sola casa cambia bastante. Un programa que entregó composteras en la Región Metropolitana estima que esos hogares redujeron su basura en cerca de un 38%.",
   "url": "desafio/agua-residuos.html#hacer-1"
  },
  {
@@ -861,7 +861,7 @@ window.ACCIONES = [
   "n": 2,
   "donde": "Cuando algo se rompe o ya no te queda",
   "t": "Arreglar, reutilizar y comprar de segunda mano",
-  "r": "Sirve porque evita compras nuevas. Según un estudio británico, cuatro de cada cinco prendas reparadas reemplazan la compra de una nueva. Con la ropa de segunda mano ocurre en unas tres de cada cinco.",
+  "r": "Lo que se arregla no hay que volver a comprarlo. Según un estudio británico, cuatro de cada cinco prendas reparadas reemplazan una nueva. Con la ropa usada ocurre en unas tres de cada cinco.",
   "url": "desafio/agua-residuos.html#hacer-2"
  },
  {
@@ -869,7 +869,7 @@ window.ACCIONES = [
   "n": 3,
   "donde": "Donde vives o trabajas, durante algunos meses",
   "t": "Proponer el reciclaje en tu edificio o tu trabajo",
-  "r": "En los edificios de Canadá donde se acercaron los contenedores a los departamentos, aumentó mucho lo que la gente separaba.",
+  "r": "Cuando reciclar queda a mano, más gente lo hace. En los edificios de Canadá aumentó mucho lo que se separaba, sin cambiar nada más que el lugar del contenedor.",
   "url": "desafio/agua-residuos.html#hacer-3"
  },
  {
