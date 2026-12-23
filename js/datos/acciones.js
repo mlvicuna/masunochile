@@ -45,7 +45,7 @@ window.ACCIONES = [
   "n": 3,
   "donde": "En un colegio o en tu barrio, durante un año",
   "t": "Organizar un programa que reúna a jóvenes y personas mayores",
-  "r": "El ejemplo más estudiado partió en escuelas públicas de Baltimore, en Estados Unidos, donde personas mayores ayudaban a leer a los niños varias veces por semana.",
+  "r": "El ejemplo más estudiado partió en escuelas públicas de Baltimore, en Estados Unidos, donde personas mayores ayudaban a leer a los niños al menos 15 horas a la semana, bastante más que un taller de barrio.",
   "url": "desafio/edadismo.html#hacer-3"
  },
  {
@@ -59,9 +59,9 @@ window.ACCIONES = [
  {
   "tema": "proteccion-mayores",
   "n": 2,
-  "donde": "En su casa, dos o tres veces por semana",
+  "donde": "En su casa, tres o más veces por semana",
   "t": "Ayudar a tu papá o tu mamá mayor a hacer ejercicios de equilibrio y fuerza, que previenen las caídas",
-  "r": "El ejercicio es lo que más reduce las caídas de las personas mayores, y se puede hacer en la casa con alguien al lado.",
+  "r": "El ejercicio es lo que tiene mejor evidencia para prevenir las caídas de las personas mayores, y se puede hacer en la casa con alguien al lado.",
   "url": "desafio/proteccion-mayores.html#hacer-2"
  },
  {
@@ -109,7 +109,7 @@ window.ACCIONES = [
   "n": 1,
   "donde": "Cada día, en tu casa",
   "t": "Criar sin castigo físico",
-  "r": "Ninguna palmada es «leve» para un niño. El castigo físico no mejora la conducta: se asocia con más agresividad, más problemas de salud mental y una peor relación con los padres, y ningún estudio ha encontrado que sirva.",
+  "r": "Ninguna palmada es «leve» para un niño.",
   "url": "desafio/proteccion-infancia.html#hacer-1"
  },
  {
@@ -125,7 +125,7 @@ window.ACCIONES = [
   "n": 3,
   "donde": "En tu casa, por un tiempo",
   "t": "Ser familia de acogida",
-  "r": "Una familia de acogida recibe en su casa a un niño que no puede vivir con sus padres mientras un juez decide si vuelve con ellos o pasa a adopción. Puede acoger una persona sola, una pareja, con o sin hijos, o una persona mayor.",
+  "r": "Vivir en una institución se asocia con peor desarrollo, y pasar a una familia permite recuperar buena parte de ese daño.",
   "url": "desafio/proteccion-infancia.html#hacer-3"
  },
  {
@@ -291,7 +291,7 @@ window.ACCIONES = [
  {
   "tema": "leer-comprender",
   "n": 2,
-  "donde": "Una o dos veces a la semana, durante todo el año escolar",
+  "donde": "Dos o más veces a la semana, durante todo el año escolar",
   "t": "Ser tutor de lectura voluntario cada semana",
   "r": "En Chile hay un ensayo con 6.129 alumnos de cuarto básico de 85 escuelas. Los niños de las escuelas sorteadas tuvieron tutorías de lectura con universitarios voluntarios durante tres meses.",
   "url": "desafio/leer-comprender.html#hacer-2"
@@ -589,7 +589,7 @@ window.ACCIONES = [
   "n": 1,
   "donde": "Con alguien de tu barrio o de tu trabajo, una vez a la semana",
   "t": "Preguntarle a quien cuida cómo puedes ayudarle, y ofrecerle una ayuda concreta",
-  "r": "El respaldo de esta acción es débil. Lo que se sabe es que quienes se sienten acompañadas viven con menos sobrecarga, pero la cantidad de ayuda que reciben casi no hace diferencia.",
+  "r": "El respaldo de esta acción es débil. Lo que se sabe es que quienes se sienten acompañadas viven con menos sobrecarga, pero la cantidad de ayuda que reciben casi no se relaciona con esa sobrecarga.",
   "url": "desafio/cuidar-a-quien-cuida.html#hacer-1"
  },
  {
@@ -829,7 +829,7 @@ window.ACCIONES = [
   "n": 1,
   "donde": "En tu cocina, desde esta semana",
   "t": "Hacer compost en tu casa y no botar comida",
-  "r": "Más de la mitad de la basura municipal son restos orgánicos, así que aquí está el cambio más grande que puede hacer una casa.",
+  "r": "Más de la mitad de la basura municipal son restos orgánicos, así que aquí una casa puede hacer un cambio importante.",
   "url": "desafio/agua-residuos.html#hacer-1"
  },
  {

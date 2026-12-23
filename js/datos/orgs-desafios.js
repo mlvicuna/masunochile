@@ -14,8 +14,8 @@ window.ORGS_DESAFIOS = {
   },
   {
    "n": "Junior Achievement Chile",
-   "url": "https://www.jachile.cl",
-   "dom": "jachile.cl"
+   "url": "https://www.jachile.org",
+   "dom": "jachile.org"
   },
   {
    "n": "Fundación Belén Educa",
