@@ -32,6 +32,8 @@
   function listo(id){ return !!D[id] || !!PAGINAS[id]; }
   function colorTema(id){ var d = D[id]; if (d && d.color) return d.color; var t = tema(id); return t ? area(t.areas[0]).c : 'coral'; }
   function noticiasDe(id){ return NOTICIAS.filter(function(n){ return n.temas.indexOf(id) > -1; }); }
+  /* cada noticia tiene su página, hecha por herramientas/generar_noticias.py; una retirada lleva a la lista */
+  function urlNoticia(id){ return NOTICIAS.some(function(n){ return n.id === id; }) ? 'noticia/' + id + '.html' : 'noticias.html'; }
   function dominio(u){ try { return new URL(u).hostname.replace(/^www\./,''); } catch(e){ return u; } }
 
   var ICO = {
@@ -59,7 +61,7 @@
     }).join('') + '</ul>';
   }
   function tarjetaNoticia(n){
-    return '<a class="noticia" href="#/noticia/' + n.id + '">' +
+    return '<a class="noticia" href="' + urlNoticia(n.id) + '">' +
       '<div class="noticia-img"><img src="' + esc(n.img) + '" alt="" loading="lazy"></div>' +
       '<p class="noticia-fecha">' + fecha(n.iso) + '</p>' +
       '<h3>' + esc(n.t) + '</h3>' +
@@ -157,15 +159,15 @@
     var p = delDia[0];
     var cp = p && causaDe(p);
     /* la noticia y su desafío son dos enlaces distintos: el desafío lleva directo a su página */
-    var principal = p ? '<article class="i2-hp i2-a-' + (cp ? cp.c : 'coral') + '"><a class="i2-hp-a" href="#/noticia/' + p.id + '">' +
+    var principal = p ? '<article class="i2-hp i2-a-' + (cp ? cp.c : 'coral') + '"><a class="i2-hp-a" href="' + urlNoticia(p.id) + '">' +
       '<span class="i2-hp-img"><img src="' + esc(p.img) + '" alt=""' + (p.pos ? ' style="object-position:' + esc(p.pos) + '"' : '') + ' loading="eager"><span class="i2-hp-causa">' + esc(cp ? cp.n : '') + '</span></span>' +
       '<span class="i2-hp-txt"><h2 id="hoyTit">' + esc(p.t) + '</h2><span class="i2-hp-g">' + esc(p.gancho) + '</span>' +
       '</span></a><div class="i2-hp-acc">' + botonQueHacer(destinoQueHacer(p)) + desafio(p) + '</div></article>' : '';
     var col = '<div class="i2-hl"><p class="i2-hl-t">' + 'Más noticias' + '</p>' + lado.map(function(n){
       var c = causaDe(n);
-      return '<a class="i2-hl-n" href="#/noticia/' + n.id + '"><img src="' + esc(n.img) + '" alt="" loading="lazy"><span><i class="i2-a-' + (c ? c.c : 'coral') + '">' + esc(c ? c.n : '') + '</i><b>' + esc(n.t) + '</b></span></a>';
-    }).join('') + '<a class="i2-hl-todas" href="#/noticias">Todas las noticias</a></div>';
-    var tira = cinta.map(function(n){ return '<a href="#/noticia/' + n.id + '">' + esc(n.t) + '</a><span aria-hidden="true">+1</span>'; }).join('');
+      return '<a class="i2-hl-n" href="' + urlNoticia(n.id) + '"><img src="' + esc(n.img) + '" alt="" loading="lazy"><span><i class="i2-a-' + (c ? c.c : 'coral') + '">' + esc(c ? c.n : '') + '</i><b>' + esc(n.t) + '</b></span></a>';
+    }).join('') + '<a class="i2-hl-todas" href="noticias.html">Todas las noticias</a></div>';
+    var tira = cinta.map(function(n){ return '<a href="' + urlNoticia(n.id) + '">' + esc(n.t) + '</a><span aria-hidden="true">+1</span>'; }).join('');
     var htmlCinta = cinta.length ? '<nav class="i2-cinta" aria-label="Noticias anteriores"><div class="i2-cinta-in">' + tira + '<span class="i2-cinta-dup" aria-hidden="true">' + tira.replace(/<a /g, '<a tabindex="-1" ') + '</span></div></nav>' : '';
     return window.INICIO_HTML.replace('<!--LO_ULTIMO-->', '<div class="i2-hoy-grid">' + principal + col + '</div>').replace('<!--CINTA-->', htmlCinta);
   }
@@ -400,81 +402,6 @@
   }
 
   /* ======================================================
-     NOTICIAS
-     ====================================================== */
-  function causasDeNoticia(n){ var cs = []; n.temas.forEach(function(id){ var t = tema(id); if (t) t.areas.forEach(function(a){ if (cs.indexOf(a) < 0) cs.push(a); }); }); return cs; }
-  function vistaNoticias(q){
-    var causas = AREAS.filter(function(a){ return NOTICIAS.some(function(n){ return causasDeNoticia(n).indexOf(a.id) > -1; }); });
-    return '<section class="portada envoltura" style="padding-bottom:28px"><h1 class="titulo">Noticias</h1><p class="bajada">Cada noticia lleva a uno o más desafíos, y en cada desafío está lo que puedes hacer.</p></section>' +
-      '<section class="envoltura" style="padding-bottom:96px">' +
-        '<form class="buscador-noticias" id="fNot" role="search" onsubmit="return false">' +
-          '<label>Causa<select id="fNotCausa"><option value="">Todas las causas</option>' + causas.map(function(a){ return '<option value="' + a.id + '"' + (q.causa === a.id ? ' selected' : '') + '>' + esc(a.n) + '</option>'; }).join('') + '</select></label>' +
-          '<label>Palabra o desafío<input id="fNotQ" type="search" autocomplete="off" placeholder="Ej.: soledad, colegio, barrio" value="' + esc(q.q || '') + '"></label>' +
-        '</form>' +
-        '<p class="buscador-cuenta" id="fNotCuenta" aria-live="polite"></p>' +
-        '<div class="noticias" id="fNotLista">' + NOTICIAS.map(function(n){
-          var texto = norm([n.t, n.gancho].concat(n.tags || []).concat(n.temas.map(function(id){ var t = tema(id); return t ? t.n : ''; })).join(' '));
-          return tarjetaNoticia(n).replace('<a class="noticia"', '<a class="noticia" data-causas="' + causasDeNoticia(n).join(' ') + '" data-texto="' + esc(texto) + '"');
-        }).join('') + '</div>' +
-        '<p class="buscador-vacio" id="fNotVacio" hidden>No hay noticias con esa búsqueda. Prueba con otra palabra o con otra causa.</p>' +
-      '</section>';
-  }
-  function activarNoticias(){
-    var sel = document.getElementById('fNotCausa'), inp = document.getElementById('fNotQ'), cuenta = document.getElementById('fNotCuenta'), vacio = document.getElementById('fNotVacio'), tm;
-    var tarjetas = [].slice.call(document.querySelectorAll('#fNotLista .noticia'));
-    function pintar(){
-      var c = sel.value, pal = norm(inp.value).trim().split(/\s+/).filter(Boolean), n = 0;
-      tarjetas.forEach(function(el){
-        var ok = (!c || (' ' + el.dataset.causas + ' ').indexOf(' ' + c + ' ') > -1) && pal.every(function(w){ return el.dataset.texto.indexOf(w) > -1; });
-        el.hidden = !ok; if (ok) n++;
-      });
-      cuenta.textContent = (c || pal.length) ? n + (n === 1 ? ' noticia' : ' noticias') : NOTICIAS.length + ' noticias';
-      vacio.hidden = n > 0;
-      var h = '#/noticias' + ((c || inp.value) ? '?' + [c ? 'causa=' + c : '', inp.value ? 'q=' + encodeURIComponent(inp.value) : ''].filter(Boolean).join('&') : '');
-      if (location.hash !== h) history.replaceState(null, '', h);
-    }
-    sel.onchange = pintar; inp.oninput = function(){ clearTimeout(tm); tm = setTimeout(pintar, 150); };
-    pintar();
-  }
-  function vistaNoticia(id){
-    var n = NOTICIAS.find(function(x){ return x.id === id; }); if (!n) return vistaNoticias({}); /* noticia retirada: se muestra la lista */
-    var t0 = tema(n.temas[0]), c0 = t0 ? area(t0.areas[0]) : null;
-    function desafio(x, k){
-      var t = tema(x); if (!t) return '';
-      var c = colorTema(x);
-      /* temas[0] es el desafío principal; los demás van como enlace pequeño */
-      if (k) return '<a class="i2-hd" href="#/tema/' + x + '"><small>También toca</small><b>' + esc(t.n) + '</b><span class="i2-hd-f" aria-hidden="true">→</span></a>';
-      if (listo(x)) return '<a class="i2-nd i2-a-' + c + '" href="#/tema/' + x + '">' + foto(fotosDe(x)[0], 'i2-nd-foto') +
-        '<span class="i2-nd-txt"><small>Es parte del desafío</small><b>' + esc(t.n) + '</b><span class="i2-nd-d">' + esc(n.puente || t.d) + '</span>' +
-        '<span class="i2-nd-ir">Ver el desafío <span aria-hidden="true">→</span></span></span></a>';
-      return '<a class="i2-hd" href="#/tema/' + x + '"><small>Es parte del desafío</small><b>' + esc(t.n) + '</b><span class="i2-hd-f" aria-hidden="true">→</span><span class="i2-hd-p">Pronto lo explicamos a fondo; mientras, ahí están las noticias que lo tocan.</span></a>';
-    }
-    /* qué pasó, por qué te importa y el desafío, donde están las acciones. Los campos hoy, como y evidencia no se muestran */
-    function cuerpo(){
-      function enlace(f){ return '<a href="' + esc(f.u) + '" target="_blank" rel="noopener">' + esc(f.n) + '</a>'; }
-      return '<div class="i2-col i2-nn-txt"><h2 class="i2-kick">Qué pasó</h2><p>' + esc(n.que) + '</p>' +
-        (n.fuente ? '<p class="i2-nn-fuente">Fuente: ' + enlace(n.fuente) + '</p>' : '') +
-        '<h2 class="i2-kick">Por qué te importa</h2><p>' + esc(n.importa) + '</p></div>' +
-        '<section class="i2-ancho i2-nn-des"><h2>Si esto te importa, sigue aquí</h2><div class="i2-nn-des-l">' + n.temas.map(desafio).join('') + '</div></section>';
-    }
-    var otras = NOTICIAS.filter(function(x){ return x.id !== n.id && x.temas.some(function(t){ return n.temas.indexOf(t) > -1; }); });
-    NOTICIAS.forEach(function(x){ if (otras.length < 3 && x.id !== n.id && otras.indexOf(x) < 0) otras.push(x); });
-    otras = otras.slice(0, 3);
-    return '<article class="ini2 i2-nota">' +
-      '<header class="i2-ancho i2-nn-cab"><div><p class="i2-nn-meta">' + (c0 ? '<span class="i2-nn-causa i2-a-' + c0.c + '">' + esc(c0.n) + '</span>' : '') + '<span>' + fecha(n.iso) + '</span></p>' +
-        '<h1>' + esc(n.t) + '</h1><p class="i2-nn-g">' + esc(n.gancho) + '</p>' +
-        botonQueHacer(destinoQueHacer(n)) + '</div>' +
-        '<figure class="i2-nn-foto"><img src="' + esc(n.img) + '" alt=""></figure></header>' +
-      cuerpo() +
-      (otras.length ? '<section class="i2-ancho i2-nn-mas"><h2>Más noticias</h2><div class="i2-nts">' + otras.map(function(x){
-        var t = tema(x.temas[0]);
-        return '<a class="i2-nt" href="#/noticia/' + x.id + '"><img src="' + esc(x.img) + '" alt="" loading="lazy"><p class="i2-f">' + fecha(x.iso) + '</p><h3>' + esc(x.t) + '</h3><p>' + esc(x.gancho) + '</p>' + (t ? '<p class="i2-d">' + esc(t.n) + '</p>' : '') + '</a>';
-      }).join('') + '</div><p class="i2-todas"><a href="#/noticias">Todas las noticias</a></p></section>' : '') +
-      '</article>';
-  }
-
-
-  /* ======================================================
      BUSCADOR
      ====================================================== */
   var INDICE = null;
@@ -490,7 +417,7 @@
         SINONIMOS[t.id] || []).join(' ');
       INDICE.push({tipo:'tema', id:t.id, t:t.n, txt:txt, resumen:t.d, url:'#/tema/' + t.id});
     });
-    NOTICIAS.forEach(function(n){ INDICE.push({tipo:'noticia', id:n.id, t:n.t, txt:n.t + ' ' + n.gancho + ' ' + n.que, resumen:n.gancho, url:'#/noticia/' + n.id}); });
+    NOTICIAS.forEach(function(n){ INDICE.push({tipo:'noticia', id:n.id, t:n.t, txt:n.t + ' ' + n.gancho + ' ' + n.que, resumen:n.gancho, url:urlNoticia(n.id)}); });
   }
   function fragmento(txt, q){
     var nt = norm(txt), i = nt.indexOf(q); if (i < 0) return '';
@@ -555,8 +482,8 @@
     else if (sec === 'tema' && PAGINAS[r.p[1]]) { location.replace('desafio/' + PAGINAS[r.p[1]] + '.html'); return; }
     else if (sec === 'tema') { html = vistaTema(r.p[1]); nav = 'temas'; }
     else if (sec === 'area') { html = vistaArea(r.p[1]); nav = 'temas'; }
-    else if (sec === 'noticias'){ html = vistaNoticias(r.q); nav = 'noticias'; }
-    else if (sec === 'noticia'){ html = vistaNoticia(r.p[1]); nav = 'noticias'; }
+    else if (sec === 'noticias'){ location.replace('noticias.html' + (r.q.causa ? '?causa=' + encodeURIComponent(r.q.causa) : '')); return; }
+    else if (sec === 'noticia'){ location.replace(urlNoticia(r.p[1])); return; }
     else if (sec === 'buscar'){ html = vistaBuscar(r.q); nav = 'buscar'; }
     else html = vistaNoEncontrada();
     main.innerHTML = html;
@@ -568,7 +495,6 @@
     if (r.q.ir){ var destino = document.getElementById(r.q.ir); if (destino) destino.scrollIntoView(); }
     if (sec === 'tema' && D[r.p[1]]) activarTema(r.p[1]);
     if (sec === 'buscar') activarBuscar(r.q.q || '');
-    if (document.getElementById('fNot')) activarNoticias();
     if (!sec || sec === 'minga') activarInicio();
     var btn = document.getElementById('btnHoy');
     btn.setAttribute('href', sec === 'tema' && D[r.p[1]] ? '#hoy' : '#areas');

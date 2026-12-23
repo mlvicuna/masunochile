@@ -1,0 +1,47 @@
+/* Noticias: página de cada noticia y lista. Se carga después de desafio.css, de donde salen los colores de cada causa. */
+.noticia .nm{font:600 14.5px/1.35 var(--ui);color:var(--gris);margin:0 0 6px;display:block}
+.noticia section{padding:0}
+.nav a[aria-current=page]{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:7px}
+.np{display:grid;grid-template-columns:1fr 1fr;min-height:min(74vh,680px)}
+.np[hidden],.nf[hidden]{display:none}
+.np>img{width:100%;height:100%;object-fit:cover;max-height:760px}
+.np>div{background:var(--campo);color:var(--sobre);padding:clamp(26px,4vw,64px);display:flex;flex-direction:column;justify-content:center}
+.np .nm{color:inherit}
+.np h1,.np .t{font:400 clamp(40px,5vw,78px)/1.04 Anton,Impact,sans-serif;text-transform:uppercase;letter-spacing:0;margin:0 0 .3em;padding:0;color:inherit;text-wrap:balance}
+.np .t a{color:inherit;text-decoration:none}.np .t a:hover{text-decoration:underline;text-decoration-thickness:4px}
+.np .g{font:600 clamp(20px,1.7vw,25px)/1.4 var(--tx);margin:0;max-width:26em}
+.nt{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,5vw,80px);padding-top:clamp(36px,4.5vw,64px)}
+.nt h2,.no h2{font-size:26px;margin:0 0 12px}.nt p{max-width:34em}
+.nt .f{font:500 15px/1.5 var(--ui);color:var(--gris);margin:0}
+.na{padding-top:clamp(44px,5vw,72px)}.na .cabeza{margin-bottom:24px}
+.na .circulo{text-decoration:none;color:var(--neg);display:flex;flex-direction:column}
+.na .circulo b{font:700 23px/1.25 var(--ui);letter-spacing:-.01em;text-wrap:balance}
+.na .circulo .donde{display:block}
+.na .ver{margin-top:auto;padding-top:14px;font:700 16px/1.3 var(--ui);text-decoration:underline;text-underline-offset:4px}
+.na .circulo:hover b{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:4px}
+.na .circulos.n2{grid-template-columns:1fr 1fr}.na .circulos.n1{grid-template-columns:1fr}
+.mas{display:flex;justify-content:space-between;align-items:center;gap:20px;background:var(--campo);color:var(--sobre);padding:22px 26px;text-decoration:none;font:700 19px/1.35 var(--ui)}
+.circulos+.mas{margin-top:24px}
+.mas b{text-decoration:underline;text-underline-offset:5px}
+.tambien{font:500 16px/1.4 var(--ui);margin:16px 0 0}
+.no{padding-top:clamp(44px,5vw,72px);padding-bottom:72px}
+.nl{display:grid;grid-template-columns:repeat(3,1fr);gap:0 40px}
+.nf{display:flex;gap:18px;align-items:center;padding:18px 0;border-top:1px solid var(--neg);text-decoration:none;color:var(--neg)}
+.nf img{width:112px;height:84px;object-fit:cover;flex:none}
+.nf b{font:700 19px/1.25 var(--ui);letter-spacing:-.01em;display:block;text-wrap:balance}
+.nf:hover b{text-decoration:underline}
+.todas{font:700 17px/1.3 var(--ui);margin:26px 0 0}
+.li h1{font-size:clamp(42px,5vw,72px);padding:26px 0 18px;margin:0}
+.li .no{padding-top:36px}
+.fi{display:flex;gap:10px;overflow-x:auto;scrollbar-width:none;padding-top:4px;padding-bottom:26px}
+.fi button{flex:none;font:600 15px/1 var(--ui);color:var(--neg);background:none;border:2px solid var(--neg);padding:12px 16px;cursor:pointer}
+.fi button[aria-pressed=true]{background:var(--neg);color:#fff}
+.fi button:focus-visible{outline:3px solid var(--cifra,#26753A);outline-offset:-5px}
+@media(max-width:1000px){.nl{grid-template-columns:1fr 1fr}}
+@media(max-width:700px){
+.np,.nt,.nl,.na .circulos,.na .circulos.n2{grid-template-columns:1fr}
+.np{min-height:0}.np>img{height:220px}.nt{gap:28px}
+.na .circulo{padding:20px}.na .circulo b{font-size:20px}
+.nf img{width:96px;height:76px}
+}
+@media (min-width:900px){.fi{flex-wrap:wrap;overflow-x:visible}}

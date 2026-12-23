@@ -1,71 +1,52 @@
 /* Noticias de Minga Social: la puerta de entrada desde Instagram. Las reglas están en CLAUDE.md.
    Cada noticia lleva: gancho, que (40 a 60 palabras) + fuente, importa y puente al desafío principal (temas[0]), que es donde están las acciones.
    hoy, como y evidencia quedan guardados en las seis primeras, pero ya no se muestran.
-   pos (opcional): encuadre de la foto en el inicio.
+   fuente: un objeto {n, u} o una lista de ellos.
+   acciones (opcional): qué acciones del desafío principal se muestran; [] si ninguna responde a la noticia.
+   pos (opcional): encuadre de la foto.
+   Después de cambiar este archivo: python3 herramientas/generar_noticias.py
    23 dic 2026: se retiraron las 60 noticias anteriores a este formato; quedan en el historial de git. */
 window.NOTICIAS=[
 {
-"id": "ninos-seguros-en-el-auto",
-"t": "Que los niños viajen seguros en el auto",
-"iso": "2026-12-23",
-"img": "https://images.unsplash.com/photo-1619719287848-883c8f26efbc?w=1600&q=75&auto=format&fit=crop",
-"temas": [
-"proteccion-infancia"
-],
-"gancho": "Cerca del 90% de los niños que viajan en silla lleva algo mal instalado o mal ajustado.",
-"que": "Antes de los viajes de fin de año, la Sociedad Chilena de Pediatría recordó cómo llevar a los niños en el auto. Según un estudio de Conaset de 2024, solo el 35% de los menores de 9 años usaba silla o alzador. Entre quienes sí lo hacían, cerca del 90% presentaba algún error de uso.",
-"fuente": {
-"n": "G5noticias",
-"u": "https://g5noticias.cl/2026/12/23/viajes-de-fin-de-ano-10-claves-para-que-los-ninos-viajen-mas-seguros-en-automovil/"
-},
-"importa": "Muchos de esos errores se corrigen antes de partir: que la silla quede firme, que el arnés no tenga holgura y que el niño no lleve una parka gruesa debajo. También sirve para los nietos, los sobrinos o el amigo que llevas de vuelta a su casa, aunque el trayecto sea corto.",
-"puente": "Aquí puedes ver cómo se protege a los niños, dentro y fuera de la casa, y qué puedes hacer tú.",
-"mujeres": false
-},
-{
-"id": "cuidar-el-agua",
-"t": "El agua de Santiago, en un verano exigente",
+"id": "un-espacio-reservado",
+"t": "Ponerse en el lugar de quien se mueve con dificultad",
 "iso": "2026-12-22",
-"img": "https://images.unsplash.com/photo-1669139470813-827cbcf54b20?w=1600&q=75&auto=format&fit=crop",
+"img": "https://images.unsplash.com/photo-1615506313305-e61daaa8cdcb?w=1600&q=75&auto=format&fit=crop",
 "temas": [
-"agua-residuos"
+"trato-digno"
 ],
-"gancho": "Por ahora no hace falta juntar agua, dice la sanitaria. Usarla bien sirve siempre.",
-"que": "Una emergencia en el río Mapocho obligó a detener seis de las ocho plantas que abastecen a Vitacura, Las Condes y Lo Barnechea. La sanitaria asegura que las tres comunas siguen con agua y que en este momento no tiene sentido juntarla ni comprarla embotellada. Tampoco descarta dificultades si llegan olas de calor o lluvias en la cordillera.",
+"gancho": "Un estacionamiento reservado que está ocupado puede significar más dolor para quien lo necesita.",
+"que": "La periodista Isidora Bello, que tiene una discapacidad física, cuenta en una carta a La Tercera que en estos días de compras muchos conductores sin credencial usan los estacionamientos reservados. Eso, dice, hace que su condición sea mucho más dolorosa. Propone que el espíritu que aparece en noviembre con la Teletón dure los doce meses.",
 "fuente": {
-"n": "BioBioChile",
-"u": "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/22/gerente-de-aguas-andinas-dice-que-no-tiene-sentido-juntar-o-comprar-agua-ante-posible-racionamiento.shtml"
+"n": "La Tercera, «Espíritu navideño y discapacidad» (carta)",
+"u": "https://www.latercera.com/cartas-al-director/noticia/espiritu-navideno-y-discapacidad/"
 },
-"importa": "En un verano así, el agua que usa cada casa también cuenta. Una ducha más corta o un riego al atardecer parecen poco en una casa, pero cambian cuando los hace una cuadra entera. Y es una costumbre que sirve en cualquier verano.",
-"puente": "Aquí puedes ver qué pasa con el agua y los residuos, y qué puedes hacer desde tu casa.",
+"importa": "Para quien se mueve con dificultad, el día tiene muchos momentos así: una rampa tapada por un auto o un baño reservado que otro está usando. Dejarlos libres, también cuando es solo un minuto, depende de cada uno. Y si ves a alguien complicado para pasar, pregúntale si necesita ayuda y cómo prefiere que se la des.",
+"puente": "Aquí puedes ver cómo es el día a día de una persona con discapacidad y qué puedes hacer tú.",
 "mujeres": false
 },
 {
-"id": "soledad-mayores",
-"pos": "50% 12%",
-"t": "Que nadie pase solo estas fiestas",
-"iso": "2026-12-21",
-"img": "https://images.unsplash.com/photo-1695556746253-ab635cedac50?w=1600&q=75&auto=format&fit=crop",
+"id": "una-cena-en-la-carta",
+"t": "Una cena o un trabajo para sus papás",
+"iso": "2026-12-14",
+"img": "https://images.pexels.com/photos/29873952/pexels-photo-29873952.jpeg?auto=compress&cs=tinysrgb&w=1600",
 "temas": [
-"soledad-mayores"
+"fin-de-mes",
+"pobreza-infantil"
 ],
-"gancho": "Casi la mitad de las personas mayores de Chile se siente sola.",
-"que": "Las fiestas de fin de año pueden pesar más a quien no tiene con quién pasarlas. Lo explica Bianca Puntareli, terapeuta ocupacional y académica de la Universidad Andrés Bello, que distingue entre estar solo y sentirse solo. En Chile, el 49,2% de las personas mayores declara una soledad que no eligió, según el Observatorio del Envejecimiento UC-Confuturo.",
+"gancho": "Esta Navidad hay niños que piden una cena, o un trabajo para sus papás.",
+"que": "Fundación Regalo cumple desde 2022 los deseos de Navidad que los niños escriben en sus cartas. Su creador, Camilo Burich, contó a El Mercurio que este año se nota sobre todo el desempleo. Hay niños que piden una cena navideña, un trabajo para sus padres o los útiles escolares de marzo. La fundación quiere cumplir mil peticiones.",
 "fuente": {
-"n": "G5noticias",
-"u": "https://g5noticias.cl/2026/12/21/pasaras-navidad-o-ano-nuevo-solo-las-claves-para-cuidar-tu-salud-emocional-durante-las-fiestas/"
+"n": "El Mercurio, «Fundación Regalo: “La tónica más fuerte ha sido el desempleo”» (noticia)",
+"u": "https://digital.elmercurio.com/2026/12/14/C/EH4MVO7U/V84N1N3F"
 },
-"importa": "Una de esas personas puede ser la tía que enviudó, un antiguo profesor o la vecina que ya casi no sale. Quizás tienes su número guardado y hace meses que no lo marcas. La soledad tampoco termina con la cena de Navidad, así que tu compañía cuenta en estos días y también en enero.",
-"hoy": "Llama hoy a una persona mayor que esté sola y deja acordada la próxima llamada.",
-"como": "Pregúntale qué días y a qué hora le acomoda. Llámala al menos dos veces por semana durante un mes, deja que elija el tema y escúchala con calma.",
-"evidencia": {
-"t": "En un ensayo hecho en Texas participaron 240 personas que casi no salían de su casa. Dieciséis jóvenes con una capacitación breve llamaron a una parte de ellas, casi todos los días al comienzo y después al menos dos veces por semana. Al cabo de cuatro semanas, quienes recibieron las llamadas se sentían menos solos y tenían menos síntomas de depresión y ansiedad que los demás.",
-"limite": "El estudio probó llamadas repetidas, no una sola. Se hizo durante la pandemia y todavía hay pocos ensayos como este.",
-"n": "Kahlon y otros, JAMA Psychiatry (2021)",
-"u": "https://doi.org/10.1001/jamapsychiatry.2021.0113"
-},
-"puente": "Aquí puedes ver por qué tantas personas mayores se sienten solas y qué más puedes hacer.",
-"mujeres": false
+"importa": "Cuando falta el trabajo, también falta comida en la mesa, y eso sigue en enero. Puede estar pasándole a la familia de un compañero de tu hijo o a un vecino que no lo cuenta. En muchos barrios hay comedores que cocinan todo el año y necesitan manos que vuelvan cada semana.",
+"puente": "Aquí puedes ver qué pasa cuando los ingresos no alcanzan y qué puedes hacer tú.",
+"mujeres": false,
+"acciones": [
+1,
+2
+]
 },
 {
 "id": "vih-seguir-el-tratamiento",
@@ -78,7 +59,7 @@ window.NOTICIAS=[
 "gancho": "Con tratamiento, el VIH permite una vida larga. Miles de personas en Chile no lo están recibiendo.",
 "que": "La Tercera publicó un reportaje sobre quienes saben que tienen VIH y no están en tratamiento. Según un informe de AHF Chile con datos del Ministerio de Salud de 2024, son 21.915 personas. Una de ellas cuenta que nunca recibió el resultado de su examen.",
 "fuente": {
-"n": "La Tercera",
+"n": "La Tercera, «Los seropositivo que quedan fuera del sistema» (noticia)",
 "u": "https://www.latercera.com/nacional/noticia/los-diagnosticados-con-vih-fuera-del-sistema/"
 },
 "importa": "El tratamiento es gratuito en Fonasa, y quien mantiene el virus indetectable no lo transmite por vía sexual. Aun así, a muchos les cuesta contarlo. Una de esas personas puede ser un amigo, un primo o alguien de tu trabajo. Que te vea hablar del tema con respeto puede ayudarle a pedir compañía para volver a su control.",
@@ -97,7 +78,7 @@ window.NOTICIAS=[
 "gancho": "Tres de cada cuatro estudiantes que dejaron el colegio habían faltado mucho el año anterior.",
 "que": "Dejar el colegio suele ser un proceso lento, recuerda Fundación Presente en una carta a La Tercera. De los estudiantes que salieron definitivamente del sistema escolar en 2025, el 75% había tenido ausentismo crónico el año anterior. En 2026, el 47% de los estudiantes está en esa situación. Por eso la fundación propone fortalecer antes su vínculo con la escuela.",
 "fuente": {
-"n": "La Tercera, Cartas al director",
+"n": "La Tercera, «La sociedad frente a la deserción escolar» (carta)",
 "u": "https://www.latercera.com/cartas-al-director/noticia/la-sociedad-frente-a-la-desercion-escolar/"
 },
 "importa": "A un niño que falta mucho le cuesta más volver a tomar el ritmo. Alrededor suyo hay más adultos que sus papás y sus profesores: un tío, una vecina, un universitario con una mañana libre. Uno de ellos puede ser quien lo espere cada semana para leer.",
@@ -124,7 +105,7 @@ window.NOTICIAS=[
 "gancho": "Las mujeres dedican 36 horas a la semana a tareas por las que nadie les paga.",
 "que": "Una columna de ComunidadMujer en La Tercera reúne datos sobre el tiempo que toma cuidar. Las mujeres trabajan en total 54 horas a la semana y 36 de ellas no son pagadas. En los hombres son 50 horas, 20 sin pago. Con los niños de 0 a 4 años, las mujeres concentran el 74,6% del tiempo de cuidado.",
 "fuente": {
-"n": "La Tercera, columna de opinión",
+"n": "La Tercera, «No es tendencia, no está superada» (columna)",
 "u": "https://www.latercera.com/opinion/noticia/no-es-tendencia-no-esta-superada/"
 },
 "importa": "Detrás de esas horas hay alguien que conoces: una hermana con una guagua, un vecino que cuida a su papá, una compañera que sale corriendo a las seis. Muchas veces no pide ayuda. Una tarde libre o un almuerzo listo pueden darle un descanso que hace tiempo no tiene.",
@@ -144,29 +125,55 @@ window.NOTICIAS=[
 "gancho": "Tener la respuesta no es lo mismo que haberla entendido.",
 "que": "La académica Soledad Arellano, de la Universidad Adolfo Ibáñez, ve con preocupación que algunos jóvenes le encarguen a la inteligencia artificial tareas pensadas para que aprendieran. Hoy pueden hacer un informe o resolver un problema en segundos, escribe en La Tercera, sin comprender necesariamente lo que están haciendo. Propone recuperar la satisfacción de entender algo por uno mismo.",
 "fuente": {
-"n": "La Tercera, columna de opinión",
+"n": "La Tercera, «Aprender en la era de la inmediatez» (columna)",
 "u": "https://www.latercera.com/opinion/noticia/aprender-en-la-era-de-la-inmediatez/"
 },
-"importa": "El gusto por entender empieza mucho antes de la universidad. Se forma cuando un adulto lee con un niño, le pregunta qué cree que va a pasar y espera su respuesta sin apurarlo. Ese adulto puede ser su mamá, un abuelo o un tutor que llega una vez por semana.",
+"importa": "El gusto por entender se forma cuando un adulto lee con un niño, le pregunta qué cree que va a pasar y espera su respuesta sin apurarlo. Hay niños que no tienen a nadie en la casa que pueda hacerlo. Ese adulto puede ser una vecina, el papá de un compañero o un tutor que llega una vez por semana.",
 "puente": "Aquí puedes ver qué ayuda a un niño a comprender lo que lee y qué puedes hacer tú.",
-"mujeres": false
+"mujeres": false,
+"acciones": [
+2,
+3
+]
 },
 {
-"id": "un-duelo-que-crece-contigo",
-"t": "Un duelo que crece contigo",
-"iso": "2026-12-08",
+"id": "acompanar-un-duelo",
+"acciones": [
+2
+],
+"t": "Hablar de quien ya no está",
+"iso": "2026-12-09",
 "img": "https://images.unsplash.com/photo-1528569937393-ee892b976859?w=1600&q=75&auto=format&fit=crop",
 "temas": [
 "duelo"
 ],
-"gancho": "«La orfandad envejece contigo», escribe una mujer que perdió a su madre a los 15.",
-"que": "Luz Le Dantec tenía 15 años cuando murió su madre. Hoy tiene 40 y una hija adolescente, y cuenta en La Tercera que esa pérdida ha cambiado de forma con los años. Primero le hizo falta para crecer y después para ser mamá. «Mi madre murió una vez, yo he tenido que perderla muchas veces», escribe.",
+"gancho": "Cinco madres que perdieron a un hijo cuentan que hablar del duelo les ayuda.",
+"que": "Cinco madres que perdieron a un hijo escribieron a El Mercurio. Cuentan que las conversaciones sobre el duelo les ayudan a ellas y les enseñan a los demás a acompañar. Su carta, «En el duelo no hay privilegiados», apareció dos semanas antes de Navidad.",
 "fuente": {
-"n": "La Tercera, Paula",
-"u": "https://www.latercera.com/paula/noticia/hablemos-de-amor-la-orfandad-envejecio-conmigo/"
+"n": "El Mercurio, «En el duelo no hay privilegiados» (carta)",
+"u": "https://digital.elmercurio.com/2026/12/09/A/RB4MTL97/LB4MTLIR.5"
 },
-"importa": "Después del funeral, las llamadas suelen ir bajando, y la pena sigue. Quizás conoces a alguien que perdió a su mamá, a un hijo o a su pareja hace años, y ya nadie le pregunta. Decir su nombre y dejar que te cuente cómo era puede ser un alivio.",
+"importa": "Quizás conoces a alguien que pasará estas fiestas sin un hijo, sin su mamá o sin su pareja. Muchas veces no le decimos nada por temor a ponerlo más triste. Puedes escribirle, decir el nombre de quien murió y escuchar sin apurar consejos. Si después de muchos meses sigue muy afectado, también puedes ayudarlo a buscar apoyo profesional.",
 "puente": "Aquí puedes ver cómo se vive un duelo y cómo acompañar a quien sigue muy afectado.",
+"mujeres": false
+},
+{
+"id": "trabajar-y-cuidar-a-un-hijo",
+"t": "Trabajar y cuidar a un hijo con autismo",
+"iso": "2026-12-08",
+"img": "https://images.unsplash.com/photo-1644941002474-6ee8ab0ee8cb?w=1600&q=75&auto=format&fit=crop",
+"temas": [
+"neurodivergencias",
+"cuidar-a-quien-cuida"
+],
+"gancho": "Un padre pidió trabajar desde su casa para cuidar a su hijo. Seis meses después perdió su trabajo.",
+"que": "Marco Gavilán llevaba 19 años en la misma empresa cuando pidió hacer teletrabajo para cuidar a su hijo, que tiene autismo. Seis meses después lo despidieron. Lo cuenta en una carta a El Mercurio que tituló «Castigado por cuidar a mi hijo».",
+"fuente": {
+"n": "El Mercurio, «Castigado por cuidar a mi hijo» (carta)",
+"u": "https://digital.elmercurio.com/2026/12/08/A/PB4MTKQ5/LB4MTL3L.5"
+},
+"importa": "Quizás trabajas con alguien que a veces sale antes para acompañar a su hijo. Puedes cubrirlo un rato sin hacer comentarios, y si tienes personas a cargo, buscar con él un horario que funcione. En la calle o en el supermercado también ayudas: si un niño se descompensa, pregunta a sus papás si necesitan algo, sin juzgarlos.",
+"puente": "Aquí puedes ver qué ajustes sirven en el trabajo y en el colegio, y qué puedes hacer tú.",
 "mujeres": false
 },
 {
@@ -207,10 +214,10 @@ window.NOTICIAS=[
 "gancho": "Más de la mitad de los chilenos se siente sola al menos algunas veces.",
 "que": "El 52% de los chilenos declara sentirse solo al menos algunas veces, y entre los jóvenes es el 59%, según la Encuesta Bicentenario UC 2026. Los datos aparecen en una carta a La Tercera del psiquiatra Matías González, decano de Medicina de la Universidad Diego Portales, que plantea detectar antes la soledad, cerca de donde viven las personas.",
 "fuente": {
-"n": "La Tercera, Cartas al director",
+"n": "La Tercera, «Salud mental a la espera» (carta)",
 "u": "https://www.latercera.com/cartas-al-director/noticia/salud-mental-a-la-espera/"
 },
-"importa": "Entre tus amigos, tu familia o tus compañeros de trabajo puede haber alguien más callado que de costumbre. Muchas veces uno lo nota y no dice nada, por temor a incomodar o a no encontrar las palabras. Para empezar no necesitas la frase perfecta. Basta con proponer un día y una hora.",
+"importa": "Entre tus amigos, tu familia o tus compañeros de trabajo puede haber alguien más callado que de costumbre. Muchas veces uno lo nota y no dice nada, por temor a incomodar o a no encontrar las palabras. Para empezar no necesitas la frase perfecta. Basta con proponer un día y una hora. Y si necesita hablar con un profesional, puede llamar al *4141 desde un celular, gratis y a cualquier hora.",
 "hoy": "Acuerda hoy verte o hablar cada semana con alguien que lo esté pasando mal.",
 "como": "Puedes escribirle: «Te he visto más callado, ¿nos tomamos un café el jueves?». Resérvale una hora a la semana durante unos tres meses y escucha, sin apurar consejos. Si el malestar sigue, ofrécete a acompañarlo a pedir una hora. Si habla de no querer vivir, llamen al *4141, que atiende las 24 horas.",
 "evidencia": {
@@ -227,23 +234,49 @@ window.NOTICIAS=[
 "mujeres": false
 },
 {
-"id": "volver-juntos-a-la-casa",
-"t": "Salir en grupo y volver en grupo",
+"id": "no-dejarlo-solo",
+"acciones": [
+2
+],
+"t": "No dejar solo a quien se ve mal",
 "iso": "2026-12-04",
 "img": "https://images.unsplash.com/photo-1769440978639-522c9cde23db?w=1600&q=75&auto=format&fit=crop",
 "temas": [
-"riesgos-adolescencia",
-"incendios"
+"incendios",
+"riesgos-adolescencia"
 ],
-"gancho": "Quien se siente mal muchas veces no lo nota. Los amigos sí pueden notarlo.",
-"que": "En una salida nocturna, alguien puede recibir una sustancia en su vaso sin notarlo. Claudio Vega, director de Medicina de Urgencia de la Universidad de La Frontera, explicó a La Tercera que es muy difícil darse cuenta. Por eso recomienda andar en grupo, no dejar solo a quien esté somnoliento o desinhibido y llevarlo a urgencias o llamar al SAMU.",
+"gancho": "A veces la única persona que lo nota es alguien que no lo conoce.",
+"que": "Una carta a La Tercera habla de las familias que tendrán una silla vacía en estas fiestas. Regina Fuentes Riffo la escribió después de la muerte de un joven que había salido de noche, y recuerda también a otras personas que murieron. Pide que no nos dé lo mismo.",
 "fuente": {
-"n": "La Tercera",
-"u": "https://www.latercera.com/nacional/noticia/urgenciologo-y-casos-de-sumision-quimica-hay-mucha-subnotificacion-de-esto/"
+"n": "La Tercera, «Sillas vacías» (carta)",
+"u": "https://www.latercera.com/cartas-al-director/noticia/sillas-vacias/"
 },
-"importa": "Cuidarse entre amigos no arruina la noche. Basta con acordar antes de salir que se vuelven juntos y que nadie se va solo si no se siente bien. Es una conversación de dos minutos que también puedes tener con tu hijo, tu sobrina o tus compañeros de trabajo. El número del SAMU es el 131.",
-"puente": "Aquí puedes ver qué protege a los jóvenes y qué puede hacer un adulto cercano.",
+"importa": "En una fiesta o en la calle puedes cruzarte con alguien que está mucho peor de lo esperable por lo que tomó. No necesitas conocerlo para quedarte a su lado, preguntarle si está bien y avisar al personal del local. Si no responde o cuesta despertarlo, llama al SAMU, al 131.",
+"puente": "Aquí puedes aprender qué hacer en una emergencia mientras llega la ayuda.",
 "mujeres": false
+},
+{
+"id": "apuestas-en-el-curso",
+"t": "Apuestas en línea entre escolares",
+"iso": "2026-12-04",
+"img": "https://images.unsplash.com/photo-1520127877998-122c33e8eb38?w=1600&q=75&auto=format&fit=crop",
+"temas": [
+"riesgos-adolescencia",
+"adicciones"
+],
+"gancho": "Las apuestas en línea ya llegaron a la sala de clases.",
+"que": "Una carta a El Mercurio comenta una investigación de la Universidad Católica que encontró apuestas en línea en las salas de clases y escolares endeudados por apostar. Su autor, Antonio Vega Montalva, contrasta lo que pasa en el aula con la publicidad de las casas de apuestas en el fútbol.",
+"fuente": {
+"n": "El Mercurio, «Apuestas en el aula y en la cancha» (carta)",
+"u": "https://digital.elmercurio.com/2026/12/04/A/HB4MPSUH"
+},
+"importa": "Un niño que apuesta puede contárselo antes a un tío, a un profesor o al papá de un amigo que a sus propios padres. Si te lo cuenta a ti, o si lo notas, pregúntale con calma y busca junto a él a un adulto responsable que pueda ayudarlo. Tampoco le prestes tu tarjeta ni tu cuenta.",
+"puente": "Aquí puedes ver qué protege a los adolescentes y qué puede hacer un adulto cercano.",
+"mujeres": false,
+"acciones": [
+2,
+3
+]
 },
 {
 "id": "un-dibujo-en-el-desierto",
@@ -256,30 +289,11 @@ window.NOTICIAS=[
 "gancho": "El Gigante de Tarapacá lleva siglos en su cerro. Una huella también puede quedarse ahí.",
 "que": "Un grupo de turistas subió al cerro donde está el Gigante de Tarapacá, una enorme figura que pueblos antiguos trazaron en el desierto. Comunidades, especialistas y autoridades lamentaron lo ocurrido. En una carta a La Tercera, la Sociedad Chilena de Arqueología recordó que estos lugares están protegidos por ley desde 1970.",
 "fuente": {
-"n": "La Tercera, Cartas al director",
+"n": "La Tercera, «Resguardo patrimonial» (carta)",
 "u": "https://www.latercera.com/cartas-al-director/noticia/resguardo-patrimonial/"
 },
 "importa": "Esas figuras las hicieron pueblos que vivieron en este territorio mucho antes que nosotros, y quienes las cuidan hoy son también sus vecinos. Si viajas al norte este verano, mirarlas desde el sendero y contarles a los niños quiénes las trazaron es una manera de cuidarlas.",
 "puente": "Aquí puedes conocer más de los pueblos indígenas de Chile y qué puedes hacer tú.",
-"mujeres": false
-},
-{
-"id": "una-cena-en-la-carta",
-"t": "Una cena en la carta de Navidad",
-"iso": "2026-12-01",
-"img": "https://images.pexels.com/photos/29873952/pexels-photo-29873952.jpeg?auto=compress&cs=tinysrgb&w=1600",
-"temas": [
-"fin-de-mes",
-"pobreza-infantil"
-],
-"gancho": "En su carta al Viejo Pascuero, una niña de cinco años pidió una cena.",
-"que": "Correos de Chile abrió por trigésima cuarta vez su campaña para apadrinar cartas de Navidad. Entre las que se leyeron en Cooperativa está la de una niña de cinco años que pide una maleta de labores y también una cena, con torta y helados. Su hermano de ocho pide algo parecido. Los dos cuentan que su mamá no tiene trabajo.",
-"fuente": {
-"n": "Cooperativa",
-"u": "https://www.cooperativa.cl/noticias/pais/festivos/fin-de-ano/ninos-y-adultos-mayores-escriben-sus-cartas-de-navidad-en-correos-de-chile/2026-12-01/114836.html"
-},
-"importa": "Cuando falta el trabajo, lo que se pide para la fiesta es lo que falta en la mesa. Y sigue faltando en enero, cuando ya nadie lee cartas. En muchos barrios hay comedores que cocinan todo el año y necesitan manos que vuelvan cada semana.",
-"puente": "Aquí puedes ver qué pasa cuando los ingresos no alcanzan y qué puedes hacer tú.",
 "mujeres": false
 },
 {
@@ -294,7 +308,7 @@ window.NOTICIAS=[
 "gancho": "Más de un tercio de las personas mayores integra una organización. Entre los más jóvenes es uno de cada cuatro.",
 "que": "Las personas mayores son quienes más participan en organizaciones en Chile, recuerda una columna de La Tercera con datos de la encuesta Casen. Más de un tercio integra alguna, frente a uno de cada cuatro entre quienes tienen de 15 a 59 años. Sostienen clubes, uniones comunales y juntas de vecinos en barrios de todo el país.",
 "fuente": {
-"n": "La Tercera, columna de opinión",
+"n": "La Tercera, «Hacia el envejecimiento activo» (columna)",
 "u": "https://www.latercera.com/opinion/noticia/hacia-el-envejecimiento-activo/"
 },
 "importa": "Solemos pensar en la vejez como una etapa en que se recibe ayuda. Mira quién abre la sede de tu junta de vecinos o quién organiza el paseo del club: es probable que tenga más de 60. Conocer a esas personas de cerca es la mejor forma de cambiar esa idea.",
@@ -312,7 +326,7 @@ window.NOTICIAS=[
 "gancho": "Tener internet no basta para hacer un trámite. También hay que saber usarla.",
 "que": "Chile subió al puesto 30 entre 193 países en la Encuesta de Gobierno Electrónico 2026 de Naciones Unidas. En una columna de La Tercera, la académica Carolina Busco, de la Universidad Diego Portales, explica que ese avance no llega igual a todos. Además de conexión se necesitan habilidades, y para una persona mayor que se mueve con dificultad cada trámite presencial toma tiempo.",
 "fuente": {
-"n": "La Tercera, Opinión",
+"n": "La Tercera, «El Chile digital que no llega a todas las comunas» (columna)",
 "u": "https://www.latercera.com/opinion/noticia/el-chile-digital-que-no-llega-a-todas-las-comunas/"
 },
 "importa": "Puede que tu mamá, tu suegro o un vecino ya te pase el teléfono para que le pidas la hora médica. Hacerlo tú resuelve ese día. Si le enseñas con paciencia, la próxima vez podrá hacerlo sin depender de que alguien tenga tiempo.",
@@ -329,6 +343,7 @@ window.NOTICIAS=[
 },
 {
 "id": "la-regla-del-30",
+"acciones": [],
 "t": "La regla del 30: cuándo un incendio crece rápido",
 "iso": "2026-11-30",
 "img": "https://images.pexels.com/photos/19832604/pexels-photo-19832604.jpeg?auto=compress&cs=tinysrgb&w=1600",
@@ -338,10 +353,10 @@ window.NOTICIAS=[
 "gancho": "Más de 30 grados, viento de más de 30 kilómetros por hora y humedad bajo el 30%.",
 "que": "Una carta a La Tercera explica la regla del 30-30-30. Cuando hay más de 30 grados, viento de más de 30 kilómetros por hora y menos de 30% de humedad, el fuego puede avanzar muy rápido. Este año, además, el invierno lluvioso dejó los cerros con mucho pasto. La carta recuerda que prevenir es tarea de todos.",
 "fuente": {
-"n": "La Tercera, Cartas al director",
+"n": "La Tercera, «La amenaza 30-30-30: el desastre que sí vimos venir» (carta)",
 "u": "https://www.latercera.com/cartas-al-director/noticia/la-amenaza-30-30-30-el-desastre-que-si-vimos-venir/"
 },
-"importa": "Casi todos los incendios forestales los provocan personas, muchas veces sin querer. Eso también significa que se pueden evitar. En un día así no se hacen quemas, ni asados en el pasto, ni trabajos que lancen chispas, y se le avisa al vecino que quizás no lo sabe.",
+"importa": "Casi todos los incendios forestales los provocan personas, muchas veces sin querer, y una chispa en tu terreno puede llegar a la casa de otro. En un día así no se hacen quemas, ni asados en el pasto, ni trabajos que lancen chispas. Quizás tu vecino no lo sabe: avísale. Y si ves humo, aunque sea lejos de tu casa, llama al 130.",
 "puente": "Aquí puedes ver cómo empiezan los incendios y cómo prepararte junto a tu familia y tu barrio.",
 "mujeres": false
 },
@@ -357,7 +372,7 @@ window.NOTICIAS=[
 "gancho": "La mayoría valora la experiencia de los mayores de 50, pero pocos ven que se los contrate.",
 "que": "Una carta publicada en La Tercera muestra una distancia. En el estudio Chile No Sabe 2026, el 88,3% de las personas encuestadas reconoce el aporte de quienes tienen 50 años o más, pero solo el 28,8% dice que es frecuente ver que se los contrate. Quien busca trabajo a esa edad puede quedar fuera antes de la primera entrevista.",
 "fuente": {
-"n": "La Tercera, Cartas al director",
+"n": "La Tercera, «El desempleo también tiene edad» (carta)",
 "u": "https://www.latercera.com/cartas-al-director/noticia/el-desempleo-tambien-tiene-edad/"
 },
 "importa": "Quizás conoces a alguien que perdió su trabajo después de muchos años: un primo, una excompañera, el papá de un amigo. Buscar sin compañía cansa, y con los meses es fácil perder el orden. Sentarte con esa persona una tarde está a tu alcance, aunque no tengas un empleo que ofrecerle.",
@@ -370,25 +385,6 @@ window.NOTICIAS=[
 "u": "https://doi.org/10.1257/app.20170566"
 },
 "puente": "Aquí puedes ver qué ayuda a encontrar trabajo y de qué otras formas acompañar a quien busca.",
-"mujeres": false
-},
-{
-"id": "apuestas-en-el-curso",
-"t": "Apuestas en línea entre escolares",
-"iso": "2026-11-25",
-"img": "https://images.unsplash.com/photo-1520127877998-122c33e8eb38?w=1600&q=75&auto=format&fit=crop",
-"temas": [
-"adicciones",
-"riesgos-adolescencia"
-],
-"gancho": "Las apuestas en línea ya llegaron a la sala de clases.",
-"que": "Dos investigadores de la Universidad Católica visitaron 12 colegios y 10 centros de reinserción escolar de Santiago. Entre los cambios que observaron está la llegada de las apuestas en línea, y en un curso encontraron deudas por esa causa. Es un trabajo en marcha, y ellos mismos advierten que sus resultados son preliminares y no representan a todos los colegios.",
-"fuente": {
-"n": "T13",
-"u": "https://www.t13.cl/noticia/reportajes-teletrece/colegios-amenaza-venta-fotos-intimas-deudas-apuestas-online-barras-bravas-empre-25-11-2026"
-},
-"importa": "Apostar desde el teléfono no deja olor ni hace ruido, así que los adultos suelen enterarse tarde. Preguntar con calma, antes de que haya un problema, abre una puerta. Puede hacerlo un papá, una tía o el entrenador, y sirve más escuchar que regañar.",
-"puente": "Aquí puedes ver cómo empieza una adicción y cómo acercar a alguien a la ayuda.",
 "mujeres": false
 }
 ];
