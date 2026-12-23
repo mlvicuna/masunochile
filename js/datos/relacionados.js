@@ -61,7 +61,8 @@ window.RELACIONADOS = {
   "brecha-digital",
   "proteccion-mayores",
   "redes-de-cuidado",
-  "incendios"
+  "incendios",
+  "animales"
  ],
  "nivelacion": [
   "leer-comprender",
@@ -312,7 +313,8 @@ window.RELACIONADOS = {
   "proteccion-mayores",
   "pobreza-infantil",
   "adicciones",
-  "agua-residuos"
+  "agua-residuos",
+  "animales"
  ],
  "incendios": [
   "calle-vivienda",
@@ -337,6 +339,15 @@ window.RELACIONADOS = {
   "calle-vivienda",
   "seguridad-barrio",
   "fin-de-mes",
-  "incendios"
+  "incendios",
+  "animales"
+ ],
+ "animales": [
+  "agua-residuos",
+  "seguridad-barrio",
+  "soledad-mayores",
+  "fin-de-mes",
+  "redes-de-cuidado",
+  "calle-vivienda"
  ]
 };

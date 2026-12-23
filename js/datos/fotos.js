@@ -93,7 +93,7 @@
     'alimentacion': [U('1782218950117-e47d3b455938', '50% 72%', 'Un grupo de vecinos camina por el sendero de un parque de barrio')],
     'trastornos-alimentarios': [U('1727819291553-58e42c71f5d8', '50% 60%', 'Dos jóvenes conversan sentados en una banca')],
     'buen-trato-trabajo': [U('1719329468392-2a1a5687a3a4', '50% 30%', 'Tres compañeros de trabajo en la cocina de un restaurante')],
-    'trato-digno': [U('1772723246506-6fd0892fbb9a', '50% 25%', 'Dos amigas sonríen apoyadas una en la otra')],
+    'trato-digno': [U('1772723246506-6fd0892fbb9a', '50% 18%', 'Dos amigas sonríen apoyadas una en la otra')],
     'calle-vivienda': [U('1649887221640-481c952df72e', '50% 35%', 'Dos mujeres ordenan ropa sobre una mesa larga')],
     'empleo': [U('1769353086138-19ee65291a04', '50% 40%', 'Un hombre trabaja en su taller')],
     'fin-de-mes': [U('1710092784814-4a6f158913b8', '50% 0%', 'Una mujer le entrega un plato de comida a otra')],
@@ -106,7 +106,7 @@
     'violencia': [U('1609703244163-8a9b0056e2a3', '50% 35%', 'Una mujer joven de pelo oscuro mira hacia un lado')],
     'incendios': [U('1705763924764-73f32e8db95c', '50% 40%', 'Un bombero sube por una escala durante un ejercicio')],
     'agua-residuos': [U('1616680214084-22670de1bc82', '50% 45%', 'Voluntarios limpian una playa')],
-    'animales': [U('1633857816315-1513abfc8f08', '50% 40%', 'Una mujer abraza a un perro')]
+    'animales': [U('1729707014853-bbbf52a97781', '50% 18%', 'Tres perros descansan en la vereda junto a unos hombres sentados en bancas azules, en Vicuña')]
   };
   /* Foto de cada área en la portada. Las que no están aquí usan la primera foto de su primer desafío listo. */
   window.FOTOS_AREA = {

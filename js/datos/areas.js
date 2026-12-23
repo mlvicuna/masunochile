@@ -66,7 +66,7 @@ window.TEMAS_LISTA = [
   {id:'seguridad-barrio', n:'Seguridad en el barrio', areas:['seguridad','inclusion','ninez'], listo:true, d:'Lo que los vecinos pueden hacer juntos para cuidar su cuadra.'},
   {id:'incendios', n:'Incendios, emergencias y primeros auxilios', areas:['ambiente','salud'], listo:true, d:'Estar preparado para un incendio, un terremoto o una emergencia médica.'},
   {id:'agua-residuos', n:'Agua y residuos', areas:['ambiente','seguridad'], d:'Cuidar el agua y reducir la basura desde la casa y el barrio.', listo:true},
-  {id:'animales', n:'Animales abandonados', areas:['ambiente'], d:'Perros y gatos en la calle, y la tenencia responsable.'}
+  {id:'animales', n:'Animales abandonados', areas:['ambiente'], d:'Perros y gatos en la calle, y la tenencia responsable.', listo:true}
 ];
 
 /* Desafíos y causas que existían antes del mapa: los enlaces viejos llevan al que los reemplaza. */
