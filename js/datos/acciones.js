@@ -5,7 +5,7 @@ window.ACCIONES = [
   "n": 1,
   "donde": "Una vez a la semana, el mismo día",
   "t": "Llamar cada semana a una persona mayor que vive sola",
-  "r": "En un ensayo hecho en Texas, jóvenes sin formación clínica llamaron a personas que casi no salían de su casa.",
+  "r": "En Texas, jóvenes sin formación clínica llamaron varias veces por semana a personas que casi no salían de su casa. Después de un mes, ellas se sentían menos solas que quienes no recibieron llamadas.",
   "url": "desafio/soledad.html#hacer-1"
  },
  {
@@ -13,7 +13,7 @@ window.ACCIONES = [
   "n": 2,
   "donde": "Con un grupo, varias veces al mes",
   "t": "Sumarte como voluntario a un grupo de actividades y acompañamiento",
-  "r": "En una revisión de 32 estudios, el 79% de las intervenciones en grupo mejoró en algo la vida de los participantes, frente al 55% de las individuales.",
+  "r": "En un grupo, la persona mayor conoce a otros que viven cerca y puede seguir viéndolos cuando tú no estés. Al revisar 32 estudios, las actividades en grupo mejoraron la vida de los participantes más a menudo que las individuales.",
   "url": "desafio/soledad.html#hacer-2"
  },
  {
@@ -21,7 +21,7 @@ window.ACCIONES = [
   "n": 3,
   "donde": "En tu barrio, durante un año",
   "t": "Organizar en tu barrio un club o grupo en que las personas mayores decidan qué hacer",
-  "r": "La clave está en quién decide. Más del 80% de los programas en que las personas mayores participaban activamente tuvo buenos resultados, frente al 44% de aquellos en que solo recibían algo.",
+  "r": "La clave está en quién decide. Los programas en que las personas mayores participan activamente tuvieron buenos resultados casi el doble de veces que aquellos en que solo reciben algo.",
   "url": "desafio/soledad.html#hacer-3"
  },
  {
@@ -157,7 +157,7 @@ window.ACCIONES = [
   "n": 1,
   "donde": "Con un joven que tengas cerca",
   "t": "Preguntarle a un joven que tengas cerca cómo está de verdad, y escucharlo sin juzgar",
-  "r": "Puede ser tu hijo, pero también un sobrino, un nieto, un alumno, un jugador de tu equipo o el hijo de una vecina.",
+  "r": "Los adolescentes que se sentían cerca de su familia y de su colegio tuvieron, ya adultos, bastante menos angustia, ideas suicidas y consumo de drogas. Puede ser tu hijo, y también un sobrino, un alumno o el hijo de una vecina.",
   "url": "desafio/salud-mental-jovenes.html#hacer-1"
  },
  {
@@ -165,7 +165,7 @@ window.ACCIONES = [
   "n": 2,
   "donde": "En unas pocas horas, por tu cuenta o con tu colegio",
   "t": "Hacer un curso de primeros auxilios en salud mental para jóvenes, que enseña a reconocer cuándo un joven lo está pasando mal y cómo ayudarlo a buscar apoyo",
-  "r": "Así como un curso de primeros auxilios enseña qué hacer ante un accidente, estos cursos enseñan a reconocer las señales de ansiedad, depresión o riesgo suicida, a conversar sin miedo y a saber adónde derivar.",
+  "r": "Quienes hacen estos cursos aprenden a reconocer señales de ansiedad, depresión o riesgo suicida, se sienten más seguros y ayudan más que antes. No forman terapeutas: enseñan a conversar y a saber adónde acudir.",
   "url": "desafio/salud-mental-jovenes.html#hacer-2"
  },
  {
@@ -173,7 +173,7 @@ window.ACCIONES = [
   "n": 3,
   "donde": "Una vez a la semana, durante un año",
   "t": "Ser mentor de un joven durante al menos un año",
-  "r": "Un mentor es un adulto que no es de la familia y que se compromete a acompañar a un joven con regularidad: conversar, ayudarlo con el colegio, mostrarle caminos, estar.",
+  "r": "Un mentor es un adulto de fuera de la familia que acompaña a un joven con regularidad. Las mentorías mejoran el ánimo, la conducta y el colegio, con efectos pequeños a moderados.",
   "url": "desafio/salud-mental-jovenes.html#hacer-3"
  },
  {
@@ -349,7 +349,7 @@ window.ACCIONES = [
   "n": 1,
   "donde": "Hoy, con alguien de tu trabajo o de tu barrio",
   "t": "Acercarte a alguien que te preocupa, preguntarle cómo está y ayudarlo a buscar apoyo",
-  "r": "Sentirse acompañado protege. En diez ensayos, entre quienes participaron en programas de apoyo social hubo cerca de la mitad de muertes por suicidio, aunque los intentos no bajaron con claridad.",
+  "r": "Sentirse acompañado ayuda. En diez ensayos, entre quienes participaron en programas de apoyo social hubo cerca de la mitad de muertes por suicidio, aunque los intentos no bajaron con claridad.",
   "url": "desafio/suicidio.html#hacer-1"
  },
  {
@@ -357,7 +357,7 @@ window.ACCIONES = [
   "n": 2,
   "donde": "Unas horas, en línea o con tu organización",
   "t": "Hacer un curso de prevención del suicidio para saber orientar a otros",
-  "r": "Estos cursos enseñan a reconocer señales, preguntar y conectar a la persona con la ayuda. En inglés, a quien los hace se le llama gatekeeper, algo así como «guardián».",
+  "r": "Estos cursos enseñan a reconocer señales, preguntar y conectar a la persona con la ayuda. Quienes los toman saben más y se sienten más capaces, también cuando son en línea. Lo aprendido se debilita con los meses, así que sirve repasarlo.",
   "url": "desafio/suicidio.html#hacer-2"
  },
  {
@@ -613,7 +613,7 @@ window.ACCIONES = [
   "n": 1,
   "donde": "Con alguien de tu barrio o de tu trabajo, una vez a la semana",
   "t": "Preguntarle a quien cuida cómo puedes ayudarle, y ofrecerle una ayuda concreta",
-  "r": "Quienes se sienten acompañadas viven con menos sobrecarga, aunque la cantidad de ayuda que reciben casi no se relaciona con esa sobrecarga.",
+  "r": "Quienes se sienten acompañadas viven con menos sobrecarga, y la cantidad de ayuda que reciben casi no se relaciona con ella. En Inglaterra se ofreció a cuidadoras la visita de un voluntario: menos de la mitad lo pidió y su ánimo no cambió.",
   "url": "desafio/cuidar-a-quien-cuida.html#hacer-1"
  },
  {
@@ -621,7 +621,7 @@ window.ACCIONES = [
   "n": 2,
   "donde": "Con tu consultorio, tu municipalidad o tu junta de vecinos",
   "t": "Organizar con el consultorio o la municipalidad un taller para los cuidadores de tu barrio",
-  "r": "Los programas que enseñan a quienes cuidan a manejar las conductas difíciles, a comunicarse, a planificar y a darse tiempo para ellas mismas reducen la depresión y la sobrecarga, con efectos pequeños a moderados, en cientos de estudios.",
+  "r": "Los programas que enseñan a manejar las conductas difíciles, a planificar y a darse tiempo reducen la depresión y la sobrecarga de quienes cuidan. En Inglaterra, el efecto de ocho sesiones guiadas seguía seis años después.",
   "url": "desafio/cuidar-a-quien-cuida.html#hacer-2"
  },
  {
@@ -645,7 +645,7 @@ window.ACCIONES = [
   "n": 1,
   "donde": "Con alguien que conozcas, una vez a la semana",
   "t": "Acompañar a alguien que busca trabajo con tus contactos y tu apoyo",
-  "r": "En Chile, más de una de cada cuatro personas consiguió su empleo por conexiones personales o recomendaciones. Los programas que enseñan a buscar y además mantienen el ánimo aumentan la probabilidad de encontrar.",
+  "r": "En una encuesta de 2026, más de una de cada cuatro personas había conseguido su empleo por conexiones personales o recomendaciones. Los programas que enseñan a buscar y además sostienen el ánimo aumentan la probabilidad de encontrar.",
   "url": "desafio/empleo.html#hacer-1"
  },
  {
@@ -653,7 +653,7 @@ window.ACCIONES = [
   "n": 2,
   "donde": "Algunas horas al mes, en un programa que ya funciona",
   "t": "Ser voluntario en un programa de capacitación para adultos",
-  "r": "Una evaluación hecha en la Universidad Católica comparó a egresados de los cursos de oficio de Infocap con personas parecidas que no los habían hecho. Después, los egresados estaban ocupados con más frecuencia y cotizaban más.",
+  "r": "Una evaluación de la Universidad Católica comparó a egresados de los cursos de oficio de Infocap con personas parecidas que no los habían hecho. Los egresados tenían trabajo y cotizaban con más frecuencia, con diferencias según el oficio.",
   "url": "desafio/empleo.html#hacer-2"
  },
  {
@@ -661,7 +661,7 @@ window.ACCIONES = [
   "n": 3,
   "donde": "En tu negocio o tu empresa, durante los primeros meses",
   "t": "Contratar, con capacitación en el trabajo, a quien más le cuesta encontrar empleo",
-  "r": "Una primera oportunidad deja huella. En un experimento, contratar a personas sin experiencia para tareas cortas y dejar una evaluación de lo que hicieron mejoró sus empleos posteriores.",
+  "r": "La primera oportunidad ayuda a conseguir la segunda. En un experimento se contrató a personas para tareas cortas y se dejó por escrito cómo lo habían hecho, y eso mejoró sus empleos posteriores.",
   "url": "desafio/empleo.html#hacer-3"
  },
  {
@@ -717,7 +717,7 @@ window.ACCIONES = [
   "n": 1,
   "donde": "Una vez a la semana, cerca de tu casa",
   "t": "Ser voluntario con regularidad en un comedor o un banco de alimentos",
-  "r": "Lo regular importa. En Estados Unidos, un experimento con 626 personas mayores comparó recibir comida todos los días con recibirla una vez por semana. Las que veían a alguien a diario contaron con más frecuencia que eso alivió su soledad.",
+  "r": "Lo regular importa. En un experimento de Estados Unidos, las personas mayores que recibían comida a diario contaron con más frecuencia que eso alivió su soledad que las que la recibían una vez por semana.",
   "url": "desafio/fin-de-mes.html#hacer-1"
  },
  {
@@ -725,7 +725,7 @@ window.ACCIONES = [
   "n": 2,
   "donde": "Con amigos o vecinos, una vez al mes o más",
   "t": "Cocinar para una organización que reparte platos preparados a quienes lo necesitan",
-  "r": "El efecto es directo: esa noche alguien come caliente. En San Carlos, tres amigas partieron en la pandemia con 87 colaciones. Después cocinaban todos los sábados y repartían 240, a veces con la ayuda de otros voluntarios.",
+  "r": "El efecto es directo: esa noche alguien come caliente. En San Carlos, tres amigas partieron en la pandemia con 87 colaciones y después repartían 240 todos los sábados.",
   "url": "desafio/fin-de-mes.html#hacer-2"
  },
  {
@@ -733,7 +733,7 @@ window.ACCIONES = [
   "n": 3,
   "donde": "En tu trabajo, dos o tres veces al año",
   "t": "Ofrecer en tu trabajo asesoría sobre deudas a los trabajadores",
-  "r": "Recibir orientación en un lugar al que uno ya va facilita las cosas.",
+  "r": "Es más fácil recibir orientación en un lugar al que uno ya va. En Londres, la asesoría sobre deudas dentro de los consultorios redujo las dificultades económicas de quienes la usaron.",
   "url": "desafio/fin-de-mes.html#hacer-3"
  },
  {
@@ -837,7 +837,7 @@ window.ACCIONES = [
   "n": 2,
   "donde": "Con tus vecinos, cada año antes del verano",
   "t": "Formar con tus vecinos un comité de prevención de incendios y organizar una charla",
-  "r": "En Florida se comparó lo que pasó cuando hubo más charlas de prevención: disminuyeron los incendios por quemas que se escapan, fogatas, cigarrillos y niños que juegan con fuego. Son descuidos que se pueden conversar entre vecinos.",
+  "r": "En Florida, donde hubo más charlas de prevención disminuyeron los incendios por quemas que se escapan, fogatas, cigarrillos y niños que juegan con fuego. Son descuidos que se pueden conversar entre vecinos.",
   "url": "desafio/incendios.html#hacer-2"
  },
  {
@@ -845,7 +845,7 @@ window.ACCIONES = [
   "n": 3,
   "donde": "En la compañía de tu comuna, por varios años",
   "t": "Sumarte a bomberos",
-  "r": "Los bomberos de Chile son voluntarios: 63.618 personas en 2025, y casi una de cada cuatro es mujer. Ese año prestaron 161.213 servicios. Los rescates fueron muchos más que los grandes incendios.",
+  "r": "Los bomberos de Chile son voluntarios. Cuando alguien queda atrapado en un choque o se incendia una casa, llegan vecinos que se prepararon para eso. La mayor parte del trabajo no es frente al fuego: hacen muchos más rescates que incendios.",
   "url": "desafio/incendios.html#hacer-3"
  },
  {
