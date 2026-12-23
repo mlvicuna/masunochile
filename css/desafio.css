@@ -117,9 +117,14 @@ summary{cursor:pointer}
 .cap summary:hover h3{text-decoration:underline}
 .cap .fila{grid-template-columns:6fr 4fr;border:0;padding:12px 0 44px}
 .cap .cols{padding-bottom:36px}
-.evc{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;align-items:start}
-.evc details{background:#fff;padding:20px 22px}
-.evc h3{font-size:20px;margin:0;display:inline}
+.evc{display:grid;grid-template-columns:repeat(3,1fr);gap:0 40px}
+.evc details{border-top:1px solid var(--neg);padding:20px 0 24px}
+.evc summary{display:flex;justify-content:space-between;gap:16px;list-style:none}
+.evc summary::-webkit-details-marker{display:none}
+.evc summary::after{content:"+";flex:none;font:500 28px/.9 var(--ui)}
+.evc details[open] summary::after{content:"–"}
+.evc summary:hover h3{text-decoration:underline}
+.evc h3{font-size:20px;margin:0}
 .evc p{font-size:17px;margin:14px 0 0}
 @media(max-width:1000px){
 .fila, .cap .fila{grid-template-columns:1fr;gap:20px}
