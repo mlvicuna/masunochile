@@ -799,5 +799,29 @@ window.ACCIONES = [
   "t": "Organizarte con los vecinos de tu cuadra para cuidarse entre todos",
   "r": "Una revisión internacional reunió 18 evaluaciones de grupos de vecinos organizados. En conjunto, se asociaron con entre un 16% y un 26% menos de delitos. En Estación Central se estudió un sistema de alarmas entre vecinos.",
   "url": "desafio/seguridad-barrio.html#hacer-2"
+ },
+ {
+  "tema": "incendios",
+  "n": 1,
+  "donde": "En tu casa, este fin de semana",
+  "t": "Instalar un detector de humo en tu casa",
+  "r": "En los incendios de viviendas, la tasa de muertes es cerca de la mitad donde hay un detector que funciona. Avisa cuando todavía se puede salir caminando.",
+  "url": "desafio/incendios.html#hacer-1"
+ },
+ {
+  "tema": "incendios",
+  "n": 2,
+  "donde": "Donde te toque: la casa, el trabajo o la micro",
+  "t": "Aprender reanimación",
+  "r": "Es probable que la uses con alguien conocido, porque la mayoría de los paros ocurre en la casa. No hace falta ser médico, y las compresiones solas bastan para ayudar a un adulto.",
+  "url": "desafio/incendios.html#hacer-2"
+ },
+ {
+  "tema": "incendios",
+  "n": 3,
+  "donde": "En la compañía de tu comuna, por varios años",
+  "t": "Sumarte a bomberos",
+  "r": "Los bomberos de Chile son voluntarios: 63.618 personas en 2025, y casi una de cada cuatro es mujer. Ese año prestaron 161.213 servicios. Los rescates fueron muchos más que los grandes incendios.",
+  "url": "desafio/incendios.html#hacer-3"
  }
 ];

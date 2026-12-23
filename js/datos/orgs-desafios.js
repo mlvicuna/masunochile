@@ -1726,5 +1726,52 @@ window.ORGS_DESAFIOS = {
    "url": "https://www.ciclorecreovia.cl/",
    "dom": "ciclorecreovia.cl"
   }
+ ],
+ "incendios": [
+  {
+   "n": "Bomberos de Chile",
+   "url": "https://www.bomberos.cl/",
+   "dom": "bomberos.cl"
+  },
+  {
+   "n": "Cruz Roja Chilena",
+   "url": "https://www.cruzroja.cl/",
+   "dom": "cruzroja.cl"
+  },
+  {
+   "n": "RCP y DEA Chile",
+   "url": "https://www.rcpydeachile.cl/",
+   "dom": "rcpydeachile.cl"
+  },
+  {
+   "n": "Liga Chilena contra la Epilepsia",
+   "url": "https://www.ligaepilepsia.cl/",
+   "dom": "ligaepilepsia.cl"
+  },
+  {
+   "n": "Caritas Chile",
+   "url": "https://www.caritaschile.org/",
+   "dom": "caritaschile.org"
+  },
+  {
+   "n": "Movidos x Chile",
+   "url": "https://www.movidosxchile.cl/",
+   "dom": "movidosxchile.cl"
+  },
+  {
+   "n": "Coaniquem",
+   "url": "https://coaniquem.cl/",
+   "dom": "coaniquem.cl"
+  },
+  {
+   "n": "CIGIDEN",
+   "url": "https://www.cigiden.cl/",
+   "dom": "cigiden.cl"
+  },
+  {
+   "n": "TECHO-Chile",
+   "url": "https://cl.techo.org/",
+   "dom": "cl.techo.org"
+  }
  ]
 };
