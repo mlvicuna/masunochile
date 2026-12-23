@@ -127,7 +127,8 @@ window.RELACIONADOS = {
   "edadismo",
   "neurodivergencias",
   "trato-digno",
-  "buen-trato-trabajo"
+  "buen-trato-trabajo",
+  "enfermedades-graves"
  ],
  "redes-de-cuidado": [
   "cuidar-a-quien-cuida",
@@ -135,7 +136,8 @@ window.RELACIONADOS = {
   "proteccion-mayores",
   "primera-infancia",
   "pobreza-infantil",
-  "incendios"
+  "incendios",
+  "enfermedades-graves"
  ],
  "violencia-colegios": [
   "convivencia-escolar",
@@ -161,7 +163,8 @@ window.RELACIONADOS = {
   "primera-infancia",
   "cuidar-a-quien-cuida",
   "suicidio",
-  "buen-trato-trabajo"
+  "buen-trato-trabajo",
+  "enfermedades-graves"
  ],
  "adicciones": [
   "riesgos-adolescencia",
@@ -177,7 +180,8 @@ window.RELACIONADOS = {
   "cuidar-a-quien-cuida",
   "primera-infancia",
   "soledad-mayores",
-  "redes-de-cuidado"
+  "redes-de-cuidado",
+  "enfermedades-graves"
  ],
  "donacion": [
   "duelo",
@@ -192,7 +196,16 @@ window.RELACIONADOS = {
   "pobreza-infantil",
   "convivencia-escolar",
   "duelo",
-  "trastornos-alimentarios"
+  "trastornos-alimentarios",
+  "enfermedades-graves"
+ ],
+ "enfermedades-graves": [
+  "redes-de-cuidado",
+  "cuidar-a-quien-cuida",
+  "estigma",
+  "ninos-hospitalizados",
+  "duelo",
+  "buen-trato-trabajo"
  ],
  "alimentacion": [
   "pobreza-infantil",
@@ -260,7 +273,8 @@ window.RELACIONADOS = {
   "trato-digno",
   "edadismo",
   "migrantes",
-  "neurodivergencias"
+  "neurodivergencias",
+  "enfermedades-graves"
  ],
  "empleo": [
   "proyecto-de-vida",

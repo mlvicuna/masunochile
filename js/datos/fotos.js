@@ -89,6 +89,7 @@
     'adicciones': [U('1654432008892-5cf90d13df6b', '50% 40%', 'Dos hombres jóvenes conversan sentados al aire libre'), P('3760284', '55% 30%', 'Un hombre mira su celular en su pieza')],
     'duelo': [U('1505189014261-0148f9aefa85', '50% 35%', 'Un hombre mayor abraza a una mujer en un parque'), U('1484973768669-7fb6b5451095', '50% 45%', 'Una persona consuela a otra en un sillón')],
     'donacion': [U('1578496780896-7081cc23c111', '50% 35%', 'Una familia conversa sentada a la mesa'), U('1615461066159-fea0960485d5', '50% 50%', 'Una persona dona sangre')],
+    'enfermedades-graves': [U('1620665482975-7c093e11a3a8', '55% 45%', 'Una mujer joven y una mayor se abrazan con las frentes juntas, al aire libre')],
     'ninos-hospitalizados': [U('1723031840495-57a7154b191b', '60% 70%', 'Una niña pequeña de pie en su cama de hospital'), U('1745556376741-0633dae55f7a', '60% 40%', 'Un hombre le lee un cuento a una niña')],
     'alimentacion': [U('1782218950117-e47d3b455938', '50% 72%', 'Un grupo de vecinos camina por el sendero de un parque de barrio')],
     'trastornos-alimentarios': [U('1727819291553-58e42c71f5d8', '50% 60%', 'Dos jóvenes conversan sentados en una banca')],

@@ -1,0 +1,471 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vivir con una enfermedad grave o crónica · Minga Social</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@500;600;700;800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+<style>
+:root{--coral:#F0503A; --oscuro:#123F2B; --negro:#151515; --crema:#FBF6EC; --lila:#B8A4F2; --helecho:#70B865; --gris:#5b5750; --coral-txt:#B8321D; --linea:#e4dccb;
+  --f-ui:'Archivo',system-ui,sans-serif; --f-texto:'Source Serif 4',Georgia,serif}
+*{box-sizing:border-box}
+body{margin:0; background:var(--crema); color:var(--negro); font:400 20px/1.65 var(--f-texto); -webkit-font-smoothing:antialiased}
+a{color:inherit}
+.barra{display:flex; align-items:center; justify-content:space-between; padding:18px clamp(20px,4vw,48px); border-bottom:1px solid var(--linea)}
+.marca{font:400 24px/1 'Anton',sans-serif; color:var(--coral); letter-spacing:.02em; text-transform:uppercase; text-decoration:none}
+.nav{display:flex; gap:24px; font:600 15px/1 var(--f-ui)}
+.nav a{text-decoration:none}
+.col{max-width:680px; margin:0 auto; padding:0 22px}
+.cab{padding-top:clamp(48px,7vw,96px); padding-bottom:36px}
+.ruta{font:600 14px/1.4 var(--f-ui); color:var(--gris); margin:0 0 22px}
+.ruta a{text-decoration:none; color:var(--oscuro)}
+h1{font:800 clamp(38px,5.2vw,60px)/1.05 var(--f-ui); letter-spacing:-.025em; margin:0 0 26px; text-wrap:balance}
+.ir{margin:4px 0 14px}
+.ir a{display:inline-flex; align-items:center; gap:18px; padding:10px 10px 10px 24px; background:var(--coral); color:var(--negro); border-radius:999px; text-decoration:none; transition:transform .25s cubic-bezier(.16,1,.3,1), background .2s}
+.ir-txt{display:flex; flex-direction:column; line-height:1.15}
+.ir-txt em{font:italic 400 17px/1.15 var(--f-texto)}
+.ir-txt b{font:800 19px/1.15 var(--f-ui); letter-spacing:-.01em}
+.ir-flecha{display:grid; place-items:center; width:46px; height:46px; border-radius:50%; background:var(--negro); color:#fff; flex:none; transition:transform .25s cubic-bezier(.16,1,.3,1)}
+.ir-flecha svg{width:20px; height:20px; fill:none; stroke:currentColor; stroke-width:2.2; stroke-linecap:round; stroke-linejoin:round}
+.ir a:hover{transform:translateY(-2px); background:#F26A55}
+.ir a:hover .ir-flecha{transform:translateY(3px)}
+.ir a:focus-visible{outline:3px solid var(--negro); outline-offset:3px}
+@media (prefers-reduced-motion:reduce){.ir a,.ir-flecha{transition:none}}
+.entrada{font:400 clamp(21px,2vw,24px)/1.5 var(--f-texto); color:#2b2824; margin:0 0 28px}
+.meta{font:500 14px/1.5 var(--f-ui); color:var(--gris); margin:0; padding-top:18px; border-top:1px solid var(--linea)}
+figure.foto{margin:0 auto 12px; max-width:1100px; padding:0 22px}
+figure.foto img{width:100%; aspect-ratio:16/8; object-fit:cover; display:block}
+figure.foto figcaption{font:500 14px/1.5 var(--f-ui); color:var(--gris); margin-top:10px}
+.indice{margin:56px 0 8px; padding:22px 0; border-top:2px solid var(--negro); border-bottom:1px solid var(--linea); font:600 16px/1.5 var(--f-ui)}
+.indice p{margin:0 0 10px; font:italic 400 18px/1.2 var(--f-texto); color:var(--gris)}
+.indice ol{margin:0; padding-left:22px}
+.indice a{text-decoration:none}
+.indice a:hover{text-decoration:underline}
+section.parte{padding-top:64px}
+h2{font:700 clamp(27px,3vw,34px)/1.15 var(--f-ui); letter-spacing:-.02em; margin:0 0 22px; text-wrap:balance}
+h2:has(.n){display:flex; align-items:center; gap:.42em; font-size:clamp(30px,3.6vw,42px); line-height:1.08}
+h2 .n{flex:none; font:400 1.5em/1 'Anton',Impact,sans-serif; color:var(--coral); letter-spacing:0; padding-right:.36em; border-right:3px solid currentColor}
+h3{font:700 21px/1.3 var(--f-ui); letter-spacing:-.01em; margin:40px 0 10px}
+p{margin:0 0 22px}
+sup a{font:700 12px/1 var(--f-ui); color:var(--coral-txt); text-decoration:none; padding:0 1px}
+.grafico{margin:34px 0 34px; padding:24px 0; border-top:1px solid var(--linea); border-bottom:1px solid var(--linea)}
+.grafico h3{font:700 16px/1.35 var(--f-ui); margin:0 0 18px}
+.barras{display:grid; grid-template-columns:repeat(4,1fr); gap:18px; align-items:end; height:210px}
+.barras div{display:flex; flex-direction:column; justify-content:flex-end; height:calc(100% - 78px)}
+.barras span{display:block; flex:none; background:var(--coral); opacity:.45}
+.barras div:last-child span{opacity:1}
+.barras.tres{grid-template-columns:repeat(3,1fr); max-width:560px}
+.barras.dos{grid-template-columns:repeat(2,1fr); max-width:460px}
+.barras b{font:700 26px/1 var(--f-ui); margin-bottom:8px}
+.barras i{font:500 14px/1.25 var(--f-ui); font-style:normal; color:var(--gris); margin-top:8px; height:2.5em; flex:none}
+.grafico small{display:block; font:500 13px/1.45 var(--f-ui); color:var(--gris); margin-top:16px}
+blockquote{margin:40px 0; padding:0 0 0 24px; border-left:3px solid var(--coral)}
+blockquote p{font:400 italic 24px/1.45 var(--f-texto); margin:0 0 12px}
+blockquote footer{font:500 14px/1.45 var(--f-ui); color:var(--gris)}
+.tuyo{background:var(--oscuro); color:#fff; margin-top:72px; padding:clamp(56px,7vw,88px) 0}
+.tuyo h2 .n{color:var(--helecho)}
+.tuyo p{color:#eef2ee}
+.tuyo blockquote{border-left-color:var(--helecho)}
+.tuyo blockquote p{color:#fff}
+.tuyo blockquote footer{color:#fff}
+.tuyo sup a{color:var(--helecho)}
+.preguntas{list-style:none; margin:40px 0 0; padding:0; border-top:1px solid rgba(255,255,255,.2)}
+.preguntas li{font:600 clamp(22px,2.4vw,27px)/1.35 var(--f-ui); letter-spacing:-.01em; padding:22px 0; border-bottom:1px solid rgba(255,255,255,.2)}
+.circulos{margin-top:8px}
+.circulos{position:relative}
+.circulos{--col:64px}
+.circulo{position:relative; display:grid; grid-template-columns:var(--col) 1fr; column-gap:22px; padding:0 0 40px}
+.circulo>*{grid-column:2}
+.circulo::before{content:""; grid-column:1; grid-row:1 / span 9; justify-self:center; align-self:start; margin-top:2px; width:var(--d,16px); height:var(--d,16px); border-radius:50%; border:2px solid var(--coral); background:var(--crema); position:relative; z-index:1}
+.circulo:not(:last-child)::after{content:""; position:absolute; left:calc(var(--col) / 2 - 1px); top:calc(var(--d,16px) + 4px); bottom:0; width:2px; background:var(--linea)}
+.circulo:nth-child(1){--d:14px}.circulo:nth-child(2){--d:22px}.circulo:nth-child(3){--d:30px}.circulo:nth-child(4){--d:38px}.circulo:nth-child(5){--d:46px}.circulo:nth-child(6){--d:54px}.circulo:nth-child(n+7){--d:60px}
+.circulo:last-child::before{background:var(--coral)}
+@media (max-width:600px){.circulos{--col:40px}.circulo{column-gap:12px}.circulo:nth-child(n+4){--d:34px}}
+.circulo .donde{font:italic 400 18px/1.2 var(--f-texto); color:var(--coral-txt); margin:0 0 6px}
+.circulo h3{margin:0 0 10px; font-size:24px}
+.circulo p:last-child{margin-bottom:0}
+.org{display:flex; gap:10px; flex-wrap:wrap; margin-top:16px}
+.org a{font:600 15px/1 var(--f-ui); border:1.5px solid var(--negro); border-radius:999px; padding:10px 16px; text-decoration:none}
+.nosabe{background:#f3ecdd; padding:30px 28px; margin-top:28px}
+.nosabe p:last-child{margin:0}
+.profundizar{margin-top:72px}
+.profundizar h3.sub{font:italic 400 22px/1.2 var(--f-texto); color:var(--negro); margin:44px 0 4px; padding-bottom:10px; border-bottom:1px solid var(--linea)}
+.recurso{padding:24px 0; border-bottom:1px solid var(--linea)}
+.recurso:first-of-type{border-top:2px solid var(--negro)}
+.recurso .tipo{font:600 14px/1.4 var(--f-ui); color:var(--gris); margin:0 0 6px}
+.recurso h3{font:700 20px/1.3 var(--f-ui); letter-spacing:-.01em; margin:0 0 4px}
+.recurso h3 a{text-decoration:none} .recurso h3 a:hover{text-decoration:underline}
+.recurso .autor{font:500 15px/1.4 var(--f-ui); margin:0 0 10px}
+.recurso p.r{font-size:18px; margin:0}
+.orgs{margin-top:20px; display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px}
+.orgs a{display:flex; flex-direction:column; gap:12px; padding:22px 22px 20px; background:#fff; border:1px solid var(--linea); border-top:3px solid var(--oscuro); text-decoration:none; color:inherit; transition:border-color .2s}
+.orgs img{width:48px; height:48px; border-radius:50%; background:#fff; border:1px solid var(--linea); padding:9px; flex:none}
+.orgs a>div{display:flex; flex-direction:column; flex:1}
+.orgs h3{font:700 19px/1.25 var(--f-ui); margin:0 0 6px}
+.orgs p{font-size:17px; line-height:1.45; margin:0 0 14px; flex:1}
+.orgs span{font:600 14px/1 var(--f-ui); color:var(--coral-txt)}
+.orgs a:hover{border-top-color:var(--coral)}
+.orgs a:hover h4{text-decoration:underline}
+.orgs a:focus-visible{outline:3px solid var(--coral); outline-offset:2px}
+@media (max-width:560px){.orgs{grid-template-columns:1fr}}
+.buscar-orgs{display:flex; align-items:center; justify-content:space-between; gap:18px; margin-top:16px; padding:22px 24px; background:var(--oscuro); color:#fff; text-decoration:none}
+.buscar-orgs b{display:block; font:700 20px/1.25 var(--f-ui); margin-bottom:4px}
+.buscar-orgs span{display:block; font:500 16px/1.4 var(--f-ui); color:#d9e6dc}
+.buscar-orgs i{font:700 26px/1 var(--f-ui); font-style:normal; flex:none}
+.buscar-orgs:hover b{text-decoration:underline}
+.buscar-orgs:focus-visible{outline:3px solid var(--coral); outline-offset:2px}
+
+.video{position:relative; aspect-ratio:16/9; background:#000; margin:0 0 16px}
+.video iframe{position:absolute; inset:0; width:100%; height:100%; border:0}
+.recurso.lectura{display:flex; gap:20px; align-items:flex-start}
+.mini{flex:none; width:120px; height:90px; object-fit:cover; border:1px solid var(--linea); background:#fff; display:block}
+.mini.tipo-txt{display:flex; flex-direction:column; justify-content:space-between; padding:10px; font:700 13px/1.2 var(--f-ui); color:#fff; text-decoration:none}
+.mini.tipo-txt small{font:600 11px/1.2 var(--f-ui); opacity:.85}
+@media (max-width:640px){.mini{width:88px; height:68px}}
+.ayuda{font:500 16px/1.5 var(--f-ui); border-top:2px solid var(--negro); padding-top:20px; margin-top:64px}
+.ayuda b{font-weight:700}
+.ayuda p{margin:0 0 8px}
+.notas{font:400 15px/1.55 var(--f-ui); color:#3a3631; margin-top:56px; padding:28px 0 96px; border-top:1px solid var(--linea)}
+.notas h2{font-size:20px; margin-bottom:16px}
+.notas ol{padding-left:22px; margin:0}
+.notas li{margin-bottom:8px}
+@media (max-width:640px){body{font-size:18px} .nav{gap:16px; font-size:14px} .nav .nb{display:none} .barra{flex-wrap:wrap; row-gap:12px} .nav{width:100%; justify-content:space-between} figure.foto{padding:0} figure.foto figcaption{padding:0 22px} .barras{height:180px; margin-bottom:40px}}
+
+.relacionados{margin:56px 0 0; padding:22px 0 18px; border-top:2px solid var(--negro)}
+.relacionados+.indice{margin-top:28px}
+.relacionados p{margin:0 0 10px; font:italic 400 18px/1.2 var(--f-texto); color:var(--gris)}
+.relacionados ul{list-style:none; margin:0; padding:0; columns:2; column-gap:28px}
+.relacionados li{font:600 16px/1.35 var(--f-ui); padding:5px 0; break-inside:avoid}
+.relacionados a{text-decoration:none}
+.relacionados a:hover{text-decoration:underline}
+.relacionados small{font:500 13px/1 var(--f-ui); color:var(--gris)}
+@media (max-width:560px){.relacionados ul{columns:1}}
+.migas{position:sticky; top:0; z-index:40; background:rgba(251,246,236,.95); -webkit-backdrop-filter:blur(10px); backdrop-filter:blur(10px); border-bottom:1px solid var(--linea); padding:11px clamp(20px,4vw,48px)}
+.migas ol{list-style:none; margin:0; padding:0; display:flex; align-items:center; gap:8px; font:600 14px/1.3 var(--f-ui); color:var(--gris); white-space:nowrap; overflow:hidden}
+.migas li{display:flex; align-items:center; gap:8px; min-width:0}
+.migas li:not([aria-current]){flex:none}
+.migas li+li::before{content:"›"; color:var(--coral); font-weight:700}
+.migas a{color:var(--gris); text-decoration:none}
+.migas a:hover{color:var(--negro); text-decoration:underline; text-underline-offset:3px}
+.migas [aria-current]{color:var(--negro); overflow:hidden; text-overflow:ellipsis}
+.migas [aria-current] span{overflow:hidden; text-overflow:ellipsis}
+.circulo{scroll-margin-top:64px}
+.nav a{white-space:nowrap}
+@media (max-width:760px){.nav{overflow-x:auto; scrollbar-width:none; gap:18px}.nav::-webkit-scrollbar{display:none}}
+.puerta{margin:30px 0 34px; padding:20px 22px; background:#f3ecdd; border-left:4px solid var(--coral)}
+.puerta p{font:500 17px/1.5 var(--f-ui); margin:0 0 10px}
+.puerta a{font:700 16px/1.3 var(--f-ui); color:var(--coral-txt); text-underline-offset:3px}
+.puerta a i{font-style:normal}
+.puerta a:hover{color:var(--negro)}
+.puerta a[data-prep] i::after{content:"  En preparación"; font:500 13px/1 var(--f-ui); color:var(--gris)}
+</style>
+</head>
+<body>
+<header class="barra"><a class="marca" href="../#/">Minga Social</a><nav class="nav"><a href="../#/temas">Causas</a><a href="../que-puedo-hacer.html">¿Qué puedo hacer?</a><a href="../#/noticias">Noticias</a><a href="../organizaciones.html">Organizaciones</a><a href="../#/minga">¿Qué es una minga?</a><a class="nb" href="../#/buscar">Buscar</a></nav></header>
+<nav class="migas" aria-label="Estás en"><ol><li><a href="../#/temas">Causas</a></li><li><a href="../#/area/salud">Salud y salud mental</a></li><li aria-current="page"><span>Vivir con una enfermedad grave o crónica</span></li></ol></nav>
+<main>
+<div class="col cab">
+  <h1>Vivir con una enfermedad grave o crónica</h1>
+  <p class="entrada">Alguien sale de la consulta con una carpeta, tres recetas y una palabra que no quiere repetir en la micro. En la casa le preguntan qué dijo el médico, y se da cuenta de que no se acuerda bien. En Chile, 64 de cada 100 personas dicen tener al menos una enfermedad crónica. Algunas apenas se notan. Otras, como un cáncer, un infarto o el VIH, obligan a aprender de nuevo casi todo: los horarios, el trabajo, a quién contarle.</p>
+  <p class="entrada">Un tratamiento puede durar años, y lo que más se nota en ese tiempo suele ser un favor concreto. En 122 estudios, la ayuda práctica fue el apoyo más ligado a seguir bien las indicaciones. Llevar a alguien a su control, pasar a la farmacia o cubrirle el turno está en manos de un hermano, de la vecina que tiene auto o del compañero de al lado. ¿Quién de los que conoces tiene hora al médico este mes?</p>
+  <p class="ir"><a href="#p3"><span class="ir-txt"><em>Esto me importa.</em><b>¿Qué puedo hacer?</b></span><span class="ir-flecha" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 5v14M6 13l6 6 6-6"/></svg></span></a></p>
+</div>
+<figure class="foto"><img src="https://images.unsplash.com/photo-1620665482975-7c093e11a3a8?w=1800&q=72&auto=format&fit=crop" style="object-position:55% 45%" alt="Una mujer joven y una mayor se abrazan con las frentes juntas, al aire libre"><figcaption>En Chile, 64 de cada 100 personas dicen tener al menos una enfermedad crónica.</figcaption></figure>
+<div class="col">
+  <nav class="relacionados" aria-label="Desafíos relacionados"><p>Desafíos relacionados</p><ul><li><a href="redes-de-cuidado.html">Redes de cuidado</a></li><li><a href="cuidar-a-quien-cuida.html">Cuidar a quien cuida</a></li><li><a href="estigma.html">Salud mental: hablar y acompañar</a></li><li><a href="ninos-hospitalizados.html">Niños hospitalizados</a></li><li><a href="duelo.html">Duelo y fin de la vida</a></li><li><a href="buen-trato.html">Buen trato en el trabajo</a></li></ul></nav>
+  <nav class="indice" aria-label="En este desafío"><p>En este desafío</p><ol>
+    <li><a href="#p1">Lo que está pasando</a></li>
+    <li><a href="#p2">Por qué también es asunto tuyo</a></li>
+    <li><a href="#p3">Cómo hacerse cargo</a></li>
+    <li><a href="#p7">Organizaciones que trabajan en esto</a></li>
+    <li><a href="#p4">Lo que muestra la evidencia</a></li>
+    <li><a href="#p5">Lo que todavía no sabemos</a></li>
+    <li><a href="#p6">Para profundizar</a></li>
+  </ol></nav>
+  <section class="parte" id="p1">
+    <h2><span class="n">1</span>Lo que está pasando</h2>
+    <p>Hay enfermedades que duran una semana y otras que se quedan. Las segundas traen controles, remedios y exámenes, y también preguntas que no son médicas: a quién contarle, qué pasará con el trabajo, quién puede ir contigo. En Chile, 64 de cada 100 personas dicen tener al menos una enfermedad crónica, y 40 de cada 100 tienen dos o más.<sup><a href="#n1">1</a></sup> En esa lista hay males que apenas molestan y otros que cambian la vida. Esta página trata de los que la cambian, en adultos: un cáncer, un infarto, un ataque cerebral, la diabetes, la falla de los riñones, el VIH.</p>
+    <aside class="puerta"><p>Cuando el enfermo es un niño, la vida de toda la casa se organiza de otra manera: los hermanos, el colegio, los viajes.</p><a href="ninos-hospitalizados.html" data-desafio="ninos-hospitalizados">Ver Niños hospitalizados <i aria-hidden="true">›</i></a></aside>
+    <h3>Recibir el diagnóstico</h3>
+    <p>Lo primero que se pierde es la explicación. Según una revisión de estudios, los pacientes olvidan de inmediato entre el 40 y el 80% de lo que les dice el equipo de salud, y casi la mitad de lo que recuerdan está equivocado.<sup><a href="#n2">2</a></sup> Es comprensible: después de oír la palabra «cáncer» cuesta poner atención a lo demás. Por eso importa tanto quién está sentado al lado.</p>
+    <p>También se resiente el ánimo. En una encuesta hecha en 60 países, entre 9 y 23 de cada 100 personas con una enfermedad crónica tenían además depresión. Entre quienes no tenían ninguna eran 3.<sup><a href="#n3">3</a></sup> En Chile, las mujeres con dos o más enfermedades presentan depresión unas cuatro veces más a menudo, y los hombres, entre dos y tres veces más.<sup><a href="#n4">4</a></sup> La relación va en los dos sentidos: la enfermedad desanima, y estar deprimido hace más difícil cuidarse.</p>
+    <p>Alrededor, muchos no saben qué decir y se alejan, o cambian de tema. Quienes sienten que no pueden hablar de su cáncer con los demás viven con más angustia, sobre todo al comienzo.<sup><a href="#n5">5</a></sup></p>
+    <aside class="puerta"><p>La tristeza que acompaña a una enfermedad también se trata, y hablar de ella es un buen comienzo.</p><a href="estigma.html" data-desafio="estigma">Ver Salud mental: hablar y acompañar <i aria-hidden="true">›</i></a></aside>
+    <h3>Seguir el tratamiento</h3>
+    <p>Tomar un remedio durante una semana es fácil. Hacerlo todos los días, por años, es otra cosa. La Organización Mundial de la Salud estimó que, en los países desarrollados, cerca de la mitad de las personas con una enfermedad crónica sigue bien su tratamiento, y en los demás, menos.<sup><a href="#n6">6</a></sup> La misma organización advierte que se suele culpar al paciente, cuando también influye mucho la forma en que se le atiende.<sup><a href="#n7">7</a></sup></p>
+    <p>En Chile, cerca de la mitad de las personas con diabetes tiene el azúcar controlada. Con la presión alta, la proporción baja a una de cada tres.<sup><a href="#n8">8</a></sup> Las dos enfermedades casi no duelen, y dañan en silencio: son las principales causas por las que alguien llega a diálisis.<sup><a href="#n9">9</a></sup> En un estudio con 992 pacientes de consultorios, seguían peor su tratamiento los que estaban más estresados o decaídos, los que tenían menos ingresos y los que contaban con menos apoyo de otras personas.<sup><a href="#n10">10</a></sup></p>
+    <aside class="puerta"><p>Un tratamiento largo cansa también a quien acompaña. Repartir los días entre varios permite que dure.</p><a href="redes-de-cuidado.html" data-desafio="redes-de-cuidado">Ver Redes de cuidado <i aria-hidden="true">›</i></a></aside>
+    <h3>Cáncer en adultos</h3>
+    <p>Se estima que en Chile unas 60 mil personas reciben un diagnóstico de cáncer cada año. Los más frecuentes son el de próstata, el de colon y recto, el de estómago y el de mama. Y cerca de 173 mil personas viven hoy con un cáncer diagnosticado en los últimos cinco años.<sup><a href="#n11">11</a></sup> Trabajan, crían hijos, hacen la fila del banco. Es probable que conozcas a alguna.</p>
+    <p>Encontrarlo antes cambia el resultado. En seis hospitales públicos, cinco años después del diagnóstico seguían vivas 93 de cada 100 mujeres con cáncer de mama en la primera etapa, y 27 de cada 100 en la última.<sup><a href="#n12">12</a></sup> Son mujeres atendidas entre 2000 y 2010, y los tratamientos han cambiado desde entonces. La diferencia, con todo, muestra lo que vale un examen a tiempo. En 2022, una de cada tres mujeres de 50 a 69 años no se había hecho una mamografía en los tres años anteriores.<sup><a href="#n13">13</a></sup></p>
+    <p>El camino también puede ser solitario. En un estudio con pacientes chilenos de cáncer de pulmón, a los hombres solía acompañarlos una mujer: la esposa, una hija, una nieta. Las mujeres, en cambio, empezaban solas.<sup><a href="#n14">14</a></sup> Y cuando el tratamiento termina quedan asuntos pendientes. Veinte mujeres que tuvieron cáncer de mama contaron que les faltaba información, rehabilitación y apoyo para su salud mental.<sup><a href="#n15">15</a></sup></p>
+    <aside class="puerta"><p>A veces la enfermedad no tiene cura. Conversar de eso a tiempo ayuda al que se va y a los que se quedan.</p><a href="duelo.html" data-desafio="duelo">Ver Duelo y fin de la vida <i aria-hidden="true">›</i></a></aside>
+    <h3>VIH: tratamiento y estigma</h3>
+    <p>El VIH ya no es lo que era en los años noventa. Con tratamiento es una enfermedad crónica, y permite una vida larga y saludable.<sup><a href="#n16">16</a></sup> Quien toma sus remedios y mantiene el virus en un nivel indetectable no lo transmite por vía sexual: el riesgo es cero.<sup><a href="#n17">17</a></sup> Un beso, un abrazo o un vaso compartido nunca lo han transmitido.<sup><a href="#n16">16</a></sup></p>
+    <p>En Chile viven con VIH unas 93 mil personas. Casi todas lo saben, y a casi todas las que se tratan les funciona. El vacío está en el medio: una de cada cinco personas que conocen su diagnóstico no está en tratamiento.<sup><a href="#n18">18</a></sup></p>
+    <div class="grafico" role="img" aria-label="De cada 100 personas que viven con VIH en Chile, en 2025: 94 conocen su diagnóstico, 73 están en tratamiento y 69 tienen el virus controlado">
+      <h3>De cada 100 personas que viven con VIH en Chile</h3>
+      <div class="barras tres">
+        <div><b>94</b><span style="height:100%"></span><i>Lo saben</i></div>
+        <div><b>73</b><span style="height:77.7%"></span><i>Se tratan</i></div>
+        <div><b>69</b><span style="height:73.4%"></span><i>Virus controlado</i></div>
+      </div>
+      <small>Estimaciones de ONUSIDA para 2025, publicadas por la Organización Mundial de la Salud.<sup><a href="#n18">18</a></sup></small>
+    </div>
+    <p>Once hombres jóvenes entrevistados en Chile hablaron de soledad, de malos tratos y de lo que les habría servido el apoyo de alguien que ya lo hubiera vivido.<sup><a href="#n19">19</a></sup> Lo que se sabe de otros países es que, donde hay más rechazo, las personas llegan más tarde a atenderse<sup><a href="#n20">20</a></sup> y tienden a seguir peor su tratamiento.<sup><a href="#n21">21</a></sup> Aquí el rechazo ha bajado. En 1990, 41 de cada 100 encuestados decían que no querrían de vecina a una persona con sida.<sup><a href="#n22">22</a></sup> En 2018 eran 14.<sup><a href="#n23">23</a></sup></p>
+    <p>El examen es confidencial y voluntario. Salvo en las Fuerzas Armadas y de Orden, está prohibido pedirlo para contratar a alguien o mantenerlo en su trabajo.<sup><a href="#n24">24</a></sup> También hay un autotest gratuito, que no pide orden médica.<sup><a href="#n25">25</a></sup> En Fonasa, el tratamiento no tiene costo para el paciente.<sup><a href="#n26">26</a></sup></p>
+    <h3>El trabajo durante y después de la enfermedad</h3>
+    <p>Volver al trabajo es, para muchos, señal de que la vida sigue. En una revisión de 64 estudios de distintos países, volvieron cerca de seis de cada diez personas que tuvieron cáncer, después de unos cinco meses fuera.<sup><a href="#n27">27</a></sup> En Chile casi no se ha medido. Quince mujeres que volvieron después de un cáncer de mama contaron que ayudaba una relación cercana con la jefatura, y que lo más difícil eran los cambios del cuerpo y sentir lejos al empleador. Todas tuvieron que acomodar sus tareas con las horas médicas.<sup><a href="#n28">28</a></sup></p>
+    <p>Algunas cosas ya están en la ley. Nadie puede ser discriminado en su trabajo por estar enfermo, ni se le puede exigir que no haya tenido cáncer para contratarlo o ascenderlo. Y el empleador debe guardar reserva de lo que sepa sobre la salud de sus trabajadores.<sup><a href="#n29">29</a></sup> El permiso legal para exámenes, en cambio, es de medio día al año y para exámenes preventivos.<sup><a href="#n30">30</a></sup> Los controles de un tratamiento largo muchas veces dependen de un acuerdo, y de que alguien cubra el turno.</p>
+    <aside class="puerta"><p>Un equipo que se trata bien está mejor preparado para el día en que uno de ellos se enferme.</p><a href="buen-trato.html" data-desafio="buen-trato-trabajo">Ver Buen trato en el trabajo <i aria-hidden="true">›</i></a></aside>
+    <h3>Enfermarse con menos recursos</h3>
+    <p>La diabetes es más común en los hogares de menores ingresos: la tienen 14 de cada 100 personas, frente a 9 en los de mayores ingresos. También se complica más.<sup><a href="#n31">31</a></sup> La diferencia no parece estar en las ganas de cuidarse. Entre quienes tienen diabetes, los de menores ingresos van a sus controles tanto como el resto.<sup><a href="#n31">31</a></sup></p>
+    <p>Lo que cambia es lo difícil que resulta. A 17 de cada 100 personas del grupo de menores ingresos les costó llegar a la consulta la última vez que se atendieron. En el de mayores ingresos fueron 5.<sup><a href="#n32">32</a></sup></p>
+    <div class="grafico" role="img" aria-label="Personas que tuvieron problemas para llegar a la consulta, el hospital o el consultorio, según los ingresos de su hogar, Chile 2022: 16,9% en el 20% de menores ingresos; 11,4% en el grupo del medio; 5,1% en el 20% de mayores ingresos">
+      <h3>Personas a las que les costó llegar a la consulta, según los ingresos de su hogar</h3>
+      <div class="barras tres">
+        <div><b>5%</b><span style="height:30.2%"></span><i>Mayores ingresos</i></div>
+        <div><b>11%</b><span style="height:67.5%"></span><i>Grupo del medio</i></div>
+        <div><b>17%</b><span style="height:100%"></span><i>Menores ingresos</i></div>
+      </div>
+      <small>Personas atendidas por una enfermedad o un accidente en los tres meses anteriores. Encuesta Casen 2022.<sup><a href="#n32">32</a></sup></small>
+    </div>
+    <p>La mamografía muestra algo parecido. Es gratuita en los consultorios, y aun así las mujeres de menores ingresos se la hacen menos.<sup><a href="#n33">33</a></sup> Después de un infarto, quienes no pudieron estudiar murieron más en los años siguientes que quienes tenían estudios superiores, incluso al comparar personas de la misma edad y con los mismos tratamientos.<sup><a href="#n34">34</a></sup> Un vecino con auto o alguien que se quede con los niños no borra esa diferencia, pero puede resolver el control de este mes.</p>
+  </section>
+</div>
+<section class="parte tuyo" id="p2">
+  <div class="col">
+    <h2><span class="n">2</span>Por qué también es asunto tuyo</h2>
+    <p>La salud se siente como algo propio, casi privado, hasta que falla. Ese día descubrimos cuánto dependía de otros. De quien se sentó al lado cuando el médico habló demasiado rápido. Del amigo que siguió llamando cuando ya no había novedades que contar. De la compañera que dijo «anda, yo cubro» y no preguntó adónde íbamos. También puede pasar lo contrario: una broma sobre una enfermedad, dicha al pasar en un almuerzo, le enseña a alguien de esa mesa que es mejor callar, y quizás no volver a su control. Tú no elegiste que esa persona se enfermara, y tampoco puedes sanarla. Pero eres parte del lugar donde vive con eso: su familia, su cuadra, su turno. Hoy te toca estar sano al lado de alguien. Un día va a ser al revés, y vas a esperar que esa costumbre de acompañarse ya exista.</p>
+  </div>
+</section>
+<div class="col">
+  <section class="parte" id="p3">
+    <h2><span class="n">3</span>Cómo hacerse cargo</h2>
+    <p>Son tres maneras de estar. La primera es con alguien que ya conoces y puede empezar en su próximo control. La segunda ocurre en tu trabajo, tengas o no un cargo. La tercera es un compromiso de todas las semanas con personas que están en un hospital y que todavía no conoces.</p>
+    <div class="circulos">
+      <div class="circulo" id="hacer-1">
+        <p class="donde">Con alguien cercano, desde su próximo control</p>
+        <h3>Acompañar a alguien en su tratamiento</h3>
+        <p>De todas las formas de apoyo, la práctica es la que más se relaciona con seguir bien un tratamiento.<sup><a href="#n35">35</a></sup> Y entre dos se recuerda más de lo que dijo el médico.<sup><a href="#n36">36</a></sup> Sirve para un cáncer o una diabetes, y también para quien tiene VIH y dejó de ir a sus controles.</p>
+        <p><b>Pregunta y ofrece algo preciso.</b> «¿Quieres que vaya contigo el jueves?» o «paso a retirar tus remedios los lunes». Hay quien prefiere entrar solo a la consulta, y está bien.</p>
+        <p><b>Antes de entrar, pónganse de acuerdo.</b> Anoten juntos las preguntas y decidan qué harás tú. En un estudio pequeño, las personas mayores que prepararon así la visita sintieron que entendían mejor a su médico.<sup><a href="#n37">37</a></sup> Adentro, anota y deja que hable. Al salir, repasen lo escrito.</p>
+        <p><b>Si te cuenta un diagnóstico, escucha.</b> Agradécele la confianza, pregúntale quién más lo sabe y guarda el secreto.<sup><a href="#n38">38</a></sup> Contarlo le corresponde a esa persona. Si lo que tiene es VIH, sigan compartiendo la mesa y los abrazos de siempre. Para dudas existe Fonosida, 800 378 800, un teléfono gratuito y confidencial.<sup><a href="#n39">39</a></sup></p>
+        <p><b>Qué cuidar.</b> Acompañar no es vigilar. Los reproches y las peleas en la familia se relacionan con seguir peor el tratamiento.<sup><a href="#n35">35</a></sup> No le cambies remedios ni le recomiendes otros. Si lo ves muy decaído, anímalo a contárselo al equipo de salud y ofrécete para ir.</p>
+      </div>
+      <div class="circulo" id="hacer-2">
+        <p class="donde">En tu trabajo, mientras dure el tratamiento</p>
+        <h3>Hacer posible el tratamiento en tu trabajo</h3>
+        <p>En Nueva York, las mujeres con cáncer de mama que sentían que su empleador les facilitaba el tratamiento tuvieron más del doble de posibilidades de conservar su trabajo.<sup><a href="#n40">40</a></sup> Eso muestra una relación, no prueba que una cosa cause la otra. En Chile, quienes volvieron cuentan lo mismo: la cercanía ayuda.<sup><a href="#n28">28</a></sup></p>
+        <p><b>Si tienes gente a cargo.</b> Pide las fechas de los controles y ponlas en el calendario del equipo como «no disponible», sin decir el motivo. Pregúntale qué tareas le acomodan por ahora y vuelvan a conversarlo cada mes. En un estudio holandés, el apoyo de jefes y compañeros bajó en los primeros seis meses.<sup><a href="#n41">41</a></sup></p>
+        <p><b>Si no tienes un cargo.</b> Ofrécete para cubrir ese turno y organízalo con otros dos o tres compañeros. No comentes lo que sabes. Si está con licencia, un saludo se agradece; las preguntas de trabajo pueden esperar.</p>
+        <p><b>Qué cuidar.</b> La salud de una persona es información reservada, también en el grupo de WhatsApp del equipo. No preguntes el diagnóstico. Y no le quites tareas sin consultarle: que decidan por uno también molesta.</p>
+      </div>
+      <div class="circulo" id="hacer-3">
+        <p class="donde">Unas horas, un día fijo de cada semana</p>
+        <h3>Acompañar a pacientes como voluntario en un hospital</h3>
+        <p>Un voluntario preparado escucha, hace compañía y ayuda a ubicarse. En un hospital de Canadá, eso fue lo que más valoraron los pacientes con cáncer de pulmón y sus familias.<sup><a href="#n42">42</a></sup> No cura ni acorta el tratamiento, y los ensayos muestran efectos pequeños.<sup><a href="#n43">43</a></sup> <sup><a href="#n44">44</a></sup> Lo que cambia es la mañana de alguien que estaba solo.</p>
+        <p><b>Dónde.</b> En Santiago, la Fundación Oncológica tiene un voluntariado en el Instituto Nacional del Cáncer.<sup><a href="#n45">45</a></sup> En el Hospital Barros Luco hay grupos que visitan a quienes reciben quimioterapia y otro que orienta a personas mayores que van solas.<sup><a href="#n46">46</a></sup> En Puerto Montt, las Damas de Gris acompañan a pacientes en diálisis y Manos Guías orienta a quienes llegan.<sup><a href="#n47">47</a></sup> La Corporación Nacional del Cáncer dice tener Damas de Verde en 36 hospitales del país.<sup><a href="#n48">48</a></sup> Pregunta en la oficina de informaciones del más cercano.</p>
+        <p><b>Antes de partir.</b> Pregunta qué día te esperan, si hay una preparación y a quién recurrir cuando una visita te deje triste. Elige un horario que puedas sostener por un año.</p>
+        <p><b>Qué cuidar.</b> No des consejos médicos ni cuentes afuera lo que viste. Si estás resfriado, avisa y no vayas. Si tuviste la misma enfermedad, tu experiencia vale mucho; cuéntala cuando te la pidan.</p>
+      </div>
+    </div>
+  </section>
+  <section class="parte" id="p7">
+    <h2><span class="n">4</span>Organizaciones que trabajan en esto</h2>
+    <p>Hay personas que ya están trabajando en esto. Conoce lo que hacen y, si quieres hacer más, súmate.</p>
+    <div class="orgs">
+      <a href="https://fundacionsavia.cl"><img src="https://www.google.com/s2/favicons?domain=fundacionsavia.cl&sz=64" alt=""><div><h3>Fundación Savia</h3><p>Acompaña a personas con VIH desde el diagnóstico y durante el tratamiento.</p><span>fundacionsavia.cl</span></div></a>
+      <a href="https://ahfchile.cl"><img src="https://www.google.com/s2/favicons?domain=ahfchile.cl&sz=64" alt=""><div><h3>AHF Chile</h3><p>Hace el examen de VIH en forma gratuita y ayuda a llegar al tratamiento.</p><span>ahfchile.cl</span></div></a>
+      <a href="https://conac.cl"><img src="https://www.google.com/s2/favicons?domain=conac.cl&sz=64" alt=""><div><h3>Corporación Nacional del Cáncer</h3><p>Educa, atiende a pacientes con cáncer y tiene casas de acogida. Sus voluntarias, las Damas de Verde, están en 36 hospitales.</p><span>conac.cl</span></div></a>
+      <a href="https://corporacionyomujer.cl"><img src="https://www.google.com/s2/favicons?domain=corporacionyomujer.cl&sz=64" alt=""><div><h3>Corporación Yo Mujer</h3><p>Da información, apoyo psicológico y talleres a mujeres con cáncer de mama, y les presta pelucas.</p><span>corporacionyomujer.cl</span></div></a>
+      <a href="https://maxi-vida.cl"><img src="https://www.google.com/s2/favicons?domain=maxi-vida.cl&sz=64" alt=""><div><h3>Corporación Maxi-Vida</h3><p>Reúne a pacientes con leucemia y otros cánceres de la sangre, y a sus familias. Recibe voluntarios.</p><span>maxi-vida.cl</span></div></a>
+      <a href="https://adich.cl"><img src="https://www.google.com/s2/favicons?domain=adich.cl&sz=64" alt=""><div><h3>Asociación de Diabéticos de Chile</h3><p>Enseña a vivir con diabetes y apoya a la familia.</p><span>adich.cl</span></div></a>
+      <a href="https://asodi.cl"><img src="https://www.google.com/s2/favicons?domain=asodi.cl&sz=64" alt=""><div><h3>Asociación de Dializados y Trasplantados de Chile</h3><p>Atiende a personas con enfermedad renal y las acompaña a ellas y a sus familias.</p><span>asodi.cl</span></div></a>
+      <a href="https://fundacionpuntoseguido.cl"><img src="https://www.google.com/s2/favicons?domain=fundacionpuntoseguido.cl&sz=64" alt=""><div><h3>Fundación Punto Seguido</h3><p>Tiene grupos de apoyo para personas que tuvieron un ataque cerebral y para quienes las cuidan.</p><span>fundacionpuntoseguido.cl</span></div></a>
+      <a href="https://www.parkinson.cl"><img src="https://www.google.com/s2/favicons?domain=parkinson.cl&sz=64" alt=""><div><h3>Liga Chilena contra el Mal de Parkinson</h3><p>Reúne a personas con párkinson y a sus familias, con terapias y actividades.</p><span>parkinson.cl</span></div></a>
+    </div>
+  </section>
+  <section class="parte" id="p4">
+    <h2><span class="n">5</span>Lo que muestra la evidencia</h2>
+    <h3>La ayuda práctica es la que más pesa</h3>
+    <p>Una investigadora reunió 122 estudios sobre apoyo y tratamiento. La ayuda práctica fue la que tuvo la relación más fuerte con seguir las indicaciones, por encima de otras formas de apoyo.<sup><a href="#n35">35</a></sup> En personas con presión alta se vio algo parecido: contaba lo que los demás hacían por ellas, y no solo tener gente alrededor.<sup><a href="#n49">49</a></sup> Son asociaciones. No prueban que una cosa cause la otra.</p>
+    <h3>Incluir a la familia mejora un poco la salud</h3>
+    <p>Aquí sí hay ensayos. En 52 de ellos, con cerca de 9 mil pacientes, los programas que sumaban a la familia mejoraron algo la salud física y el ánimo del enfermo, y también la salud de los familiares. Los efectos no fueron grandes, pero duraron.<sup><a href="#n50">50</a></sup> En enfermedades del corazón el resultado es menos claro: una revisión de 54 ensayos no encontró un efecto seguro sobre la vida de los pacientes.<sup><a href="#n51">51</a></sup> Casi todos eran programas guiados por profesionales, así que vale la pena preguntarle al equipo de salud cómo participar.</p>
+    <h3>Vigilar no da resultado</h3>
+    <p>Con la tuberculosis se probó durante años que alguien mirara al paciente tomarse cada pastilla. No mejoró mayormente la curación.<sup><a href="#n52">52</a></sup> Con el VIH, un ensayo en Sudáfrica entrenó a una persona elegida por el paciente para supervisar parte de las dosis, y el virus se controló casi igual que sin ella.<sup><a href="#n53">53</a></sup> En la diabetes, los familiares que insisten o discuten pueden terminar quitándole confianza a quien quieren ayudar.<sup><a href="#n54">54</a></sup></p>
+    <h3>Entre dos se recuerda más</h3>
+    <p>En una investigación con pacientes mayores con cáncer, lo que recordaban juntos el paciente y su acompañante superaba lo que recordaba cada uno.<sup><a href="#n36">36</a></sup> En otra, con 12 mil personas mayores de Estados Unidos, quienes iban acompañados quedaban algo más conformes con la información, sobre todo si el acompañante anotaba y preguntaba.<sup><a href="#n55">55</a></sup> Ninguno midió si después estaban más sanos.</p>
+    <h3>Los consejos que nadie pidió molestan</h3>
+    <p>A 59 personas hospitalizadas por el corazón les preguntaron qué ayuda no les había servido. Hablaron de demasiadas llamadas, de familiares más angustiados que ellas, de consejos que no habían pedido y de gente que tomaba el control. «Me puedes apoyar sin decir nada», resumió una.<sup><a href="#n56">56</a></sup></p>
+    <h3>Con el virus indetectable no hay contagio sexual</h3>
+    <p>Un estudio europeo siguió a 782 parejas de hombres en que uno tenía VIH y estaba en tratamiento. Tuvieron relaciones sin condón más de 76 mil veces, y no hubo ningún contagio dentro de la pareja.<sup><a href="#n57">57</a></sup> Otro, con parejas heterosexuales y de hombres, había llegado a lo mismo.<sup><a href="#n58">58</a></sup> El tratamiento cuida a quien lo toma y también a su pareja.</p>
+    <h3>El rechazo al VIH puede bajar</h3>
+    <p>Los programas que informan y acercan a las personas mejoran el conocimiento y las actitudes, en medida pequeña.<sup><a href="#n59">59</a></sup> Y en 26 países de África, quienes conocen a alguien con VIH ponen menos distancia.<sup><a href="#n60">60</a></sup></p>
+    <h3>El trabajo influye, aunque falta medirlo mejor</h3>
+    <p>La flexibilidad y los ajustes del empleador aparecen, estudio tras estudio, junto a una mayor probabilidad de volver.<sup><a href="#n27">27</a></sup> El apoyo de jefes y compañeros se relaciona también con trabajar mejor después del regreso.<sup><a href="#n61">61</a></sup> Cuando se ha probado en ensayos, en cambio, el único hecho con personas con cáncer no mostró un beneficio claro.<sup><a href="#n62">62</a></sup> Todavía son muy pocos para dar por cerrada la pregunta.</p>
+  </section>
+  <section class="parte" id="p5">
+    <h2><span class="n">6</span>Lo que todavía no sabemos</h2>
+    <p>No encontramos ningún ensayo sobre un amigo o un vecino que ayude por su cuenta. Casi todo lo que se ha probado son programas con preparación y apoyo de profesionales. Tampoco hay estudios chilenos que midan qué cambia con un voluntario en un hospital, ni cuántas personas vuelven a trabajar después de un infarto o de un ataque cerebral.</p>
+    <p>Chile no tiene un registro de cáncer que cubra todo el país, y por eso las cifras de casos son estimaciones. No hallamos un dato nacional sobre cuántos se descubren tarde. Sobre el VIH falta una encuesta que pregunte a quienes lo tienen cómo los han tratado, y un estudio que explique por qué algunos no están en tratamiento. Tampoco está claro si con menos recursos el diagnóstico llega más tarde: el único estudio directo que encontramos incluyó a 343 pacientes y su resultado es frágil.<sup><a href="#n63">63</a></sup></p>
+    <div class="nosabe"><p>Aun así, lo que se sabe alcanza para actuar. La gente olvida buena parte de lo que oye en una consulta, y tú puedes anotarlo. A muchos les cuesta llegar, y tú puedes llevarlos. Un turno se cubre con un par de mensajes. Nada de eso necesita esperar a que aparezca el dato que falta.</p></div>
+  </section>
+  <section class="parte profundizar" id="p6">
+    <h2>Para profundizar</h2>
+    <h3 class="sub">Charlas</h3>
+    <div class="recurso"><div class="video"><iframe src="https://embed.ted.com/talks/lang/es/mariela_michelena_como_acompanar_a_una_mujer_con_cancer" title="¿Cómo acompañar a una mujer con cáncer?" loading="lazy" allow="autoplay; fullscreen; encrypted-media" allowfullscreen></iframe></div><p class="tipo">TEDx · 11 min · en español</p><h3><a href="https://www.ted.com/talks/mariela_michelena_como_acompanar_a_una_mujer_con_cancer">¿Cómo acompañar a una mujer con cáncer?</a></h3><p class="autor">Mariela Michelena, TEDxSandySpringsWomen</p><p class="r">Tuvo cáncer de mama y cuenta qué le sirvió: que sus amigas se turnaran, que le dijeran que pensaban en ella. También lo que no, como que la llamaran valiente. Escúchala antes de tu próxima visita, porque da frases que puedes usar.</p></div>
+    <div class="recurso"><div class="video"><iframe src="https://embed.ted.com/talks/lang/es/suleika_jaouad_what_almost_dying_taught_me_about_living" title="Lo que casi morir me enseñó sobre el vivir" loading="lazy" allow="autoplay; fullscreen; encrypted-media" allowfullscreen></iframe></div><p class="tipo">TED · 17 min · subtítulos en español</p><h3><a href="https://www.ted.com/talks/suleika_jaouad_what_almost_dying_taught_me_about_living">Lo que casi morir me enseñó sobre el vivir</a></h3><p class="autor">Suleika Jaouad</p><p class="r">Tuvo leucemia a los 22 años, y dice que lo más difícil empezó cuando terminó el tratamiento. Sirve para no soltar a alguien el día en que le dan el alta, que es cuando muchos dejan de llamar.</p></div>
+    <div class="recurso"><div class="video"><iframe src="https://embed.ted.com/talks/lang/es/arik_hartmann_our_treatment_of_hiv_has_advanced_why_hasn_t_the_stigma_changed" title="El tratamiento del VIH ha progresado. ¿Por qué nuestro estigma no?" loading="lazy" allow="autoplay; fullscreen; encrypted-media" allowfullscreen></iframe></div><p class="tipo">TED · 17 min · subtítulos en español</p><h3><a href="https://www.ted.com/talks/arik_hartmann_our_treatment_of_hiv_has_advanced_why_hasn_t_the_stigma_changed">El tratamiento del VIH ha progresado. ¿Por qué nuestro estigma no?</a></h3><p class="autor">Arik Hartmann</p><p class="r">Supo que tenía VIH cuando estaba en la universidad, y sus compañeros de casa le pidieron que se fuera. Explica con calma qué significa «indetectable». Ayuda a responder bien si un día alguien te lo cuenta a ti.</p></div>
+    <h3 class="sub">Libros</h3>
+    <div class="recurso lectura"><span class="mini tipo-txt" style="background:#2459C4">Urano<small>2023</small></span><div><p class="tipo">Memorias · Urano, 2023</p><h3>Entre dos reinos</h3><p class="autor">Suleika Jaouad</p><p class="r">La autora de la segunda charla cuenta su enfermedad y el largo camino de vuelta a la vida de antes, que ya no era la misma.<sup><a href="#n64">64</a></sup> Léelo si alguien cercano terminó su tratamiento y no entiendes por qué sigue cansado o distante.</p></div></div>
+    <div class="recurso lectura"><span class="mini tipo-txt" style="background:#B8321D">Random House<small>2017</small></span><div><p class="tipo">Novela · Literatura Random House, 2017</p><h3>Sangre en el ojo</h3><p class="autor">Lina Meruane</p><p class="r">Una escritora chilena pierde la vista, y todo cambia con su pareja y su familia.<sup><a href="#n65">65</a></sup> Es una novela dura, que no busca consolar. Muestra desde adentro lo difícil que es necesitar ayuda, y eso enseña a ofrecerla mejor.</p></div></div>
+    <h3 class="sub">Guías</h3>
+    <div class="recurso lectura"><a class="mini tipo-txt" style="background:#123F2B" href="https://medlineplus.gov/spanish/ency/patientinstructions/000602.htm">MedlinePlus</a><div><p class="tipo">Guía en línea · gratuita · Estados Unidos, en español</p><h3><a href="https://medlineplus.gov/spanish/ency/patientinstructions/000602.htm">Comunicarse con los demás cuando se tiene una enfermedad crónica</a></h3><p class="autor">Biblioteca Nacional de Medicina de Estados Unidos</p><p class="r">Sirve para cualquier enfermedad. Explica cómo contarlo y cómo hacer una lista de personas a quienes pedir ayuda. Mándasela a quien acaba de recibir un diagnóstico, y ofrécete para estar en esa lista.</p></div></div>
+    <div class="recurso lectura"><a class="mini tipo-txt" style="background:#7A4B00" href="https://teacompanamosenelcancer.cl/content/uploads/2022/11/laboratorio-chile-libro-te-acompanamos-en-el-cancer.pdf">Te acompañamos<small>2021</small></a><div><p class="tipo">Libro · gratuito · Chile · PDF</p><h3><a href="https://teacompanamosenelcancer.cl/content/uploads/2022/11/laboratorio-chile-libro-te-acompanamos-en-el-cancer.pdf">Te acompañamos en el camino junto al cáncer</a></h3><p class="autor">Daniela Rojas e Isabel Valles, psicooncólogas</p><p class="r">Recorre el diagnóstico, la pareja, los hijos y la vida después. Lo auspicia un laboratorio. El capítulo sobre la red de apoyo dice qué preguntar y qué evitar cuando quieres ayudar.</p></div></div>
+    <div class="recurso lectura"><a class="mini tipo-txt" style="background:#5B2A6E" href="https://fundacionsavia.cl/wp-content/uploads/2026/12/Manual-2026-version-final.pdf">Fundación Savia<small>2026</small></a><div><p class="tipo">Manual · gratuito · Chile · PDF</p><h3><a href="https://fundacionsavia.cl/wp-content/uploads/2026/12/Manual-2026-version-final.pdf">Manual sobre adherencia a las terapias antirretrovirales para VIH y sida</a></h3><p class="autor">Fundación Savia</p><p class="r">Está escrito para quienes acompañan. Habla de las primeras reacciones ante el diagnóstico, del miedo al rechazo y de cómo conversar. Te sirve si alguien cercano dejó su tratamiento y no sabes por dónde empezar.</p></div></div>
+  </section>
+  <section class="notas" id="notas">
+    <h2>Notas y fuentes</h2>
+    <ol>
+      <li id="n1">Ministerio de Salud, <a href="https://www.minsal.cl/?p=127889">Encuesta de Calidad de Vida y Salud 2023-2024, principales resultados</a> (2025). 16.590 personas entrevistadas. Es lo que cada una declaró, e incluye problemas de salud mental.</li>
+      <li id="n2">R. Kessels, <a href="https://doi.org/10.1177/014107680309600504">«Patients’ memory for medical information»</a>, <i>Journal of the Royal Society of Medicine</i> (2003).</li>
+      <li id="n3">S. Moussavi y otros, <a href="https://doi.org/10.1016/S0140-6736(07)61415-9">«Depression, chronic diseases, and decrements in health»</a>, <i>The Lancet</i> (2007). 245.404 personas.</li>
+      <li id="n4">G. Nazar y otros, <a href="https://doi.org/10.4067/s0034-98872021001001430">«Factores asociados a depresión en población chilena»</a>, <i>Revista Médica de Chile</i> (2021). Con datos de la Encuesta Nacional de Salud 2016-2017, 5.291 participantes.</li>
+      <li id="n5">R. Adams y otros, <a href="https://doi.org/10.1007/s10865-014-9601-6">«A meta-analysis of the relationship between social constraints and distress in cancer patients»</a>, <i>Journal of Behavioral Medicine</i> (2015). 30 estudios.</li>
+      <li id="n6">Organización Mundial de la Salud, <a href="https://www.paho.org/sites/default/files/WHO-Adherence-Long-Term-Therapies-Eng-2003.pdf">Adherence to Long-Term Therapies: Evidence for Action</a> (2003). Es una estimación. Otra revisión, que incluye tratamientos de todo tipo, encontró que no los seguía bien una de cada cuatro personas.</li>
+      <li id="n7">Organización Mundial de la Salud, <a href="https://www.who.int/news/item/01-07-2003-failure-to-take-prescribed-medicine-for-chronic-diseases-is-a-massive-world-wide-problem">«Failure to take prescribed medicine for chronic diseases is a massive, world-wide problem»</a> (2003).</li>
+      <li id="n8">I. Matute y C. Castillo-Laborde, <a href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10861056/">«Prescription drug coverage and effective coverage of three chronic conditions of high prevalence in Chile»</a>, <i>PLOS ONE</i> (2024). Encuesta Nacional de Salud 2016-2017: 54,2% en diabetes y 33,3% en hipertensión, contando a quienes no saben que la tienen.</li>
+      <li id="n9">Ministerio de Salud, <a href="https://diprece.minsal.cl/garantias-explicitas-en-salud-auge-o-ges/guias-de-practica-clinica/hemodialisis/descripcion-y-epidemiologia/">Guía de práctica clínica de hemodiálisis: descripción y epidemiología</a> (revisado en diciembre de 2026).</li>
+      <li id="n10">D. Sandoval y otros, <a href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6077571/">«Clinical, Socioeconomic, and Psychosocial Factors Associated with Blood Pressure Control and Adherence»</a>, <i>International Journal of Hypertension</i> (2018). Personas con hipertensión.</li>
+      <li id="n11">Agencia Internacional para la Investigación del Cáncer, <a href="https://gco.iarc.who.int/media/globocan/factsheets/populations/152-chile-fact-sheet.pdf">Global Cancer Observatory: ficha de Chile</a> (estimaciones para 2024). 59.887 casos nuevos, de todas las edades.</li>
+      <li id="n12">C. del Castillo y otros, <a href="https://doi.org/10.4067/s0034-98872017001201507">«Impacto de la implementación de las Garantías Explícitas en Salud en el tratamiento del cáncer de mama»</a>, <i>Revista Médica de Chile</i> (2017). 5.119 fichas clínicas.</li>
+      <li id="n13">C. Guerrero-Nancuante y otros, <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11795099/">«Socioeconomic position and breast cancer screening use in Chile»</a>, <i>Preventive Medicine Reports</i> (2025). Encuesta Casen 2022, 26.337 mujeres. El 66,9% se la había hecho.</li>
+      <li id="n14">C. Campaña y otros, <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10468573/">«“Healthcare should be the same for everyone”»</a>, <i>Frontiers in Public Health</i> (2023). 27 entrevistas, 18 de ellas a pacientes.</li>
+      <li id="n15">F. Vezzani y otros, <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12349065/">«Unmet supportive care needs of young women with breast cancer in Chile»</a>, <i>PLOS ONE</i> (2025). Mujeres diagnosticadas antes de los 45 años.</li>
+      <li id="n16">Organización Mundial de la Salud, <a href="https://www.who.int/es/news-room/fact-sheets/detail/hiv-aids">VIH y sida: datos y cifras</a> (revisado en diciembre de 2026).</li>
+      <li id="n17">Organización Mundial de la Salud, <a href="https://www.who.int/publications/i/item/9789240055179">The role of HIV viral suppression in improving individual health and reducing transmission</a> (2023). Vale mientras se siga el tratamiento.</li>
+      <li id="n18">Organización Mundial de la Salud, <a href="https://www.who.int/data/gho/data/themes/hiv-aids">Observatorio Mundial de la Salud: VIH</a> (estimaciones de ONUSIDA para 2025). De quienes conocen su diagnóstico, el 78% está en tratamiento; de quienes se tratan, el 95% tiene el virus controlado.</li>
+      <li id="n19">M. Calderón Silva y otros, <a href="https://doi.org/10.3390/ijerph20176700">«Learning to Live with HIV: The Experience of a Group of Young Chilean Men»</a>, <i>International Journal of Environmental Research and Public Health</i> (2023).</li>
+      <li id="n20">H. Gesesew y otros, <a href="https://doi.org/10.1371/journal.pone.0173928">«Significant association between perceived HIV related stigma and late presentation for HIV/AIDS care»</a>, <i>PLOS ONE</i> (2017). 10 estudios en países de ingresos bajos y medios; la mitad no encontró relación.</li>
+      <li id="n21">S. Rueda y otros, <a href="https://doi.org/10.1136/bmjopen-2016-011453">«Examining the associations between HIV-related stigma and health outcomes»</a>, <i>BMJ Open</i> (2016). 64 estudios. Muestra una asociación.</li>
+      <li id="n22">Encuesta Mundial de Valores, <a href="https://catalog.ihsn.org/catalog/9068/variable/F1/V80?name=V78">Chile 1990: personas con sida como vecinas</a>. 611 de 1.500 personas encuestadas, sin ajustar a la población del país.</li>
+      <li id="n23">Encuesta Mundial de Valores, <a href="https://catalog.ihsn.org/catalog/11560/variable/F1/V49?name=Q20">Chile 2018: personas con sida como vecinas</a>. 142 de 1.000 personas encuestadas, sin ajustar a la población del país.</li>
+      <li id="n24">Biblioteca del Congreso Nacional, <a href="https://www.bcn.cl/leychile/navegar?idNorma=192511">Ley 19.779</a> (texto vigente). Artículos 5 y 7.</li>
+      <li id="n25">Ministerio de Salud, <a href="https://www.minsal.cl/autotest-para-vih/">Estrategia de autotest para VIH</a> (revisado en diciembre de 2026). Se entrega en consultorios, centros comunitarios y organizaciones que lo tengan disponible.</li>
+      <li id="n26">Superintendencia de Salud, <a href="https://www.superdesalud.gob.cl/orientacion-en-salud/sindrome-de-inmunodeficiencia-adquirida-vih-sida/">Garantías GES: VIH/sida</a> (revisado en diciembre de 2026). En las isapres hay un copago.</li>
+      <li id="n27">A. Mehnert, <a href="https://doi.org/10.1016/j.critrevonc.2010.01.004">«Employment and work-related issues in cancer survivors»</a>, <i>Critical Reviews in Oncology/Hematology</i> (2011). El 63,5% en promedio, con grandes diferencias entre estudios.</li>
+      <li id="n28">C. Alcaíno-Morales y otros, <a href="https://doi.org/10.1007/s00520-025-10038-2">«From treatment to return to work in Chilean breast cancer survivors: a qualitative study»</a>, <i>Supportive Care in Cancer</i> (2025).</li>
+      <li id="n29">Biblioteca del Congreso Nacional, <a href="https://www.bcn.cl/leychile/navegar?idNorma=207436">Código del Trabajo</a> (texto vigente). Artículos 2 y 154 ter.</li>
+      <li id="n30">Dirección del Trabajo, <a href="https://www.dt.gob.cl/legislacion/1611/w3-article-126680.html">Permiso para exámenes de medicina preventiva</a> (revisado en diciembre de 2026). Artículo 66 bis del Código del Trabajo.</li>
+      <li id="n31">M. Ortiz, B. Cabieses y otros, <a href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7470279/">«Disentangling socioeconomic inequalities of type 2 diabetes mellitus in Chile»</a>, <i>PLOS ONE</i> (2020). Encuesta Nacional de Salud 2016-2017, 6.233 personas. Compara el 20% de menores ingresos con el de mayores.</li>
+      <li id="n32">Ministerio de Desarrollo Social y Familia, <a href="https://observatorio.ministeriodesarrollosocial.gob.cl/storage/docs/casen/2022/Resultados_Salud_Casen2022_rev2025.pdf">Acceso a salud en la población chilena. Encuesta Casen 2022</a> (2024, revisado en 2025). 16,9% y 5,1%. Incluye a todas las personas atendidas, no solo a quienes tienen una enfermedad crónica.</li>
+      <li id="n33">Universidad de Chile, <a href="https://uchile.cl/noticias/240663/inequidades-socioeconomicas-en-acceso-a-deteccion-precoz-de-cancer-de-mama">«Inequidades socioeconómicas en acceso a detección precoz de cáncer de mama»</a> (2025). Con datos de la encuesta Casen 2022.</li>
+      <li id="n34">C. Nazzal y otros, <a href="https://repositorio.uchile.cl/handle/2250/135327?show=full">«Efecto del nivel educacional en la sobrevida posterior a un infarto agudo de miocardio»</a>, <i>Revista Médica de Chile</i> (2015). 3.636 pacientes de 16 centros.</li>
+      <li id="n35">M. R. DiMatteo, <a href="https://doi.org/10.1037/0278-6133.23.2.207">«Social support and patient adherence to medical treatment: a meta-analysis»</a>, <i>Health Psychology</i> (2004). Muestra asociaciones.</li>
+      <li id="n36">J. Jansen y otros, <a href="https://doi.org/10.1002/pon.1537">«The role of companions in aiding older cancer patients to recall medical information»</a>, <i>Psycho-Oncology</i> (2010). 100 pacientes de 65 años o más y 71 acompañantes.</li>
+      <li id="n37">J. Wolff y otros, <a href="https://doi.org/10.1111/jgs.12639">«A tool to strengthen the older patient-companion partnership in primary care»</a>, <i>Journal of the American Geriatrics Society</i> (2014). 32 pacientes con su acompañante.</li>
+      <li id="n38">HIV.gov, <a href="https://www.hiv.gov/hiv-basics/overview/making-a-difference/supporting-someone-living-with-hiv">Supporting Someone with HIV</a>. Guía del gobierno de Estados Unidos (revisado en diciembre de 2026).</li>
+      <li id="n39">Ministerio de Salud, <a href="https://www.minsal.cl/vih-sida-preguntas-frecuentes/">VIH/sida: preguntas frecuentes</a> (revisado en diciembre de 2026).</li>
+      <li id="n40">V. Blinder y otros, <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5559299/">«Women With Breast Cancer Who Work For Accommodating Employers More Likely To Retain Jobs After Treatment»</a>, <i>Health Affairs</i> (2017). 267 mujeres.</li>
+      <li id="n41">H. Dorland y otros, <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5956033">«Work functioning trajectories in cancer patients»</a>, <i>Psycho-Oncology</i> (2018).</li>
+      <li id="n42">S. Lorhan y otros, <a href="https://doi.org/10.1016/j.pec.2014.05.002">«The experience of people with lung cancer with a volunteer-based lay navigation intervention»</a>, <i>Patient Education and Counseling</i> (2014). 40 pacientes.</li>
+      <li id="n43">V. White y otros, <a href="https://doi.org/10.1002/pon.2019">«Can a tailored telephone intervention delivered by volunteers reduce the supportive care needs, anxiety and depression of people with colorectal cancer?»</a>, <i>Psycho-Oncology</i> (2012). 653 personas en Australia. No redujo la depresión; pudo aliviar algo la ansiedad.</li>
+      <li id="n44">A. Kiemen y otros, <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10374798/">«How effective is peer-to-peer support in cancer patients and survivors? A systematic review»</a>, <i>Journal of Cancer Research and Clinical Oncology</i> (2023). 18 ensayos con personas que tuvieron la misma enfermedad.</li>
+      <li id="n45">Fundación Oncológica, <a href="https://fundacioncp.cl/voluntariado/">Voluntariado oncológico</a> (revisado en diciembre de 2026).</li>
+      <li id="n46">Hospital Barros Luco Trudeau, <a href="https://www.hospitalbarrosluco.gob.cl/atencion-al-usuario-2/voluntariado/">Voluntariado</a> (revisado en diciembre de 2026).</li>
+      <li id="n47">Hospital Puerto Montt, <a href="https://hospitalpuertomontt.gob.cl/participacion-ciudadana/">Participación ciudadana y voluntariado</a> (revisado en diciembre de 2026).</li>
+      <li id="n48">Corporación Nacional del Cáncer, <a href="https://conac.cl/conac/">Quiénes somos</a> (revisado en diciembre de 2026).</li>
+      <li id="n49">M. Magrin y otros, <a href="https://doi.org/10.1007/s12160-014-9663-2">«Social support and adherence to treatment in hypertensive patients: a meta-analysis»</a>, <i>Annals of Behavioral Medicine</i> (2015).</li>
+      <li id="n50">M. Hartmann y otros, <a href="https://doi.org/10.1159/000286958">«Effects of interventions involving the family in the treatment of adult patients with chronic physical diseases»</a>, <i>Psychotherapy and Psychosomatics</i> (2010). 8.896 pacientes.</li>
+      <li id="n51">C. Purcell y otros, <a href="https://doi.org/10.1002/14651858.CD013820.pub2">«Social network interventions to support cardiac rehabilitation and secondary prevention»</a>, <i>Cochrane Database of Systematic Reviews</i> (2023). 11.445 personas.</li>
+      <li id="n52">J. Karumbi y P. Garner, <a href="https://doi.org/10.1002/14651858.CD003343.pub4">«Directly observed therapy for treating tuberculosis»</a>, <i>Cochrane Database of Systematic Reviews</i> (2015). 11 ensayos.</li>
+      <li id="n53">J. Nachega y otros, <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC2888722/">«Randomized controlled trial of trained patient-nominated treatment supporters»</a>, <i>AIDS</i> (2010). 274 personas: 72,8% y 68,4% con el virus controlado a los doce meses. Ambos grupos seguían ya muy bien el tratamiento.</li>
+      <li id="n54">L. Mayberry y C. Osborn, <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4254324/">«Family involvement is helpful and harmful to patients’ self-care and glycemic control»</a>, <i>Patient Education and Counseling</i> (2014). 192 adultos.</li>
+      <li id="n55">J. Wolff y D. Roter, <a href="https://doi.org/10.1001/archinte.168.13.1409">«Hidden in plain sight: medical visit companions as a resource for vulnerable older adults»</a>, <i>Archives of Internal Medicine</i> (2008).</li>
+      <li id="n56">C. Boutin-Foster, <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC1236950/">«In spite of good intentions: patients’ perspectives on problematic social support interactions»</a>, <i>Health and Quality of Life Outcomes</i> (2005).</li>
+      <li id="n57">A. Rodger y otros, <a href="https://doi.org/10.1016/S0140-6736(19)30418-0">«Risk of HIV transmission through condomless sex in serodifferent gay couples»</a>, <i>The Lancet</i> (2019).</li>
+      <li id="n58">A. Rodger y otros, <a href="https://doi.org/10.1001/jama.2016.5148">«Sexual Activity Without Condoms and Risk of HIV Transmission in Serodifferent Couples»</a>, <i>JAMA</i> (2016). 888 parejas.</li>
+      <li id="n59">W. Mak y otros, <a href="https://doi.org/10.1016/j.socscimed.2017.06.045">«Meta-analysis and systematic review of studies on the effectiveness of HIV stigma reduction programs»</a>, <i>Social Science & Medicine</i> (2017). 42 estudios.</li>
+      <li id="n60">B. Chan y A. Tsai, <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5461118/">«Personal contact with HIV-positive persons is associated with reduced HIV-related stigma»</a>, <i>Journal of the International AIDS Society</i> (2017). Casi 300 mil personas. Muestra una asociación.</li>
+      <li id="n61">M. Schallig y otros, <a href="https://doi.org/10.1007/s11764-021-01132-5">«Does social support at home moderate the association between social support at work and work functioning among cancer patients?»</a>, <i>Journal of Cancer Survivorship</i> (2023). 384 personas en los Países Bajos.</li>
+      <li id="n62">M. van Vilsteren y otros, <a href="https://www.cochrane.org/CD006955">«Workplace interventions to prevent work disability in workers on sick leave»</a>, <i>Cochrane Database of Systematic Reviews</i> (2015). 14 ensayos; sí ayudaron en dolores de espalda y problemas parecidos.</li>
+      <li id="n63">Proyecto EquityCancer-LA, <a href="https://www.nature.com/articles/s41598-025-24564-w">Etapa del cáncer al diagnóstico y nivel socioeconómico en Chile</a>, <i>Scientific Reports</i> (2025).</li>
+      <li id="n64">Tertulia, <a href="https://tertulia.com/book/entre-dos-reinos-suleika-jaouad/9788417694876">ficha de «Entre dos reinos»</a>.</li>
+      <li id="n65">Penguin Random House, <a href="https://www.penguinrandomhouse.com/books/578870/sangre-en-el-ojo--seeing-red-by-lina-meruane/">ficha de «Sangre en el ojo»</a>.</li>
+    </ol>
+  </section>
+</div>
+</main>
+
+
+<style id="guia-css">
+.guia{position:fixed; z-index:20; font-family:var(--f-ui); opacity:0; pointer-events:none; transition:opacity .2s}
+.guia.ver{opacity:1; pointer-events:auto}
+.guia ol{list-style:none; margin:0; padding:0}
+.guia a{display:flex; gap:10px; align-items:baseline; text-decoration:none; color:var(--gris); font:500 14px/1.3 var(--f-ui); padding:7px 0 7px 14px; border-left:3px solid var(--linea)}
+.guia a b{font:400 16px/1 'Anton',Impact,sans-serif; color:inherit; min-width:.8em}
+.guia a:hover{color:var(--negro)}
+.guia a.activo{color:var(--negro); font-weight:700; border-left-color:var(--coral)}
+.guia a.activo b{color:var(--coral)}
+.guia .g-tit{font:italic 400 15px/1.2 var(--f-texto); color:var(--gris); margin:0 0 10px}
+.guia-fila{display:none}
+@media (min-width:1180px){
+  .guia{top:110px; left:max(24px, calc(50% - 340px - 250px)); width:210px; background:var(--crema); padding:16px 16px 12px; border:1px solid var(--linea)}
+}
+@media (max-width:1179px){
+  .guia{top:var(--guia-top,0px); left:0; right:0; background:var(--crema); border-bottom:1px solid var(--linea); box-shadow:0 2px 10px rgba(0,0,0,.06)}
+  .guia .g-tit{display:none}
+  .cab{padding-top:calc(clamp(48px,7vw,96px) + 52px)}
+  .guia-fila{display:flex; align-items:center; gap:4px; padding:0 8px 0 18px; height:52px}
+  .guia-btn{display:flex; align-items:center; gap:10px; flex:1; min-width:0; background:none; border:0; padding:0; font:700 15px/1.2 var(--f-ui); color:var(--negro); text-align:left; cursor:pointer}
+  .guia-btn b{font:400 20px/1 'Anton',Impact,sans-serif; color:var(--coral)}
+  .guia-btn span{overflow:hidden; text-overflow:ellipsis; white-space:nowrap}
+  .guia-btn i{font-style:normal; color:var(--gris); margin-left:auto; transition:transform .2s}
+  .guia.abierta .guia-btn i{transform:rotate(180deg)}
+  .guia-flecha{flex:none; width:40px; height:40px; border:0; background:none; font:700 20px/1 var(--f-ui); color:var(--negro); cursor:pointer}
+  .guia-flecha:disabled{color:var(--linea); cursor:default}
+  .guia ol{display:none; padding:4px 18px 14px}
+  .guia.abierta ol{display:block}
+}
+.parte{scroll-margin-top:72px}
+@media (prefers-reduced-motion:reduce){.guia{transition:none}}
+</style>
+<script>
+(function(){
+  var links=[].slice.call(document.querySelectorAll('.indice ol a'));
+  if(!links.length) return;
+  var items=links.map(function(a,i){return {id:a.getAttribute('href').slice(1), txt:a.textContent, n:i+1}});
+  var nav=document.createElement('nav'); nav.className='guia'; nav.setAttribute('aria-label','Capítulos de este desafío');
+  nav.innerHTML='<div class="guia-fila"><button class="guia-flecha" data-d="-1" aria-label="Capítulo anterior">‹</button><button class="guia-btn" aria-expanded="false"><b></b><span></span><i>▾</i></button><button class="guia-flecha" data-d="1" aria-label="Capítulo siguiente">›</button></div><p class="g-tit">En este desafío</p><ol>'+
+    items.map(function(it){return '<li><a href="#'+it.id+'"><b>'+it.n+'</b>'+it.txt+'</a></li>'}).join('')+'</ol>';
+  document.body.appendChild(nav);
+  var as=[].slice.call(nav.querySelectorAll('ol a')), btn=nav.querySelector('.guia-btn'), actual=0;
+  function ir(i){var el=document.getElementById(items[i].id); if(el) el.scrollIntoView({behavior: matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'}); nav.classList.remove('abierta'); btn.setAttribute('aria-expanded','false');}
+  as.forEach(function(a,i){a.addEventListener('click',function(e){e.preventDefault(); ir(i);})});
+  btn.addEventListener('click',function(){var ab=nav.classList.toggle('abierta'); btn.setAttribute('aria-expanded',ab)});
+  [].forEach.call(nav.querySelectorAll('.guia-flecha'),function(f){f.addEventListener('click',function(){var j=actual+ +f.dataset.d; if(j>=0&&j<items.length) ir(j);})});
+  var indice=document.querySelector('.indice');
+  function marcar(){
+    var y=innerHeight*0.3, k=0;
+    items.forEach(function(it,i){var el=document.getElementById(it.id); if(el && el.getBoundingClientRect().top<=y) k=i;});
+    actual=k;
+    as.forEach(function(a,i){a.classList.toggle('activo',i===k); if(i===k) a.setAttribute('aria-current','true'); else a.removeAttribute('aria-current');});
+    btn.querySelector('b').textContent=items[k].n; btn.querySelector('span').textContent=items[k].txt;
+    var fl=nav.querySelectorAll('.guia-flecha'); fl[0].disabled=k===0; fl[1].disabled=k===items.length-1;
+    var r=indice.getBoundingClientRect(); var notas=document.getElementById('notas');
+    var fin=notas && notas.getBoundingClientRect().top<innerHeight*0.5;
+    var mg=document.querySelector('.migas'); nav.style.setProperty('--guia-top', (mg ? Math.max(0, Math.round(mg.getBoundingClientRect().bottom)) : 0)+'px');
+    var movil=matchMedia('(max-width:1179px)').matches; /* en móvil la barra se ve desde el inicio */
+    nav.classList.toggle('ver', (movil || r.bottom<0) && !fin);
+    if(!nav.classList.contains('ver')) nav.classList.remove('abierta');
+  }
+  addEventListener('scroll',marcar,{passive:true}); addEventListener('resize',marcar); marcar();
+})();
+</script>
+<script src="../js/datos/areas.js?v=46"></script>
+<script src="../js/menu.js?v=5" data-base="../"></script>
+</body>
+</html>

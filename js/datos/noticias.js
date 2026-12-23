@@ -68,6 +68,24 @@ window.NOTICIAS=[
 "mujeres": false
 },
 {
+"id": "vih-seguir-el-tratamiento",
+"t": "VIH: saberlo y no estar en tratamiento",
+"iso": "2026-12-13",
+"img": "https://images.unsplash.com/photo-1604881991575-dfb1003d8811?w=1600&q=75&auto=format&fit=crop",
+"temas": [
+"enfermedades-graves"
+],
+"gancho": "Con tratamiento, el VIH permite una vida larga. Miles de personas en Chile no lo están recibiendo.",
+"que": "La Tercera publicó un reportaje sobre quienes saben que tienen VIH y no están en tratamiento. Según un informe de AHF Chile con datos del Ministerio de Salud de 2024, son 21.915 personas. Una de ellas cuenta que nunca recibió el resultado de su examen.",
+"fuente": {
+"n": "La Tercera",
+"u": "https://www.latercera.com/nacional/noticia/los-diagnosticados-con-vih-fuera-del-sistema/"
+},
+"importa": "El tratamiento es gratuito en Fonasa, y quien mantiene el virus indetectable no lo transmite por vía sexual. Aun así, a muchos les cuesta contarlo. Una de esas personas puede ser un amigo, un primo o alguien de tu trabajo. Que te vea hablar del tema con respeto puede ayudarle a pedir compañía para volver a su control.",
+"puente": "Aquí puedes ver cómo se vive con una enfermedad grave o crónica, y qué puedes hacer para acompañar.",
+"mujeres": false
+},
+{
 "id": "antes-de-dejar-el-colegio",
 "t": "Antes de que un niño deje el colegio",
 "iso": "2026-12-11",
