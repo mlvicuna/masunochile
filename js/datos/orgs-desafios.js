@@ -1820,5 +1820,52 @@ window.ORGS_DESAFIOS = {
    "url": "https://www.fashionrevolution.org/south-america/chile/",
    "dom": "fashionrevolution.org"
   }
+ ],
+ "animales": [
+  {
+   "n": "Fundación Adopta",
+   "url": "https://fundacionadopta.cl/",
+   "dom": "fundacionadopta.cl"
+  },
+  {
+   "n": "Mirada Animal",
+   "url": "https://www.miradaanimal.cl",
+   "dom": "miradaanimal.cl"
+  },
+  {
+   "n": "Fundación Chile Mestizo",
+   "url": "https://chilemestizo.cl/",
+   "dom": "chilemestizo.cl"
+  },
+  {
+   "n": "Fundación Stuka",
+   "url": "https://www.fundacionstuka.cl/",
+   "dom": "fundacionstuka.cl"
+  },
+  {
+   "n": "Fundación PetsGo",
+   "url": "https://www.fundacionpetsgo.com/",
+   "dom": "fundacionpetsgo.com"
+  },
+  {
+   "n": "Fundación Huella Animal",
+   "url": "https://www.fundacionhuellaanimal.cl/",
+   "dom": "fundacionhuellaanimal.cl"
+  },
+  {
+   "n": "Callejeritos de la Vega",
+   "url": "https://www.fundacioncallejeritosdelavega.cl/",
+   "dom": "fundacioncallejeritosdelavega.cl"
+  },
+  {
+   "n": "PetMatch",
+   "url": "https://petmatch.cl/",
+   "dom": "petmatch.cl"
+  },
+  {
+   "n": "Colegio Médico Veterinario",
+   "url": "https://colmevet.cl/",
+   "dom": "colmevet.cl"
+  }
  ]
 };

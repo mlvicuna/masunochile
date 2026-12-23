@@ -847,5 +847,29 @@ window.ACCIONES = [
   "t": "Proponer el reciclaje en tu edificio o tu trabajo",
   "r": "Es la acción con mejor respaldo de las tres. En los edificios de Canadá donde se acercaron los contenedores a los departamentos, aumentó mucho lo que la gente separaba.",
   "url": "desafio/agua-residuos.html#hacer-3"
+ },
+ {
+  "tema": "animales",
+  "n": 1,
+  "donde": "En tu casa, durante este mes",
+  "t": "Esterilizar a tu mascota",
+  "r": "Evita las camadas de tu animal para siempre. En los machos tiene otro efecto que ayuda: a seis de cada diez perros que se escapaban, la operación les redujo ese hábito al menos a la mitad.",
+  "url": "desafio/animales.html#hacer-1"
+ },
+ {
+  "tema": "animales",
+  "n": 2,
+  "donde": "Cuando tú o alguien cercano quiera una mascota",
+  "t": "Adoptar en vez de comprar",
+  "r": "El efecto es directo: un animal sale del refugio o de la calle y su lugar queda para otro. En Estados Unidos se preguntó a más de 22 mil personas que habían adoptado.",
+  "url": "desafio/animales.html#hacer-2"
+ },
+ {
+  "tema": "animales",
+  "n": 3,
+  "donde": "En tu barrio, durante unos dos o tres meses",
+  "t": "Organizar con la municipalidad operativos de esterilización masiva en el barrio",
+  "r": "Esterilizar cambia las cosas cuando participan muchos y se repite en el tiempo. En una provincia de Tailandia donde se hizo así, después se veían menos perros por kilómetro y menos cachorros.",
+  "url": "desafio/animales.html#hacer-3"
  }
 ];
