@@ -102,6 +102,7 @@
     'migrantes': [U('1534818113099-dbe2b2e800ae', '50% 35%', 'Una mujer joven y una niña se abrazan y sonríen')],
     'indigenas': [U('1578314874366-1975eac6e32a', '50% 50%', 'Manos tejiendo a telar una tela de colores')],
     'reinsercion': [U('1679797850019-3d0d8659a695', '50% 45%', 'Un hombre de barba trabaja una tabla de madera con las manos')],
+    'seguridad-barrio': [U('1529456559600-c3e56a82b3e1', '50% 60%', 'Vecinos caminan por una calle de casas bajas pintadas de colores')],
     'violencia': [U('1609703244163-8a9b0056e2a3', '50% 35%', 'Una mujer joven de pelo oscuro mira hacia un lado')],
     'incendios': [P('19894924', '50% 45%', 'Un carro de bomberos frente a un incendio en Linares')],
     'agua-residuos': [U('1616680214084-22670de1bc82', '50% 45%', 'Voluntarios limpian una playa')],

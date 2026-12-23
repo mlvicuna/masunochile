@@ -63,7 +63,7 @@ window.TEMAS_LISTA = [
   {id:'calle-vivienda', n:'Vivienda y situación de calle', areas:['trabajo','salud','ninez','inclusion'], listo:true, d:'Personas en situación de calle, campamentos y familias que viven hacinadas o allegadas.'},
   {id:'violencia', n:'Violencia y apoyo a víctimas', areas:['seguridad','ninez','inclusion'], listo:true, d:'Escuchar a quien vive violencia sin juzgar, y saber dónde pedir ayuda.'},
   {id:'reinsercion', n:'Reinserción', areas:['seguridad','ninez','trabajo'], listo:true, d:'Acompañar a quien sale de la cárcel para que vuelva a empezar.'},
-  {id:'seguridad-barrio', n:'Seguridad en el barrio', areas:['seguridad','inclusion','ninez'], d:'Lo que los vecinos pueden hacer juntos para cuidar su cuadra.'},
+  {id:'seguridad-barrio', n:'Seguridad en el barrio', areas:['seguridad','inclusion','ninez'], listo:true, d:'Lo que los vecinos pueden hacer juntos para cuidar su cuadra.'},
   {id:'incendios', n:'Incendios, emergencias y primeros auxilios', areas:['ambiente','salud'], d:'Estar preparado para un incendio, un terremoto o una emergencia médica.'},
   {id:'agua-residuos', n:'Agua y residuos', areas:['ambiente','seguridad'], d:'Cuidar el agua y reducir la basura desde la casa y el barrio.'},
   {id:'animales', n:'Animales abandonados', areas:['ambiente'], d:'Perros y gatos en la calle, y la tenencia responsable.'}

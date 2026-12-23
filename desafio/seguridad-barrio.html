@@ -1,0 +1,476 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Seguridad en el barrio · Minga Social</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@500;600;700;800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+<style>
+:root{--coral:#F0503A; --oscuro:#123F2B; --negro:#151515; --crema:#FBF6EC; --lila:#B8A4F2; --helecho:#70B865; --gris:#5b5750; --coral-txt:#B8321D; --linea:#e4dccb;
+  --f-ui:'Archivo',system-ui,sans-serif; --f-texto:'Source Serif 4',Georgia,serif}
+*{box-sizing:border-box}
+body{margin:0; background:var(--crema); color:var(--negro); font:400 20px/1.65 var(--f-texto); -webkit-font-smoothing:antialiased}
+a{color:inherit}
+.barra{display:flex; align-items:center; justify-content:space-between; padding:18px clamp(20px,4vw,48px); border-bottom:1px solid var(--linea)}
+.marca{font:400 24px/1 'Anton',sans-serif; color:var(--coral); letter-spacing:.02em; text-transform:uppercase; text-decoration:none}
+.nav{display:flex; gap:24px; font:600 15px/1 var(--f-ui)}
+.nav a{text-decoration:none}
+.col{max-width:680px; margin:0 auto; padding:0 22px}
+.cab{padding-top:clamp(48px,7vw,96px); padding-bottom:36px}
+.ruta{font:600 14px/1.4 var(--f-ui); color:var(--gris); margin:0 0 22px}
+.ruta a{text-decoration:none; color:var(--oscuro)}
+h1{font:800 clamp(38px,5.2vw,60px)/1.05 var(--f-ui); letter-spacing:-.025em; margin:0 0 26px; text-wrap:balance}
+.ir{margin:4px 0 14px}
+.ir a{display:inline-flex; align-items:center; gap:18px; padding:10px 10px 10px 24px; background:var(--coral); color:var(--negro); border-radius:999px; text-decoration:none; transition:transform .25s cubic-bezier(.16,1,.3,1), background .2s}
+.ir-txt{display:flex; flex-direction:column; line-height:1.15}
+.ir-txt em{font:italic 400 17px/1.15 var(--f-texto)}
+.ir-txt b{font:800 19px/1.15 var(--f-ui); letter-spacing:-.01em}
+.ir-flecha{display:grid; place-items:center; width:46px; height:46px; border-radius:50%; background:var(--negro); color:#fff; flex:none; transition:transform .25s cubic-bezier(.16,1,.3,1)}
+.ir-flecha svg{width:20px; height:20px; fill:none; stroke:currentColor; stroke-width:2.2; stroke-linecap:round; stroke-linejoin:round}
+.ir a:hover{transform:translateY(-2px); background:#F26A55}
+.ir a:hover .ir-flecha{transform:translateY(3px)}
+.ir a:focus-visible{outline:3px solid var(--negro); outline-offset:3px}
+@media (prefers-reduced-motion:reduce){.ir a,.ir-flecha{transition:none}}
+.entrada{font:400 clamp(21px,2vw,24px)/1.5 var(--f-texto); color:#2b2824; margin:0 0 28px}
+.meta{font:500 14px/1.5 var(--f-ui); color:var(--gris); margin:0; padding-top:18px; border-top:1px solid var(--linea)}
+figure.foto{margin:0 auto 12px; max-width:1100px; padding:0 22px}
+figure.foto img{width:100%; aspect-ratio:16/8; object-fit:cover; display:block}
+figure.foto figcaption{font:500 14px/1.5 var(--f-ui); color:var(--gris); margin-top:10px}
+.indice{margin:56px 0 8px; padding:22px 0; border-top:2px solid var(--negro); border-bottom:1px solid var(--linea); font:600 16px/1.5 var(--f-ui)}
+.indice p{margin:0 0 10px; font:italic 400 18px/1.2 var(--f-texto); color:var(--gris)}
+.indice ol{margin:0; padding-left:22px}
+.indice a{text-decoration:none}
+.indice a:hover{text-decoration:underline}
+section.parte{padding-top:64px}
+h2{font:700 clamp(27px,3vw,34px)/1.15 var(--f-ui); letter-spacing:-.02em; margin:0 0 22px; text-wrap:balance}
+h2:has(.n){display:flex; align-items:center; gap:.42em; font-size:clamp(30px,3.6vw,42px); line-height:1.08}
+h2 .n{flex:none; font:400 1.5em/1 'Anton',Impact,sans-serif; color:var(--coral); letter-spacing:0; padding-right:.36em; border-right:3px solid currentColor}
+h3{font:700 21px/1.3 var(--f-ui); letter-spacing:-.01em; margin:40px 0 10px}
+p{margin:0 0 22px}
+sup a{font:700 12px/1 var(--f-ui); color:var(--coral-txt); text-decoration:none; padding:0 1px}
+.grafico{margin:34px 0 34px; padding:24px 0; border-top:1px solid var(--linea); border-bottom:1px solid var(--linea)}
+.grafico h3{font:700 16px/1.35 var(--f-ui); margin:0 0 18px}
+.barras{display:grid; grid-template-columns:repeat(4,1fr); gap:18px; align-items:end; height:210px}
+.barras div{display:flex; flex-direction:column; justify-content:flex-end; height:calc(100% - 78px)}
+.barras span{display:block; flex:none; background:var(--coral); opacity:.45}
+.barras div:last-child span{opacity:1}
+.barras.tres{grid-template-columns:repeat(3,1fr); max-width:560px}
+.barras.dos{grid-template-columns:repeat(2,1fr); max-width:460px}
+.barras b{font:700 26px/1 var(--f-ui); margin-bottom:8px}
+.barras i{font:500 14px/1.25 var(--f-ui); font-style:normal; color:var(--gris); margin-top:8px; height:2.5em; flex:none}
+.grafico small{display:block; font:500 13px/1.45 var(--f-ui); color:var(--gris); margin-top:16px}
+blockquote{margin:40px 0; padding:0 0 0 24px; border-left:3px solid var(--coral)}
+blockquote p{font:400 italic 24px/1.45 var(--f-texto); margin:0 0 12px}
+blockquote footer{font:500 14px/1.45 var(--f-ui); color:var(--gris)}
+.tuyo{background:var(--oscuro); color:#fff; margin-top:72px; padding:clamp(56px,7vw,88px) 0}
+.tuyo h2 .n{color:var(--helecho)}
+.tuyo p{color:#eef2ee}
+.tuyo blockquote{border-left-color:var(--helecho)}
+.tuyo blockquote p{color:#fff}
+.tuyo blockquote footer{color:#fff}
+.tuyo sup a{color:var(--helecho)}
+.preguntas{list-style:none; margin:40px 0 0; padding:0; border-top:1px solid rgba(255,255,255,.2)}
+.preguntas li{font:600 clamp(22px,2.4vw,27px)/1.35 var(--f-ui); letter-spacing:-.01em; padding:22px 0; border-bottom:1px solid rgba(255,255,255,.2)}
+.circulos{margin-top:8px}
+.circulos{position:relative}
+.circulos{--col:64px}
+.circulo{position:relative; display:grid; grid-template-columns:var(--col) 1fr; column-gap:22px; padding:0 0 40px}
+.circulo>*{grid-column:2}
+.circulo::before{content:""; grid-column:1; grid-row:1 / span 9; justify-self:center; align-self:start; margin-top:2px; width:var(--d,16px); height:var(--d,16px); border-radius:50%; border:2px solid var(--coral); background:var(--crema); position:relative; z-index:1}
+.circulo:not(:last-child)::after{content:""; position:absolute; left:calc(var(--col) / 2 - 1px); top:calc(var(--d,16px) + 4px); bottom:0; width:2px; background:var(--linea)}
+.circulo:nth-child(1){--d:14px}.circulo:nth-child(2){--d:22px}.circulo:nth-child(3){--d:30px}.circulo:nth-child(4){--d:38px}.circulo:nth-child(5){--d:46px}.circulo:nth-child(6){--d:54px}.circulo:nth-child(n+7){--d:60px}
+.circulo:last-child::before{background:var(--coral)}
+@media (max-width:600px){.circulos{--col:40px}.circulo{column-gap:12px}.circulo:nth-child(n+4){--d:34px}}
+.circulo .donde{font:italic 400 18px/1.2 var(--f-texto); color:var(--coral-txt); margin:0 0 6px}
+.circulo h3{margin:0 0 10px; font-size:24px}
+.circulo p:last-child{margin-bottom:0}
+.org{display:flex; gap:10px; flex-wrap:wrap; margin-top:16px}
+.org a{font:600 15px/1 var(--f-ui); border:1.5px solid var(--negro); border-radius:999px; padding:10px 16px; text-decoration:none}
+.nosabe{background:#f3ecdd; padding:30px 28px; margin-top:28px}
+.nosabe p:last-child{margin:0}
+.profundizar{margin-top:72px}
+.profundizar h3.sub{font:italic 400 22px/1.2 var(--f-texto); color:var(--negro); margin:44px 0 4px; padding-bottom:10px; border-bottom:1px solid var(--linea)}
+.recurso{padding:24px 0; border-bottom:1px solid var(--linea)}
+.recurso:first-of-type{border-top:2px solid var(--negro)}
+.recurso .tipo{font:600 14px/1.4 var(--f-ui); color:var(--gris); margin:0 0 6px}
+.recurso h3{font:700 20px/1.3 var(--f-ui); letter-spacing:-.01em; margin:0 0 4px}
+.recurso h3 a{text-decoration:none} .recurso h3 a:hover{text-decoration:underline}
+.recurso .autor{font:500 15px/1.4 var(--f-ui); margin:0 0 10px}
+.recurso p.r{font-size:18px; margin:0}
+.orgs{margin-top:20px; display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px}
+.orgs a{display:flex; flex-direction:column; gap:12px; padding:22px 22px 20px; background:#fff; border:1px solid var(--linea); border-top:3px solid var(--oscuro); text-decoration:none; color:inherit; transition:border-color .2s}
+.orgs img{width:48px; height:48px; border-radius:50%; background:#fff; border:1px solid var(--linea); padding:9px; flex:none}
+.orgs a>div{display:flex; flex-direction:column; flex:1}
+.orgs h3{font:700 19px/1.25 var(--f-ui); margin:0 0 6px}
+.orgs p{font-size:17px; line-height:1.45; margin:0 0 14px; flex:1}
+.orgs span{font:600 14px/1 var(--f-ui); color:var(--coral-txt)}
+.orgs a:hover{border-top-color:var(--coral)}
+.orgs a:hover h4{text-decoration:underline}
+.orgs a:focus-visible{outline:3px solid var(--coral); outline-offset:2px}
+@media (max-width:560px){.orgs{grid-template-columns:1fr}}
+.buscar-orgs{display:flex; align-items:center; justify-content:space-between; gap:18px; margin-top:16px; padding:22px 24px; background:var(--oscuro); color:#fff; text-decoration:none}
+.buscar-orgs b{display:block; font:700 20px/1.25 var(--f-ui); margin-bottom:4px}
+.buscar-orgs span{display:block; font:500 16px/1.4 var(--f-ui); color:#d9e6dc}
+.buscar-orgs i{font:700 26px/1 var(--f-ui); font-style:normal; flex:none}
+.buscar-orgs:hover b{text-decoration:underline}
+.buscar-orgs:focus-visible{outline:3px solid var(--coral); outline-offset:2px}
+
+.video{position:relative; aspect-ratio:16/9; background:#000; margin:0 0 16px}
+.video iframe{position:absolute; inset:0; width:100%; height:100%; border:0}
+.recurso.lectura{display:flex; gap:20px; align-items:flex-start}
+.mini{flex:none; width:120px; height:90px; object-fit:cover; border:1px solid var(--linea); background:#fff; display:block}
+.mini.tipo-txt{display:flex; flex-direction:column; justify-content:space-between; padding:10px; font:700 13px/1.2 var(--f-ui); color:#fff; text-decoration:none}
+.mini.tipo-txt small{font:600 11px/1.2 var(--f-ui); opacity:.85}
+@media (max-width:640px){.mini{width:88px; height:68px}}
+.ayuda{font:500 16px/1.5 var(--f-ui); border-top:2px solid var(--negro); padding-top:20px; margin-top:64px}
+.ayuda b{font-weight:700}
+.ayuda p{margin:0 0 8px}
+.notas{font:400 15px/1.55 var(--f-ui); color:#3a3631; margin-top:56px; padding:28px 0 96px; border-top:1px solid var(--linea)}
+.notas h2{font-size:20px; margin-bottom:16px}
+.notas ol{padding-left:22px; margin:0}
+.notas li{margin-bottom:8px}
+@media (max-width:640px){body{font-size:18px} .nav{gap:16px; font-size:14px} .nav .nb{display:none} .barra{flex-wrap:wrap; row-gap:12px} .nav{width:100%; justify-content:space-between} figure.foto{padding:0} figure.foto figcaption{padding:0 22px} .barras{height:180px; margin-bottom:40px}}
+
+.relacionados{margin:56px 0 0; padding:22px 0 18px; border-top:2px solid var(--negro)}
+.relacionados+.indice{margin-top:28px}
+.relacionados p{margin:0 0 10px; font:italic 400 18px/1.2 var(--f-texto); color:var(--gris)}
+.relacionados ul{list-style:none; margin:0; padding:0; columns:2; column-gap:28px}
+.relacionados li{font:600 16px/1.35 var(--f-ui); padding:5px 0; break-inside:avoid}
+.relacionados a{text-decoration:none}
+.relacionados a:hover{text-decoration:underline}
+.relacionados small{font:500 13px/1 var(--f-ui); color:var(--gris)}
+@media (max-width:560px){.relacionados ul{columns:1}}
+.migas{position:sticky; top:0; z-index:40; background:rgba(251,246,236,.95); -webkit-backdrop-filter:blur(10px); backdrop-filter:blur(10px); border-bottom:1px solid var(--linea); padding:11px clamp(20px,4vw,48px)}
+.migas ol{list-style:none; margin:0; padding:0; display:flex; align-items:center; gap:8px; font:600 14px/1.3 var(--f-ui); color:var(--gris); white-space:nowrap; overflow:hidden}
+.migas li{display:flex; align-items:center; gap:8px; min-width:0}
+.migas li:not([aria-current]){flex:none}
+.migas li+li::before{content:"›"; color:var(--coral); font-weight:700}
+.migas a{color:var(--gris); text-decoration:none}
+.migas a:hover{color:var(--negro); text-decoration:underline; text-underline-offset:3px}
+.migas [aria-current]{color:var(--negro); overflow:hidden; text-overflow:ellipsis}
+.migas [aria-current] span{overflow:hidden; text-overflow:ellipsis}
+.circulo{scroll-margin-top:64px}
+.nav a{white-space:nowrap}
+@media (max-width:760px){.nav{overflow-x:auto; scrollbar-width:none; gap:18px}.nav::-webkit-scrollbar{display:none}}
+.puerta{margin:30px 0 34px; padding:20px 22px; background:#f3ecdd; border-left:4px solid var(--coral)}
+.puerta p{font:500 17px/1.5 var(--f-ui); margin:0 0 10px}
+.puerta a{font:700 16px/1.3 var(--f-ui); color:var(--coral-txt); text-underline-offset:3px}
+.puerta a i{font-style:normal}
+.puerta a:hover{color:var(--negro)}
+.puerta a[data-prep] i::after{content:"  En preparación"; font:500 13px/1 var(--f-ui); color:var(--gris)}
+</style>
+</head>
+<body>
+<header class="barra"><a class="marca" href="../#/">Minga Social</a><nav class="nav"><a href="../#/temas">Causas</a><a href="../que-puedo-hacer.html">¿Qué puedo hacer?</a><a href="../#/noticias">Noticias</a><a href="../organizaciones.html">Organizaciones</a><a href="../#/minga">¿Qué es una minga?</a><a class="nb" href="../#/buscar">Buscar</a></nav></header>
+<nav class="migas" aria-label="Estás en"><ol><li><a href="../#/temas">Causas</a></li><li><a href="../#/area/seguridad">Seguridad</a></li><li aria-current="page"><span>Seguridad en el barrio</span></li></ol></nav>
+<main>
+<div class="col cab">
+  <h1>Seguridad en el barrio</h1>
+  <p class="entrada">Son las ocho de la noche y falta el pan. El almacén queda a dos cuadras, pero nadie quiere ir. En una encuesta de 2026, el 53,4% dijo que siempre o casi siempre siente temor al caminar solo por su propio barrio. Y en otra encuesta, solo el 36% dijo que conoce a la mayoría de sus vecinos por su nombre.</p>
+  <p class="entrada">Que los vecinos se conozcan importa más de lo que parece. Un estudio de 343 barrios de Chicago encontró menos violencia donde los vecinos confiaban entre sí y estaban dispuestos a actuar por el bien de todos. En Chile, dos de cada tres personas ya acordaron con otros vecinos ayudarse. Quien da el primer paso puede ser la dueña del almacén, un papá que lleva a sus hijos a la cancha o alguien que llegó a arrendar hace un mes. ¿Qué puerta de tu calle nunca has tocado?</p>
+  <p class="ir"><a href="#p3"><span class="ir-txt"><em>Esto me importa.</em><b>¿Qué puedo hacer?</b></span><span class="ir-flecha" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 5v14M6 13l6 6 6-6"/></svg></span></a></p>
+</div>
+<figure class="foto"><img src="https://images.unsplash.com/photo-1529456559600-c3e56a82b3e1?w=1800&q=72&auto=format&fit=crop" style="object-position:50% 60%" alt="Vecinos caminan por una calle de casas bajas pintadas de colores, con un auto antiguo estacionado"><figcaption>El 53,4% siente temor siempre o casi siempre al caminar solo por su barrio. Solo el 36% conoce a la mayoría de sus vecinos por su nombre.</figcaption></figure>
+<div class="col">
+  <nav class="relacionados" aria-label="Desafíos relacionados"><p>Desafíos relacionados</p><ul><li><a href="cohesion.html">Tolerancia y diversidad</a></li><li><a href="redes-de-cuidado.html">Redes de cuidado</a></li><li><a href="riesgos-adolescencia.html">Riesgos en la adolescencia</a></li><li><a href="proteccion-mayores.html">Protección de las personas mayores</a></li><li><a href="pobreza-infantil.html">Pobreza infantil</a></li><li><a href="adicciones.html">Adicciones</a></li></ul></nav>
+  <nav class="indice" aria-label="En este desafío"><p>En este desafío</p><ol>
+    <li><a href="#p1">Lo que está pasando</a></li>
+    <li><a href="#p2">Por qué también es asunto tuyo</a></li>
+    <li><a href="#p3">Cómo hacerse cargo</a></li>
+    <li><a href="#p7">Organizaciones que trabajan en esto</a></li>
+    <li><a href="#p4">Lo que muestra la evidencia</a></li>
+    <li><a href="#p5">Lo que todavía no sabemos</a></li>
+    <li><a href="#p6">Para profundizar</a></li>
+  </ol></nav>
+  <section class="parte" id="p1">
+    <h2><span class="n">1</span>Lo que está pasando</h2>
+    <p>Una mamá deja de mandar a su hijo a comprar. Un vecino sube la reja y otra vecina ya no saca la silla a la vereda. Cada decisión se entiende, y todas juntas dejan la calle vacía. En la encuesta 2026 de la Fundación Paz Ciudadana, casi todos los entrevistados habían tomado alguna medida para cuidarse. El 53,4% dijo que siempre o casi siempre siente temor al caminar solo por su propio barrio, y el 27,2%, al estar de noche en su casa.<sup><a href="#n1">1</a></sup> El 73,3% dejó de salir a ciertas horas y el 68,9% dejó de ir a algunos lugares.<sup><a href="#n2">2</a></sup></p>
+    <p>Los delitos existen y dejan huella. En el 33,1% de los hogares, alguien sufrió un robo o un intento de robo en los últimos seis meses. En 2019 era el 40,6%.<sup><a href="#n3">3</a></sup> El 7,9% de los hogares fue víctima de un delito violento durante el último año.<sup><a href="#n4">4</a></sup> El miedo también ha bajado. En 2023, el 30,5% tenía un nivel alto de temor, y en 2026, el 20,9%.<sup><a href="#n5">5</a></sup> Las mujeres lo sienten más que los hombres.<sup><a href="#n6">6</a></sup></p>
+    <p>El temor y los delitos no siempre van juntos. El Programa de las Naciones Unidas para el Desarrollo comparó cuánta gente cree que será víctima con cuánta lo es. Esa distancia era de 9 puntos en 2010 y llegó a 31 en 2025.<sup><a href="#n7">7</a></sup> Haber sufrido un delito explica solo una parte del miedo. También pesa ver desorden o violencia en la calle.<sup><a href="#n8">8</a></sup></p>
+    <p>Cuando se pregunta por la propia cuadra, la respuesta es más tranquila. Muchos más creen que los delitos aumentaron en el país que en su barrio.<sup><a href="#n9">9</a></sup> Lo que conocemos de cerca nos asusta menos que lo que nos cuentan de lejos.</p>
+    <div class="grafico" role="img" aria-label="Personas que creen que la delincuencia aumentó en el último año. En el país, 82,9%. En su comuna, 70,5%. En su barrio, 47,2%.">
+      <h3>Personas que creen que la delincuencia aumentó</h3>
+      <div class="barras">
+        <div><b>82,9%</b><span style="height:83%"></span><i>País</i></div>
+        <div><b>70,5%</b><span style="height:71%"></span><i>Comuna</i></div>
+        <div><b>47,2%</b><span style="height:47%"></span><i>Barrio</i></div>
+      </div>
+      <small>En los últimos doce meses, según dónde se pregunta. ENUSC 2025, INE.<sup><a href="#n9">9</a></sup></small>
+    </div>
+
+    <h3>Conocer a los vecinos</h3>
+    <p>En una encuesta en línea de la Universidad Diego Portales, el 62% dijo que conoce a la mayoría de sus vecinos. Por su nombre, solo el 36%.<sup><a href="#n10">10</a></sup> Cuatro de cada diez no tienen ningún amigo en el barrio.<sup><a href="#n11">11</a></sup> Sin embargo, la ayuda sigue ahí: durante el último año, el 79% le dio una mano a un vecino y el 65% la recibió.<sup><a href="#n12">12</a></sup></p>
+    <p>La cercanía cambia cómo vemos las cosas. El 45% opina que la convivencia en el país es mala o muy mala. De su entorno cercano piensa lo mismo el 24%.<sup><a href="#n13">13</a></sup> Otra encuesta muestra que el 77% confía en que un vecino lo ayudaría en una emergencia.<sup><a href="#n14">14</a></sup> A la vez, el 42% prefiere no meterse con ellos para evitar conflictos.<sup><a href="#n15">15</a></sup></p>
+    <p>Un encuentro puede romper ese hielo. El Gran Malón invita desde hace años a sacar una mesa a la calle y a que cada uno lleve algo para compartir.<sup><a href="#n16">16</a></sup> Una de sus versiones convocó más de 700 reuniones en un mismo día.<sup><a href="#n17">17</a></sup> Entre quienes organizaron una en 2017, casi todos dijeron que lo harían otra vez.<sup><a href="#n18">18</a></sup></p>
+    <p>Perder esos lazos también tiene efectos. Entre 1979 y 1985, miles de familias de campamentos de Santiago recibieron una vivienda. Algunas se quedaron en su comuna y otras fueron trasladadas a la periferia. Los hijos de las trasladadas tuvieron de adultos un 58,8% más de condenas que los de quienes se quedaron.<sup><a href="#n19">19</a></sup> Los autores lo relacionan con las características de los barrios nuevos y con la red de vecinos que se formó en ellos.<sup><a href="#n20">20</a></sup></p>
+    <aside class="puerta"><p>Muchas estafas a personas mayores empiezan con una llamada. Tener un vecino de confianza a quien preguntarle antes de responder ayuda a cortar a tiempo.</p><a href="proteccion-mayores.html" data-desafio="proteccion-mayores">Ver Protección de las personas mayores <i aria-hidden="true">›</i></a></aside>
+
+    <h3>Organizarse en la cuadra</h3>
+    <p>Dos de cada tres personas ya acordaron con sus vecinos ayudarse. Es casi la misma proporción que ha reforzado la seguridad de su casa.<sup><a href="#n21">21</a></sup> Lo más común es un grupo de mensajes: el 58% ha participado en uno.<sup><a href="#n15">15</a></sup> Pasar del grupo a una organización estable cuesta más. Solo el 6,5% participa en su junta de vecinos.<sup><a href="#n22">22</a></sup></p>
+    <p>Quienes la sostienen le dedican mucho tiempo. La fundación Junto al Barrio entrevistó a 298 dirigentes que han trabajado en sus proyectos. Ocho de cada diez son mujeres y casi la mitad dedica más de diez horas a la semana.<sup><a href="#n23">23</a></sup> El 84,2% hace algo por la seguridad de su barrio.<sup><a href="#n24">24</a></sup></p>
+    <p>En Ñuñoa, los vecinos de la junta Parque Juan XXIII partieron en 2019. Descubrieron que sus grupos de mensajes tenían demasiada gente y que vivían lejos unos de otros. Cuando pasaba algo, nadie sabía bien qué hacer.<sup><a href="#n25">25</a></sup> Fueron puerta a puerta y formaron grupos pequeños, de casas cercanas. En 2022 ya eran 24, con más de 260 hogares y pasos claros para cada situación.<sup><a href="#n26">26</a></sup> Pusieron letreros en las calles y repartieron bocinas para dar aviso.<sup><a href="#n26">26</a></sup> También anotan lo que ocurre. Al empezar habían pedido más rondas, y supieron que casi no había denuncias, porque la mayoría de los hechos nunca se informaba.<sup><a href="#n27">27</a></sup></p>
+    <p>Los delitos registrados por grupo bajaron entre 2019 y 2021. Los propios autores aclaran que no está probado que el sistema sea la causa.<sup><a href="#n28">28</a></sup></p>
+    <aside class="puerta"><p>La misma lista de teléfonos que sirve para una alarma sirve para saber quién vive solo o quién está enfermo.</p><a href="redes-de-cuidado.html" data-desafio="redes-de-cuidado">Ver Redes de cuidado <i aria-hidden="true">›</i></a></aside>
+
+    <h3>Recuperar plazas y espacios</h3>
+    <p>Una plaza con gente invita a llegar. Una a oscuras hace cruzar la calle. En el mundo, el 69% de las personas se siente segura al caminar sola de noche cerca de donde vive. En Chile es el 37%, una de las cifras más bajas entre los países encuestados.<sup><a href="#n29">29</a></sup></p>
+    <div class="grafico" role="img" aria-label="Personas que se sienten seguras al caminar solas de noche cerca de donde viven. Mundo, 69%. América Latina y el Caribe, 50%. Chile, 37%.">
+      <h3>Personas que se sienten seguras al caminar solas de noche</h3>
+      <div class="barras">
+        <div><b>69%</b><span style="height:69%"></span><i>Mundo</i></div>
+        <div><b>50%</b><span style="height:50%"></span><i>A. Latina</i></div>
+        <div><b>37%</b><span style="height:37%"></span><i>Chile</i></div>
+      </div>
+      <small>En la zona donde viven. Encuesta de 2025, informe de Gallup de 2026.<sup><a href="#n29">29</a></sup></small>
+    </div>
+    <p>Las plazas no están repartidas por igual. Un estudio de 1.623 barrios del Gran Santiago encontró que las áreas verdes son lo que más falta y lo peor distribuido. Los barrios de menos ingresos suelen tener menos, y también peores condiciones de seguridad en la calle.<sup><a href="#n30">30</a></sup> Un habitante de Puente Alto cuenta con 1,5 metros cuadrados de áreas verdes accesibles. Uno de Vitacura, con 7,4.<sup><a href="#n31">31</a></sup> Casi siempre hay una plaza a distancia de caminata: el 83% de la gente del Gran Santiago la tiene a menos de 400 metros.<sup><a href="#n32">32</a></sup> Lo que varía es el tamaño, la sombra y el cuidado que recibe. Otro trabajo mostró que las comunas con más pobreza tienen bastante menos sombra de árboles.<sup><a href="#n33">33</a></sup></p>
+    <p>Con la luz pasa algo parecido. Las comunas donde la gente se siente más insegura tienen un 40% menos de luminarias y cuatro veces más basura en la calle, según un estudio de la Cámara Chilena de la Construcción.<sup><a href="#n34">34</a></sup> Los robos son algo más frecuentes en los hogares de más ingresos.<sup><a href="#n35">35</a></sup> Pero el miedo restringe más la vida diaria en los grupos de ingresos medios y bajos. Los de ingresos altos recurren más a la seguridad privada.<sup><a href="#n36">36</a></sup> Así, el miedo encierra más a la gente en los barrios que tienen menos plazas y menos luz cuidadas.</p>
+    <aside class="puerta"><p>Para un niño que vive en un departamento pequeño, la plaza es el patio. Si nadie se atreve a bajar, pierde dónde jugar.</p><a href="pobreza-infantil.html" data-desafio="pobreza-infantil">Ver Pobreza infantil <i aria-hidden="true">›</i></a></aside>
+    <p>Hay vecinos que ya lo están cambiando. En Quilpué, la Junta de Vecinos 44 de la Población Esperanza vio cómo la lluvia se llevaba la tierra de la plaza La Pérgola. Juntos levantaron terrazas y jardines de lluvia, y plantaron especies nativas.<sup><a href="#n37">37</a></sup> En Recoleta, un grupo empezó en 2019 por sacar un basural en una ladera del cerro San Cristóbal. Hoy hay árboles, cultivos y talleres para niños.<sup><a href="#n38">38</a></sup> En Negrete, el terreno de la junta La Capilla era puro pasto. Con la nueva plaza se transforma en «un lugar seguro para los niños», dice su presidenta, Mónica Sepúlveda.<sup><a href="#n39">39</a></sup></p>
+
+    <h3>Jóvenes captados por el delito</h3>
+    <p>La Universidad Católica estudió cómo entran al delito los adolescentes. No encontró un reclutamiento masivo ni a la fuerza. Lo que hay es un acercamiento de a poco, con gente conocida.<sup><a href="#n40">40</a></sup> Entre los jóvenes encuestados en el sistema de justicia juvenil, el primer delito fue en promedio a los 11,2 años. Casi la mitad lo cometió con amigos del barrio, y solo un 3%, con una banda organizada.<sup><a href="#n41">41</a></sup> Siete de cada diez crecieron viendo delinquir a familiares o vecinos.<sup><a href="#n41">41</a></sup></p>
+    <p>Los primeros contactos ocurren en la plaza, la cancha, la feria o el colegio, en horas en que hay pocos adultos.<sup><a href="#n42">42</a></sup> La invitación llega muchas veces de alguien que ya conocen, y muchos aceptan para no quedar fuera del grupo.<sup><a href="#n42">42</a></sup> Por eso importa que haya vecinos cerca que sepan el nombre de esos niños y les ofrezcan otro lugar donde ser parte, como un equipo, un taller o una plaza con actividades.</p>
+    <aside class="puerta"><p>A muchos adolescentes los sostiene un adulto que los escucha y les abre una actividad que les guste.</p><a href="riesgos-adolescencia.html" data-desafio="riesgos-adolescencia">Ver Riesgos en la adolescencia <i aria-hidden="true">›</i></a></aside>
+  </section>
+</div>
+<section class="parte tuyo" id="p2">
+  <div class="col">
+    <h2><span class="n">2</span>Por qué también es asunto tuyo</h2>
+    <p>La reja protege tu casa, pero termina donde empieza la vereda. Después viene un pedazo de calle que no es de nadie en particular, y por ahí pasas tú, pasa tu hija al volver del colegio y pasa el vecino del fondo con sus bolsas. Si todos entramos rápido y cerramos, ese pedazo queda solo. Tú también eres parte de lo que otros encuentran al salir: una luz prendida, alguien que levanta la mano, una cara conocida en la esquina. Para una persona mayor que vuelve de noche, eso puede ser el motivo para seguir saliendo. Para el adolescente que pasa las tardes en la cancha, un adulto que lo saluda por su nombre es alguien que nota si un día falta. Y cuando seas tú quien necesite ayuda, llegará primero quien esté más cerca. Es mejor que ya sepa quién eres. La calle que quieres para los tuyos también depende de cómo la habites tú.</p>
+  </div>
+</section>
+<div class="col">
+  <section class="parte" id="p3">
+    <h2><span class="n">3</span>Cómo hacerse cargo</h2>
+    <p>Son dos acciones, y la segunda se apoya en la primera. Se parte por un vecino y un café. Cuando ya hay confianza, es más fácil ponerse de acuerdo entre varios para cuidar la cuadra. Ninguna te pide vigilar a nadie ni ponerte en riesgo.</p>
+    <div class="circulos">
+      <div class="circulo" id="hacer-1">
+        <p class="donde">En tu calle o tu edificio, desde esta semana</p>
+        <h3>Hacer barrio: conocer a tus vecinos, invitarlos a tu casa e ir a las suyas</h3>
+        <p>Un experimento con 4.284 personas en tres países pidió a un grupo hacer un gesto amable por semana con sus vecinos, durante un mes. En Estados Unidos y Australia, quienes lo hicieron terminaron con más contactos en el barrio. En Estados Unidos también hubo menos conflictos.<sup><a href="#n43">43</a></sup> El cambio fue pequeño, y el esfuerzo también. En barrios pobres de Bogotá, Lima y Santiago, el apego al lugar y la unión entre vecinos aparecen como claves para que haya menos riesgo de sufrir violencia.<sup><a href="#n44">44</a></sup></p>
+        <p><b>Parte por un nombre.</b> Toca la puerta de al lado, preséntate y pregunta cómo se llama. Anota los nombres de tu piso o de las seis casas más cercanas, para no olvidarlos. Si te da pudor, sirve una excusa sencilla: pedir una herramienta, ofrecer limones del patio o avisar que vas a hacer ruido.</p>
+        <p><b>Invita a algo corto.</b> Un té de una hora basta. Pon un día y una hora: «el jueves a las siete». Si te invitan de vuelta, anda.</p>
+        <p><b>Después, junten a la cuadra.</b> Busca dos o tres vecinos, elijan un pasaje o una plaza e inviten puerta a puerta. Cada uno lleva lo que pueda. El kit gratuito de El Gran Malón trae consejos y una carta para pedir el permiso municipal.<sup><a href="#n45">45</a></sup></p>
+        <p><b>Piensa en quién suele quedar fuera.</b> La persona mayor que sale poco, la familia que acaba de llegar de otro país, el joven que nadie saluda. Si alguien dice que no, respétalo y sigue saludando.</p>
+      </div>
+      <div class="circulo" id="hacer-2">
+        <p class="donde">Con cinco o más casas cercanas, una reunión al mes</p>
+        <h3>Organizarte con los vecinos de tu cuadra para cuidarse entre todos</h3>
+        <p>Una revisión internacional reunió 18 evaluaciones de grupos de vecinos organizados. En conjunto, se asociaron con entre un 16% y un 26% menos de delitos.<sup><a href="#n46">46</a></sup> En Estación Central se estudió un sistema de alarmas entre vecinos. El miedo bajó, y los mejores resultados se vieron en las villas donde la gente ya se conocía.<sup><a href="#n47">47</a></sup> Los autores creen que esas redes explican parte de la diferencia.</p>
+        <p><b>Formen un grupo pequeño.</b> Júntense en persona con las casas que se ven entre sí. Compartan teléfonos y definan a quién llamar primero y quién revisa la casa de otro cuando viaja. Acuerden también quién pasa a ver a la vecina que vive sola. En Ñuñoa cada grupo tiene un encargado y pasos distintos para una sospecha, una alarma y una emergencia.<sup><a href="#n48">48</a></sup></p>
+        <p><b>Recorran la cuadra de noche.</b> Una guía chilena propone hacerlo entre 5 y 10 personas, con una lista de preguntas: dónde falta luz, qué rincón se evita, qué cambiarían.<sup><a href="#n49">49</a></sup> Con esa lista pueden limpiar, podar o pedir a la municipalidad que repare un foco.</p>
+        <p><b>Usen la plaza.</b> Fijen una tarde a la semana para llevar a los niños. Mi Parque convoca a voluntarios para construir plazas junto a los vecinos,<sup><a href="#n50">50</a></sup> y recibe postulaciones de comunidades que quieren recuperar una.<sup><a href="#n51">51</a></sup></p>
+        <p><b>Denuncien lo que pasa.</b> En una emergencia se llama a Carabineros, al 133. Para entregar información sin dar el nombre está Denuncia Seguro, en el *4242, gratis y a toda hora.<sup><a href="#n52">52</a></sup></p>
+        <p><b>Si quieren seguir, formalícense.</b> En una ciudad, 15 personas pueden crear una organización comunitaria.<sup><a href="#n53">53</a></sup> La municipalidad orienta el trámite.<sup><a href="#n54">54</a></sup></p>
+        <p><b>Cuiden dos cosas.</b> Nadie persigue ni enfrenta a otra persona. Y nadie es sospechoso por su aspecto o su acento. En los Países Bajos, los grupos de WhatsApp unieron a los vecinos, pero también dejaron a gente afuera.<sup><a href="#n55">55</a></sup> Describan hechos, no personas.</p>
+      </div>
+    </div>
+  </section>
+  <section class="parte" id="p7">
+    <h2><span class="n">4</span>Organizaciones que trabajan en esto</h2>
+    <p>Hay personas que ya están trabajando en esto. Conoce lo que hacen y, si quieres hacer más, súmate.</p>
+    <div class="orgs">
+      <a href="https://ciudademergente.org/"><img src="https://www.google.com/s2/favicons?domain=ciudademergente.org&sz=64" alt=""><div><h3>Ciudad Emergente</h3><p>Impulsa El Gran Malón y trabaja con vecinos para mejorar calles y plazas con cambios rápidos.</p><span>ciudademergente.org</span></div></a>
+      <a href="https://www.miparque.cl/"><img src="https://www.google.com/s2/favicons?domain=miparque.cl&sz=64" alt=""><div><h3>Fundación Mi Parque</h3><p>Diseña y construye plazas junto a los vecinos. Recibe voluntarios para las jornadas de construcción.</p><span>miparque.cl</span></div></a>
+      <a href="https://juntoalbarrio.cl/"><img src="https://www.google.com/s2/favicons?domain=juntoalbarrio.cl&sz=64" alt=""><div><h3>Junto al Barrio</h3><p>Acompaña a dirigentes y vecinos a levantar espacios públicos y sedes en su barrio.</p><span>juntoalbarrio.cl</span></div></a>
+      <a href="https://pazciudadana.cl/"><img src="https://www.google.com/s2/favicons?domain=pazciudadana.cl&sz=64" alt=""><div><h3>Fundación Paz Ciudadana</h3><p>Mide el temor y los delitos cada año, y publica estudios y experiencias de prevención.</p><span>pazciudadana.cl</span></div></a>
+      <a href="https://www.cultiva.cl/"><img src="https://www.google.com/s2/favicons?domain=cultiva.cl&sz=64" alt=""><div><h3>Corporación Cultiva</h3><p>Planta árboles, arma huertos y recupera espacios públicos con voluntarios y comunidades.</p><span>cultiva.cl</span></div></a>
+      <a href="https://cl.techo.org/"><img src="https://www.google.com/s2/favicons?domain=cl.techo.org&sz=64" alt=""><div><h3>TECHO</h3><p>Jóvenes voluntarios trabajan con vecinos de campamentos y barrios para mejorar sus espacios.</p><span>cl.techo.org</span></div></a>
+      <a href="https://futbolmas.org/"><img src="https://www.google.com/s2/favicons?domain=futbolmas.org&sz=64" alt=""><div><h3>Fundación Fútbol Más</h3><p>Usa el deporte en canchas de barrio para acompañar a niños, niñas y adolescentes.</p><span>futbolmas.org</span></div></a>
+      <a href="https://www.deportelibre.cl/"><img src="https://www.google.com/s2/favicons?domain=deportelibre.cl&sz=64" alt=""><div><h3>Fundación Deporte Libre</h3><p>Crea espacios gratuitos de escalada, skate y otros deportes en plazas y parques.</p><span>deportelibre.cl</span></div></a>
+      <a href="https://www.ciclorecreovia.cl/"><img src="https://www.google.com/s2/favicons?domain=ciclorecreovia.cl&sz=64" alt=""><div><h3>CicloRecreoVía</h3><p>Cierra calles a los autos los domingos para que la gente camine, pedalee y se encuentre.</p><span>ciclorecreovia.cl</span></div></a>
+    </div>
+    <a class="buscar-orgs" href="../organizaciones.html?area=seguridad&amp;desde=seguridad-barrio"><div><b>Busca organizaciones cerca de ti</b><span>Más de 17 mil organizaciones de todo Chile, por región, comuna y causa.</span></div><i aria-hidden="true">›</i></a>
+  </section>
+  <section class="parte" id="p4">
+    <h2><span class="n">5</span>Lo que muestra la evidencia</h2>
+    <h3>Donde los vecinos confían, hay menos violencia</h3>
+    <p>En 1995 se encuestó a 8.782 habitantes de 343 barrios de Chicago. Los barrios donde la gente confiaba entre sí y estaba dispuesta a actuar por el bien común tenían menos violencia. La relación se mantuvo al considerar quiénes vivían ahí y cuánta violencia había antes.<sup><a href="#n56">56</a></sup> El estudio en Bogotá, Lima y Santiago confirmó una parte. La unión entre vecinos importaba, pero no se pudo comprobar que los vecinos lograran poner límites por su cuenta.<sup><a href="#n44">44</a></sup></p>
+    <h3>Los grupos de vecinos se asocian con menos delitos</h3>
+    <p>La mayoría de las experiencias revisadas dio buenos resultados.<sup><a href="#n57">57</a></sup> Son evaluaciones antiguas y de otros países, así que sirven como una buena señal y no como una promesa. La evaluación de Estación Central va en la misma línea. En la villa donde los vecinos casi no tenían redes, la cantidad de hogares afectados por delitos se mantuvo igual. En las otras dos bajó.<sup><a href="#n47">47</a></sup></p>
+    <h3>Las organizaciones rinden con los años</h3>
+    <p>Un trabajo siguió a más de 87 mil manzanas en diez ciudades de Estados Unidos. Tras la llegada de organizaciones voluntarias bajaron los delitos, pero muchas veces varios años después.<sup><a href="#n58">58</a></sup> Vale la pena tener paciencia y repartir las tareas para que nadie se agote.</p>
+    <h3>Limpiar un sitio abandonado reduce el miedo</h3>
+    <p>En Filadelfia se sortearon 541 terrenos baldíos para decidir cuáles se limpiaban y se plantaban. Quienes vivían cerca se sintieron más seguros y usaron un 76% más el espacio para descansar y conversar.<sup><a href="#n59">59</a></sup> En los barrios pobres, la violencia con armas de fuego bajó un 29%.<sup><a href="#n60">60</a></sup></p>
+    <h3>Si lo cuidan los vecinos, funciona mejor</h3>
+    <p>En una ciudad del Medio Oeste de Estados Unidos, las calles con sitios mantenidos por la comunidad tuvieron casi un 40% menos de ataques y delitos violentos que las calles con sitios abandonados.<sup><a href="#n61">61</a></sup> En otra, en Ohio, los delitos violentos bajaron más donde participaban los vecinos que donde una empresa cortaba el pasto.<sup><a href="#n62">62</a></sup></p>
+    <h3>La luz ayuda, con matices</h3>
+    <p>Una revisión de 21 estudios encontró un 14% menos de delitos donde se mejoró la iluminación. El efecto se vio en los robos y otros delitos contra la propiedad, no en los violentos.<sup><a href="#n63">63</a></sup> En Nueva York, un experimento con focos en conjuntos de viviendas redujo un 36% los delitos graves nocturnos al aire libre.<sup><a href="#n64">64</a></sup> Que la luz quite el miedo es menos claro.<sup><a href="#n65">65</a></sup></p>
+    <h3>En Santiago, un espacio arreglado se siente más seguro</h3>
+    <p>Cien vecinos de un barrio con muchos delitos miraron fotos de sus calles, algunas con mejoras simuladas. Las versiones arregladas les parecieron más seguras a hombres y mujeres, aunque no siempre las mismas mejoras.<sup><a href="#n66">66</a></sup> En otro estudio, familias que van a las calles sin autos de los domingos dijeron sentirse seguras ahí por la gente que las rodea. Los niños se mueven con más libertad.<sup><a href="#n67">67</a></sup></p>
+    <h3>Un barrio unido también cuida el ánimo</h3>
+    <p>Una revisión de estudios que siguieron a personas durante años, con más de 62 mil participantes, encontró menos síntomas de depresión donde los vecinos son más unidos.<sup><a href="#n68">68</a></sup> La diferencia es pequeña y se repite en varios países.</p>
+  </section>
+  <section class="parte" id="p5">
+    <h2><span class="n">6</span>Lo que todavía no sabemos</h2>
+    <p>No encontramos ningún estudio que mida, con un grupo de comparación, cuánto bajan los delitos en una cuadra chilena cuando sus vecinos se organizan. El de Estación Central es de 2012 y abarcó tres villas.<sup><a href="#n69">69</a></sup> El de Ñuñoa lo escribieron los mismos vecinos que crearon el sistema.</p>
+    <p>Las encuestas también tienen límites. Unas se hacen en línea y otras solo en ciudades grandes, así que sabemos poco de los pueblos y del campo.<sup><a href="#n70">70</a></sup> Falta conocer además cuántas plazas están abandonadas y cuántas se recuperaron. Los datos de áreas verdes que citamos son de Santiago.</p>
+    <p>Tampoco está claro qué pasa cuando el delito es muy violento o hay personas armadas. Los estudios sobre vecinos organizados tratan sobre todo de robos y de temor. En esos casos lo primero es ponerse a salvo y denunciar.</p>
+    <p>Y todavía se discute cuánto tiempo dura el efecto de un encuentro o de una plaza nueva si después nadie la usa ni la cuida.</p>
+    <div class="nosabe"><p>Con lo que se sabe se puede empezar. Conocer a los vecinos cuesta poco, se asocia con mejor ánimo y es la base de los grupos que mejor resultan. Organizarse con cuidado, sin enfrentar ni excluir a nadie, se asocia con menos delitos y menos miedo. El primer paso cabe en una tarde.</p></div>
+  </section>
+  <section class="parte profundizar" id="p6">
+    <h2>Para profundizar</h2>
+    <h3 class="sub">Charlas</h3>
+    <div class="recurso"><div class="video"><iframe src="https://www.youtube.com/embed/UkeiXYGYU2Q" title="Museo a Cielo Abierto La Pincoya" loading="lazy" allow="autoplay; fullscreen; encrypted-media" allowfullscreen></iframe></div><p class="tipo">Charla TEDx · 11 min · Chile · en español</p><h3><a href="https://www.youtube.com/watch?v=UkeiXYGYU2Q">Museo a Cielo Abierto La Pincoya</a></h3><p class="autor">José Bustos</p><p class="r">En una población de Huechuraba, los muros se llenaron de murales sobre la historia del lugar. El coordinador del museo cuenta la experiencia. Puede darte ideas si en tu calle hay una pared descuidada.</p></div>
+    <div class="recurso"><div class="video"><iframe src="https://www.youtube.com/embed/6oxEp1dUpHg" title="Construyendo ciudades más seguras" loading="lazy" allow="autoplay; fullscreen; encrypted-media" allowfullscreen></iframe></div><p class="tipo">Charla TEDx · 13 min · Chile · en español</p><h3><a href="https://www.youtube.com/watch?v=6oxEp1dUpHg">Construyendo ciudades más seguras</a></h3><p class="autor">Macarena Rau</p><p class="r">Una arquitecta chilena explica cómo el diseño de un espacio ayuda a prevenir delitos, y por qué los niños y los jóvenes deben participar. Buena para ver antes de recorrer la cuadra con tus vecinos.</p></div>
+    <div class="recurso"><div class="video"><iframe src="https://embed.ted.com/talks/lang/es/haas_hahn_how_painting_can_transform_communities" title="Charla TED" loading="lazy" allow="autoplay; fullscreen; encrypted-media" allowfullscreen></iframe></div><p class="tipo">Charla TED · 11 min · subtítulos en español</p><h3><a href="https://www.ted.com/talks/haas_hahn_how_painting_can_transform_communities">¿Cómo puede la pintura transformar comunidades?</a></h3><p class="autor">Haas y Hahn</p><p class="r">Dos artistas pintan barrios enteros junto a quienes viven ahí, en Río de Janeiro y en Filadelfia. Cuentan por qué un asado con los vecinos fue parte clave del trabajo. Muestra cómo se gana la confianza antes de empezar una obra.</p></div>
+    <div class="recurso"><div class="video"><iframe src="https://embed.ted.com/talks/lang/es/candy_chang_before_i_die_i_want_to" title="Charla TED" loading="lazy" allow="autoplay; fullscreen; encrypted-media" allowfullscreen></iframe></div><p class="tipo">Charla TED · 6 min · subtítulos en español</p><h3><a href="https://www.ted.com/talks/candy_chang_before_i_die_i_want_to">Antes de morir quiero...</a></h3><p class="autor">Candy Chang</p><p class="r">Una artista convirtió una casa abandonada de su barrio en una pizarra para que cada vecino escribiera un deseo. Es corta y emotiva. Sirve para pensar en algo sencillo que haga conversar a tu calle.</p></div>
+    <h3 class="sub">Libros</h3>
+    <div class="recurso lectura"><a class="mini tipo-txt" style="background:#B8321D" href="https://capitanswing.com/catalogo/muerte-y-vida-de-las-grandes-ciudades/">Capitán Swing<small>2011</small></a><div><p class="tipo">Ensayo · Capitán Swing, 2011 · en español</p><h3><a href="https://capitanswing.com/catalogo/muerte-y-vida-de-las-grandes-ciudades/">Muerte y vida de las grandes ciudades</a></h3><p class="autor">Jane Jacobs</p><p class="r">Un clásico de 1961 sobre lo que hace segura una vereda: gente que la usa y ojos que miran hacia la calle. Después de leerlo vas a ver el almacén de la esquina de otra manera.</p></div></div>
+    <div class="recurso lectura"><a class="mini tipo-txt" style="background:#1F3A5F" href="https://editorialusach.cl/wp-content/uploads/2023/12/Cuentos_Barriales2023_IMPRENTA.pdf">PV Norte &amp; Sur<small>2023</small></a><div><p class="tipo">Relatos · Zona Típica PV Norte &amp; Sur, 2023 · PDF gratuito · Chile</p><h3><a href="https://editorialusach.cl/wp-content/uploads/2023/12/Cuentos_Barriales2023_IMPRENTA.pdf">Memorias vivas de nuestro barrio… y más</a></h3><p class="autor">Vecinos de Independencia, Santiago</p><p class="r">Una organización de vecinos hizo un concurso de cuentos y los publicó todos. Se lee de a poco. Es también una idea para copiar: pedirle a cada casa una historia de la calle.</p></div></div>
+    <h3 class="sub">Guías</h3>
+    <div class="recurso lectura"><a class="mini tipo-txt" style="background:#123F2B" href="https://www.elgranmalon.cl/organiza-tu-malon">El Gran Malón</a><div><p class="tipo">Kit descargable · gratuito · Chile</p><h3><a href="https://www.elgranmalon.cl/organiza-tu-malon">Organiza tu malón</a></h3><p class="autor">Ciudad Emergente</p><p class="r">Explica paso a paso cómo juntar a los vecinos en torno a una mesa. Trae recetas, decoración y la carta para el municipio.</p></div></div>
+    <div class="recurso lectura"><a class="mini tipo-txt" style="background:#6B4A12" href="https://pavimentacion.metropolitana.minvu.cl/doc/MPALL/Espacios_urbanos_seguros.pdf">Vivienda y Paz Ciudadana</a><div><p class="tipo">Guía en PDF · gratuita · Chile</p><h3><a href="https://pavimentacion.metropolitana.minvu.cl/doc/MPALL/Espacios_urbanos_seguros.pdf">Espacios urbanos seguros</a></h3><p class="autor">Ministerio de Vivienda y Urbanismo y Fundación Paz Ciudadana, entre otros</p><p class="r">Tiene ya sus años y sigue siendo útil. En la página 71 empieza la pauta para recorrer el barrio de noche, con la lista de preguntas lista para imprimir.</p></div></div>
+    <div class="recurso lectura"><a class="mini tipo-txt" style="background:#2459C4" href="https://pazciudadana.cl/wp-content/uploads/2022/02/31_UBS-Organizacion-vecinal-Nunoa-Chile.pdf">Vecinos de Ñuñoa</a><div><p class="tipo">Experiencia en PDF · gratuita · Chile</p><h3><a href="https://pazciudadana.cl/wp-content/uploads/2022/02/31_UBS-Organizacion-vecinal-Nunoa-Chile.pdf">Organización vecinal de seguridad en Ñuñoa</a></h3><p class="autor">Vecinos de la Unidad Vecinal 20</p><p class="r">Dos vecinos cuentan cómo formaron grupos por cuadra, qué acordaron y qué les costó. Ayuda a no partir de cero.</p></div></div>
+  </section>
+  <section class="notas" id="notas">
+    <h2>Notas y fuentes</h2>
+    <ol>
+      <li id="n1">Fundación Paz Ciudadana, <a href="https://pazciudadana.cl/noticias/resultados-indice-paz-ciudadana-2026/">«Resultados Índice Paz Ciudadana 2026»</a> (2026). Respuestas «siempre» o «casi siempre» en distintas situaciones. Al volver a casa cuando oscurece, 63,5%.</li>
+      <li id="n2">Fundación Paz Ciudadana, <a href="https://pazciudadana.cl/wp-content/uploads/2026/10/Informe-IFPC-2026_Web.pdf"><i>Índice Paz Ciudadana 2026. Informe</i></a> (2026). El 95% tomó al menos una medida para cuidarse.</li>
+      <li id="n3">Fundación Paz Ciudadana, <a href="https://pazciudadana.cl/noticias/resultados-indice-paz-ciudadana-2026/">«Resultados Índice Paz Ciudadana 2026»</a> (2026). Hogares de zonas urbanas donde al menos una persona sufrió un robo o intento de robo.</li>
+      <li id="n4">Instituto Nacional de Estadísticas, <a href="https://www.ine.gob.cl/sala-de-prensa/prensa/general/noticia/2026/07/10/7-9-de-los-hogares-a-nivel-nacional-fue-v%C3%ADctima-de-delitos-violentos-en-los-%C3%BAltimos-doce-meses-seg%C3%BAn-la-enusc-2025">resultados de la Encuesta Nacional Urbana de Seguridad Ciudadana 2025</a> (10 de julio de 2026). En 2024 era el 8,5%. El 37,7% de los hogares fue víctima de algún delito, violento o no.</li>
+      <li id="n5">Fundación Paz Ciudadana, <a href="https://pazciudadana.cl/noticias/resultados-indice-paz-ciudadana-2026/">«Resultados Índice Paz Ciudadana 2026»</a> (2026). Es la tercera baja seguida del nivel de temor alto.</li>
+      <li id="n6">Fundación Paz Ciudadana, <a href="https://pazciudadana.cl/noticias/resultados-indice-paz-ciudadana-2026/">«Resultados Índice Paz Ciudadana 2026»</a> (2026). Temor alto: 23,5% de las mujeres y 18,1% de los hombres.</li>
+      <li id="n7">Programa de las Naciones Unidas para el Desarrollo, <i>El miedo al delito en Chile</i>, comentado en <a href="https://www.ciperchile.cl/2026/11/12/lo-que-el-temor-al-delito-dice-del-estado-chileno/">CIPER</a> (12 de noviembre de 2026). Diferencia entre la percepción de riesgo y la proporción de víctimas.</li>
+      <li id="n8">Programa de las Naciones Unidas para el Desarrollo, <i>El miedo al delito en Chile</i>, difundido por <a href="https://www.emol.com/noticias/Nacional/2026/11/05/1216196/miedo-delito-chile-elevado-pnud.html">Emol</a> (5 de noviembre de 2026). La percepción de desorden y la creencia de que los delitos aumentaron figuran entre los factores que más predicen el miedo.</li>
+      <li id="n9">Instituto Nacional de Estadísticas, <a href="https://www.ine.gob.cl/sala-de-prensa/prensa/general/noticia/2026/07/10/7-9-de-los-hogares-a-nivel-nacional-fue-v%C3%ADctima-de-delitos-violentos-en-los-%C3%BAltimos-doce-meses-seg%C3%BAn-la-enusc-2025">resultados de la Encuesta Nacional Urbana de Seguridad Ciudadana 2025</a> (10 de julio de 2026). La percepción de aumento en el propio barrio bajó de 50,8% en 2024 a 47,2% en 2025.</li>
+      <li id="n10">Universidad Diego Portales, encuesta ICSO-UDP 2025, <a href="https://www.ciperchile.cl/2025/09/03/como-es-nuestra-convivencia-social-hoy-tensiones-desencantos-y-esperanzas/">«¿Cómo es nuestra convivencia social hoy?»</a>, CIPER (3 de septiembre de 2025). Encuesta en línea a 1.100 personas.</li>
+      <li id="n11">Universidad Diego Portales, encuesta ICSO-UDP 2025, <a href="https://www.ciperchile.cl/2025/09/03/como-es-nuestra-convivencia-social-hoy-tensiones-desencantos-y-esperanzas/">«¿Cómo es nuestra convivencia social hoy?»</a>, CIPER (3 de septiembre de 2025). El 40% declara no tener amigos en su barrio y el 21% ha participado en actividades comunitarias.</li>
+      <li id="n12">Universidad Diego Portales, encuesta ICSO-UDP 2025, <a href="https://www.ciperchile.cl/2025/09/03/como-es-nuestra-convivencia-social-hoy-tensiones-desencantos-y-esperanzas/">«¿Cómo es nuestra convivencia social hoy?»</a>, CIPER (3 de septiembre de 2025). Ayuda dada y recibida entre vecinos.</li>
+      <li id="n13">Universidad Diego Portales, encuesta ICSO-UDP 2025, <a href="https://www.ciperchile.cl/2025/09/03/como-es-nuestra-convivencia-social-hoy-tensiones-desencantos-y-esperanzas/">«¿Cómo es nuestra convivencia social hoy?»</a>, CIPER (3 de septiembre de 2025). Evaluación de la convivencia en el entorno cercano y en el país.</li>
+      <li id="n14">Cadem, difundida por <a href="https://g5noticias.cl/2026/02/07/menos-estres-y-mas-cerveza-el-verano-dispara-la-felicidad-en-chile-y-revela-que-marcas-dominan-la-mente-de-los-consumidores/">G5noticias</a> (2026). El 45% conoce a varios de sus vecinos y el 59% dice tener buena relación con ellos.</li>
+      <li id="n15">Cadem, difundida por <a href="https://g5noticias.cl/2026/02/07/menos-estres-y-mas-cerveza-el-verano-dispara-la-felicidad-en-chile-y-revela-que-marcas-dominan-la-mente-de-los-consumidores/">G5noticias</a> (2026). Relación con los vecinos y participación en grupos de WhatsApp.</li>
+      <li id="n16">Ciudad Emergente, El Gran Malón, <a href="https://www.elgranmalon.cl/organiza-tu-malon">«Organiza tu malón»</a> (2026). Qué es y cómo se hace.</li>
+      <li id="n17">CNN Chile, <a href="https://www.cnnchile.com/pais/javier-vergara-y-el-gran-malon-es-una-invitacion-compartir-con-tus-vecinos/">entrevista a Javier Vergara sobre El Gran Malón</a>. Anunció más de 700 reuniones de vecinos para un mismo sábado.</li>
+      <li id="n18">Ciudad Emergente, <a href="https://static1.squarespace.com/static/5a657d43bff200b621e34a72/t/5b5b4e8e575d1fe9901378f4/1532710575642/Reporte+Final_GM_Correccio%CC%81n.compressed.pdf">«Reporte final El Gran Malón»</a> (2017). Encuesta a organizadores de esa versión.</li>
+      <li id="n19">Fundación Paz Ciudadana, <a href="https://pazciudadana.cl/wp-content/uploads/2024/04/Barrio-y-Delincuencia-04_2024.pdf"><i>Barrio y delincuencia</i></a> (abril de 2024). Condenas entre 2000 y 2010. Compara a los hijos de familias trasladadas con los de familias que se quedaron en su comuna.</li>
+      <li id="n20">Fundación Paz Ciudadana, <a href="https://pazciudadana.cl/wp-content/uploads/2024/04/Barrio-y-Delincuencia-04_2024.pdf"><i>Barrio y delincuencia</i></a> (abril de 2024). El informe estudia el efecto del traslado, no el de recibir una vivienda.</li>
+      <li id="n21">Fundación Paz Ciudadana, <a href="https://pazciudadana.cl/noticias/resultados-indice-paz-ciudadana-2026/">«Resultados Índice Paz Ciudadana 2026»</a> (2026). El 66,2% acordó con sus vecinos ayudarse y el 65,1% reforzó la seguridad de su casa.</li>
+      <li id="n22">Universidad Católica del Maule, <a href="https://www.ucm.cl/noticias/opinion-retomar-la-reforma-la-ley-juntas-vecinos-organizaciones-comunitarias/">columna sobre juntas de vecinos y organizaciones comunitarias</a>, con datos de la encuesta Casen 2022.</li>
+      <li id="n23">Junto al Barrio, Encuesta Comunidades 2026, difundida por <a href="https://eldesconcierto.cl/actualidad/organizaciones-comunitarias-chile-asumen-nuevas-tareas-seguridad-salud-y-cuidados-n5461273">El Desconcierto</a> (2026). El 82% son mujeres y el 48% dedica más de diez horas semanales. Son personas que participaron en proyectos de la fundación, así que no representan a todos los dirigentes.</li>
+      <li id="n24">Junto al Barrio, Encuesta Comunidades 2026, difundida por <a href="https://eldesconcierto.cl/actualidad/organizaciones-comunitarias-chile-asumen-nuevas-tareas-seguridad-salud-y-cuidados-n5461273">El Desconcierto</a> (2026). El 76,2% trabaja además en espacios públicos o vivienda.</li>
+      <li id="n25">Barría, M. y Araneda, M., <a href="https://pazciudadana.cl/wp-content/uploads/2022/02/31_UBS-Organizacion-vecinal-Nunoa-Chile.pdf">«Unidades básicas de seguridad (UBS): una forma de organización vecinal para la prevención del delito»</a>, Organización Vecinal de Seguridad UBS-UV20, publicado por Fundación Paz Ciudadana (2022). Diagnóstico de los grupos de WhatsApp que existían.</li>
+      <li id="n26">Barría, M. y Araneda, M., <a href="https://pazciudadana.cl/wp-content/uploads/2022/02/31_UBS-Organizacion-vecinal-Nunoa-Chile.pdf">«Unidades básicas de seguridad (UBS): una forma de organización vecinal para la prevención del delito»</a>, Organización Vecinal de Seguridad UBS-UV20, publicado por Fundación Paz Ciudadana (2022). Grupos y hogares inscritos.</li>
+      <li id="n27">Barría, M. y Araneda, M., <a href="https://pazciudadana.cl/wp-content/uploads/2022/02/31_UBS-Organizacion-vecinal-Nunoa-Chile.pdf">«Unidades básicas de seguridad (UBS): una forma de organización vecinal para la prevención del delito»</a>, Organización Vecinal de Seguridad UBS-UV20, publicado por Fundación Paz Ciudadana (2022). La reunión con la comisaría mostró cifras oficiales de denuncias casi nulas.</li>
+      <li id="n28">Barría, M. y Araneda, M., <a href="https://pazciudadana.cl/wp-content/uploads/2022/02/31_UBS-Organizacion-vecinal-Nunoa-Chile.pdf">«Unidades básicas de seguridad (UBS): una forma de organización vecinal para la prevención del delito»</a>, Organización Vecinal de Seguridad UBS-UV20, publicado por Fundación Paz Ciudadana (2022). De 4,3 delitos por grupo en 2019 a 1,2 en 2021.</li>
+      <li id="n29">Gallup, <a href="https://www.gallup.com/file/analytics/716597/Gallup_Global-Safety-Report-2026.pdf"><i>Global Safety Report 2026</i></a>, en inglés (2026). Chile figura entre los diez resultados más bajos.</li>
+      <li id="n30">Castillo-Riquelme, M. y otros, <a href="https://doi.org/10.1016/j.cities.2026.107378">«Spatial inequalities in urban infrastructure for physical activity in Greater Santiago, Chile»</a>, <i>Cities</i> (2026). La relación con el nivel socioeconómico es moderada.</li>
+      <li id="n31">La Tercera, <a href="https://www.latercera.com/masdeco/verde-para-todos/">«Verde para todos»</a>. El promedio del Gran Santiago es de 3,7 metros cuadrados por habitante. Las plazas pequeñas están mejor repartidas que los parques grandes.</li>
+      <li id="n32">CNN Chile, <a href="https://www.cnnchile.com/pais/mapa-minvu-acceso-areas-verdes/">nota sobre el mapa de acceso a áreas verdes del Ministerio de Vivienda y Urbanismo</a>.</li>
+      <li id="n33">Fernández, I., <a href="https://doi.org/10.4067/S0718-34022022000200193">estudio sobre la cobertura de árboles en las comunas de Santiago</a>, <i>Revista de Geografía Norte Grande</i> (2022).</li>
+      <li id="n34">Corporación Ciudades, <a href="https://corporacionciudades.cl/contaminacion-e-inequidad-luminica-en-las-ciudades/">«Contaminación e inequidad lumínica en las ciudades»</a>. Cita el estudio de la Cámara Chilena de la Construcción y advierte que un exceso de luz no garantiza más seguridad.</li>
+      <li id="n35">Fundación Paz Ciudadana, <a href="https://pazciudadana.cl/noticias/resultados-indice-paz-ciudadana-2026/">«Resultados Índice Paz Ciudadana 2026»</a> (2026). Hogares con al menos una víctima: 34,6% en el nivel alto, 33,5% en el medio y 28,7% en el bajo.</li>
+      <li id="n36">Programa de las Naciones Unidas para el Desarrollo, <i>El miedo al delito en Chile</i>, difundido por <a href="https://www.emol.com/noticias/Nacional/2026/11/05/1216196/miedo-delito-chile-elevado-pnud.html">Emol</a> (5 de noviembre de 2026). Las mujeres y los niveles medio y bajo sienten más inseguridad y restringen más sus actividades.</li>
+      <li id="n37">G5noticias, <a href="https://g5noticias.cl/2026/12/17/vecinos-de-quilpue-finalizan-proyecto-de-restauracion-ecologica-de-plaza-la-pergola/">«Vecinos de Quilpué finalizan proyecto de restauración ecológica de Plaza La Pérgola»</a> (17 de diciembre de 2026).</li>
+      <li id="n38">El Desconcierto, <a href="https://eldesconcierto.cl/medio-ambiente/vecinos-recoleta-recuperan-ladera-olvidada-del-cerro-san-cristobal-reforestacion-y-agroecologia-n5458941">«Vecinos de Recoleta recuperan ladera olvidada del cerro San Cristóbal con reforestación y agroecología»</a>.</li>
+      <li id="n39">El Contraste, <a href="https://elcontraste.cl/region-biobio/2026/06/08/vecinos-recuperan-historico-terreno-abandonado-para-convertirlo-en-una-moderna-plaza-en-negrete/">«Vecinos recuperan histórico terreno abandonado para convertirlo en una moderna plaza en Negrete»</a> (8 de junio de 2026).</li>
+      <li id="n40">Centro de Estudios Justicia y Sociedad UC, estudio «Vidas reclutables», difundido por <a href="https://www.emol.com/noticias/Nacional/2026/11/04/1216087/vidas-reclutables-estudio-ninos-crimen.html">Emol</a> (4 de noviembre de 2026). Los autores lo llaman «enganche progresivo».</li>
+      <li id="n41">Centro de Estudios Justicia y Sociedad UC, estudio «Vidas reclutables», difundido por <a href="https://www.emol.com/noticias/Nacional/2026/11/04/1216087/vidas-reclutables-estudio-ninos-crimen.html">Emol</a> (4 de noviembre de 2026). El 48,7% cometió su primer delito con amigos del barrio, el 19,9% con familiares y el 19,4% solo.</li>
+      <li id="n42">Centro de Estudios Justicia y Sociedad UC, estudio «Vidas reclutables», difundido por <a href="https://www.emol.com/noticias/Nacional/2026/11/04/1216087/vidas-reclutables-estudio-ninos-crimen.html">Emol</a> (4 de noviembre de 2026). Lugares donde se dan los primeros contactos.</li>
+      <li id="n43">Lim, M. y otros, <a href="https://doi.org/10.1007/s00127-024-02740-z">«The KIND Challenge community intervention to reduce loneliness and social isolation»</a>, <i>Social Psychiatry and Psychiatric Epidemiology</i> (2024). La soledad bajó un poco en Estados Unidos y el Reino Unido, pero no en Australia.</li>
+      <li id="n44">Manzano, L., Mohor, A. y Jiménez, W., <a href="https://doi.org/10.1093/oxfordhb/9780190926557.013.48">«Violent victimization in poor neighborhoods of Bogotá, Lima, and Santiago»</a>, Oxford University Press (2020).</li>
+      <li id="n45">Ciudad Emergente, El Gran Malón, <a href="https://www.elgranmalon.cl/organiza-tu-malon">«Organiza tu malón»</a> (2026). Kit «Cajita Malonera», pasos y preguntas frecuentes.</li>
+      <li id="n46">Bennett, T., Holloway, K. y Farrington, D., <a href="https://doi.org/10.4073/csr.2008.18">«The effectiveness of neighborhood watch»</a>, <i>Campbell Systematic Reviews</i> (2008). Metaanálisis de 12 estudios con 18 evaluaciones.</li>
+      <li id="n47">Lagos, R. y Salinas, N., <a href="https://revistas.uautonoma.cl/index.php/riem/article/download/416/423/430">«¿Villas y Hogares Seguros? Prevención del delito en la comuna de Estación Central, Chile»</a>, <i>Revista Iberoamericana de Estudios Municipales</i> (2012). Estudio con 250 hogares.</li>
+      <li id="n48">Barría, M. y Araneda, M., <a href="https://pazciudadana.cl/wp-content/uploads/2022/02/31_UBS-Organizacion-vecinal-Nunoa-Chile.pdf">«Unidades básicas de seguridad (UBS): una forma de organización vecinal para la prevención del delito»</a>, Organización Vecinal de Seguridad UBS-UV20, publicado por Fundación Paz Ciudadana (2022). Protocolos «Sospecha», «Alarma» y «Emergencia».</li>
+      <li id="n49">Ministerio de Vivienda y Urbanismo, Ministerio del Interior y Fundación Paz Ciudadana, <a href="https://pavimentacion.metropolitana.minvu.cl/doc/MPALL/Espacios_urbanos_seguros.pdf"><i>Espacios urbanos seguros</i></a>. Anexo B, «Marchas exploratorias de seguridad».</li>
+      <li id="n50">Fundación Mi Parque, <a href="https://www.miparque.cl/es/como-ayudar/voluntariado-02/">voluntariado</a>. Revisado en diciembre de 2026.</li>
+      <li id="n51">Fundación Mi Parque, <a href="https://miparque.cl/es/postula-tu-proyecto/postulacion-a-plazas/">postulación a plazas</a>. Revisado en diciembre de 2026.</li>
+      <li id="n52">ChileAtiende, <a href="https://www.chileatiende.gob.cl/fichas/22611-programa-denuncia-seguro">«Programa Denuncia Seguro»</a> (2026). La llamada no se graba ni se registra el número.</li>
+      <li id="n53"><a href="https://docs.chile.justia.com/nacionales/leyes/ley-n-19-418.pdf">Ley 19.418 sobre juntas de vecinos y demás organizaciones comunitarias</a>. En zonas rurales bastan 10 personas.</li>
+      <li id="n54">Municipalidad de Ñuñoa, <a href="https://www.nunoa.cl/app/uploads/2025/09/Guia-para-la-conformacion-de-comite-de-seguridad-Nunoa-2025-DEF.pdf"><i>Guía para la conformación de comité de seguridad</i></a> (2025). Los pasos son parecidos en otras comunas.</li>
+      <li id="n55">Van Steden, R. y Mehlbaum, S., <a href="https://doi.org/10.1177/17416590211041017">«Do-it-yourself surveillance: The practices and effects of WhatsApp Neighbourhood Crime Prevention groups»</a>, <i>Crime, Media, Culture</i> (2021).</li>
+      <li id="n56">Sampson, R., Raudenbush, S. y Earls, F., <a href="https://doi.org/10.1126/science.277.5328.918">«Neighborhoods and violent crime: A multilevel study of collective efficacy»</a>, <i>Science</i> (1997). Muestra una asociación, no una causa.</li>
+      <li id="n57">Bennett, T., Holloway, K. y Farrington, D., <a href="https://doi.org/10.4073/csr.2008.18">«The effectiveness of neighborhood watch»</a>, <i>Campbell Systematic Reviews</i> (2008). Revisión de 19 estudios con 43 evaluaciones.</li>
+      <li id="n58">Wo, J., Hipp, J. y Boessen, A., <a href="https://doi.org/10.1111/1745-9125.12101">«Voluntary organizations and neighborhood crime: A dynamic perspective»</a>, <i>Criminology</i> (2016).</li>
+      <li id="n59">Branas, C. y otros, <a href="https://doi.org/10.1073/pnas.1718503115">«Citywide cluster randomized trial to restore blighted vacant land and its effects on violence, crime, and fear»</a>, <i>PNAS</i> (2018). La preocupación por la seguridad al salir de casa bajó 57,8%.</li>
+      <li id="n60">Branas, C. y otros, <a href="https://doi.org/10.1073/pnas.1718503115">«Citywide cluster randomized trial to restore blighted vacant land and its effects on violence, crime, and fear»</a>, <i>PNAS</i> (2018). En los barrios bajo la línea de la pobreza, el total de delitos bajó 13,3%.</li>
+      <li id="n61">Heinze, J. y otros, <a href="https://doi.org/10.1002/ajcp.12270">«Busy Streets Theory: The effects of community-engaged greening on violence»</a>, <i>American Journal of Community Psychology</i> (2018). Datos de 2009 a 2013.</li>
+      <li id="n62">Gong, C. y otros, <a href="https://doi.org/10.1002/ajcp.12622">«Community engagement, greening, and violent crime»</a>, <i>American Journal of Community Psychology</i> (2022).</li>
+      <li id="n63">Welsh, B., Farrington, D. y Douglas, S., <a href="https://doi.org/10.21428/cb6ab371.5b88b0f1">«The impact and policy relevance of street lighting for crime prevention»</a>, <i>Criminology & Public Policy</i> (2022).</li>
+      <li id="n64">Chalfin, A. y otros, <a href="https://doi.org/10.3386/w25798">«Reducing crime through environmental design: Evidence from a randomized experiment of street lighting in New York City»</a>, National Bureau of Economic Research (2019).</li>
+      <li id="n65">Lorenc, T. y otros, <a href="https://doi.org/10.1186/2046-4053-2-30">«Environmental interventions to reduce fear of crime»</a>, <i>Systematic Reviews</i> (2013). Los estudios disponibles eran de baja calidad.</li>
+      <li id="n66">Navarrete-Hernández, P. y otros, <a href="https://doi.org/10.1016/j.landurbplan.2023.104809">«Planning for fear of crime reduction»</a>, <i>Landscape and Urban Planning</i> (2023).</li>
+      <li id="n67">Mora, R. y otros, <a href="https://doi.org/10.1016/j.urbmob.2026.100309">«Safe streets, safer cities? Open streets schemes and urban safety in Santiago de Chile»</a>, <i>Journal of Urban Mobility</i> (2026). Entrevistas a 43 familias o asistentes.</li>
+      <li id="n68">Blair, D. y otros, <a href="https://doi.org/10.1016/j.healthplace.2026.103702">«Longitudinal studies of neighbourhood social cohesion and mental health»</a>, <i>Health & Place</i> (2026).</li>
+      <li id="n69">Lagos, R. y Salinas, N., <a href="https://revistas.uautonoma.cl/index.php/riem/article/download/416/423/430">«¿Villas y Hogares Seguros? Prevención del delito en la comuna de Estación Central, Chile»</a>, <i>Revista Iberoamericana de Estudios Municipales</i> (2012). Villas España, Fernando Gualda y Gustavo Guevara.</li>
+      <li id="n70">La encuesta ICSO-UDP es en línea y no incluye al grupo de menores ingresos. El Índice Paz Ciudadana y la ENUSC se hacen en zonas urbanas.</li>
+    </ol>
+  </section>
+</div>
+</main>
+
+
+<style id="guia-css">
+.guia{position:fixed; z-index:20; font-family:var(--f-ui); opacity:0; pointer-events:none; transition:opacity .2s}
+.guia.ver{opacity:1; pointer-events:auto}
+.guia ol{list-style:none; margin:0; padding:0}
+.guia a{display:flex; gap:10px; align-items:baseline; text-decoration:none; color:var(--gris); font:500 14px/1.3 var(--f-ui); padding:7px 0 7px 14px; border-left:3px solid var(--linea)}
+.guia a b{font:400 16px/1 'Anton',Impact,sans-serif; color:inherit; min-width:.8em}
+.guia a:hover{color:var(--negro)}
+.guia a.activo{color:var(--negro); font-weight:700; border-left-color:var(--coral)}
+.guia a.activo b{color:var(--coral)}
+.guia .g-tit{font:italic 400 15px/1.2 var(--f-texto); color:var(--gris); margin:0 0 10px}
+.guia-fila{display:none}
+@media (min-width:1180px){
+  .guia{top:110px; left:max(24px, calc(50% - 340px - 250px)); width:210px; background:var(--crema); padding:16px 16px 12px; border:1px solid var(--linea)}
+}
+@media (max-width:1179px){
+  .guia{top:var(--guia-top,0px); left:0; right:0; background:var(--crema); border-bottom:1px solid var(--linea); box-shadow:0 2px 10px rgba(0,0,0,.06)}
+  .guia .g-tit{display:none}
+  .cab{padding-top:calc(clamp(48px,7vw,96px) + 52px)}
+  .guia-fila{display:flex; align-items:center; gap:4px; padding:0 8px 0 18px; height:52px}
+  .guia-btn{display:flex; align-items:center; gap:10px; flex:1; min-width:0; background:none; border:0; padding:0; font:700 15px/1.2 var(--f-ui); color:var(--negro); text-align:left; cursor:pointer}
+  .guia-btn b{font:400 20px/1 'Anton',Impact,sans-serif; color:var(--coral)}
+  .guia-btn span{overflow:hidden; text-overflow:ellipsis; white-space:nowrap}
+  .guia-btn i{font-style:normal; color:var(--gris); margin-left:auto; transition:transform .2s}
+  .guia.abierta .guia-btn i{transform:rotate(180deg)}
+  .guia-flecha{flex:none; width:40px; height:40px; border:0; background:none; font:700 20px/1 var(--f-ui); color:var(--negro); cursor:pointer}
+  .guia-flecha:disabled{color:var(--linea); cursor:default}
+  .guia ol{display:none; padding:4px 18px 14px}
+  .guia.abierta ol{display:block}
+}
+.parte{scroll-margin-top:72px}
+@media (prefers-reduced-motion:reduce){.guia{transition:none}}
+</style>
+<script>
+(function(){
+  var links=[].slice.call(document.querySelectorAll('.indice ol a'));
+  if(!links.length) return;
+  var items=links.map(function(a,i){return {id:a.getAttribute('href').slice(1), txt:a.textContent, n:i+1}});
+  var nav=document.createElement('nav'); nav.className='guia'; nav.setAttribute('aria-label','Capítulos de este desafío');
+  nav.innerHTML='<div class="guia-fila"><button class="guia-flecha" data-d="-1" aria-label="Capítulo anterior">‹</button><button class="guia-btn" aria-expanded="false"><b></b><span></span><i>▾</i></button><button class="guia-flecha" data-d="1" aria-label="Capítulo siguiente">›</button></div><p class="g-tit">En este desafío</p><ol>'+
+    items.map(function(it){return '<li><a href="#'+it.id+'"><b>'+it.n+'</b>'+it.txt+'</a></li>'}).join('')+'</ol>';
+  document.body.appendChild(nav);
+  var as=[].slice.call(nav.querySelectorAll('ol a')), btn=nav.querySelector('.guia-btn'), actual=0;
+  function ir(i){var el=document.getElementById(items[i].id); if(el) el.scrollIntoView({behavior: matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'}); nav.classList.remove('abierta'); btn.setAttribute('aria-expanded','false');}
+  as.forEach(function(a,i){a.addEventListener('click',function(e){e.preventDefault(); ir(i);})});
+  btn.addEventListener('click',function(){var ab=nav.classList.toggle('abierta'); btn.setAttribute('aria-expanded',ab)});
+  [].forEach.call(nav.querySelectorAll('.guia-flecha'),function(f){f.addEventListener('click',function(){var j=actual+ +f.dataset.d; if(j>=0&&j<items.length) ir(j);})});
+  var indice=document.querySelector('.indice');
+  function marcar(){
+    var y=innerHeight*0.3, k=0;
+    items.forEach(function(it,i){var el=document.getElementById(it.id); if(el && el.getBoundingClientRect().top<=y) k=i;});
+    actual=k;
+    as.forEach(function(a,i){a.classList.toggle('activo',i===k); if(i===k) a.setAttribute('aria-current','true'); else a.removeAttribute('aria-current');});
+    btn.querySelector('b').textContent=items[k].n; btn.querySelector('span').textContent=items[k].txt;
+    var fl=nav.querySelectorAll('.guia-flecha'); fl[0].disabled=k===0; fl[1].disabled=k===items.length-1;
+    var r=indice.getBoundingClientRect(); var notas=document.getElementById('notas');
+    var fin=notas && notas.getBoundingClientRect().top<innerHeight*0.5;
+    var mg=document.querySelector('.migas'); nav.style.setProperty('--guia-top', (mg ? Math.max(0, Math.round(mg.getBoundingClientRect().bottom)) : 0)+'px');
+    var movil=matchMedia('(max-width:1179px)').matches; /* en móvil la barra se ve desde el inicio */
+    nav.classList.toggle('ver', (movil || r.bottom<0) && !fin);
+    if(!nav.classList.contains('ver')) nav.classList.remove('abierta');
+  }
+  addEventListener('scroll',marcar,{passive:true}); addEventListener('resize',marcar); marcar();
+})();
+</script>
+<script src="../js/datos/areas.js?v=44"></script>
+<script src="../js/menu.js?v=5" data-base="../"></script>
+</body>
+</html>

@@ -299,6 +299,14 @@ window.RELACIONADOS = {
   "estigma",
   "cohesion"
  ],
+ "seguridad-barrio": [
+  "cohesion",
+  "redes-de-cuidado",
+  "riesgos-adolescencia",
+  "proteccion-mayores",
+  "pobreza-infantil",
+  "adicciones"
+ ],
  "reinsercion": [
   "empleo",
   "riesgos-adolescencia",
