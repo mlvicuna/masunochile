@@ -138,12 +138,13 @@
     return orden;
   }
   /* botón «Esto me importa. ¿Qué puedo hacer?» (igual al de las páginas de desafío). En el inicio lleva a la sección «¿Qué puedo hacer?» de la noticia. */
-  /* destino del botón: la acción de hoy, dentro de la noticia */
-  function destinoQueHacer(n, enLaNoticia){
-    return enLaNoticia ? '#que-hacer' : '#/noticia/' + n.id + '?ir=que-hacer';
+  /* destino del botón: las acciones («Cómo hacerse cargo») del desafío principal de la noticia */
+  function destinoQueHacer(n){
+    var x = n.temas[0];
+    return PAGINAS[x] ? 'desafio/' + PAGINAS[x] + '.html#p3' : '#/tema/' + x;
   }
   function botonQueHacer(href){
-    return '<p class="i2-ir"><a href="' + href + '"><span class="i2-ir-txt"><em>Esto me importa.</em><b>¿Qué puedo hacer?</b></span><span class="i2-ir-f" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 5v14M6 13l6 6 6-6"/></svg></span></a></p>';
+    return '<p class="i2-ir"><a href="' + href + '"><span class="i2-ir-txt"><em>Esto me importa.</em><b>¿Qué puedo hacer?</b></span><span class="i2-ir-f" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a></p>';
   }
   function vistaInicio(){
     /* 18 dic 2026: abre con las noticias del último día (la principal grande y las demás al lado), una cinta con las anteriores y después las causas */
@@ -448,17 +449,13 @@
         '<span class="i2-nd-ir">Ver el desafío <span aria-hidden="true">→</span></span></span></a>';
       return '<a class="i2-hd" href="#/tema/' + x + '"><small>Es parte del desafío</small><b>' + esc(t.n) + '</b><span class="i2-hd-f" aria-hidden="true">→</span><span class="i2-hd-p">Pronto lo explicamos a fondo; mientras, ahí están las noticias que lo tocan.</span></a>';
     }
-    /* formato del 23 dic 2026: qué pasó, por qué te importa, qué puedes hacer hoy con la evidencia que lo respalda, y el desafío */
+    /* qué pasó, por qué te importa y el desafío, donde están las acciones. Los campos hoy, como y evidencia no se muestran */
     function cuerpo(){
-      var e = n.evidencia;
       function enlace(f){ return '<a href="' + esc(f.u) + '" target="_blank" rel="noopener">' + esc(f.n) + '</a>'; }
       return '<div class="i2-col i2-nn-txt"><h2 class="i2-kick">Qué pasó</h2><p>' + esc(n.que) + '</p>' +
         (n.fuente ? '<p class="i2-nn-fuente">Fuente: ' + enlace(n.fuente) + '</p>' : '') +
         '<h2 class="i2-kick">Por qué te importa</h2><p>' + esc(n.importa) + '</p></div>' +
-        '<section class="i2-col i2-nn-hacer" id="que-hacer"><h2>¿Qué puedes hacer hoy?</h2>' +
-          '<p class="i2-nn-accion">' + esc(n.hoy) + '</p><p>' + esc(n.como) + '</p>' +
-          '<div class="i2-nn-ev"><h3>Por qué sirve</h3><p>' + esc(e.t) + '</p><p>' + esc(e.limite) + '</p><p class="i2-nn-fuente">' + (e.otro ? 'Estudios: ' : 'Estudio: ') + enlace(e) + (e.otro ? ' y ' + enlace(e.otro) : '') + '</p></div></section>' +
-        '<section class="i2-ancho i2-nn-des"><h2>Si quieres hacer más</h2><div class="i2-nn-des-l">' + n.temas.map(desafio).join('') + '</div></section>';
+        '<section class="i2-ancho i2-nn-des"><h2>Si esto te importa, sigue aquí</h2><div class="i2-nn-des-l">' + n.temas.map(desafio).join('') + '</div></section>';
     }
     var otras = NOTICIAS.filter(function(x){ return x.id !== n.id && x.temas.some(function(t){ return n.temas.indexOf(t) > -1; }); });
     NOTICIAS.forEach(function(x){ if (otras.length < 3 && x.id !== n.id && otras.indexOf(x) < 0) otras.push(x); });
@@ -466,7 +463,7 @@
     return '<article class="ini2 i2-nota">' +
       '<header class="i2-ancho i2-nn-cab"><div><p class="i2-nn-meta">' + (c0 ? '<span class="i2-nn-causa i2-a-' + c0.c + '">' + esc(c0.n) + '</span>' : '') + '<span>' + fecha(n.iso) + '</span></p>' +
         '<h1>' + esc(n.t) + '</h1><p class="i2-nn-g">' + esc(n.gancho) + '</p>' +
-        botonQueHacer(destinoQueHacer(n, true)) + '</div>' +
+        botonQueHacer(destinoQueHacer(n)) + '</div>' +
         '<figure class="i2-nn-foto"><img src="' + esc(n.img) + '" alt=""></figure></header>' +
       cuerpo() +
       (otras.length ? '<section class="i2-ancho i2-nn-mas"><h2>Más noticias</h2><div class="i2-nts">' + otras.map(function(x){
@@ -493,7 +490,7 @@
         SINONIMOS[t.id] || []).join(' ');
       INDICE.push({tipo:'tema', id:t.id, t:t.n, txt:txt, resumen:t.d, url:'#/tema/' + t.id});
     });
-    NOTICIAS.forEach(function(n){ INDICE.push({tipo:'noticia', id:n.id, t:n.t, txt:n.t + ' ' + n.gancho + ' ' + n.que + ' ' + n.hoy, resumen:n.gancho, url:'#/noticia/' + n.id}); });
+    NOTICIAS.forEach(function(n){ INDICE.push({tipo:'noticia', id:n.id, t:n.t, txt:n.t + ' ' + n.gancho + ' ' + n.que, resumen:n.gancho, url:'#/noticia/' + n.id}); });
   }
   function fragmento(txt, q){
     var nt = norm(txt), i = nt.indexOf(q); if (i < 0) return '';
