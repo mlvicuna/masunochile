@@ -85,7 +85,7 @@ window.ACCIONES = [
   "n": 1,
   "donde": "Cada día, en tu casa o en tu barrio",
   "t": "Leerles en voz alta a niños pequeños, conversando sobre el cuento: a tus hijos cada día, o a otros niños en el consultorio o el jardín",
-  "r": "Elige un momento fijo, como antes de dormir, y empieza desde que tu hijo es guagua: la Academia Americana de Pediatría recomienda leer desde el nacimiento hasta por lo menos kínder.",
+  "r": "Leer conversando sobre el cuento mejora sobre todo las palabras que el niño usa, y el efecto es mayor en los más pequeños. La Academia Americana de Pediatría recomienda leer desde el nacimiento hasta por lo menos kínder.",
   "url": "desafio/primera-infancia.html#hacer-1"
  },
  {
@@ -101,7 +101,7 @@ window.ACCIONES = [
   "n": 3,
   "donde": "En tu trabajo",
   "t": "Promover en tu trabajo que padres y madres usen completo su permiso postnatal para cuidar a su hijo",
-  "r": "Después de las doce semanas de postnatal, la madre tiene otras doce de postnatal parental, o dieciocho a media jornada, y puede traspasar al padre hasta seis.",
+  "r": "La madre puede traspasar al padre hasta seis semanas de su postnatal parental, y casi ningún padre lo usa.",
   "url": "desafio/primera-infancia.html#hacer-3"
  },
  {
@@ -117,7 +117,7 @@ window.ACCIONES = [
   "n": 2,
   "donde": "En el colegio de tus hijos",
   "t": "Proponer en el colegio un programa de autocuidado y prevención del abuso que tenga evidencia",
-  "r": "Todos los colegios y jardines están obligados a tener un protocolo frente al abuso sexual, pero ninguna norma les exige enseñar a los niños a prevenirlo.",
+  "r": "Los programas de prevención en el colegio aumentan lo que los niños saben y sus conductas de autoprotección.",
   "url": "desafio/proteccion-infancia.html#hacer-2"
  },
  {
