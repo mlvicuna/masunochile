@@ -285,7 +285,7 @@ window.ACCIONES = [
   "n": 1,
   "donde": "En tu casa, cada día",
   "t": "Leerles a tus hijos en voz alta cada día, conversando sobre el cuento",
-  "r": "Un metaanálisis de 19 ensayos con niños de uno a seis años encontró que enseñar a los padres a compartir libros mejora el lenguaje que los niños usan para expresarse, con un efecto que en educación se considera mediano.",
+  "r": "En 19 ensayos con niños de uno a seis años, enseñar a los padres a compartir libros mejoró el lenguaje de sus hijos. Dio lo mismo cuánto habían estudiado esos padres. Lo que sí importó fue hacerlo seguido.",
   "url": "desafio/leer-comprender.html#hacer-1"
  },
  {
@@ -293,7 +293,7 @@ window.ACCIONES = [
   "n": 2,
   "donde": "Dos o más veces a la semana, durante todo el año escolar",
   "t": "Ser tutor de lectura voluntario cada semana",
-  "r": "En Chile hay un ensayo con 6.129 alumnos de cuarto básico de 85 escuelas. Los niños de las escuelas sorteadas tuvieron tutorías de lectura con universitarios voluntarios durante tres meses.",
+  "r": "En Chile, 85 escuelas participaron en un ensayo con universitarios voluntarios. Las tutorías duraron tres meses.",
   "url": "desafio/leer-comprender.html#hacer-2"
  },
  {
@@ -301,7 +301,7 @@ window.ACCIONES = [
   "n": 3,
   "donde": "Con tu trabajo, tu junta de vecinos o tu comunidad",
   "t": "Organizar con tu trabajo o tu comunidad un programa de tutores de lectura",
-  "r": "Los programas organizados con voluntarios funcionaron, en los ensayos, solo cuando tenían material preparado, un coordinador y tutores estables.",
+  "r": "En Irlanda del Norte, voluntarios de empresas leían con niños una vez a la semana y no hubo cambios. Cuando fueron dos veces, los niños leyeron con más fluidez, aunque sin comprender mejor.",
   "url": "desafio/leer-comprender.html#hacer-3"
  },
  {
@@ -389,7 +389,7 @@ window.ACCIONES = [
   "n": 1,
   "donde": "En tu familia, una tarde tranquila",
   "t": "Conversar con un familiar mayor sobre lo que quiere para el final de su vida",
-  "r": "En un ensayo con personas de 80 años o más, los deseos para el final se respetaron en el 86% de los casos cuando los habían conversado, y en el 30% cuando no.",
+  "r": "En un hospital de Australia, un equipo preparado ofreció esta conversación a personas de 80 años o más. Entre quienes murieron, los deseos se respetaron en casi nueve de cada diez casos; sin la conversación, en tres de cada diez.",
   "url": "desafio/duelo.html#hacer-1"
  },
  {
@@ -397,7 +397,7 @@ window.ACCIONES = [
   "n": 2,
   "donde": "Con un compañero o un vecino, muchos meses después de la pérdida",
   "t": "Acompañar a un compañero de trabajo o un vecino que sigue muy afectado muchos meses después de una pérdida a buscar una terapia especializada en duelo",
-  "r": "En un ensayo con personas de 50 años o más, siete de cada diez mejoraron con una terapia especializada en duelo, frente a tres de cada diez con una terapia para la depresión. El problema es llegar.",
+  "r": "Cuando la pena sigue detenida, una terapia especializada en duelo ayudó a siete de cada diez personas en un ensayo. Llegar a ella es lo que cuesta.",
   "url": "desafio/duelo.html#hacer-2"
  },
  {
@@ -581,7 +581,7 @@ window.ACCIONES = [
   "n": 1,
   "donde": "En tu tiempo libre, una vez a la semana o al mes",
   "t": "Participar en actividades inclusivas junto a personas con discapacidad",
-  "r": "El trato directo cambia la mirada. En una revisión de doce estudios en colegios, pasar tiempo con personas con discapacidad mejoró la actitud de los niños. Verlas en un video no alcanzó.",
+  "r": "Una revisión de doce estudios en colegios encontró que conocer en persona a alguien con discapacidad mejora la actitud de los niños. Verlo en un video no mostró cambios.",
   "url": "desafio/discapacidad.html#hacer-1"
  },
  {
@@ -589,7 +589,7 @@ window.ACCIONES = [
   "n": 2,
   "donde": "En tu trabajo, durante los próximos meses",
   "t": "Promover en tu trabajo el empleo con apoyo para personas con discapacidad",
-  "r": "En el empleo con apoyo, la persona entra a un trabajo común, con contrato, y un preparador laboral la acompaña a ella y al equipo mientras aprende. Se busca primero el puesto y se aprende ahí.",
+  "r": "En el empleo con apoyo, la persona entra a un trabajo común, con contrato, y un preparador laboral la acompaña mientras aprende.",
   "url": "desafio/discapacidad.html#hacer-2"
  },
  {
