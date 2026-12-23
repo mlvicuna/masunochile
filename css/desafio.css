@@ -1,7 +1,7 @@
 /* Minga Social · diseño de los desafíos en dos partes («dos puertas», 23 dic 2026).
    Lo usan las páginas de desafio/ que llevan <main class="dos-puertas">; js/desafio.js abre y cierra las partes.
    --campo y --sobre son el color de la causa y el del texto encima: cada página puede cambiarlos en su <main>. */
-:root{--campo:#F0503A;--sobre:#151515;--coral:#F0503A;--osc:#123F2B;--neg:#151515;--crema:#FBF6EC;--arena:#f3ecdd;--hel:#70B865;--dur:#FFC2A8;--gris:#5b5750;--ctx:#B8321D;--lin:#ddd3bf;--ui:Archivo,system-ui,sans-serif;--tx:'Source Serif 4',Georgia,serif;--tit:Anton,Impact,sans-serif;--m:clamp(20px,5vw,72px)}
+:root{--campo:#F0503A;--sobre:#151515;--coral:#F0503A;--osc:#123F2B;--neg:#151515;--crema:#FBF6EC;--arena:#f3ecdd;--hel:#70B865;--dur:#FFC2A8;--gris:#5b5750;--cifra:#26753A;--lin:#ddd3bf;--ui:Archivo,system-ui,sans-serif;--tx:'Source Serif 4',Georgia,serif;--tit:Anton,Impact,sans-serif;--m:clamp(20px,5vw,72px)}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:76px}
 body{margin:0;background:var(--crema);color:var(--neg);font:400 19px/1.6 var(--tx)}
@@ -26,7 +26,7 @@ section.banda{padding-bottom:clamp(52px,6vw,88px);margin-top:clamp(52px,6vw,88px
 .banda+.banda{margin-top:0}
 .arena{background:var(--arena)}
 sup{line-height:0}
-sup a{font:700 12px/1 var(--ui);color:var(--ctx);text-decoration:none;padding:4px 1px}
+sup a{font:700 12px/1 var(--ui);color:var(--cifra);text-decoration:none;padding:4px 1px}
 .resumen{background:var(--campo);color:var(--sobre)}
 .resumen p{font-size:clamp(19px,1.45vw,22px);line-height:1.5}
 .resumen p:first-of-type{font-weight:600}
@@ -68,20 +68,20 @@ summary{cursor:pointer}
 .barras div{flex:1;display:flex;flex-direction:column;justify-content:flex-end;height:250px}
 .barras span{flex:none;background:var(--coral);opacity:.42;max-height:180px}
 .barras div:last-child span{opacity:1}
-.barras b{font:400 34px/1 var(--tit);margin-bottom:8px}
+.barras b{color:var(--cifra);font:400 34px/1 var(--tit);margin-bottom:8px}
 .barras i{font:500 15px/1.25 var(--ui);margin-top:8px;color:var(--gris);white-space:nowrap}
 .grafico small{display:block;font:500 13.5px/1.4 var(--ui);color:var(--gris);margin-top:12px}
 .cien{display:grid;grid-template-columns:repeat(20,1fr);gap:clamp(4px,.6vw,9px)}
-.cien i{aspect-ratio:1;border-radius:50%;border:2px solid var(--coral)}
-.cien .on{background:var(--coral)}
+.cien i{aspect-ratio:1;border-radius:50%;border:2px solid #b5a88c}
+.cien .on{border-color:var(--coral);background:var(--coral)}
 .cien-t{font:600 17px/1.4 var(--ui);margin:18px 0 40px}
 .tercio{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-bottom:28px}
-.tercio i{aspect-ratio:1;border-radius:50%;border:3px solid var(--coral)}
-.tercio .on{background:var(--coral)}
+.tercio i{aspect-ratio:1;border-radius:50%;border:3px solid #b5a88c}
+.tercio .on{border-color:var(--coral);background:var(--coral)}
 .tercio p{grid-column:1/-1;font:700 21px/1.32 var(--ui);margin:10px 0 0}
 .puerta{background:var(--arena);padding:20px 22px;margin:0 0 20px}
 .puerta p{font:500 17px/1.45 var(--ui);margin:0 0 8px}
-.puerta a{font:700 16px/1.3 var(--ui);color:var(--ctx)}
+.puerta a{font:700 16px/1.3 var(--ui);color:var(--cifra)}
 .puerta i{font-style:normal}
 .cols{columns:2;column-gap:48px}
 .cols .nosabe{break-inside:avoid;background:var(--dur);padding:24px}
@@ -113,7 +113,7 @@ summary{cursor:pointer}
 .cap[open] summary::after{content:"–"}
 .cap summary h3{font-size:27px;margin:0}
 .cap summary p{margin:0;font-size:18px;line-height:1.45}
-.cap summary b{font:400 46px/1 var(--tit);color:var(--ctx);white-space:nowrap}
+.cap summary b{font:400 46px/1 var(--tit);color:var(--cifra);white-space:nowrap}
 .cap summary:hover h3{text-decoration:underline}
 .cap .fila{grid-template-columns:6fr 4fr;border:0;padding:12px 0 44px}
 .cap .cols{padding-bottom:36px}
@@ -169,7 +169,7 @@ body{font-size:18px}
 .orgs h3{font:700 18px/1.25 var(--ui);margin:0}
 .orgs a:hover h3{text-decoration:underline}
 .orgs p{font-size:16.5px;line-height:1.42;margin:4px 0}
-.orgs span{font:600 14px/1.3 var(--ui);color:var(--ctx)}
+.orgs span{font:600 14px/1.3 var(--ui);color:var(--cifra)}
 /* migas sobre la foto, relacionados y paso a la segunda parte */
 .migas{font:600 15px/1.3 var(--ui);margin:0 0 18px}
 .migas ol{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
