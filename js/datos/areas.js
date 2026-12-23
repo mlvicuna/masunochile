@@ -2,7 +2,8 @@
    Base: doc «Minga Social: mapa de áreas y desafíos» (14 dic 2026), https://claude.ai/artifact/KXXGH5GAQ2pxsyMihRoC8b
    9 causas (en el código se llaman AREAS) y 40 desafíos. Un desafío puede estar en más de una causa (campo areas):
    la primera es la principal y las demás son las «También en» del mapa.
-   listo: true cuando el desafío ya tiene su página escrita. */
+   listo: true cuando el desafío ya tiene su página escrita.
+   archivo: solo si la página se llama distinto del id (desafio/<archivo>.html). */
 
 window.AREAS = [
   {id:'mayores', n:'Personas mayores', c:'coral', frase:'Contra la soledad, más encuentros.',
@@ -26,7 +27,7 @@ window.AREAS = [
 ];
 
 window.TEMAS_LISTA = [
-  {id:'soledad-mayores', n:'Soledad en personas mayores', areas:['mayores','cuidados'], listo:true, d:'Casi la mitad de las personas mayores se siente sola.'},
+  {id:'soledad-mayores', archivo:'soledad', n:'Soledad en personas mayores', areas:['mayores','cuidados'], listo:true, d:'Casi la mitad de las personas mayores se siente sola.'},
   {id:'edadismo', n:'Edadismo', areas:['mayores','inclusion','trabajo'], listo:true, d:'Los prejuicios sobre la vejez pesan en el trato, el trabajo y la salud.'},
   {id:'proteccion-mayores', n:'Protección de las personas mayores', areas:['mayores','seguridad'], listo:true, d:'Maltrato, estafas, caídas y lo que pasa cuando aparece la dependencia.'},
   {id:'brecha-digital', n:'Brecha digital', areas:['mayores','educacion','seguridad'], listo:true, d:'Trámites, bancos y salud que pasaron a internet, y quienes quedaron atrás.'},
@@ -53,13 +54,13 @@ window.TEMAS_LISTA = [
   {id:'cohesion', n:'Tolerancia y diversidad', areas:['inclusion','seguridad'], d:'El trato de todos los días a quien es o piensa distinto.', listo:true},
   {id:'migrantes', n:'Migrantes', areas:['inclusion','ninez','trabajo'], d:'Familias que llegaron a Chile y buscan su lugar.', listo:true},
   {id:'indigenas', n:'Pueblos indígenas', areas:['inclusion','ninez','educacion'], d:'Conocer y valorar las culturas y lenguas de los pueblos originarios.', listo:true},
-  {id:'trato-digno', n:'Personas con discapacidad', areas:['inclusion','trabajo','ninez'], d:'El trato, la calle, el trabajo y el juego, compartidos con quienes hoy quedan fuera.', listo:true},
+  {id:'trato-digno', archivo:'discapacidad', n:'Personas con discapacidad', areas:['inclusion','trabajo','ninez'], d:'El trato, la calle, el trabajo y el juego, compartidos con quienes hoy quedan fuera.', listo:true},
   {id:'neurodivergencias', n:'Neurodivergencias', areas:['inclusion','educacion','ninez'], d:'Autismo, TDAH y otras formas de aprender, en todas las edades.', listo:true},
   {id:'cuidar-a-quien-cuida', n:'Cuidar a quien cuida', areas:['cuidados','mayores','inclusion','ninez'], d:'Quienes cuidan a un familiar, muchas veces sin descanso.', listo:true},
   {id:'redes-de-cuidado', n:'Redes de cuidado', areas:['cuidados','mayores','ninez'], d:'Vecinos y comunidades que se organizan para cuidar.', listo:true},
   {id:'empleo', n:'Capacitación y empleo', areas:['trabajo','ninez','mayores','inclusion','seguridad'], listo:true, d:'Buscar trabajo cuesta más a los jóvenes, a los mayores de 50 y a quien vuelve después de una pausa.'},
   {id:'emprendedores', n:'Emprendedores', areas:['trabajo','inclusion'], listo:true, d:'Pequeños negocios que sostienen a familias y barrios.'},
-  {id:'buen-trato-trabajo', n:'Buen trato en el trabajo', areas:['trabajo','salud','inclusion','cuidados'], d:'Acoso laboral, salud mental y cómo conciliar trabajo y cuidados, desde lo que puede hacer un compañero.', listo:true},
+  {id:'buen-trato-trabajo', archivo:'buen-trato', n:'Buen trato en el trabajo', areas:['trabajo','salud','inclusion','cuidados'], d:'Acoso laboral, salud mental y cómo conciliar trabajo y cuidados, desde lo que puede hacer un compañero.', listo:true},
   {id:'fin-de-mes', n:'Llegar a fin de mes', areas:['trabajo','ninez','ambiente'], listo:true, d:'Hogares donde no alcanza la comida, deudas que crecen y vergüenza de pedir ayuda.'},
   {id:'calle-vivienda', n:'Vivienda y situación de calle', areas:['trabajo','salud','ninez','inclusion'], listo:true, d:'Personas en situación de calle, campamentos y familias que viven hacinadas o allegadas.'},
   {id:'violencia', n:'Violencia y apoyo a víctimas', areas:['seguridad','ninez','inclusion'], listo:true, d:'Escuchar a quien vive violencia sin juzgar, y saber dónde pedir ayuda.'},
