@@ -31,6 +31,10 @@
     'animales':'animales','agua-residuos':'agua-residuos','incendios':'incendios','seguridad-barrio':'seguridad-barrio','reinsercion':'reinsercion','violencia':'violencia','calle-vivienda':'calle-vivienda','fin-de-mes':'fin-de-mes','buen-trato-trabajo':'buen-trato','trato-digno':'discapacidad','neurodivergencias':'neurodivergencias','adicciones':'adicciones','duelo':'duelo','donacion':'donacion','ninos-hospitalizados':'ninos-hospitalizados','alimentacion':'alimentacion','cohesion':'cohesion','migrantes':'migrantes','indigenas':'indigenas','trastornos-alimentarios':'trastornos-alimentarios','soledad-mayores':'soledad','edadismo':'edadismo','salud-mental-jovenes':'salud-mental-jovenes','primera-infancia':'primera-infancia','proteccion-infancia':'proteccion-infancia','pantallas':'pantallas','convivencia-escolar':'convivencia-escolar','proyecto-de-vida':'proyecto-de-vida','brecha-digital':'brecha-digital','proteccion-mayores':'proteccion-mayores','riesgos-adolescencia':'riesgos-adolescencia','pobreza-infantil':'pobreza-infantil','nivelacion':'nivelacion','leer-comprender':'leer-comprender','cuidar-a-quien-cuida':'cuidar-a-quien-cuida','redes-de-cuidado':'redes-de-cuidado','violencia-colegios':'violencia-colegios','estigma':'estigma','suicidio':'suicidio','empleo':'empleo','emprendedores':'emprendedores'};
   function listo(id){ return !!D[id] || !!PAGINAS[id]; }
   function colorTema(id){ var d = D[id]; if (d && d.color) return d.color; var t = tema(id); return t ? area(t.areas[0]).c : 'coral'; }
+  /* 23 dic 2026: las noticias con evidencia (formato nuevo) son las que se muestran en el inicio y en «Más noticias».
+     Las anteriores siguen en la lista completa, en el buscador y en sus enlaces. */
+  var VIGENTES = NOTICIAS.filter(function(n){ return n.evidencia; });
+  if (VIGENTES.length < 4) VIGENTES = NOTICIAS;
   function noticiasDe(id){ return NOTICIAS.filter(function(n){ return n.temas.indexOf(id) > -1; }); }
   function dominio(u){ try { return new URL(u).hostname.replace(/^www\./,''); } catch(e){ return u; } }
 
@@ -151,7 +155,7 @@
   }
   function vistaInicio(){
     /* 18 dic 2026: abre con las noticias del último día (la principal grande y las demás al lado), una cinta con las anteriores y después las causas */
-    var ns = NOTICIAS.slice(), dia = ns.length ? ns[0].iso : '';
+    var ns = VIGENTES.slice(), dia = ns.length ? ns[0].iso : '';
     var delDia = ns.filter(function(n){ return n.iso === dia; });
     var lado = delDia.slice(1, 4); ns.forEach(function(n){ if (lado.length < 3 && n.iso !== dia) lado.push(n); });
     var cinta = ns.filter(function(n){ return delDia.indexOf(n) < 0 && lado.indexOf(n) < 0; }).slice(0, 12);
@@ -161,7 +165,7 @@
     var cp = p && causaDe(p);
     /* la noticia y su desafío son dos enlaces distintos: el desafío lleva directo a su página */
     var principal = p ? '<article class="i2-hp i2-a-' + (cp ? cp.c : 'coral') + '"><a class="i2-hp-a" href="#/noticia/' + p.id + '">' +
-      '<span class="i2-hp-img"><img src="' + esc(p.img) + '" alt="" loading="eager"><span class="i2-hp-causa">' + esc(cp ? cp.n : '') + '</span></span>' +
+      '<span class="i2-hp-img"><img src="' + esc(p.img) + '" alt=""' + (p.pos ? ' style="object-position:' + esc(p.pos) + '"' : '') + ' loading="eager"><span class="i2-hp-causa">' + esc(cp ? cp.n : '') + '</span></span>' +
       '<span class="i2-hp-txt"><h2 id="hoyTit">' + esc(p.t) + '</h2><span class="i2-hp-g">' + esc(p.gancho) + '</span>' +
       '</span></a><div class="i2-hp-acc">' + botonQueHacer(destinoQueHacer(p)) + desafio(p) + '</div></article>' : '';
     var col = '<div class="i2-hl"><p class="i2-hl-t">' + 'Más noticias' + '</p>' + lado.map(function(n){
@@ -468,8 +472,8 @@
           '<div class="i2-nn-ev"><h3>Por qué sirve</h3><p>' + esc(e.t) + '</p><p>' + esc(e.limite) + '</p><p class="i2-nn-fuente">Estudio: ' + enlace(e) + '</p></div></section>' +
         '<section class="i2-ancho i2-nn-des"><h2>Si quieres hacer más</h2><div class="i2-nn-des-l">' + n.temas.map(desafio).join('') + '</div></section>';
     }
-    var otras = NOTICIAS.filter(function(x){ return x.id !== n.id && x.temas.some(function(t){ return n.temas.indexOf(t) > -1; }); });
-    NOTICIAS.forEach(function(x){ if (otras.length < 3 && x.id !== n.id && otras.indexOf(x) < 0) otras.push(x); });
+    var otras = VIGENTES.filter(function(x){ return x.id !== n.id && x.temas.some(function(t){ return n.temas.indexOf(t) > -1; }); });
+    VIGENTES.forEach(function(x){ if (otras.length < 3 && x.id !== n.id && otras.indexOf(x) < 0) otras.push(x); });
     otras = otras.slice(0, 3);
     return '<article class="ini2 i2-nota">' +
       '<header class="i2-ancho i2-nn-cab"><div><p class="i2-nn-meta">' + (c0 ? '<span class="i2-nn-causa i2-a-' + c0.c + '">' + esc(c0.n) + '</span>' : '') + '<span>' + fecha(n.iso) + '</span></p>' +

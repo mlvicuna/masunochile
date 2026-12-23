@@ -3,6 +3,139 @@
 /* 23 dic 2026: formato nuevo (ver «soledad-mayores»): que (40 a 60 palabras) + fuente, importa, hoy + como + evidencia, y puente al desafío. Una noticia usa el formato nuevo cuando trae «evidencia». */
 window.NOTICIAS=[
 {
+"id": "trabajo-despues-de-los-50",
+"t": "Buscar trabajo después de los 50",
+"iso": "2026-11-29",
+"img": "https://images.pexels.com/photos/8441791/pexels-photo-8441791.jpeg?auto=compress&cs=tinysrgb&w=1600",
+"temas": [
+"empleo",
+"edadismo"
+],
+"gancho": "La mayoría valora la experiencia de los mayores de 50, pero pocos ven que se los contrate.",
+"que": "Una carta publicada en La Tercera muestra una distancia. En el estudio Chile No Sabe 2026, el 88,3% de las personas encuestadas reconoce el aporte de quienes tienen 50 años o más, pero solo el 28,8% dice que es frecuente ver que se los contrate. Quien busca trabajo a esa edad puede quedar fuera antes de la primera entrevista.",
+"fuente": {
+"n": "La Tercera, Cartas al director",
+"u": "https://www.latercera.com/cartas-al-director/noticia/el-desempleo-tambien-tiene-edad/"
+},
+"importa": "Quizás conoces a alguien que perdió su trabajo después de muchos años: un primo, una excompañera, el papá de un amigo. Buscar sin compañía cansa, y con los meses es fácil perder el orden. Sentarte con esa persona una tarde está a tu alcance, aunque no tengas un empleo que ofrecerle.",
+"hoy": "Siéntate hoy con alguien que busca trabajo y ayúdalo a escribir su plan de la semana.",
+"como": "Anoten a cuántos lugares va a postular, qué días y por qué medios. Mientras más concreto, mejor: el lunes, dos postulaciones en un portal; el miércoles, dejar el currículum en tres locales del barrio.",
+"evidencia": {
+"t": "En Sudáfrica, un experimento con jóvenes desempleados comparó a quienes completaron un plan detallado de búsqueda con quienes no lo hicieron. Los que hicieron el plan enviaron 15% más postulaciones, usaron más medios para buscar y la proporción que tenía empleo después fue 26% mayor.",
+"limite": "Participaron jóvenes, así que falta saber si funciona igual después de los 50. El plan se hacía en un taller de orientación laboral, no con un familiar o un amigo.",
+"n": "Abel y otros, American Economic Journal: Applied Economics (2019)",
+"u": "https://doi.org/10.1257/app.20170566"
+},
+"puente": "Aquí puedes ver qué ayuda a encontrar trabajo y de qué otras formas acompañar a quien busca.",
+"mujeres": false
+},
+{
+"id": "ensenar-tramites-en-linea",
+"t": "Aprender a hacer un trámite en línea",
+"iso": "2026-11-30",
+"img": "https://images.pexels.com/photos/3791665/pexels-photo-3791665.jpeg?auto=compress&cs=tinysrgb&w=1600",
+"temas": [
+"brecha-digital"
+],
+"gancho": "Tener internet no basta para hacer un trámite. También hay que saber usarla.",
+"que": "Chile subió al puesto 30 entre 193 países en la Encuesta de Gobierno Electrónico 2026 de Naciones Unidas. En una columna de La Tercera, la académica Carolina Busco, de la Universidad Diego Portales, explica que ese avance no llega igual a todos. Además de conexión se necesitan habilidades, y para una persona mayor que se mueve con dificultad cada trámite presencial toma tiempo.",
+"fuente": {
+"n": "La Tercera, Opinión",
+"u": "https://www.latercera.com/opinion/noticia/el-chile-digital-que-no-llega-a-todas-las-comunas/"
+},
+"importa": "Puede que tu mamá, tu suegro o un vecino ya te pase el teléfono para que le pidas la hora médica. Hacerlo tú resuelve ese día. Si le enseñas con paciencia, la próxima vez podrá hacerlo sin depender de que alguien tenga tiempo.",
+"hoy": "Enséñale hoy a una persona mayor un paso de un trámite en línea y fijen la próxima clase.",
+"como": "Que elija ella por dónde empezar. Muéstrale el paso y deja que lo repita en su propio teléfono, sin tomarlo tú. Repitan la clase cada dos semanas, o al menos una vez al mes. Nunca le pidas sus claves.",
+"evidencia": {
+"t": "En Singapur, voluntarios enseñaron a usar el teléfono a personas de 55 años o más con pocos recursos. Lo hacían de a una y en su casa, entre cada dos semanas y una vez al mes. En el estudio participaron 138 personas, y quienes recibieron las clases mejoraron sus habilidades digitales más que quienes todavía esperaban su turno.",
+"limite": "Los grupos no se formaron por sorteo, y los participantes recibieron también un teléfono con internet. Las clases no cambiaron cuán solos se sentían.",
+"n": "Ngiam y otros, Journal of Medical Internet Research (2022)",
+"u": "https://doi.org/10.2196/40341"
+},
+"puente": "Aquí puedes ver qué frena a las personas mayores en internet y dónde enseñar como voluntario.",
+"mujeres": false
+},
+{
+"id": "cuidar-el-barrio",
+"t": "Cuidar el barrio, de vecino a vecino",
+"iso": "2026-12-06",
+"img": "https://images.unsplash.com/photo-1660847426374-d0bbab07e1f0?w=1600&q=75&auto=format&fit=crop",
+"temas": [
+"seguridad-barrio"
+],
+"gancho": "A los 90 años, una vecina de Valparaíso propone recuperar el puerto persona a persona.",
+"que": "Una vecina de 90 años escribió a El Mercurio sobre el abandono que ve en Valparaíso. En su carta pide dejar de buscar culpables y que cada uno coopere, persona a persona, en recuperar el puerto. La idea sirve para cualquier barrio con una plaza, una escalera o una vereda que nadie cuida.",
+"fuente": {
+"n": "El Mercurio, Cartas",
+"u": "https://digital.elmercurio.com/2026/12/06/A/A44MRG59/734MRGML.2"
+},
+"importa": "El lugar donde vives también lo hacen quienes pasan por él todos los días. Es más fácil ponerse de acuerdo para limpiar una plaza o arreglar una escalera cuando los vecinos se conocen. Y eso puede partir por tu puerta y la de al lado.",
+"hoy": "Haz hoy un gesto amable con un vecino y repítelo cada semana durante un mes.",
+"como": "Preséntate, barre también su vereda, ayúdalo con las bolsas o invítalo a arreglar juntos el jardín de la entrada. Elige algo que puedas sostener: uno por semana basta.",
+"evidencia": {
+"t": "En Estados Unidos, el Reino Unido y Australia, 4.284 personas participaron en tres ensayos. A una parte le pidieron al menos un gesto amable por semana durante cuatro semanas. En Estados Unidos y Australia, ese grupo terminó con más contactos en el barrio que los demás, y en Estados Unidos hubo también menos conflictos entre vecinos.",
+"limite": "Los cambios fueron pequeños y distintos en cada país. El estudio midió la relación entre vecinos, no si el barrio quedó mejor cuidado.",
+"n": "Lim y otros, Social Psychiatry and Psychiatric Epidemiology (2024)",
+"u": "https://doi.org/10.1007/s00127-024-02740-z"
+},
+"puente": "Aquí puedes ver qué cambia cuando los vecinos se conocen y cómo organizarse en la cuadra.",
+"mujeres": false
+},
+{
+"id": "escuchar-a-tiempo",
+"t": "Preguntar y escuchar a tiempo",
+"iso": "2026-12-06",
+"img": "https://images.unsplash.com/photo-1758274252296-a63b1d7d4bb8?w=1600&q=75&auto=format&fit=crop",
+"temas": [
+"estigma",
+"salud-mental-jovenes"
+],
+"gancho": "Más de la mitad de los chilenos se siente sola al menos algunas veces.",
+"que": "El 52% de los chilenos declara sentirse solo al menos algunas veces, y entre los jóvenes es el 59%, según la Encuesta Bicentenario UC 2026. Los datos aparecen en una carta a La Tercera del psiquiatra Matías González, decano de Medicina de la Universidad Diego Portales, que plantea detectar antes la soledad, cerca de donde viven las personas.",
+"fuente": {
+"n": "La Tercera, Cartas al director",
+"u": "https://www.latercera.com/cartas-al-director/noticia/salud-mental-a-la-espera/"
+},
+"importa": "Entre tus amigos, tu familia o tus compañeros de trabajo puede haber alguien más callado que de costumbre. Muchas veces uno lo nota y no dice nada, por temor a incomodar o a no encontrar las palabras. Ese mensaje suele recibirse mejor de lo que uno espera.",
+"hoy": "Escríbele hoy a alguien que lo esté pasando mal y pregúntale cómo está.",
+"como": "Cuéntale lo que has notado: «Te he visto más callado, ¿cómo estás?». Después escucha, sin apurar consejos. Si el malestar sigue, ofrécete a acompañarlo a pedir una hora. Si habla de no querer vivir, llamen al *4141, que atiende las 24 horas.",
+"evidencia": {
+"t": "En una serie de experimentos, algunas personas enviaron un mensaje de apoyo a un conocido y otras lo dieron en persona a alguien que recién conocían. En ambos casos creyeron que sería peor recibido de lo que fue. Quien apoya se preocupa de decirlo bien, y quien lo recibe parece fijarse más en el cariño.",
+"limite": "Fueron grupos pequeños. El estudio muestra que el apoyo se recibe bien, pero no midió si la persona mejora después. Acompañar no reemplaza la atención profesional.",
+"n": "Dungan y otros, Psychological Science (2022)",
+"u": "https://doi.org/10.1177/09567976221082942"
+},
+"puente": "Aquí puedes ver por qué cuesta pedir ayuda y cómo acompañar a quien la necesita.",
+"mujeres": false
+},
+{
+"id": "antes-de-dejar-el-colegio",
+"t": "Antes de que un niño deje el colegio",
+"iso": "2026-12-11",
+"img": "https://images.pexels.com/photos/8342278/pexels-photo-8342278.jpeg?auto=compress&cs=tinysrgb&w=1600",
+"temas": [
+"convivencia-escolar",
+"leer-comprender"
+],
+"gancho": "Tres de cada cuatro estudiantes que dejaron el colegio habían faltado mucho el año anterior.",
+"que": "Dejar el colegio suele ser un proceso lento, recuerda Fundación Presente en una carta a La Tercera. De los estudiantes que salieron definitivamente del sistema escolar en 2025, el 75% había tenido ausentismo crónico el año anterior. En 2026, el 47% de los estudiantes está en esa situación. Por eso la fundación propone fortalecer antes su vínculo con la escuela.",
+"fuente": {
+"n": "La Tercera, Cartas al director",
+"u": "https://www.latercera.com/cartas-al-director/noticia/la-sociedad-frente-a-la-desercion-escolar/"
+},
+"importa": "A un niño que falta mucho le cuesta más volver a tomar el ritmo. Alrededor suyo hay más adultos que sus papás y sus profesores: un tío, una vecina, un universitario con una mañana libre. Uno de ellos puede ser quien lo espere cada semana para leer.",
+"hoy": "Inscríbete hoy como tutor voluntario de lectura para el próximo año escolar.",
+"como": "Conectado Aprendo capacita a sus voluntarios y les entrega el material, y Fundación Letra Libre también busca tutores. Las dos trabajan en línea. Si prefieres ir en persona, ofrécete en la escuela de tu barrio. Comprométete solo si puedes llegar hasta el final.",
+"evidencia": {
+"t": "En Chile se sortearon 85 escuelas. En 45 de ellas, universitarios voluntarios leyeron una vez por semana con grupos de cinco o seis niños de cuarto básico, durante tres meses. Siete años después, esos niños habían dejado menos el colegio: 1,8 puntos menos, cuando en total lo dejaban 16 de cada 100. Entre los que tenían más riesgo, la diferencia fue de 3,7 puntos.",
+"limite": "La comprensión lectora mejoró poco. Las tutorías se hicieron en la escuela y con un coordinador en cada una, así que en línea el resultado puede ser distinto.",
+"n": "Cabezas, Cuesta y Gallego, J-PAL",
+"u": "https://www.povertyactionlab.org/evaluation/medium-term-educational-effects-short-term-literacy-tutoring-chile"
+},
+"puente": "Aquí puedes ver qué ayuda a que un niño quiera ir al colegio y qué más puedes hacer.",
+"mujeres": false
+},
+{
 "id": "tejedoras-del-bosque",
 "t": "Cada punto tiene una historia",
 "iso": "2026-12-15",
@@ -909,6 +1042,7 @@ window.NOTICIAS=[
 },
 {
 "id": "soledad-mayores",
+"pos": "50% 12%",
 "t": "Que nadie pase solo estas fiestas",
 "iso": "2026-12-21",
 "img": "https://images.unsplash.com/photo-1695556746253-ab635cedac50?w=1600&q=75&auto=format&fit=crop",
