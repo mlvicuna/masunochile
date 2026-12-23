@@ -101,7 +101,7 @@
     'cohesion': [U('1660847426374-d0bbab07e1f0', '50% 30%', 'Tres jóvenes conversan y se ríen al aire libre')],
     'migrantes': [U('1534818113099-dbe2b2e800ae', '50% 35%', 'Una mujer joven y una niña se abrazan y sonríen')],
     'indigenas': [U('1578314874366-1975eac6e32a', '50% 50%', 'Manos tejiendo a telar una tela de colores')],
-    'reinsercion': [P('11839979', '50% 40%', 'Manos que escriben en un cuaderno')],
+    'reinsercion': [U('1679797850019-3d0d8659a695', '50% 45%', 'Un hombre de barba trabaja una tabla de madera con las manos')],
     'violencia': [U('1609703244163-8a9b0056e2a3', '50% 35%', 'Una mujer joven de pelo oscuro mira hacia un lado')],
     'incendios': [P('19894924', '50% 45%', 'Un carro de bomberos frente a un incendio en Linares')],
     'agua-residuos': [U('1616680214084-22670de1bc82', '50% 45%', 'Voluntarios limpian una playa')],

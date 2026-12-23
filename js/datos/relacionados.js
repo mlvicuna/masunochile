@@ -298,5 +298,13 @@ window.RELACIONADOS = {
   "fin-de-mes",
   "estigma",
   "cohesion"
+ ],
+ "reinsercion": [
+  "empleo",
+  "riesgos-adolescencia",
+  "proteccion-infancia",
+  "adicciones",
+  "nivelacion",
+  "violencia"
  ]
 };
