@@ -823,5 +823,29 @@ window.ACCIONES = [
   "t": "Sumarte a bomberos",
   "r": "Los bomberos de Chile son voluntarios: 63.618 personas en 2025, y casi una de cada cuatro es mujer. Ese año prestaron 161.213 servicios. Los rescates fueron muchos más que los grandes incendios.",
   "url": "desafio/incendios.html#hacer-3"
+ },
+ {
+  "tema": "agua-residuos",
+  "n": 1,
+  "donde": "En tu cocina, desde esta semana",
+  "t": "Hacer compost en tu casa y no botar comida",
+  "r": "Más de la mitad de la basura municipal son restos orgánicos, así que aquí está el cambio más grande que puede hacer una casa.",
+  "url": "desafio/agua-residuos.html#hacer-1"
+ },
+ {
+  "tema": "agua-residuos",
+  "n": 2,
+  "donde": "Cuando algo se rompe o ya no te queda",
+  "t": "Arreglar, reutilizar y comprar de segunda mano",
+  "r": "Sirve porque evita compras nuevas. Según un estudio británico, cuatro de cada cinco prendas reparadas reemplazan la compra de una nueva. Con la ropa de segunda mano ocurre en unas tres de cada cinco.",
+  "url": "desafio/agua-residuos.html#hacer-2"
+ },
+ {
+  "tema": "agua-residuos",
+  "n": 3,
+  "donde": "Donde vives o trabajas, durante algunos meses",
+  "t": "Proponer el reciclaje en tu edificio o tu trabajo",
+  "r": "Es la acción con mejor respaldo de las tres. En los edificios de Canadá donde se acercaron los contenedores a los departamentos, aumentó mucho lo que la gente separaba.",
+  "url": "desafio/agua-residuos.html#hacer-3"
  }
 ];

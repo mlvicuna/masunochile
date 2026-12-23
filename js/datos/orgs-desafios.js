@@ -1773,5 +1773,52 @@ window.ORGS_DESAFIOS = {
    "url": "https://cl.techo.org/",
    "dom": "cl.techo.org"
   }
+ ],
+ "agua-residuos": [
+  {
+   "n": "Fundación Basura",
+   "url": "https://fundacionbasura.org/",
+   "dom": "fundacionbasura.org"
+  },
+  {
+   "n": "Fundación Reparemos",
+   "url": "https://reparemos.org/",
+   "dom": "reparemos.org"
+  },
+  {
+   "n": "Fundación Amulén",
+   "url": "https://www.fundacionamulen.cl/",
+   "dom": "fundacionamulen.cl"
+  },
+  {
+   "n": "Plastic Oceans Chile",
+   "url": "https://plasticoceans.cl/",
+   "dom": "plasticoceans.cl"
+  },
+  {
+   "n": "ANARCH, recicladores de Chile",
+   "url": "https://anarch.cl/",
+   "dom": "anarch.cl"
+  },
+  {
+   "n": "ReSimple",
+   "url": "https://www.resimple.cl/",
+   "dom": "resimple.cl"
+  },
+  {
+   "n": "Cultiva",
+   "url": "https://www.cultiva.cl/",
+   "dom": "cultiva.cl"
+  },
+  {
+   "n": "Oceana Chile",
+   "url": "https://chile.oceana.org/",
+   "dom": "chile.oceana.org"
+  },
+  {
+   "n": "Fashion Revolution Chile",
+   "url": "https://www.fashionrevolution.org/south-america/chile/",
+   "dom": "fashionrevolution.org"
+  }
  ]
 };
