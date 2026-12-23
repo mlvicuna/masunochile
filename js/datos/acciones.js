@@ -133,7 +133,7 @@ window.ACCIONES = [
   "n": 1,
   "donde": "Cada noche, en tu casa",
   "t": "Sacar las pantallas de la pieza de tus hijos en la noche",
-  "r": "Tener el celular en la pieza, aunque no se use, se asocia a dormir menos y peor, y en un estudio que siguió a más de nueve mil niños de 11 y 12 años, tener un aparato con internet en la pieza predijo menos horas de sueño un año después.",
+  "r": "Los niños que tienen el celular en la pieza duermen menos y peor, aunque no lo usen. Al seguir a más de nueve mil niños de 11 y 12 años se vio que tener ahí un aparato con internet anticipaba menos horas de sueño un año después.",
   "url": "desafio/pantallas.html#hacer-1"
  },
  {
@@ -141,7 +141,7 @@ window.ACCIONES = [
   "n": 2,
   "donde": "En el colegio o el jardín de tus hijos",
   "t": "Proponer en el colegio o el jardín un taller de varias sesiones para apoderados sobre el uso de pantallas en la familia",
-  "r": "Una charla suelta entrega información, pero rara vez cambia hábitos. Lo que funciona es fijar metas, probarlas en la casa y volver a revisar cómo resultó, y eso requiere varias sesiones.",
+  "r": "Al reunir más de doscientos estudios, los programas para reducir las pantallas mostraron un efecto pequeño, que crece cuando las familias fijan metas, planifican y revisan cómo les fue. Eso toma varias sesiones, y no cabe en una charla.",
   "url": "desafio/pantallas.html#hacer-2"
  },
  {
@@ -149,7 +149,7 @@ window.ACCIONES = [
   "n": 3,
   "donde": "Con los apoderados del curso",
   "t": "Ponerte de acuerdo con los demás apoderados del curso para retrasar la entrega del primer celular a los hijos",
-  "r": "Muchas familias entregan el celular antes de lo que querían porque nadie quiere que su hijo sea el único sin uno. Es una trampa colectiva, y solo se sale de ella entre varios.",
+  "r": "Nadie quiere que su hijo sea el único sin celular, así que ayuda decidirlo entre varios.",
   "url": "desafio/pantallas.html#hacer-3"
  },
  {
@@ -405,7 +405,7 @@ window.ACCIONES = [
   "n": 1,
   "donde": "En tu casa, en una comida cualquiera",
   "t": "Decirle a tu familia que quieres ser donante de órganos",
-  "r": "En Chile la familia siempre responde, aunque la ley te considere donante. En el Reino Unido, con una ley parecida, acepta el 87% de las familias cuando la persona dejó dicho que quería donar, y el 48% cuando no dijo nada.",
+  "r": "En Chile la familia siempre responde, aunque la ley te considere donante. En el Reino Unido, con una ley parecida, las familias aceptan casi el doble de veces cuando la persona dejó dicho que quería donar.",
   "url": "desafio/donacion.html#hacer-1"
  },
  {
@@ -413,7 +413,7 @@ window.ACCIONES = [
   "n": 2,
   "donde": "En una Casa del Donante o un hospital, dos o tres veces al año",
   "t": "Donar sangre con regularidad",
-  "r": "De una donación salen glóbulos rojos, plaquetas y plasma, que pueden ir a pacientes distintos. Quienes donan sin que se lo pidan, y vuelven, dan la sangre más segura y la más estable durante el año.",
+  "r": "Quienes donan sin que se lo pidan, y vuelven, dan la sangre más segura y ayudan a que no falte durante el año. En Chile, casi la mitad de esas donaciones viene de personas que donan por primera vez. Hace falta que regresen.",
   "url": "desafio/donacion.html#hacer-2"
  },
  {
@@ -421,7 +421,7 @@ window.ACCIONES = [
   "n": 3,
   "donde": "Una vez, y quedas disponible hasta los 61 años",
   "t": "Inscribirte como donante de médula",
-  "r": "Cuando Chile tuvo su propio registro, los trasplantes con donantes sin parentesco pasaron de 16 en tres años a 124 en los tres siguientes. Lo más probable es que nunca te llamen: resulta compatible cerca de uno de cada mil inscritos.",
+  "r": "Desde que Chile tiene su propio registro, los trasplantes de médula con donantes sin parentesco se multiplicaron casi por ocho. Lo más probable es que nunca te llamen. Si ocurre, puedes ser la única opción de esa persona.",
   "url": "desafio/donacion.html#hacer-3"
  },
  {
@@ -813,7 +813,7 @@ window.ACCIONES = [
   "n": 1,
   "donde": "En tu calle o tu edificio, desde esta semana",
   "t": "Hacer barrio: conocer a tus vecinos, invitarlos a tu casa e ir a las suyas",
-  "r": "Un experimento con 4.284 personas en tres países pidió a un grupo hacer un gesto amable por semana con sus vecinos, durante un mes. En Estados Unidos y Australia, quienes lo hicieron terminaron con más contactos en el barrio.",
+  "r": "Un experimento en tres países pidió a miles de personas hacer un gesto amable por semana con sus vecinos, durante un mes. En Estados Unidos y Australia terminaron con más contactos en el barrio. El cambio fue pequeño, y el esfuerzo también.",
   "url": "desafio/seguridad-barrio.html#hacer-1"
  },
  {
@@ -821,7 +821,7 @@ window.ACCIONES = [
   "n": 2,
   "donde": "Con cinco o más casas cercanas, una reunión al mes",
   "t": "Organizarte con los vecinos de tu cuadra para cuidarse entre todos",
-  "r": "Una revisión internacional reunió 18 evaluaciones de grupos de vecinos organizados. En conjunto, se asociaron con entre un 16% y un 26% menos de delitos. En Estación Central se estudió un sistema de alarmas entre vecinos.",
+  "r": "Una revisión internacional reunió 18 evaluaciones de grupos de vecinos organizados. En conjunto se asociaron con entre un 16% y un 26% menos de delitos.",
   "url": "desafio/seguridad-barrio.html#hacer-2"
  },
  {
