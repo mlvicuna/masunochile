@@ -22,6 +22,8 @@ DINERO = re.compile(
 COLOQUIAL = re.compile(r'\b(?:plata|platas|lucas|pega|pegas|guata|cachai|bacán|al tiro|cabros?|cabras? chicas?)\b', re.I)
 TICS = re.compile(r'\b(?:precisamente|en el fondo|conviene)\b', re.I)
 SECCIONES = ['p1', 'p2', 'p3', 'p7', 'p4', 'p5', 'p6']
+# Diseño en dos partes (css/desafio.css): primero lo que puede hacer el lector y después el tema a fondo.
+SECCIONES_DOS_PUERTAS = ['p2', 'p3', 'p7', 'p1', 'p4', 'p5', 'p6']
 LARGOS = {'p1': (1350, 1600), 'p2': (120, 190), 'p3': (630, 875), 'p4': (500, 1100), 'p5': (190, 265), 'p6': (450, 550)}
 MARGEN = 0.1
 
@@ -52,11 +54,12 @@ def pagina(ruta):
     err, avi = lenguaje(limpio(s)), []
     for m in re.finditer(r'(?:aria-label|alt|title|content)="([^"]*)"', s):
         err += lenguaje(m[1])
-    pos = [s.find(f'id="{i}"') for i in SECCIONES]
+    secciones = SECCIONES_DOS_PUERTAS if 'class="dos-puertas"' in s else SECCIONES
+    pos = [s.find(f'id="{i}"') for i in secciones]
     if -1 in pos:
-        err.append('faltan secciones: ' + ', '.join(i for i, p in zip(SECCIONES, pos) if p < 0))
+        err.append('faltan secciones: ' + ', '.join(i for i, p in zip(secciones, pos) if p < 0))
     elif pos != sorted(pos):
-        err.append('las secciones no están en el orden de la skill')
+        err.append('las secciones no están en el orden que pide su diseño')
     usos = re.findall(r'<a href="#n(\d+)">(\d+)</a>', s)
     notas = re.findall(r'<li id="n(\d+)"', s)
     if any(a != b for a, b in usos):
