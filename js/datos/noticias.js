@@ -1,8 +1,45 @@
 /* Noticias de Minga Social: la puerta de entrada desde Instagram. Las reglas están en CLAUDE.md.
-   Cada noticia lleva: que (40 a 60 palabras) + fuente, importa, hoy + como + evidencia (con su límite y su enlace) y puente al desafío (temas[0]).
+   Cada noticia lleva: gancho, que (40 a 60 palabras) + fuente, importa y puente al desafío principal (temas[0]), que es donde están las acciones.
+   hoy, como y evidencia quedan guardados en las seis primeras, pero ya no se muestran.
    pos (opcional): encuadre de la foto en el inicio.
    23 dic 2026: se retiraron las 60 noticias anteriores a este formato; quedan en el historial de git. */
 window.NOTICIAS=[
+{
+"id": "ninos-seguros-en-el-auto",
+"t": "Que los niños viajen seguros en el auto",
+"iso": "2026-12-23",
+"img": "https://images.unsplash.com/photo-1619719287848-883c8f26efbc?w=1600&q=75&auto=format&fit=crop",
+"temas": [
+"proteccion-infancia"
+],
+"gancho": "Cerca del 90% de los niños que viajan en silla lleva algo mal instalado o mal ajustado.",
+"que": "Antes de los viajes de fin de año, la Sociedad Chilena de Pediatría recordó cómo llevar a los niños en el auto. Según un estudio de Conaset de 2024, solo el 35% de los menores de 9 años usaba silla o alzador. Entre quienes sí lo hacían, cerca del 90% presentaba algún error de uso.",
+"fuente": {
+"n": "G5noticias",
+"u": "https://g5noticias.cl/2026/12/23/viajes-de-fin-de-ano-10-claves-para-que-los-ninos-viajen-mas-seguros-en-automovil/"
+},
+"importa": "Muchos de esos errores se corrigen antes de partir: que la silla quede firme, que el arnés no tenga holgura y que el niño no lleve una parka gruesa debajo. También sirve para los nietos, los sobrinos o el amigo que llevas de vuelta a su casa, aunque el trayecto sea corto.",
+"puente": "Aquí puedes ver cómo se protege a los niños, dentro y fuera de la casa, y qué puedes hacer tú.",
+"mujeres": false
+},
+{
+"id": "cuidar-el-agua",
+"t": "El agua de Santiago, en un verano exigente",
+"iso": "2026-12-22",
+"img": "https://images.unsplash.com/photo-1669139470813-827cbcf54b20?w=1600&q=75&auto=format&fit=crop",
+"temas": [
+"agua-residuos"
+],
+"gancho": "Por ahora no hace falta juntar agua, dice la sanitaria. Usarla bien sirve siempre.",
+"que": "Una emergencia en el río Mapocho obligó a detener seis de las ocho plantas que abastecen a Vitacura, Las Condes y Lo Barnechea. La sanitaria asegura que las tres comunas siguen con agua y que en este momento no tiene sentido juntarla ni comprarla embotellada. Tampoco descarta dificultades si llegan olas de calor o lluvias en la cordillera.",
+"fuente": {
+"n": "BioBioChile",
+"u": "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/22/gerente-de-aguas-andinas-dice-que-no-tiene-sentido-juntar-o-comprar-agua-ante-posible-racionamiento.shtml"
+},
+"importa": "En un verano así, el agua que usa cada casa también cuenta. Una ducha más corta o un riego al atardecer parecen poco en una casa, pero cambian cuando los hace una cuadra entera. Y es una costumbre que sirve en cualquier verano.",
+"puente": "Aquí puedes ver qué pasa con el agua y los residuos, y qué puedes hacer desde tu casa.",
+"mujeres": false
+},
 {
 "id": "soledad-mayores",
 "pos": "50% 12%",
@@ -55,6 +92,63 @@ window.NOTICIAS=[
 "u": "https://www.povertyactionlab.org/evaluation/medium-term-educational-effects-short-term-literacy-tutoring-chile"
 },
 "puente": "Aquí puedes ver qué ayuda a que un niño quiera ir al colegio y qué más puedes hacer.",
+"mujeres": false
+},
+{
+"id": "cuidar-a-quien-cuida",
+"t": "El trabajo de cuidar",
+"iso": "2026-12-10",
+"img": "https://images.pexels.com/photos/6957113/pexels-photo-6957113.jpeg?auto=compress&cs=tinysrgb&w=1600",
+"temas": [
+"cuidar-a-quien-cuida",
+"redes-de-cuidado"
+],
+"gancho": "Las mujeres dedican 36 horas a la semana a tareas por las que nadie les paga.",
+"que": "Una columna de ComunidadMujer en La Tercera reúne datos sobre el tiempo que toma cuidar. Las mujeres trabajan en total 54 horas a la semana y 36 de ellas no son pagadas. En los hombres son 50 horas, 20 sin pago. Con los niños de 0 a 4 años, las mujeres concentran el 74,6% del tiempo de cuidado.",
+"fuente": {
+"n": "La Tercera, columna de opinión",
+"u": "https://www.latercera.com/opinion/noticia/no-es-tendencia-no-esta-superada/"
+},
+"importa": "Detrás de esas horas hay alguien que conoces: una hermana con una guagua, un vecino que cuida a su papá, una compañera que sale corriendo a las seis. Muchas veces no pide ayuda. Una tarde libre o un almuerzo listo pueden darle un descanso que hace tiempo no tiene.",
+"puente": "Aquí puedes ver cómo vive quien cuida a otro y qué puedes hacer para acompañarlo.",
+"mujeres": false
+},
+{
+"id": "aprender-con-inteligencia-artificial",
+"pos": "50% 60%",
+"t": "Aprender cuando la respuesta llega en segundos",
+"iso": "2026-12-09",
+"img": "https://images.unsplash.com/photo-1764096534662-a194a348c4a0?w=1600&q=75&auto=format&fit=crop",
+"temas": [
+"leer-comprender",
+"pantallas"
+],
+"gancho": "Tener la respuesta no es lo mismo que haberla entendido.",
+"que": "La académica Soledad Arellano, de la Universidad Adolfo Ibáñez, ve con preocupación que algunos jóvenes le encarguen a la inteligencia artificial tareas pensadas para que aprendieran. Hoy pueden hacer un informe o resolver un problema en segundos, escribe en La Tercera, sin comprender necesariamente lo que están haciendo. Propone recuperar la satisfacción de entender algo por uno mismo.",
+"fuente": {
+"n": "La Tercera, columna de opinión",
+"u": "https://www.latercera.com/opinion/noticia/aprender-en-la-era-de-la-inmediatez/"
+},
+"importa": "El gusto por entender empieza mucho antes de la universidad. Se forma cuando un adulto lee con un niño, le pregunta qué cree que va a pasar y espera su respuesta sin apurarlo. Ese adulto puede ser su mamá, un abuelo o un tutor que llega una vez por semana.",
+"puente": "Aquí puedes ver qué ayuda a un niño a comprender lo que lee y qué puedes hacer tú.",
+"mujeres": false
+},
+{
+"id": "un-duelo-que-crece-contigo",
+"t": "Un duelo que crece contigo",
+"iso": "2026-12-08",
+"img": "https://images.unsplash.com/photo-1528569937393-ee892b976859?w=1600&q=75&auto=format&fit=crop",
+"temas": [
+"duelo"
+],
+"gancho": "«La orfandad envejece contigo», escribe una mujer que perdió a su madre a los 15.",
+"que": "Luz Le Dantec tenía 15 años cuando murió su madre. Hoy tiene 40 y una hija adolescente, y cuenta en La Tercera que esa pérdida ha cambiado de forma con los años. Primero le hizo falta para crecer y después para ser mamá. «Mi madre murió una vez, yo he tenido que perderla muchas veces», escribe.",
+"fuente": {
+"n": "La Tercera, Paula",
+"u": "https://www.latercera.com/paula/noticia/hablemos-de-amor-la-orfandad-envejecio-conmigo/"
+},
+"importa": "Después del funeral, las llamadas suelen ir bajando, y la pena sigue. Quizás conoces a alguien que perdió a su mamá, a un hijo o a su pareja hace años, y ya nadie le pregunta. Decir su nombre y dejar que te cuente cómo era puede ser un alivio.",
+"puente": "Aquí puedes ver cómo se vive un duelo y cómo acompañar a quien sigue muy afectado.",
 "mujeres": false
 },
 {
@@ -115,6 +209,81 @@ window.NOTICIAS=[
 "mujeres": false
 },
 {
+"id": "volver-juntos-a-la-casa",
+"t": "Salir en grupo y volver en grupo",
+"iso": "2026-12-04",
+"img": "https://images.unsplash.com/photo-1769440978639-522c9cde23db?w=1600&q=75&auto=format&fit=crop",
+"temas": [
+"riesgos-adolescencia",
+"incendios"
+],
+"gancho": "Quien se siente mal muchas veces no lo nota. Los amigos sí pueden notarlo.",
+"que": "En una salida nocturna, alguien puede recibir una sustancia en su vaso sin notarlo. Claudio Vega, director de Medicina de Urgencia de la Universidad de La Frontera, explicó a La Tercera que es muy difícil darse cuenta. Por eso recomienda andar en grupo, no dejar solo a quien esté somnoliento o desinhibido y llevarlo a urgencias o llamar al SAMU.",
+"fuente": {
+"n": "La Tercera",
+"u": "https://www.latercera.com/nacional/noticia/urgenciologo-y-casos-de-sumision-quimica-hay-mucha-subnotificacion-de-esto/"
+},
+"importa": "Cuidarse entre amigos no arruina la noche. Basta con acordar antes de salir que se vuelven juntos y que nadie se va solo si no se siente bien. Es una conversación de dos minutos que también puedes tener con tu hijo, tu sobrina o tus compañeros de trabajo. El número del SAMU es el 131.",
+"puente": "Aquí puedes ver qué protege a los jóvenes y qué puede hacer un adulto cercano.",
+"mujeres": false
+},
+{
+"id": "un-dibujo-en-el-desierto",
+"t": "Un dibujo de siglos en el desierto",
+"iso": "2026-12-02",
+"img": "https://images.unsplash.com/photo-1494783435443-c15feee0a80a?w=1600&q=75&auto=format&fit=crop",
+"temas": [
+"indigenas"
+],
+"gancho": "El Gigante de Tarapacá lleva siglos en su cerro. Una huella también puede quedarse ahí.",
+"que": "Un grupo de turistas subió al cerro donde está el Gigante de Tarapacá, una enorme figura que pueblos antiguos trazaron en el desierto. Comunidades, especialistas y autoridades lamentaron lo ocurrido. En una carta a La Tercera, la Sociedad Chilena de Arqueología recordó que estos lugares están protegidos por ley desde 1970.",
+"fuente": {
+"n": "La Tercera, Cartas al director",
+"u": "https://www.latercera.com/cartas-al-director/noticia/resguardo-patrimonial/"
+},
+"importa": "Esas figuras las hicieron pueblos que vivieron en este territorio mucho antes que nosotros, y quienes las cuidan hoy son también sus vecinos. Si viajas al norte este verano, mirarlas desde el sendero y contarles a los niños quiénes las trazaron es una manera de cuidarlas.",
+"puente": "Aquí puedes conocer más de los pueblos indígenas de Chile y qué puedes hacer tú.",
+"mujeres": false
+},
+{
+"id": "una-cena-en-la-carta",
+"t": "Una cena en la carta de Navidad",
+"iso": "2026-12-01",
+"img": "https://images.pexels.com/photos/29873952/pexels-photo-29873952.jpeg?auto=compress&cs=tinysrgb&w=1600",
+"temas": [
+"fin-de-mes",
+"pobreza-infantil"
+],
+"gancho": "En su carta al Viejo Pascuero, una niña de cinco años pidió una cena.",
+"que": "Correos de Chile abrió por trigésima cuarta vez su campaña para apadrinar cartas de Navidad. Entre las que se leyeron en Cooperativa está la de una niña de cinco años que pide una maleta de labores y también una cena, con torta y helados. Su hermano de ocho pide algo parecido. Los dos cuentan que su mamá no tiene trabajo.",
+"fuente": {
+"n": "Cooperativa",
+"u": "https://www.cooperativa.cl/noticias/pais/festivos/fin-de-ano/ninos-y-adultos-mayores-escriben-sus-cartas-de-navidad-en-correos-de-chile/2026-12-01/114836.html"
+},
+"importa": "Cuando falta el trabajo, lo que se pide para la fiesta es lo que falta en la mesa. Y sigue faltando en enero, cuando ya nadie lee cartas. En muchos barrios hay comedores que cocinan todo el año y necesitan manos que vuelvan cada semana.",
+"puente": "Aquí puedes ver qué pasa cuando los ingresos no alcanzan y qué puedes hacer tú.",
+"mujeres": false
+},
+{
+"id": "mayores-que-participan",
+"t": "Los que más participan",
+"iso": "2026-12-01",
+"img": "https://images.unsplash.com/photo-1764173039543-f9f197744e1b?w=1600&q=75&auto=format&fit=crop",
+"temas": [
+"edadismo",
+"soledad-mayores"
+],
+"gancho": "Más de un tercio de las personas mayores integra una organización. Entre los más jóvenes es uno de cada cuatro.",
+"que": "Las personas mayores son quienes más participan en organizaciones en Chile, recuerda una columna de La Tercera con datos de la encuesta Casen. Más de un tercio integra alguna, frente a uno de cada cuatro entre quienes tienen de 15 a 59 años. Sostienen clubes, uniones comunales y juntas de vecinos en barrios de todo el país.",
+"fuente": {
+"n": "La Tercera, columna de opinión",
+"u": "https://www.latercera.com/opinion/noticia/hacia-el-envejecimiento-activo/"
+},
+"importa": "Solemos pensar en la vejez como una etapa en que se recibe ayuda. Mira quién abre la sede de tu junta de vecinos o quién organiza el paseo del club: es probable que tenga más de 60. Conocer a esas personas de cerca es la mejor forma de cambiar esa idea.",
+"puente": "Aquí puedes ver qué son los prejuicios por la edad y qué puedes hacer para cambiarlos.",
+"mujeres": false
+},
+{
 "id": "ensenar-tramites-en-linea",
 "t": "Aprender a hacer un trámite en línea",
 "iso": "2026-11-30",
@@ -138,6 +307,24 @@ window.NOTICIAS=[
 "u": "https://doi.org/10.2196/40341"
 },
 "puente": "Aquí puedes ver qué frena a las personas mayores en internet y dónde enseñar como voluntario.",
+"mujeres": false
+},
+{
+"id": "la-regla-del-30",
+"t": "La regla del 30: cuándo un incendio crece rápido",
+"iso": "2026-11-30",
+"img": "https://images.pexels.com/photos/19832604/pexels-photo-19832604.jpeg?auto=compress&cs=tinysrgb&w=1600",
+"temas": [
+"incendios"
+],
+"gancho": "Más de 30 grados, viento de más de 30 kilómetros por hora y humedad bajo el 30%.",
+"que": "Una carta a La Tercera explica la regla del 30-30-30. Cuando hay más de 30 grados, viento de más de 30 kilómetros por hora y menos de 30% de humedad, el fuego puede avanzar muy rápido. Este año, además, el invierno lluvioso dejó los cerros con mucho pasto. La carta recuerda que prevenir es tarea de todos.",
+"fuente": {
+"n": "La Tercera, Cartas al director",
+"u": "https://www.latercera.com/cartas-al-director/noticia/la-amenaza-30-30-30-el-desastre-que-si-vimos-venir/"
+},
+"importa": "Casi todos los incendios forestales los provocan personas, muchas veces sin querer. Eso también significa que se pueden evitar. En un día así no se hacen quemas, ni asados en el pasto, ni trabajos que lancen chispas, y se le avisa al vecino que quizás no lo sabe.",
+"puente": "Aquí puedes ver cómo empiezan los incendios y cómo prepararte junto a tu familia y tu barrio.",
 "mujeres": false
 },
 {
@@ -165,6 +352,25 @@ window.NOTICIAS=[
 "u": "https://doi.org/10.1257/app.20170566"
 },
 "puente": "Aquí puedes ver qué ayuda a encontrar trabajo y de qué otras formas acompañar a quien busca.",
+"mujeres": false
+},
+{
+"id": "apuestas-en-el-curso",
+"t": "Apuestas en línea entre escolares",
+"iso": "2026-11-25",
+"img": "https://images.unsplash.com/photo-1520127877998-122c33e8eb38?w=1600&q=75&auto=format&fit=crop",
+"temas": [
+"adicciones",
+"riesgos-adolescencia"
+],
+"gancho": "Las apuestas en línea ya llegaron a la sala de clases.",
+"que": "Dos investigadores de la Universidad Católica visitaron 12 colegios y 10 centros de reinserción escolar de Santiago. Entre los cambios que observaron está la llegada de las apuestas en línea, y en un curso encontraron deudas por esa causa. Es un trabajo en marcha, y ellos mismos advierten que sus resultados son preliminares y no representan a todos los colegios.",
+"fuente": {
+"n": "T13",
+"u": "https://www.t13.cl/noticia/reportajes-teletrece/colegios-amenaza-venta-fotos-intimas-deudas-apuestas-online-barras-bravas-empre-25-11-2026"
+},
+"importa": "Apostar desde el teléfono no deja olor ni hace ruido, así que los adultos suelen enterarse tarde. Preguntar con calma, antes de que haya un problema, abre una puerta. Puede hacerlo un papá, una tía o el entrenador, y sirve más escuchar que regañar.",
+"puente": "Aquí puedes ver cómo empieza una adicción y cómo acercar a alguien a la ayuda.",
 "mujeres": false
 }
 ];
