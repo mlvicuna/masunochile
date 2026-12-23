@@ -13,7 +13,7 @@ window.ACCIONES = [
   "n": 2,
   "donde": "Con un grupo, varias veces al mes",
   "t": "Sumarte como voluntario a un grupo de actividades y acompañamiento",
-  "r": "Los grupos suelen dar mejores resultados que el acompañamiento de a uno. En una revisión de 32 estudios, el 79% de las intervenciones en grupo mejoró en algo la vida de los participantes, frente al 55% de las individuales.",
+  "r": "En una revisión de 32 estudios, el 79% de las intervenciones en grupo mejoró en algo la vida de los participantes, frente al 55% de las individuales.",
   "url": "desafio/soledad.html#hacer-2"
  },
  {
@@ -61,7 +61,7 @@ window.ACCIONES = [
   "n": 2,
   "donde": "En su casa, tres o más veces por semana",
   "t": "Ayudar a tu papá o tu mamá mayor a hacer ejercicios de equilibrio y fuerza, que previenen las caídas",
-  "r": "El ejercicio es lo que tiene mejor evidencia para prevenir las caídas de las personas mayores, y se puede hacer en la casa con alguien al lado.",
+  "r": "El ejercicio ayuda a prevenir las caídas de las personas mayores, y se puede hacer en la casa con alguien al lado.",
   "url": "desafio/proteccion-mayores.html#hacer-2"
  },
  {
@@ -133,7 +133,7 @@ window.ACCIONES = [
   "n": 1,
   "donde": "Cada noche, en tu casa",
   "t": "Sacar las pantallas de la pieza de tus hijos en la noche",
-  "r": "De todas las medidas sobre pantallas, esta es la que tiene el respaldo más directo.",
+  "r": "Tener el celular en la pieza, aunque no se use, se asocia a dormir menos y peor, y en un estudio que siguió a más de nueve mil niños de 11 y 12 años, tener un aparato con internet en la pieza predijo menos horas de sueño un año después.",
   "url": "desafio/pantallas.html#hacer-1"
  },
  {
@@ -285,7 +285,7 @@ window.ACCIONES = [
   "n": 1,
   "donde": "En tu casa, cada día",
   "t": "Leerles a tus hijos en voz alta cada día, conversando sobre el cuento",
-  "r": "Es la acción con mejor respaldo.",
+  "r": "Un metaanálisis de 19 ensayos con niños de uno a seis años encontró que enseñar a los padres a compartir libros mejora el lenguaje que los niños usan para expresarse, con un efecto que en educación se considera mediano.",
   "url": "desafio/leer-comprender.html#hacer-1"
  },
  {
@@ -301,7 +301,7 @@ window.ACCIONES = [
   "n": 3,
   "donde": "Con tu trabajo, tu junta de vecinos o tu comunidad",
   "t": "Organizar con tu trabajo o tu comunidad un programa de tutores de lectura",
-  "r": "Aquí la evidencia es más débil. Hay ensayos de programas organizados con voluntarios que funcionaron, pero solo cuando tenían material preparado, un coordinador y tutores estables.",
+  "r": "Los programas organizados con voluntarios funcionaron, en los ensayos, solo cuando tenían material preparado, un coordinador y tutores estables.",
   "url": "desafio/leer-comprender.html#hacer-3"
  },
  {
@@ -317,7 +317,7 @@ window.ACCIONES = [
   "n": 2,
   "donde": "En tu lugar de trabajo",
   "t": "Proponer en tu trabajo horarios flexibles para quienes estudian para terminar el colegio",
-  "r": "Aquí la evidencia es más débil. Sabemos que el horario es la principal barrera: en Europa, el 39,6% de los adultos que querían estudiar y no pudieron lo atribuye a que no le calzaban los horarios.",
+  "r": "El horario es la principal barrera: en Europa, el 39,6% de los adultos que querían estudiar y no pudieron lo atribuye a que no le calzaban los horarios.",
   "url": "desafio/nivelacion.html#hacer-2"
  },
  {
@@ -517,7 +517,7 @@ window.ACCIONES = [
   "n": 3,
   "donde": "Con otros apoderados, durante el año escolar",
   "t": "Proponer en el colegio un taller de prevención probado",
-  "r": "Los talleres con mejor respaldo enseñan a mirar con ojo crítico los mensajes sobre el cuerpo que llegan por las redes, la publicidad y los amigos.",
+  "r": "Hay talleres que enseñan a mirar con ojo crítico los mensajes sobre el cuerpo que llegan por las redes, la publicidad y los amigos.",
   "url": "desafio/trastornos-alimentarios.html#hacer-3"
  },
  {
@@ -565,7 +565,7 @@ window.ACCIONES = [
   "n": 2,
   "donde": "En el trabajo, en la mesa o en un chat",
   "t": "No repetir estereotipos sobre los pueblos indígenas y corregirlos con respeto cuando aparecen en tu trabajo o tu grupo",
-  "r": "Es la acción con mejor respaldo de las tres. Una revisión que reunió 91 comparaciones encontró que, cuando a alguien le hacen ver que usó un estereotipo, después lo usa menos.",
+  "r": "Una revisión que reunió 91 comparaciones encontró que, cuando a alguien le hacen ver que usó un estereotipo, después lo usa menos. En unos experimentos de 2006 funcionó sin importar quién hiciera el comentario ni si era amable o duro.",
   "url": "desafio/indigenas.html#hacer-2"
  },
  {
@@ -605,7 +605,7 @@ window.ACCIONES = [
   "n": 2,
   "donde": "Con otros apoderados y el colegio, durante un semestre",
   "t": "Proponer en el colegio un programa en que los compañeros apoyan a estudiantes autistas",
-  "r": "Es la acción con mejor respaldo. En 30 colegios de Estados Unidos, un adulto enseñó a tres compañeros de cada niño autista a invitar, conversar y jugar con quien se queda aparte. Fueron 12 sesiones en seis semanas.",
+  "r": "En 30 colegios de Estados Unidos, un adulto enseñó a tres compañeros de cada niño autista a invitar, conversar y jugar con quien se queda aparte. Fueron 12 sesiones en seis semanas.",
   "url": "desafio/neurodivergencias.html#hacer-2"
  },
  {
@@ -613,7 +613,7 @@ window.ACCIONES = [
   "n": 1,
   "donde": "Con alguien de tu barrio o de tu trabajo, una vez a la semana",
   "t": "Preguntarle a quien cuida cómo puedes ayudarle, y ofrecerle una ayuda concreta",
-  "r": "El respaldo de esta acción es débil. Lo que se sabe es que quienes se sienten acompañadas viven con menos sobrecarga, pero la cantidad de ayuda que reciben casi no se relaciona con esa sobrecarga.",
+  "r": "Quienes se sienten acompañadas viven con menos sobrecarga, aunque la cantidad de ayuda que reciben casi no se relaciona con esa sobrecarga.",
   "url": "desafio/cuidar-a-quien-cuida.html#hacer-1"
  },
  {
@@ -621,7 +621,7 @@ window.ACCIONES = [
   "n": 2,
   "donde": "Con tu consultorio, tu municipalidad o tu junta de vecinos",
   "t": "Organizar con el consultorio o la municipalidad un taller para los cuidadores de tu barrio",
-  "r": "Aquí la evidencia es más sólida, siempre que el taller sea de verdad.",
+  "r": "Los programas que enseñan a quienes cuidan a manejar las conductas difíciles, a comunicarse, a planificar y a darse tiempo para ellas mismas reducen la depresión y la sobrecarga, con efectos pequeños a moderados, en cientos de estudios.",
   "url": "desafio/cuidar-a-quien-cuida.html#hacer-2"
  },
  {
@@ -629,7 +629,7 @@ window.ACCIONES = [
   "n": 1,
   "donde": "En tu cuadra, unas horas a la semana",
   "t": "Sumarte a una red de vecinos que se turnan para acompañar y ayudar a quien está enfermo o cuidando a alguien",
-  "r": "El respaldo es débil para quien recibe la ayuda. Los ensayos con voluntarios que acompañan a personas mayores, enfermas o a quienes las cuidan casi no muestran efecto en su soledad ni en su ánimo, aunque tampoco han mostrado daños.",
+  "r": "Los ensayos con voluntarios que acompañan a personas mayores, enfermas o a quienes las cuidan casi no muestran efecto en su soledad ni en su ánimo, aunque tampoco han mostrado daños.",
   "url": "desafio/redes-de-cuidado.html#hacer-1"
  },
  {
@@ -637,7 +637,7 @@ window.ACCIONES = [
   "n": 2,
   "donde": "Con tu junta de vecinos o tu consultorio, durante al menos un año",
   "t": "Armar una red así en tu barrio, junto al consultorio o la junta de vecinos",
-  "r": "Aquí el respaldo también es débil. Las «comunidades compasivas», barrios que se organizan para acompañar a enfermos y a quienes los cuidan, se han extendido por muchos países, pero casi no se han evaluado con rigor.",
+  "r": "Las «comunidades compasivas», barrios que se organizan para acompañar a enfermos y a quienes los cuidan, se han extendido por muchos países.",
   "url": "desafio/redes-de-cuidado.html#hacer-2"
  },
  {
@@ -749,7 +749,7 @@ window.ACCIONES = [
   "n": 2,
   "donde": "Una vez a la semana o cada quince días, con un equipo",
   "t": "Ser voluntario en un programa que acompaña a personas en situación de calle y las ayuda a llegar a salud, a hacer trámites o a encontrar un lugar donde vivir",
-  "r": "Acompañar de cerca funciona. Una revisión de 56 estudios encontró que las personas con un apoyo intensivo pasaron menos días en la calle. Con un apoyo más débil, los cambios fueron pocos y duraron menos. Esos equipos eran profesionales.",
+  "r": "Acompañar de cerca funciona. Una revisión de 56 estudios encontró que las personas con un apoyo intensivo pasaron menos días en la calle. Con un apoyo más débil, los cambios fueron pocos y duraron menos.",
   "url": "desafio/calle-vivienda.html#hacer-2"
  },
  {
@@ -869,7 +869,7 @@ window.ACCIONES = [
   "n": 3,
   "donde": "Donde vives o trabajas, durante algunos meses",
   "t": "Proponer el reciclaje en tu edificio o tu trabajo",
-  "r": "Es la acción con mejor respaldo de las tres. En los edificios de Canadá donde se acercaron los contenedores a los departamentos, aumentó mucho lo que la gente separaba.",
+  "r": "En los edificios de Canadá donde se acercaron los contenedores a los departamentos, aumentó mucho lo que la gente separaba.",
   "url": "desafio/agua-residuos.html#hacer-3"
  },
  {
