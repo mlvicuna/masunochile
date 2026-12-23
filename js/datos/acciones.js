@@ -261,7 +261,7 @@ window.ACCIONES = [
   "n": 1,
   "donde": "Una mañana, en un liceo de un barrio vulnerable",
   "t": "Contar lo que haces en tu trabajo y motivar a los alumnos de un colegio de un barrio vulnerable",
-  "r": "Muchos estudiantes no conocen a nadie que haga lo que tú haces, y no se imaginan cómo se llega ahí.",
+  "r": "Cuesta imaginar un trabajo cuando no se conoce a nadie que lo haga. En Francia bastó una hora con una científica para que más alumnas de último año eligieran carreras científicas exigentes: pasaron de 11% a 14,5%.",
   "url": "desafio/convivencia-escolar.html#hacer-1"
  },
  {
@@ -269,7 +269,7 @@ window.ACCIONES = [
   "n": 2,
   "donde": "Una hora a la semana, durante al menos tres meses",
   "t": "Hacer tutorías a niños con regularidad",
-  "r": "Una revisión de 89 ensayos encontró que las tutorías mejoran con claridad la lectura y la matemática, sobre todo en los primeros cursos y con varias sesiones a la semana.",
+  "r": "Al reunir 89 experimentos se vio que las tutorías mejoran la lectura y la matemática, sobre todo en los primeros cursos. Los voluntarios también logran avances en lectura.",
   "url": "desafio/convivencia-escolar.html#hacer-2"
  },
  {
@@ -277,7 +277,7 @@ window.ACCIONES = [
   "n": 3,
   "donde": "Con tu trabajo o tu comunidad, durante todo un año escolar",
   "t": "Organizar con tu trabajo o tu comunidad un programa de tutorías en un colegio de un barrio vulnerable",
-  "r": "Un grupo puede hacer lo que una persona sola no alcanza: llegar varias veces a la semana.",
+  "r": "Un grupo puede hacer lo que una persona sola no alcanza: llegar varias veces a la semana. Las tutorías rinden más con tres sesiones semanales o más, y dentro del horario de clases.",
   "url": "desafio/convivencia-escolar.html#hacer-3"
  },
  {
@@ -477,7 +477,7 @@ window.ACCIONES = [
   "n": 1,
   "donde": "Una o dos veces a la semana, cerca de tu casa o de tu trabajo",
   "t": "Sumarte a un grupo de caminata en tu barrio o tu trabajo",
-  "r": "Una revisión de 42 estudios siguió a personas que entraron a un grupo de caminata. Al terminar tenían la presión más baja, menos síntomas de depresión y más resistencia. Pocos se retiraron.",
+  "r": "Al reunir 42 estudios, quienes entraron a un grupo de caminata terminaron con la presión más baja, menos síntomas de depresión y más resistencia. Y tu presencia les sirve a los demás, porque el grupo existe mientras alguien llegue.",
   "url": "desafio/alimentacion.html#hacer-1"
  },
  {
@@ -485,7 +485,7 @@ window.ACCIONES = [
   "n": 2,
   "donde": "Un día fijo a la semana, durante tres meses para empezar",
   "t": "Organizar un grupo de caminata",
-  "r": "No necesitas ser profesor de educación física. Al comparar 19 estudios, los grupos guiados por profesionales y los guiados por personas comunes tuvieron resultados parecidos.",
+  "r": "No necesitas ser profesor de educación física. En 19 estudios, los grupos guiados por profesionales y los guiados por personas comunes tuvieron resultados parecidos.",
   "url": "desafio/alimentacion.html#hacer-2"
  },
  {
@@ -493,7 +493,7 @@ window.ACCIONES = [
   "n": 3,
   "donde": "Con el colegio más cercano, durante un año escolar y su verano",
   "t": "Proponer un huerto en el colegio del barrio",
-  "r": "En 16 escuelas de Texas, los niños que tuvieron un huerto y clases de cocina durante un año escolar comieron más verduras que los demás. El aumento fue modesto y su peso no cambió.",
+  "r": "En 16 escuelas de Texas, los niños que tuvieron huerto y clases de cocina durante un año comieron más verduras que los demás. El aumento fue modesto, y su peso no cambió.",
   "url": "desafio/alimentacion.html#hacer-3"
  },
  {
@@ -541,7 +541,7 @@ window.ACCIONES = [
   "n": 1,
   "donde": "Un par de horas a la semana, durante unos tres meses",
   "t": "Enseñar español como voluntario a personas migrantes",
-  "r": "En Massachusetts, unas clases de inglés para adultos tenían más interesados que cupos y se hizo un sorteo. Eso permitió medir su efecto con precisión: tomarlas aumentó en 56% los ingresos anuales.",
+  "r": "En un curso de inglés de Massachusetts había más interesados que cupos, y se hizo un sorteo. Quienes entraron aumentaron sus ingresos en 56% y participaron más en las elecciones. Era un programa formal.",
   "url": "desafio/migrantes.html#hacer-1"
  },
  {
@@ -549,7 +549,7 @@ window.ACCIONES = [
   "n": 2,
   "donde": "Cuando necesites contratar a alguien",
   "t": "Contratar a personas migrantes con contrato",
-  "r": "Un contrato tiene efectos desde el primer mes: da cobertura de salud, licencias médicas, cotizaciones para la pensión, seguro de cesantía y protección si hay un accidente. También ayuda a otros.",
+  "r": "Un contrato da, desde el primer mes, cobertura de salud, cotizaciones para la pensión, seguro de cesantía y protección si hay un accidente.",
   "url": "desafio/migrantes.html#hacer-2"
  },
  {
