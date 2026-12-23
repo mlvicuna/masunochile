@@ -783,5 +783,21 @@ window.ACCIONES = [
   "t": "Dar trabajo a quien salió de la cárcel, a través de un programa que lo acompaña",
   "r": "Un puesto con acompañamiento puede cambiar el resultado. En un piloto chileno, un grupo de mujeres recibió capacitación, ayuda para trabajar o emprender y seguimiento al salir. A los dos años, el 13,1% tenía una nueva condena.",
   "url": "desafio/reinsercion.html#hacer-3"
+ },
+ {
+  "tema": "seguridad-barrio",
+  "n": 1,
+  "donde": "En tu calle o tu edificio, desde esta semana",
+  "t": "Hacer barrio: conocer a tus vecinos, invitarlos a tu casa e ir a las suyas",
+  "r": "Un experimento con 4.284 personas en tres países pidió a un grupo hacer un gesto amable por semana con sus vecinos, durante un mes. En Estados Unidos y Australia, quienes lo hicieron terminaron con más contactos en el barrio.",
+  "url": "desafio/seguridad-barrio.html#hacer-1"
+ },
+ {
+  "tema": "seguridad-barrio",
+  "n": 2,
+  "donde": "Con cinco o más casas cercanas, una reunión al mes",
+  "t": "Organizarte con los vecinos de tu cuadra para cuidarse entre todos",
+  "r": "Una revisión internacional reunió 18 evaluaciones de grupos de vecinos organizados. En conjunto, se asociaron con entre un 16% y un 26% menos de delitos. En Estación Central se estudió un sistema de alarmas entre vecinos.",
+  "url": "desafio/seguridad-barrio.html#hacer-2"
  }
 ];

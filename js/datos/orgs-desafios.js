@@ -1679,5 +1679,52 @@ window.ORGS_DESAFIOS = {
    "url": "https://tdesperanza.cl/",
    "dom": "tdesperanza.cl"
   }
+ ],
+ "seguridad-barrio": [
+  {
+   "n": "Ciudad Emergente",
+   "url": "https://ciudademergente.org/",
+   "dom": "ciudademergente.org"
+  },
+  {
+   "n": "Fundación Mi Parque",
+   "url": "https://www.miparque.cl/",
+   "dom": "miparque.cl"
+  },
+  {
+   "n": "Junto al Barrio",
+   "url": "https://juntoalbarrio.cl/",
+   "dom": "juntoalbarrio.cl"
+  },
+  {
+   "n": "Fundación Paz Ciudadana",
+   "url": "https://pazciudadana.cl/",
+   "dom": "pazciudadana.cl"
+  },
+  {
+   "n": "Corporación Cultiva",
+   "url": "https://www.cultiva.cl/",
+   "dom": "cultiva.cl"
+  },
+  {
+   "n": "TECHO",
+   "url": "https://cl.techo.org/",
+   "dom": "cl.techo.org"
+  },
+  {
+   "n": "Fundación Fútbol Más",
+   "url": "https://futbolmas.org/",
+   "dom": "futbolmas.org"
+  },
+  {
+   "n": "Fundación Deporte Libre",
+   "url": "https://www.deportelibre.cl/",
+   "dom": "deportelibre.cl"
+  },
+  {
+   "n": "CicloRecreoVía",
+   "url": "https://www.ciclorecreovia.cl/",
+   "dom": "ciclorecreovia.cl"
+  }
  ]
 };
