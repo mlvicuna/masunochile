@@ -199,7 +199,8 @@ window.RELACIONADOS = {
   "soledad-mayores",
   "convivencia-escolar",
   "redes-de-cuidado",
-  "trastornos-alimentarios"
+  "trastornos-alimentarios",
+  "agua-residuos"
  ],
  "cohesion": [
   "edadismo",
@@ -275,7 +276,8 @@ window.RELACIONADOS = {
   "brecha-digital",
   "cuidar-a-quien-cuida",
   "migrantes",
-  "cohesion"
+  "cohesion",
+  "agua-residuos"
  ],
  "fin-de-mes": [
   "pobreza-infantil",
@@ -292,7 +294,8 @@ window.RELACIONADOS = {
   "pobreza-infantil",
   "migrantes",
   "empleo",
-  "incendios"
+  "incendios",
+  "agua-residuos"
  ],
  "violencia": [
   "proteccion-infancia",
@@ -308,7 +311,8 @@ window.RELACIONADOS = {
   "riesgos-adolescencia",
   "proteccion-mayores",
   "pobreza-infantil",
-  "adicciones"
+  "adicciones",
+  "agua-residuos"
  ],
  "incendios": [
   "calle-vivienda",
@@ -316,7 +320,8 @@ window.RELACIONADOS = {
   "soledad-mayores",
   "seguridad-barrio",
   "trato-digno",
-  "estigma"
+  "estigma",
+  "agua-residuos"
  ],
  "reinsercion": [
   "empleo",
@@ -325,5 +330,13 @@ window.RELACIONADOS = {
   "adicciones",
   "nivelacion",
   "violencia"
+ ],
+ "agua-residuos": [
+  "alimentacion",
+  "emprendedores",
+  "calle-vivienda",
+  "seguridad-barrio",
+  "fin-de-mes",
+  "incendios"
  ]
 };
