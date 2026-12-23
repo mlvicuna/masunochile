@@ -7,283 +7,88 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@500;600;700;800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
-<style>
-:root{--coral:#F0503A; --oscuro:#123F2B; --negro:#151515; --crema:#FBF6EC; --lila:#B8A4F2; --helecho:#70B865; --gris:#5b5750; --coral-txt:#B8321D; --linea:#e4dccb;
-  --f-ui:'Archivo',system-ui,sans-serif; --f-texto:'Source Serif 4',Georgia,serif}
-*{box-sizing:border-box}
-body{margin:0; background:var(--crema); color:var(--negro); font:400 20px/1.65 var(--f-texto); -webkit-font-smoothing:antialiased}
-a{color:inherit}
-.barra{display:flex; align-items:center; justify-content:space-between; padding:18px clamp(20px,4vw,48px); border-bottom:1px solid var(--linea)}
-.marca{font:400 24px/1 'Anton',sans-serif; color:var(--coral); letter-spacing:.02em; text-transform:uppercase; text-decoration:none}
-.nav{display:flex; gap:24px; font:600 15px/1 var(--f-ui)}
-.nav a{text-decoration:none}
-.col{max-width:680px; margin:0 auto; padding:0 22px}
-.cab{padding-top:clamp(48px,7vw,96px); padding-bottom:36px}
-.ruta{font:600 14px/1.4 var(--f-ui); color:var(--gris); margin:0 0 22px}
-.ruta a{text-decoration:none; color:var(--oscuro)}
-h1{font:800 clamp(38px,5.2vw,60px)/1.05 var(--f-ui); letter-spacing:-.025em; margin:0 0 26px; text-wrap:balance}
-.ir{margin:4px 0 14px}
-.ir a{display:inline-flex; align-items:center; gap:18px; padding:10px 10px 10px 24px; background:var(--coral); color:var(--negro); border-radius:999px; text-decoration:none; transition:transform .25s cubic-bezier(.16,1,.3,1), background .2s}
-.ir-txt{display:flex; flex-direction:column; line-height:1.15}
-.ir-txt em{font:italic 400 17px/1.15 var(--f-texto)}
-.ir-txt b{font:800 19px/1.15 var(--f-ui); letter-spacing:-.01em}
-.ir-flecha{display:grid; place-items:center; width:46px; height:46px; border-radius:50%; background:var(--negro); color:#fff; flex:none; transition:transform .25s cubic-bezier(.16,1,.3,1)}
-.ir-flecha svg{width:20px; height:20px; fill:none; stroke:currentColor; stroke-width:2.2; stroke-linecap:round; stroke-linejoin:round}
-.ir a:hover{transform:translateY(-2px); background:#F26A55}
-.ir a:hover .ir-flecha{transform:translateY(3px)}
-.ir a:focus-visible{outline:3px solid var(--negro); outline-offset:3px}
-@media (prefers-reduced-motion:reduce){.ir a,.ir-flecha{transition:none}}
-.entrada{font:400 clamp(21px,2vw,24px)/1.5 var(--f-texto); color:#2b2824; margin:0 0 28px}
-.meta{font:500 14px/1.5 var(--f-ui); color:var(--gris); margin:0; padding-top:18px; border-top:1px solid var(--linea)}
-figure.foto{margin:0 auto 12px; max-width:1100px; padding:0 22px}
-figure.foto img{width:100%; aspect-ratio:16/8; object-fit:cover; display:block}
-figure.foto figcaption{font:500 14px/1.5 var(--f-ui); color:var(--gris); margin-top:10px}
-.indice{margin:56px 0 8px; padding:22px 0; border-top:2px solid var(--negro); border-bottom:1px solid var(--linea); font:600 16px/1.5 var(--f-ui)}
-.indice p{margin:0 0 10px; font:italic 400 18px/1.2 var(--f-texto); color:var(--gris)}
-.indice ol{margin:0; padding-left:22px}
-.indice a{text-decoration:none}
-.indice a:hover{text-decoration:underline}
-section.parte{padding-top:64px}
-h2{font:700 clamp(27px,3vw,34px)/1.15 var(--f-ui); letter-spacing:-.02em; margin:0 0 22px; text-wrap:balance}
-h2:has(.n){display:flex; align-items:center; gap:.42em; font-size:clamp(30px,3.6vw,42px); line-height:1.08}
-h2 .n{flex:none; font:400 1.5em/1 'Anton',Impact,sans-serif; color:var(--coral); letter-spacing:0; padding-right:.36em; border-right:3px solid currentColor}
-h3{font:700 21px/1.3 var(--f-ui); letter-spacing:-.01em; margin:40px 0 10px}
-p{margin:0 0 22px}
-sup a{font:700 12px/1 var(--f-ui); color:var(--coral-txt); text-decoration:none; padding:0 1px}
-.grafico{margin:34px 0 34px; padding:24px 0; border-top:1px solid var(--linea); border-bottom:1px solid var(--linea)}
-.grafico h3{font:700 16px/1.35 var(--f-ui); margin:0 0 18px}
-.barras{display:grid; grid-template-columns:repeat(4,1fr); gap:18px; align-items:end; height:210px}
-.barras div{display:flex; flex-direction:column; justify-content:flex-end; height:calc(100% - 78px)}
-.barras span{display:block; flex:none; background:var(--coral); opacity:.45}
-.barras div:last-child span{opacity:1}
-.barras.tres{grid-template-columns:repeat(3,1fr); max-width:560px}
-.barras.dos{grid-template-columns:repeat(2,1fr); max-width:460px}
-.barras b{font:700 26px/1 var(--f-ui); margin-bottom:8px}
-.barras i{font:500 14px/1.25 var(--f-ui); font-style:normal; color:var(--gris); margin-top:8px; height:2.5em; flex:none}
-.grafico small{display:block; font:500 13px/1.45 var(--f-ui); color:var(--gris); margin-top:16px}
-blockquote{margin:40px 0; padding:0 0 0 24px; border-left:3px solid var(--coral)}
-blockquote p{font:400 italic 24px/1.45 var(--f-texto); margin:0 0 12px}
-blockquote footer{font:500 14px/1.45 var(--f-ui); color:var(--gris)}
-.tuyo{background:var(--oscuro); color:#fff; margin-top:72px; padding:clamp(56px,7vw,88px) 0}
-.tuyo h2 .n{color:var(--helecho)}
-.tuyo p{color:#eef2ee}
-.tuyo blockquote{border-left-color:var(--helecho)}
-.tuyo blockquote p{color:#fff}
-.tuyo blockquote footer{color:#fff}
-.tuyo sup a{color:var(--helecho)}
-.preguntas{list-style:none; margin:40px 0 0; padding:0; border-top:1px solid rgba(255,255,255,.2)}
-.preguntas li{font:600 clamp(22px,2.4vw,27px)/1.35 var(--f-ui); letter-spacing:-.01em; padding:22px 0; border-bottom:1px solid rgba(255,255,255,.2)}
-.circulos{margin-top:8px}
-.circulos{position:relative}
-.circulos{--col:64px}
-.circulo{position:relative; display:grid; grid-template-columns:var(--col) 1fr; column-gap:22px; padding:0 0 40px}
-.circulo>*{grid-column:2}
-.circulo::before{content:""; grid-column:1; grid-row:1 / span 9; justify-self:center; align-self:start; margin-top:2px; width:var(--d,16px); height:var(--d,16px); border-radius:50%; border:2px solid var(--coral); background:var(--crema); position:relative; z-index:1}
-.circulo:not(:last-child)::after{content:""; position:absolute; left:calc(var(--col) / 2 - 1px); top:calc(var(--d,16px) + 4px); bottom:0; width:2px; background:var(--linea)}
-.circulo:nth-child(1){--d:14px}.circulo:nth-child(2){--d:22px}.circulo:nth-child(3){--d:30px}.circulo:nth-child(4){--d:38px}.circulo:nth-child(5){--d:46px}.circulo:nth-child(6){--d:54px}.circulo:nth-child(n+7){--d:60px}
-.circulo:last-child::before{background:var(--coral)}
-@media (max-width:600px){.circulos{--col:40px}.circulo{column-gap:12px}.circulo:nth-child(n+4){--d:34px}}
-.circulo .donde{font:italic 400 18px/1.2 var(--f-texto); color:var(--coral-txt); margin:0 0 6px}
-.circulo h3{margin:0 0 10px; font-size:24px}
-.circulo p:last-child{margin-bottom:0}
-.org{display:flex; gap:10px; flex-wrap:wrap; margin-top:16px}
-.org a{font:600 15px/1 var(--f-ui); border:1.5px solid var(--negro); border-radius:999px; padding:10px 16px; text-decoration:none}
-.nosabe{background:#f3ecdd; padding:30px 28px; margin-top:28px}
-.nosabe p:last-child{margin:0}
-.profundizar{margin-top:72px}
-.profundizar h3.sub{font:italic 400 22px/1.2 var(--f-texto); color:var(--negro); margin:44px 0 4px; padding-bottom:10px; border-bottom:1px solid var(--linea)}
-.recurso{padding:24px 0; border-bottom:1px solid var(--linea)}
-.recurso:first-of-type{border-top:2px solid var(--negro)}
-.recurso .tipo{font:600 14px/1.4 var(--f-ui); color:var(--gris); margin:0 0 6px}
-.recurso h3{font:700 20px/1.3 var(--f-ui); letter-spacing:-.01em; margin:0 0 4px}
-.recurso h3 a{text-decoration:none} .recurso h3 a:hover{text-decoration:underline}
-.recurso .autor{font:500 15px/1.4 var(--f-ui); margin:0 0 10px}
-.recurso p.r{font-size:18px; margin:0}
-.orgs{margin-top:20px; display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px}
-.orgs a{display:flex; flex-direction:column; gap:12px; padding:22px 22px 20px; background:#fff; border:1px solid var(--linea); border-top:3px solid var(--oscuro); text-decoration:none; color:inherit; transition:border-color .2s}
-.orgs img{width:48px; height:48px; border-radius:50%; background:#fff; border:1px solid var(--linea); padding:9px; flex:none}
-.orgs a>div{display:flex; flex-direction:column; flex:1}
-.orgs h3{font:700 19px/1.25 var(--f-ui); margin:0 0 6px}
-.orgs p{font-size:17px; line-height:1.45; margin:0 0 14px; flex:1}
-.orgs span{font:600 14px/1 var(--f-ui); color:var(--coral-txt)}
-.orgs a:hover{border-top-color:var(--coral)}
-.orgs a:hover h4{text-decoration:underline}
-.orgs a:focus-visible{outline:3px solid var(--coral); outline-offset:2px}
-@media (max-width:560px){.orgs{grid-template-columns:1fr}}
-.buscar-orgs{display:flex; align-items:center; justify-content:space-between; gap:18px; margin-top:16px; padding:22px 24px; background:var(--oscuro); color:#fff; text-decoration:none}
-.buscar-orgs b{display:block; font:700 20px/1.25 var(--f-ui); margin-bottom:4px}
-.buscar-orgs span{display:block; font:500 16px/1.4 var(--f-ui); color:#d9e6dc}
-.buscar-orgs i{font:700 26px/1 var(--f-ui); font-style:normal; flex:none}
-.buscar-orgs:hover b{text-decoration:underline}
-.buscar-orgs:focus-visible{outline:3px solid var(--coral); outline-offset:2px}
-
-.video{position:relative; aspect-ratio:16/9; background:#000; margin:0 0 16px}
-.video iframe{position:absolute; inset:0; width:100%; height:100%; border:0}
-.recurso.lectura{display:flex; gap:20px; align-items:flex-start}
-.mini{flex:none; width:120px; height:90px; object-fit:cover; border:1px solid var(--linea); background:#fff; display:block}
-.mini.tipo-txt{display:flex; flex-direction:column; justify-content:space-between; padding:10px; font:700 13px/1.2 var(--f-ui); color:#fff; text-decoration:none}
-.mini.tipo-txt small{font:600 11px/1.2 var(--f-ui); opacity:.85}
-@media (max-width:640px){.mini{width:88px; height:68px}}
-.ayuda{font:500 16px/1.5 var(--f-ui); border-top:2px solid var(--negro); padding-top:20px; margin-top:64px}
-.ayuda b{font-weight:700}
-.ayuda p{margin:0 0 8px}
-.notas{font:400 15px/1.55 var(--f-ui); color:#3a3631; margin-top:56px; padding:28px 0 96px; border-top:1px solid var(--linea)}
-.notas h2{font-size:20px; margin-bottom:16px}
-.notas ol{padding-left:22px; margin:0}
-.notas li{margin-bottom:8px}
-@media (max-width:640px){body{font-size:18px} .nav{gap:16px; font-size:14px} .nav .nb{display:none} .barra{flex-wrap:wrap; row-gap:12px} .nav{width:100%; justify-content:space-between} figure.foto{padding:0} figure.foto figcaption{padding:0 22px} .barras{height:180px; margin-bottom:40px}}
-
-.relacionados{margin:56px 0 0; padding:22px 0 18px; border-top:2px solid var(--negro)}
-.relacionados+.indice{margin-top:28px}
-.relacionados p{margin:0 0 10px; font:italic 400 18px/1.2 var(--f-texto); color:var(--gris)}
-.relacionados ul{list-style:none; margin:0; padding:0; columns:2; column-gap:28px}
-.relacionados li{font:600 16px/1.35 var(--f-ui); padding:5px 0; break-inside:avoid}
-.relacionados a{text-decoration:none}
-.relacionados a:hover{text-decoration:underline}
-.relacionados small{font:500 13px/1 var(--f-ui); color:var(--gris)}
-@media (max-width:560px){.relacionados ul{columns:1}}
-.migas{position:sticky; top:0; z-index:40; background:rgba(251,246,236,.95); -webkit-backdrop-filter:blur(10px); backdrop-filter:blur(10px); border-bottom:1px solid var(--linea); padding:11px clamp(20px,4vw,48px)}
-.migas ol{list-style:none; margin:0; padding:0; display:flex; align-items:center; gap:8px; font:600 14px/1.3 var(--f-ui); color:var(--gris); white-space:nowrap; overflow:hidden}
-.migas li{display:flex; align-items:center; gap:8px; min-width:0}
-.migas li:not([aria-current]){flex:none}
-.migas li+li::before{content:"›"; color:var(--coral); font-weight:700}
-.migas a{color:var(--gris); text-decoration:none}
-.migas a:hover{color:var(--negro); text-decoration:underline; text-underline-offset:3px}
-.migas [aria-current]{color:var(--negro); overflow:hidden; text-overflow:ellipsis}
-.migas [aria-current] span{overflow:hidden; text-overflow:ellipsis}
-.circulo{scroll-margin-top:64px}
-.nav a{white-space:nowrap}
-@media (max-width:760px){.nav{overflow-x:auto; scrollbar-width:none; gap:18px}.nav::-webkit-scrollbar{display:none}}
-.puerta{margin:30px 0 34px; padding:20px 22px; background:#f3ecdd; border-left:4px solid var(--coral)}
-.puerta p{font:500 17px/1.5 var(--f-ui); margin:0 0 10px}
-.puerta a{font:700 16px/1.3 var(--f-ui); color:var(--coral-txt); text-underline-offset:3px}
-.puerta a i{font-style:normal}
-.puerta a:hover{color:var(--negro)}
-.puerta a[data-prep] i::after{content:"  En preparación"; font:500 13px/1 var(--f-ui); color:var(--gris)}
-</style>
+<link rel="stylesheet" href="../css/desafio.css?v=4">
 </head>
 <body>
 <header class="barra"><a class="marca" href="../#/">Minga Social</a><nav class="nav"><a href="../#/temas">Causas</a><a href="../que-puedo-hacer.html">¿Qué puedo hacer?</a><a href="../#/noticias">Noticias</a><a href="../organizaciones.html">Organizaciones</a><a href="../#/minga">¿Qué es una minga?</a><a class="nb" href="../#/buscar">Buscar</a></nav></header>
-<nav class="migas" aria-label="Estás en"><ol><li><a href="../#/temas">Causas</a></li><li><a href="../#/area/seguridad">Seguridad</a></li><li aria-current="page"><span>Violencia y apoyo a víctimas</span></li></ol></nav>
-<main>
-<div class="col cab">
-  <h1>Violencia y apoyo a víctimas</h1>
-  <p class="entrada">«Tienes que aguantar nomás», le decían a Paula. Tenía dos hijos y no sabía de dónde agarrarse para salir. En las ciudades de Chile, una de cada cinco mujeres de 15 a 65 años vivió violencia psicológica, física o sexual en el último año. También la viven niños, personas mayores y hombres. Cuando hubo golpes, seis de cada diez mujeres no denunciaron la última vez.</p>
-  <p class="entrada">Antes de llegar a una oficina, muchas personas se lo cuentan a alguien que conocen. Lo que escuchan ahí importa. Una revisión de 51 estudios encontró que quienes recibieron una mala respuesta tenían peor salud mental. Esa persona puede ser una hermana, un compañero de turno o una vecina, y le sirve saber escuchar y tener a mano un número. ¿Quién de los tuyos sabe que puede contar contigo?</p>
-  <p class="ir"><a href="#p3"><span class="ir-txt"><em>Esto me importa.</em><b>¿Qué puedo hacer?</b></span><span class="ir-flecha" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 5v14M6 13l6 6 6-6"/></svg></span></a></p>
+
+<main class="dos-puertas" data-color="coral">
+<div class="poster"><img src="https://images.unsplash.com/photo-1609703244163-8a9b0056e2a3?w=1800&q=72&auto=format&fit=crop" style="object-position:50% 35%" alt="Una mujer joven de pelo oscuro mira hacia un lado, con la mano en la cara">
+  <div class="w">
+    <nav class="migas" aria-label="Estás en"><ol><li><a href="../#/temas">Causas</a></li><li><a href="../#/area/seguridad">Seguridad</a></li><li aria-current="page"><span>Violencia y apoyo a víctimas</span></li></ol></nav>
+    <h1>Violencia y apoyo a víctimas</h1>
+  </div>
 </div>
-<figure class="foto"><img src="https://images.unsplash.com/photo-1609703244163-8a9b0056e2a3?w=1800&q=72&auto=format&fit=crop" style="object-position:50% 35%" alt="Una mujer joven de pelo oscuro mira hacia un lado, con la mano en la cara"><figcaption>Una de cada cinco mujeres de 15 a 65 años vivió violencia en el último año. Muchas se lo cuentan primero a alguien cercano.</figcaption></figure>
-<div class="col">
-  <nav class="relacionados" aria-label="Desafíos relacionados"><p>Desafíos relacionados</p><ul><li><a href="proteccion-infancia.html">Protección de la infancia</a></li><li><a href="riesgos-adolescencia.html">Riesgos en la adolescencia</a></li><li><a href="proteccion-mayores.html">Protección de las personas mayores</a></li><li><a href="fin-de-mes.html">Llegar a fin de mes</a></li><li><a href="estigma.html">Salud mental: hablar y acompañar</a></li><li><a href="cohesion.html">Tolerancia y diversidad</a></li></ul></nav>
-  <nav class="indice" aria-label="En este desafío"><p>En este desafío</p><ol>
-    <li><a href="#p1">Lo que está pasando</a></li>
-    <li><a href="#p2">Por qué también es asunto tuyo</a></li>
-    <li><a href="#p3">Cómo hacerse cargo</a></li>
-    <li><a href="#p7">Organizaciones que trabajan en esto</a></li>
-    <li><a href="#p4">Lo que muestra la evidencia</a></li>
-    <li><a href="#p5">Lo que todavía no sabemos</a></li>
-    <li><a href="#p6">Para profundizar</a></li>
-  </ol></nav>
-  <section class="parte" id="p1">
-    <h2><span class="n">1</span>Lo que está pasando</h2>
-    <p>La violencia en una casa muchas veces no empieza con un golpe. Puede partir con una burla que se repite, un teléfono revisado o una visita que deja de venir. Desde afuera la familia se ve como cualquier otra. Por eso esta página habla de lo que ocurre adentro, y también de lo que puede hacer quien está cerca. <b>Si hay peligro ahora, llama a Carabineros, al 133.</b> Más abajo están los otros teléfonos.</p>
 
-    <h3>Violencia contra la mujer</h3>
-    <p>La encuesta nacional de 2024 entrevistó a 7.100 mujeres de zonas urbanas. El 20,3% había vivido violencia psicológica, física o sexual en los últimos doce meses, y el 33,4% alguna vez en su vida.<sup><a href="#n1">1</a></sup> La cifra de toda la vida había llegado a 41,4% en 2020, y bajó. La del último año sigue casi igual.<sup><a href="#n2">2</a></sup> Las más afectadas son las jóvenes de 19 a 25 años, con tres de cada diez.<sup><a href="#n3">3</a></sup></p>
-    <p>La forma más frecuente es la psicológica: insultos, humillaciones, celos y control. En el último año la vivió el 18,5%. La física llegó al 3,5% y la sexual, al 3,2%.<sup><a href="#n4">4</a></sup> Quien agrede suele ser alguien conocido. Entre las mujeres que sufrieron violencia física, el 35% nombró a una expareja, el 26% a alguien de la familia y el 21% a la pareja actual.<sup><a href="#n5">5</a></sup></p>
-    <aside class="puerta"><p>El control puede aparecer en el primer pololeo, cuando alguien pide las claves o se molesta por los amigos.</p><a href="riesgos-adolescencia.html" data-desafio="riesgos-adolescencia">Ver Riesgos en la adolescencia <i aria-hidden="true">›</i></a></aside>
-    <p>Ocurre en todo el mundo. La Organización Mundial de la Salud calcula que casi una de cada tres mujeres ha vivido violencia física o sexual de su pareja, o violencia sexual de otra persona.<sup><a href="#n6">6</a></sup> La cifra chilena no se puede comparar directamente, porque incluye la violencia psicológica.</p>
-    <p>Denunciar cuesta. Entre las mujeres que sufrieron violencia física, las que denunciaron subieron de 29,0% a 37,4% entre 2020 y 2024. En la violencia sexual bajaron.<sup><a href="#n7">7</a></sup> Entre las razones para no hacerlo están creer que no servirá, la vergüenza y pensar que no fue algo serio. En la violencia sexual, una de cada cinco no sabía que se podía denunciar.<sup><a href="#n8">8</a></sup></p>
-    <div class="grafico" role="img" aria-label="Mujeres que denunciaron el último episodio de violencia, Chile, 2024. Violencia física, 37,4%. Violencia psicológica, 19,1%. Violencia sexual, 12,1%.">
-      <h3>Mujeres que denunciaron el último episodio, según el tipo de violencia</h3>
-      <div class="barras"><div><b>37,4%</b><span style="height:100%"></span><i>Física</i></div><div><b>19,1%</b><span style="height:51%"></span><i>Psicológica</i></div><div><b>12,1%</b><span style="height:32%"></span><i>Sexual</i></div></div>
-      <small>Encuesta Nacional de Violencia contra las Mujeres 2024, mujeres de 15 a 65 años.<sup><a href="#n9">9</a></sup></small>
+<div class="w trio">
+  <div class="resumen">
+    <p class="entrada">«Tienes que aguantar nomás», le decían a Paula. Tenía dos hijos y no sabía de dónde agarrarse para salir. En las ciudades de Chile, una de cada cinco mujeres de 15 a 65 años vivió violencia psicológica, física o sexual en el último año. También la viven niños, personas mayores y hombres. Cuando hubo golpes, seis de cada diez mujeres no denunciaron la última vez.</p>
+    <p class="entrada">Antes de llegar a una oficina, muchas personas se lo cuentan a alguien que conocen. Lo que escuchan ahí importa. Una revisión de 51 estudios encontró que quienes recibieron una mala respuesta tenían peor salud mental. Esa persona puede ser una hermana, un compañero de turno o una vecina, y le sirve saber escuchar y tener a mano un número. ¿Quién de los tuyos sabe que puede contar contigo?</p>
+    <p class="ir"><a href="#p3"><span class="ir-txt"><em>Esto me importa.</em><b>¿Qué puedo hacer?</b></span><span class="ir-flecha" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 5v14M6 13l6 6 6-6"/></svg></span></a></p>
+  </div>
+  <section class="parte tuyo" id="p2">
+    <h2>Por qué también es asunto tuyo</h2>
+    <div class="col">
+    <p>Quizás alguna vez oíste un grito al otro lado de la pared y no supiste qué hacer. O notaste que una amiga dejó de ir a los cumpleaños, y pensaste que estaría ocupada. Cuesta meterse en la vida de otros. Uno teme equivocarse, y se dice que son cosas de ellos. Pero la persona que vive con miedo también está mirando. Se fija en quién se ríe de una burla en la mesa, en quién le cree a una niña, en quién trata bien a su papá anciano. Con eso decide a quién le puede contar. En tu casa, en tu trabajo y en tu calle, tú eres parte de lo que ella ve. Tu manera de hablar cuando estás enojado le enseña algo a quien te escucha. Y tu puerta, si sabe que puede tocarla, vale en una noche difícil. Nadie resuelve solo la violencia de otra casa, pero alguien cercano puede hacer que no se viva en silencio.</p>
     </div>
-    <p>En los casos más graves se pierde una vida. En 2025 hubo 44 femicidios y 330 ataques a los que la mujer sobrevivió. Ocho de cada diez femicidios ocurrieron en un espacio privado.<sup><a href="#n10">10</a></sup> Entre las sobrevivientes, la mitad ya había denunciado antes.<sup><a href="#n11">11</a></sup></p>
-    <p>La violencia aparece en todos los niveles de ingresos, y las diferencias son pequeñas. Lo que cambia es la salida. Quien no tiene dinero propio debe resolver dónde dormir, cómo llegar a fin de mes y quién cuidará a los niños. Una de cada diez mujeres vivió violencia económica en el último año. A unas les reprochan vivir del dinero del otro. A otras se lo niegan para los gastos de la casa o les prohíben trabajar.<sup><a href="#n12">12</a></sup> En un estudio de la Universidad de Chile, la dependencia económica y el aislamiento aparecen entre los motivos que demoran la decisión de pedir ayuda.<sup><a href="#n13">13</a></sup></p>
-    <div class="grafico" role="img" aria-label="Mujeres que vivieron violencia en el último año según nivel socioeconómico, Chile, 2024. Nivel alto, 19,2%. Nivel medio, 19,8%. Nivel bajo, 20,7%.">
-      <h3>Mujeres que vivieron violencia en el último año, según nivel socioeconómico</h3>
-      <div class="barras"><div><b>19,2%</b><span style="height:93%"></span><i>Alto</i></div><div><b>19,8%</b><span style="height:96%"></span><i>Medio</i></div><div><b>20,7%</b><span style="height:100%"></span><i>Bajo</i></div></div>
-      <small>Encuesta Nacional de Violencia contra las Mujeres 2024. Incluye violencia psicológica, física y sexual.<sup><a href="#n14">14</a></sup></small>
-    </div>
-    <p>Karina vivió quince años de violencia. La relación se terminó y volvió varias veces. Cuenta que tener un trabajo estable fue fundamental para irse a arrendar con su hijo, y que una trabajadora social la ayudó a sacar sus cosas de la casa. «Ahora yo siento orgullo de mí misma», dice.<sup><a href="#n15">15</a></sup></p>
-    <aside class="puerta"><p>Ordenar las cuentas y tener un ingreso propio da más margen para decidir.</p><a href="fin-de-mes.html" data-desafio="fin-de-mes">Ver Llegar a fin de mes <i aria-hidden="true">›</i></a></aside>
-
-    <h3>Violencia en la familia</h3>
-    <p>La violencia intrafamiliar incluye a todos los que viven o han vivido en esa familia. En 2025 la Fiscalía registró a más de 216 mil víctimas en los casos que ingresaron. Tres de cada cuatro eran mujeres, y una de cada cuatro, hombre.<sup><a href="#n16">16</a></sup> El 13% tenía menos de 18 años.<sup><a href="#n17">17</a></sup> Una misma persona puede aparecer más de una vez en esa cuenta, y quienes no denuncian quedan fuera.</p>
-    <p>Los casos que conoce la policía bajaron un poco. Fueron 137.801 en 2025, unos 3.600 menos que el año anterior.<sup><a href="#n18">18</a></sup> Las tasas cambian de una región a otra.<sup><a href="#n19">19</a></sup> Una región con más casos también puede ser una donde la gente denuncia más.</p>
-    <p>A un hombre también le sirve que alguien lo escuche en serio y le muestre dónde pedir ayuda. A una persona mayor la puede dañar un hijo que maneja su pensión, que no le habla durante días o que decide todo por ella. Un académico de la Universidad de Talca advierte que buena parte de ese maltrato nunca se denuncia.<sup><a href="#n20">20</a></sup> Entre las mujeres de 66 años o más, el 7,9% vivió violencia psicológica, física o sexual en el último año.<sup><a href="#n21">21</a></sup></p>
-    <aside class="puerta"><p>Una persona mayor puede depender de quien la maltrata para comer, moverse o tomar sus remedios.</p><a href="proteccion-mayores.html" data-desafio="proteccion-mayores">Ver Protección de las personas mayores <i aria-hidden="true">›</i></a></aside>
-    <p>Los niños se dan cuenta aunque estén en otra pieza. «Si no rompo este patrón lo va a seguir mi hija o mi hijo puede ser un agresor», contó Paula.<sup><a href="#n22">22</a></sup> Ese riesgo existe, pero es pequeño, y mucha gente que creció con violencia no la repite.<sup><a href="#n23">23</a></sup></p>
-    <aside class="puerta"><p>Cuando un niño vive o presencia violencia, necesita que otro adulto lo note y avise.</p><a href="proteccion-infancia.html" data-desafio="proteccion-infancia">Ver Protección de la infancia <i aria-hidden="true">›</i></a></aside>
-
-    <h3>Cómo acompañar a una víctima</h3>
-    <p>Salir de la violencia toma tiempo. Más de la mitad de las mujeres consultadas en ese estudio de la Universidad de Chile tardó cinco años o más en hacer la primera denuncia. Entre lo que las ayudó a decidirse nombraron el consejo de la familia y de los amigos.<sup><a href="#n24">24</a></sup> El papel de quien está cerca se puede resumir en cuatro verbos: escuchar, creer, acompañar y orientar. Se hace sin presionar ni decidir por la otra persona.<sup><a href="#n25">25</a></sup></p>
-    <p><b>Fíjate en los cambios.</b> Alguien que está siempre alerta, que revisa el teléfono con miedo a cada mensaje o que espera instrucciones para decidir cualquier cosa. La Fundación Antonia recuerda que muchas personas sufren y no lo cuentan. Tal vez no llamen para pedir ayuda, pero necesitan a alguien cerca.<sup><a href="#n26">26</a></sup> Una señal sola no prueba nada. Varias juntas son una buena razón para acercarte.</p>
-    <p><b>Busca un momento a solas.</b> Un lugar tranquilo, fuera de la casa si es posible. Cuenta lo que has notado con calma.<sup><a href="#n27">27</a></sup> Puedes decir: «Te he visto distinta y me preocupas. ¿Cómo están las cosas?».</p>
-    <p><b>Créele y escucha.</b> Dile que no es su culpa. No preguntes por qué no se ha ido. Si lo niega, dile que vas a estar disponible igual.<sup><a href="#n28">28</a></sup></p>
-    <p><b>No hables mal de la pareja.</b> Quien escucha eso muchas veces termina defendiéndola. La Fundación Antonia aconseja evitarlo, y dejar claro que tu apoyo no depende de lo que la persona decida.<sup><a href="#n29">29</a></sup></p>
-    <p><b>No la apures a separarse ni enfrentes al agresor.</b> Los días que siguen a una separación pueden ser peligrosos, sobre todo si ya hubo amenazas o ataques.<sup><a href="#n30">30</a></sup> Ese paso se planifica con un equipo que conoce el tema.</p>
-    <p><b>Guarda el secreto.</b> No lo comentes con la familia ni lo escribas en un chat que otro pueda leer. La excepción es una emergencia, o un niño en peligro: ahí se pide ayuda de inmediato.</p>
-    <p><b>Sigue ahí.</b> Una llamada cada semana, un café, cuidar a los niños durante un trámite. Aunque vuelva con su pareja.</p>
-
-    <h3>Dónde pedir ayuda</h3>
-    <p><b>Si hay una emergencia:</b> 133, Carabineros. Sirve también si oyes a los vecinos y temes por alguien. No entres a la casa.</p>
-    <p><b>Para orientarse en violencia contra una mujer:</b> 1455, gratis, todos los días de 8:00 a 00:00. También por WhatsApp, al +56 9 9700 7000. Pueden llamar familiares, amigos y testigos.<sup><a href="#n31">31</a></sup> Llamar no obliga a denunciar. Una autoridad regional lo explicó así: lo que se busca es que pidan ayuda, «porque denunciar quizás es la última etapa».<sup><a href="#n32">32</a></sup></p>
-    <p><b>Para cualquier persona que viva violencia en la familia:</b> Fono Familia de Carabineros, 149. Es gratis y confidencial, atiende las 24 horas y también orienta a testigos.<sup><a href="#n33">33</a></sup></p>
-    <p><b>Para ir en persona:</b> hay Centros de las Mujeres en las 16 regiones, con apoyo psicológico, social y legal desde los 15 años. No hace falta que otra oficina te derive.<sup><a href="#n34">34</a></sup> El Programa Apoyo a Víctimas atiende gratis a hombres y mujeres que han sufrido delitos violentos, en el 600 818 1000.<sup><a href="#n35">35</a></sup></p>
   </section>
 </div>
-<section class="parte tuyo" id="p2">
-  <div class="col">
-    <h2><span class="n">2</span>Por qué también es asunto tuyo</h2>
-    <p>Quizás alguna vez oíste un grito al otro lado de la pared y no supiste qué hacer. O notaste que una amiga dejó de ir a los cumpleaños, y pensaste que estaría ocupada. Cuesta meterse en la vida de otros. Uno teme equivocarse, y se dice que son cosas de ellos. Pero la persona que vive con miedo también está mirando. Se fija en quién se ríe de una burla en la mesa, en quién le cree a una niña, en quién trata bien a su papá anciano. Con eso decide a quién le puede contar. En tu casa, en tu trabajo y en tu calle, tú eres parte de lo que ella ve. Tu manera de hablar cuando estás enojado le enseña algo a quien te escucha. Y tu puerta, si sabe que puede tocarla, vale en una noche difícil. Nadie resuelve solo la violencia de otra casa, pero alguien cercano puede hacer que no se viva en silencio.</p>
-  </div>
-</section>
-<div class="col">
-  <section class="parte" id="p3">
-    <h2><span class="n">3</span>Cómo hacerse cargo</h2>
-    <p>Son tres acciones. La primera cabe en cualquier día, en la casa o en la fila del supermercado. La segunda es para cuando alguien cercano vive violencia. La tercera pide unas horas a la semana y prepararse antes.</p>
+
+<div class="ayuda w">
+      <p><b>En una emergencia:</b> Carabineros, 133. <b>Violencia contra una mujer:</b> 1455, o WhatsApp +56 9 9700 7000 (gratis, de 8:00 a 00:00). <b>Violencia en la familia, hacia cualquier persona:</b> Fono Familia, 149 (24 horas). <b>Víctimas de un delito violento:</b> Programa Apoyo a Víctimas, 600 818 1000. <b>Si alguien ya no quiere vivir:</b> línea de prevención del suicidio, *4141. Si te revisan el teléfono, llama desde el de alguien de confianza.</p>
+    </div>
+
+<nav class="puertas w" aria-label="Las dos partes de este desafío">
+  <a href="#p3"><b>Lo que puedes hacer tú</b><span>Tres acciones y las organizaciones que ya trabajan en esto. 5 minutos de lectura.</span></a>
+  <a href="#p1"><b>El desafío en profundidad</b><span>Lo que está pasando, la evidencia y dónde seguir leyendo. 10 minutos de lectura.</span></a>
+</nav>
+
+<div id="parte1">
+  <section class="parte w" id="p3">
+    <div class="cabeza"><h2>Cómo hacerse cargo</h2><div><p>Son tres acciones. La primera cabe en cualquier día, en la casa o en la fila del supermercado. La segunda es para cuando alguien cercano vive violencia. La tercera pide unas horas a la semana y prepararse antes.</p></div></div>
     <div class="circulos">
       <div class="circulo" id="hacer-1">
         <p class="donde">En tu casa, en el trabajo y en la calle, todos los días</p>
         <h3>Ser ejemplo en el trato con los demás: mantener la calma, tratar con respeto a todos y respetar la fila y las normas de convivencia</h3>
-        <p>El trato se contagia. En tres estudios, quien recibía una grosería pasaba a tratar peor a los siguientes, y bastaba con una sola vez.<sup><a href="#n36">36</a></sup> También ocurre al revés. Al reunir 88 estudios, ver a alguien ayudar hizo que otros ayudaran más.<sup><a href="#n37">37</a></sup> Hay que decir el límite: ninguno de esos trabajos midió violencia en la pareja. Un buen trato hace más agradable un lugar y muestra otra forma de discutir. No detiene por sí solo a una persona violenta.</p>
+        <p>El trato se contagia. En tres estudios, quien recibía una grosería pasaba a tratar peor a los siguientes, y bastaba con una sola vez.<sup><a href="#n1">1</a></sup> También ocurre al revés. Al reunir 88 estudios, ver a alguien ayudar hizo que otros ayudaran más.<sup><a href="#n2">2</a></sup> Hay que decir el límite: ninguno de esos trabajos midió violencia en la pareja. Un buen trato hace más agradable un lugar y muestra otra forma de discutir. No detiene por sí solo a una persona violenta.</p>
+        <details><summary>Cómo hacerlo, paso a paso</summary>
         <p><b>Para antes de responder.</b> Si sientes que vas a gritar, dilo y sal a caminar: «Estoy enojado, sigamos en media hora». Y vuelve a conversar, porque desaparecer también hiere.</p>
         <p><b>Discute sin humillar.</b> Habla de lo que pasó y deja fuera los sobrenombres y las comparaciones. Si te equivocaste, pide perdón delante de quienes te oyeron, también de tus hijos.</p>
         <p><b>Trata igual a todos.</b> Al jefe, a la cajera, a quien hace el aseo y a quien se demora en la fila. Espera tu turno, cede el asiento y baja la música a la hora que corresponde.</p>
         <p><b>No celebres la burla.</b> Cuando alguien ridiculiza a su pareja en un asado, cambia de tema y pregúntale algo a ella.</p>
         <p><b>Pide ayuda si se te va de las manos.</b> Si le has dado miedo a alguien de tu familia, háblalo esta semana con un psicólogo o en tu consultorio. Reconocerlo temprano cuida a todos.</p>
         <p>Esto no es un consejo para quien vive violencia. Nadie la provoca, y tampoco la evita portándose mejor.</p>
+        </details>
       </div>
       <div class="circulo" id="hacer-2">
         <p class="donde">Con alguien cercano, el tiempo que haga falta</p>
         <h3>Acompañar a quien vive violencia a pedir ayuda y salir de forma segura</h3>
-        <p>Escuchar no detiene la violencia. Sirve para que la persona confíe y dé el paso con ayuda. En Chile, el consejo de familiares y amigos está entre lo que llevó a varias mujeres a pedirla.<sup><a href="#n38">38</a></sup> No encontramos un estudio que mida cuánto baja la violencia cuando acompaña alguien cercano.</p>
+        <p>Escuchar no detiene la violencia. Sirve para que la persona confíe y dé el paso con ayuda. En Chile, el consejo de familiares y amigos está entre lo que llevó a varias mujeres a pedirla.<sup><a href="#n3">3</a></sup> No encontramos un estudio que mida cuánto baja la violencia cuando acompaña alguien cercano.</p>
+        <details><summary>Cómo hacerlo, paso a paso</summary>
         <p><b>Si hay peligro ahora, llama al 133.</b> No esperes a que la persona lo decida.</p>
-        <p><b>Llama tú primero.</b> El 1455 y el 149 orientan también a familiares y testigos.<sup><a href="#n31">31</a></sup><sup><a href="#n33">33</a></sup> Cuenta lo que sabes y pregunta qué hacer.</p>
-        <p><b>Ofrécete a ir con ella.</b> En el Centro de las Mujeres la reciben sin derivación y la apoyan en lo psicológico y lo legal.<sup><a href="#n34">34</a></sup> Si es un hombre o una persona mayor, parte por el 149.</p>
-        <p><b>Preparen la salida con el equipo.</b> Irse puede aumentar el riesgo, por eso se planifica.<sup><a href="#n39">39</a></sup> Tú puedes ayudar con lo práctico: guardar una copia de sus documentos, llevarla en auto o cuidar a los niños.</p>
+        <p><b>Llama tú primero.</b> El 1455 y el 149 orientan también a familiares y testigos.<sup><a href="#n4">4</a></sup><sup><a href="#n5">5</a></sup> Cuenta lo que sabes y pregunta qué hacer.</p>
+        <p><b>Ofrécete a ir con ella.</b> En el Centro de las Mujeres la reciben sin derivación y la apoyan en lo psicológico y lo legal.<sup><a href="#n6">6</a></sup> Si es un hombre o una persona mayor, parte por el 149.</p>
+        <p><b>Preparen la salida con el equipo.</b> Irse puede aumentar el riesgo, por eso se planifica.<sup><a href="#n7">7</a></sup> Tú puedes ayudar con lo práctico: guardar una copia de sus documentos, llevarla en auto o cuidar a los niños.</p>
         <p>Si todavía no quiere, sigue cerca. Los consejos para conversar están más arriba, en «Cómo acompañar a una víctima».</p>
+        </details>
       </div>
       <div class="circulo" id="hacer-3">
         <p class="donde">Unas horas a la semana, durante varios meses</p>
         <h3>Ser voluntario en una organización que acompaña a víctimas</h3>
-        <p>En Melbourne, unas madres sin formación profesional recibieron cinco días de preparación y el apoyo permanente de un equipo.<sup><a href="#n40">40</a></sup> Después acompañaron hasta por un año a otras madres que vivían violencia o estaban en riesgo. Al final, ellas sufrían menos maltrato que las que no tuvieron esa compañía.<sup><a href="#n41">41</a></sup> En la depresión, el efecto fue menos claro. Es un solo estudio, y funcionó con voluntarias elegidas y guiadas.</p>
-        <p><b>Si eres profesional.</b> La Fundación Cicatrices busca psicólogos, abogados y trabajadores sociales titulados. Atienden en línea una o dos horas a la semana a mujeres de todo el país, y reciben una capacitación.<sup><a href="#n42">42</a></sup></p>
-        <p><b>Si no lo eres.</b> La Fundación Antonia forma una red de voluntarios que trabaja con las víctimas.<sup><a href="#n43">43</a></sup> La Fundación No Me Olvides, que acompaña a mujeres, también recibe voluntarias.<sup><a href="#n44">44</a></sup> El Centro CIVIS apoya a personas que viven violencia intrafamiliar o sexual, y se puede escribir para sumarse.<sup><a href="#n45">45</a></sup></p>
-        <p><b>Pregunta tres cosas antes de entrar.</b> Qué preparación dan, quién te apoya cuando un caso te afecta y qué tareas tendrás. Un buen programa responde sin problema. Algunos piden un certificado del Registro Civil que acredita que no tienes inhabilidades por maltrato.<sup><a href="#n46">46</a></sup></p>
+        <p>En Melbourne, unas madres sin formación profesional recibieron cinco días de preparación y el apoyo permanente de un equipo.<sup><a href="#n8">8</a></sup> Después acompañaron hasta por un año a otras madres que vivían violencia o estaban en riesgo. Al final, ellas sufrían menos maltrato que las que no tuvieron esa compañía.<sup><a href="#n9">9</a></sup> En la depresión, el efecto fue menos claro. Es un solo estudio, y funcionó con voluntarias elegidas y guiadas.</p>
+        <details><summary>Cómo hacerlo, paso a paso</summary>
+        <p><b>Si eres profesional.</b> La Fundación Cicatrices busca psicólogos, abogados y trabajadores sociales titulados. Atienden en línea una o dos horas a la semana a mujeres de todo el país, y reciben una capacitación.<sup><a href="#n10">10</a></sup></p>
+        <p><b>Si no lo eres.</b> La Fundación Antonia forma una red de voluntarios que trabaja con las víctimas.<sup><a href="#n11">11</a></sup> La Fundación No Me Olvides, que acompaña a mujeres, también recibe voluntarias.<sup><a href="#n12">12</a></sup> El Centro CIVIS apoya a personas que viven violencia intrafamiliar o sexual, y se puede escribir para sumarse.<sup><a href="#n13">13</a></sup></p>
+        <p><b>Pregunta tres cosas antes de entrar.</b> Qué preparación dan, quién te apoya cuando un caso te afecta y qué tareas tendrás. Un buen programa responde sin problema. Algunos piden un certificado del Registro Civil que acredita que no tienes inhabilidades por maltrato.<sup><a href="#n14">14</a></sup></p>
         <p><b>Cuida la seguridad.</b> No publiques fotos, nombres ni direcciones. No des tu domicilio, no actúes por tu cuenta y no contactes al agresor. Las decisiones son siempre de la persona que acompañas.</p>
         <p>Si tú viviste violencia hace poco, cuéntalo al inscribirte. Puede ser mejor esperar un tiempo, o partir con otra tarea.</p>
+        </details>
       </div>
     </div>
-    <div class="ayuda">
-      <p><b>En una emergencia:</b> Carabineros, 133. <b>Violencia contra una mujer:</b> 1455, o WhatsApp +56 9 9700 7000 (gratis, de 8:00 a 00:00). <b>Violencia en la familia, hacia cualquier persona:</b> Fono Familia, 149 (24 horas). <b>Víctimas de un delito violento:</b> Programa Apoyo a Víctimas, 600 818 1000. <b>Si alguien ya no quiere vivir:</b> línea de prevención del suicidio, *4141. Si te revisan el teléfono, llama desde el de alguien de confianza.</p>
-    </div>
   </section>
-  <section class="parte" id="p7">
-    <h2><span class="n">4</span>Organizaciones que trabajan en esto</h2>
-    <p>Hay personas que ya están trabajando en esto. Conoce lo que hacen y, si quieres hacer más, súmate.</p>
+
+  <section class="parte banda arena" id="p7"><div class="w">
+    <div class="cabeza"><h2>Organizaciones que trabajan en esto</h2><p>Hay personas que ya están trabajando en esto. Conoce lo que hacen y, si quieres hacer más, súmate.</p></div>
     <div class="orgs">
       <a href="https://www.fundacionantonia.org/"><img src="https://www.google.com/s2/favicons?domain=fundacionantonia.org&sz=64" alt=""><div><h3>Fundación Antonia</h3><p>Acompaña a personas que viven violencia de pareja, educa para prevenirla y prepara a una red de voluntarios.</p><span>fundacionantonia.org</span></div></a>
       <a href="https://fundacioncicatrices.cl/"><img src="https://www.google.com/s2/favicons?domain=fundacioncicatrices.cl&sz=64" alt=""><div><h3>Fundación Cicatrices</h3><p>Psicólogos, abogados y trabajadores sociales voluntarios atienden gratis y en línea a mujeres de todo el país.</p><span>fundacioncicatrices.cl</span></div></a>
@@ -296,98 +101,166 @@ blockquote footer{font:500 14px/1.45 var(--f-ui); color:var(--gris)}
       <a href="https://www.apoyovictimas.cl/"><img src="https://www.google.com/s2/favicons?domain=apoyovictimas.cl&sz=64" alt=""><div><h3>Programa Apoyo a Víctimas</h3><p>Servicio público que atiende gratis a hombres y mujeres que han sufrido un delito violento.</p><span>apoyovictimas.cl</span></div></a>
     </div>
     <a class="buscar-orgs" href="../organizaciones.html?area=seguridad&amp;desde=violencia"><div><b>Busca organizaciones cerca de ti</b><span>Más de 17 mil organizaciones de todo Chile, por región, comuna y causa.</span></div><i aria-hidden="true">›</i></a>
+  </div></section>
+  <a class="sigue" href="#p1"><div class="w"><b>El desafío en profundidad</b><span>Lo que está pasando, la evidencia y dónde seguir leyendo. 10 minutos de lectura.</span></div></a>
+</div>
+
+<div id="parte2">
+  <section class="parte w" id="p1">
+    <h2>Lo que está pasando</h2>
+    <div class="fila uno"><div class="lee">
+    <p>La violencia en una casa muchas veces no empieza con un golpe. Puede partir con una burla que se repite, un teléfono revisado o una visita que deja de venir. Desde afuera la familia se ve como cualquier otra. Por eso esta página habla de lo que ocurre adentro, y también de lo que puede hacer quien está cerca. <b>Si hay peligro ahora, llama a Carabineros, al 133.</b> Más abajo están los otros teléfonos.</p>
+    </div><div class="lado"><div class="cien" role="img" aria-label="20 de cada 100"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    <p class="cien-t">El 20,3% de las mujeres vivió violencia psicológica, física o sexual en el último año.<sup><a href="#n15">15</a></sup></p></div></div>
+    <details class="cap"><summary><h3>Violencia contra la mujer</h3><p>El 33,4% de las mujeres ha vivido violencia alguna vez en su vida.</p><b>33,4%</b></summary>
+      <div class="fila"><div class="lee">
+        <p>La encuesta nacional de 2024 entrevistó a 7.100 mujeres de zonas urbanas. El 20,3% había vivido violencia psicológica, física o sexual en los últimos doce meses, y el 33,4% alguna vez en su vida.<sup><a href="#n15">15</a></sup> La cifra de toda la vida había llegado a 41,4% en 2020, y bajó. La del último año sigue casi igual.<sup><a href="#n16">16</a></sup> Las más afectadas son las jóvenes de 19 a 25 años, con tres de cada diez.<sup><a href="#n17">17</a></sup></p>
+    <p>La forma más frecuente es la psicológica: insultos, humillaciones, celos y control. En el último año la vivió el 18,5%. La física llegó al 3,5% y la sexual, al 3,2%.<sup><a href="#n18">18</a></sup> Quien agrede suele ser alguien conocido. Entre las mujeres que sufrieron violencia física, el 35% nombró a una expareja, el 26% a alguien de la familia y el 21% a la pareja actual.<sup><a href="#n19">19</a></sup></p>
+    
+    <p>Ocurre en todo el mundo. La Organización Mundial de la Salud calcula que casi una de cada tres mujeres ha vivido violencia física o sexual de su pareja, o violencia sexual de otra persona.<sup><a href="#n20">20</a></sup> La cifra chilena no se puede comparar directamente, porque incluye la violencia psicológica.</p>
+    <p>Denunciar cuesta. Entre las mujeres que sufrieron violencia física, las que denunciaron subieron de 29,0% a 37,4% entre 2020 y 2024. En la violencia sexual bajaron.<sup><a href="#n21">21</a></sup> Entre las razones para no hacerlo están creer que no servirá, la vergüenza y pensar que no fue algo serio. En la violencia sexual, una de cada cinco no sabía que se podía denunciar.<sup><a href="#n22">22</a></sup></p>
+    
+    <p>En los casos más graves se pierde una vida. En 2025 hubo 44 femicidios y 330 ataques a los que la mujer sobrevivió. Ocho de cada diez femicidios ocurrieron en un espacio privado.<sup><a href="#n23">23</a></sup> Entre las sobrevivientes, la mitad ya había denunciado antes.<sup><a href="#n24">24</a></sup></p>
+    <p>La violencia aparece en todos los niveles de ingresos, y las diferencias son pequeñas. Lo que cambia es la salida. Quien no tiene dinero propio debe resolver dónde dormir, cómo llegar a fin de mes y quién cuidará a los niños. Una de cada diez mujeres vivió violencia económica en el último año. A unas les reprochan vivir del dinero del otro. A otras se lo niegan para los gastos de la casa o les prohíben trabajar.<sup><a href="#n25">25</a></sup> En un estudio de la Universidad de Chile, la dependencia económica y el aislamiento aparecen entre los motivos que demoran la decisión de pedir ayuda.<sup><a href="#n26">26</a></sup></p>
+    
+    <p>Karina vivió quince años de violencia. La relación se terminó y volvió varias veces. Cuenta que tener un trabajo estable fue fundamental para irse a arrendar con su hijo, y que una trabajadora social la ayudó a sacar sus cosas de la casa. «Ahora yo siento orgullo de mí misma», dice.<sup><a href="#n27">27</a></sup></p>
+      </div><div class="lado"><div class="grafico" role="img" aria-label="Mujeres que denunciaron el último episodio de violencia, Chile, 2024. Violencia física, 37,4%. Violencia psicológica, 19,1%. Violencia sexual, 12,1%.">
+      <h3>Mujeres que denunciaron el último episodio, según el tipo de violencia</h3>
+      <div class="barras"><div style="--v:100"><b>37,4%</b><span></span><i>Física</i></div><div style="--v:51"><b>19,1%</b><span></span><i>Psicológica</i></div><div style="--v:32"><b>12,1%</b><span></span><i>Sexual</i></div></div>
+      <small>Encuesta Nacional de Violencia contra las Mujeres 2024, mujeres de 15 a 65 años.<sup><a href="#n28">28</a></sup></small>
+    </div>
+        <div class="grafico" role="img" aria-label="Mujeres que vivieron violencia en el último año según nivel socioeconómico, Chile, 2024. Nivel alto, 19,2%. Nivel medio, 19,8%. Nivel bajo, 20,7%.">
+      <h3>Mujeres que vivieron violencia en el último año, según nivel socioeconómico</h3>
+      <div class="barras"><div style="--v:93"><b>19,2%</b><span></span><i>Alto</i></div><div style="--v:96"><b>19,8%</b><span></span><i>Medio</i></div><div style="--v:100"><b>20,7%</b><span></span><i>Bajo</i></div></div>
+      <small>Encuesta Nacional de Violencia contra las Mujeres 2024. Incluye violencia psicológica, física y sexual.<sup><a href="#n29">29</a></sup></small>
+    </div>
+        <aside class="puerta"><p>El control puede aparecer en el primer pololeo, cuando alguien pide las claves o se molesta por los amigos.</p><a href="riesgos-adolescencia.html" data-desafio="riesgos-adolescencia">Ver Riesgos en la adolescencia <i aria-hidden="true">›</i></a></aside>
+        <aside class="puerta"><p>Ordenar las cuentas y tener un ingreso propio da más margen para decidir.</p><a href="fin-de-mes.html" data-desafio="fin-de-mes">Ver Llegar a fin de mes <i aria-hidden="true">›</i></a></aside></div></div>
+    </details>
+    <details class="cap"><summary><h3>Violencia en la familia</h3><p>Tres de cada cuatro víctimas de violencia en la familia son mujeres, y una de cada cuatro, hombre.</p><b>3 de 4</b></summary>
+      <div class="fila"><div class="lee">
+        <p>La violencia intrafamiliar incluye a todos los que viven o han vivido en esa familia. En 2025 la Fiscalía registró a más de 216 mil víctimas en los casos que ingresaron. Tres de cada cuatro eran mujeres, y una de cada cuatro, hombre.<sup><a href="#n30">30</a></sup> El 13% tenía menos de 18 años.<sup><a href="#n31">31</a></sup> Una misma persona puede aparecer más de una vez en esa cuenta, y quienes no denuncian quedan fuera.</p>
+    <p>Los casos que conoce la policía bajaron un poco. Fueron 137.801 en 2025, unos 3.600 menos que el año anterior.<sup><a href="#n32">32</a></sup> Las tasas cambian de una región a otra.<sup><a href="#n33">33</a></sup> Una región con más casos también puede ser una donde la gente denuncia más.</p>
+    <p>A un hombre también le sirve que alguien lo escuche en serio y le muestre dónde pedir ayuda. A una persona mayor la puede dañar un hijo que maneja su pensión, que no le habla durante días o que decide todo por ella. Un académico de la Universidad de Talca advierte que buena parte de ese maltrato nunca se denuncia.<sup><a href="#n34">34</a></sup> Entre las mujeres de 66 años o más, el 7,9% vivió violencia psicológica, física o sexual en el último año.<sup><a href="#n35">35</a></sup></p>
+    
+    <p>Los niños se dan cuenta aunque estén en otra pieza. «Si no rompo este patrón lo va a seguir mi hija o mi hijo puede ser un agresor», contó Paula.<sup><a href="#n36">36</a></sup> Ese riesgo existe, pero es pequeño, y mucha gente que creció con violencia no la repite.<sup><a href="#n37">37</a></sup></p>
+      </div><div class="lado"><aside class="puerta"><p>Una persona mayor puede depender de quien la maltrata para comer, moverse o tomar sus remedios.</p><a href="proteccion-mayores.html" data-desafio="proteccion-mayores">Ver Protección de las personas mayores <i aria-hidden="true">›</i></a></aside>
+        <aside class="puerta"><p>Cuando un niño vive o presencia violencia, necesita que otro adulto lo note y avise.</p><a href="proteccion-infancia.html" data-desafio="proteccion-infancia">Ver Protección de la infancia <i aria-hidden="true">›</i></a></aside></div></div>
+    </details>
+    <details class="cap"><summary><h3>Cómo acompañar a una víctima</h3><p>Más de la mitad de las mujeres de un estudio tardó cinco años o más en hacer la primera denuncia.</p></summary>
+      <div class="fila sola"><div class="lee">
+        <p>Salir de la violencia toma tiempo. Más de la mitad de las mujeres consultadas en ese estudio de la Universidad de Chile tardó cinco años o más en hacer la primera denuncia. Entre lo que las ayudó a decidirse nombraron el consejo de la familia y de los amigos.<sup><a href="#n38">38</a></sup> El papel de quien está cerca se puede resumir en cuatro verbos: escuchar, creer, acompañar y orientar. Se hace sin presionar ni decidir por la otra persona.<sup><a href="#n39">39</a></sup></p>
+    <p><b>Fíjate en los cambios.</b> Alguien que está siempre alerta, que revisa el teléfono con miedo a cada mensaje o que espera instrucciones para decidir cualquier cosa. La Fundación Antonia recuerda que muchas personas sufren y no lo cuentan. Tal vez no llamen para pedir ayuda, pero necesitan a alguien cerca.<sup><a href="#n40">40</a></sup> Una señal sola no prueba nada. Varias juntas son una buena razón para acercarte.</p>
+    <p><b>Busca un momento a solas.</b> Un lugar tranquilo, fuera de la casa si es posible. Cuenta lo que has notado con calma.<sup><a href="#n41">41</a></sup> Puedes decir: «Te he visto distinta y me preocupas. ¿Cómo están las cosas?».</p>
+    <p><b>Créele y escucha.</b> Dile que no es su culpa. No preguntes por qué no se ha ido. Si lo niega, dile que vas a estar disponible igual.<sup><a href="#n42">42</a></sup></p>
+    <p><b>No hables mal de la pareja.</b> Quien escucha eso muchas veces termina defendiéndola. La Fundación Antonia aconseja evitarlo, y dejar claro que tu apoyo no depende de lo que la persona decida.<sup><a href="#n43">43</a></sup></p>
+    <p><b>No la apures a separarse ni enfrentes al agresor.</b> Los días que siguen a una separación pueden ser peligrosos, sobre todo si ya hubo amenazas o ataques.<sup><a href="#n44">44</a></sup> Ese paso se planifica con un equipo que conoce el tema.</p>
+    <p><b>Guarda el secreto.</b> No lo comentes con la familia ni lo escribas en un chat que otro pueda leer. La excepción es una emergencia, o un niño en peligro: ahí se pide ayuda de inmediato.</p>
+    <p><b>Sigue ahí.</b> Una llamada cada semana, un café, cuidar a los niños durante un trámite. Aunque vuelva con su pareja.</p>
+      </div></div>
+    </details>
+    <details class="cap"><summary><h3>Dónde pedir ayuda</h3><p>En una emergencia, 133. Para orientarse en violencia contra una mujer, 1455.</p></summary>
+      <div class="fila sola"><div class="lee">
+        <p><b>Si hay una emergencia:</b> 133, Carabineros. Sirve también si oyes a los vecinos y temes por alguien. No entres a la casa.</p>
+    <p><b>Para orientarse en violencia contra una mujer:</b> 1455, gratis, todos los días de 8:00 a 00:00. También por WhatsApp, al +56 9 9700 7000. Pueden llamar familiares, amigos y testigos.<sup><a href="#n4">4</a></sup> Llamar no obliga a denunciar. Una autoridad regional lo explicó así: lo que se busca es que pidan ayuda, «porque denunciar quizás es la última etapa».<sup><a href="#n45">45</a></sup></p>
+    <p><b>Para cualquier persona que viva violencia en la familia:</b> Fono Familia de Carabineros, 149. Es gratis y confidencial, atiende las 24 horas y también orienta a testigos.<sup><a href="#n5">5</a></sup></p>
+    <p><b>Para ir en persona:</b> hay Centros de las Mujeres en las 16 regiones, con apoyo psicológico, social y legal desde los 15 años. No hace falta que otra oficina te derive.<sup><a href="#n6">6</a></sup> El Programa Apoyo a Víctimas atiende gratis a hombres y mujeres que han sufrido delitos violentos, en el 600 818 1000.<sup><a href="#n46">46</a></sup></p>
+      </div></div>
+    </details>
   </section>
-  <section class="parte" id="p4">
-    <h2><span class="n">5</span>Lo que muestra la evidencia</h2>
-    <h3>Quien vive violencia suele contárselo a alguien cercano</h3>
-    <p>Una revisión de estudios sobre violencia de pareja encontró que la mayoría de las víctimas se lo cuenta al menos a una persona de su entorno: una amiga, un familiar, un compañero de trabajo. Lo que más valoran es que les crean.<sup><a href="#n47">47</a></sup> Suele ocurrir antes de ir a un servicio de salud o a la policía.<sup><a href="#n48">48</a></sup> En Chile, un grupo de mujeres que buscó ayuda nombró a su familia y a sus amigos entre quienes las animaron a hacerlo.<sup><a href="#n38">38</a></sup></p>
-    <h3>Una mala respuesta puede hacer daño</h3>
-    <p>Un metaanálisis reunió 51 estudios sobre lo que pasa cuando alguien cuenta que sufrió violencia. Quienes recibieron respuestas negativas tenían peor salud mental. La relación era más fuerte cuando los demás trataban de controlar a la persona, la distraían del tema o la trataban distinto. Las respuestas positivas, en cambio, no mostraron una protección clara.<sup><a href="#n49">49</a></sup> Son asociaciones, no pruebas de causa. Aun así dejan una guía útil: lo primero es no culpar ni tomar el mando.</p>
-    <h3>Acompañar con preparación ayuda</h3>
-    <p>El estudio de Melbourne es la mejor prueba sobre voluntarios. En una escala de maltrato, las madres acompañadas marcaron 15,9 puntos y las demás, 21,8.<sup><a href="#n50">50</a></sup> De cada diez, ocho recomendarían esa ayuda a una amiga.<sup><a href="#n51">51</a></sup> Con equipos profesionales, una revisión de 13 ensayos vio menos maltrato físico grave en mujeres que venían de casas de acogida y recibieron un apoyo intensivo. En los demás casos, el resultado es incierto.<sup><a href="#n52">52</a></sup></p>
-    <p>Otra revisión, de 27 estudios, miró programas que fortalecen las redes de apoyo. La mayoría mejoró la salud mental o el apoyo que recibían las personas. Hay poca prueba de que además reduzcan la violencia.<sup><a href="#n53">53</a></sup> En todos importa la confianza con quien acompaña, y que esa persona también tenga apoyo.<sup><a href="#n54">54</a></sup></p>
-    <h3>Aprender a responder es posible</h3>
-    <p>Muchos amigos y familiares se sienten perdidos cuando alguien les cuenta. Una revisión de 11 estudios encontró que una capacitación mejora lo que saben y su actitud, al menos por un tiempo.<sup><a href="#n55">55</a></sup> Hay pocos datos sobre lo que cambia después para la víctima.</p>
-    <h3>Depender del dinero de otro hace más difícil salir</h3>
-    <p>Una revisión de 35 estudios describe cómo el control del dinero puede dejar a una persona dependiendo de su pareja y limitar sus posibilidades de irse. También se asocia con peor salud mental.<sup><a href="#n56">56</a></sup> Otra, de 19 estudios basados en entrevistas, muestra que ese control a veces sigue después de la separación.<sup><a href="#n57">57</a></sup> En Chile, las mujeres consultadas ven en los ingresos propios un apoyo fundamental para salir.<sup><a href="#n58">58</a></sup></p>
-    <h3>La separación puede ser un momento de riesgo</h3>
-    <p>Una revisión sobre asesinatos de mujeres por su pareja encontró más riesgo cuando ella se separa o anuncia que lo hará, sobre todo en los días siguientes y si ya había violencia o acoso.<sup><a href="#n59">59</a></sup> Otra, de 17 estudios, señala las alertas más fuertes: que él tenga un arma de fuego, que haya intentado ahorcarla o que la haya amenazado.<sup><a href="#n60">60</a></sup> Si reconoces una de ellas, llama hoy a alguno de los teléfonos de esta página.</p>
-    <h3>Crecer con violencia no fija el destino</h3>
-    <p>Un metaanálisis de 124 estudios encontró que quienes crecieron con violencia en su casa tienen algo más de riesgo de repetirla o de sufrirla de adultos. La relación existe, pero es pequeña.<sup><a href="#n61">61</a></sup> La mayoría de la historia se escribe después.</p>
-    <h3>Lo que una comunidad acepta puede cambiar</h3>
-    <p>En Kampala, Uganda, vecinos formados conversaron durante años con su propia gente sobre la violencia. En esas comunidades, las mujeres que la justificaban eran casi la mitad que en las otras, y quienes la sufrían recibían más apoyo.<sup><a href="#n62">62</a></sup> La violencia física también fue menor, aunque el estudio no permite asegurarlo.<sup><a href="#n63">63</a></sup> En Chile, una de cada cuatro mujeres todavía piensa que los golpes se resuelven dentro de la familia.<sup><a href="#n64">64</a></sup></p>
+
+  <section class="parte w" id="p4">
+    <h2>Lo que muestra la evidencia</h2>
+    <div class="evc">
+      <details><summary><h3>Quien vive violencia suele contárselo a alguien cercano</h3></summary><p>Una revisión de estudios sobre violencia de pareja encontró que la mayoría de las víctimas se lo cuenta al menos a una persona de su entorno: una amiga, un familiar, un compañero de trabajo. Lo que más valoran es que les crean.<sup><a href="#n47">47</a></sup> Suele ocurrir antes de ir a un servicio de salud o a la policía.<sup><a href="#n48">48</a></sup> En Chile, un grupo de mujeres que buscó ayuda nombró a su familia y a sus amigos entre quienes las animaron a hacerlo.<sup><a href="#n3">3</a></sup></p></details>
+      <details><summary><h3>Una mala respuesta puede hacer daño</h3></summary><p>Un metaanálisis reunió 51 estudios sobre lo que pasa cuando alguien cuenta que sufrió violencia. Quienes recibieron respuestas negativas tenían peor salud mental. La relación era más fuerte cuando los demás trataban de controlar a la persona, la distraían del tema o la trataban distinto. Las respuestas positivas, en cambio, no mostraron una protección clara.<sup><a href="#n49">49</a></sup> Son asociaciones, no pruebas de causa. Aun así dejan una guía útil: lo primero es no culpar ni tomar el mando.</p></details>
+      <details><summary><h3>Acompañar con preparación ayuda</h3></summary><p>El estudio de Melbourne es la mejor prueba sobre voluntarios. En una escala de maltrato, las madres acompañadas marcaron 15,9 puntos y las demás, 21,8.<sup><a href="#n50">50</a></sup> De cada diez, ocho recomendarían esa ayuda a una amiga.<sup><a href="#n51">51</a></sup> Con equipos profesionales, una revisión de 13 ensayos vio menos maltrato físico grave en mujeres que venían de casas de acogida y recibieron un apoyo intensivo. En los demás casos, el resultado es incierto.<sup><a href="#n52">52</a></sup></p>
+    <p>Otra revisión, de 27 estudios, miró programas que fortalecen las redes de apoyo. La mayoría mejoró la salud mental o el apoyo que recibían las personas. Hay poca prueba de que además reduzcan la violencia.<sup><a href="#n53">53</a></sup> En todos importa la confianza con quien acompaña, y que esa persona también tenga apoyo.<sup><a href="#n54">54</a></sup></p></details>
+      <details><summary><h3>Aprender a responder es posible</h3></summary><p>Muchos amigos y familiares se sienten perdidos cuando alguien les cuenta. Una revisión de 11 estudios encontró que una capacitación mejora lo que saben y su actitud, al menos por un tiempo.<sup><a href="#n55">55</a></sup> Hay pocos datos sobre lo que cambia después para la víctima.</p></details>
+      <details><summary><h3>Depender del dinero de otro hace más difícil salir</h3></summary><p>Una revisión de 35 estudios describe cómo el control del dinero puede dejar a una persona dependiendo de su pareja y limitar sus posibilidades de irse. También se asocia con peor salud mental.<sup><a href="#n56">56</a></sup> Otra, de 19 estudios basados en entrevistas, muestra que ese control a veces sigue después de la separación.<sup><a href="#n57">57</a></sup> En Chile, las mujeres consultadas ven en los ingresos propios un apoyo fundamental para salir.<sup><a href="#n58">58</a></sup></p></details>
+      <details><summary><h3>La separación puede ser un momento de riesgo</h3></summary><p>Una revisión sobre asesinatos de mujeres por su pareja encontró más riesgo cuando ella se separa o anuncia que lo hará, sobre todo en los días siguientes y si ya había violencia o acoso.<sup><a href="#n59">59</a></sup> Otra, de 17 estudios, señala las alertas más fuertes: que él tenga un arma de fuego, que haya intentado ahorcarla o que la haya amenazado.<sup><a href="#n60">60</a></sup> Si reconoces una de ellas, llama hoy a alguno de los teléfonos de esta página.</p></details>
+      <details><summary><h3>Crecer con violencia no fija el destino</h3></summary><p>Un metaanálisis de 124 estudios encontró que quienes crecieron con violencia en su casa tienen algo más de riesgo de repetirla o de sufrirla de adultos. La relación existe, pero es pequeña.<sup><a href="#n61">61</a></sup> La mayoría de la historia se escribe después.</p></details>
+      <details><summary><h3>Lo que una comunidad acepta puede cambiar</h3></summary><p>En Kampala, Uganda, vecinos formados conversaron durante años con su propia gente sobre la violencia. En esas comunidades, las mujeres que la justificaban eran casi la mitad que en las otras, y quienes la sufrían recibían más apoyo.<sup><a href="#n62">62</a></sup> La violencia física también fue menor, aunque el estudio no permite asegurarlo.<sup><a href="#n63">63</a></sup> En Chile, una de cada cuatro mujeres todavía piensa que los golpes se resuelven dentro de la familia.<sup><a href="#n64">64</a></sup></p></details>
+    </div>
   </section>
-  <section class="parte" id="p5">
-    <h2><span class="n">6</span>Lo que todavía no sabemos</h2>
+
+  <div class="w resto">
+  <section class="parte" id="p5"><details class="cap"><summary><h2>Lo que todavía no sabemos</h2><p>La gran encuesta chilena les pregunta solo a mujeres.</p></summary><div class="cols">
     <p>La gran encuesta chilena les pregunta solo a mujeres.<sup><a href="#n65">65</a></sup> No encontramos una medición nacional reciente de la violencia que viven los hombres en su casa. Los registros de la Fiscalía cuentan a quienes denuncian, que son una parte.<sup><a href="#n66">66</a></sup> De las personas mayores se sabe poco, por la misma razón.<sup><a href="#n67">67</a></sup></p>
     <p>Tampoco está claro por qué bajó la cifra de violencia a lo largo de la vida entre 2020 y 2024. Puede ser una mejora, o un cambio en la forma de responder.</p>
     <p>No hallamos un estudio chileno que mida lo que logran los voluntarios con las víctimas. Las pruebas vienen de Australia y otros países. Del buen trato cotidiano se sabe que se contagia, pero nadie ha demostrado que reduzca la violencia en las casas.</p>
     <div class="nosabe"><p>Con lo que se sabe alcanza para partir. Muchas personas le cuentan primero a alguien cercano, y una respuesta que culpa puede hacer daño. Eso está en manos de cada uno. Hay teléfonos que orientan también a los amigos y a los vecinos. Y quienes quieren acompañar por más tiempo encuentran en Chile equipos que preparan a sus voluntarios.</p></div>
-  </section>
-  <section class="parte profundizar" id="p6">
-    <h2>Para profundizar</h2>
-    <h3 class="sub">Charlas</h3>
+  </div></details></section>
+  <section class="parte profundizar" id="p6"><details class="cap"><summary><h2>Para profundizar</h2><p>Charlas, libros y guías.</p></summary><div class="rec">
+    <div><h3 class="sub">Charlas</h3><div class="recs">
     <div class="recurso"><div class="video"><iframe src="https://embed.ted.com/talks/lang/es/leslie_morgan_steiner_why_domestic_violence_victims_don_t_leave" title="Charla TED" loading="lazy" allow="autoplay; fullscreen; encrypted-media" allowfullscreen></iframe></div><p class="tipo">Charla TEDx · 16 min · subtítulos en español</p><h3><a href="https://www.ted.com/talks/leslie_morgan_steiner_why_domestic_violence_victims_don_t_leave">Por qué las víctimas de violencia doméstica no se van</a></h3><p class="autor">Leslie Morgan Steiner</p><p class="r">Una mujer con estudios y buen trabajo cuenta por qué se quedó con un hombre que la maltrataba. Incluye momentos duros. Sirve para dejar de preguntar «¿por qué no se va?» y empezar a preguntar qué necesita.</p></div>
     <div class="recurso"><div class="video"><iframe src="https://embed.ted.com/talks/lang/es/marina_marroqui_las_primeras_senales_de_la_violencia_de_genero" title="Charla TED" loading="lazy" allow="autoplay; fullscreen; encrypted-media" allowfullscreen></iframe></div><p class="tipo">Charla TEDx · 9 min · España · en español</p><h3><a href="https://www.ted.com/talks/marina_marroqui_las_primeras_senales_de_la_violencia_de_genero">Las primeras señales de la violencia de género</a></h3><p class="autor">Marina Marroquí</p><p class="r">Marroquí vivió violencia en su adolescencia y hoy trabaja con jóvenes. Habla de las señales del comienzo, cuando todavía parecen gestos de amor. Es breve y se puede ver en familia, con hijos adolescentes.</p></div>
     <div class="recurso"><div class="video"><iframe src="https://embed.ted.com/talks/lang/es/alia_kafati_el_te_levanta_la_mano_vos_levanta_el_telefono" title="Charla TED" loading="lazy" allow="autoplay; fullscreen; encrypted-media" allowfullscreen></iframe></div><p class="tipo">Charla TEDx · 10 min · Honduras · en español</p><h3><a href="https://www.ted.com/talks/alia_kafati_el_te_levanta_la_mano_vos_levanta_el_telefono">Él te levanta la mano, vos levantá el teléfono</a></h3><p class="autor">Alia Kafati</p><p class="r">Una madre joven cuenta cómo pidió ayuda y salió. Menciona que pensó en quitarse la vida, así que elige bien el momento para verla. Muestra lo que cambia cuando alguien responde. En Chile, los números son el 133 y el 1455.</p></div>
     <div class="recurso"><div class="video"><iframe src="https://embed.ted.com/talks/lang/es/jackson_katz_violence_against_women_it_s_a_men_s_issue" title="Charla TED" loading="lazy" allow="autoplay; fullscreen; encrypted-media" allowfullscreen></iframe></div><p class="tipo">Charla TEDx · 17 min · subtítulos en español</p><h3><a href="https://www.ted.com/talks/jackson_katz_violence_against_women_it_s_a_men_s_issue">La violencia contra la mujer también es asunto de hombres</a></h3><p class="autor">Jackson Katz</p><p class="r">Katz trabaja con equipos deportivos y militares en Estados Unidos. Invita a los hombres a no quedarse callados cuando un amigo humilla a alguien. Da ideas para hablar entre pares, sin acusar a nadie.</p></div>
-    <h3 class="sub">Libros</h3>
-    <div class="recurso lectura"><a class="mini tipo-txt" style="background:#B8321D" href="https://www.planetadelibros.com/libro-mujeres-maltratadas/20540">Paidós<small>2006</small></a><div><p class="tipo">Ensayo · Paidós, 2006</p><h3><a href="https://www.planetadelibros.com/libro-mujeres-maltratadas/20540">Mujeres maltratadas. Los mecanismos de la violencia en la pareja</a></h3><p class="autor">Marie-France Hirigoyen</p><p class="r">Una psiquiatra explica cómo el control y el desprecio aparecen mucho antes que los golpes, en parejas de cualquier nivel social. Ayuda a entender por qué cuesta tanto salir, y a escuchar con más paciencia.</p></div></div>
-    <div class="recurso lectura"><a class="mini tipo-txt" style="background:#1F3A5F" href="https://www.planetadelibros.com/libro-eso-no-es-amor/249373">Destino<small>2017</small></a><div><p class="tipo">Para jóvenes · Destino, 2017</p><h3><a href="https://www.planetadelibros.com/libro-eso-no-es-amor/249373">Eso no es amor. 30 retos para trabajar la igualdad</a></h3><p class="autor">Marina Marroquí</p><p class="r">Trae ejercicios y preguntas para que los adolescentes distingan el cariño del control. Una mamá, un tío o un profesor puede hacer uno por semana y conversar las respuestas.</p></div></div>
-    <h3 class="sub">Guías</h3>
-    <div class="recurso lectura"><a class="mini tipo-txt" style="background:#123F2B" href="https://corporacionlamorada.cl/wp-content/uploads/2026/02/ESP-Violencia-contra-mujeres-y-rutas-atencion-WEB.pdf">La Morada</a><div><p class="tipo">Guía en PDF · gratuita · Chile</p><h3><a href="https://corporacionlamorada.cl/wp-content/uploads/2026/02/ESP-Violencia-contra-mujeres-y-rutas-atencion-WEB.pdf">Violencia contra mujeres y rutas de atención</a></h3><p class="autor">Corporación La Morada</p><p class="r">Son dos páginas con los tipos de violencia y los lugares donde pedir ayuda en Chile, también para mujeres migrantes. Guárdala en el teléfono, así la tienes lista el día que alguien te pregunte.</p></div></div>
-    <div class="recurso lectura"><a class="mini tipo-txt" style="background:#6B4A12" href="https://www.womenslaw.org/es/encontrar-ayuda/ayudando-otros/amigos-y-familiares">WomensLaw</a><div><p class="tipo">Página web · gratuita · Estados Unidos · en español</p><h3><a href="https://www.womenslaw.org/es/encontrar-ayuda/ayudando-otros/amigos-y-familiares">Ayuda para amigos y familiares</a></h3><p class="autor">WomensLaw.org</p><p class="r">Explica paso a paso cómo hablar con una persona que vive violencia, qué frases evitar y cómo apoyarla si se queda o si se va. Los teléfonos y las leyes son de Estados Unidos. Para Chile, usa los números de esta página.</p></div></div>
-    <div class="recurso lectura"><a class="mini tipo-txt" style="background:#2459C4" href="https://www.chileatiende.gob.cl/fichas/11937-fono-de-orientacion-en-violencias-de-genero-1455">ChileAtiende</a><div><p class="tipo">Página web · gratuita · Chile</p><h3><a href="https://www.chileatiende.gob.cl/fichas/11937-fono-de-orientacion-en-violencias-de-genero-1455">Fono de Orientación en Violencias de Género, 1455</a></h3><p class="autor">ChileAtiende</p><p class="r">Dice qué se puede preguntar, en qué horario y por qué medios. Léela antes de llamar si quieres ayudar a otra persona y no sabes por dónde empezar.</p></div></div>
-  </section>
-  <section class="notas" id="notas">
-    <h2>Notas y fuentes</h2>
+    </div></div>
+<div><h3 class="sub">Libros</h3><div class="recs">
+    <div class="recurso"><p class="tipo">Ensayo · Paidós, 2006</p><h3><a href="https://www.planetadelibros.com/libro-mujeres-maltratadas/20540">Mujeres maltratadas. Los mecanismos de la violencia en la pareja</a></h3><p class="autor">Marie-France Hirigoyen</p><p class="r">Una psiquiatra explica cómo el control y el desprecio aparecen mucho antes que los golpes, en parejas de cualquier nivel social. Ayuda a entender por qué cuesta tanto salir, y a escuchar con más paciencia.</p></div>
+    <div class="recurso"><p class="tipo">Para jóvenes · Destino, 2017</p><h3><a href="https://www.planetadelibros.com/libro-eso-no-es-amor/249373">Eso no es amor. 30 retos para trabajar la igualdad</a></h3><p class="autor">Marina Marroquí</p><p class="r">Trae ejercicios y preguntas para que los adolescentes distingan el cariño del control. Una mamá, un tío o un profesor puede hacer uno por semana y conversar las respuestas.</p></div>
+    </div></div>
+<div><h3 class="sub">Guías</h3><div class="recs">
+    <div class="recurso"><p class="tipo">Guía en PDF · gratuita · Chile</p><h3><a href="https://corporacionlamorada.cl/wp-content/uploads/2026/02/ESP-Violencia-contra-mujeres-y-rutas-atencion-WEB.pdf">Violencia contra mujeres y rutas de atención</a></h3><p class="autor">Corporación La Morada</p><p class="r">Son dos páginas con los tipos de violencia y los lugares donde pedir ayuda en Chile, también para mujeres migrantes. Guárdala en el teléfono, así la tienes lista el día que alguien te pregunte.</p></div>
+    <div class="recurso"><p class="tipo">Página web · gratuita · Estados Unidos · en español</p><h3><a href="https://www.womenslaw.org/es/encontrar-ayuda/ayudando-otros/amigos-y-familiares">Ayuda para amigos y familiares</a></h3><p class="autor">WomensLaw.org</p><p class="r">Explica paso a paso cómo hablar con una persona que vive violencia, qué frases evitar y cómo apoyarla si se queda o si se va. Los teléfonos y las leyes son de Estados Unidos. Para Chile, usa los números de esta página.</p></div>
+    <div class="recurso"><p class="tipo">Página web · gratuita · Chile</p><h3><a href="https://www.chileatiende.gob.cl/fichas/11937-fono-de-orientacion-en-violencias-de-genero-1455">Fono de Orientación en Violencias de Género, 1455</a></h3><p class="autor">ChileAtiende</p><p class="r">Dice qué se puede preguntar, en qué horario y por qué medios. Léela antes de llamar si quieres ayudar a otra persona y no sabes por dónde empezar.</p></div>
+    </div></div>
+  </div></details></section>
+  </div>
+</div>
+
+<nav class="relacionados w" aria-label="Desafíos relacionados"><p>Desafíos relacionados</p><ul><li><a href="proteccion-infancia.html">Protección de la infancia</a></li><li><a href="riesgos-adolescencia.html">Riesgos en la adolescencia</a></li><li><a href="proteccion-mayores.html">Protección de las personas mayores</a></li><li><a href="fin-de-mes.html">Llegar a fin de mes</a></li><li><a href="estigma.html">Salud mental: hablar y acompañar</a></li><li><a href="cohesion.html">Tolerancia y diversidad</a></li></ul></nav>
+
+<section class="notas w" id="notas"><details><summary><h2>Notas y fuentes</h2></summary>
     <ol>
-      <li id="n1">Subsecretaría de Prevención del Delito, <a href="https://gorebiobio.cl/wp-content/uploads/2025/09/Resultados-nacionales-Encuesta-Nacional-de-Violencia-contra-las-mujeres-2024.pdf"><i>V Encuesta Nacional de Violencia contra las Mujeres, resultados nacionales</i></a> (2024). Se entrevistó a 7.100 mujeres de 15 a 65 años entre noviembre de 2023 y mayo de 2024. Quien agrede puede ser la pareja, un familiar u otra persona.</li>
-      <li id="n2">Subsecretaría de Prevención del Delito, <a href="https://gorebiobio.cl/wp-content/uploads/2025/09/Resultados-nacionales-Encuesta-Nacional-de-Violencia-contra-las-mujeres-2024.pdf"><i>V Encuesta Nacional de Violencia contra las Mujeres, resultados nacionales</i></a> (2024). Violencia en la vida: 32,6% en 2012, 38,2% en 2017, 41,4% en 2020 y 33,4% en 2024. En el último año: 21,7% en 2020 y 20,3% en 2024.</li>
-      <li id="n3">Subsecretaría de Prevención del Delito, <a href="https://gorebiobio.cl/wp-content/uploads/2025/09/Resultados-nacionales-Encuesta-Nacional-de-Violencia-contra-las-mujeres-2024.pdf"><i>V Encuesta Nacional de Violencia contra las Mujeres, resultados nacionales</i></a> (2024). Violencia en el último año por edad: 24,6% entre los 15 y los 18 años, 29,9% entre los 19 y los 25, y 13,0% entre los 56 y los 65.</li>
-      <li id="n4">Subsecretaría de Prevención del Delito, <a href="https://gorebiobio.cl/wp-content/uploads/2025/09/Resultados-nacionales-Encuesta-Nacional-de-Violencia-contra-las-mujeres-2024.pdf"><i>V Encuesta Nacional de Violencia contra las Mujeres, resultados nacionales</i></a> (2024). Violencia en el último año: psicológica, 18,5%; física, 3,5%; sexual, 3,2%. Una mujer puede haber vivido más de un tipo.</li>
-      <li id="n5">Subsecretaría de Prevención del Delito, <a href="https://gorebiobio.cl/wp-content/uploads/2025/09/Resultados-nacionales-Encuesta-Nacional-de-Violencia-contra-las-mujeres-2024.pdf"><i>V Encuesta Nacional de Violencia contra las Mujeres, resultados nacionales</i></a> (2024). Violencia física según quién agredió: expareja, 35,3%; familia, 25,5%; pareja, 20,7%; otra persona, 18,4%.</li>
-      <li id="n6">Organización Mundial de la Salud, <a href="https://www.who.int/news/item/19-11-2025-lifetime-toll--840-million-women-faced-partner-or-sexual-violence">comunicado del 19 de noviembre de 2025</a>. Son unos 840 millones de mujeres. En los últimos doce meses, el 11% de las mayores de 15 años vivió violencia física o sexual de su pareja.</li>
-      <li id="n7">Subsecretaría de Prevención del Delito, <a href="https://gorebiobio.cl/wp-content/uploads/2025/09/Resultados-nacionales-Encuesta-Nacional-de-Violencia-contra-las-mujeres-2024.pdf"><i>V Encuesta Nacional de Violencia contra las Mujeres, resultados nacionales</i></a> (2024). Denunció el último episodio de violencia física el 29,0% en 2020 y el 37,4% en 2024. En la violencia sexual, el 16,3% y el 12,1%.</li>
-      <li id="n8">Subsecretaría de Prevención del Delito, <a href="https://gorebiobio.cl/wp-content/uploads/2025/09/Resultados-nacionales-Encuesta-Nacional-de-Violencia-contra-las-mujeres-2024.pdf"><i>V Encuesta Nacional de Violencia contra las Mujeres, resultados nacionales</i></a> (2024). Violencia física: no cree que sirva o ya había denunciado, 19,6%; vergüenza, 13,9%; no fue algo serio, 13,5%. Violencia sexual: no sabía que podía denunciar, 19,7%.</li>
-      <li id="n9">Subsecretaría de Prevención del Delito, <a href="https://gorebiobio.cl/wp-content/uploads/2025/09/Resultados-nacionales-Encuesta-Nacional-de-Violencia-contra-las-mujeres-2024.pdf"><i>V Encuesta Nacional de Violencia contra las Mujeres, resultados nacionales</i></a> (2024). Denuncia del último episodio: física, 37,4%; psicológica, 19,1%; sexual, 12,1%.</li>
-      <li id="n10">El Mostrador, <a href="https://www.elmostrador.cl/braga/2026/09/07/informe-revela-que-8-de-cada-10-femicidios-en-2025-ocurrieron-en-espacios-privados/">8 de cada 10 femicidios en 2025 ocurrieron en espacios privados</a> (7 de septiembre de 2026), con datos del Circuito Intersectorial de Femicidio.</li>
-      <li id="n11">T13, <a href="https://www.t13.cl/noticia/nacional/la-mitad-las-victimas-femicidio-frustrado-ya-habia-denunciado-solo-12-tenia-med-5-9-2026">La mitad de las víctimas de femicidio frustrado ya había denunciado</a> (5 de septiembre de 2026). Fue el 50,9%.</li>
-      <li id="n12">Subsecretaría de Prevención del Delito, <a href="https://gorebiobio.cl/wp-content/uploads/2025/09/Resultados-nacionales-Encuesta-Nacional-de-Violencia-contra-las-mujeres-2024.pdf"><i>V Encuesta Nacional de Violencia contra las Mujeres, resultados nacionales</i></a> (2024). Violencia económica en el último año, 9,9%. Le reprocha vivir de su dinero, 4,9%; se niega a dar para los gastos, 4,5%; le prohíbe trabajar, 2,4%.</li>
-      <li id="n13">Universidad de Chile, Núcleo de Investigación en Género y Sociedad Julieta Kirkwood, <a href="https://documents1.worldbank.org/curated/en/648241627069382501/pdf/Resumen-Estudio-Cualitativo-Actualizaci%c3%b3n-de-Ruta-Cr%c3%adtica-de-Violencia-Contra-la-Mujer.pdf"><i>Resumen del estudio cualitativo de actualización de Ruta Crítica de Violencia contra la Mujer</i></a>, para SernamEG y el Banco Mundial (2020). Se hizo con mujeres usuarias de SernamEG, funcionarios y especialistas de siete regiones. También nombra a los hijos y los afectos.</li>
-      <li id="n14">Subsecretaría de Prevención del Delito, <a href="https://gorebiobio.cl/wp-content/uploads/2025/09/Resultados-nacionales-Encuesta-Nacional-de-Violencia-contra-las-mujeres-2024.pdf"><i>V Encuesta Nacional de Violencia contra las Mujeres, resultados nacionales</i></a> (2024). En 2020 la diferencia era mayor: 12,7% en el nivel alto, 17,4% en el medio y 26,8% en el bajo.</li>
-      <li id="n15">Diario Concepción, <a href="https://assets.diarioconcepcion.cl/2023/11/Especial-25-11-2023-v4c.pdf">especial del 25 de noviembre de 2023</a>. Los nombres Karina y Paula fueron cambiados para proteger a las personas.</li>
-      <li id="n16">Fiscalía de Chile, <a href="https://www.fiscaliadechile.cl/sites/default/files/documentos/Bolet%C3%ADn_Anual_2025-20260101_v1.pdf"><i>Boletín Estadístico Anual 2025</i></a> (enero de 2026), tabla 16.1. Mujeres, 73,8%; hombres, 26,2%, de cualquier edad. Se cuentan víctimas por delito, por lo que una persona puede repetirse.</li>
-      <li id="n17">Fiscalía de Chile, <a href="https://www.fiscaliadechile.cl/sites/default/files/documentos/Bolet%C3%ADn_Anual_2025-20260101_v1.pdf"><i>Boletín Estadístico Anual 2025</i></a> (enero de 2026), tabla 16.1. Son 28.387 víctimas menores de 18 años.</li>
-      <li id="n18">24horas, <a href="https://www.24horas.cl/actualidad/nacional/balance-de-hechos-delictuales-del-2025-robos-violentos-caen">balance de hechos delictuales de 2025</a> (2026). En 2024 fueron 141.445 casos.</li>
-      <li id="n19">Centro de Estudios y Análisis del Delito, <a href="https://www.noticiaslosrios.cl/wp-content/uploads/2026/08/casos-policiales-ene-jun-2026.pdf"><i>Casos policiales, enero a junio de 2026</i></a> (2026). La tasa más baja fue la de la Región Metropolitana.</li>
-      <li id="n20">El Mostrador, <a href="https://www.elmostrador.cl/agenda-pais/agenda-social/2026/07/27/maltrato-a-personas-mayores-persiste-en-chile-alertan-por-violencia-psicologica-y-edadismo/">Maltrato a personas mayores persiste en Chile</a> (27 de julio de 2026). Opinión de Sergio Wehinger, académico de la Universidad de Talca. Menciona maltrato psicológico, abandono, negligencia y abuso económico.</li>
-      <li id="n21">Subsecretaría de Prevención del Delito, <a href="https://gorebiobio.cl/wp-content/uploads/2025/09/Resultados-nacionales-Encuesta-Nacional-de-Violencia-contra-las-mujeres-2024.pdf"><i>V Encuesta Nacional de Violencia contra las Mujeres, resultados nacionales</i></a> (2024). Módulo de mujeres de 66 años o más: 9,8% en 2020 y 7,9% en 2024.</li>
-      <li id="n22">Diario Concepción, <a href="https://assets.diarioconcepcion.cl/2023/11/Especial-25-11-2023-v4c.pdf">especial del 25 de noviembre de 2023</a>. Testimonio de Paula, que también cuenta: «Me reconstruí en todo sentido, volví a trabajar».</li>
-      <li id="n23">Smith-Marek, E. y otros, <a href="https://doi.org/10.1111/jftr.12113">«Effects of Childhood Experiences of Family Violence on Adult Partner Violence: A Meta-Analytic Review»</a>, <i>Journal of Family Theory & Review</i> (2015). El tamaño del efecto es pequeño.</li>
-      <li id="n24">Universidad de Chile, Núcleo de Investigación en Género y Sociedad Julieta Kirkwood, <a href="https://documents1.worldbank.org/curated/en/648241627069382501/pdf/Resumen-Estudio-Cualitativo-Actualizaci%c3%b3n-de-Ruta-Cr%c3%adtica-de-Violencia-Contra-la-Mujer.pdf"><i>Resumen del estudio cualitativo de actualización de Ruta Crítica de Violencia contra la Mujer</i></a>, para SernamEG y el Banco Mundial (2020). Entre los factores que las hicieron buscar ayuda figuran los hijos, el consejo de familiares, el apoyo psicológico y el consejo de amigos.</li>
-      <li id="n25">Emol, <a href="https://www.emol.com/noticias/Nacional/2026/11/25/1218152/gobierno-campana-violencia-contra-mujer.html">Las redes de apoyo también salvan vidas</a> (25 de noviembre de 2026).</li>
-      <li id="n26">Fundación Antonia, <a href="https://www.fundacionantonia.org/">señales y consejos para ayudar</a>. Describe a personas en «estado de alerta permanente» y pendientes de las instrucciones de quien las agrede.</li>
-      <li id="n27">WomensLaw.org, <a href="https://www.womenslaw.org/es/encontrar-ayuda/ayudando-otros/amigos-y-familiares">Amigos y familiares</a>, guía en español. Recomienda un lugar neutro y privado, porque la casa puede no ser segura.</li>
-      <li id="n28">WomensLaw.org, <a href="https://www.womenslaw.org/es/encontrar-ayuda/ayudando-otros/amigos-y-familiares">Amigos y familiares</a>, guía en español. También aconseja validar lo que siente, aunque tenga sentimientos encontrados.</li>
-      <li id="n29">Fundación Antonia, <a href="https://www.fundacionantonia.org/">señales y consejos para ayudar</a>. También recomienda evitar los juicios.</li>
-      <li id="n30"><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9223751/">«A Comprehensive Analysis of Factors Associated with Intimate Partner Femicide: A Systematic Review»</a>, <i>International Journal of Environmental Research and Public Health</i> (2022). La separación, o anunciarla, se asocia con más riesgo, sobre todo en los días que siguen.</li>
-      <li id="n31">ChileAtiende, <a href="https://www.chileatiende.gob.cl/fichas/11937-fono-de-orientacion-en-violencias-de-genero-1455">Fono de Orientación en Violencias de Género, 1455</a> (revisado en diciembre de 2026).</li>
-      <li id="n32">Mi Radio, <a href="https://www.miradiols.cl/2026/10/27/que-ocurre-cuando-una-mujer-denuncia-violencia-seremi-explica-como-actua-la-red-de-apoyo-en-la-region-de-coquimbo/">¿Qué ocurre cuando una mujer denuncia violencia?</a> (27 de octubre de 2026). Entrevista a la seremi de la Mujer de la Región de Coquimbo.</li>
-      <li id="n33">ChileAtiende, <a href="https://www.chileatiende.gob.cl/fichas/28630">Fono Familia 149</a> (revisado en diciembre de 2026).</li>
-      <li id="n34">ChileAtiende, <a href="https://www.chileatiende.gob.cl/fichas/2815-centros-de-las-mujeres">Centros de las Mujeres</a> (revisado en diciembre de 2026). El acompañamiento más largo es para mayores de 18 años.</li>
-      <li id="n35">ChileAtiende, <a href="https://www.chileatiende.gob.cl/fichas/66714-programa-apoyo-a-victimas">Programa Apoyo a Víctimas</a> (revisado en diciembre de 2026). Prioriza delitos violentos, como homicidios, lesiones graves y violación.</li>
-      <li id="n36">Foulk, T., Woolum, A. y Erez, A., <a href="https://doi.org/10.1037/apl0000037">«Catching rudeness is like catching a cold»</a>, <i>Journal of Applied Psychology</i> (2016).</li>
-      <li id="n37">Jung, H. y otros, <a href="https://doi.org/10.1037/bul0000235">«Prosocial modeling: A meta-analytic review and synthesis»</a>, <i>Psychological Bulletin</i> (2020). Participaron 25.354 personas. El efecto es moderado.</li>
-      <li id="n38">Universidad de Chile, Núcleo de Investigación en Género y Sociedad Julieta Kirkwood, <a href="https://documents1.worldbank.org/curated/en/648241627069382501/pdf/Resumen-Estudio-Cualitativo-Actualizaci%c3%b3n-de-Ruta-Cr%c3%adtica-de-Violencia-Contra-la-Mujer.pdf"><i>Resumen del estudio cualitativo de actualización de Ruta Crítica de Violencia contra la Mujer</i></a>, para SernamEG y el Banco Mundial (2020). El consejo de familiares aparece en segundo lugar y el de amigas o amigos, en sexto.</li>
-      <li id="n39">WomensLaw.org, <a href="https://www.womenslaw.org/es/encontrar-ayuda/ayudando-otros/amigos-y-familiares">Amigos y familiares</a>, guía en español. Advierte que dejar una relación violenta puede aumentar el riesgo y recomienda hacer un plan de seguridad.</li>
-      <li id="n40">Taft, A. y otros, <a href="https://doi.org/10.1186/1471-2458-11-178">«Mothers’ AdvocateS In the Community (MOSAIC): non-professional mentor support to reduce intimate partner violence and depression in mothers»</a>, <i>BMC Public Health</i> (2011). Las voluntarias eran madres del sector, elegidas con entrevistas, referencias y revisión de antecedentes.</li>
-      <li id="n41">Taft, A. y otros, <a href="https://doi.org/10.1186/1471-2458-11-178">«Mothers’ AdvocateS In the Community (MOSAIC): non-professional mentor support to reduce intimate partner violence and depression in mothers»</a>, <i>BMC Public Health</i> (2011). El estudio partió con 174 mujeres y 133 llegaron al final. Se midió justo al terminar los doce meses.</li>
-      <li id="n42">Fundación Cicatrices, <a href="https://fundacioncicatrices.cl/">quiénes son y cómo ser voluntario</a>. Atienden por videollamada, WhatsApp u otros medios, en horarios acordados.</li>
-      <li id="n43">Fundación Antonia, <a href="https://www.fundacionantonia.org/">señales y consejos para ayudar</a>. Entre sus actividades está capacitar a una red de voluntarios para el trabajo directo con víctimas.</li>
-      <li id="n44">Fundación No Me Olvides, <a href="https://www.fundacionnomeolvides.cl/">quiénes son y a quiénes acompañan</a>.</li>
-      <li id="n45">Centro CIVIS, <a href="https://centrocivis.cl/">qué hacen y cómo sumarse</a>.</li>
-      <li id="n46">Fundación Cicatrices, <a href="https://fundacioncicatrices.cl/">quiénes son y cómo ser voluntario</a>. Pide certificado de título, currículum y certificado de inhabilidad por maltrato, gratuito.</li>
+      <li id="n1">Foulk, T., Woolum, A. y Erez, A., <a href="https://doi.org/10.1037/apl0000037">«Catching rudeness is like catching a cold»</a>, <i>Journal of Applied Psychology</i> (2016).</li>
+      <li id="n2">Jung, H. y otros, <a href="https://doi.org/10.1037/bul0000235">«Prosocial modeling: A meta-analytic review and synthesis»</a>, <i>Psychological Bulletin</i> (2020). Participaron 25.354 personas. El efecto es moderado.</li>
+      <li id="n3">Universidad de Chile, Núcleo de Investigación en Género y Sociedad Julieta Kirkwood, <a href="https://documents1.worldbank.org/curated/en/648241627069382501/pdf/Resumen-Estudio-Cualitativo-Actualizaci%c3%b3n-de-Ruta-Cr%c3%adtica-de-Violencia-Contra-la-Mujer.pdf"><i>Resumen del estudio cualitativo de actualización de Ruta Crítica de Violencia contra la Mujer</i></a>, para SernamEG y el Banco Mundial (2020). El consejo de familiares aparece en segundo lugar y el de amigas o amigos, en sexto.</li>
+      <li id="n4">ChileAtiende, <a href="https://www.chileatiende.gob.cl/fichas/11937-fono-de-orientacion-en-violencias-de-genero-1455">Fono de Orientación en Violencias de Género, 1455</a> (revisado en diciembre de 2026).</li>
+      <li id="n5">ChileAtiende, <a href="https://www.chileatiende.gob.cl/fichas/28630">Fono Familia 149</a> (revisado en diciembre de 2026).</li>
+      <li id="n6">ChileAtiende, <a href="https://www.chileatiende.gob.cl/fichas/2815-centros-de-las-mujeres">Centros de las Mujeres</a> (revisado en diciembre de 2026). El acompañamiento más largo es para mayores de 18 años.</li>
+      <li id="n7">WomensLaw.org, <a href="https://www.womenslaw.org/es/encontrar-ayuda/ayudando-otros/amigos-y-familiares">Amigos y familiares</a>, guía en español. Advierte que dejar una relación violenta puede aumentar el riesgo y recomienda hacer un plan de seguridad.</li>
+      <li id="n8">Taft, A. y otros, <a href="https://doi.org/10.1186/1471-2458-11-178">«Mothers’ AdvocateS In the Community (MOSAIC): non-professional mentor support to reduce intimate partner violence and depression in mothers»</a>, <i>BMC Public Health</i> (2011). Las voluntarias eran madres del sector, elegidas con entrevistas, referencias y revisión de antecedentes.</li>
+      <li id="n9">Taft, A. y otros, <a href="https://doi.org/10.1186/1471-2458-11-178">«Mothers’ AdvocateS In the Community (MOSAIC): non-professional mentor support to reduce intimate partner violence and depression in mothers»</a>, <i>BMC Public Health</i> (2011). El estudio partió con 174 mujeres y 133 llegaron al final. Se midió justo al terminar los doce meses.</li>
+      <li id="n10">Fundación Cicatrices, <a href="https://fundacioncicatrices.cl/">quiénes son y cómo ser voluntario</a>. Atienden por videollamada, WhatsApp u otros medios, en horarios acordados.</li>
+      <li id="n11">Fundación Antonia, <a href="https://www.fundacionantonia.org/">señales y consejos para ayudar</a>. Entre sus actividades está capacitar a una red de voluntarios para el trabajo directo con víctimas.</li>
+      <li id="n12">Fundación No Me Olvides, <a href="https://www.fundacionnomeolvides.cl/">quiénes son y a quiénes acompañan</a>.</li>
+      <li id="n13">Centro CIVIS, <a href="https://centrocivis.cl/">qué hacen y cómo sumarse</a>.</li>
+      <li id="n14">Fundación Cicatrices, <a href="https://fundacioncicatrices.cl/">quiénes son y cómo ser voluntario</a>. Pide certificado de título, currículum y certificado de inhabilidad por maltrato, gratuito.</li>
+      <li id="n15">Subsecretaría de Prevención del Delito, <a href="https://gorebiobio.cl/wp-content/uploads/2025/09/Resultados-nacionales-Encuesta-Nacional-de-Violencia-contra-las-mujeres-2024.pdf"><i>V Encuesta Nacional de Violencia contra las Mujeres, resultados nacionales</i></a> (2024). Se entrevistó a 7.100 mujeres de 15 a 65 años entre noviembre de 2023 y mayo de 2024. Quien agrede puede ser la pareja, un familiar u otra persona.</li>
+      <li id="n16">Subsecretaría de Prevención del Delito, <a href="https://gorebiobio.cl/wp-content/uploads/2025/09/Resultados-nacionales-Encuesta-Nacional-de-Violencia-contra-las-mujeres-2024.pdf"><i>V Encuesta Nacional de Violencia contra las Mujeres, resultados nacionales</i></a> (2024). Violencia en la vida: 32,6% en 2012, 38,2% en 2017, 41,4% en 2020 y 33,4% en 2024. En el último año: 21,7% en 2020 y 20,3% en 2024.</li>
+      <li id="n17">Subsecretaría de Prevención del Delito, <a href="https://gorebiobio.cl/wp-content/uploads/2025/09/Resultados-nacionales-Encuesta-Nacional-de-Violencia-contra-las-mujeres-2024.pdf"><i>V Encuesta Nacional de Violencia contra las Mujeres, resultados nacionales</i></a> (2024). Violencia en el último año por edad: 24,6% entre los 15 y los 18 años, 29,9% entre los 19 y los 25, y 13,0% entre los 56 y los 65.</li>
+      <li id="n18">Subsecretaría de Prevención del Delito, <a href="https://gorebiobio.cl/wp-content/uploads/2025/09/Resultados-nacionales-Encuesta-Nacional-de-Violencia-contra-las-mujeres-2024.pdf"><i>V Encuesta Nacional de Violencia contra las Mujeres, resultados nacionales</i></a> (2024). Violencia en el último año: psicológica, 18,5%; física, 3,5%; sexual, 3,2%. Una mujer puede haber vivido más de un tipo.</li>
+      <li id="n19">Subsecretaría de Prevención del Delito, <a href="https://gorebiobio.cl/wp-content/uploads/2025/09/Resultados-nacionales-Encuesta-Nacional-de-Violencia-contra-las-mujeres-2024.pdf"><i>V Encuesta Nacional de Violencia contra las Mujeres, resultados nacionales</i></a> (2024). Violencia física según quién agredió: expareja, 35,3%; familia, 25,5%; pareja, 20,7%; otra persona, 18,4%.</li>
+      <li id="n20">Organización Mundial de la Salud, <a href="https://www.who.int/news/item/19-11-2025-lifetime-toll--840-million-women-faced-partner-or-sexual-violence">comunicado del 19 de noviembre de 2025</a>. Son unos 840 millones de mujeres. En los últimos doce meses, el 11% de las mayores de 15 años vivió violencia física o sexual de su pareja.</li>
+      <li id="n21">Subsecretaría de Prevención del Delito, <a href="https://gorebiobio.cl/wp-content/uploads/2025/09/Resultados-nacionales-Encuesta-Nacional-de-Violencia-contra-las-mujeres-2024.pdf"><i>V Encuesta Nacional de Violencia contra las Mujeres, resultados nacionales</i></a> (2024). Denunció el último episodio de violencia física el 29,0% en 2020 y el 37,4% en 2024. En la violencia sexual, el 16,3% y el 12,1%.</li>
+      <li id="n22">Subsecretaría de Prevención del Delito, <a href="https://gorebiobio.cl/wp-content/uploads/2025/09/Resultados-nacionales-Encuesta-Nacional-de-Violencia-contra-las-mujeres-2024.pdf"><i>V Encuesta Nacional de Violencia contra las Mujeres, resultados nacionales</i></a> (2024). Violencia física: no cree que sirva o ya había denunciado, 19,6%; vergüenza, 13,9%; no fue algo serio, 13,5%. Violencia sexual: no sabía que podía denunciar, 19,7%.</li>
+      <li id="n23">El Mostrador, <a href="https://www.elmostrador.cl/braga/2026/09/07/informe-revela-que-8-de-cada-10-femicidios-en-2025-ocurrieron-en-espacios-privados/">8 de cada 10 femicidios en 2025 ocurrieron en espacios privados</a> (7 de septiembre de 2026), con datos del Circuito Intersectorial de Femicidio.</li>
+      <li id="n24">T13, <a href="https://www.t13.cl/noticia/nacional/la-mitad-las-victimas-femicidio-frustrado-ya-habia-denunciado-solo-12-tenia-med-5-9-2026">La mitad de las víctimas de femicidio frustrado ya había denunciado</a> (5 de septiembre de 2026). Fue el 50,9%.</li>
+      <li id="n25">Subsecretaría de Prevención del Delito, <a href="https://gorebiobio.cl/wp-content/uploads/2025/09/Resultados-nacionales-Encuesta-Nacional-de-Violencia-contra-las-mujeres-2024.pdf"><i>V Encuesta Nacional de Violencia contra las Mujeres, resultados nacionales</i></a> (2024). Violencia económica en el último año, 9,9%. Le reprocha vivir de su dinero, 4,9%; se niega a dar para los gastos, 4,5%; le prohíbe trabajar, 2,4%.</li>
+      <li id="n26">Universidad de Chile, Núcleo de Investigación en Género y Sociedad Julieta Kirkwood, <a href="https://documents1.worldbank.org/curated/en/648241627069382501/pdf/Resumen-Estudio-Cualitativo-Actualizaci%c3%b3n-de-Ruta-Cr%c3%adtica-de-Violencia-Contra-la-Mujer.pdf"><i>Resumen del estudio cualitativo de actualización de Ruta Crítica de Violencia contra la Mujer</i></a>, para SernamEG y el Banco Mundial (2020). Se hizo con mujeres usuarias de SernamEG, funcionarios y especialistas de siete regiones. También nombra a los hijos y los afectos.</li>
+      <li id="n27">Diario Concepción, <a href="https://assets.diarioconcepcion.cl/2023/11/Especial-25-11-2023-v4c.pdf">especial del 25 de noviembre de 2023</a>. Los nombres Karina y Paula fueron cambiados para proteger a las personas.</li>
+      <li id="n28">Subsecretaría de Prevención del Delito, <a href="https://gorebiobio.cl/wp-content/uploads/2025/09/Resultados-nacionales-Encuesta-Nacional-de-Violencia-contra-las-mujeres-2024.pdf"><i>V Encuesta Nacional de Violencia contra las Mujeres, resultados nacionales</i></a> (2024). Denuncia del último episodio: física, 37,4%; psicológica, 19,1%; sexual, 12,1%.</li>
+      <li id="n29">Subsecretaría de Prevención del Delito, <a href="https://gorebiobio.cl/wp-content/uploads/2025/09/Resultados-nacionales-Encuesta-Nacional-de-Violencia-contra-las-mujeres-2024.pdf"><i>V Encuesta Nacional de Violencia contra las Mujeres, resultados nacionales</i></a> (2024). En 2020 la diferencia era mayor: 12,7% en el nivel alto, 17,4% en el medio y 26,8% en el bajo.</li>
+      <li id="n30">Fiscalía de Chile, <a href="https://www.fiscaliadechile.cl/sites/default/files/documentos/Bolet%C3%ADn_Anual_2025-20260101_v1.pdf"><i>Boletín Estadístico Anual 2025</i></a> (enero de 2026), tabla 16.1. Mujeres, 73,8%; hombres, 26,2%, de cualquier edad. Se cuentan víctimas por delito, por lo que una persona puede repetirse.</li>
+      <li id="n31">Fiscalía de Chile, <a href="https://www.fiscaliadechile.cl/sites/default/files/documentos/Bolet%C3%ADn_Anual_2025-20260101_v1.pdf"><i>Boletín Estadístico Anual 2025</i></a> (enero de 2026), tabla 16.1. Son 28.387 víctimas menores de 18 años.</li>
+      <li id="n32">24horas, <a href="https://www.24horas.cl/actualidad/nacional/balance-de-hechos-delictuales-del-2025-robos-violentos-caen">balance de hechos delictuales de 2025</a> (2026). En 2024 fueron 141.445 casos.</li>
+      <li id="n33">Centro de Estudios y Análisis del Delito, <a href="https://www.noticiaslosrios.cl/wp-content/uploads/2026/08/casos-policiales-ene-jun-2026.pdf"><i>Casos policiales, enero a junio de 2026</i></a> (2026). La tasa más baja fue la de la Región Metropolitana.</li>
+      <li id="n34">El Mostrador, <a href="https://www.elmostrador.cl/agenda-pais/agenda-social/2026/07/27/maltrato-a-personas-mayores-persiste-en-chile-alertan-por-violencia-psicologica-y-edadismo/">Maltrato a personas mayores persiste en Chile</a> (27 de julio de 2026). Opinión de Sergio Wehinger, académico de la Universidad de Talca. Menciona maltrato psicológico, abandono, negligencia y abuso económico.</li>
+      <li id="n35">Subsecretaría de Prevención del Delito, <a href="https://gorebiobio.cl/wp-content/uploads/2025/09/Resultados-nacionales-Encuesta-Nacional-de-Violencia-contra-las-mujeres-2024.pdf"><i>V Encuesta Nacional de Violencia contra las Mujeres, resultados nacionales</i></a> (2024). Módulo de mujeres de 66 años o más: 9,8% en 2020 y 7,9% en 2024.</li>
+      <li id="n36">Diario Concepción, <a href="https://assets.diarioconcepcion.cl/2023/11/Especial-25-11-2023-v4c.pdf">especial del 25 de noviembre de 2023</a>. Testimonio de Paula, que también cuenta: «Me reconstruí en todo sentido, volví a trabajar».</li>
+      <li id="n37">Smith-Marek, E. y otros, <a href="https://doi.org/10.1111/jftr.12113">«Effects of Childhood Experiences of Family Violence on Adult Partner Violence: A Meta-Analytic Review»</a>, <i>Journal of Family Theory & Review</i> (2015). El tamaño del efecto es pequeño.</li>
+      <li id="n38">Universidad de Chile, Núcleo de Investigación en Género y Sociedad Julieta Kirkwood, <a href="https://documents1.worldbank.org/curated/en/648241627069382501/pdf/Resumen-Estudio-Cualitativo-Actualizaci%c3%b3n-de-Ruta-Cr%c3%adtica-de-Violencia-Contra-la-Mujer.pdf"><i>Resumen del estudio cualitativo de actualización de Ruta Crítica de Violencia contra la Mujer</i></a>, para SernamEG y el Banco Mundial (2020). Entre los factores que las hicieron buscar ayuda figuran los hijos, el consejo de familiares, el apoyo psicológico y el consejo de amigos.</li>
+      <li id="n39">Emol, <a href="https://www.emol.com/noticias/Nacional/2026/11/25/1218152/gobierno-campana-violencia-contra-mujer.html">Las redes de apoyo también salvan vidas</a> (25 de noviembre de 2026).</li>
+      <li id="n40">Fundación Antonia, <a href="https://www.fundacionantonia.org/">señales y consejos para ayudar</a>. Describe a personas en «estado de alerta permanente» y pendientes de las instrucciones de quien las agrede.</li>
+      <li id="n41">WomensLaw.org, <a href="https://www.womenslaw.org/es/encontrar-ayuda/ayudando-otros/amigos-y-familiares">Amigos y familiares</a>, guía en español. Recomienda un lugar neutro y privado, porque la casa puede no ser segura.</li>
+      <li id="n42">WomensLaw.org, <a href="https://www.womenslaw.org/es/encontrar-ayuda/ayudando-otros/amigos-y-familiares">Amigos y familiares</a>, guía en español. También aconseja validar lo que siente, aunque tenga sentimientos encontrados.</li>
+      <li id="n43">Fundación Antonia, <a href="https://www.fundacionantonia.org/">señales y consejos para ayudar</a>. También recomienda evitar los juicios.</li>
+      <li id="n44"><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9223751/">«A Comprehensive Analysis of Factors Associated with Intimate Partner Femicide: A Systematic Review»</a>, <i>International Journal of Environmental Research and Public Health</i> (2022). La separación, o anunciarla, se asocia con más riesgo, sobre todo en los días que siguen.</li>
+      <li id="n45">Mi Radio, <a href="https://www.miradiols.cl/2026/10/27/que-ocurre-cuando-una-mujer-denuncia-violencia-seremi-explica-como-actua-la-red-de-apoyo-en-la-region-de-coquimbo/">¿Qué ocurre cuando una mujer denuncia violencia?</a> (27 de octubre de 2026). Entrevista a la seremi de la Mujer de la Región de Coquimbo.</li>
+      <li id="n46">ChileAtiende, <a href="https://www.chileatiende.gob.cl/fichas/66714-programa-apoyo-a-victimas">Programa Apoyo a Víctimas</a> (revisado en diciembre de 2026). Prioriza delitos violentos, como homicidios, lesiones graves y violación.</li>
       <li id="n47">Sylaska, K. y Edwards, K., <a href="https://doi.org/10.1177/1524838013496335">«Disclosure of Intimate Partner Violence to Informal Social Support Network Members: A Review of the Literature»</a>, <i>Trauma, Violence, & Abuse</i> (2013).</li>
       <li id="n48">Ogbe, E. y otros, <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7316294/">revisión sobre programas de apoyo social para quienes viven violencia de pareja</a>, <i>PLOS ONE</i> (2020). Lo señala en su introducción.</li>
       <li id="n49">Dworkin, E., Brill, C. y Ullman, S., <a href="https://doi.org/10.1016/j.cpr.2019.101750">«Social reactions to disclosure of interpersonal violence and psychopathology: A systematic review and meta-analysis»</a>, <i>Clinical Psychology Review</i> (2019). Incluye violencia sexual y de otros tipos.</li>
@@ -410,75 +283,10 @@ blockquote footer{font:500 14px/1.45 var(--f-ui); color:var(--gris)}
       <li id="n66">Fiscalía de Chile, <a href="https://www.fiscaliadechile.cl/sites/default/files/documentos/Bolet%C3%ADn_Anual_2025-20260101_v1.pdf"><i>Boletín Estadístico Anual 2025</i></a> (enero de 2026), tabla 16.1. Reúne los casos que ingresaron por denuncia u otra vía. No mide la violencia que nadie informó.</li>
       <li id="n67">El Mostrador, <a href="https://www.elmostrador.cl/agenda-pais/agenda-social/2026/07/27/maltrato-a-personas-mayores-persiste-en-chile-alertan-por-violencia-psicologica-y-edadismo/">Maltrato a personas mayores persiste en Chile</a> (27 de julio de 2026). El mismo académico habla de subnotificación.</li>
     </ol>
-  </section>
-</div>
+</details></section>
 </main>
 
-
-<style id="guia-css">
-.guia{position:fixed; z-index:20; font-family:var(--f-ui); opacity:0; pointer-events:none; transition:opacity .2s}
-.guia.ver{opacity:1; pointer-events:auto}
-.guia ol{list-style:none; margin:0; padding:0}
-.guia a{display:flex; gap:10px; align-items:baseline; text-decoration:none; color:var(--gris); font:500 14px/1.3 var(--f-ui); padding:7px 0 7px 14px; border-left:3px solid var(--linea)}
-.guia a b{font:400 16px/1 'Anton',Impact,sans-serif; color:inherit; min-width:.8em}
-.guia a:hover{color:var(--negro)}
-.guia a.activo{color:var(--negro); font-weight:700; border-left-color:var(--coral)}
-.guia a.activo b{color:var(--coral)}
-.guia .g-tit{font:italic 400 15px/1.2 var(--f-texto); color:var(--gris); margin:0 0 10px}
-.guia-fila{display:none}
-@media (min-width:1180px){
-  .guia{top:110px; left:max(24px, calc(50% - 340px - 250px)); width:210px; background:var(--crema); padding:16px 16px 12px; border:1px solid var(--linea)}
-}
-@media (max-width:1179px){
-  .guia{top:var(--guia-top,0px); left:0; right:0; background:var(--crema); border-bottom:1px solid var(--linea); box-shadow:0 2px 10px rgba(0,0,0,.06)}
-  .guia .g-tit{display:none}
-  .cab{padding-top:calc(clamp(48px,7vw,96px) + 52px)}
-  .guia-fila{display:flex; align-items:center; gap:4px; padding:0 8px 0 18px; height:52px}
-  .guia-btn{display:flex; align-items:center; gap:10px; flex:1; min-width:0; background:none; border:0; padding:0; font:700 15px/1.2 var(--f-ui); color:var(--negro); text-align:left; cursor:pointer}
-  .guia-btn b{font:400 20px/1 'Anton',Impact,sans-serif; color:var(--coral)}
-  .guia-btn span{overflow:hidden; text-overflow:ellipsis; white-space:nowrap}
-  .guia-btn i{font-style:normal; color:var(--gris); margin-left:auto; transition:transform .2s}
-  .guia.abierta .guia-btn i{transform:rotate(180deg)}
-  .guia-flecha{flex:none; width:40px; height:40px; border:0; background:none; font:700 20px/1 var(--f-ui); color:var(--negro); cursor:pointer}
-  .guia-flecha:disabled{color:var(--linea); cursor:default}
-  .guia ol{display:none; padding:4px 18px 14px}
-  .guia.abierta ol{display:block}
-}
-.parte{scroll-margin-top:72px}
-@media (prefers-reduced-motion:reduce){.guia{transition:none}}
-</style>
-<script>
-(function(){
-  var links=[].slice.call(document.querySelectorAll('.indice ol a'));
-  if(!links.length) return;
-  var items=links.map(function(a,i){return {id:a.getAttribute('href').slice(1), txt:a.textContent, n:i+1}});
-  var nav=document.createElement('nav'); nav.className='guia'; nav.setAttribute('aria-label','Capítulos de este desafío');
-  nav.innerHTML='<div class="guia-fila"><button class="guia-flecha" data-d="-1" aria-label="Capítulo anterior">‹</button><button class="guia-btn" aria-expanded="false"><b></b><span></span><i>▾</i></button><button class="guia-flecha" data-d="1" aria-label="Capítulo siguiente">›</button></div><p class="g-tit">En este desafío</p><ol>'+
-    items.map(function(it){return '<li><a href="#'+it.id+'"><b>'+it.n+'</b>'+it.txt+'</a></li>'}).join('')+'</ol>';
-  document.body.appendChild(nav);
-  var as=[].slice.call(nav.querySelectorAll('ol a')), btn=nav.querySelector('.guia-btn'), actual=0;
-  function ir(i){var el=document.getElementById(items[i].id); if(el) el.scrollIntoView({behavior: matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'}); nav.classList.remove('abierta'); btn.setAttribute('aria-expanded','false');}
-  as.forEach(function(a,i){a.addEventListener('click',function(e){e.preventDefault(); ir(i);})});
-  btn.addEventListener('click',function(){var ab=nav.classList.toggle('abierta'); btn.setAttribute('aria-expanded',ab)});
-  [].forEach.call(nav.querySelectorAll('.guia-flecha'),function(f){f.addEventListener('click',function(){var j=actual+ +f.dataset.d; if(j>=0&&j<items.length) ir(j);})});
-  var indice=document.querySelector('.indice');
-  function marcar(){
-    var y=innerHeight*0.3, k=0;
-    items.forEach(function(it,i){var el=document.getElementById(it.id); if(el && el.getBoundingClientRect().top<=y) k=i;});
-    actual=k;
-    as.forEach(function(a,i){a.classList.toggle('activo',i===k); if(i===k) a.setAttribute('aria-current','true'); else a.removeAttribute('aria-current');});
-    btn.querySelector('b').textContent=items[k].n; btn.querySelector('span').textContent=items[k].txt;
-    var fl=nav.querySelectorAll('.guia-flecha'); fl[0].disabled=k===0; fl[1].disabled=k===items.length-1;
-    var r=indice.getBoundingClientRect(); var notas=document.getElementById('notas');
-    var fin=notas && notas.getBoundingClientRect().top<innerHeight*0.5;
-    var mg=document.querySelector('.migas'); nav.style.setProperty('--guia-top', (mg ? Math.max(0, Math.round(mg.getBoundingClientRect().bottom)) : 0)+'px');
-    var movil=matchMedia('(max-width:1179px)').matches; /* en móvil la barra se ve desde el inicio */
-    nav.classList.toggle('ver', (movil || r.bottom<0) && !fin);
-    if(!nav.classList.contains('ver')) nav.classList.remove('abierta');
-  }
-  addEventListener('scroll',marcar,{passive:true}); addEventListener('resize',marcar); marcar();
-})();
-</script>
+<script src="../js/desafio.js?v=1"></script>
 <script src="../js/datos/areas.js?v=46"></script>
 <script src="../js/menu.js?v=5" data-base="../"></script>
 </body>

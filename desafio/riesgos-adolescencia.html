@@ -7,264 +7,71 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@500;600;700;800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
-<style>
-:root{--coral:#F0503A; --oscuro:#123F2B; --negro:#151515; --crema:#FBF6EC; --lila:#B8A4F2; --helecho:#70B865; --gris:#5b5750; --coral-txt:#B8321D; --linea:#e4dccb;
-  --f-ui:'Archivo',system-ui,sans-serif; --f-texto:'Source Serif 4',Georgia,serif}
-*{box-sizing:border-box}
-body{margin:0; background:var(--crema); color:var(--negro); font:400 20px/1.65 var(--f-texto); -webkit-font-smoothing:antialiased}
-a{color:inherit}
-.barra{display:flex; align-items:center; justify-content:space-between; padding:18px clamp(20px,4vw,48px); border-bottom:1px solid var(--linea)}
-.marca{font:400 24px/1 'Anton',sans-serif; color:var(--coral); letter-spacing:.02em; text-transform:uppercase; text-decoration:none}
-.nav{display:flex; gap:24px; font:600 15px/1 var(--f-ui)}
-.nav a{text-decoration:none}
-.col{max-width:680px; margin:0 auto; padding:0 22px}
-.cab{padding-top:clamp(48px,7vw,96px); padding-bottom:36px}
-.ruta{font:600 14px/1.4 var(--f-ui); color:var(--gris); margin:0 0 22px}
-.ruta a{text-decoration:none; color:var(--oscuro)}
-h1{font:800 clamp(38px,5.2vw,60px)/1.05 var(--f-ui); letter-spacing:-.025em; margin:0 0 26px; text-wrap:balance}
-.ir{margin:4px 0 14px}
-.ir a{display:inline-flex; align-items:center; gap:18px; padding:10px 10px 10px 24px; background:var(--coral); color:var(--negro); border-radius:999px; text-decoration:none; transition:transform .25s cubic-bezier(.16,1,.3,1), background .2s}
-.ir-txt{display:flex; flex-direction:column; line-height:1.15}
-.ir-txt em{font:italic 400 17px/1.15 var(--f-texto)}
-.ir-txt b{font:800 19px/1.15 var(--f-ui); letter-spacing:-.01em}
-.ir-flecha{display:grid; place-items:center; width:46px; height:46px; border-radius:50%; background:var(--negro); color:#fff; flex:none; transition:transform .25s cubic-bezier(.16,1,.3,1)}
-.ir-flecha svg{width:20px; height:20px; fill:none; stroke:currentColor; stroke-width:2.2; stroke-linecap:round; stroke-linejoin:round}
-.ir a:hover{transform:translateY(-2px); background:#F26A55}
-.ir a:hover .ir-flecha{transform:translateY(3px)}
-.ir a:focus-visible{outline:3px solid var(--negro); outline-offset:3px}
-@media (prefers-reduced-motion:reduce){.ir a,.ir-flecha{transition:none}}
-.entrada{font:400 clamp(21px,2vw,24px)/1.5 var(--f-texto); color:#2b2824; margin:0 0 28px}
-.meta{font:500 14px/1.5 var(--f-ui); color:var(--gris); margin:0; padding-top:18px; border-top:1px solid var(--linea)}
-figure.foto{margin:0 auto 12px; max-width:1100px; padding:0 22px}
-figure.foto img{width:100%; aspect-ratio:16/8; object-fit:cover; display:block}
-figure.foto figcaption{font:500 14px/1.5 var(--f-ui); color:var(--gris); margin-top:10px}
-.indice{margin:56px 0 8px; padding:22px 0; border-top:2px solid var(--negro); border-bottom:1px solid var(--linea); font:600 16px/1.5 var(--f-ui)}
-.indice p{margin:0 0 10px; font:italic 400 18px/1.2 var(--f-texto); color:var(--gris)}
-.indice ol{margin:0; padding-left:22px}
-.indice a{text-decoration:none}
-.indice a:hover{text-decoration:underline}
-section.parte{padding-top:64px}
-h2{font:700 clamp(27px,3vw,34px)/1.15 var(--f-ui); letter-spacing:-.02em; margin:0 0 22px; text-wrap:balance}
-h2:has(.n){display:flex; align-items:center; gap:.42em; font-size:clamp(30px,3.6vw,42px); line-height:1.08}
-h2 .n{flex:none; font:400 1.5em/1 'Anton',Impact,sans-serif; color:var(--coral); letter-spacing:0; padding-right:.36em; border-right:3px solid currentColor}
-h3{font:700 21px/1.3 var(--f-ui); letter-spacing:-.01em; margin:40px 0 10px}
-p{margin:0 0 22px}
-sup a{font:700 12px/1 var(--f-ui); color:var(--coral-txt); text-decoration:none; padding:0 1px}
-.grafico{margin:34px 0 34px; padding:24px 0; border-top:1px solid var(--linea); border-bottom:1px solid var(--linea)}
-.grafico h3{font:700 16px/1.35 var(--f-ui); margin:0 0 18px}
-.barras{display:grid; grid-template-columns:repeat(4,1fr); gap:18px; align-items:end; height:210px}
-.barras div{display:flex; flex-direction:column; justify-content:flex-end; height:calc(100% - 78px)}
-.barras span{display:block; flex:none; background:var(--coral); opacity:.45}
-.barras div:last-child span{opacity:1}
-.barras.tres{grid-template-columns:repeat(3,1fr); max-width:560px}
-.barras.dos{grid-template-columns:repeat(2,1fr); max-width:460px}
-.barras b{font:700 26px/1 var(--f-ui); margin-bottom:8px}
-.barras i{font:500 14px/1.25 var(--f-ui); font-style:normal; color:var(--gris); margin-top:8px; height:2.5em; flex:none}
-.grafico small{display:block; font:500 13px/1.45 var(--f-ui); color:var(--gris); margin-top:16px}
-blockquote{margin:40px 0; padding:0 0 0 24px; border-left:3px solid var(--coral)}
-blockquote p{font:400 italic 24px/1.45 var(--f-texto); margin:0 0 12px}
-blockquote footer{font:500 14px/1.45 var(--f-ui); color:var(--gris)}
-.tuyo{background:var(--oscuro); color:#fff; margin-top:72px; padding:clamp(56px,7vw,88px) 0}
-.tuyo h2 .n{color:var(--helecho)}
-.tuyo p{color:#eef2ee}
-.tuyo blockquote{border-left-color:var(--helecho)}
-.tuyo blockquote p{color:#fff}
-.tuyo blockquote footer{color:#fff}
-.tuyo sup a{color:var(--helecho)}
-.preguntas{list-style:none; margin:40px 0 0; padding:0; border-top:1px solid rgba(255,255,255,.2)}
-.preguntas li{font:600 clamp(22px,2.4vw,27px)/1.35 var(--f-ui); letter-spacing:-.01em; padding:22px 0; border-bottom:1px solid rgba(255,255,255,.2)}
-.circulos{margin-top:8px}
-.circulos{position:relative}
-.circulos{--col:64px}
-.circulo{position:relative; display:grid; grid-template-columns:var(--col) 1fr; column-gap:22px; padding:0 0 40px}
-.circulo>*{grid-column:2}
-.circulo::before{content:""; grid-column:1; grid-row:1 / span 9; justify-self:center; align-self:start; margin-top:2px; width:var(--d,16px); height:var(--d,16px); border-radius:50%; border:2px solid var(--coral); background:var(--crema); position:relative; z-index:1}
-.circulo:not(:last-child)::after{content:""; position:absolute; left:calc(var(--col) / 2 - 1px); top:calc(var(--d,16px) + 4px); bottom:0; width:2px; background:var(--linea)}
-.circulo:nth-child(1){--d:14px}.circulo:nth-child(2){--d:22px}.circulo:nth-child(3){--d:30px}.circulo:nth-child(4){--d:38px}.circulo:nth-child(5){--d:46px}.circulo:nth-child(6){--d:54px}.circulo:nth-child(n+7){--d:60px}
-.circulo:last-child::before{background:var(--coral)}
-@media (max-width:600px){.circulos{--col:40px}.circulo{column-gap:12px}.circulo:nth-child(n+4){--d:34px}}
-.circulo .donde{font:italic 400 18px/1.2 var(--f-texto); color:var(--coral-txt); margin:0 0 6px}
-.circulo h3{margin:0 0 10px; font-size:24px}
-.circulo p:last-child{margin-bottom:0}
-.org{display:flex; gap:10px; flex-wrap:wrap; margin-top:16px}
-.org a{font:600 15px/1 var(--f-ui); border:1.5px solid var(--negro); border-radius:999px; padding:10px 16px; text-decoration:none}
-.nosabe{background:#f3ecdd; padding:30px 28px; margin-top:28px}
-.nosabe p:last-child{margin:0}
-.profundizar{margin-top:72px}
-.profundizar h3.sub{font:italic 400 22px/1.2 var(--f-texto); color:var(--negro); margin:44px 0 4px; padding-bottom:10px; border-bottom:1px solid var(--linea)}
-.recurso{padding:24px 0; border-bottom:1px solid var(--linea)}
-.recurso:first-of-type{border-top:2px solid var(--negro)}
-.recurso .tipo{font:600 14px/1.4 var(--f-ui); color:var(--gris); margin:0 0 6px}
-.recurso h3{font:700 20px/1.3 var(--f-ui); letter-spacing:-.01em; margin:0 0 4px}
-.recurso h3 a{text-decoration:none} .recurso h3 a:hover{text-decoration:underline}
-.recurso .autor{font:500 15px/1.4 var(--f-ui); margin:0 0 10px}
-.recurso p.r{font-size:18px; margin:0}
-.orgs{margin-top:20px; display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px}
-.orgs a{display:flex; flex-direction:column; gap:12px; padding:22px 22px 20px; background:#fff; border:1px solid var(--linea); border-top:3px solid var(--oscuro); text-decoration:none; color:inherit; transition:border-color .2s}
-.orgs img{width:48px; height:48px; border-radius:50%; background:#fff; border:1px solid var(--linea); padding:9px; flex:none}
-.orgs a>div{display:flex; flex-direction:column; flex:1}
-.orgs h3{font:700 19px/1.25 var(--f-ui); margin:0 0 6px}
-.orgs p{font-size:17px; line-height:1.45; margin:0 0 14px; flex:1}
-.orgs span{font:600 14px/1 var(--f-ui); color:var(--coral-txt)}
-.orgs a:hover{border-top-color:var(--coral)}
-.orgs a:hover h4{text-decoration:underline}
-.orgs a:focus-visible{outline:3px solid var(--coral); outline-offset:2px}
-@media (max-width:560px){.orgs{grid-template-columns:1fr}}
-.buscar-orgs{display:flex; align-items:center; justify-content:space-between; gap:18px; margin-top:16px; padding:22px 24px; background:var(--oscuro); color:#fff; text-decoration:none}
-.buscar-orgs b{display:block; font:700 20px/1.25 var(--f-ui); margin-bottom:4px}
-.buscar-orgs span{display:block; font:500 16px/1.4 var(--f-ui); color:#d9e6dc}
-.buscar-orgs i{font:700 26px/1 var(--f-ui); font-style:normal; flex:none}
-.buscar-orgs:hover b{text-decoration:underline}
-.buscar-orgs:focus-visible{outline:3px solid var(--coral); outline-offset:2px}
-
-.video{position:relative; aspect-ratio:16/9; background:#000; margin:0 0 16px}
-.video iframe{position:absolute; inset:0; width:100%; height:100%; border:0}
-.recurso.lectura{display:flex; gap:20px; align-items:flex-start}
-.mini{flex:none; width:120px; height:90px; object-fit:cover; border:1px solid var(--linea); background:#fff; display:block}
-.mini.tipo-txt{display:flex; flex-direction:column; justify-content:space-between; padding:10px; font:700 13px/1.2 var(--f-ui); color:#fff; text-decoration:none}
-.mini.tipo-txt small{font:600 11px/1.2 var(--f-ui); opacity:.85}
-@media (max-width:640px){.mini{width:88px; height:68px}}
-.ayuda{font:500 16px/1.5 var(--f-ui); border-top:2px solid var(--negro); padding-top:20px; margin-top:64px}
-.ayuda b{font-weight:700}
-.ayuda p{margin:0 0 8px}
-.notas{font:400 15px/1.55 var(--f-ui); color:#3a3631; margin-top:56px; padding:28px 0 96px; border-top:1px solid var(--linea)}
-.notas h2{font-size:20px; margin-bottom:16px}
-.notas ol{padding-left:22px; margin:0}
-.notas li{margin-bottom:8px}
-@media (max-width:640px){body{font-size:18px} .nav{gap:16px; font-size:14px} .nav .nb{display:none} .barra{flex-wrap:wrap; row-gap:12px} .nav{width:100%; justify-content:space-between} figure.foto{padding:0} figure.foto figcaption{padding:0 22px} .barras{height:180px; margin-bottom:40px}}
-
-.relacionados{margin:56px 0 0; padding:22px 0 18px; border-top:2px solid var(--negro)}
-.relacionados+.indice{margin-top:28px}
-.relacionados p{margin:0 0 10px; font:italic 400 18px/1.2 var(--f-texto); color:var(--gris)}
-.relacionados ul{list-style:none; margin:0; padding:0; columns:2; column-gap:28px}
-.relacionados li{font:600 16px/1.35 var(--f-ui); padding:5px 0; break-inside:avoid}
-.relacionados a{text-decoration:none}
-.relacionados a:hover{text-decoration:underline}
-.relacionados small{font:500 13px/1 var(--f-ui); color:var(--gris)}
-@media (max-width:560px){.relacionados ul{columns:1}}
-.migas{position:sticky; top:0; z-index:40; background:rgba(251,246,236,.95); -webkit-backdrop-filter:blur(10px); backdrop-filter:blur(10px); border-bottom:1px solid var(--linea); padding:11px clamp(20px,4vw,48px)}
-.migas ol{list-style:none; margin:0; padding:0; display:flex; align-items:center; gap:8px; font:600 14px/1.3 var(--f-ui); color:var(--gris); white-space:nowrap; overflow:hidden}
-.migas li{display:flex; align-items:center; gap:8px; min-width:0}
-.migas li:not([aria-current]){flex:none}
-.migas li+li::before{content:"›"; color:var(--coral); font-weight:700}
-.migas a{color:var(--gris); text-decoration:none}
-.migas a:hover{color:var(--negro); text-decoration:underline; text-underline-offset:3px}
-.migas [aria-current]{color:var(--negro); overflow:hidden; text-overflow:ellipsis}
-.migas [aria-current] span{overflow:hidden; text-overflow:ellipsis}
-.circulo{scroll-margin-top:64px}
-.nav a{white-space:nowrap}
-@media (max-width:760px){.nav{overflow-x:auto; scrollbar-width:none; gap:18px}.nav::-webkit-scrollbar{display:none}}
-.puerta{margin:30px 0 34px; padding:20px 22px; background:#f3ecdd; border-left:4px solid var(--coral)}
-.puerta p{font:500 17px/1.5 var(--f-ui); margin:0 0 10px}
-.puerta a{font:700 16px/1.3 var(--f-ui); color:var(--coral-txt); text-underline-offset:3px}
-.puerta a i{font-style:normal}
-.puerta a:hover{color:var(--negro)}
-.puerta a[data-prep] i::after{content:"  En preparación"; font:500 13px/1 var(--f-ui); color:var(--gris)}
-</style>
+<link rel="stylesheet" href="../css/desafio.css?v=4">
 </head>
 <body>
 <header class="barra"><a class="marca" href="../#/">Minga Social</a><nav class="nav"><a href="../#/temas">Causas</a><a href="../que-puedo-hacer.html">¿Qué puedo hacer?</a><a href="../#/noticias">Noticias</a><a href="../organizaciones.html">Organizaciones</a><a href="../#/minga">¿Qué es una minga?</a><a class="nb" href="../#/buscar">Buscar</a></nav></header>
-<nav class="migas" aria-label="Estás en"><ol><li><a href="../#/temas">Causas</a></li><li><a href="../#/area/ninez">Niñez y juventud</a></li><li aria-current="page"><span>Riesgos en la adolescencia</span></li></ol></nav>
 
-<main>
-<div class="col cab">
-  <h1>Riesgos en la adolescencia</h1>
-  <p class="entrada">En 2023, el 22,7% de los escolares chilenos había tomado alcohol en el último mes. Era la cifra más baja en casi veinte años, y más de la mitad de ellos se había emborrachado. A la misma edad aparecen el vapeador en la mochila, la apuesta en el celular, un pololeo que controla y un conocido del barrio que ofrece dinero. Casi todo llega cuando la opinión de los amigos pesa más que la de la casa.</p>
-  <p class="entrada">En esos momentos importa mucho quién más está cerca. Los jóvenes en riesgo que tienen un mentor, un adulto que no es de su familia y los acompaña con constancia, cometen menos delitos y consumen menos drogas que quienes no lo tienen. Ese adulto puede ser un entrenador, una profesora, el papá de un amigo o la vecina que los conoce desde chicos. Tú también te cruzas con alguno de ellos, en un asado, en la cancha o en tu barrio.</p>
-  <p class="ir"><a href="#p3"><span class="ir-txt"><em>Esto me importa.</em><b>¿Qué puedo hacer?</b></span><span class="ir-flecha" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 5v14M6 13l6 6 6-6"/></svg></span></a></p>
+<main class="dos-puertas" data-color="azul">
+<div class="poster"><img src="https://images.unsplash.com/photo-1596479042353-6c83567a1d00?w=1800&q=72&auto=format&fit=crop" style="object-position:50% 30%" alt="Un joven con camisa a cuadros mira de frente a la cámara">
+  <div class="w">
+    <nav class="migas" aria-label="Estás en"><ol><li><a href="../#/temas">Causas</a></li><li><a href="../#/area/ninez">Niñez y juventud</a></li><li aria-current="page"><span>Riesgos en la adolescencia</span></li></ol></nav>
+    <h1>Riesgos en la adolescencia</h1>
+  </div>
 </div>
 
-<figure class="foto"><img src="https://images.unsplash.com/photo-1596479042353-6c83567a1d00?w=1800&q=72&auto=format&fit=crop" style="object-position:50% 30%" alt="Un joven con camisa a cuadros mira de frente a la cámara"><figcaption>En 2023, el 22,7% de los escolares chilenos había tomado alcohol en el último mes. Más de la mitad de ellos se había emborrachado.</figcaption></figure>
-
-<div class="col">
-  <nav class="relacionados" aria-label="Desafíos relacionados"><p>Desafíos relacionados</p><ul><li><a href="salud-mental-jovenes.html">Salud mental en niños y jóvenes</a></li><li><a href="proyecto-de-vida.html">Proyecto de vida</a></li><li><a href="pantallas.html">Pantallas y redes</a></li><li><a href="convivencia-escolar.html">Vida escolar</a></li><li><a href="adicciones.html">Adicciones</a></li><li><a href="pobreza-infantil.html">Pobreza infantil</a></li><li><a href="seguridad-barrio.html">Seguridad en el barrio</a></li><li><a href="reinsercion.html">Reinserción</a></li></ul></nav>
-  <nav class="indice" aria-label="En este desafío"><p>En este desafío</p><ol>
-    <li><a href="#p1">Lo que está pasando</a></li>
-    <li><a href="#p2">Por qué también es asunto tuyo</a></li>
-    <li><a href="#p3">Cómo hacerse cargo</a></li>
-    <li><a href="#p7">Organizaciones que trabajan en esto</a></li>
-    <li><a href="#p4">Lo que muestra la evidencia</a></li>
-    <li><a href="#p5">Lo que todavía no sabemos</a></li>
-    <li><a href="#p6">Para profundizar</a></li>
-  </ol></nav>
-
-  <section class="parte" id="p1">
-    <h2><span class="n">1</span>Lo que está pasando</h2>
-    <p>La adolescencia es la edad de las primeras veces, y la mayoría pasa por ella sin que ninguna termine mal. También es una edad en que un error puede pesar más. La parte del cerebro que planifica y mide consecuencias es la última en madurar, y termina de hacerlo después de los veinte años.<sup><a href="#n1">1</a></sup> Mientras tanto, la mirada de los amigos influye mucho. En un experimento, los adolescentes se arriesgaban más cuando estaban con otros de su edad que cuando estaban solos, y la diferencia era mayor que en los adultos.<sup><a href="#n2">2</a></sup></p>
-    <p>La mayoría está bien. En una encuesta nacional de 2024 a estudiantes de II medio, tres de cada cuatro se declararon felices. Pero el 41,1% dijo que no se considera bueno en nada.<sup><a href="#n3">3</a></sup> A quien piensa eso de sí mismo, un grupo que lo recibe le puede importar más que el riesgo que trae.</p>
-
-    <h3>Alcohol, drogas, vapeo y apuestas</h3>
-    <p>El consumo de alcohol entre los escolares lleva casi veinte años bajando. En 2023, el 22,7% de los estudiantes de 8° básico a IV medio había tomado en el último mes. En 2005 era el 43,3%.<sup><a href="#n4">4</a></sup></p>
-    <div class="grafico" role="img" aria-label="Escolares que tomaron alcohol en el último mes: 43,3% en 2005, 35,6% en 2015 y 22,7% en 2023">
-      <h3>Escolares que tomaron alcohol en el último mes</h3>
-      <div class="barras"><div><b>43,3%</b><span style="height:100%"></span><i>2005</i></div><div><b>35,6%</b><span style="height:82%"></span><i>2015</i></div><div><b>22,7%</b><span style="height:52%"></span><i>2023</i></div></div>
-      <small>Estudiantes de 8° básico a IV medio. Estudio Nacional de Drogas en Población Escolar, SENDA.<sup><a href="#n4">4</a></sup></small>
+<div class="w trio">
+  <div class="resumen">
+    <p class="entrada">En 2023, el 22,7% de los escolares chilenos había tomado alcohol en el último mes. Era la cifra más baja en casi veinte años, y más de la mitad de ellos se había emborrachado. A la misma edad aparecen el vapeador en la mochila, la apuesta en el celular, un pololeo que controla y un conocido del barrio que ofrece dinero. Casi todo llega cuando la opinión de los amigos pesa más que la de la casa.</p>
+    <p class="entrada">En esos momentos importa mucho quién más está cerca. Los jóvenes en riesgo que tienen un mentor, un adulto que no es de su familia y los acompaña con constancia, cometen menos delitos y consumen menos drogas que quienes no lo tienen. Ese adulto puede ser un entrenador, una profesora, el papá de un amigo o la vecina que los conoce desde chicos. Tú también te cruzas con alguno de ellos, en un asado, en la cancha o en tu barrio.</p>
+    <p class="ir"><a href="#p3"><span class="ir-txt"><em>Esto me importa.</em><b>¿Qué puedo hacer?</b></span><span class="ir-flecha" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 5v14M6 13l6 6 6-6"/></svg></span></a></p>
+  </div>
+  <section class="parte tuyo" id="p2">
+    <h2>Por qué también es asunto tuyo</h2>
+    <div class="col">
+    <p>A esa edad los hijos empiezan a vivir lejos de la mirada de sus padres, y lo que les pasa depende también de los otros adultos que encuentran en el camino. El primer trago lo sirve alguien, en una fiesta o en un asado donde había más gente mirando. La apuesta aparece en un celular que todos en la mesa vieron encendido. El pololeo que controla lo nota primero una amiga, y a veces la mamá de esa amiga. Al niño que empieza a pasar recados lo invita un conocido de la plaza, en una cuadra donde varios vecinos saben su nombre. En cada una de esas escenas hay un adulto que no es el papá ni la mamá y que igual puede decir algo, hacer una pregunta u ofrecer otra cosa. Esos jóvenes van a ser los compañeros de tus hijos, los vecinos de tu barrio y quienes trabajen contigo. Lo que los adultos de hoy hagamos por el hijo de otro es lo mismo que esperamos que alguien haga por el nuestro.</p>
     </div>
-    <p>El promedio esconde otras señales. Más de la mitad de los escolares que toman se emborrachó en el último mes, y en 8° básico y I medio el consumo volvió a subir.<sup><a href="#n5">5</a></sup> Las mujeres ya toman más que los hombres.<sup><a href="#n6">6</a></sup> Casi un tercio dice que le sería fácil comprar alcohol, aunque la venta a menores está prohibida.<sup><a href="#n7">7</a></sup> La mayoría lo probó antes de los 15 años, y esa edad casi no ha cambiado en dos décadas.<sup><a href="#n8">8</a></sup></p>
-    <p>La marihuana bajó a casi la mitad desde 2015. Lo que crece son los tranquilizantes sin receta: los tomó el 10,3% de los escolares en el último año, la cifra más alta de la serie.<sup><a href="#n9">9</a></sup></p>
-    <p>El consumo tampoco tiene un solo perfil social. El alcohol es más frecuente en los colegios particulares pagados, y la marihuana, la cocaína y la pasta base, en los públicos.<sup><a href="#n10">10</a></sup> Entre los jóvenes de 15 a 29 años pasa algo parecido con el alcohol: toman más los de mayores ingresos.<sup><a href="#n11">11</a></sup></p>
-    <aside class="puerta"><p>Cuando el consumo ya se transformó en un problema, lo que se necesita es tratamiento, y apoyo para toda la familia.</p><a href="adicciones.html" data-desafio="adicciones">Ver Adicciones <i aria-hidden="true">›</i></a></aside>
-    <p>El cigarrillo casi desapareció de los colegios, y el vapeador ocupó parte de su lugar. Uno de cada tres estudiantes de 13 a 15 años ya ha vapeado, y el 14,8% lo hizo con nicotina en el último mes.<sup><a href="#n12">12</a></sup> Varios estudios que siguieron a jóvenes que nunca habían fumado encontraron que quienes vapeaban empezaban después a fumar cigarrillos con más frecuencia, 30,4% frente a 7,9%.<sup><a href="#n13">13</a></sup></p>
-    <p>Las apuestas llegaron por el celular. El 11% de los adolescentes de 12 a 17 años apostó en línea en el último año, y los escolares que apuestan empezaron en promedio a los 15,5 años.<sup><a href="#n14">14</a></sup> La mitad de ellos lo hace para ganar dinero y un tercio, por aburrimiento.<sup><a href="#n15">15</a></sup> En otro sondeo, casi la mitad de los jóvenes que juegan en línea dijo que lo hace para escapar de sus problemas.<sup><a href="#n16">16</a></sup> Detrás de una apuesta o de una pastilla puede haber una tristeza que nadie ha notado, y por eso sirve preguntar cómo está antes de retar.</p>
-
-    <h3>Relaciones sanas y violencia en el pololeo</h3>
-    <p>En el primer pololeo se aprende qué se puede esperar de otra persona. Uno de cada cuatro jóvenes con pareja dice que su pareja actual lo controla o lo maltrata de alguna forma.<sup><a href="#n17">17</a></sup> Entre los más jóvenes, de 15 a 19 años, la proporción subió de 18,4% a 27,7% en solo tres años.<sup><a href="#n18">18</a></sup></p>
-    <div class="grafico" role="img" aria-label="Jóvenes de 15 a 19 años con pareja que viven prácticas de control o abuso: 18,4% en 2022 y 27,7% en 2025">
-      <h3>Jóvenes de 15 a 19 años con pareja que viven control o abuso en la relación</h3>
-      <div class="barras dos"><div><b>18,4%</b><span style="height:66%"></span><i>2022</i></div><div><b>27,7%</b><span style="height:100%"></span><i>2025</i></div></div>
-      <small>Encuesta Nacional de Juventudes, INJUV.<sup><a href="#n18">18</a></sup></small>
-    </div>
-    <p>Suele empezar con gestos que parecen cariño: pedir la clave «porque no tenemos nada que esconder», revisar el celular, opinar sobre la ropa, alejar de a poco a los amigos. La mitad de los jóvenes cree que los celos son una prueba de amor.<sup><a href="#n19">19</a></sup> Y uno de cada diez adolescentes de 15 a 19 años está de acuerdo con que a veces hay actitudes de las mujeres que justifican la violencia de su pareja.<sup><a href="#n20">20</a></sup></p>
-    <p>Los hombres declaran control más que las mujeres, 32% frente a 19,3%, aunque la encuesta no mide la gravedad de lo vivido.<sup><a href="#n21">21</a></sup> La medición de 2022 preguntó por tipos de violencia. La psicológica fue la más común, con 14,4%, seguida por la física, con 7,2%.<sup><a href="#n22">22</a></sup></p>
-    <p>Los adultos suelen ser los últimos en saberlo. Una revisión de 19 estudios de varios países encontró que los adolescentes que viven violencia en su pololeo se lo cuentan sobre todo a sus amigos.<sup><a href="#n23">23</a></sup> Una parte de esa violencia pasa por la pantalla: tres de cada diez jóvenes vivieron alguna forma de violencia digital en el último año.<sup><a href="#n24">24</a></sup> Desde 2024, difundir imágenes íntimas sin consentimiento es delito en Chile.<sup><a href="#n25">25</a></sup></p>
-    <aside class="puerta"><p>Pedir fotos, exigir claves o amenazar con mostrar una imagen pasa por el celular, donde los adultos llegan tarde.</p><a href="pantallas.html" data-desafio="pantallas">Ver Pantallas y redes <i aria-hidden="true">›</i></a></aside>
-
-    <h3>Niños y jóvenes reclutados por el delito</h3>
-    <p>Entre 2015 y 2025, los adolescentes que entran al sistema penal bajaron un 20%. De los que cometen un delito, dos de cada tres dejan de hacerlo antes de ser adultos.<sup><a href="#n26">26</a></sup> El problema se concentra en pocos: uno de cada diez comete el 43% de los delitos.<sup><a href="#n27">27</a></sup> Lo que sí creció es su presencia en causas de crimen organizado, que casi se duplicó entre 2021 y 2024.<sup><a href="#n28">28</a></sup> También hay adolescentes que mueren. En 2024 fueron asesinados 76 niños y adolescentes, y en 2025, 52.<sup><a href="#n29">29</a></sup></p>
-    <p>La investigación más completa hecha en Chile, de la Universidad Católica, corrige una imagen frecuente. Solo el 3% de los jóvenes entrevistados cometió su primer delito con una banda. La mitad lo hizo con amigos del barrio y uno de cada cinco, con familiares, en promedio a los 11 años.<sup><a href="#n30">30</a></sup> Siete de cada diez habían visto delinquir a parientes o vecinos.<sup><a href="#n31">31</a></sup> Se empieza mirando, en la plaza, la cancha o la feria, a horas en que no hay adultos cerca. Muchos se suman para no quedar fuera del grupo.<sup><a href="#n32">32</a></sup></p>
-    <p>La pobreza está muy presente en esta historia. El delito ofrece lo que falta en otra parte: dinero, a veces para ayudar en la casa, un grupo al que pertenecer y protección.<sup><a href="#n33">33</a></sup> El 82% de los jóvenes entrevistados no terminó la enseñanza media, y muchos pasaron por residencias de protección.<sup><a href="#n34">34</a></sup> La entrada más común es vender droga en pequeñas cantidades. Después los adultos les piden vigilar un lugar, guardar un arma o llevar un recado.<sup><a href="#n35">35</a></sup> Los adolescentes imputados por crimen organizado viven casi siempre en comunas de bajos ingresos, con hacinamiento y colegios con malos resultados.<sup><a href="#n36">36</a></sup> En el quinto de hogares con menos ingresos, el 21,8% de los jóvenes no estudia ni trabaja. En el de más ingresos, el 6%.<sup><a href="#n37">37</a></sup></p>
-    <aside class="puerta"><p>La primera desventaja de muchos de estos jóvenes empezó años antes, en una casa donde faltaba lo básico.</p><a href="pobreza-infantil.html" data-desafio="pobreza-infantil">Ver Pobreza infantil <i aria-hidden="true">›</i></a></aside>
-    <aside class="puerta"><p>Un oficio, un primer trabajo o alguien que abre una puerta pueden llegar antes que la otra oferta.</p><a href="proyecto-de-vida.html" data-desafio="proyecto-de-vida">Ver Proyecto de vida <i aria-hidden="true">›</i></a></aside>
-    <aside class="puerta"><p>Quienes ya cumplen una condena necesitan volver a estudiar, aprender un oficio y que alguien los reciba al salir.</p><a href="reinsercion.html" data-desafio="reinsercion">Ver Reinserción <i aria-hidden="true">›</i></a></aside>
   </section>
 </div>
 
-<section class="parte tuyo" id="p2">
-  <div class="col">
-    <h2><span class="n">2</span>Por qué también es asunto tuyo</h2>
-    <p>A esa edad los hijos empiezan a vivir lejos de la mirada de sus padres, y lo que les pasa depende también de los otros adultos que encuentran en el camino. El primer trago lo sirve alguien, en una fiesta o en un asado donde había más gente mirando. La apuesta aparece en un celular que todos en la mesa vieron encendido. El pololeo que controla lo nota primero una amiga, y a veces la mamá de esa amiga. Al niño que empieza a pasar recados lo invita un conocido de la plaza, en una cuadra donde varios vecinos saben su nombre. En cada una de esas escenas hay un adulto que no es el papá ni la mamá y que igual puede decir algo, hacer una pregunta u ofrecer otra cosa. Esos jóvenes van a ser los compañeros de tus hijos, los vecinos de tu barrio y quienes trabajen contigo. Lo que los adultos de hoy hagamos por el hijo de otro es lo mismo que esperamos que alguien haga por el nuestro.</p>
-  </div>
-</section>
+<nav class="puertas w" aria-label="Las dos partes de este desafío">
+  <a href="#p3"><b>Lo que puedes hacer tú</b><span>Tres acciones y las organizaciones que ya trabajan en esto. 4 minutos de lectura.</span></a>
+  <a href="#p1"><b>El desafío en profundidad</b><span>Lo que está pasando, la evidencia y dónde seguir leyendo. 9 minutos de lectura.</span></a>
+</nav>
 
-<div class="col">
-  <section class="parte" id="p3">
-    <h2><span class="n">3</span>Cómo hacerse cargo</h2>
-    <p>Las charlas que asustan y los consejos sueltos cambian poco. Lo que muestra resultados es más concreto. La primera acción empieza en tu casa, este fin de semana. La segunda se hace con otros apoderados y profesores. La tercera acompaña durante un año a un joven que no tiene un adulto cerca.</p>
+<div id="parte1">
+  <section class="parte w" id="p3">
+    <div class="cabeza"><h2>Cómo hacerse cargo</h2><div><p>Las charlas que asustan y los consejos sueltos cambian poco. Lo que muestra resultados es más concreto. La primera acción empieza en tu casa, este fin de semana. La segunda se hace con otros apoderados y profesores. La tercera acompaña durante un año a un joven que no tiene un adulto cerca.</p></div></div>
     <div class="circulos">
       <div class="circulo" id="hacer-1">
         <p class="donde">En tu casa y en cada celebración</p>
         <h3>No darles alcohol a los menores de edad, ni siquiera en la casa, y saber dónde y con quién están</h3>
-        <p>Mucha gente cree que enseñar a tomar en la casa protege. Un estudio australiano siguió a casi dos mil familias durante seis años y encontró lo contrario: los adolescentes que recibían alcohol solo de sus padres tenían dos veces y media más probabilidades de emborracharse después que quienes no lo recibían de nadie.<sup><a href="#n38">38</a></sup> Vale para tus hijos y para sus amigos, en un cumpleaños o en un asado.</p>
-        <p>Conversa la regla antes de la fiesta y explica por qué. Ponte de acuerdo con los papás de sus amigos, porque es más fácil de cumplir si es la misma en todas las casas. Pregunta dónde va a estar, con quién y cómo vuelve, y ofrece ir a buscarlo a cualquier hora, sin retos en el auto. En Chile, el 23,2% de los escolares cuyos padres saben dónde están había consumido marihuana en el último año, frente al 40,4% de los demás.<sup><a href="#n39">39</a></sup> El efecto de saber es pequeño y depende de que el hijo quiera contar,<sup><a href="#n40">40</a></sup> así que ayuda más la confianza que revisar el celular. Aprovecha de preguntar cómo lo trata su pareja y si ha visto a alguien apostar.</p>
+        <p>Mucha gente cree que enseñar a tomar en la casa protege. Un estudio australiano siguió a casi dos mil familias durante seis años y encontró lo contrario: los adolescentes que recibían alcohol solo de sus padres tenían dos veces y media más probabilidades de emborracharse después que quienes no lo recibían de nadie.<sup><a href="#n1">1</a></sup> Vale para tus hijos y para sus amigos, en un cumpleaños o en un asado.</p>
+        <details><summary>Cómo hacerlo, paso a paso</summary>
+        <p>Conversa la regla antes de la fiesta y explica por qué. Ponte de acuerdo con los papás de sus amigos, porque es más fácil de cumplir si es la misma en todas las casas. Pregunta dónde va a estar, con quién y cómo vuelve, y ofrece ir a buscarlo a cualquier hora, sin retos en el auto. En Chile, el 23,2% de los escolares cuyos padres saben dónde están había consumido marihuana en el último año, frente al 40,4% de los demás.<sup><a href="#n2">2</a></sup> El efecto de saber es pequeño y depende de que el hijo quiera contar,<sup><a href="#n3">3</a></sup> así que ayuda más la confianza que revisar el celular. Aprovecha de preguntar cómo lo trata su pareja y si ha visto a alguien apostar.</p>
+        </details>
       </div>
       <div class="circulo" id="hacer-2">
         <p class="donde">Con otros, en el colegio</p>
         <h3>Proponer en el colegio un programa de prevención con evidencia</h3>
-        <p>Los programas que enseñan a manejar emociones, a decir que no y a resistir la presión del grupo previenen más que la charla anual. El efecto es pequeño, y alcanza a todo un curso.<sup><a href="#n41">41</a></sup></p>
-        <p>Si eres apoderado o profesor, parte por preguntar al encargado de convivencia qué se hace hoy. Lleva después una propuesta al centro de padres o al consejo escolar. SENDA tiene uno en línea para todos los cursos, el Continuo Preventivo, que aplican los propios profesores en la sala,<sup><a href="#n42">42</a></sup> y otro más intenso, PrePARA2, en las comunas donde trabaja.<sup><a href="#n43">43</a></sup> Pregunta por ellos en la oficina SENDA Previene de tu municipalidad. Para el pololeo, los programas escolares bajan cerca de 22% la probabilidad de violencia física o sexual.<sup><a href="#n44">44</a></sup> En Chile, la Universidad Autónoma publicó uno gratuito para la enseñanza media, probado en colegios del país, que cabe en las horas de Orientación.<sup><a href="#n45">45</a></sup> Pide que dure más de una sesión y que alguien quede a cargo de repetirlo el año siguiente.</p>
+        <p>Los programas que enseñan a manejar emociones, a decir que no y a resistir la presión del grupo previenen más que la charla anual. El efecto es pequeño, y alcanza a todo un curso.<sup><a href="#n4">4</a></sup></p>
+        <details><summary>Cómo hacerlo, paso a paso</summary>
+        <p>Si eres apoderado o profesor, parte por preguntar al encargado de convivencia qué se hace hoy. Lleva después una propuesta al centro de padres o al consejo escolar. SENDA tiene uno en línea para todos los cursos, el Continuo Preventivo, que aplican los propios profesores en la sala,<sup><a href="#n5">5</a></sup> y otro más intenso, PrePARA2, en las comunas donde trabaja.<sup><a href="#n6">6</a></sup> Pregunta por ellos en la oficina SENDA Previene de tu municipalidad. Para el pololeo, los programas escolares bajan cerca de 22% la probabilidad de violencia física o sexual.<sup><a href="#n7">7</a></sup> En Chile, la Universidad Autónoma publicó uno gratuito para la enseñanza media, probado en colegios del país, que cabe en las horas de Orientación.<sup><a href="#n8">8</a></sup> Pide que dure más de una sesión y que alguien quede a cargo de repetirlo el año siguiente.</p>
+        </details>
       </div>
       <div class="circulo" id="hacer-3">
         <p class="donde">Con regularidad, durante al menos un año</p>
         <h3>Ser mentor o tutor de un joven que no tiene a un adulto cerca</h3>
-        <p>Una revisión de 46 estudios con jóvenes en riesgo encontró que quienes tuvieron un mentor cometieron menos delitos, fueron menos agresivos y consumieron menos drogas. La diferencia es modesta, y crece cuando el mentor escucha, apoya y habla por el joven donde hace falta.<sup><a href="#n46">46</a></sup> La condición es la constancia: las relaciones de un año o más son las que mejor resultan.<sup><a href="#n47">47</a></sup></p>
-        <p>En Santiago, la Fundación Sembrar Futuro forma a tutores para niños y jóvenes que viven en residencias de protección.<sup><a href="#n48">48</a></sup> La Fundación Wenüy arma equipos que visitan residencias los fines de semana y suele abrir su convocatoria en marzo,<sup><a href="#n49">49</a></sup> y la Fundación Abrázame también prepara voluntarios.<sup><a href="#n50">50</a></sup> Pregunta cuánto dura la formación, quién te acompaña y qué pasa si un mes no puedes ir. Es normal que te pidan antecedentes y una entrevista, para cuidar a los niños. Entra solo si puedes quedarte: si se corta a los pocos meses, el joven pierde a otra persona. Si ya entrenas un equipo o diriges un taller, puedes hacer algo parecido con el que siempre llega temprano y se queda hasta el final.</p>
+        <p>Una revisión de 46 estudios con jóvenes en riesgo encontró que quienes tuvieron un mentor cometieron menos delitos, fueron menos agresivos y consumieron menos drogas. La diferencia es modesta, y crece cuando el mentor escucha, apoya y habla por el joven donde hace falta.<sup><a href="#n9">9</a></sup> La condición es la constancia: las relaciones de un año o más son las que mejor resultan.<sup><a href="#n10">10</a></sup></p>
+        <details><summary>Cómo hacerlo, paso a paso</summary>
+        <p>En Santiago, la Fundación Sembrar Futuro forma a tutores para niños y jóvenes que viven en residencias de protección.<sup><a href="#n11">11</a></sup> La Fundación Wenüy arma equipos que visitan residencias los fines de semana y suele abrir su convocatoria en marzo,<sup><a href="#n12">12</a></sup> y la Fundación Abrázame también prepara voluntarios.<sup><a href="#n13">13</a></sup> Pregunta cuánto dura la formación, quién te acompaña y qué pasa si un mes no puedes ir. Es normal que te pidan antecedentes y una entrevista, para cuidar a los niños. Entra solo si puedes quedarte: si se corta a los pocos meses, el joven pierde a otra persona. Si ya entrenas un equipo o diriges un taller, puedes hacer algo parecido con el que siempre llega temprano y se queda hasta el final.</p>
+        </details>
       </div>
     </div>
   </section>
 
-  <section class="parte" id="p7">
-    <h2><span class="n">4</span>Organizaciones que trabajan en esto</h2>
-    <p>Hay personas que ya están trabajando en esto. Conoce lo que hacen y, si quieres hacer más, súmate.</p>
+  <section class="parte banda arena" id="p7"><div class="w">
+    <div class="cabeza"><h2>Organizaciones que trabajan en esto</h2><p>Hay personas que ya están trabajando en esto. Conoce lo que hacen y, si quieres hacer más, súmate.</p></div>
     <div class="orgs">
       <a href="https://www.fsancarlos.cl"><img src="https://www.google.com/s2/favicons?domain=fsancarlos.cl&sz=64" alt=""><div><h3>Fundación San Carlos de Maipo</h3><p>Trae a Chile programas de prevención ya probados, como Comunidades que se Cuidan, que organiza a una comuna completa.</p><span>fsancarlos.cl</span></div></a>
       <a href="https://parentesis.cl"><img src="https://www.google.com/s2/favicons?domain=parentesis.cl&sz=64" alt=""><div><h3>Fundación Paréntesis</h3><p>Del Hogar de Cristo. Acompaña a personas con consumo problemático de alcohol, drogas, juego y tecnología, también adolescentes.</p><span>parentesis.cl</span></div></a>
@@ -276,113 +83,162 @@ blockquote footer{font:500 14px/1.45 var(--f-ui); color:var(--gris)}
       <a href="https://www.tdesperanza.cl"><img src="https://www.google.com/s2/favicons?domain=tdesperanza.cl&sz=64" alt=""><div><h3>Fundación Tierra de Esperanza</h3><p>Tratamiento de alcohol y drogas para adolescentes y apoyo a jóvenes en justicia juvenil, en varias regiones.</p><span>tdesperanza.cl</span></div></a>
     </div>
     <a class="buscar-orgs" href="../organizaciones.html?area=ninez&amp;desde=riesgos-adolescencia"><div><b>Busca organizaciones cerca de ti</b><span>Más de 17 mil organizaciones de todo Chile, por región, comuna y causa.</span></div><i aria-hidden="true">›</i></a>
+  </div></section>
+  <a class="sigue" href="#p1"><div class="w"><b>El desafío en profundidad</b><span>Lo que está pasando, la evidencia y dónde seguir leyendo. 9 minutos de lectura.</span></div></a>
+</div>
+
+<div id="parte2">
+  <section class="parte w" id="p1">
+    <h2>Lo que está pasando</h2>
+    <div class="fila uno"><div class="lee">
+    <p>La adolescencia es la edad de las primeras veces, y la mayoría pasa por ella sin que ninguna termine mal. También es una edad en que un error puede pesar más. La parte del cerebro que planifica y mide consecuencias es la última en madurar, y termina de hacerlo después de los veinte años.<sup><a href="#n14">14</a></sup> Mientras tanto, la mirada de los amigos influye mucho. En un experimento, los adolescentes se arriesgaban más cuando estaban con otros de su edad que cuando estaban solos, y la diferencia era mayor que en los adultos.<sup><a href="#n15">15</a></sup></p>
+    <p>La mayoría está bien. En una encuesta nacional de 2024 a estudiantes de II medio, tres de cada cuatro se declararon felices. Pero el 41,1% dijo que no se considera bueno en nada.<sup><a href="#n16">16</a></sup> A quien piensa eso de sí mismo, un grupo que lo recibe le puede importar más que el riesgo que trae.</p>
+    </div><div class="lado"><div class="cien" role="img" aria-label="41 de cada 100"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    <p class="cien-t">El 41,1% de los estudiantes de segundo medio dijo que no se considera bueno en nada.<sup><a href="#n16">16</a></sup></p></div></div>
+    <details class="cap"><summary><h3>Alcohol, drogas, vapeo y apuestas</h3><p>En 2023, el 22,7% de los escolares había tomado alcohol en el último mes. En 2005 era el 43,3%.</p><b>22,7%</b></summary>
+      <div class="fila"><div class="lee">
+        <p>El consumo de alcohol entre los escolares lleva casi veinte años bajando. En 2023, el 22,7% de los estudiantes de 8° básico a IV medio había tomado en el último mes. En 2005 era el 43,3%.<sup><a href="#n17">17</a></sup></p>
+    
+    <p>El promedio esconde otras señales. Más de la mitad de los escolares que toman se emborrachó en el último mes, y en 8° básico y I medio el consumo volvió a subir.<sup><a href="#n18">18</a></sup> Las mujeres ya toman más que los hombres.<sup><a href="#n19">19</a></sup> Casi un tercio dice que le sería fácil comprar alcohol, aunque la venta a menores está prohibida.<sup><a href="#n20">20</a></sup> La mayoría lo probó antes de los 15 años, y esa edad casi no ha cambiado en dos décadas.<sup><a href="#n21">21</a></sup></p>
+    <p>La marihuana bajó a casi la mitad desde 2015. Lo que crece son los tranquilizantes sin receta: los tomó el 10,3% de los escolares en el último año, la cifra más alta de la serie.<sup><a href="#n22">22</a></sup></p>
+    <p>El consumo tampoco tiene un solo perfil social. El alcohol es más frecuente en los colegios particulares pagados, y la marihuana, la cocaína y la pasta base, en los públicos.<sup><a href="#n23">23</a></sup> Entre los jóvenes de 15 a 29 años pasa algo parecido con el alcohol: toman más los de mayores ingresos.<sup><a href="#n24">24</a></sup></p>
+    
+    <p>El cigarrillo casi desapareció de los colegios, y el vapeador ocupó parte de su lugar. Uno de cada tres estudiantes de 13 a 15 años ya ha vapeado, y el 14,8% lo hizo con nicotina en el último mes.<sup><a href="#n25">25</a></sup> Varios estudios que siguieron a jóvenes que nunca habían fumado encontraron que quienes vapeaban empezaban después a fumar cigarrillos con más frecuencia, 30,4% frente a 7,9%.<sup><a href="#n26">26</a></sup></p>
+    <p>Las apuestas llegaron por el celular. El 11% de los adolescentes de 12 a 17 años apostó en línea en el último año, y los escolares que apuestan empezaron en promedio a los 15,5 años.<sup><a href="#n27">27</a></sup> La mitad de ellos lo hace para ganar dinero y un tercio, por aburrimiento.<sup><a href="#n28">28</a></sup> En otro sondeo, casi la mitad de los jóvenes que juegan en línea dijo que lo hace para escapar de sus problemas.<sup><a href="#n29">29</a></sup> Detrás de una apuesta o de una pastilla puede haber una tristeza que nadie ha notado, y por eso sirve preguntar cómo está antes de retar.</p>
+      </div><div class="lado"><div class="grafico" role="img" aria-label="Escolares que tomaron alcohol en el último mes: 43,3% en 2005, 35,6% en 2015 y 22,7% en 2023">
+      <h3>Escolares que tomaron alcohol en el último mes</h3>
+      <div class="barras"><div style="--v:100"><b>43,3%</b><span></span><i>2005</i></div><div style="--v:82"><b>35,6%</b><span></span><i>2015</i></div><div style="--v:52"><b>22,7%</b><span></span><i>2023</i></div></div>
+      <small>Estudiantes de 8° básico a IV medio. Estudio Nacional de Drogas en Población Escolar, SENDA.<sup><a href="#n17">17</a></sup></small>
+    </div>
+        <aside class="puerta"><p>Cuando el consumo ya se transformó en un problema, lo que se necesita es tratamiento, y apoyo para toda la familia.</p><a href="adicciones.html" data-desafio="adicciones">Ver Adicciones <i aria-hidden="true">›</i></a></aside></div></div>
+    </details>
+    <details class="cap"><summary><h3>Relaciones sanas y violencia en el pololeo</h3><p>Uno de cada cuatro jóvenes con pareja dice que su pareja lo controla o lo maltrata de alguna forma.</p><b>1 de 4</b></summary>
+      <div class="fila"><div class="lee">
+        <p>En el primer pololeo se aprende qué se puede esperar de otra persona. Uno de cada cuatro jóvenes con pareja dice que su pareja actual lo controla o lo maltrata de alguna forma.<sup><a href="#n30">30</a></sup> Entre los más jóvenes, de 15 a 19 años, la proporción subió de 18,4% a 27,7% en solo tres años.<sup><a href="#n31">31</a></sup></p>
+    
+    <p>Suele empezar con gestos que parecen cariño: pedir la clave «porque no tenemos nada que esconder», revisar el celular, opinar sobre la ropa, alejar de a poco a los amigos. La mitad de los jóvenes cree que los celos son una prueba de amor.<sup><a href="#n32">32</a></sup> Y uno de cada diez adolescentes de 15 a 19 años está de acuerdo con que a veces hay actitudes de las mujeres que justifican la violencia de su pareja.<sup><a href="#n33">33</a></sup></p>
+    <p>Los hombres declaran control más que las mujeres, 32% frente a 19,3%, aunque la encuesta no mide la gravedad de lo vivido.<sup><a href="#n34">34</a></sup> La medición de 2022 preguntó por tipos de violencia. La psicológica fue la más común, con 14,4%, seguida por la física, con 7,2%.<sup><a href="#n35">35</a></sup></p>
+    <p>Los adultos suelen ser los últimos en saberlo. Una revisión de 19 estudios de varios países encontró que los adolescentes que viven violencia en su pololeo se lo cuentan sobre todo a sus amigos.<sup><a href="#n36">36</a></sup> Una parte de esa violencia pasa por la pantalla: tres de cada diez jóvenes vivieron alguna forma de violencia digital en el último año.<sup><a href="#n37">37</a></sup> Desde 2024, difundir imágenes íntimas sin consentimiento es delito en Chile.<sup><a href="#n38">38</a></sup></p>
+      </div><div class="lado"><div class="grafico" role="img" aria-label="Jóvenes de 15 a 19 años con pareja que viven prácticas de control o abuso: 18,4% en 2022 y 27,7% en 2025">
+      <h3>Jóvenes de 15 a 19 años con pareja que viven control o abuso en la relación</h3>
+      <div class="barras dos"><div style="--v:66"><b>18,4%</b><span></span><i>2022</i></div><div style="--v:100"><b>27,7%</b><span></span><i>2025</i></div></div>
+      <small>Encuesta Nacional de Juventudes, INJUV.<sup><a href="#n31">31</a></sup></small>
+    </div>
+        <aside class="puerta"><p>Pedir fotos, exigir claves o amenazar con mostrar una imagen pasa por el celular, donde los adultos llegan tarde.</p><a href="pantallas.html" data-desafio="pantallas">Ver Pantallas y redes <i aria-hidden="true">›</i></a></aside></div></div>
+    </details>
+    <details class="cap"><summary><h3>Niños y jóvenes reclutados por el delito</h3><p>De los adolescentes que cometen un delito, dos de cada tres dejan de hacerlo antes de ser adultos.</p><b>2 de 3</b></summary>
+      <div class="fila"><div class="lee">
+        <p>Entre 2015 y 2025, los adolescentes que entran al sistema penal bajaron un 20%. De los que cometen un delito, dos de cada tres dejan de hacerlo antes de ser adultos.<sup><a href="#n39">39</a></sup> El problema se concentra en pocos: uno de cada diez comete el 43% de los delitos.<sup><a href="#n40">40</a></sup> Lo que sí creció es su presencia en causas de crimen organizado, que casi se duplicó entre 2021 y 2024.<sup><a href="#n41">41</a></sup> También hay adolescentes que mueren. En 2024 fueron asesinados 76 niños y adolescentes, y en 2025, 52.<sup><a href="#n42">42</a></sup></p>
+    <p>La investigación más completa hecha en Chile, de la Universidad Católica, corrige una imagen frecuente. Solo el 3% de los jóvenes entrevistados cometió su primer delito con una banda. La mitad lo hizo con amigos del barrio y uno de cada cinco, con familiares, en promedio a los 11 años.<sup><a href="#n43">43</a></sup> Siete de cada diez habían visto delinquir a parientes o vecinos.<sup><a href="#n44">44</a></sup> Se empieza mirando, en la plaza, la cancha o la feria, a horas en que no hay adultos cerca. Muchos se suman para no quedar fuera del grupo.<sup><a href="#n45">45</a></sup></p>
+    <p>La pobreza está muy presente en esta historia. El delito ofrece lo que falta en otra parte: dinero, a veces para ayudar en la casa, un grupo al que pertenecer y protección.<sup><a href="#n46">46</a></sup> El 82% de los jóvenes entrevistados no terminó la enseñanza media, y muchos pasaron por residencias de protección.<sup><a href="#n47">47</a></sup> La entrada más común es vender droga en pequeñas cantidades. Después los adultos les piden vigilar un lugar, guardar un arma o llevar un recado.<sup><a href="#n48">48</a></sup> Los adolescentes imputados por crimen organizado viven casi siempre en comunas de bajos ingresos, con hacinamiento y colegios con malos resultados.<sup><a href="#n49">49</a></sup> En el quinto de hogares con menos ingresos, el 21,8% de los jóvenes no estudia ni trabaja. En el de más ingresos, el 6%.<sup><a href="#n50">50</a></sup></p>
+      </div><div class="lado"><aside class="puerta"><p>La primera desventaja de muchos de estos jóvenes empezó años antes, en una casa donde faltaba lo básico.</p><a href="pobreza-infantil.html" data-desafio="pobreza-infantil">Ver Pobreza infantil <i aria-hidden="true">›</i></a></aside>
+        <aside class="puerta"><p>Un oficio, un primer trabajo o alguien que abre una puerta pueden llegar antes que la otra oferta.</p><a href="proyecto-de-vida.html" data-desafio="proyecto-de-vida">Ver Proyecto de vida <i aria-hidden="true">›</i></a></aside>
+        <aside class="puerta"><p>Quienes ya cumplen una condena necesitan volver a estudiar, aprender un oficio y que alguien los reciba al salir.</p><a href="reinsercion.html" data-desafio="reinsercion">Ver Reinserción <i aria-hidden="true">›</i></a></aside></div></div>
+    </details>
   </section>
 
-  <div class="ayuda">
-    <p><b>Si te preocupa el consumo de alcohol o drogas de un adolescente:</b> Fono Drogas y Alcohol de SENDA, 1412 (gratis). <b>Si alguien vive violencia en su pololeo:</b> Fono 1455 de orientación en violencias de género (gratis y confidencial); en una emergencia, Carabineros 133. <b>Si las apuestas se volvieron un problema:</b> Jugadores Anónimos Chile, +56 9 8342 9868 (24 horas). <b>Si un niño o adolescente está siendo usado para cometer delitos:</b> Fono Niños de Carabineros, 147. <b>Si un joven está pasando por un momento difícil:</b> línea de prevención del suicidio, *4141.</p>
-  </div>
-
-  <section class="parte" id="p4">
-    <h2><span class="n">5</span>Lo que muestra la evidencia</h2>
-    <h3>Dar alcohol en la casa se asocia a más riesgo</h3>
-    <p>El estudio australiano no está solo. Una revisión de siete investigaciones que siguieron a niños y adolescentes en el tiempo encontró que quienes recibieron alcohol de sus padres tenían el doble de probabilidades de tomar en exceso más adelante. Los autores advierten que no se puede asegurar que una cosa cause la otra.<sup><a href="#n51">51</a></sup> Tampoco encontraron que darlo protegiera.</p>
-    <h3>Saber dónde están acompaña un menor consumo</h3>
-    <p>En 2024 respondieron una encuesta nacional 135 mil estudiantes de II medio. Los que tenían menos supervisión de sus padres tomaban más alcohol y consumían más marihuana.<sup><a href="#n52">52</a></sup> Es una asociación, y también puede ocurrir que un joven que consume cuente menos.</p>
-    <h3>La prevención que empieza temprano dura más</h3>
-    <p>En el Juego del Buen Comportamiento, los profesores de 1° y 2° básico premian a los equipos que logran trabajar en orden. Catorce años después, los hombres que habían participado, sobre todo los que eran más agresivos de niños, tenían menos problemas de drogas y alcohol.<sup><a href="#n53">53</a></sup></p>
-    <h3>Una comuna completa puede organizarse</h3>
-    <p>En Comunidades que se Cuidan, los vecinos miden los riesgos de sus jóvenes y eligen programas ya probados. En un ensayo con 24 pueblos de Estados Unidos, a los 21 años había más jóvenes que nunca habían consumido ni cometido un delito donde se aplicó.<sup><a href="#n54">54</a></sup> En Chile se ha hecho en Lo Espejo.<sup><a href="#n55">55</a></sup></p>
-    <p>El caso más citado es Islandia, donde las borracheras a los 15 y 16 años bajaron de 42% a cerca de 5% con más tiempo en familia, actividades organizadas y horarios de vuelta a casa.<sup><a href="#n56">56</a></sup> Falta demostrar que la baja se deba al plan.<sup><a href="#n57">57</a></sup> Seis comunas de Santiago lo adaptaron desde 2018,<sup><a href="#n58">58</a></sup> y en cuatro de ellas el consumo de alcohol en II medio bajó de 43% a 29%. En esos años también hubo una pandemia.<sup><a href="#n59">59</a></sup></p>
-    <h3>La violencia en el pololeo se puede prevenir</h3>
-    <p>El programa canadiense Fourth R, que se enseña dentro de las clases de salud, bajó la violencia física en el pololeo de 9,8% a 7,4% dos años y medio después.<sup><a href="#n60">60</a></sup> Safe Dates, de diez sesiones, mantenía resultados a los cuatro años.<sup><a href="#n61">61</a></sup> En colegios de Nueva York sirvió algo aún más simple: que los estudiantes marcaran en un plano los lugares donde se sentían inseguros y que hubiera adultos ahí. La violencia sexual entre compañeros bajó entre 32% y 47%.<sup><a href="#n62">62</a></sup></p>
-    <h3>Las apuestas se empiezan a prevenir en la sala</h3>
-    <p>Los programas escolares corrigen creencias falsas sobre el azar, como la de que después de perder mucho toca ganar. Hay indicios de que también se juega menos, pero falta seguirlos por más tiempo.<sup><a href="#n63">63</a></sup></p>
-    <h3>Los mentores ayudan de forma modesta y constante</h3>
-    <p>Setenta estudios con 25 mil jóvenes muestran un efecto positivo en el ánimo, la conducta y el colegio.<sup><a href="#n64">64</a></sup> En cambio, cuando la relación se cortó antes de tres meses, los jóvenes quedaron con menos confianza en sí mismos que al empezar.<sup><a href="#n65">65</a></sup></p>
-    <h3>Un espacio para pensar y un trabajo cambian caminos</h3>
-    <p>En Chicago, un grupo semanal en que los adolescentes conversan con un adulto sobre cómo reaccionan bajo presión redujo casi a la mitad los arrestos por delitos violentos mientras duró.<sup><a href="#n66">66</a></sup> Un trabajo de verano de ocho semanas, con un mentor, los redujo en 43% durante los 16 meses siguientes.<sup><a href="#n67">67</a></sup> En Chile, un programa que trabaja con la familia en su casa bajó en seis puntos la probabilidad de que un adolescente fuera formalizado un año después.<sup><a href="#n68">68</a></sup></p>
-    <h3>El deporte por sí solo no basta</h3>
-    <p>Con datos de más de 130 mil adolescentes, quienes hacen deporte cometen tantos delitos como quienes no.<sup><a href="#n69">69</a></sup> Una cancha abierta ayuda cuando hay un adulto que conoce a los que llegan.</p>
+  <section class="parte w" id="p4">
+    <h2>Lo que muestra la evidencia</h2>
+    <div class="evc">
+      <details><summary><h3>Dar alcohol en la casa se asocia a más riesgo</h3></summary><p>El estudio australiano no está solo. Una revisión de siete investigaciones que siguieron a niños y adolescentes en el tiempo encontró que quienes recibieron alcohol de sus padres tenían el doble de probabilidades de tomar en exceso más adelante. Los autores advierten que no se puede asegurar que una cosa cause la otra.<sup><a href="#n51">51</a></sup> Tampoco encontraron que darlo protegiera.</p></details>
+      <details><summary><h3>Saber dónde están acompaña un menor consumo</h3></summary><p>En 2024 respondieron una encuesta nacional 135 mil estudiantes de II medio. Los que tenían menos supervisión de sus padres tomaban más alcohol y consumían más marihuana.<sup><a href="#n52">52</a></sup> Es una asociación, y también puede ocurrir que un joven que consume cuente menos.</p></details>
+      <details><summary><h3>La prevención que empieza temprano dura más</h3></summary><p>En el Juego del Buen Comportamiento, los profesores de 1° y 2° básico premian a los equipos que logran trabajar en orden. Catorce años después, los hombres que habían participado, sobre todo los que eran más agresivos de niños, tenían menos problemas de drogas y alcohol.<sup><a href="#n53">53</a></sup></p></details>
+      <details><summary><h3>Una comuna completa puede organizarse</h3></summary><p>En Comunidades que se Cuidan, los vecinos miden los riesgos de sus jóvenes y eligen programas ya probados. En un ensayo con 24 pueblos de Estados Unidos, a los 21 años había más jóvenes que nunca habían consumido ni cometido un delito donde se aplicó.<sup><a href="#n54">54</a></sup> En Chile se ha hecho en Lo Espejo.<sup><a href="#n55">55</a></sup></p>
+    <p>El caso más citado es Islandia, donde las borracheras a los 15 y 16 años bajaron de 42% a cerca de 5% con más tiempo en familia, actividades organizadas y horarios de vuelta a casa.<sup><a href="#n56">56</a></sup> Falta demostrar que la baja se deba al plan.<sup><a href="#n57">57</a></sup> Seis comunas de Santiago lo adaptaron desde 2018,<sup><a href="#n58">58</a></sup> y en cuatro de ellas el consumo de alcohol en II medio bajó de 43% a 29%. En esos años también hubo una pandemia.<sup><a href="#n59">59</a></sup></p></details>
+      <details><summary><h3>La violencia en el pololeo se puede prevenir</h3></summary><p>El programa canadiense Fourth R, que se enseña dentro de las clases de salud, bajó la violencia física en el pololeo de 9,8% a 7,4% dos años y medio después.<sup><a href="#n60">60</a></sup> Safe Dates, de diez sesiones, mantenía resultados a los cuatro años.<sup><a href="#n61">61</a></sup> En colegios de Nueva York sirvió algo aún más simple: que los estudiantes marcaran en un plano los lugares donde se sentían inseguros y que hubiera adultos ahí. La violencia sexual entre compañeros bajó entre 32% y 47%.<sup><a href="#n62">62</a></sup></p></details>
+      <details><summary><h3>Las apuestas se empiezan a prevenir en la sala</h3></summary><p>Los programas escolares corrigen creencias falsas sobre el azar, como la de que después de perder mucho toca ganar. Hay indicios de que también se juega menos, pero falta seguirlos por más tiempo.<sup><a href="#n63">63</a></sup></p></details>
+      <details><summary><h3>Los mentores ayudan de forma modesta y constante</h3></summary><p>Setenta estudios con 25 mil jóvenes muestran un efecto positivo en el ánimo, la conducta y el colegio.<sup><a href="#n64">64</a></sup> En cambio, cuando la relación se cortó antes de tres meses, los jóvenes quedaron con menos confianza en sí mismos que al empezar.<sup><a href="#n65">65</a></sup></p></details>
+      <details><summary><h3>Un espacio para pensar y un trabajo cambian caminos</h3></summary><p>En Chicago, un grupo semanal en que los adolescentes conversan con un adulto sobre cómo reaccionan bajo presión redujo casi a la mitad los arrestos por delitos violentos mientras duró.<sup><a href="#n66">66</a></sup> Un trabajo de verano de ocho semanas, con un mentor, los redujo en 43% durante los 16 meses siguientes.<sup><a href="#n67">67</a></sup> En Chile, un programa que trabaja con la familia en su casa bajó en seis puntos la probabilidad de que un adolescente fuera formalizado un año después.<sup><a href="#n68">68</a></sup></p></details>
+      <details><summary><h3>El deporte por sí solo no basta</h3></summary><p>Con datos de más de 130 mil adolescentes, quienes hacen deporte cometen tantos delitos como quienes no.<sup><a href="#n69">69</a></sup> Una cancha abierta ayuda cuando hay un adulto que conoce a los que llegan.</p></details>
+    </div>
   </section>
 
-  <section class="parte" id="p5">
-    <h2><span class="n">6</span>Lo que todavía no sabemos</h2>
+  <div class="w resto">
+  <section class="parte" id="p5"><details class="cap"><summary><h2>Lo que todavía no sabemos</h2><p>Casi todas las cifras de esta página sobre drogas en colegios son de la encuesta nacional de 2023, y algunas, de 2019 y 2024.</p></summary><div class="cols">
     <p>Casi todas las cifras de esta página sobre drogas en colegios son de la encuesta nacional de 2023, y algunas, de 2019 y 2024.</p>
     <p>Sobre apuestas en adolescentes solo hay sondeos y un estudio encargado por una organización ligada a la industria del juego. No encontramos una medición oficial. El vapeo se midió en estudiantes de 13 a 15 años, y falta saber qué pasa en los cursos mayores.</p>
     <p>La encuesta de 2025 muestra que el control en el pololeo subió entre los más jóvenes, pero no explica por qué. Puede haber más violencia, y también más jóvenes que la reconocen. Tampoco hay datos chilenos sobre a quién le piden ayuda.</p>
     <p>No existe un registro de cuántos niños son usados por adultos para cometer delitos. Y no encontramos una evaluación con grupo de comparación que diga si los programas escolares chilenos reducen el consumo de drogas.</p>
     <div class="nosabe"><p>Hay suficiente para empezar. No servirles alcohol, llevar al colegio un programa que ya se probó y acompañar a un joven durante un año tienen estudios serios detrás. Ninguna de las tres necesita esperar la próxima encuesta, y las tres dependen de que un adulto se decida.</p></div>
-  </section>
-
-  <section class="parte profundizar" id="p6">
-    <h2>Para profundizar</h2>
-    <h3 class="sub">Charlas</h3>
+  </div></details></section>
+  <section class="parte profundizar" id="p6"><details class="cap"><summary><h2>Para profundizar</h2><p>Charlas, libros y guías.</p></summary><div class="rec">
+    <div><h3 class="sub">Charlas</h3><div class="recs">
     <div class="recurso"><div class="video"><iframe src="https://embed.ted.com/talks/lang/es/sarah_jayne_blakemore_the_mysterious_workings_of_the_adolescent_brain" title="Charla TED" loading="lazy" allow="autoplay; fullscreen; encrypted-media" allowfullscreen></iframe></div><p class="tipo">TED · 14 min · subtítulos en español</p><h3><a href="https://www.ted.com/talks/sarah_jayne_blakemore_the_mysterious_workings_of_the_adolescent_brain">Los misteriosos mecanismos del cerebro adolescente</a></h3><p class="autor">Sarah-Jayne Blakemore</p><p class="r">Una neurocientífica muestra con experimentos simples que el cerebro sigue cambiando hasta pasados los veinte años. Ayuda a entender por qué se arriesgan más cuando los miran sus amigos, y a conversar con ellos sin perder la paciencia.</p></div>
     <div class="recurso"><div class="video"><iframe src="https://www.youtube.com/embed/s5Mz1-uVquw" title="Atrapados por las apuestas" loading="lazy" allow="autoplay; fullscreen; encrypted-media" allowfullscreen></iframe></div><p class="tipo">24 Horas, TVN · 11 min · en español</p><h3><a href="https://www.youtube.com/watch?v=s5Mz1-uVquw">Atrapados por las apuestas</a></h3><p class="autor">24 Horas</p><p class="r">Jóvenes chilenos cuentan cómo empezaron a apostar en línea y cómo se les fue de las manos. Es una buena forma de abrir el tema con un hijo o en un curso.</p></div>
     <div class="recurso"><div class="video"><iframe src="https://www.youtube.com/embed/RUy8UxDFJsg" title="Reclutamiento de niños y adolescentes por el crimen organizado, una visión desde el territorio" loading="lazy" allow="autoplay; fullscreen; encrypted-media" allowfullscreen></iframe></div><p class="tipo">Centro de Estudios Públicos · 1 h 20 min · en español</p><h3><a href="https://www.youtube.com/watch?v=RUy8UxDFJsg">Reclutamiento de niños y adolescentes por el crimen organizado, una visión desde el territorio</a></h3><p class="autor">Rosario Palacios, con Alejandra Mera y Christopher White</p><p class="r">Una investigadora explica cómo ocurre el enganche en los barrios, y la comentan una abogada de la Fiscalía y un alcalde. Es largo, y le sirve a quien trabaja con jóvenes o dirige una junta de vecinos.</p></div>
     <div class="recurso"><div class="video"><iframe src="https://www.youtube.com/embed/xM7yQqi1jns" title="Violencia en el pololeo, 17% de los jóvenes asegura haberla sufrido" loading="lazy" allow="autoplay; fullscreen; encrypted-media" allowfullscreen></iframe></div><p class="tipo">24 Horas, TVN · 3 min · en español</p><h3><a href="https://www.youtube.com/watch?v=xM7yQqi1jns">Violencia en el pololeo, 17% de los jóvenes asegura haberla sufrido</a></h3><p class="autor">24 Horas</p><p class="r">Una nota breve de 2023 sobre las formas que toma la violencia en las parejas jóvenes. Alcanza para empezar una conversación en la mesa o en Orientación.</p></div>
-    <h3 class="sub">Libros</h3>
-    <div class="recurso lectura"><a class="mini tipo-txt" style="background:#B8321D" href="https://www.ciperchile.cl/2025/12/01/soldadito-del-narco-la-historia-de-un-nino-capturado-por-el-microtrafico/">Libro<small>2025</small></a><div><p class="tipo">Libro · Catalonia y Ediciones UDP · 2025</p><h3><a href="https://www.ciperchile.cl/2025/12/01/soldadito-del-narco-la-historia-de-un-nino-capturado-por-el-microtrafico/">Soldadito del narco</a></h3><p class="autor">Matías Sánchez Jiménez</p><p class="r">Un periodista chileno reconstruye la vida de un niño captado por la venta de drogas. Muestra cuántas veces hubo un adulto cerca que pudo cambiar algo. El enlace lleva a un extracto publicado por CIPER.</p></div></div>
-    <div class="recurso lectura"><a class="mini tipo-txt" style="background:#123F2B" href="https://www.planetadelibros.com/libro-la-invencion-de-uno-mismo/279646">Libro<small>2018</small></a><div><p class="tipo">Libro · Ariel · 2018</p><h3><a href="https://www.planetadelibros.com/libro-la-invencion-de-uno-mismo/279646">La invención de uno mismo. La vida secreta del cerebro adolescente</a></h3><p class="autor">Sarah-Jayne Blakemore</p><p class="r">Explica por qué a esta edad importan tanto los amigos, los premios y el miedo a quedar fuera. Sirve para ver la adolescencia también como una oportunidad.</p></div></div>
-    <h3 class="sub">Guías</h3>
-    <div class="recurso lectura"><a class="mini tipo-txt" style="background:#2459C4" href="https://ediciones.uautonoma.cl/index.php/UA/catalog/book/235">U. Autónoma<small>2025</small></a><div><p class="tipo">Guía · 2025 · gratis, chilena</p><h3><a href="https://ediciones.uautonoma.cl/index.php/UA/catalog/book/235">Relaciones sanas. Guía dirigida a familias</a></h3><p class="autor">Laura Lara, Lesliee Providell y Denise Mora</p><p class="r">Enseña a reconocer señales de violencia en el pololeo y a conversarlo con un hijo o una hija. La revisaron trece familias chilenas antes de publicarla.</p></div></div>
-    <div class="recurso lectura"><a class="mini tipo-txt" style="background:#123F2B" href="https://ediciones.uautonoma.cl/index.php/UA/catalog/book/236">U. Autónoma<small>2025</small></a><div><p class="tipo">Programa · 2025 · gratis, chileno</p><h3><a href="https://ediciones.uautonoma.cl/index.php/UA/catalog/book/236">Relaciones sanas. Programa educativo</a></h3><p class="autor">Laura Lara</p><p class="r">Las sesiones completas, con actividades, para trabajar el tema en enseñanza media. Puedes llevarlo impreso a la reunión con el colegio.</p></div></div>
-    <div class="recurso lectura"><a class="mini tipo-txt" style="background:#151515" href="https://continuopreventivo.senda.gob.cl/">SENDA<small>en línea</small></a><div><p class="tipo">Materiales · gratis, chilenos</p><h3><a href="https://continuopreventivo.senda.gob.cl/">Continuo Preventivo</a></h3><p class="autor">SENDA</p><p class="r">Los cuadernillos para prevenir el consumo en cada curso, desde el jardín hasta IV medio. Sirven para mostrar en el colegio qué se puede hacer en la sala.</p></div></div>
-  </section>
+    </div></div>
+<div><h3 class="sub">Libros</h3><div class="recs">
+    <div class="recurso"><p class="tipo">Libro · Catalonia y Ediciones UDP · 2025</p><h3><a href="https://www.ciperchile.cl/2025/12/01/soldadito-del-narco-la-historia-de-un-nino-capturado-por-el-microtrafico/">Soldadito del narco</a></h3><p class="autor">Matías Sánchez Jiménez</p><p class="r">Un periodista chileno reconstruye la vida de un niño captado por la venta de drogas. Muestra cuántas veces hubo un adulto cerca que pudo cambiar algo. El enlace lleva a un extracto publicado por CIPER.</p></div>
+    <div class="recurso"><p class="tipo">Libro · Ariel · 2018</p><h3><a href="https://www.planetadelibros.com/libro-la-invencion-de-uno-mismo/279646">La invención de uno mismo. La vida secreta del cerebro adolescente</a></h3><p class="autor">Sarah-Jayne Blakemore</p><p class="r">Explica por qué a esta edad importan tanto los amigos, los premios y el miedo a quedar fuera. Sirve para ver la adolescencia también como una oportunidad.</p></div>
+    </div></div>
+<div><h3 class="sub">Guías</h3><div class="recs">
+    <div class="recurso"><p class="tipo">Guía · 2025 · gratis, chilena</p><h3><a href="https://ediciones.uautonoma.cl/index.php/UA/catalog/book/235">Relaciones sanas. Guía dirigida a familias</a></h3><p class="autor">Laura Lara, Lesliee Providell y Denise Mora</p><p class="r">Enseña a reconocer señales de violencia en el pololeo y a conversarlo con un hijo o una hija. La revisaron trece familias chilenas antes de publicarla.</p></div>
+    <div class="recurso"><p class="tipo">Programa · 2025 · gratis, chileno</p><h3><a href="https://ediciones.uautonoma.cl/index.php/UA/catalog/book/236">Relaciones sanas. Programa educativo</a></h3><p class="autor">Laura Lara</p><p class="r">Las sesiones completas, con actividades, para trabajar el tema en enseñanza media. Puedes llevarlo impreso a la reunión con el colegio.</p></div>
+    <div class="recurso"><p class="tipo">Materiales · gratis, chilenos</p><h3><a href="https://continuopreventivo.senda.gob.cl/">Continuo Preventivo</a></h3><p class="autor">SENDA</p><p class="r">Los cuadernillos para prevenir el consumo en cada curso, desde el jardín hasta IV medio. Sirven para mostrar en el colegio qué se puede hacer en la sala.</p></div>
+    </div></div>
+  </div></details></section>
+  </div>
+</div>
 
-  <section class="notas" id="notas">
-    <h2>Notas y fuentes</h2>
+<div class="ayuda w">
+    <p><b>Si te preocupa el consumo de alcohol o drogas de un adolescente:</b> Fono Drogas y Alcohol de SENDA, 1412 (gratis). <b>Si alguien vive violencia en su pololeo:</b> Fono 1455 de orientación en violencias de género (gratis y confidencial); en una emergencia, Carabineros 133. <b>Si las apuestas se volvieron un problema:</b> Jugadores Anónimos Chile, +56 9 8342 9868 (24 horas). <b>Si un niño o adolescente está siendo usado para cometer delitos:</b> Fono Niños de Carabineros, 147. <b>Si un joven está pasando por un momento difícil:</b> línea de prevención del suicidio, *4141.</p>
+  </div>
+
+<nav class="relacionados w" aria-label="Desafíos relacionados"><p>Desafíos relacionados</p><ul><li><a href="salud-mental-jovenes.html">Salud mental en niños y jóvenes</a></li><li><a href="proyecto-de-vida.html">Proyecto de vida</a></li><li><a href="pantallas.html">Pantallas y redes</a></li><li><a href="convivencia-escolar.html">Vida escolar</a></li><li><a href="adicciones.html">Adicciones</a></li><li><a href="pobreza-infantil.html">Pobreza infantil</a></li><li><a href="seguridad-barrio.html">Seguridad en el barrio</a></li><li><a href="reinsercion.html">Reinserción</a></li></ul></nav>
+
+<section class="notas w" id="notas"><details><summary><h2>Notas y fuentes</h2></summary>
     <ol>
-      <li id="n1">National Institute on Alcohol Abuse and Alcoholism, Estados Unidos, <a href="https://niaaa.nih.gov/publications/alcohol-and-adolescent-brain">«Alcohol and the adolescent brain»</a>.</li>
-      <li id="n2">Gardner, M. y Steinberg, L., <a href="https://doi.org/10.1037/0012-1649.41.4.625">«Peer influence on risk taking, risk preference, and risky decision making in adolescence and adulthood»</a>, <i>Developmental Psychology</i> (2005). Experimento con 306 personas.</li>
-      <li id="n3">Radio Pauta, <a href="https://www.pauta.cl/actualidad/2026/11/25/mas-de-50-mil-escolares-participaron-en-encuesta-sobre-consumo-de-drogas-y-bienestar-en-la-region-metropolitana.html">«Más de 50 mil escolares participaron en encuesta sobre consumo de drogas y bienestar»</a> (25 de noviembre de 2026). Encuesta Juventud y Bienestar 2024: el 76,7% se declara feliz.</li>
-      <li id="n4">SENDA, <a href="https://www.senda.gob.cl/wp-content/uploads/2025/03/Principales-Resultados-15%C2%B0-ENPE.pdf"><i>Principales resultados del 15° Estudio Nacional de Drogas en Población Escolar</i></a> (marzo de 2025), con datos de 2023. Estudiantes de 8° básico a IV medio.</li>
-      <li id="n5">SENDA, <a href="https://www.senda.gob.cl/wp-content/uploads/2025/03/Principales-Resultados-15%C2%B0-ENPE.pdf"><i>Principales resultados del 15° Estudio Nacional de Drogas en Población Escolar</i></a> (marzo de 2025), con datos de 2023. Embriaguez en el último mes, entre quienes tomaron.</li>
-      <li id="n6">SENDA, <a href="https://www.senda.gob.cl/wp-content/uploads/2025/03/Principales-Resultados-15%C2%B0-ENPE.pdf"><i>Principales resultados del 15° Estudio Nacional de Drogas en Población Escolar</i></a> (marzo de 2025), con datos de 2023. </li>
-      <li id="n7">SENDA, <a href="https://www.senda.gob.cl/wp-content/uploads/2025/03/Principales-Resultados-15%C2%B0-ENPE.pdf"><i>Principales resultados del 15° Estudio Nacional de Drogas en Población Escolar</i></a> (marzo de 2025), con datos de 2023. </li>
-      <li id="n8">SENDA, <a href="https://www.senda.gob.cl/wp-content/uploads/2024/06/ENPE-2019-30-12-20.pdf"><i>13° Estudio Nacional de Drogas en Población Escolar de Chile</i></a> (2019). Edad promedio de inicio: 13,8 años.</li>
-      <li id="n9">SENDA, <a href="https://www.senda.gob.cl/wp-content/uploads/2025/03/Principales-Resultados-15%C2%B0-ENPE.pdf"><i>Principales resultados del 15° Estudio Nacional de Drogas en Población Escolar</i></a> (marzo de 2025), con datos de 2023. Consumo en el último año: marihuana, 19,1%; tranquilizantes sin receta, 10,3%.</li>
-      <li id="n10">SENDA, <a href="https://www.senda.gob.cl/wp-content/uploads/2025/03/Principales-Resultados-15%C2%B0-ENPE.pdf"><i>Principales resultados del 15° Estudio Nacional de Drogas en Población Escolar</i></a> (marzo de 2025), con datos de 2023. Resultados por tipo de establecimiento.</li>
-      <li id="n11">INJUV, <a href="https://www.injuv.gob.cl/sites/default/files/informe_ejecutivo_enj_11_sintesis_dn.pdf"><i>11ª Encuesta Nacional de Juventudes</i>, informe ejecutivo</a> (2025). Consumo en la última semana, jóvenes de 15 a 29 años: 30,7% en el nivel socioeconómico alto y 16% en el bajo.</li>
-      <li id="n12">Ministerio de Salud, <a href="https://www.minsal.cl/encuesta-mundial-de-tabaco-uno-de-cada-tres-adolescentes-chilenos-reconoce-haber-consumido-tabaco-en-vapeador/">Encuesta Mundial de Tabaquismo en Jóvenes</a> (agosto de 2026). Estudiantes de 13 a 15 años.</li>
-      <li id="n13">Soneji, S. y otros, <a href="https://doi.org/10.1001/jamapediatrics.2017.1488">«Association between initial use of e-cigarettes and subsequent cigarette smoking among adolescents and young adults»</a>, <i>JAMA Pediatrics</i> (2017). Nueve estudios con 17.389 personas de 14 a 30 años. Muestra asociación.</li>
-      <li id="n14">Corporación de Juego Responsable y Red Preventiva Chile, «Pantallas que atrapan» (2025), según <a href="https://www.emol.com/noticias/Nacional/2025/10/21/1181028/juegos-online-jovenes-chilenos-estudio.html">Emol</a>. Apostó en los últimos doce meses el 11% de quienes tienen entre 12 y 17 años.</li>
-      <li id="n15">Corporación de Juego Responsable y Red Preventiva Chile, «Pantallas que atrapan» (2025), según <a href="https://www.emol.com/noticias/Nacional/2025/10/21/1181028/juegos-online-jovenes-chilenos-estudio.html">Emol</a>. La organización que hizo el estudio está ligada a la industria del juego autorizado.</li>
-      <li id="n16">Superintendencia de Casinos de Juego e INJUV, sondeo «Juventudes y juegos» (2024), según <a href="https://focusgn.com/latinoamerica/chile-8-de-cada-10-jovenes-declara-haber-jugado-o-visto-juegos-online-alguna-vez-en-su-vida">Focus Gaming News</a>. Jóvenes de 15 a 29 años.</li>
-      <li id="n17">INJUV, <a href="https://www.injuv.gob.cl/sites/default/files/informe_ejecutivo_enj_11_sintesis_dn.pdf"><i>11ª Encuesta Nacional de Juventudes</i>, informe ejecutivo</a> (2025). Total de jóvenes de 15 a 29 años con pareja: 25,1%.</li>
-      <li id="n18">INJUV, <a href="https://www.injuv.gob.cl/sites/default/files/informe_ejecutivo_enj_11_sintesis_dn.pdf"><i>11ª Encuesta Nacional de Juventudes</i>, informe ejecutivo</a> (2025). Prácticas de control o abuso de la pareja actual, jóvenes de 15 a 19 años. La diferencia entre 2022 y 2025 es estadísticamente significativa.</li>
-      <li id="n19">Instituto de la Mujer, estudio «Amores tempranos», según <a href="https://www.elmostrador.cl/braga/2021/04/01/amores-tempranos-instituto-de-la-mujer-capacita-a-docentes-para-que-puedan-identificar-la-violencia-de-genero-en-adolescentes/"><i>El Mostrador</i></a> (abril de 2021).</li>
-      <li id="n20">INJUV, <a href="https://www.injuv.gob.cl/sites/default/files/informe_ejecutivo_enj_11_sintesis_dn.pdf"><i>11ª Encuesta Nacional de Juventudes</i>, informe ejecutivo</a> (2025). De acuerdo con que «en algunas ocasiones, las mujeres tienen actitudes que justifican» la violencia de su pareja: total de 15 a 19 años, 10,5%.</li>
-      <li id="n21">INJUV, <a href="https://www.injuv.gob.cl/sites/default/files/informe_ejecutivo_enj_11_sintesis_dn.pdf"><i>11ª Encuesta Nacional de Juventudes</i>, informe ejecutivo</a> (2025). Hombres, 32%; mujeres, 19,3%. La pregunta es de sí o no y no mide la gravedad.</li>
-      <li id="n22">INJUV, <a href="https://www.injuv.gob.cl/sites/default/files/10ma_encuesta_nacional_de_juventudes_2022.pdf"><i>10ª Encuesta Nacional de Juventudes</i></a> (2022). Jóvenes de 15 a 29 años con pareja, pp. 141 a 143.</li>
-      <li id="n23">Bundock, K. y otros, <a href="https://doi.org/10.1177/1524838018770412">«Adolescents’ help-seeking behavior and intentions following adolescent dating violence: a systematic review»</a>, <i>Trauma, Violence, &amp; Abuse</i> (2018). Diecinueve estudios; no incluye datos chilenos.</li>
-      <li id="n24">INJUV, <a href="https://www.injuv.gob.cl/sites/default/files/informe_ejecutivo_enj_11_sintesis_dn.pdf"><i>11ª Encuesta Nacional de Juventudes</i>, informe ejecutivo</a> (2025). Violencia digital en los últimos doce meses, total de jóvenes de 15 a 29 años: 30,3%.</li>
-      <li id="n25">Biblioteca del Congreso Nacional, <a href="https://www.bcn.cl/leychile/navegar?idNorma=1204220">Ley 21.675</a> (2024).</li>
-      <li id="n26">Fiscalía de Chile, informe de Responsabilidad Penal Adolescente 2015-2025, según <a href="https://www.latercera.com/nacional/noticia/fiscalia-revela-que-en-10-anos-los-ingresos-de-adolescentes-al-sistema-penal-han-bajado-un-20/"><i>La Tercera</i></a> (31 de julio de 2026). El 67,2% de los jóvenes seguidos durante once años dejó de delinquir temprano.</li>
-      <li id="n27">Fiscalía de Chile, informe de Responsabilidad Penal Adolescente 2015-2025, según <a href="https://www.latercera.com/nacional/noticia/fiscalia-revela-que-en-10-anos-los-ingresos-de-adolescentes-al-sistema-penal-han-bajado-un-20/"><i>La Tercera</i></a> (31 de julio de 2026). </li>
-      <li id="n28">Estudio «Vidas reclutables», Centro de Estudios Justicia y Sociedad UC, según <a href="https://www.emol.com/noticias/Nacional/2026/11/04/1216087/vidas-reclutables-estudio-ninos-crimen.html">Emol</a> (4 de noviembre de 2026). Adolescentes en causas de crimen organizado: 2.778 en 2021 y 4.966 en 2024.</li>
-      <li id="n29">Fiscalía de Chile y Subsecretaría de Prevención del Delito, <a href="https://www.fiscaliadechile.cl/sites/default/files/2026-03/Informe%20de%20vi%CC%81ctimas%20de%20homicidios%20consumados%202025_VF.pdf"><i>Informe nacional de víctimas de homicidios consumados 2025</i></a> (marzo de 2026). 76 víctimas de 0 a 17 años en 2024 y 52 en 2025.</li>
-      <li id="n30">Estudio «Vidas reclutables», Centro de Estudios Justicia y Sociedad UC, según <a href="https://www.emol.com/noticias/Nacional/2026/11/04/1216087/vidas-reclutables-estudio-ninos-crimen.html">Emol</a> (4 de noviembre de 2026). Con una banda organizada, 3%; con amigos del barrio, 48,7%; con familiares, 19,9%. Edad promedio del primer delito: 11,2 años.</li>
-      <li id="n31">Estudio «Vidas reclutables», Centro de Estudios Justicia y Sociedad UC, según <a href="https://www.emol.com/noticias/Nacional/2026/11/04/1216087/vidas-reclutables-estudio-ninos-crimen.html">Emol</a> (4 de noviembre de 2026). </li>
-      <li id="n32">Estudio «Vidas reclutables», Centro de Estudios Justicia y Sociedad UC, según <a href="https://www.emol.com/noticias/Nacional/2026/11/04/1216087/vidas-reclutables-estudio-ninos-crimen.html">Emol</a> (4 de noviembre de 2026). </li>
-      <li id="n33">Centro de Estudios Justicia y Sociedad UC, <a href="https://justiciaysociedad.uc.cl/wp-content/uploads/2026/01/Informe-Reclutamiento_Etapa136-2.pdf"><i>Reclutamiento y participación de adolescentes en grupos criminales en Chile</i></a>, informe etapa 1 (enero de 2026). </li>
-      <li id="n34">Centro de Estudios Justicia y Sociedad UC, <a href="https://justiciaysociedad.uc.cl/wp-content/uploads/2026/01/Informe-Reclutamiento_Etapa136-2.pdf"><i>Reclutamiento y participación de adolescentes en grupos criminales en Chile</i></a>, informe etapa 1 (enero de 2026). Entrevistas a jóvenes de Tarapacá y Santiago; no representan a todos los adolescentes del país.</li>
-      <li id="n35">Centro de Estudios Justicia y Sociedad UC, <a href="https://justiciaysociedad.uc.cl/wp-content/uploads/2026/01/Informe-Reclutamiento_Etapa136-2.pdf"><i>Reclutamiento y participación de adolescentes en grupos criminales en Chile</i></a>, informe etapa 1 (enero de 2026). </li>
-      <li id="n36">Centro de Estudios Justicia y Sociedad UC, <a href="https://justiciaysociedad.uc.cl/wp-content/uploads/2026/01/Informe-Reclutamiento_Etapa136-2.pdf"><i>Reclutamiento y participación de adolescentes en grupos criminales en Chile</i></a>, informe etapa 1 (enero de 2026). </li>
-      <li id="n37">Observatorio del Contexto Económico, Universidad Diego Portales, <a href="https://ocec.udp.cl/cms/wp-content/uploads/2025/08/Informe-55-VF.pdf">informe N° 55</a> (agosto de 2025), con la Encuesta Casen 2022. Jóvenes de 15 a 24 años.</li>
-      <li id="n38">Mattick, R. y otros, <a href="https://doi.org/10.1016/S2468-2667(17)30240-2">«Association of parental supply of alcohol with adolescent drinking, alcohol-related harms, and alcohol use disorder symptoms»</a>, <i>The Lancet Public Health</i> (2018). Seguimiento de 1.927 familias. Probabilidades 2,5 veces mayores (razón de momios de 2,58).</li>
-      <li id="n39">SENDA, <a href="https://www.senda.gob.cl/wp-content/uploads/2024/06/ENPE-2019-30-12-20.pdf"><i>13° Estudio Nacional de Drogas en Población Escolar de Chile</i></a> (2019). Consumo de marihuana en el último año: 23,2% si los padres saben dónde están y 40,4% si no saben.</li>
-      <li id="n40">Lac, A. y Crano, W., <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4465376">«Monitoring matters: meta-analytic review reveals the reliable linkage of parental monitoring with adolescent marijuana use»</a>, <i>Perspectives on Psychological Science</i> (2009).</li>
-      <li id="n41">Faggiano, F. y otros, <a href="https://doi.org/10.1002/14651858.CD003020.pub3">«Universal school-based prevention for illicit drug use»</a>, <i>Cochrane Database of Systematic Reviews</i> (2014). 51 estudios con 127.146 participantes.</li>
-      <li id="n42"><i>Semanario Local</i>, <a href="https://www.semanariolocal.cl/?p=33492">«SENDA presenta herramientas útiles para nuevo inicio del año escolar»</a> (7 de marzo de 2026). Durante 2025 lo aplicaron más de 2.300 establecimientos.</li>
-      <li id="n43">SENDA, <a href="https://www.senda.gob.cl/wp-content/uploads/2026/01/GLOSA_ESPECIFICA_10_PROGRAMA_PREVENCION_2DO.-SEMESTRE-2025.pdf">informe del programa de prevención PrePARA2</a> (2025).</li>
-      <li id="n44">Piolanti, A. y Foran, H., <a href="https://jamanetwork.com/journals/jamapediatrics/fullarticle/2786460">«Efficacy of interventions to prevent physical and sexual dating violence among adolescents»</a>, <i>JAMA Pediatrics</i> (2021). Dieciocho ensayos con casi 23 mil adolescentes.</li>
-      <li id="n45">Lara, L., <a href="https://ediciones.uautonoma.cl/index.php/UA/catalog/book/236"><i>Relaciones sanas. Programa educativo para la prevención de la violencia en las relaciones de pareja joven</i></a>, Ediciones Universidad Autónoma de Chile (2025). Pensado para jóvenes de 1° a 4° medio, en las horas de Orientación o Consejo de Curso.</li>
-      <li id="n46">Tolan, P. y otros, <a href="https://doi.org/10.1007/s11292-013-9181-4">«Mentoring programs to affect delinquency and associated outcomes of youth at-risk»</a>, <i>Journal of Experimental Criminology</i> (2013). 46 estudios con jóvenes en riesgo.</li>
-      <li id="n47">Grossman, J. y Rhodes, J., <a href="https://link.springer.com/content/pdf/10.1023/A:1014680827552.pdf">«The test of time: predictors and effects of duration in youth mentoring relationships»</a>, <i>American Journal of Community Psychology</i> (2002). Los efectos fueron mayores en relaciones de un año o más.</li>
-      <li id="n48"><a href="https://sembrarfuturo.cl">Fundación Sembrar Futuro</a>. Diez residencias en la Región Metropolitana y más de 70 tutores activos.</li>
-      <li id="n49"><i>24 Horas</i>, <a href="https://www.24horas.cl/te-sirve/fundacion-wenuy-convocatoria-voluntariado-ninez">«Fundación Wenüy abre convocatoria de voluntariado»</a> (17 de marzo de 2026). Pide tener 20 años o más y tiempo los fines de semana.</li>
-      <li id="n50"><a href="https://abrazame.cl">Fundación Abrázame</a>, voluntariado en hogares de protección y hospitales.</li>
+      <li id="n1">Mattick, R. y otros, <a href="https://doi.org/10.1016/S2468-2667(17)30240-2">«Association of parental supply of alcohol with adolescent drinking, alcohol-related harms, and alcohol use disorder symptoms»</a>, <i>The Lancet Public Health</i> (2018). Seguimiento de 1.927 familias. Probabilidades 2,5 veces mayores (razón de momios de 2,58).</li>
+      <li id="n2">SENDA, <a href="https://www.senda.gob.cl/wp-content/uploads/2024/06/ENPE-2019-30-12-20.pdf"><i>13° Estudio Nacional de Drogas en Población Escolar de Chile</i></a> (2019). Consumo de marihuana en el último año: 23,2% si los padres saben dónde están y 40,4% si no saben.</li>
+      <li id="n3">Lac, A. y Crano, W., <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4465376">«Monitoring matters: meta-analytic review reveals the reliable linkage of parental monitoring with adolescent marijuana use»</a>, <i>Perspectives on Psychological Science</i> (2009).</li>
+      <li id="n4">Faggiano, F. y otros, <a href="https://doi.org/10.1002/14651858.CD003020.pub3">«Universal school-based prevention for illicit drug use»</a>, <i>Cochrane Database of Systematic Reviews</i> (2014). 51 estudios con 127.146 participantes.</li>
+      <li id="n5"><i>Semanario Local</i>, <a href="https://www.semanariolocal.cl/?p=33492">«SENDA presenta herramientas útiles para nuevo inicio del año escolar»</a> (7 de marzo de 2026). Durante 2025 lo aplicaron más de 2.300 establecimientos.</li>
+      <li id="n6">SENDA, <a href="https://www.senda.gob.cl/wp-content/uploads/2026/01/GLOSA_ESPECIFICA_10_PROGRAMA_PREVENCION_2DO.-SEMESTRE-2025.pdf">informe del programa de prevención PrePARA2</a> (2025).</li>
+      <li id="n7">Piolanti, A. y Foran, H., <a href="https://jamanetwork.com/journals/jamapediatrics/fullarticle/2786460">«Efficacy of interventions to prevent physical and sexual dating violence among adolescents»</a>, <i>JAMA Pediatrics</i> (2021). Dieciocho ensayos con casi 23 mil adolescentes.</li>
+      <li id="n8">Lara, L., <a href="https://ediciones.uautonoma.cl/index.php/UA/catalog/book/236"><i>Relaciones sanas. Programa educativo para la prevención de la violencia en las relaciones de pareja joven</i></a>, Ediciones Universidad Autónoma de Chile (2025). Pensado para jóvenes de 1° a 4° medio, en las horas de Orientación o Consejo de Curso.</li>
+      <li id="n9">Tolan, P. y otros, <a href="https://doi.org/10.1007/s11292-013-9181-4">«Mentoring programs to affect delinquency and associated outcomes of youth at-risk»</a>, <i>Journal of Experimental Criminology</i> (2013). 46 estudios con jóvenes en riesgo.</li>
+      <li id="n10">Grossman, J. y Rhodes, J., <a href="https://link.springer.com/content/pdf/10.1023/A:1014680827552.pdf">«The test of time: predictors and effects of duration in youth mentoring relationships»</a>, <i>American Journal of Community Psychology</i> (2002). Los efectos fueron mayores en relaciones de un año o más.</li>
+      <li id="n11"><a href="https://sembrarfuturo.cl">Fundación Sembrar Futuro</a>. Diez residencias en la Región Metropolitana y más de 70 tutores activos.</li>
+      <li id="n12"><i>24 Horas</i>, <a href="https://www.24horas.cl/te-sirve/fundacion-wenuy-convocatoria-voluntariado-ninez">«Fundación Wenüy abre convocatoria de voluntariado»</a> (17 de marzo de 2026). Pide tener 20 años o más y tiempo los fines de semana.</li>
+      <li id="n13"><a href="https://abrazame.cl">Fundación Abrázame</a>, voluntariado en hogares de protección y hospitales.</li>
+      <li id="n14">National Institute on Alcohol Abuse and Alcoholism, Estados Unidos, <a href="https://niaaa.nih.gov/publications/alcohol-and-adolescent-brain">«Alcohol and the adolescent brain»</a>.</li>
+      <li id="n15">Gardner, M. y Steinberg, L., <a href="https://doi.org/10.1037/0012-1649.41.4.625">«Peer influence on risk taking, risk preference, and risky decision making in adolescence and adulthood»</a>, <i>Developmental Psychology</i> (2005). Experimento con 306 personas.</li>
+      <li id="n16">Radio Pauta, <a href="https://www.pauta.cl/actualidad/2026/11/25/mas-de-50-mil-escolares-participaron-en-encuesta-sobre-consumo-de-drogas-y-bienestar-en-la-region-metropolitana.html">«Más de 50 mil escolares participaron en encuesta sobre consumo de drogas y bienestar»</a> (25 de noviembre de 2026). Encuesta Juventud y Bienestar 2024: el 76,7% se declara feliz.</li>
+      <li id="n17">SENDA, <a href="https://www.senda.gob.cl/wp-content/uploads/2025/03/Principales-Resultados-15%C2%B0-ENPE.pdf"><i>Principales resultados del 15° Estudio Nacional de Drogas en Población Escolar</i></a> (marzo de 2025), con datos de 2023. Estudiantes de 8° básico a IV medio.</li>
+      <li id="n18">SENDA, <a href="https://www.senda.gob.cl/wp-content/uploads/2025/03/Principales-Resultados-15%C2%B0-ENPE.pdf"><i>Principales resultados del 15° Estudio Nacional de Drogas en Población Escolar</i></a> (marzo de 2025), con datos de 2023. Embriaguez en el último mes, entre quienes tomaron.</li>
+      <li id="n19">SENDA, <a href="https://www.senda.gob.cl/wp-content/uploads/2025/03/Principales-Resultados-15%C2%B0-ENPE.pdf"><i>Principales resultados del 15° Estudio Nacional de Drogas en Población Escolar</i></a> (marzo de 2025), con datos de 2023. </li>
+      <li id="n20">SENDA, <a href="https://www.senda.gob.cl/wp-content/uploads/2025/03/Principales-Resultados-15%C2%B0-ENPE.pdf"><i>Principales resultados del 15° Estudio Nacional de Drogas en Población Escolar</i></a> (marzo de 2025), con datos de 2023. </li>
+      <li id="n21">SENDA, <a href="https://www.senda.gob.cl/wp-content/uploads/2024/06/ENPE-2019-30-12-20.pdf"><i>13° Estudio Nacional de Drogas en Población Escolar de Chile</i></a> (2019). Edad promedio de inicio: 13,8 años.</li>
+      <li id="n22">SENDA, <a href="https://www.senda.gob.cl/wp-content/uploads/2025/03/Principales-Resultados-15%C2%B0-ENPE.pdf"><i>Principales resultados del 15° Estudio Nacional de Drogas en Población Escolar</i></a> (marzo de 2025), con datos de 2023. Consumo en el último año: marihuana, 19,1%; tranquilizantes sin receta, 10,3%.</li>
+      <li id="n23">SENDA, <a href="https://www.senda.gob.cl/wp-content/uploads/2025/03/Principales-Resultados-15%C2%B0-ENPE.pdf"><i>Principales resultados del 15° Estudio Nacional de Drogas en Población Escolar</i></a> (marzo de 2025), con datos de 2023. Resultados por tipo de establecimiento.</li>
+      <li id="n24">INJUV, <a href="https://www.injuv.gob.cl/sites/default/files/informe_ejecutivo_enj_11_sintesis_dn.pdf"><i>11ª Encuesta Nacional de Juventudes</i>, informe ejecutivo</a> (2025). Consumo en la última semana, jóvenes de 15 a 29 años: 30,7% en el nivel socioeconómico alto y 16% en el bajo.</li>
+      <li id="n25">Ministerio de Salud, <a href="https://www.minsal.cl/encuesta-mundial-de-tabaco-uno-de-cada-tres-adolescentes-chilenos-reconoce-haber-consumido-tabaco-en-vapeador/">Encuesta Mundial de Tabaquismo en Jóvenes</a> (agosto de 2026). Estudiantes de 13 a 15 años.</li>
+      <li id="n26">Soneji, S. y otros, <a href="https://doi.org/10.1001/jamapediatrics.2017.1488">«Association between initial use of e-cigarettes and subsequent cigarette smoking among adolescents and young adults»</a>, <i>JAMA Pediatrics</i> (2017). Nueve estudios con 17.389 personas de 14 a 30 años. Muestra asociación.</li>
+      <li id="n27">Corporación de Juego Responsable y Red Preventiva Chile, «Pantallas que atrapan» (2025), según <a href="https://www.emol.com/noticias/Nacional/2025/10/21/1181028/juegos-online-jovenes-chilenos-estudio.html">Emol</a>. Apostó en los últimos doce meses el 11% de quienes tienen entre 12 y 17 años.</li>
+      <li id="n28">Corporación de Juego Responsable y Red Preventiva Chile, «Pantallas que atrapan» (2025), según <a href="https://www.emol.com/noticias/Nacional/2025/10/21/1181028/juegos-online-jovenes-chilenos-estudio.html">Emol</a>. La organización que hizo el estudio está ligada a la industria del juego autorizado.</li>
+      <li id="n29">Superintendencia de Casinos de Juego e INJUV, sondeo «Juventudes y juegos» (2024), según <a href="https://focusgn.com/latinoamerica/chile-8-de-cada-10-jovenes-declara-haber-jugado-o-visto-juegos-online-alguna-vez-en-su-vida">Focus Gaming News</a>. Jóvenes de 15 a 29 años.</li>
+      <li id="n30">INJUV, <a href="https://www.injuv.gob.cl/sites/default/files/informe_ejecutivo_enj_11_sintesis_dn.pdf"><i>11ª Encuesta Nacional de Juventudes</i>, informe ejecutivo</a> (2025). Total de jóvenes de 15 a 29 años con pareja: 25,1%.</li>
+      <li id="n31">INJUV, <a href="https://www.injuv.gob.cl/sites/default/files/informe_ejecutivo_enj_11_sintesis_dn.pdf"><i>11ª Encuesta Nacional de Juventudes</i>, informe ejecutivo</a> (2025). Prácticas de control o abuso de la pareja actual, jóvenes de 15 a 19 años. La diferencia entre 2022 y 2025 es estadísticamente significativa.</li>
+      <li id="n32">Instituto de la Mujer, estudio «Amores tempranos», según <a href="https://www.elmostrador.cl/braga/2021/04/01/amores-tempranos-instituto-de-la-mujer-capacita-a-docentes-para-que-puedan-identificar-la-violencia-de-genero-en-adolescentes/"><i>El Mostrador</i></a> (abril de 2021).</li>
+      <li id="n33">INJUV, <a href="https://www.injuv.gob.cl/sites/default/files/informe_ejecutivo_enj_11_sintesis_dn.pdf"><i>11ª Encuesta Nacional de Juventudes</i>, informe ejecutivo</a> (2025). De acuerdo con que «en algunas ocasiones, las mujeres tienen actitudes que justifican» la violencia de su pareja: total de 15 a 19 años, 10,5%.</li>
+      <li id="n34">INJUV, <a href="https://www.injuv.gob.cl/sites/default/files/informe_ejecutivo_enj_11_sintesis_dn.pdf"><i>11ª Encuesta Nacional de Juventudes</i>, informe ejecutivo</a> (2025). Hombres, 32%; mujeres, 19,3%. La pregunta es de sí o no y no mide la gravedad.</li>
+      <li id="n35">INJUV, <a href="https://www.injuv.gob.cl/sites/default/files/10ma_encuesta_nacional_de_juventudes_2022.pdf"><i>10ª Encuesta Nacional de Juventudes</i></a> (2022). Jóvenes de 15 a 29 años con pareja, pp. 141 a 143.</li>
+      <li id="n36">Bundock, K. y otros, <a href="https://doi.org/10.1177/1524838018770412">«Adolescents’ help-seeking behavior and intentions following adolescent dating violence: a systematic review»</a>, <i>Trauma, Violence, &amp; Abuse</i> (2018). Diecinueve estudios; no incluye datos chilenos.</li>
+      <li id="n37">INJUV, <a href="https://www.injuv.gob.cl/sites/default/files/informe_ejecutivo_enj_11_sintesis_dn.pdf"><i>11ª Encuesta Nacional de Juventudes</i>, informe ejecutivo</a> (2025). Violencia digital en los últimos doce meses, total de jóvenes de 15 a 29 años: 30,3%.</li>
+      <li id="n38">Biblioteca del Congreso Nacional, <a href="https://www.bcn.cl/leychile/navegar?idNorma=1204220">Ley 21.675</a> (2024).</li>
+      <li id="n39">Fiscalía de Chile, informe de Responsabilidad Penal Adolescente 2015-2025, según <a href="https://www.latercera.com/nacional/noticia/fiscalia-revela-que-en-10-anos-los-ingresos-de-adolescentes-al-sistema-penal-han-bajado-un-20/"><i>La Tercera</i></a> (31 de julio de 2026). El 67,2% de los jóvenes seguidos durante once años dejó de delinquir temprano.</li>
+      <li id="n40">Fiscalía de Chile, informe de Responsabilidad Penal Adolescente 2015-2025, según <a href="https://www.latercera.com/nacional/noticia/fiscalia-revela-que-en-10-anos-los-ingresos-de-adolescentes-al-sistema-penal-han-bajado-un-20/"><i>La Tercera</i></a> (31 de julio de 2026). </li>
+      <li id="n41">Estudio «Vidas reclutables», Centro de Estudios Justicia y Sociedad UC, según <a href="https://www.emol.com/noticias/Nacional/2026/11/04/1216087/vidas-reclutables-estudio-ninos-crimen.html">Emol</a> (4 de noviembre de 2026). Adolescentes en causas de crimen organizado: 2.778 en 2021 y 4.966 en 2024.</li>
+      <li id="n42">Fiscalía de Chile y Subsecretaría de Prevención del Delito, <a href="https://www.fiscaliadechile.cl/sites/default/files/2026-03/Informe%20de%20vi%CC%81ctimas%20de%20homicidios%20consumados%202025_VF.pdf"><i>Informe nacional de víctimas de homicidios consumados 2025</i></a> (marzo de 2026). 76 víctimas de 0 a 17 años en 2024 y 52 en 2025.</li>
+      <li id="n43">Estudio «Vidas reclutables», Centro de Estudios Justicia y Sociedad UC, según <a href="https://www.emol.com/noticias/Nacional/2026/11/04/1216087/vidas-reclutables-estudio-ninos-crimen.html">Emol</a> (4 de noviembre de 2026). Con una banda organizada, 3%; con amigos del barrio, 48,7%; con familiares, 19,9%. Edad promedio del primer delito: 11,2 años.</li>
+      <li id="n44">Estudio «Vidas reclutables», Centro de Estudios Justicia y Sociedad UC, según <a href="https://www.emol.com/noticias/Nacional/2026/11/04/1216087/vidas-reclutables-estudio-ninos-crimen.html">Emol</a> (4 de noviembre de 2026). </li>
+      <li id="n45">Estudio «Vidas reclutables», Centro de Estudios Justicia y Sociedad UC, según <a href="https://www.emol.com/noticias/Nacional/2026/11/04/1216087/vidas-reclutables-estudio-ninos-crimen.html">Emol</a> (4 de noviembre de 2026). </li>
+      <li id="n46">Centro de Estudios Justicia y Sociedad UC, <a href="https://justiciaysociedad.uc.cl/wp-content/uploads/2026/01/Informe-Reclutamiento_Etapa136-2.pdf"><i>Reclutamiento y participación de adolescentes en grupos criminales en Chile</i></a>, informe etapa 1 (enero de 2026). </li>
+      <li id="n47">Centro de Estudios Justicia y Sociedad UC, <a href="https://justiciaysociedad.uc.cl/wp-content/uploads/2026/01/Informe-Reclutamiento_Etapa136-2.pdf"><i>Reclutamiento y participación de adolescentes en grupos criminales en Chile</i></a>, informe etapa 1 (enero de 2026). Entrevistas a jóvenes de Tarapacá y Santiago; no representan a todos los adolescentes del país.</li>
+      <li id="n48">Centro de Estudios Justicia y Sociedad UC, <a href="https://justiciaysociedad.uc.cl/wp-content/uploads/2026/01/Informe-Reclutamiento_Etapa136-2.pdf"><i>Reclutamiento y participación de adolescentes en grupos criminales en Chile</i></a>, informe etapa 1 (enero de 2026). </li>
+      <li id="n49">Centro de Estudios Justicia y Sociedad UC, <a href="https://justiciaysociedad.uc.cl/wp-content/uploads/2026/01/Informe-Reclutamiento_Etapa136-2.pdf"><i>Reclutamiento y participación de adolescentes en grupos criminales en Chile</i></a>, informe etapa 1 (enero de 2026). </li>
+      <li id="n50">Observatorio del Contexto Económico, Universidad Diego Portales, <a href="https://ocec.udp.cl/cms/wp-content/uploads/2025/08/Informe-55-VF.pdf">informe N° 55</a> (agosto de 2025), con la Encuesta Casen 2022. Jóvenes de 15 a 24 años.</li>
       <li id="n51">Sharmin, S. y otros, <a href="https://doi.org/10.3390/ijerph14030287">«Parental supply of alcohol in childhood and risky drinking in adolescence: systematic review and meta-analysis»</a>, <i>International Journal of Environmental Research and Public Health</i> (2017). Siete estudios. Los autores advierten que no permiten asegurar una causa.</li>
       <li id="n52">Radio Pauta, <a href="https://www.pauta.cl/actualidad/2026/11/25/mas-de-50-mil-escolares-participaron-en-encuesta-sobre-consumo-de-drogas-y-bienestar-en-la-region-metropolitana.html">«Más de 50 mil escolares participaron en encuesta sobre consumo de drogas y bienestar»</a> (25 de noviembre de 2026). Encuesta Juventud y Bienestar 2024, con 135.463 estudiantes de II medio de todo el país.</li>
       <li id="n53">Kellam, S. y otros, <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC2512256">«Effects of a universal classroom behavior management program in first and second grades on young adult behavioral, psychiatric, and social outcomes»</a>, <i>Drug and Alcohol Dependence</i> (2008).</li>
@@ -402,77 +258,11 @@ blockquote footer{font:500 14px/1.45 var(--f-ui); color:var(--gris)}
       <li id="n67">Heller, S., <a href="https://doi.org/10.1126/science.1257809">«Summer jobs reduce violence among disadvantaged youth»</a>, <i>Science</i> (2014). 1.634 estudiantes de secundaria.</li>
       <li id="n68">Fundación Paz Ciudadana, <a href="https://pazciudadana.cl/download/455/">evaluación de impacto de la Terapia Multisistémica</a> (2018); y Dipres, <a href="https://www.dipres.gob.cl/597/articles-341568_r_ejecutivo_institucional.pdf">evaluación del programa Lazos</a> (2024).</li>
       <li id="n69">Spruit, A. y otros, <a href="https://doi.org/10.1007/s10964-015-0389-7">«Sports participation and juvenile delinquency: a meta-analytic review»</a>, <i>Journal of Youth and Adolescence</i> (2015). 51 estudios con 132.366 adolescentes.</li>
-      
     </ol>
-  </section>
-</div>
+</details></section>
 </main>
 
-
-<style id="guia-css">
-.guia{position:fixed; z-index:20; font-family:var(--f-ui); opacity:0; pointer-events:none; transition:opacity .2s}
-.guia.ver{opacity:1; pointer-events:auto}
-.guia ol{list-style:none; margin:0; padding:0}
-.guia a{display:flex; gap:10px; align-items:baseline; text-decoration:none; color:var(--gris); font:500 14px/1.3 var(--f-ui); padding:7px 0 7px 14px; border-left:3px solid var(--linea)}
-.guia a b{font:400 16px/1 'Anton',Impact,sans-serif; color:inherit; min-width:.8em}
-.guia a:hover{color:var(--negro)}
-.guia a.activo{color:var(--negro); font-weight:700; border-left-color:var(--coral)}
-.guia a.activo b{color:var(--coral)}
-.guia .g-tit{font:italic 400 15px/1.2 var(--f-texto); color:var(--gris); margin:0 0 10px}
-.guia-fila{display:none}
-@media (min-width:1180px){
-  .guia{top:110px; left:max(24px, calc(50% - 340px - 250px)); width:210px; background:var(--crema); padding:16px 16px 12px; border:1px solid var(--linea)}
-}
-@media (max-width:1179px){
-  .guia{top:var(--guia-top,0px); left:0; right:0; background:var(--crema); border-bottom:1px solid var(--linea); box-shadow:0 2px 10px rgba(0,0,0,.06)}
-  .guia .g-tit{display:none}
-  .cab{padding-top:calc(clamp(48px,7vw,96px) + 52px)}
-  .guia-fila{display:flex; align-items:center; gap:4px; padding:0 8px 0 18px; height:52px}
-  .guia-btn{display:flex; align-items:center; gap:10px; flex:1; min-width:0; background:none; border:0; padding:0; font:700 15px/1.2 var(--f-ui); color:var(--negro); text-align:left; cursor:pointer}
-  .guia-btn b{font:400 20px/1 'Anton',Impact,sans-serif; color:var(--coral)}
-  .guia-btn span{overflow:hidden; text-overflow:ellipsis; white-space:nowrap}
-  .guia-btn i{font-style:normal; color:var(--gris); margin-left:auto; transition:transform .2s}
-  .guia.abierta .guia-btn i{transform:rotate(180deg)}
-  .guia-flecha{flex:none; width:40px; height:40px; border:0; background:none; font:700 20px/1 var(--f-ui); color:var(--negro); cursor:pointer}
-  .guia-flecha:disabled{color:var(--linea); cursor:default}
-  .guia ol{display:none; padding:4px 18px 14px}
-  .guia.abierta ol{display:block}
-}
-.parte{scroll-margin-top:72px}
-@media (prefers-reduced-motion:reduce){.guia{transition:none}}
-</style>
-<script>
-(function(){
-  var links=[].slice.call(document.querySelectorAll('.indice ol a'));
-  if(!links.length) return;
-  var items=links.map(function(a,i){return {id:a.getAttribute('href').slice(1), txt:a.textContent, n:i+1}});
-  var nav=document.createElement('nav'); nav.className='guia'; nav.setAttribute('aria-label','Capítulos de este desafío');
-  nav.innerHTML='<div class="guia-fila"><button class="guia-flecha" data-d="-1" aria-label="Capítulo anterior">‹</button><button class="guia-btn" aria-expanded="false"><b></b><span></span><i>▾</i></button><button class="guia-flecha" data-d="1" aria-label="Capítulo siguiente">›</button></div><p class="g-tit">En este desafío</p><ol>'+
-    items.map(function(it){return '<li><a href="#'+it.id+'"><b>'+it.n+'</b>'+it.txt+'</a></li>'}).join('')+'</ol>';
-  document.body.appendChild(nav);
-  var as=[].slice.call(nav.querySelectorAll('ol a')), btn=nav.querySelector('.guia-btn'), actual=0;
-  function ir(i){var el=document.getElementById(items[i].id); if(el) el.scrollIntoView({behavior: matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'}); nav.classList.remove('abierta'); btn.setAttribute('aria-expanded','false');}
-  as.forEach(function(a,i){a.addEventListener('click',function(e){e.preventDefault(); ir(i);})});
-  btn.addEventListener('click',function(){var ab=nav.classList.toggle('abierta'); btn.setAttribute('aria-expanded',ab)});
-  [].forEach.call(nav.querySelectorAll('.guia-flecha'),function(f){f.addEventListener('click',function(){var j=actual+ +f.dataset.d; if(j>=0&&j<items.length) ir(j);})});
-  var indice=document.querySelector('.indice');
-  function marcar(){
-    var y=innerHeight*0.3, k=0;
-    items.forEach(function(it,i){var el=document.getElementById(it.id); if(el && el.getBoundingClientRect().top<=y) k=i;});
-    actual=k;
-    as.forEach(function(a,i){a.classList.toggle('activo',i===k); if(i===k) a.setAttribute('aria-current','true'); else a.removeAttribute('aria-current');});
-    btn.querySelector('b').textContent=items[k].n; btn.querySelector('span').textContent=items[k].txt;
-    var fl=nav.querySelectorAll('.guia-flecha'); fl[0].disabled=k===0; fl[1].disabled=k===items.length-1;
-    var r=indice.getBoundingClientRect(); var notas=document.getElementById('notas');
-    var fin=notas && notas.getBoundingClientRect().top<innerHeight*0.5;
-    var mg=document.querySelector('.migas'); nav.style.setProperty('--guia-top', (mg ? Math.max(0, Math.round(mg.getBoundingClientRect().bottom)) : 0)+'px');
-    var movil=matchMedia('(max-width:1179px)').matches; /* en móvil la barra se ve desde el inicio */
-    nav.classList.toggle('ver', (movil || r.bottom<0) && !fin);
-    if(!nav.classList.contains('ver')) nav.classList.remove('abierta');
-  }
-  addEventListener('scroll',marcar,{passive:true}); addEventListener('resize',marcar); marcar();
-})();
-</script>
+<script src="../js/desafio.js?v=1"></script>
 <script src="../js/datos/areas.js?v=46"></script>
 <script src="../js/menu.js?v=5" data-base="../"></script>
 </body>

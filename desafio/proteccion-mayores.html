@@ -7,271 +7,63 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@500;600;700;800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
-<style>
-:root{--coral:#F0503A; --oscuro:#123F2B; --negro:#151515; --crema:#FBF6EC; --lila:#B8A4F2; --helecho:#70B865; --gris:#5b5750; --coral-txt:#B8321D; --linea:#e4dccb;
-  --f-ui:'Archivo',system-ui,sans-serif; --f-texto:'Source Serif 4',Georgia,serif}
-*{box-sizing:border-box}
-body{margin:0; background:var(--crema); color:var(--negro); font:400 20px/1.65 var(--f-texto); -webkit-font-smoothing:antialiased}
-a{color:inherit}
-.barra{display:flex; align-items:center; justify-content:space-between; padding:18px clamp(20px,4vw,48px); border-bottom:1px solid var(--linea)}
-.marca{font:400 24px/1 'Anton',sans-serif; color:var(--coral); letter-spacing:.02em; text-transform:uppercase; text-decoration:none}
-.nav{display:flex; gap:24px; font:600 15px/1 var(--f-ui)}
-.nav a{text-decoration:none}
-.col{max-width:680px; margin:0 auto; padding:0 22px}
-.cab{padding-top:clamp(48px,7vw,96px); padding-bottom:36px}
-.ruta{font:600 14px/1.4 var(--f-ui); color:var(--gris); margin:0 0 22px}
-.ruta a{text-decoration:none; color:var(--oscuro)}
-h1{font:800 clamp(38px,5.2vw,60px)/1.05 var(--f-ui); letter-spacing:-.025em; margin:0 0 26px; text-wrap:balance}
-.ir{margin:4px 0 14px}
-.ir a{display:inline-flex; align-items:center; gap:18px; padding:10px 10px 10px 24px; background:var(--coral); color:var(--negro); border-radius:999px; text-decoration:none; transition:transform .25s cubic-bezier(.16,1,.3,1), background .2s}
-.ir-txt{display:flex; flex-direction:column; line-height:1.15}
-.ir-txt em{font:italic 400 17px/1.15 var(--f-texto)}
-.ir-txt b{font:800 19px/1.15 var(--f-ui); letter-spacing:-.01em}
-.ir-flecha{display:grid; place-items:center; width:46px; height:46px; border-radius:50%; background:var(--negro); color:#fff; flex:none; transition:transform .25s cubic-bezier(.16,1,.3,1)}
-.ir-flecha svg{width:20px; height:20px; fill:none; stroke:currentColor; stroke-width:2.2; stroke-linecap:round; stroke-linejoin:round}
-.ir a:hover{transform:translateY(-2px); background:#F26A55}
-.ir a:hover .ir-flecha{transform:translateY(3px)}
-.ir a:focus-visible{outline:3px solid var(--negro); outline-offset:3px}
-@media (prefers-reduced-motion:reduce){.ir a,.ir-flecha{transition:none}}
-.entrada{font:400 clamp(21px,2vw,24px)/1.5 var(--f-texto); color:#2b2824; margin:0 0 28px}
-.meta{font:500 14px/1.5 var(--f-ui); color:var(--gris); margin:0; padding-top:18px; border-top:1px solid var(--linea)}
-figure.foto{margin:0 auto 12px; max-width:1100px; padding:0 22px}
-figure.foto img{width:100%; aspect-ratio:16/8; object-fit:cover; display:block}
-figure.foto figcaption{font:500 14px/1.5 var(--f-ui); color:var(--gris); margin-top:10px}
-.indice{margin:56px 0 8px; padding:22px 0; border-top:2px solid var(--negro); border-bottom:1px solid var(--linea); font:600 16px/1.5 var(--f-ui)}
-.indice p{margin:0 0 10px; font:italic 400 18px/1.2 var(--f-texto); color:var(--gris)}
-.indice ol{margin:0; padding-left:22px}
-.indice a{text-decoration:none}
-.indice a:hover{text-decoration:underline}
-section.parte{padding-top:64px}
-h2{font:700 clamp(27px,3vw,34px)/1.15 var(--f-ui); letter-spacing:-.02em; margin:0 0 22px; text-wrap:balance}
-h2:has(.n){display:flex; align-items:center; gap:.42em; font-size:clamp(30px,3.6vw,42px); line-height:1.08}
-h2 .n{flex:none; font:400 1.5em/1 'Anton',Impact,sans-serif; color:var(--coral); letter-spacing:0; padding-right:.36em; border-right:3px solid currentColor}
-h3{font:700 21px/1.3 var(--f-ui); letter-spacing:-.01em; margin:40px 0 10px}
-p{margin:0 0 22px}
-sup a{font:700 12px/1 var(--f-ui); color:var(--coral-txt); text-decoration:none; padding:0 1px}
-.grafico{margin:34px 0 34px; padding:24px 0; border-top:1px solid var(--linea); border-bottom:1px solid var(--linea)}
-.grafico h3{font:700 16px/1.35 var(--f-ui); margin:0 0 18px}
-.barras{display:grid; grid-template-columns:repeat(4,1fr); gap:18px; align-items:end; height:210px}
-.barras div{display:flex; flex-direction:column; justify-content:flex-end; height:calc(100% - 78px)}
-.barras span{display:block; flex:none; background:var(--coral); opacity:.45}
-.barras div:last-child span{opacity:1}
-.barras.tres{grid-template-columns:repeat(3,1fr); max-width:560px}
-.barras.dos{grid-template-columns:repeat(2,1fr); max-width:460px}
-.barras b{font:700 26px/1 var(--f-ui); margin-bottom:8px}
-.barras i{font:500 14px/1.25 var(--f-ui); font-style:normal; color:var(--gris); margin-top:8px; height:2.5em; flex:none}
-.grafico small{display:block; font:500 13px/1.45 var(--f-ui); color:var(--gris); margin-top:16px}
-blockquote{margin:40px 0; padding:0 0 0 24px; border-left:3px solid var(--coral)}
-blockquote p{font:400 italic 24px/1.45 var(--f-texto); margin:0 0 12px}
-blockquote footer{font:500 14px/1.45 var(--f-ui); color:var(--gris)}
-.tuyo{background:var(--oscuro); color:#fff; margin-top:72px; padding:clamp(56px,7vw,88px) 0}
-.tuyo h2 .n{color:var(--helecho)}
-.tuyo p{color:#eef2ee}
-.tuyo blockquote{border-left-color:var(--helecho)}
-.tuyo blockquote p{color:#fff}
-.tuyo blockquote footer{color:#fff}
-.tuyo sup a{color:var(--helecho)}
-.preguntas{list-style:none; margin:40px 0 0; padding:0; border-top:1px solid rgba(255,255,255,.2)}
-.preguntas li{font:600 clamp(22px,2.4vw,27px)/1.35 var(--f-ui); letter-spacing:-.01em; padding:22px 0; border-bottom:1px solid rgba(255,255,255,.2)}
-.circulos{margin-top:8px}
-.circulos{position:relative}
-.circulos{--col:64px}
-.circulo{position:relative; display:grid; grid-template-columns:var(--col) 1fr; column-gap:22px; padding:0 0 40px}
-.circulo>*{grid-column:2}
-.circulo::before{content:""; grid-column:1; grid-row:1 / span 9; justify-self:center; align-self:start; margin-top:2px; width:var(--d,16px); height:var(--d,16px); border-radius:50%; border:2px solid var(--coral); background:var(--crema); position:relative; z-index:1}
-.circulo:not(:last-child)::after{content:""; position:absolute; left:calc(var(--col) / 2 - 1px); top:calc(var(--d,16px) + 4px); bottom:0; width:2px; background:var(--linea)}
-.circulo:nth-child(1){--d:14px}.circulo:nth-child(2){--d:22px}.circulo:nth-child(3){--d:30px}.circulo:nth-child(4){--d:38px}.circulo:nth-child(5){--d:46px}.circulo:nth-child(6){--d:54px}.circulo:nth-child(n+7){--d:60px}
-.circulo:last-child::before{background:var(--coral)}
-@media (max-width:600px){.circulos{--col:40px}.circulo{column-gap:12px}.circulo:nth-child(n+4){--d:34px}}
-.circulo .donde{font:italic 400 18px/1.2 var(--f-texto); color:var(--coral-txt); margin:0 0 6px}
-.circulo h3{margin:0 0 10px; font-size:24px}
-.circulo p:last-child{margin-bottom:0}
-.org{display:flex; gap:10px; flex-wrap:wrap; margin-top:16px}
-.org a{font:600 15px/1 var(--f-ui); border:1.5px solid var(--negro); border-radius:999px; padding:10px 16px; text-decoration:none}
-.nosabe{background:#f3ecdd; padding:30px 28px; margin-top:28px}
-.nosabe p:last-child{margin:0}
-.profundizar{margin-top:72px}
-.profundizar h3.sub{font:italic 400 22px/1.2 var(--f-texto); color:var(--negro); margin:44px 0 4px; padding-bottom:10px; border-bottom:1px solid var(--linea)}
-.recurso{padding:24px 0; border-bottom:1px solid var(--linea)}
-.recurso:first-of-type{border-top:2px solid var(--negro)}
-.recurso .tipo{font:600 14px/1.4 var(--f-ui); color:var(--gris); margin:0 0 6px}
-.recurso h3{font:700 20px/1.3 var(--f-ui); letter-spacing:-.01em; margin:0 0 4px}
-.recurso h3 a{text-decoration:none} .recurso h3 a:hover{text-decoration:underline}
-.recurso .autor{font:500 15px/1.4 var(--f-ui); margin:0 0 10px}
-.recurso p.r{font-size:18px; margin:0}
-.orgs{margin-top:20px; display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px}
-.orgs a{display:flex; flex-direction:column; gap:12px; padding:22px 22px 20px; background:#fff; border:1px solid var(--linea); border-top:3px solid var(--oscuro); text-decoration:none; color:inherit; transition:border-color .2s}
-.orgs img{width:48px; height:48px; border-radius:50%; background:#fff; border:1px solid var(--linea); padding:9px; flex:none}
-.orgs a>div{display:flex; flex-direction:column; flex:1}
-.orgs h3{font:700 19px/1.25 var(--f-ui); margin:0 0 6px}
-.orgs p{font-size:17px; line-height:1.45; margin:0 0 14px; flex:1}
-.orgs span{font:600 14px/1 var(--f-ui); color:var(--coral-txt)}
-.orgs a:hover{border-top-color:var(--coral)}
-.orgs a:hover h4{text-decoration:underline}
-.orgs a:focus-visible{outline:3px solid var(--coral); outline-offset:2px}
-@media (max-width:560px){.orgs{grid-template-columns:1fr}}
-.buscar-orgs{display:flex; align-items:center; justify-content:space-between; gap:18px; margin-top:16px; padding:22px 24px; background:var(--oscuro); color:#fff; text-decoration:none}
-.buscar-orgs b{display:block; font:700 20px/1.25 var(--f-ui); margin-bottom:4px}
-.buscar-orgs span{display:block; font:500 16px/1.4 var(--f-ui); color:#d9e6dc}
-.buscar-orgs i{font:700 26px/1 var(--f-ui); font-style:normal; flex:none}
-.buscar-orgs:hover b{text-decoration:underline}
-.buscar-orgs:focus-visible{outline:3px solid var(--coral); outline-offset:2px}
-
-.video{position:relative; aspect-ratio:16/9; background:#000; margin:0 0 16px}
-.video iframe{position:absolute; inset:0; width:100%; height:100%; border:0}
-.recurso.lectura{display:flex; gap:20px; align-items:flex-start}
-.mini{flex:none; width:120px; height:90px; object-fit:cover; border:1px solid var(--linea); background:#fff; display:block}
-.mini.tipo-txt{display:flex; flex-direction:column; justify-content:space-between; padding:10px; font:700 13px/1.2 var(--f-ui); color:#fff; text-decoration:none}
-.mini.tipo-txt small{font:600 11px/1.2 var(--f-ui); opacity:.85}
-@media (max-width:640px){.mini{width:88px; height:68px}}
-.ayuda{font:500 16px/1.5 var(--f-ui); border-top:2px solid var(--negro); padding-top:20px; margin-top:64px}
-.ayuda b{font-weight:700}
-.ayuda p{margin:0 0 8px}
-.notas{font:400 15px/1.55 var(--f-ui); color:#3a3631; margin-top:56px; padding:28px 0 96px; border-top:1px solid var(--linea)}
-.notas h2{font-size:20px; margin-bottom:16px}
-.notas ol{padding-left:22px; margin:0}
-.notas li{margin-bottom:8px}
-@media (max-width:640px){body{font-size:18px} .nav{gap:16px; font-size:14px} .nav .nb{display:none} .barra{flex-wrap:wrap; row-gap:12px} .nav{width:100%; justify-content:space-between} figure.foto{padding:0} figure.foto figcaption{padding:0 22px} .barras{height:180px; margin-bottom:40px}}
-
-.relacionados{margin:56px 0 0; padding:22px 0 18px; border-top:2px solid var(--negro)}
-.relacionados+.indice{margin-top:28px}
-.relacionados p{margin:0 0 10px; font:italic 400 18px/1.2 var(--f-texto); color:var(--gris)}
-.relacionados ul{list-style:none; margin:0; padding:0; columns:2; column-gap:28px}
-.relacionados li{font:600 16px/1.35 var(--f-ui); padding:5px 0; break-inside:avoid}
-.relacionados a{text-decoration:none}
-.relacionados a:hover{text-decoration:underline}
-.relacionados small{font:500 13px/1 var(--f-ui); color:var(--gris)}
-@media (max-width:560px){.relacionados ul{columns:1}}
-.migas{position:sticky; top:0; z-index:40; background:rgba(251,246,236,.95); -webkit-backdrop-filter:blur(10px); backdrop-filter:blur(10px); border-bottom:1px solid var(--linea); padding:11px clamp(20px,4vw,48px)}
-.migas ol{list-style:none; margin:0; padding:0; display:flex; align-items:center; gap:8px; font:600 14px/1.3 var(--f-ui); color:var(--gris); white-space:nowrap; overflow:hidden}
-.migas li{display:flex; align-items:center; gap:8px; min-width:0}
-.migas li:not([aria-current]){flex:none}
-.migas li+li::before{content:"›"; color:var(--coral); font-weight:700}
-.migas a{color:var(--gris); text-decoration:none}
-.migas a:hover{color:var(--negro); text-decoration:underline; text-underline-offset:3px}
-.migas [aria-current]{color:var(--negro); overflow:hidden; text-overflow:ellipsis}
-.migas [aria-current] span{overflow:hidden; text-overflow:ellipsis}
-.circulo{scroll-margin-top:64px}
-.nav a{white-space:nowrap}
-@media (max-width:760px){.nav{overflow-x:auto; scrollbar-width:none; gap:18px}.nav::-webkit-scrollbar{display:none}}
-.puerta{margin:30px 0 34px; padding:20px 22px; background:#f3ecdd; border-left:4px solid var(--coral)}
-.puerta p{font:500 17px/1.5 var(--f-ui); margin:0 0 10px}
-.puerta a{font:700 16px/1.3 var(--f-ui); color:var(--coral-txt); text-underline-offset:3px}
-.puerta a i{font-style:normal}
-.puerta a:hover{color:var(--negro)}
-.puerta a[data-prep] i::after{content:"  En preparación"; font:500 13px/1 var(--f-ui); color:var(--gris)}
-</style>
+<link rel="stylesheet" href="../css/desafio.css?v=4">
 </head>
 <body>
 <header class="barra"><a class="marca" href="../#/">Minga Social</a><nav class="nav"><a href="../#/temas">Causas</a><a href="../que-puedo-hacer.html">¿Qué puedo hacer?</a><a href="../#/noticias">Noticias</a><a href="../organizaciones.html">Organizaciones</a><a href="../#/minga">¿Qué es una minga?</a><a class="nb" href="../#/buscar">Buscar</a></nav></header>
-<nav class="migas" aria-label="Estás en"><ol><li><a href="../#/temas">Causas</a></li><li><a href="../#/area/mayores">Personas mayores</a></li><li aria-current="page"><span>Protección de las personas mayores</span></li></ol></nav>
 
-<main>
-<div class="col cab">
-  <h1>Protección de las personas mayores</h1>
-  <p class="entrada">Más de un tercio de las personas mayores en Chile se cae al menos una vez al año, y las denuncias por estafas contra personas de 66 años o más se multiplicaron casi por cinco entre 2018 y 2025. A eso se suma un maltrato que casi nunca se denuncia, que muchas veces viene de alguien de la familia, y el día en que ya no se puede vivir solo. Casi todo ocurre puertas adentro, cuando nadie está mirando.</p>
-  <p class="entrada">Una parte de ese riesgo baja desde la propia casa. Los ejercicios de equilibrio y fuerza reducen las caídas de las personas mayores en casi una cuarta parte, según una revisión de 108 ensayos, y se pueden hacer en el living con una silla firme. Quien acompaña puede ser una hija, un nieto o la sobrina que la visita los domingos. Lo que cuenta es repetirlos varias veces por semana, con alguien al lado.</p>
-  <p class="ir"><a href="#p3"><span class="ir-txt"><em>Esto me importa.</em><b>¿Qué puedo hacer?</b></span><span class="ir-flecha" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 5v14M6 13l6 6 6-6"/></svg></span></a></p>
+<main class="dos-puertas" data-color="coral">
+<div class="poster"><img src="https://images.unsplash.com/photo-1704475686860-ab71b444df6b?w=1800&q=72&auto=format&fit=crop" style="object-position:50% 35%" alt="Una mujer mayor y una mujer joven trabajan juntas en el jardín">
+  <div class="w">
+    <nav class="migas" aria-label="Estás en"><ol><li><a href="../#/temas">Causas</a></li><li><a href="../#/area/mayores">Personas mayores</a></li><li aria-current="page"><span>Protección de las personas mayores</span></li></ol></nav>
+    <h1>Protección de las personas mayores</h1>
+  </div>
 </div>
 
-<figure class="foto"><img src="https://images.unsplash.com/photo-1704475686860-ab71b444df6b?w=1800&q=72&auto=format&fit=crop" style="object-position:50% 35%" alt="Una mujer mayor y una mujer joven trabajan juntas en el jardín"><figcaption>Más de un tercio de las personas de 60 años o más se cayó al menos una vez en el último año, según la última medición nacional.</figcaption></figure>
-
-<div class="col">
-  <nav class="relacionados" aria-label="Desafíos relacionados"><p>Desafíos relacionados</p><ul><li><a href="soledad.html">Soledad en personas mayores</a></li><li><a href="brecha-digital.html">Brecha digital</a></li><li><a href="edadismo.html">Edadismo</a></li><li><a href="cuidar-a-quien-cuida.html">Cuidar a quien cuida</a></li><li><a href="redes-de-cuidado.html">Redes de cuidado</a></li></ul></nav>
-  <nav class="indice" aria-label="En este desafío"><p>En este desafío</p><ol>
-    <li><a href="#p1">Lo que está pasando</a></li>
-    <li><a href="#p2">Por qué también es asunto tuyo</a></li>
-    <li><a href="#p3">Cómo hacerse cargo</a></li>
-    <li><a href="#p7">Organizaciones que trabajan en esto</a></li>
-    <li><a href="#p4">Lo que muestra la evidencia</a></li>
-    <li><a href="#p5">Lo que todavía no sabemos</a></li>
-    <li><a href="#p6">Para profundizar</a></li>
-  </ol></nav>
-
-  <section class="parte" id="p1">
-    <h2><span class="n">1</span>Lo que está pasando</h2>
-    <p>Envejecer en Chile se parece cada vez más a envejecer solo. Las familias son más chicas, los hijos viven lejos y en 2022 unas 530 mil personas mayores vivían solas.<sup><a href="#n1">1</a></sup> Esa distancia abre un espacio en que el daño puede ocurrir sin testigos: el hijo que se queda con la pensión, el llamado que pide una transferencia urgente, la caída de madrugada en el baño. Proteger a una persona mayor tampoco es tratarla como a un niño. Es cuidar que pueda seguir decidiendo sobre su vida, su dinero y su casa, y que cuando ya no pueda hacerlo sola, alguien la acompañe sin pasarle por encima.</p>
-
-    <h3>Maltrato y abuso económico</h3>
-    <p>En el mundo, una de cada seis personas de 60 años o más sufrió algún tipo de maltrato en el último año. El más común es el psicológico, que afecta al 11,6%, seguido por el económico, que afecta al 6,8%: que alguien se apropie de su dinero o de sus bienes.<sup><a href="#n2">2</a></sup><sup><a href="#n3">3</a></sup> Chile no tiene una medición nacional reciente. La última, de la Encuesta Nacional de Salud 2009-2010, encontró maltrato en el 7,7% de las personas de 65 años o más.<sup><a href="#n4">4</a></sup> Un estudio de la Universidad de Talca con 624 personas de 65 años o más de esa ciudad encontró en 2025 que el 11,7% había vivido al menos una situación de maltrato en el último año, más las mujeres que los hombres.<sup><a href="#n5">5</a></sup></p>
-    <p>Lo que sí hay son denuncias. El Servicio Nacional del Adulto Mayor (SENAMA) recibió 4.157 en 2025, y el 43% eran casos de violencia dentro de la familia que no habían llegado a tribunales.<sup><a href="#n6">6</a></sup> Son muchos menos que los casos reales, porque quien maltrata suele ser alguien de quien la persona mayor depende.</p>
-    <blockquote><p>Hay una subnotificación de los casos, por lo tanto, hay menos conciencia del problema y menos acción al respecto.</p><footer>Sergio Wehinger, académico de la Universidad de Talca<sup><a href="#n7">7</a></sup></footer></blockquote>
-    <p>El abuso económico es el más difícil de ver porque no deja marcas: un poder notarial firmado sin entender, una pensión que cobra otro, una casa traspasada «para que no haya problemas después». No hay cifras chilenas sobre cuánto ocurre, pero sí hay ley. Entre parientes, la regla general es que ciertos robos y estafas no se castigan penalmente, pero desde 2010 esa excepción no rige cuando la víctima tiene más de 60 años.<sup><a href="#n8">8</a></sup> Desde 2022, cometer un delito contra una persona mayor es una agravante que el juez debe considerar al fijar la pena.<sup><a href="#n9">9</a></sup> Y la Ley Integral de Personas Mayores, que rige desde junio de 2027, permite que cualquier persona pida a un tribunal de familia que proteja a una persona mayor, sin formalidades.<sup><a href="#n10">10</a></sup></p>
-    <p>El paso más difícil viene después de la denuncia, cuando la persona necesita otro lugar donde vivir. Las residencias públicas del SENAMA tienen lista de espera: en 2025, seis de cada diez personas que esperaban un cupo habían sido enviadas por tribunales de familia por maltrato o violencia intrafamiliar.<sup><a href="#n11">11</a></sup></p>
-    <blockquote><p>El tribunal no puede ordenar que una persona mayor ingrese inmediatamente.</p><footer>Jessica Arenas, jueza de familia<sup><a href="#n11">11</a></sup></footer></blockquote>
-    <aside class="puerta"><p>El maltrato es más frecuente entre las personas mayores que tienen poco apoyo. Importa que tengan con quién hablar.</p><a href="soledad.html" data-desafio="soledad-mayores">Ver Soledad en personas mayores <i aria-hidden="true">›</i></a></aside>
-
-    <h3>Estafas telefónicas y digitales</h3>
-    <p>Las denuncias por estafas contra personas de 66 años o más pasaron de 1.969 en 2018 a 9.180 en 2025: se multiplicaron casi por cinco.<sup><a href="#n12">12</a></sup></p>
-    <div class="grafico" role="img" aria-label="Denuncias por estafas y otras defraudaciones con víctimas de 66 años o más: 1.969 en 2018 y 9.180 en 2025">
-      <h3>Denuncias por estafa con víctimas de 66 años o más</h3>
-      <div class="barras dos">
-        <div><b>1.969</b><span style="height:21.4%"></span><i>2018</i></div>
-        <div><b>9.180</b><span style="height:100%"></span><i>2025</i></div>
-      </div>
-      <small>Son denuncias, no casos: muchas víctimas no denuncian por vergüenza. No hay cifras públicas de los años intermedios.<sup><a href="#n12">12</a></sup></small>
+<div class="w trio">
+  <div class="resumen">
+    <p class="entrada">Más de un tercio de las personas mayores en Chile se cae al menos una vez al año, y las denuncias por estafas contra personas de 66 años o más se multiplicaron casi por cinco entre 2018 y 2025. A eso se suma un maltrato que casi nunca se denuncia, que muchas veces viene de alguien de la familia, y el día en que ya no se puede vivir solo. Casi todo ocurre puertas adentro, cuando nadie está mirando.</p>
+    <p class="entrada">Una parte de ese riesgo baja desde la propia casa. Los ejercicios de equilibrio y fuerza reducen las caídas de las personas mayores en casi una cuarta parte, según una revisión de 108 ensayos, y se pueden hacer en el living con una silla firme. Quien acompaña puede ser una hija, un nieto o la sobrina que la visita los domingos. Lo que cuenta es repetirlos varias veces por semana, con alguien al lado.</p>
+    <p class="ir"><a href="#p3"><span class="ir-txt"><em>Esto me importa.</em><b>¿Qué puedo hacer?</b></span><span class="ir-flecha" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 5v14M6 13l6 6 6-6"/></svg></span></a></p>
+  </div>
+  <section class="parte tuyo" id="p2">
+    <h2>Por qué también es asunto tuyo</h2>
+    <div class="col">
+    <p>Lo que le pasa a una persona mayor casi siempre pasa en su casa, lejos de la vista de los demás. Por eso su protección depende mucho de quienes la rodean: del vecino que nota que ya no sale, de la hija que pregunta por qué falta dinero en la cuenta, del nieto que se queda un rato más. El llamado que pide una transferencia urgente encuentra menos espacio cuando hay alguien de confianza a quien consultar antes de ir al banco. La caída que deja a alguien en el suelo toda la noche se evita mejor con piernas firmes y una casa ordenada que con cualquier hospital. Y cuando llega el día en que ya no se puede vivir solo, el cuidado no puede quedar en una sola mujer agotada ni en un hogar sin permiso. Todos tenemos cerca a alguien mayor: un padre, una suegra, la señora del departamento de enfrente. La vejez que hoy les toca a ellos es la que viene para todos, y la forma en que la acompañemos ahora es la que vamos a encontrar.</p>
     </div>
-    <p>Hay dos tipos de estafa. Una es masiva y de bajo monto: mensajes de texto para «canjear puntos» o «retirar un paquete», falsos avisos del banco por WhatsApp. La otra es de alto monto y suele terminar en una sucursal: un llamado que inventa un accidente de un familiar, una deuda o un premio. A una mujer de 86 años la acompañaron hasta el banco con un «cuento del tío». La estafa se frenó porque alcanzó a hablar con su hijo antes de que le entregaran el dinero.<sup><a href="#n13">13</a></sup></p>
-    <p>Las personas mayores están más expuestas porque llegaron tarde a la banca digital. Menos de la mitad de las personas de 60 años o más usa internet con regularidad, y solo el 39,3% de quienes tienen entre 60 y 69 años paga con tarjeta o transferencia, frente al 55,2% de los menores de 40.<sup><a href="#n14">14</a></sup> Carabineros ha explicado que hay grupos organizados que buscan a personas mayores por teléfono o mensajes, aprovechando que conocen menos la tecnología.<sup><a href="#n15">15</a></sup></p>
-    <p>Una estafa pesa distinto según lo que se tiene. Las personas mayores son menos pobres que el promedio del país, con un 13,5% en pobreza frente al 17,3% de toda la población, pero muchas viven de un ingreso chico y fijo.<sup><a href="#n16">16</a></sup> Al menos la mitad de las pensiones de vejez autofinanciadas es más baja que la Pensión Garantizada Universal.<sup><a href="#n17">17</a></sup><sup><a href="#n18">18</a></sup> Sin esos aportes del Estado, la pobreza entre las personas de 60 años o más subiría al 34%.<sup><a href="#n19">19</a></sup> Para quien vive solo de la Pensión Garantizada Universal, un solo llamado puede llevarse más de un mes de ingreso, sin un sueldo futuro con que recuperarlo.</p>
-    <aside class="puerta"><p>Quien aprende tarde a usar internet aprende también tarde a desconfiar de él. Enseñar a usar el celular es también enseñar a reconocer una estafa.</p><a href="brecha-digital.html" data-desafio="brecha-digital">Ver Brecha digital <i aria-hidden="true">›</i></a></aside>
-
-    <h3>Caídas y una casa segura</h3>
-    <p>El 37% de las personas de 60 años o más en Chile se cayó al menos una vez en el último año, según la Encuesta Nacional de Salud 2009-2010, la última que lo midió. El estudio SABE, en Santiago, había encontrado un 35,3%.<sup><a href="#n20">20</a></sup> En el mundo, las caídas mataron a unas 842 mil personas en 2023, y siete de cada diez tenían 60 años o más.<sup><a href="#n21">21</a></sup></p>
-    <p>La consecuencia más grave de una caída es la fractura de cadera. En 2017 hubo 7.421 en Chile, y se estima que tres de cada diez personas que la sufren mueren durante el año siguiente.<sup><a href="#n22">22</a></sup> Entre quienes sobreviven, solo entre el 40% y el 60% vuelve a caminar como antes, y entre el 10% y el 20% termina viviendo en una residencia.<sup><a href="#n23">23</a></sup> El miedo a caerse de nuevo también encierra: muchas personas dejan de salir, pierden fuerza y quedan con más riesgo de caer.<sup><a href="#n24">24</a></sup></p>
-    <p>El riesgo crece cuando la casa no ayuda: una escalera sin pasamanos, un baño sin barras, una alfombra suelta, poca luz en el pasillo. La Organización Mundial de la Salud cuenta la pobreza y las viviendas precarias entre los factores de riesgo de caídas.<sup><a href="#n21">21</a></sup> Los consultorios ofrecen talleres gratuitos de ejercicio y prevención de caídas para personas mayores, del programa Más Adultos Mayores Autovalentes, pero entre 2016 y 2019 llegaron a entre el 6% y el 7% de quienes podían usarlos.<sup><a href="#n25">25</a></sup></p>
-    <aside class="puerta"><p>Una pensión chica obliga a elegir entre los remedios, la cuenta de la luz y arreglar el baño. Lo que alcanza a fin de mes también decide cuán segura es una casa.</p><a href="fin-de-mes.html" data-desafio="fin-de-mes">Ver Llegar a fin de mes <i aria-hidden="true">›</i></a></aside>
-
-    <h3>Cuando aparece la dependencia</h3>
-    <p>El 22,2% de las personas de 60 años o más en Chile tiene algún grado de dependencia: necesita ayuda para comer, bañarse, vestirse o salir. Son casi 800 mil personas, y 288 mil tienen dependencia severa. La proporción crece con la edad: después de los 90 años, siete de cada diez dependen de otro.<sup><a href="#n26">26</a></sup></p>
-    <div class="grafico" role="img" aria-label="Personas con algún grado de dependencia, por edad: 60 a 69 años 13,7%, 70 a 79 años 22%, 80 a 89 años 42,4%, 90 años o más 71,5%">
-      <h3>Personas con algún grado de dependencia, por edad</h3>
-      <div class="barras">
-        <div><b>13,7%</b><span style="height:19.2%"></span><i>60 a 69</i></div>
-        <div><b>22%</b><span style="height:30.8%"></span><i>70 a 79</i></div>
-        <div><b>42,4%</b><span style="height:59.3%"></span><i>80 a 89</i></div>
-        <div><b>71,5%</b><span style="height:100%"></span><i>90 o más</i></div>
-      </div>
-      <small>Encuesta Nacional de Discapacidad y Dependencia 2022. Incluye dependencia leve, moderada y severa.<sup><a href="#n26">26</a></sup></small>
-    </div>
-    <p>Casi siempre cuida una mujer de la familia. De quienes cuidan a una persona mayor con dependencia severa, casi ocho de cada diez son mujeres y menos de una de cada diez recibe un pago.<sup><a href="#n26">26</a></sup> Desde 2026 una ley crea el Sistema Nacional de Apoyos y Cuidados, que se implementa de forma gradual.<sup><a href="#n27">27</a></sup> Cuando la familia ya no puede, la alternativa es una residencia. En 2026 había cerca de mil residencias con autorización sanitaria en todo Chile, la mitad en la Región Metropolitana.<sup><a href="#n28">28</a></sup> El último catastro, de 2021, contó unas 24 mil plazas, y más de una de cada cuatro estaba en residencias sin autorización sanitaria.<sup><a href="#n26">26</a></sup></p>
-    <p>Esas residencias informales existen porque se necesitan. Y vivir en una residencia, con o sin autorización, no siempre es una decisión propia. El Comité para la Prevención de la Tortura encontró en una residencia que la mayoría de los residentes no sabía por qué había ingresado.<sup><a href="#n29">29</a></sup> Y cuando no hay residencia, la persona se queda en el hospital. En 2025, de los pacientes que seguían hospitalizados con alta médica porque no tenían adónde ir, siete de cada diez eran personas mayores.<sup><a href="#n30">30</a></sup></p>
-    
-    <p>La dependencia plantea también una pregunta difícil: quién decide. Chile ratificó en 2017 la Convención Interamericana sobre la Protección de los Derechos Humanos de las Personas Mayores, que protege su derecho a decidir sobre su vida y a dar su consentimiento informado.<sup><a href="#n31">31</a></sup> Desde junio de 2027, la Ley Integral prohíbe exigirle a alguien que acredite su lucidez solo por su edad, salvo que lo ordene un tribunal.<sup><a href="#n10">10</a></sup></p>
-    <aside class="puerta"><p>Detrás de cada persona mayor con dependencia hay casi siempre una mujer que la cuida sin descanso y sin sueldo, y que también necesita apoyo.</p><a href="cuidar-a-quien-cuida.html" data-desafio="cuidar-a-quien-cuida">Ver Cuidar a quien cuida <i aria-hidden="true">›</i></a></aside>
   </section>
 </div>
 
-<section class="parte tuyo" id="p2">
-  <div class="col">
-    <h2><span class="n">2</span>Por qué también es asunto tuyo</h2>
-    <p>Lo que le pasa a una persona mayor casi siempre pasa en su casa, lejos de la vista de los demás. Por eso su protección depende mucho de quienes la rodean: del vecino que nota que ya no sale, de la hija que pregunta por qué falta dinero en la cuenta, del nieto que se queda un rato más. El llamado que pide una transferencia urgente encuentra menos espacio cuando hay alguien de confianza a quien consultar antes de ir al banco. La caída que deja a alguien en el suelo toda la noche se evita mejor con piernas firmes y una casa ordenada que con cualquier hospital. Y cuando llega el día en que ya no se puede vivir solo, el cuidado no puede quedar en una sola mujer agotada ni en un hogar sin permiso. Todos tenemos cerca a alguien mayor: un padre, una suegra, la señora del departamento de enfrente. La vejez que hoy les toca a ellos es la que viene para todos, y la forma en que la acompañemos ahora es la que vamos a encontrar.</p>
-  </div>
-</section>
+<nav class="puertas w" aria-label="Las dos partes de este desafío">
+  <a href="#p3"><b>Lo que puedes hacer tú</b><span>Dos acciones y las organizaciones que ya trabajan en esto. 5 minutos de lectura.</span></a>
+  <a href="#p1"><b>El desafío en profundidad</b><span>Lo que está pasando, la evidencia y dónde seguir leyendo. 11 minutos de lectura.</span></a>
+</nav>
 
-<div class="col">
-  <section class="parte" id="p3">
-    <h2><span class="n">3</span>Cómo hacerse cargo</h2>
-    <p>La evidencia sobre qué protege a las personas mayores es despareja. Es muy sólida en caídas y débil en maltrato y estafas, donde todavía no hay estudios que muestren qué acción de una persona común cambia lo que pasa. Por eso las dos acciones de aquí son sobre caídas, y las dos empiezan en la familia: una se hace una tarde, la otra pide constancia. Para el maltrato y las estafas, lo que sirve es saber dónde pedir ayuda, y eso está en el recuadro de más abajo.</p>
-    <div class="circulos">
+<div id="parte1">
+  <section class="parte w" id="p3">
+    <div class="cabeza"><h2>Cómo hacerse cargo</h2><div><p>La evidencia sobre qué protege a las personas mayores es despareja. Es muy sólida en caídas y débil en maltrato y estafas, donde todavía no hay estudios que muestren qué acción de una persona común cambia lo que pasa. Por eso las dos acciones de aquí son sobre caídas, y las dos empiezan en la familia: una se hace una tarde, la otra pide constancia. Para el maltrato y las estafas, lo que sirve es saber dónde pedir ayuda, y eso está en el recuadro de más abajo.</p></div></div>
+    <div class="circulos par">
       <div class="circulo" id="hacer-1">
         <p class="donde">En su casa, una tarde</p>
         <h3>Revisar con una persona mayor que ya se cayó, o que tiene más riesgo de caer, su casa para quitar lo que la hace tropezar</h3>
-        <p>Arreglar la casa reduce las caídas cuando la persona tiene más riesgo de caer, y una tarde basta para hacerlo. Una revisión de 22 estudios con más de 8 mil personas mayores encontró que quitar peligros como alfombras sueltas, poca luz o escaleras sin pasamanos reduce las caídas en un 26%, y en un 38% entre quienes tienen más riesgo, como las personas que ya se cayeron. En quienes no tenían un riesgo particular no hubo efecto.<sup><a href="#n32">32</a></sup> Por eso sirve sobre todo con quien ya tuvo una caída, camina con dificultad, ve mal o se levanta de noche al baño. El riesgo también crece donde hay menos recursos: la vivienda precaria es uno de los factores que la Organización Mundial de la Salud asocia a las caídas.<sup><a href="#n21">21</a></sup></p>
-        <p>Imprime la lámina gratuita «Pasos firmes» de la Facultad de Medicina UC y recorran juntos la casa, pieza por pieza.<sup><a href="#n33">33</a></sup> Empiecen por el camino que hace de noche entre la cama y el baño: que tenga luz, sin cables ni alfombras sueltas, y con una lámpara que alcance desde la cama. En el baño, una alfombra antideslizante en la ducha y una barra para sujetarse. En las escaleras, luz arriba y abajo, y pasamanos. Deja a mano lo que se usa todos los días, para que no tenga que subirse a una silla. Muchos de estos arreglos cuestan poco; las barras y los pasamanos piden a alguien que sepa instalarlos. Si se ha caído, cuéntalo en su consultorio: en el examen preventivo anual (EMPAM) evalúan el riesgo de caídas y pueden derivarla a un kinesiólogo o a un terapeuta ocupacional.<sup><a href="#n34">34</a></sup> Pregúntale antes de mover cada cosa. Es su casa, y una alfombra que se quita sin preguntar suele volver a su lugar.</p>
+        <p>Arreglar la casa reduce las caídas cuando la persona tiene más riesgo de caer, y una tarde basta para hacerlo. Una revisión de 22 estudios con más de 8 mil personas mayores encontró que quitar peligros como alfombras sueltas, poca luz o escaleras sin pasamanos reduce las caídas en un 26%, y en un 38% entre quienes tienen más riesgo, como las personas que ya se cayeron. En quienes no tenían un riesgo particular no hubo efecto.<sup><a href="#n1">1</a></sup> Por eso sirve sobre todo con quien ya tuvo una caída, camina con dificultad, ve mal o se levanta de noche al baño. El riesgo también crece donde hay menos recursos: la vivienda precaria es uno de los factores que la Organización Mundial de la Salud asocia a las caídas.<sup><a href="#n2">2</a></sup></p>
+        <details><summary>Cómo hacerlo, paso a paso</summary>
+        <p>Imprime la lámina gratuita «Pasos firmes» de la Facultad de Medicina UC y recorran juntos la casa, pieza por pieza.<sup><a href="#n3">3</a></sup> Empiecen por el camino que hace de noche entre la cama y el baño: que tenga luz, sin cables ni alfombras sueltas, y con una lámpara que alcance desde la cama. En el baño, una alfombra antideslizante en la ducha y una barra para sujetarse. En las escaleras, luz arriba y abajo, y pasamanos. Deja a mano lo que se usa todos los días, para que no tenga que subirse a una silla. Muchos de estos arreglos cuestan poco; las barras y los pasamanos piden a alguien que sepa instalarlos. Si se ha caído, cuéntalo en su consultorio: en el examen preventivo anual (EMPAM) evalúan el riesgo de caídas y pueden derivarla a un kinesiólogo o a un terapeuta ocupacional.<sup><a href="#n4">4</a></sup> Pregúntale antes de mover cada cosa. Es su casa, y una alfombra que se quita sin preguntar suele volver a su lugar.</p>
+        </details>
       </div>
       <div class="circulo" id="hacer-2">
         <p class="donde">En su casa, tres o más veces por semana</p>
         <h3>Ayudar a tu papá o tu mamá mayor a hacer ejercicios de equilibrio y fuerza, que previenen las caídas</h3>
-        <p>El ejercicio es lo que tiene mejor evidencia para prevenir las caídas de las personas mayores, y se puede hacer en la casa con alguien al lado. Una revisión de 108 ensayos con más de 23 mil personas mayores que viven en sus casas encontró que el ejercicio reduce las caídas en un 23%, y que los programas que combinan equilibrio y fuerza las reducen en alrededor de un tercio.<sup><a href="#n35">35</a></sup> También bajan las caídas más graves: las que terminan en fractura se reducen en un 61%.<sup><a href="#n36">36</a></sup> Lo que cuenta es la constancia. Las guías mundiales recomiendan ejercicios que desafíen el equilibrio, como levantarse de una silla o dar pasos, tres o más veces por semana, aumentando la dificultad poco a poco durante al menos 12 semanas.<sup><a href="#n37">37</a></sup> Cuesta sostenerlo solo: en los programas que se hacen en la casa, apenas una de cada cinco personas cumple todo lo indicado.<sup><a href="#n38">38</a></sup> Ahí entra quien acompaña. No hay ensayos que midan directamente el efecto de que un familiar ayude, pero en personas con deterioro de memoria, la participación de un cuidador mejoró la constancia.<sup><a href="#n39">39</a></sup></p>
-        <p>Para empezar, pídele que se haga en su consultorio el examen preventivo anual para personas mayores (EMPAM). Es gratuito, evalúa el riesgo de caídas y desde ahí la pueden derivar al taller del programa Más Adultos Mayores Autovalentes: tres meses de sesiones dos veces por semana con kinesiólogos y terapeutas ocupacionales, para personas de 60 años o más inscritas en Fonasa.<sup><a href="#n34">34</a></sup> En la casa, la guía gratuita Vivifrail tiene rutinas ilustradas para cada nivel, desde quien camina con bastón hasta quien está en buena forma.<sup><a href="#n40">40</a></sup> Elige con tu mamá o tu papá un horario fijo, pon una silla firme contra la pared y empiecen por lo simple: pararse y sentarse sin usar las manos, sostenerse en un pie apoyándose en el respaldo, caminar en línea recta poniendo un pie delante del otro. Anoten cada sesión en un calendario a la vista. Si no puedes estar todas las veces, llama ese día para preguntar si lo hizo, y súmense los fines de semana. No tiene que ser tu papá o tu mamá: puede ser una abuela, una suegra o una vecina que vive sola. Si se ha caído, se marea o tiene una enfermedad del corazón, que la evalúen antes de empezar. Que la persona decida cuánto avanzar: el ejercicio es suyo, y el objetivo es que siga moviéndose sola.</p>
+        <p>El ejercicio es lo que tiene mejor evidencia para prevenir las caídas de las personas mayores, y se puede hacer en la casa con alguien al lado. Una revisión de 108 ensayos con más de 23 mil personas mayores que viven en sus casas encontró que el ejercicio reduce las caídas en un 23%, y que los programas que combinan equilibrio y fuerza las reducen en alrededor de un tercio.<sup><a href="#n5">5</a></sup> También bajan las caídas más graves: las que terminan en fractura se reducen en un 61%.<sup><a href="#n6">6</a></sup> Lo que cuenta es la constancia. Las guías mundiales recomiendan ejercicios que desafíen el equilibrio, como levantarse de una silla o dar pasos, tres o más veces por semana, aumentando la dificultad poco a poco durante al menos 12 semanas.<sup><a href="#n7">7</a></sup> Cuesta sostenerlo solo: en los programas que se hacen en la casa, apenas una de cada cinco personas cumple todo lo indicado.<sup><a href="#n8">8</a></sup> Ahí entra quien acompaña. No hay ensayos que midan directamente el efecto de que un familiar ayude, pero en personas con deterioro de memoria, la participación de un cuidador mejoró la constancia.<sup><a href="#n9">9</a></sup></p>
+        <details><summary>Cómo hacerlo, paso a paso</summary>
+        <p>Para empezar, pídele que se haga en su consultorio el examen preventivo anual para personas mayores (EMPAM). Es gratuito, evalúa el riesgo de caídas y desde ahí la pueden derivar al taller del programa Más Adultos Mayores Autovalentes: tres meses de sesiones dos veces por semana con kinesiólogos y terapeutas ocupacionales, para personas de 60 años o más inscritas en Fonasa.<sup><a href="#n4">4</a></sup> En la casa, la guía gratuita Vivifrail tiene rutinas ilustradas para cada nivel, desde quien camina con bastón hasta quien está en buena forma.<sup><a href="#n10">10</a></sup> Elige con tu mamá o tu papá un horario fijo, pon una silla firme contra la pared y empiecen por lo simple: pararse y sentarse sin usar las manos, sostenerse en un pie apoyándose en el respaldo, caminar en línea recta poniendo un pie delante del otro. Anoten cada sesión en un calendario a la vista. Si no puedes estar todas las veces, llama ese día para preguntar si lo hizo, y súmense los fines de semana. No tiene que ser tu papá o tu mamá: puede ser una abuela, una suegra o una vecina que vive sola. Si se ha caído, se marea o tiene una enfermedad del corazón, que la evalúen antes de empezar. Que la persona decida cuánto avanzar: el ejercicio es suyo, y el objetivo es que siga moviéndose sola.</p>
+        </details>
       </div>
     </div>
   </section>
 
-  <section class="parte" id="p7">
-    <h2><span class="n">4</span>Organizaciones que trabajan en esto</h2>
-    <p>Hay personas que ya están trabajando en esto. Conoce lo que hacen y, si quieres hacer más, súmate.</p>
+  <section class="parte banda arena" id="p7"><div class="w">
+    <div class="cabeza"><h2>Organizaciones que trabajan en esto</h2><p>Hay personas que ya están trabajando en esto. Conoce lo que hacen y, si quieres hacer más, súmate.</p></div>
     <div class="orgs">
       <a href="https://amanoz.cl/voluntariado/"><img src="https://www.google.com/s2/favicons?domain=amanoz.cl&sz=64" alt=""><div><h3>Fundación Amanoz</h3><p>Acompaña por teléfono y en visitas a personas mayores que viven solas, con voluntarios que llaman dos veces por semana.</p><span>amanoz.cl</span></div></a>
       <a href="https://www.fundacionlasrosas.cl/voluntariados/"><img src="https://www.google.com/s2/favicons?domain=fundacionlasrosas.cl&sz=64" alt=""><div><h3>Fundación Las Rosas</h3><p>Hogares para personas mayores pobres y dependientes en todo Chile, con orientación para quienes cuidan y voluntariado.</p><span>fundacionlasrosas.cl</span></div></a>
@@ -283,190 +75,181 @@ blockquote footer{font:500 14px/1.45 var(--f-ui); color:var(--gris)}
       <a href="https://www.senama.gob.cl"><img src="https://www.google.com/s2/favicons?domain=senama.gob.cl&sz=64" alt=""><div><h3>SENAMA</h3><p>Servicio Nacional del Adulto Mayor. Programa de Buen Trato, Fono Mayor y abogados del programa Defensor Mayor.</p><span>senama.gob.cl</span></div></a>
     </div>
     <a class="buscar-orgs" href="../organizaciones.html?area=mayores&amp;desde=proteccion-mayores"><div><b>Busca organizaciones cerca de ti</b><span>Más de 17 mil organizaciones de todo Chile, por región, comuna y causa.</span></div><i aria-hidden="true">›</i></a>
+  </div></section>
+  <a class="sigue" href="#p1"><div class="w"><b>El desafío en profundidad</b><span>Lo que está pasando, la evidencia y dónde seguir leyendo. 11 minutos de lectura.</span></div></a>
+</div>
+
+<div id="parte2">
+  <section class="parte w" id="p1">
+    <h2>Lo que está pasando</h2>
+    <div class="fila uno"><div class="lee">
+    <p>Envejecer en Chile se parece cada vez más a envejecer solo. Las familias son más chicas, los hijos viven lejos y en 2022 unas 530 mil personas mayores vivían solas.<sup><a href="#n11">11</a></sup> Esa distancia abre un espacio en que el daño puede ocurrir sin testigos: el hijo que se queda con la pensión, el llamado que pide una transferencia urgente, la caída de madrugada en el baño. Proteger a una persona mayor tampoco es tratarla como a un niño. Es cuidar que pueda seguir decidiendo sobre su vida, su dinero y su casa, y que cuando ya no pueda hacerlo sola, alguien la acompañe sin pasarle por encima.</p>
+    </div><div class="lado"><div class="cien" role="img" aria-label="22 de cada 100"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    <p class="cien-t">El 22,2% de las personas de 60 años o más tiene algún grado de dependencia.<sup><a href="#n12">12</a></sup></p></div></div>
+    <details class="cap"><summary><h3>Maltrato y abuso económico</h3><p>En el mundo, una de cada seis personas de 60 años o más sufrió algún maltrato en el último año.</p><b>1 de 6</b></summary>
+      <div class="fila"><div class="lee">
+        <p>En el mundo, una de cada seis personas de 60 años o más sufrió algún tipo de maltrato en el último año. El más común es el psicológico, que afecta al 11,6%, seguido por el económico, que afecta al 6,8%: que alguien se apropie de su dinero o de sus bienes.<sup><a href="#n13">13</a></sup><sup><a href="#n14">14</a></sup> Chile no tiene una medición nacional reciente. La última, de la Encuesta Nacional de Salud 2009-2010, encontró maltrato en el 7,7% de las personas de 65 años o más.<sup><a href="#n15">15</a></sup> Un estudio de la Universidad de Talca con 624 personas de 65 años o más de esa ciudad encontró en 2025 que el 11,7% había vivido al menos una situación de maltrato en el último año, más las mujeres que los hombres.<sup><a href="#n16">16</a></sup></p>
+    <p>Lo que sí hay son denuncias. El Servicio Nacional del Adulto Mayor (SENAMA) recibió 4.157 en 2025, y el 43% eran casos de violencia dentro de la familia que no habían llegado a tribunales.<sup><a href="#n17">17</a></sup> Son muchos menos que los casos reales, porque quien maltrata suele ser alguien de quien la persona mayor depende.</p>
+    <blockquote><p>Hay una subnotificación de los casos, por lo tanto, hay menos conciencia del problema y menos acción al respecto.</p><footer>Sergio Wehinger, académico de la Universidad de Talca<sup><a href="#n18">18</a></sup></footer></blockquote>
+    <p>El abuso económico es el más difícil de ver porque no deja marcas: un poder notarial firmado sin entender, una pensión que cobra otro, una casa traspasada «para que no haya problemas después». No hay cifras chilenas sobre cuánto ocurre, pero sí hay ley. Entre parientes, la regla general es que ciertos robos y estafas no se castigan penalmente, pero desde 2010 esa excepción no rige cuando la víctima tiene más de 60 años.<sup><a href="#n19">19</a></sup> Desde 2022, cometer un delito contra una persona mayor es una agravante que el juez debe considerar al fijar la pena.<sup><a href="#n20">20</a></sup> Y la Ley Integral de Personas Mayores, que rige desde junio de 2027, permite que cualquier persona pida a un tribunal de familia que proteja a una persona mayor, sin formalidades.<sup><a href="#n21">21</a></sup></p>
+    <p>El paso más difícil viene después de la denuncia, cuando la persona necesita otro lugar donde vivir. Las residencias públicas del SENAMA tienen lista de espera: en 2025, seis de cada diez personas que esperaban un cupo habían sido enviadas por tribunales de familia por maltrato o violencia intrafamiliar.<sup><a href="#n22">22</a></sup></p>
+    <blockquote><p>El tribunal no puede ordenar que una persona mayor ingrese inmediatamente.</p><footer>Jessica Arenas, jueza de familia<sup><a href="#n22">22</a></sup></footer></blockquote>
+      </div><div class="lado"><div class="grafico" role="img" aria-label="Personas de 60 años o más que sufrieron maltrato en el último año, en el mundo: Económico, 6,8%, Psicológico, 11,6%"><h3>Personas de 60 años o más que sufrieron maltrato en el último año, en el mundo</h3><div class="barras"><div style="--v:59"><b>6,8%</b><span></span><i>Económico</i></div><div style="--v:100"><b>11,6%</b><span></span><i>Psicológico</i></div></div><small>Yon y otros.<sup><a href="#n13">13</a></sup></small></div>
+        <aside class="puerta"><p>El maltrato es más frecuente entre las personas mayores que tienen poco apoyo. Importa que tengan con quién hablar.</p><a href="soledad.html" data-desafio="soledad-mayores">Ver Soledad en personas mayores <i aria-hidden="true">›</i></a></aside></div></div>
+    </details>
+    <details class="cap"><summary><h3>Estafas telefónicas y digitales</h3><p>El 39,3% de las personas de 60 a 69 años paga con tarjeta o transferencia.</p><b>39,3%</b></summary>
+      <div class="fila"><div class="lee">
+        <p>Las denuncias por estafas contra personas de 66 años o más pasaron de 1.969 en 2018 a 9.180 en 2025: se multiplicaron casi por cinco.<sup><a href="#n23">23</a></sup></p>
+    
+    <p>Hay dos tipos de estafa. Una es masiva y de bajo monto: mensajes de texto para «canjear puntos» o «retirar un paquete», falsos avisos del banco por WhatsApp. La otra es de alto monto y suele terminar en una sucursal: un llamado que inventa un accidente de un familiar, una deuda o un premio. A una mujer de 86 años la acompañaron hasta el banco con un «cuento del tío». La estafa se frenó porque alcanzó a hablar con su hijo antes de que le entregaran el dinero.<sup><a href="#n24">24</a></sup></p>
+    <p>Las personas mayores están más expuestas porque llegaron tarde a la banca digital. Menos de la mitad de las personas de 60 años o más usa internet con regularidad, y solo el 39,3% de quienes tienen entre 60 y 69 años paga con tarjeta o transferencia, frente al 55,2% de los menores de 40.<sup><a href="#n25">25</a></sup> Carabineros ha explicado que hay grupos organizados que buscan a personas mayores por teléfono o mensajes, aprovechando que conocen menos la tecnología.<sup><a href="#n26">26</a></sup></p>
+    <p>Una estafa pesa distinto según lo que se tiene. Las personas mayores son menos pobres que el promedio del país, con un 13,5% en pobreza frente al 17,3% de toda la población, pero muchas viven de un ingreso chico y fijo.<sup><a href="#n27">27</a></sup> Al menos la mitad de las pensiones de vejez autofinanciadas es más baja que la Pensión Garantizada Universal.<sup><a href="#n28">28</a></sup><sup><a href="#n29">29</a></sup> Sin esos aportes del Estado, la pobreza entre las personas de 60 años o más subiría al 34%.<sup><a href="#n30">30</a></sup> Para quien vive solo de la Pensión Garantizada Universal, un solo llamado puede llevarse más de un mes de ingreso, sin un sueldo futuro con que recuperarlo.</p>
+      </div><div class="lado"><div class="grafico" role="img" aria-label="Denuncias por estafas y otras defraudaciones con víctimas de 66 años o más: 1.969 en 2018 y 9.180 en 2025">
+      <h3>Denuncias por estafa con víctimas de 66 años o más</h3>
+      <div class="barras dos">
+        <div style="--v:21.4"><b>1.969</b><span></span><i>2018</i></div>
+        <div style="--v:100"><b>9.180</b><span></span><i>2025</i></div>
+      </div>
+      <small>Son denuncias, no casos: muchas víctimas no denuncian por vergüenza. No hay cifras públicas de los años intermedios.<sup><a href="#n23">23</a></sup></small>
+    </div>
+        <aside class="puerta"><p>Quien aprende tarde a usar internet aprende también tarde a desconfiar de él. Enseñar a usar el celular es también enseñar a reconocer una estafa.</p><a href="brecha-digital.html" data-desafio="brecha-digital">Ver Brecha digital <i aria-hidden="true">›</i></a></aside></div></div>
+    </details>
+    <details class="cap"><summary><h3>Caídas y una casa segura</h3><p>El 37% de las personas de 60 años o más se cayó al menos una vez en un año.</p><b>37%</b></summary>
+      <div class="fila"><div class="lee">
+        <p>El 37% de las personas de 60 años o más en Chile se cayó al menos una vez en el último año, según la Encuesta Nacional de Salud 2009-2010, la última que lo midió. El estudio SABE, en Santiago, había encontrado un 35,3%.<sup><a href="#n31">31</a></sup> En el mundo, las caídas mataron a unas 842 mil personas en 2023, y siete de cada diez tenían 60 años o más.<sup><a href="#n2">2</a></sup></p>
+    <p>La consecuencia más grave de una caída es la fractura de cadera. En 2017 hubo 7.421 en Chile, y se estima que tres de cada diez personas que la sufren mueren durante el año siguiente.<sup><a href="#n32">32</a></sup> Entre quienes sobreviven, solo entre el 40% y el 60% vuelve a caminar como antes, y entre el 10% y el 20% termina viviendo en una residencia.<sup><a href="#n33">33</a></sup> El miedo a caerse de nuevo también encierra: muchas personas dejan de salir, pierden fuerza y quedan con más riesgo de caer.<sup><a href="#n34">34</a></sup></p>
+    <p>El riesgo crece cuando la casa no ayuda: una escalera sin pasamanos, un baño sin barras, una alfombra suelta, poca luz en el pasillo. La Organización Mundial de la Salud cuenta la pobreza y las viviendas precarias entre los factores de riesgo de caídas.<sup><a href="#n2">2</a></sup> Los consultorios ofrecen talleres gratuitos de ejercicio y prevención de caídas para personas mayores, del programa Más Adultos Mayores Autovalentes, pero entre 2016 y 2019 llegaron a entre el 6% y el 7% de quienes podían usarlos.<sup><a href="#n35">35</a></sup></p>
+      </div><div class="lado"><aside class="puerta"><p>Una pensión chica obliga a elegir entre los remedios, la cuenta de la luz y arreglar el baño. Lo que alcanza a fin de mes también decide cuán segura es una casa.</p><a href="fin-de-mes.html" data-desafio="fin-de-mes">Ver Llegar a fin de mes <i aria-hidden="true">›</i></a></aside></div></div>
+    </details>
+    <details class="cap"><summary><h3>Cuando aparece la dependencia</h3><p>Después de los 90 años, siete de cada diez personas dependen de otra.</p><b>7 de 10</b></summary>
+      <div class="fila"><div class="lee">
+        <p>El 22,2% de las personas de 60 años o más en Chile tiene algún grado de dependencia: necesita ayuda para comer, bañarse, vestirse o salir. Son casi 800 mil personas, y 288 mil tienen dependencia severa. La proporción crece con la edad: después de los 90 años, siete de cada diez dependen de otro.<sup><a href="#n12">12</a></sup></p>
+    
+    <p>Casi siempre cuida una mujer de la familia. De quienes cuidan a una persona mayor con dependencia severa, casi ocho de cada diez son mujeres y menos de una de cada diez recibe un pago.<sup><a href="#n12">12</a></sup> Desde 2026 una ley crea el Sistema Nacional de Apoyos y Cuidados, que se implementa de forma gradual.<sup><a href="#n36">36</a></sup> Cuando la familia ya no puede, la alternativa es una residencia. En 2026 había cerca de mil residencias con autorización sanitaria en todo Chile, la mitad en la Región Metropolitana.<sup><a href="#n37">37</a></sup> El último catastro, de 2021, contó unas 24 mil plazas, y más de una de cada cuatro estaba en residencias sin autorización sanitaria.<sup><a href="#n12">12</a></sup></p>
+    <p>Esas residencias informales existen porque se necesitan. Y vivir en una residencia, con o sin autorización, no siempre es una decisión propia. El Comité para la Prevención de la Tortura encontró en una residencia que la mayoría de los residentes no sabía por qué había ingresado.<sup><a href="#n38">38</a></sup> Y cuando no hay residencia, la persona se queda en el hospital. En 2025, de los pacientes que seguían hospitalizados con alta médica porque no tenían adónde ir, siete de cada diez eran personas mayores.<sup><a href="#n39">39</a></sup></p>
+    
+    <p>La dependencia plantea también una pregunta difícil: quién decide. Chile ratificó en 2017 la Convención Interamericana sobre la Protección de los Derechos Humanos de las Personas Mayores, que protege su derecho a decidir sobre su vida y a dar su consentimiento informado.<sup><a href="#n40">40</a></sup> Desde junio de 2027, la Ley Integral prohíbe exigirle a alguien que acredite su lucidez solo por su edad, salvo que lo ordene un tribunal.<sup><a href="#n21">21</a></sup></p>
+      </div><div class="lado"><div class="grafico" role="img" aria-label="Personas con algún grado de dependencia, por edad: 60 a 69 años 13,7%, 70 a 79 años 22%, 80 a 89 años 42,4%, 90 años o más 71,5%">
+      <h3>Personas con algún grado de dependencia, por edad</h3>
+      <div class="barras">
+        <div style="--v:19.2"><b>13,7%</b><span></span><i>60 a 69</i></div>
+        <div style="--v:30.8"><b>22%</b><span></span><i>70 a 79</i></div>
+        <div style="--v:59.3"><b>42,4%</b><span></span><i>80 a 89</i></div>
+        <div style="--v:100"><b>71,5%</b><span></span><i>90 o más</i></div>
+      </div>
+      <small>Encuesta Nacional de Discapacidad y Dependencia 2022. Incluye dependencia leve, moderada y severa.<sup><a href="#n12">12</a></sup></small>
+    </div>
+        <aside class="puerta"><p>Detrás de cada persona mayor con dependencia hay casi siempre una mujer que la cuida sin descanso y sin sueldo, y que también necesita apoyo.</p><a href="cuidar-a-quien-cuida.html" data-desafio="cuidar-a-quien-cuida">Ver Cuidar a quien cuida <i aria-hidden="true">›</i></a></aside></div></div>
+    </details>
   </section>
 
-  <div class="ayuda">
-    <p><b>Si sabes de una persona mayor maltratada, abandonada o despojada:</b> denuncia en Carabineros (133), Fono Familia de Carabineros (149), la PDI (134), la Fiscalía o el tribunal de familia. <b>Para orientarte sobre qué hacer:</b> Fono Mayor del SENAMA, 800 400 035, gratis, de lunes a viernes de 9 a 18 horas; no recibe denuncias.<sup><a href="#n41">41</a></sup> <b>Si es una estafa en curso:</b> corta, llama tú al banco por su número oficial y pide bloquear las cuentas.</p>
-  </div>
-
-  <section class="parte" id="p4">
-    <h2><span class="n">5</span>Lo que muestra la evidencia</h2>
-    <h3>El ejercicio previene caídas</h3>
-    <p>Es el tema con mejor evidencia. La revisión Cochrane de 108 ensayos aleatorios encontró que el ejercicio reduce el número de caídas en un 23%, con certeza alta: 195 caídas menos por cada mil personas al año. Los ejercicios de equilibrio y funcionales, como levantarse de una silla o subir un escalón, las reducen en un 24%, y combinados con ejercicios de fuerza, en un 34%. El tai chi también las reduce.<sup><a href="#n35">35</a></sup><sup><a href="#n42">42</a></sup></p>
-
-    <h3>Más tiempo, más efecto</h3>
-    <p>Los programas que desafían el equilibrio y suman más de tres horas a la semana redujeron las caídas en un 39%, más que los programas más livianos.<sup><a href="#n43">43</a></sup> En personas de alrededor de 80 años, un programa de ejercicios en la casa llamado Otago redujo las caídas en un 32% y la mortalidad durante el año siguiente.<sup><a href="#n44">44</a></sup> Cuesta sostenerlo: al año, solo un tercio de los participantes seguía haciendo los ejercicios tres veces por semana.<sup><a href="#n44">44</a></sup></p>
-
-    <h3>Menos fracturas</h3>
-    <p>Una revisión de 17 ensayos encontró que el ejercicio reduce en un 37% las caídas que causan alguna lesión y en un 61% las que terminan en fractura.<sup><a href="#n36">36</a></sup> Las guías mundiales de 2022 recomiendan que se le pregunte a toda persona mayor si se ha caído, porque muchas no lo cuentan, y que se le ofrezca un programa de ejercicio de equilibrio.<sup><a href="#n37">37</a></sup></p>
-
-    <h3>Arreglar la casa sirve cuando hay riesgo</h3>
-    <p>Quitar los peligros de la casa reduce las caídas entre quienes tienen más riesgo, pero no en el resto; las cifras están en la primera acción.<sup><a href="#n32">32</a></sup></p>
-
-    <h3>El maltrato es más frecuente donde falta apoyo</h3>
-    <p>En un estudio con casi seis mil personas mayores en Estados Unidos, una de cada diez había sufrido maltrato en el último año, y los rasgos que más se repetían entre las víctimas eran tener poco apoyo social y haber vivido antes un hecho traumático.<sup><a href="#n45">45</a></sup> Es una asociación, no una causa, pero coincide con otras revisiones, que cuentan el aislamiento y la falta de apoyo social entre los factores de riesgo del maltrato.<sup><a href="#n46">46</a></sup></p>
-
-    <h3>Sobre cómo prevenir el maltrato se sabe poco</h3>
-    <p>Una revisión Cochrane no encontró evidencia suficiente para saber si alguna intervención reduce el maltrato a personas mayores.<sup><a href="#n47">47</a></sup> En un ensayo con 260 familiares que cuidaban a una persona con demencia, un programa de apoyo psicológico bajó su ansiedad y su depresión, pero no redujo el maltrato.<sup><a href="#n48">48</a></sup> La Organización Mundial de la Salud considera prometedores el apoyo a quienes cuidan, las líneas de ayuda y los equipos que combinan salud, trabajo social y justicia, pero advierte que faltan estudios. Dentro de las residencias, en todo el mundo, dos de cada tres trabajadores reconocen haber cometido alguna forma de maltrato en el último año.<sup><a href="#n49">49</a></sup><sup><a href="#n3">3</a></sup></p>
-
-    <h3>Avisar a tiempo frena las estafas, por un tiempo</h3>
-    <p>Un metaanálisis estimó que una de cada dieciocho personas mayores sin deterioro cognitivo es víctima de un fraude cada año.<sup><a href="#n50">50</a></sup> Las que están deprimidas y sienten que les falta compañía caen más: en un estudio, el 14% de ellas había sufrido un fraude, frente al 4,1% del resto. Es una asociación, no prueba que la soledad cause el fraude.<sup><a href="#n51">51</a></sup> Advertir sirve. En un experimento con 895 personas que ya habían sido estafadas, un aviso sobre una estafa redujo la probabilidad de caer en un engaño simulado. El aviso sobre la misma estafa dejó de funcionar a las cuatro semanas, mientras que el aviso sobre otra estafa seguía funcionando.<sup><a href="#n52">52</a></sup> Repetir el aviso parece ayudar más. En un ensayo con víctimas de fraudes por correo, cinco cartas sucesivas redujeron la revictimización en un 22,4%, aunque ese estudio todavía no se ha publicado completo.<sup><a href="#n53">53</a></sup></p>
-
-    <h3>Frenar la estafa en el banco</h3>
-    <p>En el Reino Unido, desde 2016, los cajeros de los bancos están entrenados para detectar a un cliente que retira dinero bajo presión y llamar a la policía, que llega de inmediato. El programa informa que hasta 2022 evitó fraudes y permitió 1.202 detenciones, aunque son cifras propias y no hay una evaluación independiente.<sup><a href="#n54">54</a></sup></p>
+  <section class="parte w" id="p4">
+    <h2>Lo que muestra la evidencia</h2>
+    <div class="evc">
+      <details><summary><h3>El ejercicio previene caídas</h3></summary><p>Es el tema con mejor evidencia. La revisión Cochrane de 108 ensayos aleatorios encontró que el ejercicio reduce el número de caídas en un 23%, con certeza alta: 195 caídas menos por cada mil personas al año. Los ejercicios de equilibrio y funcionales, como levantarse de una silla o subir un escalón, las reducen en un 24%, y combinados con ejercicios de fuerza, en un 34%. El tai chi también las reduce.<sup><a href="#n5">5</a></sup><sup><a href="#n41">41</a></sup></p></details>
+      <details><summary><h3>Más tiempo, más efecto</h3></summary><p>Los programas que desafían el equilibrio y suman más de tres horas a la semana redujeron las caídas en un 39%, más que los programas más livianos.<sup><a href="#n42">42</a></sup> En personas de alrededor de 80 años, un programa de ejercicios en la casa llamado Otago redujo las caídas en un 32% y la mortalidad durante el año siguiente.<sup><a href="#n43">43</a></sup> Cuesta sostenerlo: al año, solo un tercio de los participantes seguía haciendo los ejercicios tres veces por semana.<sup><a href="#n43">43</a></sup></p></details>
+      <details><summary><h3>Menos fracturas</h3></summary><p>Una revisión de 17 ensayos encontró que el ejercicio reduce en un 37% las caídas que causan alguna lesión y en un 61% las que terminan en fractura.<sup><a href="#n6">6</a></sup> Las guías mundiales de 2022 recomiendan que se le pregunte a toda persona mayor si se ha caído, porque muchas no lo cuentan, y que se le ofrezca un programa de ejercicio de equilibrio.<sup><a href="#n7">7</a></sup></p></details>
+      <details><summary><h3>Arreglar la casa sirve cuando hay riesgo</h3></summary><p>Quitar los peligros de la casa reduce las caídas entre quienes tienen más riesgo, pero no en el resto; las cifras están en la primera acción.<sup><a href="#n1">1</a></sup></p></details>
+      <details><summary><h3>El maltrato es más frecuente donde falta apoyo</h3></summary><p>En un estudio con casi seis mil personas mayores en Estados Unidos, una de cada diez había sufrido maltrato en el último año, y los rasgos que más se repetían entre las víctimas eran tener poco apoyo social y haber vivido antes un hecho traumático.<sup><a href="#n44">44</a></sup> Es una asociación, no una causa, pero coincide con otras revisiones, que cuentan el aislamiento y la falta de apoyo social entre los factores de riesgo del maltrato.<sup><a href="#n45">45</a></sup></p></details>
+      <details><summary><h3>Sobre cómo prevenir el maltrato se sabe poco</h3></summary><p>Una revisión Cochrane no encontró evidencia suficiente para saber si alguna intervención reduce el maltrato a personas mayores.<sup><a href="#n46">46</a></sup> En un ensayo con 260 familiares que cuidaban a una persona con demencia, un programa de apoyo psicológico bajó su ansiedad y su depresión, pero no redujo el maltrato.<sup><a href="#n47">47</a></sup> La Organización Mundial de la Salud considera prometedores el apoyo a quienes cuidan, las líneas de ayuda y los equipos que combinan salud, trabajo social y justicia, pero advierte que faltan estudios. Dentro de las residencias, en todo el mundo, dos de cada tres trabajadores reconocen haber cometido alguna forma de maltrato en el último año.<sup><a href="#n48">48</a></sup><sup><a href="#n14">14</a></sup></p></details>
+      <details><summary><h3>Avisar a tiempo frena las estafas, por un tiempo</h3></summary><p>Un metaanálisis estimó que una de cada dieciocho personas mayores sin deterioro cognitivo es víctima de un fraude cada año.<sup><a href="#n49">49</a></sup> Las que están deprimidas y sienten que les falta compañía caen más: en un estudio, el 14% de ellas había sufrido un fraude, frente al 4,1% del resto. Es una asociación, no prueba que la soledad cause el fraude.<sup><a href="#n50">50</a></sup> Advertir sirve. En un experimento con 895 personas que ya habían sido estafadas, un aviso sobre una estafa redujo la probabilidad de caer en un engaño simulado. El aviso sobre la misma estafa dejó de funcionar a las cuatro semanas, mientras que el aviso sobre otra estafa seguía funcionando.<sup><a href="#n51">51</a></sup> Repetir el aviso parece ayudar más. En un ensayo con víctimas de fraudes por correo, cinco cartas sucesivas redujeron la revictimización en un 22,4%, aunque ese estudio todavía no se ha publicado completo.<sup><a href="#n52">52</a></sup></p></details>
+      <details><summary><h3>Frenar la estafa en el banco</h3></summary><p>En el Reino Unido, desde 2016, los cajeros de los bancos están entrenados para detectar a un cliente que retira dinero bajo presión y llamar a la policía, que llega de inmediato. El programa informa que hasta 2022 evitó fraudes y permitió 1.202 detenciones, aunque son cifras propias y no hay una evaluación independiente.<sup><a href="#n53">53</a></sup></p></details>
+    </div>
   </section>
 
-  <section class="parte" id="p5">
-    <h2><span class="n">6</span>Lo que todavía no sabemos</h2>
+  <div class="w resto">
+  <section class="parte" id="p5"><details class="cap"><summary><h2>Lo que todavía no sabemos</h2><p>La última medición nacional del maltrato a personas mayores es de 2010, y la de caídas, de la misma época.</p></summary><div class="cols">
     <p>La última medición nacional del maltrato a personas mayores es de 2010, y la de caídas, de la misma época. Desde entonces el país envejeció, cambiaron las familias y llegaron las estafas digitales, pero nadie ha vuelto a medir a nivel nacional cuántas personas mayores sufren maltrato o se caen cada año. Las denuncias de estafas tienen datos de 2018 y de 2025, sin los años intermedios.</p>
     <p>Tampoco hay datos sobre el abuso económico dentro de la familia: cuántos poderes se firman sin entender, cuántas pensiones cobra otro, cuántas casas se traspasan. No se sabe cuántas personas mayores viven en casas que las ponen en riesgo de caer. El programa Más Adultos Mayores Autovalentes no tiene una evaluación publicada de su efecto en las caídas, y no hay estudios chilenos sobre qué protege de las estafas.</p>
     <div class="nosabe"><p>Faltan cifras para saber cuántas personas mayores son maltratadas, estafadas o se caen cada año en Chile. Pero lo que se sabe alcanza para actuar: las caídas se previenen con ejercicio, y el maltrato y las estafas son más frecuentes entre quienes tienen menos apoyo.</p></div>
-  </section>
-
-  <section class="parte profundizar" id="p6">
-    <h2>Para profundizar</h2>
-    <h3 class="sub">Charlas</h3>
+  </div></details></section>
+  <section class="parte profundizar" id="p6"><details class="cap"><summary><h2>Para profundizar</h2><p>Charlas, libros y guías.</p></summary><div class="rec">
+    <div><h3 class="sub">Charlas</h3><div class="recs">
     <div class="recurso"><div class="video"><iframe src="https://embed.ted.com/talks/lang/es/jane_walsh_the_rise_of_predatory_scams_and_how_to_prevent_them" title="Charla TED" loading="lazy" allow="autoplay; fullscreen; encrypted-media" allowfullscreen></iframe></div><p class="tipo">TEDx · 14 min · subtítulos en español</p><h3><a href="https://www.ted.com/talks/jane_walsh_the_rise_of_predatory_scams_and_how_to_prevent_them?language=es">El aumento de las estafas abusivas y cómo prevenirlas</a></h3><p class="autor">Jane Walsh</p><p class="r">Una experta en fraudes explica cómo eligen los estafadores a sus víctimas y por qué tantas personas mayores caen. Sirve para conversar con tus papás sobre las señales de un engaño sin hacerlos sentir torpes.</p></div>
     <div class="recurso"><div class="video"><iframe src="https://www.youtube-nocookie.com/embed/_MnRTTNm4vg" title="Reportaje" loading="lazy" allow="autoplay; fullscreen; encrypted-media" allowfullscreen></iframe></div><p class="tipo">Reportaje · en español</p><h3><a href="https://www.youtube.com/watch?v=_MnRTTNm4vg">Abuso patrimonial: saqueadores de la vejez</a></h3><p class="autor">24 Horas Reportajes, con la Corporación de Asistencia Judicial</p><p class="r">Un reportaje chileno sobre cuidadores e hijos que se quedan con pensiones, casas y terrenos de personas mayores. Muestra cómo se ve el abuso económico y que lo perdido se puede recuperar en tribunales.</p></div>
     <div class="recurso"><div class="video"><iframe src="https://www.youtube-nocookie.com/embed/vnXAipYzCH0" title="Video" loading="lazy" allow="autoplay; fullscreen; encrypted-media" allowfullscreen></iframe></div><p class="tipo">Video · en español</p><h3><a href="https://www.youtube.com/watch?v=vnXAipYzCH0">Prevención de caídas en el adulto mayor</a></h3><p class="autor">CESFAM San Alberto Hurtado</p><p class="r">Un equipo de un consultorio chileno explica por qué se caen las personas mayores y qué se puede hacer en la casa. Breve y práctico, útil para mirar con tus papás antes de revisar su casa.</p></div>
     <div class="recurso"><div class="video"><iframe src="https://embed.ted.com/talks/lang/es/nikki_austin_shipp_prepare_for_your_loved_ones_changing_needs_as_they_age" title="Charla TED" loading="lazy" allow="autoplay; fullscreen; encrypted-media" allowfullscreen></iframe></div><p class="tipo">TEDx · 10 min · subtítulos en español</p><h3><a href="https://www.ted.com/talks/nikki_austin_shipp_prepare_for_your_loved_ones_changing_needs_as_they_age?language=es">Prepárate para las necesidades de tus seres queridos cuando envejezcan</a></h3><p class="autor">Nikki Austin-Shipp</p><p class="r">Una especialista en cuidados explica qué conversar en familia antes de que aparezca la dependencia. Ayuda a planificar con tiempo, y con la persona mayor, en vez de decidir de urgencia y por ella.</p></div>
-    <h3 class="sub">Libros</h3>
-    <div class="recurso lectura"><span class="mini tipo-txt" style="background:#B8321D">Galaxia Gutenberg<small>2015</small></span><div><p class="tipo">Libro · 2015</p><h3>Ser mortal. La medicina y lo que importa al final</h3><p class="autor">Atul Gawande</p><p class="r">Un cirujano reflexiona sobre cómo cuidamos a las personas mayores cuando pierden autonomía, y sobre las residencias que protegen el cuerpo pero olvidan lo que la persona quiere. Cambia la manera de mirar la dependencia.</p></div></div>
-    <div class="recurso lectura"><span class="mini tipo-txt" style="background:#2459C4">Reservoir Books<small>2015</small></span><div><p class="tipo">Libro · 2015</p><h3>¿Podemos hablar de algo más agradable?</h3><p class="autor">Roz Chast</p><p class="r">Una novela gráfica en que la autora cuenta, con humor y honestidad, los últimos años de sus padres: las caídas, el dinero, la residencia. Útil para hijos que están empezando a cuidar.</p></div></div>
-    <h3 class="sub">Guías</h3>
-    <div class="recurso lectura"><a class="mini tipo-txt" style="background:#123F2B" href="https://vivifrail.com/wp-content/uploads/2019/11/VIVIFRAILESP-Interactivo.pdf">Vivifrail<small>2017</small></a><div><p class="tipo">Guía · gratuita · 66 páginas</p><h3><a href="https://vivifrail.com/wp-content/uploads/2019/11/VIVIFRAILESP-Interactivo.pdf">Programa de ejercicio físico multicomponente para la prevención de la fragilidad y el riesgo de caídas</a></h3><p class="autor">Vivifrail, Unión Europea</p><p class="r">Explica cómo medir en la casa el nivel de una persona mayor y trae rutinas ilustradas para cada nivel. Es la guía que sirve para la acción de los ejercicios.</p></div></div>
-    <div class="recurso lectura"><a class="mini tipo-txt" style="background:#2459C4" href="https://medicina.uc.cl/wp-content/uploads/2025/09/G2-Prevencion-caidas-Renteria-C.pdf">UC<small>2025</small></a><div><p class="tipo">Guía · gratuita · 1 página</p><h3><a href="https://medicina.uc.cl/wp-content/uploads/2025/09/G2-Prevencion-caidas-Renteria-C.pdf">Pasos firmes: la seguridad parte en la casa</a></h3><p class="autor">Facultad de Medicina, Pontificia Universidad Católica de Chile</p><p class="r">Una lámina para revisar la casa pieza por pieza: luz, alfombras, baño y escaleras. Se puede imprimir y recorrer la casa con ella.</p></div></div>
-    <div class="recurso lectura"><a class="mini tipo-txt" style="background:#151515" href="https://files.consumerfinance.gov/f/documents/cfpb_preventing-elder-financial-abuse_friends-family-guide_es.pdf">Abuso financiero</a><div><p class="tipo">Guía · gratuita · 32 páginas · en español</p><h3><a href="https://files.consumerfinance.gov/f/documents/cfpb_preventing-elder-financial-abuse_friends-family-guide_es.pdf">Cómo prevenir el abuso financiero de las personas mayores</a></h3><p class="autor">Oficina para la Protección Financiera del Consumidor, Estados Unidos</p><p class="r">Escrita para familiares y amigos: señales de abuso económico y de estafa, y cómo conversarlo sin quitarle a la persona mayor el control de su dinero. Los teléfonos son de Estados Unidos, pero las señales sirven en cualquier parte.</p></div></div>
-  </section>
-
-  <section class="notas" id="notas">
-    <h2>Notas y fuentes</h2>
-    <ol>
-      <li id="n1">CNN Chile, <a href="https://www.cnnchile.com/pais/estudio-adultos-mayores-no-amigos-viven-solos-uc-confuturo_20231030/">estudio del Observatorio del Envejecimiento UC-Confuturo sobre los vínculos sociales de las personas mayores</a> (30 de octubre de 2023), con datos de la Encuesta CASEN 2022. El Centro de Investigación en Políticas de la Universidad del Desarrollo da 531 mil, el 14,6% de las personas mayores.</li>
-      <li id="n2">Yon y otros, <a href="https://doi.org/10.1016/S2214-109X(17)30006-2">Elder abuse prevalence in community settings: a systematic review and meta-analysis</a>, <i>The Lancet Global Health</i> 5(2) (2017). 52 estudios de 28 países: 15,7% en total; psicológico 11,6%, económico 6,8%, negligencia 4,2%, físico 2,6%, sexual 0,9%.</li>
-      <li id="n3">Organización Mundial de la Salud, <a href="https://www.who.int/news-room/fact-sheets/detail/abuse-of-older-people">Abuse of older people</a>, nota descriptiva (15 de junio de 2024). Hay una <a href="https://www.who.int/es/news-room/fact-sheets/detail/abuse-of-older-people">versión en español</a> de 2022.</li>
-      <li id="n4">Comisión Económica para América Latina y el Caribe, <a href="https://www.cepal.org/en/node/50697">resumen de la Encuesta Nacional de Salud 2009-2010 de Chile sobre maltrato a personas mayores</a>: 7,7% en personas de 65 años o más (8,7% en mujeres y 6,4% en hombres). Es la única medición nacional publicada.</li>
-      <li id="n5">G5 Noticias, <a href="https://g5noticias.cl/2026/12/18/investigacion-revela-cifras-de-maltrato-de-personas-mayores-en-la-region-del-maule/">Investigación revela cifras de maltrato de personas mayores en la Región del Maule</a> (18 de diciembre de 2026). Estudio de la Universidad de Talca dirigido por Germán Lobos (Fondecyt 1251639): 12,9% en mujeres y 8,3% en hombres.</li>
-      <li id="n6">24 Horas, <a href="https://www.24horas.cl/informe-especial/data/maltrato-a-personas-mayores-en-eleam-reclamos-en-senama-aumentaron">Maltrato a personas mayores en ELEAM: reclamos en SENAMA aumentaron 17% entre 2024 y 2025</a> (16 de octubre de 2026). Denuncias y reclamos del Programa Buen Trato obtenidos por transparencia; no son denuncias penales.</li>
-      <li id="n7">El Mostrador, <a href="https://www.elmostrador.cl/agenda-pais/agenda-social/2026/07/27/maltrato-a-personas-mayores-persiste-en-chile-alertan-por-violencia-psicologica-y-edadismo/">Maltrato a personas mayores persiste en Chile: alertan por violencia psicológica y edadismo</a> (27 de julio de 2026).</li>
-      <li id="n8"><a href="https://www.bcn.cl/leychile/navegar?idNorma=1984">Código Penal</a>, artículo 489, inciso final, incorporado por la <a href="https://www.bcn.cl/leychile/navegar?idLey=20427">Ley 20.427</a> (2010): «esta exención no será aplicable cuando la víctima sea una persona mayor de sesenta años».</li>
-      <li id="n9"><a href="https://www.bcn.cl/leychile/navegar?idLey=21483">Ley 21.483</a> (2022), que agrega la agravante del artículo 12 N° 22 del Código Penal; <a href="https://www.bcn.cl/portal/leyfacil/recurso/aumento-de-penas-para-delitos-contra-menores-de-18-anos-adultos-mayores-y-personas-con-discapacidad">explicación en Ley Fácil</a> de la Biblioteca del Congreso Nacional.</li>
-      <li id="n10">Academia Judicial de Chile, <a href="https://academiajudicial.cl/wp-content/uploads/2026/08/Actualizacion_normativa_ley_21822-1.pdf">Actualización normativa: Ley 21.822, Ley Integral de Personas Mayores</a> (agosto de 2026). Artículo 8 y nuevos artículos 102 Ñ a 102 V de la Ley 19.968; rige desde el 1 de junio de 2027. <a href="https://www.bcn.cl/leychile/navegar?idNorma=1224632">Texto de la ley</a>.</li>
-      <li id="n11">Llanos y Mercado, <a href="https://www.ciperchile.cl/2025/05/15/insuficiencia-en-hogares-de-larga-estadia-838-adultos-mayores-estan-en-lista-de-espera-510-derivados-desde-tribunales-por-maltrato/">Insuficiencia en hogares de larga estadía: 838 adultos mayores están en lista de espera, 510 derivados desde tribunales por maltrato</a>, CIPER (15 de mayo de 2025), con datos del SENAMA. La espera promedio era de unos nueve meses.</li>
-      <li id="n12">Diario USACH, <a href="https://www.diariousach.cl/estafas-contra-los-adultos-mayores-muestran-alza-historica-9-180-casos-en">Estafas contra los adultos mayores muestran alza histórica: 9.180 casos en 2025</a> (16 de marzo de 2026), y <a href="https://www.meganoticias.cl/nacional/517212-estafas-adultos-mayores-aumento-denuncias-chile-fraudes-sms-llamadas-17-03-2026.html">Meganoticias</a> (17 de marzo de 2026), con datos de la Subsecretaría de Prevención del Delito sobre denuncias por estafas y otras defraudaciones.</li>
-      <li id="n13">Sabes.cl, <a href="https://sabes.cl/2026/04/10/cuento-del-tio-en-talcahuano-termina-con-dos-detenidas-adulta-mayor-iba-a-ser-estafada-por-mas-de-20-millones">Cuento del tío en Talcahuano termina con dos detenidas</a> (10 de abril de 2026).</li>
-      <li id="n14">Silva, <a href="https://www.cmfchile.cl/portal/estadisticas/626/articles-109211_doc_pdf.pdf">Un enfoque financiero de la «economía plateada» en Chile</a>, Nota Técnica 03/26, Comisión para el Mercado Financiero (marzo de 2026), con datos de Conecta Mayor UC (2024) y de la encuesta CAF-CMF (2023). Uso de tarjetas o transferencias: 39,3% entre 60 y 69 años, 43,2% en mayores de 70 y 55,2% en menores de 40.</li>
-      <li id="n15">Inteligencia Jurídica, <a href="https://www.portal.ijuridica.cl/2026/08/debaten-proyecto-para-priorizar-atencion-a-personas-mayores-victimas-de-estafas/">Debaten proyecto para priorizar atención a personas mayores víctimas de estafas</a> (30 de agosto de 2026), sobre la sesión de la Comisión de Personas Mayores y Discapacidad de la Cámara de Diputadas y Diputados (boletín 18.511-07).</li>
-      <li id="n16">Ministerio de Desarrollo Social y Familia, <a href="https://observatorio.ministeriodesarrollosocial.gob.cl/storage/docs/casen/2024/Resultados_Pobreza_Ingresos_Casen_2024.pdf">Encuesta CASEN 2024: resultados de pobreza por ingresos</a> (2025). Nueva metodología.</li>
-      <li id="n17">El Desconcierto, <a href="https://eldesconcierto.cl/actualidad/la-mitad-pensiones-autofinanciadas-es-menor-170-mil-contar-pgu-y-mujeres-la-cifra-es-119-mil-n5460250">nota sobre el monto de las pensiones autofinanciadas sin contar la PGU</a> (junio de 2026), con datos de la Fundación SOL. En las mujeres son todavía más bajas.</li>
-      <li id="n18">ChileAtiende, <a href="https://www.chileatiende.gob.cl/fichas/130457">Pensión Garantizada Universal</a>. Monto vigente desde febrero de 2026.</li>
-      <li id="n19">Emol, <a href="https://www.emol.com/noticias/Nacional/2026/01/10/1188154/casen-pobreza-influencia-estado-subsidios.html">cálculo de Gonzalo Durán sobre la pobreza sin transferencias del Estado, con datos de la CASEN 2024</a> (10 de enero de 2026).</li>
-      <li id="n20">Leiva y otros, <a href="https://doi.org/10.4067/S0034-98872019000700877">Factores asociados a caídas en adultos mayores chilenos: evidencia de la Encuesta Nacional de Salud 2009-2010</a>, <i>Revista Médica de Chile</i> 147(7) (2019). 1.334 personas de 60 años o más; el artículo cita el 35,3% del estudio SABE.</li>
-      <li id="n21">Organización Mundial de la Salud, <a href="https://www.who.int/es/news-room/fact-sheets/detail/falls">Caídas</a>, nota descriptiva (21 de octubre de 2026).</li>
-      <li id="n22">Barahona y otros, <a href="https://doi.org/10.5867/medwave.2020.05.7939">Incidence, risk factors and case fatality rate for hip fracture in Chile: a cross-sectional study based on 2017 national registries</a>, <i>Medwave</i> 20(5) (2020). Letalidad anual estimada de 30%.</li>
-      <li id="n23">Dyer y otros, <a href="https://doi.org/10.1186/s12877-016-0332-0">A critical review of the long-term disability outcomes following hip fracture</a>, <i>BMC Geriatrics</i> 16 (2016).</li>
-      <li id="n24">Scheffer y otros, <a href="https://doi.org/10.1093/ageing/afm169">Fear of falling: measurement strategy, prevalence, risk factors and consequences among older persons</a>, <i>Age and Ageing</i> 37(1) (2008). Revisión de estudios observacionales.</li>
-      <li id="n25">Dirección de Presupuestos, <a href="https://www.dipres.gob.cl/597/articles-205702_informe_final.pdf">Evaluación del programa Más Adultos Mayores Autovalentes</a>, informe final (2020), cuadro 15: cobertura efectiva de 7,3% en 2016 y 6,2% en 2019. El panel evaluador la califica de «muy baja».</li>
-      <li id="n26">Observatorio del Envejecimiento UC-Confuturo, <a href="https://observatorioenvejecimiento.uc.cl/wp-content/uploads/2023/12/Reporte-Observatorio-Envejecimiento-Dependencia-y-Cuidados-Institucionales.pdf">Dependencia en las personas mayores y cuidados institucionales</a> (diciembre de 2023), con datos de la Encuesta Nacional de Discapacidad y Dependencia 2022 y del catastro de residencias del SENAMA de 2021 (24.178 plazas). La proporción de mujeres entre quienes cuidan a una persona mayor con dependencia severa es cálculo propio con la <a href="https://observatorio.ministeriodesarrollosocial.gob.cl/storage/docs/endide/230630_Base_de_datos_ENDIDE_2022_adultos_cuidadores_y_NNA.dta.dta.zip">base de datos de la ENDIDE 2022</a> (Ministerio de Desarrollo Social y Familia): entre 76% y 80%, según cómo se defina a la cuidadora principal. Un informe anterior publicó 96,3%, cifra que no pudimos reproducir.</li>
-      <li id="n27"><a href="https://www.bcn.cl/leychile/navegar?idLey=21805">Ley 21.805</a>, que crea el Sistema Nacional de Apoyos y Cuidados (Diario Oficial, 16 de febrero de 2026).</li>
-      <li id="n28">Emol, <a href="https://www.emol.com/noticias/Nacional/2026/09/16/1211645/minsal-detalla-eleam-autorizacion-sanitaria.html">Minsal detalla ELEAM con autorización sanitaria</a> (16 de septiembre de 2026). Listado al 14 de septiembre de 2026: 507 en la Región Metropolitana.</li>
-      <li id="n29">Comité para la Prevención de la Tortura, <a href="https://mnpt.cl/wp-content/uploads/2023/03/Informe-ELEAM-Miguel-Frank-Vega-.pdf">informe de visita al ELEAM Miguel Frank Vega</a> (2023).</li>
-      <li id="n30">Emol, <a href="https://www.emol.com/noticias/Nacional/2025/08/03/1173938/adultosmayores-alta-egresar-hospitales-redes.html">pacientes sociosanitarios en hospitales públicos</a> (3 de agosto de 2025), con datos del Ministerio de Salud al 30 de junio de 2025: 821 de los 1.155 eran personas mayores.</li>
-      <li id="n31">Organización de los Estados Americanos, <a href="https://www.oas.org/es/sla/ddi/tratados_multilaterales_interamericanos_A-70_derechos_humanos_personas_mayores.asp">Convención Interamericana sobre la Protección de los Derechos Humanos de las Personas Mayores</a> (2015), artículos 7 y 11. Chile la ratificó en 2017.</li>
-      <li id="n32">Clemson y otros, <a href="https://doi.org/10.1002/14651858.CD013258.pub2">Environmental interventions for preventing falls in older people living in the community</a>, <i>Cochrane Database of Systematic Reviews</i> (2023). 22 estudios, 8.463 personas.</li>
-      <li id="n33">Facultad de Medicina, Pontificia Universidad Católica de Chile, <a href="https://medicina.uc.cl/wp-content/uploads/2025/09/G2-Prevencion-caidas-Renteria-C.pdf">Pasos firmes: la seguridad parte en la casa</a>, lámina (2025).</li>
-      <li id="n34">Ministerio de Salud, <a href="https://diprece.minsal.cl/personas-mayores-comunidad/">Personas mayores en la comunidad: programa Más Adultos Mayores Autovalentes y EMPAM</a>. Son 24 sesiones; se puede pedir directamente en el consultorio.</li>
-      <li id="n35">Sherrington y otros, <a href="https://doi.org/10.1002/14651858.CD012424.pub2">Exercise for preventing falls in older people living in the community</a>, <i>Cochrane Database of Systematic Reviews</i> (2019). 108 ensayos, 23.407 participantes. Equilibrio y funcionales: −24%; varios tipos combinados: −34%.</li>
-      <li id="n36">El-Khoury y otros, <a href="https://doi.org/10.1136/bmj.f6234">The effect of fall prevention exercise programmes on fall induced injuries in community dwelling older adults</a>, <i>BMJ</i> 347 (2013). 17 ensayos, 4.305 personas.</li>
-      <li id="n37">Montero-Odasso y otros, <a href="https://doi.org/10.1093/ageing/afac205">World guidelines for falls prevention and management for older adults: a global initiative</a>, <i>Age and Ageing</i> 51(9) (2022).</li>
-      <li id="n38">Simek y otros, <a href="https://doi.org/10.1016/j.ypmed.2012.07.007">Adherence to and efficacy of home exercise programs to prevent falls: a systematic review and meta-analysis</a>, <i>Preventive Medicine</i> 55(4) (2012). Adherencia completa: 21%.</li>
-      <li id="n39">Sultana y otros, <a href="https://doi.org/10.3233/JAD-221142">Involvement of informal caregivers in preventing falls in older adults with cognitive impairment: a rapid review</a>, <i>Journal of Alzheimer's Disease</i> 92(3) (2023). Siete ensayos; evidencia de certeza baja a moderada.</li>
-      <li id="n40">Vivifrail, <a href="https://vivifrail.com/wp-content/uploads/2019/11/VIVIFRAILESP-Interactivo.pdf">Programa de ejercicio físico multicomponente para la prevención de la fragilidad y el riesgo de caídas</a> (2017). Las rutinas imprimibles por nivel están en <a href="https://vivifrail.com/es/documentacion/">vivifrail.com</a>.</li>
-      <li id="n41">Ventanilla Única Social, <a href="https://www.ventanillaunicasocial.gob.cl/ficha/236/fono-mayor">Fono Mayor</a> y <a href="https://www.ventanillaunicasocial.gob.cl/ficha/227/buen-trato-adulto-mayor">Buen trato al adulto mayor</a>. Según la ficha oficial, Fono Mayor es para orientación y no para denuncias.</li>
-      <li id="n42">Huang y otros, <a href="https://doi.org/10.1136/bmjopen-2016-013661">Systematic review and meta-analysis: Tai Chi for preventing falls in older adults</a>, <i>BMJ Open</i> 7(2) (2017). 18 ensayos; probabilidad de caer, −31%.</li>
-      <li id="n43">Sherrington y otros, <a href="https://doi.org/10.1136/bjsports-2016-096547">Exercise to prevent falls in older adults: an updated systematic review and meta-analysis</a>, <i>British Journal of Sports Medicine</i> 51(24) (2017). Es una comparación entre ensayos, no un ensayo de dosis.</li>
-      <li id="n44">Thomas y otros, <a href="https://doi.org/10.1093/ageing/afq102">Does the «Otago exercise programme» reduce mortality and falls in older adults?</a>, <i>Age and Ageing</i> 39(6) (2010). 7 ensayos, 1.503 personas con edad promedio de 81,6 años; el 36,7% seguía haciendo los ejercicios tres veces por semana a los 12 meses.</li>
-      <li id="n45">Acierno y otros, <a href="https://doi.org/10.2105/AJPH.2009.163089">Prevalence and correlates of emotional, physical, sexual, and financial abuse and potential neglect in the United States: the National Elder Mistreatment Study</a>, <i>American Journal of Public Health</i> 100(2) (2010). 5.777 personas.</li>
-      <li id="n46">Pillemer y otros, <a href="https://doi.org/10.1093/geront/gnw004">Elder abuse: global situation, risk factors, and prevention strategies</a>, <i>The Gerontologist</i> 56(supl. 2) (2016).</li>
-      <li id="n47">Baker y otros, <a href="https://doi.org/10.1002/14651858.CD010321.pub2">Interventions for preventing abuse in the elderly</a>, <i>Cochrane Database of Systematic Reviews</i> (2016).</li>
-      <li id="n48">Cooper y otros, <a href="https://doi.org/10.1017/S1041610215002033">Effectiveness of START psychological intervention in reducing abuse by dementia family carers: randomized controlled trial</a>, <i>International Psychogeriatrics</i> 28(6) (2016).</li>
-      <li id="n49">Yon y otros, <a href="https://doi.org/10.1093/eurpub/cky093">The prevalence of elder abuse in institutional settings: a systematic review and meta-analysis</a>, <i>European Journal of Public Health</i> 29(1) (2019). El 64,2% del personal reconoce alguna forma de maltrato en el último año.</li>
-      <li id="n50">Burnes y otros, <a href="https://doi.org/10.2105/AJPH.2017.303821">Prevalence of financial fraud and scams among older adults in the United States: a systematic review and meta-analysis</a>, <i>American Journal of Public Health</i> 107(8) (2017). Prevalencia anual de 5,4%.</li>
-      <li id="n51">Lichtenberg y otros, <a href="https://doi.org/10.1080/07317115.2012.749323">Is psychological vulnerability related to the experience of fraud in older adults?</a>, <i>Clinical Gerontologist</i> 36(2) (2013).</li>
-      <li id="n52">Scheibe y otros, <a href="https://doi.org/10.1080/01973533.2014.903844">Forewarning reduces fraud susceptibility in vulnerable consumers</a>, <i>Basic and Applied Social Psychology</i> 36(3) (2014). Experimento aleatorizado.</li>
-      <li id="n53">DeLiema y otros, <a href="https://doi.org/10.1093/geroni/igae098.0367">A fraud awareness mail campaign significantly reduces rates of revictimization among older victims</a>, <i>Innovation in Aging</i> 8(supl. 1) (2024). Resumen de congreso de un ensayo aleatorizado; una sola carta la redujo en un 8,6%.</li>
-      <li id="n54">UK Finance, <a href="https://www.ukfinance.org.uk/news-and-insight/press-release/over-ps55-million-fraud-prevented-in-2022-rapid-response-scheme">comunicado sobre los fraudes evitados en 2022 por el programa de respuesta rápida</a> (2023). Cifras del propio programa, sin evaluación independiente.</li>
-    </ol>
-  </section>
+    </div></div>
+<div><h3 class="sub">Libros</h3><div class="recs">
+    <div class="recurso"><p class="tipo">Libro · 2015</p><h3>Ser mortal. La medicina y lo que importa al final</h3><p class="autor">Atul Gawande</p><p class="r">Un cirujano reflexiona sobre cómo cuidamos a las personas mayores cuando pierden autonomía, y sobre las residencias que protegen el cuerpo pero olvidan lo que la persona quiere. Cambia la manera de mirar la dependencia.</p></div>
+    <div class="recurso"><p class="tipo">Libro · 2015</p><h3>¿Podemos hablar de algo más agradable?</h3><p class="autor">Roz Chast</p><p class="r">Una novela gráfica en que la autora cuenta, con humor y honestidad, los últimos años de sus padres: las caídas, el dinero, la residencia. Útil para hijos que están empezando a cuidar.</p></div>
+    </div></div>
+<div><h3 class="sub">Guías</h3><div class="recs">
+    <div class="recurso"><p class="tipo">Guía · gratuita · 66 páginas</p><h3><a href="https://vivifrail.com/wp-content/uploads/2019/11/VIVIFRAILESP-Interactivo.pdf">Programa de ejercicio físico multicomponente para la prevención de la fragilidad y el riesgo de caídas</a></h3><p class="autor">Vivifrail, Unión Europea</p><p class="r">Explica cómo medir en la casa el nivel de una persona mayor y trae rutinas ilustradas para cada nivel. Es la guía que sirve para la acción de los ejercicios.</p></div>
+    <div class="recurso"><p class="tipo">Guía · gratuita · 1 página</p><h3><a href="https://medicina.uc.cl/wp-content/uploads/2025/09/G2-Prevencion-caidas-Renteria-C.pdf">Pasos firmes: la seguridad parte en la casa</a></h3><p class="autor">Facultad de Medicina, Pontificia Universidad Católica de Chile</p><p class="r">Una lámina para revisar la casa pieza por pieza: luz, alfombras, baño y escaleras. Se puede imprimir y recorrer la casa con ella.</p></div>
+    <div class="recurso"><p class="tipo">Guía · gratuita · 32 páginas · en español</p><h3><a href="https://files.consumerfinance.gov/f/documents/cfpb_preventing-elder-financial-abuse_friends-family-guide_es.pdf">Cómo prevenir el abuso financiero de las personas mayores</a></h3><p class="autor">Oficina para la Protección Financiera del Consumidor, Estados Unidos</p><p class="r">Escrita para familiares y amigos: señales de abuso económico y de estafa, y cómo conversarlo sin quitarle a la persona mayor el control de su dinero. Los teléfonos son de Estados Unidos, pero las señales sirven en cualquier parte.</p></div>
+    </div></div>
+  </div></details></section>
+  </div>
 </div>
+
+<div class="ayuda w">
+    <p><b>Si sabes de una persona mayor maltratada, abandonada o despojada:</b> denuncia en Carabineros (133), Fono Familia de Carabineros (149), la PDI (134), la Fiscalía o el tribunal de familia. <b>Para orientarte sobre qué hacer:</b> Fono Mayor del SENAMA, 800 400 035, gratis, de lunes a viernes de 9 a 18 horas; no recibe denuncias.<sup><a href="#n54">54</a></sup> <b>Si es una estafa en curso:</b> corta, llama tú al banco por su número oficial y pide bloquear las cuentas.</p>
+  </div>
+
+<nav class="relacionados w" aria-label="Desafíos relacionados"><p>Desafíos relacionados</p><ul><li><a href="soledad.html">Soledad en personas mayores</a></li><li><a href="brecha-digital.html">Brecha digital</a></li><li><a href="edadismo.html">Edadismo</a></li><li><a href="cuidar-a-quien-cuida.html">Cuidar a quien cuida</a></li><li><a href="redes-de-cuidado.html">Redes de cuidado</a></li></ul></nav>
+
+<section class="notas w" id="notas"><details><summary><h2>Notas y fuentes</h2></summary>
+    <ol>
+      <li id="n1">Clemson y otros, <a href="https://doi.org/10.1002/14651858.CD013258.pub2">Environmental interventions for preventing falls in older people living in the community</a>, <i>Cochrane Database of Systematic Reviews</i> (2023). 22 estudios, 8.463 personas.</li>
+      <li id="n2">Organización Mundial de la Salud, <a href="https://www.who.int/es/news-room/fact-sheets/detail/falls">Caídas</a>, nota descriptiva (21 de octubre de 2026).</li>
+      <li id="n3">Facultad de Medicina, Pontificia Universidad Católica de Chile, <a href="https://medicina.uc.cl/wp-content/uploads/2025/09/G2-Prevencion-caidas-Renteria-C.pdf">Pasos firmes: la seguridad parte en la casa</a>, lámina (2025).</li>
+      <li id="n4">Ministerio de Salud, <a href="https://diprece.minsal.cl/personas-mayores-comunidad/">Personas mayores en la comunidad: programa Más Adultos Mayores Autovalentes y EMPAM</a>. Son 24 sesiones; se puede pedir directamente en el consultorio.</li>
+      <li id="n5">Sherrington y otros, <a href="https://doi.org/10.1002/14651858.CD012424.pub2">Exercise for preventing falls in older people living in the community</a>, <i>Cochrane Database of Systematic Reviews</i> (2019). 108 ensayos, 23.407 participantes. Equilibrio y funcionales: −24%; varios tipos combinados: −34%.</li>
+      <li id="n6">El-Khoury y otros, <a href="https://doi.org/10.1136/bmj.f6234">The effect of fall prevention exercise programmes on fall induced injuries in community dwelling older adults</a>, <i>BMJ</i> 347 (2013). 17 ensayos, 4.305 personas.</li>
+      <li id="n7">Montero-Odasso y otros, <a href="https://doi.org/10.1093/ageing/afac205">World guidelines for falls prevention and management for older adults: a global initiative</a>, <i>Age and Ageing</i> 51(9) (2022).</li>
+      <li id="n8">Simek y otros, <a href="https://doi.org/10.1016/j.ypmed.2012.07.007">Adherence to and efficacy of home exercise programs to prevent falls: a systematic review and meta-analysis</a>, <i>Preventive Medicine</i> 55(4) (2012). Adherencia completa: 21%.</li>
+      <li id="n9">Sultana y otros, <a href="https://doi.org/10.3233/JAD-221142">Involvement of informal caregivers in preventing falls in older adults with cognitive impairment: a rapid review</a>, <i>Journal of Alzheimer's Disease</i> 92(3) (2023). Siete ensayos; evidencia de certeza baja a moderada.</li>
+      <li id="n10">Vivifrail, <a href="https://vivifrail.com/wp-content/uploads/2019/11/VIVIFRAILESP-Interactivo.pdf">Programa de ejercicio físico multicomponente para la prevención de la fragilidad y el riesgo de caídas</a> (2017). Las rutinas imprimibles por nivel están en <a href="https://vivifrail.com/es/documentacion/">vivifrail.com</a>.</li>
+      <li id="n11">CNN Chile, <a href="https://www.cnnchile.com/pais/estudio-adultos-mayores-no-amigos-viven-solos-uc-confuturo_20231030/">estudio del Observatorio del Envejecimiento UC-Confuturo sobre los vínculos sociales de las personas mayores</a> (30 de octubre de 2023), con datos de la Encuesta CASEN 2022. El Centro de Investigación en Políticas de la Universidad del Desarrollo da 531 mil, el 14,6% de las personas mayores.</li>
+      <li id="n12">Observatorio del Envejecimiento UC-Confuturo, <a href="https://observatorioenvejecimiento.uc.cl/wp-content/uploads/2023/12/Reporte-Observatorio-Envejecimiento-Dependencia-y-Cuidados-Institucionales.pdf">Dependencia en las personas mayores y cuidados institucionales</a> (diciembre de 2023), con datos de la Encuesta Nacional de Discapacidad y Dependencia 2022 y del catastro de residencias del SENAMA de 2021 (24.178 plazas). La proporción de mujeres entre quienes cuidan a una persona mayor con dependencia severa es cálculo propio con la <a href="https://observatorio.ministeriodesarrollosocial.gob.cl/storage/docs/endide/230630_Base_de_datos_ENDIDE_2022_adultos_cuidadores_y_NNA.dta.dta.zip">base de datos de la ENDIDE 2022</a> (Ministerio de Desarrollo Social y Familia): entre 76% y 80%, según cómo se defina a la cuidadora principal. Un informe anterior publicó 96,3%, cifra que no pudimos reproducir.</li>
+      <li id="n13">Yon y otros, <a href="https://doi.org/10.1016/S2214-109X(17)30006-2">Elder abuse prevalence in community settings: a systematic review and meta-analysis</a>, <i>The Lancet Global Health</i> 5(2) (2017). 52 estudios de 28 países: 15,7% en total; psicológico 11,6%, económico 6,8%, negligencia 4,2%, físico 2,6%, sexual 0,9%.</li>
+      <li id="n14">Organización Mundial de la Salud, <a href="https://www.who.int/news-room/fact-sheets/detail/abuse-of-older-people">Abuse of older people</a>, nota descriptiva (15 de junio de 2024). Hay una <a href="https://www.who.int/es/news-room/fact-sheets/detail/abuse-of-older-people">versión en español</a> de 2022.</li>
+      <li id="n15">Comisión Económica para América Latina y el Caribe, <a href="https://www.cepal.org/en/node/50697">resumen de la Encuesta Nacional de Salud 2009-2010 de Chile sobre maltrato a personas mayores</a>: 7,7% en personas de 65 años o más (8,7% en mujeres y 6,4% en hombres). Es la única medición nacional publicada.</li>
+      <li id="n16">G5 Noticias, <a href="https://g5noticias.cl/2026/12/18/investigacion-revela-cifras-de-maltrato-de-personas-mayores-en-la-region-del-maule/">Investigación revela cifras de maltrato de personas mayores en la Región del Maule</a> (18 de diciembre de 2026). Estudio de la Universidad de Talca dirigido por Germán Lobos (Fondecyt 1251639): 12,9% en mujeres y 8,3% en hombres.</li>
+      <li id="n17">24 Horas, <a href="https://www.24horas.cl/informe-especial/data/maltrato-a-personas-mayores-en-eleam-reclamos-en-senama-aumentaron">Maltrato a personas mayores en ELEAM: reclamos en SENAMA aumentaron 17% entre 2024 y 2025</a> (16 de octubre de 2026). Denuncias y reclamos del Programa Buen Trato obtenidos por transparencia; no son denuncias penales.</li>
+      <li id="n18">El Mostrador, <a href="https://www.elmostrador.cl/agenda-pais/agenda-social/2026/07/27/maltrato-a-personas-mayores-persiste-en-chile-alertan-por-violencia-psicologica-y-edadismo/">Maltrato a personas mayores persiste en Chile: alertan por violencia psicológica y edadismo</a> (27 de julio de 2026).</li>
+      <li id="n19"><a href="https://www.bcn.cl/leychile/navegar?idNorma=1984">Código Penal</a>, artículo 489, inciso final, incorporado por la <a href="https://www.bcn.cl/leychile/navegar?idLey=20427">Ley 20.427</a> (2010): «esta exención no será aplicable cuando la víctima sea una persona mayor de sesenta años».</li>
+      <li id="n20"><a href="https://www.bcn.cl/leychile/navegar?idLey=21483">Ley 21.483</a> (2022), que agrega la agravante del artículo 12 N° 22 del Código Penal; <a href="https://www.bcn.cl/portal/leyfacil/recurso/aumento-de-penas-para-delitos-contra-menores-de-18-anos-adultos-mayores-y-personas-con-discapacidad">explicación en Ley Fácil</a> de la Biblioteca del Congreso Nacional.</li>
+      <li id="n21">Academia Judicial de Chile, <a href="https://academiajudicial.cl/wp-content/uploads/2026/08/Actualizacion_normativa_ley_21822-1.pdf">Actualización normativa: Ley 21.822, Ley Integral de Personas Mayores</a> (agosto de 2026). Artículo 8 y nuevos artículos 102 Ñ a 102 V de la Ley 19.968; rige desde el 1 de junio de 2027. <a href="https://www.bcn.cl/leychile/navegar?idNorma=1224632">Texto de la ley</a>.</li>
+      <li id="n22">Llanos y Mercado, <a href="https://www.ciperchile.cl/2025/05/15/insuficiencia-en-hogares-de-larga-estadia-838-adultos-mayores-estan-en-lista-de-espera-510-derivados-desde-tribunales-por-maltrato/">Insuficiencia en hogares de larga estadía: 838 adultos mayores están en lista de espera, 510 derivados desde tribunales por maltrato</a>, CIPER (15 de mayo de 2025), con datos del SENAMA. La espera promedio era de unos nueve meses.</li>
+      <li id="n23">Diario USACH, <a href="https://www.diariousach.cl/estafas-contra-los-adultos-mayores-muestran-alza-historica-9-180-casos-en">Estafas contra los adultos mayores muestran alza histórica: 9.180 casos en 2025</a> (16 de marzo de 2026), y <a href="https://www.meganoticias.cl/nacional/517212-estafas-adultos-mayores-aumento-denuncias-chile-fraudes-sms-llamadas-17-03-2026.html">Meganoticias</a> (17 de marzo de 2026), con datos de la Subsecretaría de Prevención del Delito sobre denuncias por estafas y otras defraudaciones.</li>
+      <li id="n24">Sabes.cl, <a href="https://sabes.cl/2026/04/10/cuento-del-tio-en-talcahuano-termina-con-dos-detenidas-adulta-mayor-iba-a-ser-estafada-por-mas-de-20-millones">Cuento del tío en Talcahuano termina con dos detenidas</a> (10 de abril de 2026).</li>
+      <li id="n25">Silva, <a href="https://www.cmfchile.cl/portal/estadisticas/626/articles-109211_doc_pdf.pdf">Un enfoque financiero de la «economía plateada» en Chile</a>, Nota Técnica 03/26, Comisión para el Mercado Financiero (marzo de 2026), con datos de Conecta Mayor UC (2024) y de la encuesta CAF-CMF (2023). Uso de tarjetas o transferencias: 39,3% entre 60 y 69 años, 43,2% en mayores de 70 y 55,2% en menores de 40.</li>
+      <li id="n26">Inteligencia Jurídica, <a href="https://www.portal.ijuridica.cl/2026/08/debaten-proyecto-para-priorizar-atencion-a-personas-mayores-victimas-de-estafas/">Debaten proyecto para priorizar atención a personas mayores víctimas de estafas</a> (30 de agosto de 2026), sobre la sesión de la Comisión de Personas Mayores y Discapacidad de la Cámara de Diputadas y Diputados (boletín 18.511-07).</li>
+      <li id="n27">Ministerio de Desarrollo Social y Familia, <a href="https://observatorio.ministeriodesarrollosocial.gob.cl/storage/docs/casen/2024/Resultados_Pobreza_Ingresos_Casen_2024.pdf">Encuesta CASEN 2024: resultados de pobreza por ingresos</a> (2025). Nueva metodología.</li>
+      <li id="n28">El Desconcierto, <a href="https://eldesconcierto.cl/actualidad/la-mitad-pensiones-autofinanciadas-es-menor-170-mil-contar-pgu-y-mujeres-la-cifra-es-119-mil-n5460250">nota sobre el monto de las pensiones autofinanciadas sin contar la PGU</a> (junio de 2026), con datos de la Fundación SOL. En las mujeres son todavía más bajas.</li>
+      <li id="n29">ChileAtiende, <a href="https://www.chileatiende.gob.cl/fichas/130457">Pensión Garantizada Universal</a>. Monto vigente desde febrero de 2026.</li>
+      <li id="n30">Emol, <a href="https://www.emol.com/noticias/Nacional/2026/01/10/1188154/casen-pobreza-influencia-estado-subsidios.html">cálculo de Gonzalo Durán sobre la pobreza sin transferencias del Estado, con datos de la CASEN 2024</a> (10 de enero de 2026).</li>
+      <li id="n31">Leiva y otros, <a href="https://doi.org/10.4067/S0034-98872019000700877">Factores asociados a caídas en adultos mayores chilenos: evidencia de la Encuesta Nacional de Salud 2009-2010</a>, <i>Revista Médica de Chile</i> 147(7) (2019). 1.334 personas de 60 años o más; el artículo cita el 35,3% del estudio SABE.</li>
+      <li id="n32">Barahona y otros, <a href="https://doi.org/10.5867/medwave.2020.05.7939">Incidence, risk factors and case fatality rate for hip fracture in Chile: a cross-sectional study based on 2017 national registries</a>, <i>Medwave</i> 20(5) (2020). Letalidad anual estimada de 30%.</li>
+      <li id="n33">Dyer y otros, <a href="https://doi.org/10.1186/s12877-016-0332-0">A critical review of the long-term disability outcomes following hip fracture</a>, <i>BMC Geriatrics</i> 16 (2016).</li>
+      <li id="n34">Scheffer y otros, <a href="https://doi.org/10.1093/ageing/afm169">Fear of falling: measurement strategy, prevalence, risk factors and consequences among older persons</a>, <i>Age and Ageing</i> 37(1) (2008). Revisión de estudios observacionales.</li>
+      <li id="n35">Dirección de Presupuestos, <a href="https://www.dipres.gob.cl/597/articles-205702_informe_final.pdf">Evaluación del programa Más Adultos Mayores Autovalentes</a>, informe final (2020), cuadro 15: cobertura efectiva de 7,3% en 2016 y 6,2% en 2019. El panel evaluador la califica de «muy baja».</li>
+      <li id="n36"><a href="https://www.bcn.cl/leychile/navegar?idLey=21805">Ley 21.805</a>, que crea el Sistema Nacional de Apoyos y Cuidados (Diario Oficial, 16 de febrero de 2026).</li>
+      <li id="n37">Emol, <a href="https://www.emol.com/noticias/Nacional/2026/09/16/1211645/minsal-detalla-eleam-autorizacion-sanitaria.html">Minsal detalla ELEAM con autorización sanitaria</a> (16 de septiembre de 2026). Listado al 14 de septiembre de 2026: 507 en la Región Metropolitana.</li>
+      <li id="n38">Comité para la Prevención de la Tortura, <a href="https://mnpt.cl/wp-content/uploads/2023/03/Informe-ELEAM-Miguel-Frank-Vega-.pdf">informe de visita al ELEAM Miguel Frank Vega</a> (2023).</li>
+      <li id="n39">Emol, <a href="https://www.emol.com/noticias/Nacional/2025/08/03/1173938/adultosmayores-alta-egresar-hospitales-redes.html">pacientes sociosanitarios en hospitales públicos</a> (3 de agosto de 2025), con datos del Ministerio de Salud al 30 de junio de 2025: 821 de los 1.155 eran personas mayores.</li>
+      <li id="n40">Organización de los Estados Americanos, <a href="https://www.oas.org/es/sla/ddi/tratados_multilaterales_interamericanos_A-70_derechos_humanos_personas_mayores.asp">Convención Interamericana sobre la Protección de los Derechos Humanos de las Personas Mayores</a> (2015), artículos 7 y 11. Chile la ratificó en 2017.</li>
+      <li id="n41">Huang y otros, <a href="https://doi.org/10.1136/bmjopen-2016-013661">Systematic review and meta-analysis: Tai Chi for preventing falls in older adults</a>, <i>BMJ Open</i> 7(2) (2017). 18 ensayos; probabilidad de caer, −31%.</li>
+      <li id="n42">Sherrington y otros, <a href="https://doi.org/10.1136/bjsports-2016-096547">Exercise to prevent falls in older adults: an updated systematic review and meta-analysis</a>, <i>British Journal of Sports Medicine</i> 51(24) (2017). Es una comparación entre ensayos, no un ensayo de dosis.</li>
+      <li id="n43">Thomas y otros, <a href="https://doi.org/10.1093/ageing/afq102">Does the «Otago exercise programme» reduce mortality and falls in older adults?</a>, <i>Age and Ageing</i> 39(6) (2010). 7 ensayos, 1.503 personas con edad promedio de 81,6 años; el 36,7% seguía haciendo los ejercicios tres veces por semana a los 12 meses.</li>
+      <li id="n44">Acierno y otros, <a href="https://doi.org/10.2105/AJPH.2009.163089">Prevalence and correlates of emotional, physical, sexual, and financial abuse and potential neglect in the United States: the National Elder Mistreatment Study</a>, <i>American Journal of Public Health</i> 100(2) (2010). 5.777 personas.</li>
+      <li id="n45">Pillemer y otros, <a href="https://doi.org/10.1093/geront/gnw004">Elder abuse: global situation, risk factors, and prevention strategies</a>, <i>The Gerontologist</i> 56(supl. 2) (2016).</li>
+      <li id="n46">Baker y otros, <a href="https://doi.org/10.1002/14651858.CD010321.pub2">Interventions for preventing abuse in the elderly</a>, <i>Cochrane Database of Systematic Reviews</i> (2016).</li>
+      <li id="n47">Cooper y otros, <a href="https://doi.org/10.1017/S1041610215002033">Effectiveness of START psychological intervention in reducing abuse by dementia family carers: randomized controlled trial</a>, <i>International Psychogeriatrics</i> 28(6) (2016).</li>
+      <li id="n48">Yon y otros, <a href="https://doi.org/10.1093/eurpub/cky093">The prevalence of elder abuse in institutional settings: a systematic review and meta-analysis</a>, <i>European Journal of Public Health</i> 29(1) (2019). El 64,2% del personal reconoce alguna forma de maltrato en el último año.</li>
+      <li id="n49">Burnes y otros, <a href="https://doi.org/10.2105/AJPH.2017.303821">Prevalence of financial fraud and scams among older adults in the United States: a systematic review and meta-analysis</a>, <i>American Journal of Public Health</i> 107(8) (2017). Prevalencia anual de 5,4%.</li>
+      <li id="n50">Lichtenberg y otros, <a href="https://doi.org/10.1080/07317115.2012.749323">Is psychological vulnerability related to the experience of fraud in older adults?</a>, <i>Clinical Gerontologist</i> 36(2) (2013).</li>
+      <li id="n51">Scheibe y otros, <a href="https://doi.org/10.1080/01973533.2014.903844">Forewarning reduces fraud susceptibility in vulnerable consumers</a>, <i>Basic and Applied Social Psychology</i> 36(3) (2014). Experimento aleatorizado.</li>
+      <li id="n52">DeLiema y otros, <a href="https://doi.org/10.1093/geroni/igae098.0367">A fraud awareness mail campaign significantly reduces rates of revictimization among older victims</a>, <i>Innovation in Aging</i> 8(supl. 1) (2024). Resumen de congreso de un ensayo aleatorizado; una sola carta la redujo en un 8,6%.</li>
+      <li id="n53">UK Finance, <a href="https://www.ukfinance.org.uk/news-and-insight/press-release/over-ps55-million-fraud-prevented-in-2022-rapid-response-scheme">comunicado sobre los fraudes evitados en 2022 por el programa de respuesta rápida</a> (2023). Cifras del propio programa, sin evaluación independiente.</li>
+      <li id="n54">Ventanilla Única Social, <a href="https://www.ventanillaunicasocial.gob.cl/ficha/236/fono-mayor">Fono Mayor</a> y <a href="https://www.ventanillaunicasocial.gob.cl/ficha/227/buen-trato-adulto-mayor">Buen trato al adulto mayor</a>. Según la ficha oficial, Fono Mayor es para orientación y no para denuncias.</li>
+    </ol>
+</details></section>
 </main>
 
-
-
-<style id="guia-css">
-.guia{position:fixed; z-index:20; font-family:var(--f-ui); opacity:0; pointer-events:none; transition:opacity .2s}
-.guia.ver{opacity:1; pointer-events:auto}
-.guia ol{list-style:none; margin:0; padding:0}
-.guia a{display:flex; gap:10px; align-items:baseline; text-decoration:none; color:var(--gris); font:500 14px/1.3 var(--f-ui); padding:7px 0 7px 14px; border-left:3px solid var(--linea)}
-.guia a b{font:400 16px/1 'Anton',Impact,sans-serif; color:inherit; min-width:.8em}
-.guia a:hover{color:var(--negro)}
-.guia a.activo{color:var(--negro); font-weight:700; border-left-color:var(--coral)}
-.guia a.activo b{color:var(--coral)}
-.guia .g-tit{font:italic 400 15px/1.2 var(--f-texto); color:var(--gris); margin:0 0 10px}
-.guia-fila{display:none}
-@media (min-width:1180px){
-  .guia{top:110px; left:max(24px, calc(50% - 340px - 250px)); width:210px; background:var(--crema); padding:16px 16px 12px; border:1px solid var(--linea)}
-}
-@media (max-width:1179px){
-  .guia{top:var(--guia-top,0px); left:0; right:0; background:var(--crema); border-bottom:1px solid var(--linea); box-shadow:0 2px 10px rgba(0,0,0,.06)}
-  .guia .g-tit{display:none}
-  .cab{padding-top:calc(clamp(48px,7vw,96px) + 52px)}
-  .guia-fila{display:flex; align-items:center; gap:4px; padding:0 8px 0 18px; height:52px}
-  .guia-btn{display:flex; align-items:center; gap:10px; flex:1; min-width:0; background:none; border:0; padding:0; font:700 15px/1.2 var(--f-ui); color:var(--negro); text-align:left; cursor:pointer}
-  .guia-btn b{font:400 20px/1 'Anton',Impact,sans-serif; color:var(--coral)}
-  .guia-btn span{overflow:hidden; text-overflow:ellipsis; white-space:nowrap}
-  .guia-btn i{font-style:normal; color:var(--gris); margin-left:auto; transition:transform .2s}
-  .guia.abierta .guia-btn i{transform:rotate(180deg)}
-  .guia-flecha{flex:none; width:40px; height:40px; border:0; background:none; font:700 20px/1 var(--f-ui); color:var(--negro); cursor:pointer}
-  .guia-flecha:disabled{color:var(--linea); cursor:default}
-  .guia ol{display:none; padding:4px 18px 14px}
-  .guia.abierta ol{display:block}
-}
-.parte{scroll-margin-top:72px}
-@media (prefers-reduced-motion:reduce){.guia{transition:none}}
-</style>
-<script>
-(function(){
-  var links=[].slice.call(document.querySelectorAll('.indice ol a'));
-  if(!links.length) return;
-  var items=links.map(function(a,i){return {id:a.getAttribute('href').slice(1), txt:a.textContent, n:i+1}});
-  var nav=document.createElement('nav'); nav.className='guia'; nav.setAttribute('aria-label','Capítulos de este desafío');
-  nav.innerHTML='<div class="guia-fila"><button class="guia-flecha" data-d="-1" aria-label="Capítulo anterior">‹</button><button class="guia-btn" aria-expanded="false"><b></b><span></span><i>▾</i></button><button class="guia-flecha" data-d="1" aria-label="Capítulo siguiente">›</button></div><p class="g-tit">En este desafío</p><ol>'+
-    items.map(function(it){return '<li><a href="#'+it.id+'"><b>'+it.n+'</b>'+it.txt+'</a></li>'}).join('')+'</ol>';
-  document.body.appendChild(nav);
-  var as=[].slice.call(nav.querySelectorAll('ol a')), btn=nav.querySelector('.guia-btn'), actual=0;
-  function ir(i){var el=document.getElementById(items[i].id); if(el) el.scrollIntoView({behavior: matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'}); nav.classList.remove('abierta'); btn.setAttribute('aria-expanded','false');}
-  as.forEach(function(a,i){a.addEventListener('click',function(e){e.preventDefault(); ir(i);})});
-  btn.addEventListener('click',function(){var ab=nav.classList.toggle('abierta'); btn.setAttribute('aria-expanded',ab)});
-  [].forEach.call(nav.querySelectorAll('.guia-flecha'),function(f){f.addEventListener('click',function(){var j=actual+ +f.dataset.d; if(j>=0&&j<items.length) ir(j);})});
-  var indice=document.querySelector('.indice');
-  function marcar(){
-    var y=innerHeight*0.3, k=0;
-    items.forEach(function(it,i){var el=document.getElementById(it.id); if(el && el.getBoundingClientRect().top<=y) k=i;});
-    actual=k;
-    as.forEach(function(a,i){a.classList.toggle('activo',i===k); if(i===k) a.setAttribute('aria-current','true'); else a.removeAttribute('aria-current');});
-    btn.querySelector('b').textContent=items[k].n; btn.querySelector('span').textContent=items[k].txt;
-    var fl=nav.querySelectorAll('.guia-flecha'); fl[0].disabled=k===0; fl[1].disabled=k===items.length-1;
-    var r=indice.getBoundingClientRect(); var notas=document.getElementById('notas');
-    var fin=notas && notas.getBoundingClientRect().top<innerHeight*0.5;
-    var mg=document.querySelector('.migas'); nav.style.setProperty('--guia-top', (mg ? Math.max(0, Math.round(mg.getBoundingClientRect().bottom)) : 0)+'px');
-    var movil=matchMedia('(max-width:1179px)').matches; /* en móvil la barra se ve desde el inicio */
-    nav.classList.toggle('ver', (movil || r.bottom<0) && !fin);
-    if(!nav.classList.contains('ver')) nav.classList.remove('abierta');
-  }
-  addEventListener('scroll',marcar,{passive:true}); addEventListener('resize',marcar); marcar();
-})();
-</script>
+<script src="../js/desafio.js?v=1"></script>
 <script src="../js/datos/areas.js?v=46"></script>
 <script src="../js/menu.js?v=5" data-base="../"></script>
 </body>

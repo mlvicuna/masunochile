@@ -7,261 +7,68 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@500;600;700;800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
-<style>
-:root{--coral:#F0503A; --oscuro:#123F2B; --negro:#151515; --crema:#FBF6EC; --lila:#B8A4F2; --helecho:#70B865; --gris:#5b5750; --coral-txt:#B8321D; --linea:#e4dccb;
-  --f-ui:'Archivo',system-ui,sans-serif; --f-texto:'Source Serif 4',Georgia,serif}
-*{box-sizing:border-box}
-body{margin:0; background:var(--crema); color:var(--negro); font:400 20px/1.65 var(--f-texto); -webkit-font-smoothing:antialiased}
-a{color:inherit}
-.barra{display:flex; align-items:center; justify-content:space-between; padding:18px clamp(20px,4vw,48px); border-bottom:1px solid var(--linea)}
-.marca{font:400 24px/1 'Anton',sans-serif; color:var(--coral); letter-spacing:.02em; text-transform:uppercase; text-decoration:none}
-.nav{display:flex; gap:24px; font:600 15px/1 var(--f-ui)}
-.nav a{text-decoration:none}
-.col{max-width:680px; margin:0 auto; padding:0 22px}
-.cab{padding-top:clamp(48px,7vw,96px); padding-bottom:36px}
-.ruta{font:600 14px/1.4 var(--f-ui); color:var(--gris); margin:0 0 22px}
-.ruta a{text-decoration:none; color:var(--oscuro)}
-h1{font:800 clamp(38px,5.2vw,60px)/1.05 var(--f-ui); letter-spacing:-.025em; margin:0 0 26px; text-wrap:balance}
-.ir{margin:4px 0 14px}
-.ir a{display:inline-flex; align-items:center; gap:18px; padding:10px 10px 10px 24px; background:var(--coral); color:var(--negro); border-radius:999px; text-decoration:none; transition:transform .25s cubic-bezier(.16,1,.3,1), background .2s}
-.ir-txt{display:flex; flex-direction:column; line-height:1.15}
-.ir-txt em{font:italic 400 17px/1.15 var(--f-texto)}
-.ir-txt b{font:800 19px/1.15 var(--f-ui); letter-spacing:-.01em}
-.ir-flecha{display:grid; place-items:center; width:46px; height:46px; border-radius:50%; background:var(--negro); color:#fff; flex:none; transition:transform .25s cubic-bezier(.16,1,.3,1)}
-.ir-flecha svg{width:20px; height:20px; fill:none; stroke:currentColor; stroke-width:2.2; stroke-linecap:round; stroke-linejoin:round}
-.ir a:hover{transform:translateY(-2px); background:#F26A55}
-.ir a:hover .ir-flecha{transform:translateY(3px)}
-.ir a:focus-visible{outline:3px solid var(--negro); outline-offset:3px}
-@media (prefers-reduced-motion:reduce){.ir a,.ir-flecha{transition:none}}
-.entrada{font:400 clamp(21px,2vw,24px)/1.5 var(--f-texto); color:#2b2824; margin:0 0 28px}
-.meta{font:500 14px/1.5 var(--f-ui); color:var(--gris); margin:0; padding-top:18px; border-top:1px solid var(--linea)}
-figure.foto{margin:0 auto 12px; max-width:1100px; padding:0 22px}
-figure.foto img{width:100%; aspect-ratio:16/8; object-fit:cover; display:block}
-figure.foto figcaption{font:500 14px/1.5 var(--f-ui); color:var(--gris); margin-top:10px}
-.indice{margin:56px 0 8px; padding:22px 0; border-top:2px solid var(--negro); border-bottom:1px solid var(--linea); font:600 16px/1.5 var(--f-ui)}
-.indice p{margin:0 0 10px; font:italic 400 18px/1.2 var(--f-texto); color:var(--gris)}
-.indice ol{margin:0; padding-left:22px}
-.indice a{text-decoration:none}
-.indice a:hover{text-decoration:underline}
-section.parte{padding-top:64px}
-h2{font:700 clamp(27px,3vw,34px)/1.15 var(--f-ui); letter-spacing:-.02em; margin:0 0 22px; text-wrap:balance}
-h2:has(.n){display:flex; align-items:center; gap:.42em; font-size:clamp(30px,3.6vw,42px); line-height:1.08}
-h2 .n{flex:none; font:400 1.5em/1 'Anton',Impact,sans-serif; color:var(--coral); letter-spacing:0; padding-right:.36em; border-right:3px solid currentColor}
-h3{font:700 21px/1.3 var(--f-ui); letter-spacing:-.01em; margin:40px 0 10px}
-p{margin:0 0 22px}
-sup a{font:700 12px/1 var(--f-ui); color:var(--coral-txt); text-decoration:none; padding:0 1px}
-.grafico{margin:34px 0 34px; padding:24px 0; border-top:1px solid var(--linea); border-bottom:1px solid var(--linea)}
-.grafico h3{font:700 16px/1.35 var(--f-ui); margin:0 0 18px}
-.barras{display:grid; grid-template-columns:repeat(4,1fr); gap:18px; align-items:end; height:210px}
-.barras div{display:flex; flex-direction:column; justify-content:flex-end; height:calc(100% - 78px)}
-.barras span{display:block; flex:none; background:var(--coral); opacity:.45}
-.barras div:last-child span{opacity:1}
-.barras.tres{grid-template-columns:repeat(3,1fr); max-width:560px}
-.barras.dos{grid-template-columns:repeat(2,1fr); max-width:460px}
-.barras b{font:700 26px/1 var(--f-ui); margin-bottom:8px}
-.barras i{font:500 14px/1.25 var(--f-ui); font-style:normal; color:var(--gris); margin-top:8px; height:2.5em; flex:none}
-.grafico small{display:block; font:500 13px/1.45 var(--f-ui); color:var(--gris); margin-top:16px}
-blockquote{margin:40px 0; padding:0 0 0 24px; border-left:3px solid var(--coral)}
-blockquote p{font:400 italic 24px/1.45 var(--f-texto); margin:0 0 12px}
-blockquote footer{font:500 14px/1.45 var(--f-ui); color:var(--gris)}
-.tuyo{background:var(--oscuro); color:#fff; margin-top:72px; padding:clamp(56px,7vw,88px) 0}
-.tuyo h2 .n{color:var(--helecho)}
-.tuyo p{color:#eef2ee}
-.tuyo blockquote{border-left-color:var(--helecho)}
-.tuyo blockquote p{color:#fff}
-.tuyo blockquote footer{color:#fff}
-.tuyo sup a{color:var(--helecho)}
-.preguntas{list-style:none; margin:40px 0 0; padding:0; border-top:1px solid rgba(255,255,255,.2)}
-.preguntas li{font:600 clamp(22px,2.4vw,27px)/1.35 var(--f-ui); letter-spacing:-.01em; padding:22px 0; border-bottom:1px solid rgba(255,255,255,.2)}
-.circulos{margin-top:8px}
-.circulos{position:relative}
-.circulos{--col:64px}
-.circulo{position:relative; display:grid; grid-template-columns:var(--col) 1fr; column-gap:22px; padding:0 0 40px}
-.circulo>*{grid-column:2}
-.circulo::before{content:""; grid-column:1; grid-row:1 / span 9; justify-self:center; align-self:start; margin-top:2px; width:var(--d,16px); height:var(--d,16px); border-radius:50%; border:2px solid var(--coral); background:var(--crema); position:relative; z-index:1}
-.circulo:not(:last-child)::after{content:""; position:absolute; left:calc(var(--col) / 2 - 1px); top:calc(var(--d,16px) + 4px); bottom:0; width:2px; background:var(--linea)}
-.circulo:nth-child(1){--d:14px}.circulo:nth-child(2){--d:22px}.circulo:nth-child(3){--d:30px}.circulo:nth-child(4){--d:38px}.circulo:nth-child(5){--d:46px}.circulo:nth-child(6){--d:54px}.circulo:nth-child(n+7){--d:60px}
-.circulo:last-child::before{background:var(--coral)}
-@media (max-width:600px){.circulos{--col:40px}.circulo{column-gap:12px}.circulo:nth-child(n+4){--d:34px}}
-.circulo .donde{font:italic 400 18px/1.2 var(--f-texto); color:var(--coral-txt); margin:0 0 6px}
-.circulo h3{margin:0 0 10px; font-size:24px}
-.circulo p:last-child{margin-bottom:0}
-.org{display:flex; gap:10px; flex-wrap:wrap; margin-top:16px}
-.org a{font:600 15px/1 var(--f-ui); border:1.5px solid var(--negro); border-radius:999px; padding:10px 16px; text-decoration:none}
-.nosabe{background:#f3ecdd; padding:30px 28px; margin-top:28px}
-.nosabe p:last-child{margin:0}
-.profundizar{margin-top:72px}
-.profundizar h3.sub{font:italic 400 22px/1.2 var(--f-texto); color:var(--negro); margin:44px 0 4px; padding-bottom:10px; border-bottom:1px solid var(--linea)}
-.recurso{padding:24px 0; border-bottom:1px solid var(--linea)}
-.recurso:first-of-type{border-top:2px solid var(--negro)}
-.recurso .tipo{font:600 14px/1.4 var(--f-ui); color:var(--gris); margin:0 0 6px}
-.recurso h3{font:700 20px/1.3 var(--f-ui); letter-spacing:-.01em; margin:0 0 4px}
-.recurso h3 a{text-decoration:none} .recurso h3 a:hover{text-decoration:underline}
-.recurso .autor{font:500 15px/1.4 var(--f-ui); margin:0 0 10px}
-.recurso p.r{font-size:18px; margin:0}
-.orgs{margin-top:20px; display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px}
-.orgs a{display:flex; flex-direction:column; gap:12px; padding:22px 22px 20px; background:#fff; border:1px solid var(--linea); border-top:3px solid var(--oscuro); text-decoration:none; color:inherit; transition:border-color .2s}
-.orgs img{width:48px; height:48px; border-radius:50%; background:#fff; border:1px solid var(--linea); padding:9px; flex:none}
-.orgs a>div{display:flex; flex-direction:column; flex:1}
-.orgs h3{font:700 19px/1.25 var(--f-ui); margin:0 0 6px}
-.orgs p{font-size:17px; line-height:1.45; margin:0 0 14px; flex:1}
-.orgs span{font:600 14px/1 var(--f-ui); color:var(--coral-txt)}
-.orgs a:hover{border-top-color:var(--coral)}
-.orgs a:hover h4{text-decoration:underline}
-.orgs a:focus-visible{outline:3px solid var(--coral); outline-offset:2px}
-@media (max-width:560px){.orgs{grid-template-columns:1fr}}
-.buscar-orgs{display:flex; align-items:center; justify-content:space-between; gap:18px; margin-top:16px; padding:22px 24px; background:var(--oscuro); color:#fff; text-decoration:none}
-.buscar-orgs b{display:block; font:700 20px/1.25 var(--f-ui); margin-bottom:4px}
-.buscar-orgs span{display:block; font:500 16px/1.4 var(--f-ui); color:#d9e6dc}
-.buscar-orgs i{font:700 26px/1 var(--f-ui); font-style:normal; flex:none}
-.buscar-orgs:hover b{text-decoration:underline}
-.buscar-orgs:focus-visible{outline:3px solid var(--coral); outline-offset:2px}
-
-.video{position:relative; aspect-ratio:16/9; background:#000; margin:0 0 16px}
-.video iframe{position:absolute; inset:0; width:100%; height:100%; border:0}
-.recurso.lectura{display:flex; gap:20px; align-items:flex-start}
-.mini{flex:none; width:120px; height:90px; object-fit:cover; border:1px solid var(--linea); background:#fff; display:block}
-.mini.tipo-txt{display:flex; flex-direction:column; justify-content:space-between; padding:10px; font:700 13px/1.2 var(--f-ui); color:#fff; text-decoration:none}
-.mini.tipo-txt small{font:600 11px/1.2 var(--f-ui); opacity:.85}
-@media (max-width:640px){.mini{width:88px; height:68px}}
-.ayuda{font:500 16px/1.5 var(--f-ui); border-top:2px solid var(--negro); padding-top:20px; margin-top:64px}
-.ayuda b{font-weight:700}
-.ayuda p{margin:0 0 8px}
-.notas{font:400 15px/1.55 var(--f-ui); color:#3a3631; margin-top:56px; padding:28px 0 96px; border-top:1px solid var(--linea)}
-.notas h2{font-size:20px; margin-bottom:16px}
-.notas ol{padding-left:22px; margin:0}
-.notas li{margin-bottom:8px}
-@media (max-width:640px){body{font-size:18px} .nav{gap:16px; font-size:14px} .nav .nb{display:none} .barra{flex-wrap:wrap; row-gap:12px} .nav{width:100%; justify-content:space-between} figure.foto{padding:0} figure.foto figcaption{padding:0 22px} .barras{height:180px; margin-bottom:40px}}
-
-.relacionados{margin:56px 0 0; padding:22px 0 18px; border-top:2px solid var(--negro)}
-.relacionados+.indice{margin-top:28px}
-.relacionados p{margin:0 0 10px; font:italic 400 18px/1.2 var(--f-texto); color:var(--gris)}
-.relacionados ul{list-style:none; margin:0; padding:0; columns:2; column-gap:28px}
-.relacionados li{font:600 16px/1.35 var(--f-ui); padding:5px 0; break-inside:avoid}
-.relacionados a{text-decoration:none}
-.relacionados a:hover{text-decoration:underline}
-.relacionados small{font:500 13px/1 var(--f-ui); color:var(--gris)}
-@media (max-width:560px){.relacionados ul{columns:1}}
-.migas{position:sticky; top:0; z-index:40; background:rgba(251,246,236,.95); -webkit-backdrop-filter:blur(10px); backdrop-filter:blur(10px); border-bottom:1px solid var(--linea); padding:11px clamp(20px,4vw,48px)}
-.migas ol{list-style:none; margin:0; padding:0; display:flex; align-items:center; gap:8px; font:600 14px/1.3 var(--f-ui); color:var(--gris); white-space:nowrap; overflow:hidden}
-.migas li{display:flex; align-items:center; gap:8px; min-width:0}
-.migas li:not([aria-current]){flex:none}
-.migas li+li::before{content:"›"; color:var(--coral); font-weight:700}
-.migas a{color:var(--gris); text-decoration:none}
-.migas a:hover{color:var(--negro); text-decoration:underline; text-underline-offset:3px}
-.migas [aria-current]{color:var(--negro); overflow:hidden; text-overflow:ellipsis}
-.migas [aria-current] span{overflow:hidden; text-overflow:ellipsis}
-.circulo{scroll-margin-top:64px}
-.nav a{white-space:nowrap}
-@media (max-width:760px){.nav{overflow-x:auto; scrollbar-width:none; gap:18px}.nav::-webkit-scrollbar{display:none}}
-.puerta{margin:30px 0 34px; padding:20px 22px; background:#f3ecdd; border-left:4px solid var(--coral)}
-.puerta p{font:500 17px/1.5 var(--f-ui); margin:0 0 10px}
-.puerta a{font:700 16px/1.3 var(--f-ui); color:var(--coral-txt); text-underline-offset:3px}
-.puerta a i{font-style:normal}
-.puerta a:hover{color:var(--negro)}
-.puerta a[data-prep] i::after{content:"  En preparación"; font:500 13px/1 var(--f-ui); color:var(--gris)}
-</style>
+<link rel="stylesheet" href="../css/desafio.css?v=4">
 </head>
 <body>
 <header class="barra"><a class="marca" href="../#/">Minga Social</a><nav class="nav"><a href="../#/temas">Causas</a><a href="../que-puedo-hacer.html">¿Qué puedo hacer?</a><a href="../#/noticias">Noticias</a><a href="../organizaciones.html">Organizaciones</a><a href="../#/minga">¿Qué es una minga?</a><a class="nb" href="../#/buscar">Buscar</a></nav></header>
-<nav class="migas" aria-label="Estás en"><ol><li><a href="../#/temas">Causas</a></li><li><a href="../#/area/salud">Salud y salud mental</a></li><li aria-current="page"><span>Suicidio y prevención</span></li></ol></nav>
-<main>
-<div class="col cab">
-  <h1>Suicidio y prevención</h1>
-  <p class="entrada">En 2025 murieron por suicidio 1.927 personas en Chile, más de cinco cada día. Por cada mujer mueren cuatro hombres. Según estudios de varios países, cerca del 45% de quienes murieron así había comunicado antes lo que pensaba. A veces quien lo escucha se queda callado, con miedo de empeorar las cosas.</p>
-  <p class="entrada">Hablar del tema no le pone la idea en la cabeza a nadie. Dieciocho estudios revisaron qué pasa con las personas a quienes se les pregunta por el suicidio: los pensamientos suicidas no aumentaron, e incluso bajaron un poco. Esa pregunta la puede hacer un hermano, la compañera de turno, un amigo del club o el conserje del edificio. Si alguien te dice que ya no da más, quédate a su lado y pregúntale.</p>
-  <p class="ir"><a href="#p3"><span class="ir-txt"><em>Esto me importa.</em><b>¿Qué puedo hacer?</b></span><span class="ir-flecha" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 5v14M6 13l6 6 6-6"/></svg></span></a></p>
-</div>
-<figure class="foto"><img src="https://images.unsplash.com/photo-1544486927-c903fcc7dcc3?w=1800&q=72&auto=format&fit=crop" style="object-position:50% 40%" alt="Dos hombres conversan sentados frente a frente en la mesa de un café"><figcaption>En 2025 murieron por suicidio 1.927 personas en Chile, más de cinco cada día. Conversar a tiempo ayuda a prevenirlo.</figcaption></figure>
-<div class="col">
-  <div class="ayuda">
-    <p><b>Si estás pensando en quitarte la vida, o alguien cercano lo está pensando:</b> llama ahora al *4141 desde un celular. Contesta un profesional, gratis, confidencial, las 24 horas, todos los días.<sup><a href="#n1">1</a></sup> <b>Si hay peligro inmediato:</b> ambulancia, 131, o la urgencia más cercana, y no dejes sola a la persona.<sup><a href="#n2">2</a></sup></p>
+
+<main class="dos-puertas" data-color="lila">
+<div class="poster"><img src="https://images.unsplash.com/photo-1544486927-c903fcc7dcc3?w=1800&q=72&auto=format&fit=crop" style="object-position:50% 40%" alt="Dos hombres conversan sentados frente a frente en la mesa de un café">
+  <div class="w">
+    <nav class="migas" aria-label="Estás en"><ol><li><a href="../#/temas">Causas</a></li><li><a href="../#/area/salud">Salud y salud mental</a></li><li aria-current="page"><span>Suicidio y prevención</span></li></ol></nav>
+    <h1>Suicidio y prevención</h1>
   </div>
-  <nav class="relacionados" aria-label="Desafíos relacionados"><p>Desafíos relacionados</p><ul><li><a href="estigma.html">Salud mental: hablar y acompañar</a></li><li><a href="salud-mental-jovenes.html">Salud mental en niños y jóvenes</a></li><li><a href="soledad.html">Soledad en personas mayores</a></li><li><a href="cuidar-a-quien-cuida.html">Cuidar a quien cuida</a></li><li><a href="adicciones.html">Adicciones</a></li><li><a href="fin-de-mes.html">Llegar a fin de mes</a></li><li><a href="trastornos-alimentarios.html">Trastornos alimentarios</a></li></ul></nav>
-  <nav class="indice" aria-label="En este desafío"><p>En este desafío</p><ol>
-    <li><a href="#p1">Lo que está pasando</a></li>
-    <li><a href="#p2">Por qué también es asunto tuyo</a></li>
-    <li><a href="#p3">Cómo hacerse cargo</a></li>
-    <li><a href="#p7">Organizaciones que trabajan en esto</a></li>
-    <li><a href="#p4">Lo que muestra la evidencia</a></li>
-    <li><a href="#p5">Lo que todavía no sabemos</a></li>
-    <li><a href="#p6">Para profundizar</a></li>
-  </ol></nav>
-  <section class="parte" id="p1">
-    <h2><span class="n">1</span>Lo que está pasando</h2>
-    <p>Raúl tiene 58 años y trabaja en una bodega. Desde que se separó llega temprano y habla poco. Un viernes regaló las herramientas que había juntado toda la vida, y cuando le preguntaron por qué, contestó: «Total, sin mí van a estar más tranquilos». Un compañero lo esperó a la salida, lo invitó a un café y le preguntó de frente si estaba pensando en quitarse la vida. Raúl dijo que sí. Llamaron juntos al *4141 y el lunes fueron al consultorio. Hoy sigue en tratamiento y volvió a jugar a la pelota los domingos. La historia es inventada. Los pasos que dio su compañero son los que recomienda el Ministerio de Salud.</p>
-    <p>En 2025 murieron por suicidio 1.927 personas en Chile, y las muertes habían bajado desde 2023.<sup><a href="#n1">1</a></sup> La tasa de 2024 fue de 10,7 por cada 100 mil habitantes, parecida al promedio de los países de la OCDE, que está en torno a 11.<sup><a href="#n3">3</a></sup> En el mundo mueren así más de 740 mil personas al año.<sup><a href="#n4">4</a></sup> Las causas siempre son varias y se van sumando. En Chile, por cada mujer mueren cuatro hombres, y a ellos les cuesta más pedir ayuda. Entre las mujeres, en cambio, hay más intentos.<sup><a href="#n5">5</a></sup></p>
-    <div class="grafico" role="img" aria-label="Muertes por suicidio por cada 100 mil personas en Chile, 2022: todo el país, 10,9; hombres de 30 a 34 años, 24,3; hombres de 80 años o más, 37,3">
-      <h3>Muertes por suicidio por cada 100 mil personas, 2022</h3>
-      <div class="barras tres">
-        <div><b>10,9</b><span style="height:29.2%"></span><i>Todo el país</i></div>
-        <div><b>24,3</b><span style="height:65.1%"></span><i>Hombres, 30 a 34</i></div>
-        <div><b>37,3</b><span style="height:100%"></span><i>Hombres, 80 y más</i></div>
-      </div>
-      <small>Ministerio de Salud, con datos de Epidemiología. La tasa del país está ajustada por edad.<sup><a href="#n6">6</a></sup></small>
+</div>
+
+<div class="w trio">
+  <div class="resumen">
+    <p class="entrada">En 2025 murieron por suicidio 1.927 personas en Chile, más de cinco cada día. Por cada mujer mueren cuatro hombres. Según estudios de varios países, cerca del 45% de quienes murieron así había comunicado antes lo que pensaba. A veces quien lo escucha se queda callado, con miedo de empeorar las cosas.</p>
+    <p class="entrada">Hablar del tema no le pone la idea en la cabeza a nadie. Dieciocho estudios revisaron qué pasa con las personas a quienes se les pregunta por el suicidio: los pensamientos suicidas no aumentaron, e incluso bajaron un poco. Esa pregunta la puede hacer un hermano, la compañera de turno, un amigo del club o el conserje del edificio. Si alguien te dice que ya no da más, quédate a su lado y pregúntale.</p>
+    <p class="ir"><a href="#p3"><span class="ir-txt"><em>Esto me importa.</em><b>¿Qué puedo hacer?</b></span><span class="ir-flecha" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 5v14M6 13l6 6 6-6"/></svg></span></a></p>
+  </div>
+  <section class="parte tuyo" id="p2">
+    <h2>Por qué también es asunto tuyo</h2>
+    <div class="col">
+    <p>Quien piensa en morir sigue yendo a trabajar, compra el pan y saluda en la escalera. Se cruza cada día con personas que lo conocen, y a veces una de ellas nota algo raro y se queda con la duda. Esa duda es valiosa. Tú puedes ser quien se fija en que el colega ya no se ríe, quien se atreve a decir la palabra que los demás esquivan o quien llama a la semana siguiente, cuando la familia ya volvió a su rutina. Puedes ser también el que toca la puerta de un vecino en duelo mientras otros cruzan la calle por no saber qué decir, o el que le enseña a un hijo que hay secretos que se cuentan. Todos vamos a tener un año malo, con una pérdida o una cuenta que no se puede pagar, y vamos a necesitar que alguien se dé cuenta. Nos cuidamos mejor cuando en cada cuadra y en cada trabajo hay gente dispuesta a preguntar.</p>
     </div>
-    <aside class="puerta"><p>Los hombres mayores tienen las tasas más altas del país. Estar aislado es uno de los factores de riesgo que un barrio puede ayudar a cambiar.</p><a href="soledad.html" data-desafio="soledad-mayores">Ver Soledad en personas mayores <i aria-hidden="true">›</i></a></aside>
-    <h3>Las señales</h3>
-    <p>Una revisión de 36 estudios hechos en varios países encontró que cerca del 45% de quienes murieron por suicidio había comunicado antes lo que pensaba, y sus autores creen que la cifra real es mayor.<sup><a href="#n7">7</a></sup> A veces se dice con todas sus letras. Otras veces suena a cansancio: «no sirvo para nada», «voy a dejar de ser un estorbo», «pronto no se van a preocupar más por mí».<sup><a href="#n8">8</a></sup> El Ministerio de Salud pide poner atención cuando alguien dice que no tiene razones para vivir, que se siente atrapado o que es una carga para los demás.<sup><a href="#n9">9</a></sup></p>
-    <p>También hay señales en lo que se hace: alejarse de la familia y los amigos, dormir mucho o muy poco, tomar más alcohol, mostrarse irritable, regalar cosas queridas o visitar a la gente para despedirse.<sup><a href="#n9">9</a></sup> Una señal sola puede tener otra explicación. Importa el cambio, sobre todo si viene después de una separación, una enfermedad, un despido o una muerte cercana. Algunas personas esconden bien lo que sienten, y por eso la manera más segura de saber es preguntar.<sup><a href="#n9">9</a></sup></p>
-    <aside class="puerta"><p>Muchas personas callan por miedo a que las miren distinto. Ese silencio se puede romper antes de una crisis.</p><a href="estigma.html" data-desafio="estigma">Ver Salud mental: hablar y acompañar <i aria-hidden="true">›</i></a></aside>
-    <h3>Preguntar directamente</h3>
-    <p>Mucha gente cree que nombrar el suicidio puede dar la idea. El Ministerio de Salud lo incluye entre los mitos más repetidos: a quien no lo está pensando la conversación no lo influye, y quien sí lo está pensando encuentra a alguien con quien compartir su dolor.<sup><a href="#n2">2</a></sup> La evidencia lo respalda. Al reunir 18 estudios, los pensamientos suicidas no aumentaron entre las personas a quienes se les preguntó, e incluso bajaron un poco.<sup><a href="#n10">10</a></sup></p>
-    <p>La pregunta se hace a solas, sin apuro y con palabras claras: «¿Has pensado en quitarte la vida?». Preguntar a medias, con un «no estarás pensando en tonteras», invita a responder que no. La jefa del Departamento de Salud Mental del Ministerio lo resumió así al presentar una guía para todo público: prevenir el suicidio no es tarea exclusiva de los especialistas, y si alguien expresa ideas de muerte hay que preguntarle si ha pensado en el suicidio.<sup><a href="#n11">11</a></sup> Si la respuesta es sí, el siguiente paso es quedarse, escuchar y buscar ayuda juntos. El *4141 también atiende a quien llama preocupado por otra persona.<sup><a href="#n12">12</a></sup> En 2025 recibió unas siete mil llamadas al mes.<sup><a href="#n13">13</a></sup> En sus primeros ocho meses, el 97,5% de las llamadas atendidas esperó menos de un minuto.<sup><a href="#n14">14</a></sup></p>
-    <h3>Acompañar después de un intento</h3>
-    <p>En la Encuesta Nacional de Salud de 2016 y 2017, el 2,2% de los adultos dijo haber pensado seriamente en suicidarse en los últimos 12 meses, y el 0,7%, haberlo intentado.<sup><a href="#n15">15</a></sup> A lo largo de la vida lo había intentado el 4%: el 6,5% de las mujeres y el 1,5% de los hombres.<sup><a href="#n16">16</a></sup> Son cifras antiguas, y muestran que se trata de algo que le pasa a mucha gente. Un intento previo es uno de los factores que más aumentan el riesgo.<sup><a href="#n4">4</a></sup> Aun así, la mayoría sale adelante: en una revisión de 90 estudios, cerca de 16 de cada 100 personas atendidas por haberse hecho daño lo habían repetido un año después.<sup><a href="#n17">17</a></sup></p>
-    <p>Los primeros meses pesan mucho. Quienes han pasado por esto cuentan que se sintieron una carga, que otros no los entendían y que después del intento se quedaron solos.<sup><a href="#n18">18</a></sup> La familia también lo pasa mal: vive pendiente, con miedo a que se repita, y necesita que alguien la releve y le pregunte cómo está.<sup><a href="#n19">19</a></sup> Ayuda seguir en contacto, acompañar a los controles y apoyar que el tratamiento continúe, sobre todo después de una hospitalización.<sup><a href="#n2">2</a></sup> Con el equipo que atiende a la persona se puede acordar cómo dejar la casa más segura. Hablar del trabajo, del partido o de la próxima junta también acompaña.</p>
-    <aside class="puerta"><p>Quien cuida a otra persona también se cansa y necesita que alguien tome su lugar por unas horas.</p><a href="cuidar-a-quien-cuida.html" data-desafio="cuidar-a-quien-cuida">Ver Cuidar a quien cuida <i aria-hidden="true">›</i></a></aside>
-    <h3>Quienes pierden a alguien por suicidio</h3>
-    <p>Se estima que una de cada cinco personas perderá a algún conocido por suicidio a lo largo de su vida, y una de cada veinte en un año cualquiera.<sup><a href="#n5">5</a></sup> Por cada muerte hay entre cinco y diez personas muy afectadas, con un riesgo dos a tres veces mayor de tener problemas de salud mental.<sup><a href="#n20">20</a></sup> A la pena se suman la culpa y una pregunta que casi nunca tiene respuesta: por qué.</p>
-    <p>También pesa el silencio de los demás. En un estudio británico con 3.432 jóvenes y adultos en duelo, quienes habían perdido a alguien por suicidio sentían más vergüenza, culpa y rechazo que quienes habían perdido a alguien por otra muerte repentina.<sup><a href="#n21">21</a></sup> Francisca, una chilena de 37 años que vivió este duelo, lo contó así en una investigación: «No tenía a nadie a quien contarle».<sup><a href="#n20">20</a></sup> Se puede acompañar con gestos conocidos: ir al velorio, llamar al mes siguiente, decir el nombre de quien murió y evitar las preguntas sobre cómo pasó. El Ministerio de Salud tiene una guía gratuita para quienes viven esta pérdida, que también orienta a quien los acompaña.<sup><a href="#n22">22</a></sup></p>
-    <h3>Adolescentes</h3>
-    <p>En 2024 murieron por suicidio 81 adolescentes de entre 15 y 19 años. Su tasa, de 6,6 por cada 100 mil, es más baja que la del país, aunque en Atacama y Coquimbo es más del doble que esa, con 3 y 8 casos.<sup><a href="#n3">3</a></sup> Entre los 10 y los 17 años murieron 57, y esa tasa había subido respecto de 2022.<sup><a href="#n23">23</a></sup> En el mundo, el suicidio es la segunda causa de muerte entre los 15 y los 29 años.<sup><a href="#n4">4</a></sup> A veces el primero en saberlo es un amigo, que promete no contarlo. La guía del Ministerio de Salud para colegios lo dice claro: un secreto así nunca se guarda.<sup><a href="#n24">24</a></sup> Vale la pena conversarlo en la casa antes de que haga falta.</p>
-    <aside class="puerta"><p>Qué señales mirar en un joven, cómo preguntarle y dónde pedir ayuda.</p><a href="salud-mental-jovenes.html" data-desafio="salud-mental-jovenes">Ver Salud mental en niños y jóvenes <i aria-hidden="true">›</i></a></aside>
-    <aside class="puerta"><p>Quien tiene un trastorno alimentario también puede estar pensando en morir. Cómo acercarse a tiempo y acompañar a pedir ayuda.</p><a href="trastornos-alimentarios.html" data-desafio="trastornos-alimentarios">Ver Trastornos alimentarios <i aria-hidden="true">›</i></a></aside>
-    <h3>Desempleo y deudas</h3>
-    <p>Las crisis económicas, las deudas y el desempleo están entre los factores de riesgo. Un estudio de la Universidad Católica calculó que entre marzo de 2008 y julio de 2009, durante la crisis financiera, hubo en Chile unas 301 muertes por suicidio más de las esperadas. El aumento del desempleo y de la carga de las deudas podría explicar una parte.<sup><a href="#n25">25</a></sup></p>
-    <div class="grafico" role="img" aria-label="Adultos con pensamientos suicidas o de hacerse daño en las últimas dos semanas, Chile, 2020: sin sobrecarga por deudas, 4%; bastante o muy sobrecargados por deudas, 16%">
-      <h3>Adultos con pensamientos suicidas o de hacerse daño en las últimas dos semanas, según si se sienten sobrecargados por deudas, 2020</h3>
-      <div class="barras dos">
-        <div><b>4%</b><span style="height:25%"></span><i>Sin sobrecarga</i></div>
-        <div><b>16%</b><span style="height:100%"></span><i>Con sobrecarga</i></div>
-      </div>
-      <small>Termómetro Social, septiembre y octubre de 2020.<sup><a href="#n26">26</a></sup></small>
-    </div>
-    <p>En la misma encuesta, estos pensamientos eran más frecuentes en los hogares de menores ingresos que en los de mayores ingresos: 7,1% frente a 2,9%.<sup><a href="#n26">26</a></sup> Se midió en plena pandemia y muestra una relación, sin decir qué vino primero. La gran mayoría de quienes tienen deudas o pierden el trabajo no piensa en el suicidio. Pero un despido o una demanda por deudas son buenos momentos para llamar a esa persona y preguntarle cómo está.</p>
-    <aside class="puerta"><p>Cómo ordenar las deudas y dónde pedir orientación antes de que crezcan.</p><a href="fin-de-mes.html" data-desafio="fin-de-mes">Ver Llegar a fin de mes <i aria-hidden="true">›</i></a></aside>
   </section>
 </div>
-<section class="parte tuyo" id="p2">
-  <div class="col">
-    <h2><span class="n">2</span>Por qué también es asunto tuyo</h2>
-    <p>Quien piensa en morir sigue yendo a trabajar, compra el pan y saluda en la escalera. Se cruza cada día con personas que lo conocen, y a veces una de ellas nota algo raro y se queda con la duda. Esa duda es valiosa. Tú puedes ser quien se fija en que el colega ya no se ríe, quien se atreve a decir la palabra que los demás esquivan o quien llama a la semana siguiente, cuando la familia ya volvió a su rutina. Puedes ser también el que toca la puerta de un vecino en duelo mientras otros cruzan la calle por no saber qué decir, o el que le enseña a un hijo que hay secretos que se cuentan. Todos vamos a tener un año malo, con una pérdida o una cuenta que no se puede pagar, y vamos a necesitar que alguien se dé cuenta. Nos cuidamos mejor cuando en cada cuadra y en cada trabajo hay gente dispuesta a preguntar.</p>
+
+<div class="ayuda w">
+    <p><b>Si estás pensando en quitarte la vida, o alguien cercano lo está pensando:</b> llama ahora al *4141 desde un celular. Contesta un profesional, gratis, confidencial, las 24 horas, todos los días.<sup><a href="#n1">1</a></sup> <b>Si hay peligro inmediato:</b> ambulancia, 131, o la urgencia más cercana, y no dejes sola a la persona.<sup><a href="#n2">2</a></sup></p>
   </div>
-</section>
-<div class="col">
-  <section class="parte" id="p3">
-    <h2><span class="n">3</span>Cómo hacerse cargo</h2>
-    <p>La primera acción toma una conversación y la puedes hacer hoy, con alguien que ya conoces. La segunda pide unas horas de estudio y te prepara para ayudar a más personas: tu equipo, tu junta de vecinos, tu club o tu iglesia. No tienes que resolver lo que le pasa al otro ni hacer de terapeuta. Tu parte es darte cuenta, preguntar y acompañar hasta que llegue la ayuda. Después, seguir presente. Si estás pasando por un duelo o un mal momento, cuídate primero y pide que otro tome la posta.</p>
-    <div class="circulos">
+
+<nav class="puertas w" aria-label="Las dos partes de este desafío">
+  <a href="#p3"><b>Lo que puedes hacer tú</b><span>Dos acciones y las organizaciones que ya trabajan en esto. 4 minutos de lectura.</span></a>
+  <a href="#p1"><b>El desafío en profundidad</b><span>Lo que está pasando, la evidencia y dónde seguir leyendo. 11 minutos de lectura.</span></a>
+</nav>
+
+<div id="parte1">
+  <section class="parte w" id="p3">
+    <div class="cabeza"><h2>Cómo hacerse cargo</h2><div><p>La primera acción toma una conversación y la puedes hacer hoy, con alguien que ya conoces. La segunda pide unas horas de estudio y te prepara para ayudar a más personas: tu equipo, tu junta de vecinos, tu club o tu iglesia. No tienes que resolver lo que le pasa al otro ni hacer de terapeuta. Tu parte es darte cuenta, preguntar y acompañar hasta que llegue la ayuda. Después, seguir presente. Si estás pasando por un duelo o un mal momento, cuídate primero y pide que otro tome la posta.</p></div></div>
+    <div class="circulos par">
       <div class="circulo" id="hacer-1">
         <p class="donde">Hoy, con alguien de tu trabajo o de tu barrio</p>
         <h3>Acercarte a alguien que te preocupa, preguntarle cómo está y ayudarlo a buscar apoyo</h3>
-        <p>Sentirse acompañado protege. En diez ensayos, entre quienes participaron en programas de apoyo social hubo cerca de la mitad de muertes por suicidio, aunque los intentos no bajaron con claridad.<sup><a href="#n27">27</a></sup> Una conversación tuya es algo más sencillo, y va en la misma dirección. Busca un momento a solas y parte por lo que has visto: «Te he notado distinto estas semanas y me importas. ¿Cómo has estado?».<sup><a href="#n8">8</a></sup> Escucha sin retar, sin discutir y sin apurar consejos.<sup><a href="#n28">28</a></sup> Si algo te preocupa, pregunta con claridad: «¿Has pensado en quitarte la vida?».</p>
-        <p>Si te dice que sí, agradécele la confianza y mantén la calma. No lo dejes solo.<sup><a href="#n28">28</a></sup> Llamen juntos al *4141 o acompáñalo a la urgencia más cercana, y pregúntale a qué persona de confianza le pueden avisar. No prometas guardar el secreto.<sup><a href="#n24">24</a></sup> Si te dice que no, dile que puede volver a hablarte. Ofrécete para pedir la hora en el consultorio, para ir con él el primer día o para ayudarlo con algo práctico, como un trámite o las compras.<sup><a href="#n8">8</a></sup> Después anota en el calendario un llamado para esa semana y otro para el mes siguiente. Si no quiere ayuda, sigue en contacto y busca a otros cercanos que lo acompañen contigo.<sup><a href="#n28">28</a></sup> Tú también puedes llamar al *4141 para saber qué hacer.<sup><a href="#n12">12</a></sup> Y cuéntale a alguien de confianza cómo te sientes, porque una conversación así deja cansado.</p>
+        <p>Sentirse acompañado protege. En diez ensayos, entre quienes participaron en programas de apoyo social hubo cerca de la mitad de muertes por suicidio, aunque los intentos no bajaron con claridad.<sup><a href="#n3">3</a></sup> Una conversación tuya es algo más sencillo, y va en la misma dirección. Busca un momento a solas y parte por lo que has visto: «Te he notado distinto estas semanas y me importas. ¿Cómo has estado?».<sup><a href="#n4">4</a></sup> Escucha sin retar, sin discutir y sin apurar consejos.<sup><a href="#n5">5</a></sup> Si algo te preocupa, pregunta con claridad: «¿Has pensado en quitarte la vida?».</p>
+        <details><summary>Cómo hacerlo, paso a paso</summary>
+        <p>Si te dice que sí, agradécele la confianza y mantén la calma. No lo dejes solo.<sup><a href="#n5">5</a></sup> Llamen juntos al *4141 o acompáñalo a la urgencia más cercana, y pregúntale a qué persona de confianza le pueden avisar. No prometas guardar el secreto.<sup><a href="#n6">6</a></sup> Si te dice que no, dile que puede volver a hablarte. Ofrécete para pedir la hora en el consultorio, para ir con él el primer día o para ayudarlo con algo práctico, como un trámite o las compras.<sup><a href="#n4">4</a></sup> Después anota en el calendario un llamado para esa semana y otro para el mes siguiente. Si no quiere ayuda, sigue en contacto y busca a otros cercanos que lo acompañen contigo.<sup><a href="#n5">5</a></sup> Tú también puedes llamar al *4141 para saber qué hacer.<sup><a href="#n7">7</a></sup> Y cuéntale a alguien de confianza cómo te sientes, porque una conversación así deja cansado.</p>
+        </details>
       </div>
       <div class="circulo" id="hacer-2">
         <p class="donde">Unas horas, en línea o con tu organización</p>
         <h3>Hacer un curso de prevención del suicidio para saber orientar a otros</h3>
-        <p>Estos cursos enseñan a reconocer señales, preguntar y conectar a la persona con la ayuda. En inglés, a quien los hace se le llama <i>gatekeeper</i>, algo así como «guardián». Dieciséis ensayos encontraron que quienes los toman saben más y se sienten más capaces, con buenos resultados también en línea. Lo aprendido se debilita con los meses, así que sirve repasarlo.<sup><a href="#n29">29</a></sup> Todavía no está demostrado que baje las muertes en una comunidad entera.<sup><a href="#n30">30</a></sup></p>
-        <p>En Chile hay dos caminos gratuitos. El Ministerio de Salud forma a personas de la comunidad: dirigentes, profesores, estudiantes o funcionarios. Hasta 2026 había capacitado a cerca de tres mil, con 440 entrenadores, en 13 regiones.<sup><a href="#n1">1</a></sup> Escribe a la Seremi de Salud de tu región, pregunta por la formación de <i>gatekeepers</i> y propón hacerla en tu junta de vecinos o en tu trabajo. En San Felipe, por ejemplo, la Seremi y el servicio de salud ya han certificado grupos.<sup><a href="#n31">31</a></sup> También hay universidades que la ofrecen a su comunidad.<sup><a href="#n32">32</a></sup> Si prefieres estudiar por tu cuenta, la Universidad de Chile tiene en Coursera un curso en español de unas nueve horas sobre adolescentes y jóvenes, pensado para familias, profesores y quienes trabajan con ellos.<sup><a href="#n33">33</a></sup> Al inscribirte, busca la opción sin costo. Elige un buen momento para hacerlo, porque el tema remueve.</p>
+        <p>Estos cursos enseñan a reconocer señales, preguntar y conectar a la persona con la ayuda. En inglés, a quien los hace se le llama <i>gatekeeper</i>, algo así como «guardián». Dieciséis ensayos encontraron que quienes los toman saben más y se sienten más capaces, con buenos resultados también en línea. Lo aprendido se debilita con los meses, así que sirve repasarlo.<sup><a href="#n8">8</a></sup> Todavía no está demostrado que baje las muertes en una comunidad entera.<sup><a href="#n9">9</a></sup></p>
+        <details><summary>Cómo hacerlo, paso a paso</summary>
+        <p>En Chile hay dos caminos gratuitos. El Ministerio de Salud forma a personas de la comunidad: dirigentes, profesores, estudiantes o funcionarios. Hasta 2026 había capacitado a cerca de tres mil, con 440 entrenadores, en 13 regiones.<sup><a href="#n1">1</a></sup> Escribe a la Seremi de Salud de tu región, pregunta por la formación de <i>gatekeepers</i> y propón hacerla en tu junta de vecinos o en tu trabajo. En San Felipe, por ejemplo, la Seremi y el servicio de salud ya han certificado grupos.<sup><a href="#n10">10</a></sup> También hay universidades que la ofrecen a su comunidad.<sup><a href="#n11">11</a></sup> Si prefieres estudiar por tu cuenta, la Universidad de Chile tiene en Coursera un curso en español de unas nueve horas sobre adolescentes y jóvenes, pensado para familias, profesores y quienes trabajan con ellos.<sup><a href="#n12">12</a></sup> Al inscribirte, busca la opción sin costo. Elige un buen momento para hacerlo, porque el tema remueve.</p>
         <p>Al terminar, comparte lo que aprendiste con tu familia y tu equipo, y vuelve a mirar los apuntes cada cierto tiempo. Deja el *4141 a la vista en la sala de descanso, en el chat del edificio o en la sede social, y cuéntales a los demás que pueden hablar contigo.</p>
+        </details>
       </div>
     </div>
   </section>
-  <section class="parte" id="p7">
-    <h2><span class="n">4</span>Organizaciones que trabajan en esto</h2>
-    <p>Hay personas que ya están trabajando en esto. Conoce lo que hacen y, si quieres hacer más, súmate.</p>
+
+  <section class="parte banda arena" id="p7"><div class="w">
+    <div class="cabeza"><h2>Organizaciones que trabajan en esto</h2><p>Hay personas que ya están trabajando en esto. Conoce lo que hacen y, si quieres hacer más, súmate.</p></div>
     <div class="orgs">
       <a href="https://fundacionjoseignacio.org"><img src="https://www.google.com/s2/favicons?domain=fundacionjoseignacio.org&sz=64" alt=""><div><h3>Fundación José Ignacio</h3><p>Capacita a quienes trabajan con niños y jóvenes y reúne en talleres a padres que perdieron a un hijo por suicidio.</p><span>fundacionjoseignacio.org</span></div></a>
       <a href="https://www.fundacionmiranos.org"><img src="https://www.google.com/s2/favicons?domain=fundacionmiranos.org&sz=64" alt=""><div><h3>Fundación Míranos</h3><p>Previene el suicidio en personas mayores y organiza grupos de apoyo para quienes perdieron a alguien.</p><span>fundacionmiranos.org</span></div></a>
@@ -274,86 +81,151 @@ blockquote footer{font:500 14px/1.45 var(--f-ui); color:var(--gris)}
       <a href="https://psiconecta.org"><img src="https://www.google.com/s2/favicons?domain=psiconecta.org&sz=64" alt=""><div><h3>PsiConecta</h3><p>Reúne guías y materiales gratuitos de salud mental para cada edad.</p><span>psiconecta.org</span></div></a>
     </div>
     <a class="buscar-orgs" href="../organizaciones.html?area=salud&amp;desde=suicidio"><div><b>Busca organizaciones cerca de ti</b><span>Más de 17 mil organizaciones de todo Chile, por región, comuna y causa.</span></div><i aria-hidden="true">›</i></a>
+  </div></section>
+  <a class="sigue" href="#p1"><div class="w"><b>El desafío en profundidad</b><span>Lo que está pasando, la evidencia y dónde seguir leyendo. 11 minutos de lectura.</span></div></a>
+</div>
+
+<div id="parte2">
+  <section class="parte w" id="p1">
+    <h2>Lo que está pasando</h2>
+    <div class="fila uno"><div class="lee">
+    <p>Raúl tiene 58 años y trabaja en una bodega. Desde que se separó llega temprano y habla poco. Un viernes regaló las herramientas que había juntado toda la vida, y cuando le preguntaron por qué, contestó: «Total, sin mí van a estar más tranquilos». Un compañero lo esperó a la salida, lo invitó a un café y le preguntó de frente si estaba pensando en quitarse la vida. Raúl dijo que sí. Llamaron juntos al *4141 y el lunes fueron al consultorio. Hoy sigue en tratamiento y volvió a jugar a la pelota los domingos. La historia es inventada. Los pasos que dio su compañero son los que recomienda el Ministerio de Salud.</p>
+    <p>En 2025 murieron por suicidio 1.927 personas en Chile, y las muertes habían bajado desde 2023.<sup><a href="#n1">1</a></sup> La tasa de 2024 fue de 10,7 por cada 100 mil habitantes, parecida al promedio de los países de la OCDE, que está en torno a 11.<sup><a href="#n13">13</a></sup> En el mundo mueren así más de 740 mil personas al año.<sup><a href="#n14">14</a></sup> Las causas siempre son varias y se van sumando. En Chile, por cada mujer mueren cuatro hombres, y a ellos les cuesta más pedir ayuda. Entre las mujeres, en cambio, hay más intentos.<sup><a href="#n15">15</a></sup></p>
+    </div><div class="lado"><div class="grafico" role="img" aria-label="Muertes por suicidio por cada 100 mil personas en Chile, 2022: todo el país, 10,9; hombres de 30 a 34 años, 24,3; hombres de 80 años o más, 37,3">
+      <h3>Muertes por suicidio por cada 100 mil personas, 2022</h3>
+      <div class="barras tres">
+        <div style="--v:29.2"><b>10,9</b><span></span><i>Todo el país</i></div>
+        <div style="--v:65.1"><b>24,3</b><span></span><i>Hombres, 30 a 34</i></div>
+        <div style="--v:100"><b>37,3</b><span></span><i>Hombres, 80 y más</i></div>
+      </div>
+      <small>Ministerio de Salud, con datos de Epidemiología. La tasa del país está ajustada por edad.<sup><a href="#n16">16</a></sup></small>
+    </div>
+    <aside class="puerta"><p>Los hombres mayores tienen las tasas más altas del país. Estar aislado es uno de los factores de riesgo que un barrio puede ayudar a cambiar.</p><a href="soledad.html" data-desafio="soledad-mayores">Ver Soledad en personas mayores <i aria-hidden="true">›</i></a></aside></div></div>
+    <details class="cap"><summary><h3>Las señales</h3><p>Muchas personas que piensan en quitarse la vida lo comunican antes de alguna manera.</p></summary>
+      <div class="fila"><div class="lee">
+        <p>Una revisión de 36 estudios hechos en varios países encontró que cerca del 45% de quienes murieron por suicidio había comunicado antes lo que pensaba, y sus autores creen que la cifra real es mayor.<sup><a href="#n17">17</a></sup> A veces se dice con todas sus letras. Otras veces suena a cansancio: «no sirvo para nada», «voy a dejar de ser un estorbo», «pronto no se van a preocupar más por mí».<sup><a href="#n4">4</a></sup> El Ministerio de Salud pide poner atención cuando alguien dice que no tiene razones para vivir, que se siente atrapado o que es una carga para los demás.<sup><a href="#n18">18</a></sup></p>
+    <p>También hay señales en lo que se hace: alejarse de la familia y los amigos, dormir mucho o muy poco, tomar más alcohol, mostrarse irritable, regalar cosas queridas o visitar a la gente para despedirse.<sup><a href="#n18">18</a></sup> Una señal sola puede tener otra explicación. Importa el cambio, sobre todo si viene después de una separación, una enfermedad, un despido o una muerte cercana. Algunas personas esconden bien lo que sienten, y por eso la manera más segura de saber es preguntar.<sup><a href="#n18">18</a></sup></p>
+      </div><div class="lado"><aside class="puerta"><p>Muchas personas callan por miedo a que las miren distinto. Ese silencio se puede romper antes de una crisis.</p><a href="estigma.html" data-desafio="estigma">Ver Salud mental: hablar y acompañar <i aria-hidden="true">›</i></a></aside></div></div>
+    </details>
+    <details class="cap"><summary><h3>Preguntar directamente</h3><p>Preguntar no aumenta el riesgo, según una revisión de 18 estudios.</p></summary>
+      <div class="fila sola"><div class="lee">
+        <p>Mucha gente cree que nombrar el suicidio puede dar la idea. El Ministerio de Salud lo incluye entre los mitos más repetidos: a quien no lo está pensando la conversación no lo influye, y quien sí lo está pensando encuentra a alguien con quien compartir su dolor.<sup><a href="#n2">2</a></sup> La evidencia lo respalda. Al reunir 18 estudios, los pensamientos suicidas no aumentaron entre las personas a quienes se les preguntó, e incluso bajaron un poco.<sup><a href="#n19">19</a></sup></p>
+    <p>La pregunta se hace a solas, sin apuro y con palabras claras: «¿Has pensado en quitarte la vida?». Preguntar a medias, con un «no estarás pensando en tonteras», invita a responder que no. La jefa del Departamento de Salud Mental del Ministerio lo resumió así al presentar una guía para todo público: prevenir el suicidio no es tarea exclusiva de los especialistas, y si alguien expresa ideas de muerte hay que preguntarle si ha pensado en el suicidio.<sup><a href="#n20">20</a></sup> Si la respuesta es sí, el siguiente paso es quedarse, escuchar y buscar ayuda juntos. El *4141 también atiende a quien llama preocupado por otra persona.<sup><a href="#n7">7</a></sup> En 2025 recibió unas siete mil llamadas al mes.<sup><a href="#n21">21</a></sup> En sus primeros ocho meses, el 97,5% de las llamadas atendidas esperó menos de un minuto.<sup><a href="#n22">22</a></sup></p>
+      </div></div>
+    </details>
+    <details class="cap"><summary><h3>Acompañar después de un intento</h3><p>La mayoría sale adelante. Seguir en contacto en los meses siguientes ayuda.</p></summary>
+      <div class="fila"><div class="lee">
+        <p>En la Encuesta Nacional de Salud de 2016 y 2017, el 2,2% de los adultos dijo haber pensado seriamente en suicidarse en los últimos 12 meses, y el 0,7%, haberlo intentado.<sup><a href="#n23">23</a></sup> A lo largo de la vida lo había intentado el 4%: el 6,5% de las mujeres y el 1,5% de los hombres.<sup><a href="#n24">24</a></sup> Son cifras antiguas, y muestran que se trata de algo que le pasa a mucha gente. Un intento previo es uno de los factores que más aumentan el riesgo.<sup><a href="#n14">14</a></sup> Aun así, la mayoría sale adelante: en una revisión de 90 estudios, cerca de 16 de cada 100 personas atendidas por haberse hecho daño lo habían repetido un año después.<sup><a href="#n25">25</a></sup></p>
+    <p>Los primeros meses pesan mucho. Quienes han pasado por esto cuentan que se sintieron una carga, que otros no los entendían y que después del intento se quedaron solos.<sup><a href="#n26">26</a></sup> La familia también lo pasa mal: vive pendiente, con miedo a que se repita, y necesita que alguien la releve y le pregunte cómo está.<sup><a href="#n27">27</a></sup> Ayuda seguir en contacto, acompañar a los controles y apoyar que el tratamiento continúe, sobre todo después de una hospitalización.<sup><a href="#n2">2</a></sup> Con el equipo que atiende a la persona se puede acordar cómo dejar la casa más segura. Hablar del trabajo, del partido o de la próxima junta también acompaña.</p>
+      </div><div class="lado"><aside class="puerta"><p>Quien cuida a otra persona también se cansa y necesita que alguien tome su lugar por unas horas.</p><a href="cuidar-a-quien-cuida.html" data-desafio="cuidar-a-quien-cuida">Ver Cuidar a quien cuida <i aria-hidden="true">›</i></a></aside></div></div>
+    </details>
+    <details class="cap"><summary><h3>Quienes pierden a alguien por suicidio</h3><p>Se estima que una de cada cinco personas perderá a algún conocido por suicidio a lo largo de su vida.</p><b>1 de 5</b></summary>
+      <div class="fila sola"><div class="lee">
+        <p>Se estima que una de cada cinco personas perderá a algún conocido por suicidio a lo largo de su vida, y una de cada veinte en un año cualquiera.<sup><a href="#n15">15</a></sup> Por cada muerte hay entre cinco y diez personas muy afectadas, con un riesgo dos a tres veces mayor de tener problemas de salud mental.<sup><a href="#n28">28</a></sup> A la pena se suman la culpa y una pregunta que casi nunca tiene respuesta: por qué.</p>
+    <p>También pesa el silencio de los demás. En un estudio británico con 3.432 jóvenes y adultos en duelo, quienes habían perdido a alguien por suicidio sentían más vergüenza, culpa y rechazo que quienes habían perdido a alguien por otra muerte repentina.<sup><a href="#n29">29</a></sup> Francisca, una chilena de 37 años que vivió este duelo, lo contó así en una investigación: «No tenía a nadie a quien contarle».<sup><a href="#n28">28</a></sup> Se puede acompañar con gestos conocidos: ir al velorio, llamar al mes siguiente, decir el nombre de quien murió y evitar las preguntas sobre cómo pasó. El Ministerio de Salud tiene una guía gratuita para quienes viven esta pérdida, que también orienta a quien los acompaña.<sup><a href="#n30">30</a></sup></p>
+      </div></div>
+    </details>
+    <details class="cap"><summary><h3>Adolescentes</h3><p>Qué se sabe de los adolescentes en Chile.</p></summary>
+      <div class="fila"><div class="lee">
+        <p>En 2024 murieron por suicidio 81 adolescentes de entre 15 y 19 años. Su tasa, de 6,6 por cada 100 mil, es más baja que la del país, aunque en Atacama y Coquimbo es más del doble que esa, con 3 y 8 casos.<sup><a href="#n13">13</a></sup> Entre los 10 y los 17 años murieron 57, y esa tasa había subido respecto de 2022.<sup><a href="#n31">31</a></sup> En el mundo, el suicidio es la segunda causa de muerte entre los 15 y los 29 años.<sup><a href="#n14">14</a></sup> A veces el primero en saberlo es un amigo, que promete no contarlo. La guía del Ministerio de Salud para colegios lo dice claro: un secreto así nunca se guarda.<sup><a href="#n6">6</a></sup> Vale la pena conversarlo en la casa antes de que haga falta.</p>
+      </div><div class="lado"><aside class="puerta"><p>Qué señales mirar en un joven, cómo preguntarle y dónde pedir ayuda.</p><a href="salud-mental-jovenes.html" data-desafio="salud-mental-jovenes">Ver Salud mental en niños y jóvenes <i aria-hidden="true">›</i></a></aside>
+        <aside class="puerta"><p>Quien tiene un trastorno alimentario también puede estar pensando en morir. Cómo acercarse a tiempo y acompañar a pedir ayuda.</p><a href="trastornos-alimentarios.html" data-desafio="trastornos-alimentarios">Ver Trastornos alimentarios <i aria-hidden="true">›</i></a></aside></div></div>
+    </details>
+    <details class="cap"><summary><h3>Desempleo y deudas</h3><p>Las crisis económicas, las deudas y el desempleo están entre los factores de riesgo.</p></summary>
+      <div class="fila"><div class="lee">
+        <p>Las crisis económicas, las deudas y el desempleo están entre los factores de riesgo. Un estudio de la Universidad Católica calculó que entre marzo de 2008 y julio de 2009, durante la crisis financiera, hubo en Chile unas 301 muertes por suicidio más de las esperadas. El aumento del desempleo y de la carga de las deudas podría explicar una parte.<sup><a href="#n32">32</a></sup></p>
+    
+    <p>En la misma encuesta, estos pensamientos eran más frecuentes en los hogares de menores ingresos que en los de mayores ingresos: 7,1% frente a 2,9%.<sup><a href="#n33">33</a></sup> Se midió en plena pandemia y muestra una relación, sin decir qué vino primero. La gran mayoría de quienes tienen deudas o pierden el trabajo no piensa en el suicidio. Pero un despido o una demanda por deudas son buenos momentos para llamar a esa persona y preguntarle cómo está.</p>
+      </div><div class="lado"><div class="grafico" role="img" aria-label="Adultos con pensamientos suicidas o de hacerse daño en las últimas dos semanas, Chile, 2020: sin sobrecarga por deudas, 4%; bastante o muy sobrecargados por deudas, 16%">
+      <h3>Adultos con pensamientos suicidas o de hacerse daño en las últimas dos semanas, según si se sienten sobrecargados por deudas, 2020</h3>
+      <div class="barras dos">
+        <div style="--v:25"><b>4%</b><span></span><i>Sin sobrecarga</i></div>
+        <div style="--v:100"><b>16%</b><span></span><i>Con sobrecarga</i></div>
+      </div>
+      <small>Termómetro Social, septiembre y octubre de 2020.<sup><a href="#n33">33</a></sup></small>
+    </div>
+        <aside class="puerta"><p>Cómo ordenar las deudas y dónde pedir orientación antes de que crezcan.</p><a href="fin-de-mes.html" data-desafio="fin-de-mes">Ver Llegar a fin de mes <i aria-hidden="true">›</i></a></aside></div></div>
+    </details>
   </section>
-  <section class="parte" id="p4">
-    <h2><span class="n">5</span>Lo que muestra la evidencia</h2>
-    <h3>Preguntar no hace daño</h3>
-    <p>Tres revisiones llegaron a la misma conclusión. La primera miró estudios con adultos, adolescentes y personas en riesgo, y en ninguno aumentaron las ideas suicidas después de preguntar.<sup><a href="#n34">34</a></sup> La segunda reunió 18 estudios y encontró una baja pequeña de esas ideas, casi el doble de grande entre los adolescentes.<sup><a href="#n10">10</a></sup> La tercera comparó a personas a quienes se les preguntó con otras a quienes no, y no encontró efectos dañinos.<sup><a href="#n35">35</a></sup> Son preguntas hechas en investigaciones, por personas preparadas.</p>
-    <h3>Hablar de morir se toma siempre en serio</h3>
-    <p>En siete estudios, quienes murieron por suicidio habían comunicado antes su intención con mucha más frecuencia que las personas con que se los comparó.<sup><a href="#n7">7</a></sup> Eso no permite adivinar quién está en peligro, porque muchas personas lo dicen y siguen viviendo, y otras no dicen nada. Sirve para saber que una frase así merece una conversación.</p>
-    <h3>Mantener el contacto ayuda después de un intento</h3>
-    <p>Un análisis de 54 ensayos encontró que las intervenciones breves tras un intento, a veces una sola sesión, se asociaron con menos nuevos intentos y con más personas que llegaron a tratamiento.<sup><a href="#n36">36</a></sup> Ese trabajo aún no pasaba por la revisión de otros expertos. Otro, con seis ensayos y 6.218 personas, estudió los mensajes breves y afectuosos que envía el equipo de salud. Hubo menos intentos al año, sin un resultado claro sobre las muertes.<sup><a href="#n37">37</a></sup></p>
-    <h3>Un plan escrito sirve en la crisis</h3>
-    <p>El plan de seguridad es una hoja que la persona arma con un profesional: qué señales le avisan que viene una crisis, qué la calma, a quién llamar y cómo dejar su entorno más seguro. En seis estudios con 3.536 personas, quienes lo tenían mostraron un 43% menos de conductas suicidas. Los pensamientos no cambiaron.<sup><a href="#n38">38</a></sup> Si alguien cercano tiene su plan, puedes ofrecerte como una de las personas a quienes llamar.</p>
-    <h3>En el trabajo se escucha más a un compañero</h3>
-    <p>En la construcción australiana, un programa forma a los propios trabajadores para que apoyen a sus colegas. Una revisión de 12 estudios encontró que saben más, tienen menos prejuicios y están más dispuestos a ayudar, y que confían más en un compañero que en el supervisor. Faltan ensayos que comprueben su efecto en las muertes.<sup><a href="#n39">39</a></sup></p>
-    <h3>Los cursos cambian lo que las personas hacen</h3>
-    <p>Un análisis de 43 estudios con 21.720 personas midió qué hacían después de capacitarse. La intención de ayudar aumentó mucho; la ayuda concreta aumentó menos, aunque se mantuvo en el tiempo. Los autores advierten que la calidad de los estudios es baja.<sup><a href="#n40">40</a></sup></p>
-    <h3>El duelo por suicidio necesita compañía</h3>
-    <p>Haber perdido a alguien por suicidio se asocia con un riesgo cerca de tres veces mayor de morir de la misma forma.<sup><a href="#n41">41</a></sup> Los hombres en duelo tienen más depresión y más dificultades en sus relaciones que los que no han vivido esa pérdida.<sup><a href="#n42">42</a></sup> Las terapias centradas en el duelo muestran resultados prometedores, con estudios todavía pequeños.<sup><a href="#n43">43</a></sup> En grupos de Dinamarca e Irlanda, varios participantes contaron que ahí pudieron vivir su pena con quienes sí la entendían, y que no le sirve a todo el mundo.<sup><a href="#n44">44</a></sup></p>
-    <h3>Las dificultades económicas y el riesgo van de la mano</h3>
-    <p>Un análisis con estudios de 20 países encontró que el riesgo de suicidio era 1,7 veces mayor entre las personas con problemas económicos y 1,9 veces mayor entre las que habían quedado sin trabajo. La relación se debilita al considerar la salud previa.<sup><a href="#n45">45</a></sup> El riesgo es más alto en los primeros cinco años sin trabajo.<sup><a href="#n46">46</a></sup> Otra revisión, de 101 estudios, encontró más problemas de salud mental y más conductas suicidas en tiempos de recesión.<sup><a href="#n47">47</a></sup></p>
-    <h3>Cómo se habla del tema importa</h3>
-    <p>La Organización Mundial de la Salud recomienda no dar detalles de cómo ni dónde ocurrió una muerte, no explicarla por una sola causa e incluir siempre dónde pedir ayuda.<sup><a href="#n48">48</a></sup> Eso vale también para un chat de curso o de vecinos. Las historias de personas que superaron una crisis pueden proteger a otras.<sup><a href="#n49">49</a></sup></p>
+
+  <section class="parte w" id="p4">
+    <h2>Lo que muestra la evidencia</h2>
+    <div class="evc">
+      <details><summary><h3>Preguntar no hace daño</h3></summary><p>Tres revisiones llegaron a la misma conclusión. La primera miró estudios con adultos, adolescentes y personas en riesgo, y en ninguno aumentaron las ideas suicidas después de preguntar.<sup><a href="#n34">34</a></sup> La segunda reunió 18 estudios y encontró una baja pequeña de esas ideas, casi el doble de grande entre los adolescentes.<sup><a href="#n19">19</a></sup> La tercera comparó a personas a quienes se les preguntó con otras a quienes no, y no encontró efectos dañinos.<sup><a href="#n35">35</a></sup> Son preguntas hechas en investigaciones, por personas preparadas.</p></details>
+      <details><summary><h3>Hablar de morir se toma siempre en serio</h3></summary><p>En siete estudios, quienes murieron por suicidio habían comunicado antes su intención con mucha más frecuencia que las personas con que se los comparó.<sup><a href="#n17">17</a></sup> Eso no permite adivinar quién está en peligro, porque muchas personas lo dicen y siguen viviendo, y otras no dicen nada. Sirve para saber que una frase así merece una conversación.</p></details>
+      <details><summary><h3>Mantener el contacto ayuda después de un intento</h3></summary><p>Un análisis de 54 ensayos encontró que las intervenciones breves tras un intento, a veces una sola sesión, se asociaron con menos nuevos intentos y con más personas que llegaron a tratamiento.<sup><a href="#n36">36</a></sup> Ese trabajo aún no pasaba por la revisión de otros expertos. Otro, con seis ensayos y 6.218 personas, estudió los mensajes breves y afectuosos que envía el equipo de salud. Hubo menos intentos al año, sin un resultado claro sobre las muertes.<sup><a href="#n37">37</a></sup></p></details>
+      <details><summary><h3>Un plan escrito sirve en la crisis</h3></summary><p>El plan de seguridad es una hoja que la persona arma con un profesional: qué señales le avisan que viene una crisis, qué la calma, a quién llamar y cómo dejar su entorno más seguro. En seis estudios con 3.536 personas, quienes lo tenían mostraron un 43% menos de conductas suicidas. Los pensamientos no cambiaron.<sup><a href="#n38">38</a></sup> Si alguien cercano tiene su plan, puedes ofrecerte como una de las personas a quienes llamar.</p></details>
+      <details><summary><h3>En el trabajo se escucha más a un compañero</h3></summary><p>En la construcción australiana, un programa forma a los propios trabajadores para que apoyen a sus colegas. Una revisión de 12 estudios encontró que saben más, tienen menos prejuicios y están más dispuestos a ayudar, y que confían más en un compañero que en el supervisor. Faltan ensayos que comprueben su efecto en las muertes.<sup><a href="#n39">39</a></sup></p></details>
+      <details><summary><h3>Los cursos cambian lo que las personas hacen</h3></summary><p>Un análisis de 43 estudios con 21.720 personas midió qué hacían después de capacitarse. La intención de ayudar aumentó mucho; la ayuda concreta aumentó menos, aunque se mantuvo en el tiempo. Los autores advierten que la calidad de los estudios es baja.<sup><a href="#n40">40</a></sup></p></details>
+      <details><summary><h3>El duelo por suicidio necesita compañía</h3></summary><p>Haber perdido a alguien por suicidio se asocia con un riesgo cerca de tres veces mayor de morir de la misma forma.<sup><a href="#n41">41</a></sup> Los hombres en duelo tienen más depresión y más dificultades en sus relaciones que los que no han vivido esa pérdida.<sup><a href="#n42">42</a></sup> Las terapias centradas en el duelo muestran resultados prometedores, con estudios todavía pequeños.<sup><a href="#n43">43</a></sup> En grupos de Dinamarca e Irlanda, varios participantes contaron que ahí pudieron vivir su pena con quienes sí la entendían, y que no le sirve a todo el mundo.<sup><a href="#n44">44</a></sup></p></details>
+      <details><summary><h3>Las dificultades económicas y el riesgo van de la mano</h3></summary><p>Un análisis con estudios de 20 países encontró que el riesgo de suicidio era 1,7 veces mayor entre las personas con problemas económicos y 1,9 veces mayor entre las que habían quedado sin trabajo. La relación se debilita al considerar la salud previa.<sup><a href="#n45">45</a></sup> El riesgo es más alto en los primeros cinco años sin trabajo.<sup><a href="#n46">46</a></sup> Otra revisión, de 101 estudios, encontró más problemas de salud mental y más conductas suicidas en tiempos de recesión.<sup><a href="#n47">47</a></sup></p></details>
+      <details><summary><h3>Cómo se habla del tema importa</h3></summary><p>La Organización Mundial de la Salud recomienda no dar detalles de cómo ni dónde ocurrió una muerte, no explicarla por una sola causa e incluir siempre dónde pedir ayuda.<sup><a href="#n48">48</a></sup> Eso vale también para un chat de curso o de vecinos. Las historias de personas que superaron una crisis pueden proteger a otras.<sup><a href="#n49">49</a></sup></p></details>
+    </div>
   </section>
-  <section class="parte" id="p5">
-    <h2><span class="n">6</span>Lo que todavía no sabemos</h2>
-    <p>Las cifras de 2024 que usamos son preliminares y pueden haber cambiado.<sup><a href="#n3">3</a></sup> La encuesta nacional que preguntó por pensamientos e intentos se hizo en 2016 y 2017, y la que cruza estas ideas con las deudas y los ingresos es de 2020, en plena pandemia.<sup><a href="#n15">15</a></sup><sup><a href="#n26">26</a></sup> No encontramos una medición más nueva que represente a todo el país.</p>
-    <p>Tampoco encontramos una evaluación publicada de la formación de <i>gatekeepers</i> en Chile. En países de ingresos medios y bajos se han estudiado 46 cursos de este tipo, y solo uno midió si cambiaba algo en la comunidad completa. No encontró un efecto claro.<sup><a href="#n30">30</a></sup> Sobre las líneas telefónicas de ayuda hay pocos estudios de buena calidad que sigan a las personas en el tiempo.<sup><a href="#n50">50</a></sup> Y nadie puede saber con certeza quién está en riesgo: la mayoría de las personas con un problema de salud mental nunca intenta suicidarse.<sup><a href="#n5">5</a></sup></p>
+
+  <div class="w resto">
+  <section class="parte" id="p5"><details class="cap"><summary><h2>Lo que todavía no sabemos</h2><p>Las cifras de 2024 que usamos son preliminares y pueden haber cambiado.</p></summary><div class="cols">
+    <p>Las cifras de 2024 que usamos son preliminares y pueden haber cambiado.<sup><a href="#n13">13</a></sup> La encuesta nacional que preguntó por pensamientos e intentos se hizo en 2016 y 2017, y la que cruza estas ideas con las deudas y los ingresos es de 2020, en plena pandemia.<sup><a href="#n23">23</a></sup><sup><a href="#n33">33</a></sup> No encontramos una medición más nueva que represente a todo el país.</p>
+    <p>Tampoco encontramos una evaluación publicada de la formación de <i>gatekeepers</i> en Chile. En países de ingresos medios y bajos se han estudiado 46 cursos de este tipo, y solo uno midió si cambiaba algo en la comunidad completa. No encontró un efecto claro.<sup><a href="#n9">9</a></sup> Sobre las líneas telefónicas de ayuda hay pocos estudios de buena calidad que sigan a las personas en el tiempo.<sup><a href="#n50">50</a></sup> Y nadie puede saber con certeza quién está en riesgo: la mayoría de las personas con un problema de salud mental nunca intenta suicidarse.<sup><a href="#n15">15</a></sup></p>
     <div class="nosabe"><p>Nada de eso obliga a esperar. Hay pruebas suficientes de que preguntar no aumenta el riesgo, de que seguir en contacto después de una crisis ayuda y de que existe tratamiento. Para dar el primer paso basta con una pregunta sincera y un teléfono a mano: *4141.</p></div>
-  </section>
-  <section class="parte profundizar" id="p6">
-    <h2>Para profundizar</h2>
-    <p>Estos recursos hablan directamente del suicidio. Si hoy no estás bien, déjalos para otro día y conversa con alguien, o llama al *4141.</p>
-    <h3 class="sub">Charlas</h3>
+  </div></details></section>
+  <section class="parte profundizar" id="p6"><details class="cap"><summary><h2>Para profundizar</h2><p>Charlas, libros y guías.</p></summary><div class="rec">
+    <p>Estos recursos hablan directamente del suicidio. Si hoy no estás bien, déjalos para otro día y conversa con alguien, o llama al *4141.</p><div><h3 class="sub">Charlas</h3><div class="recs">
     <div class="recurso"><div class="video"><iframe src="https://embed.ted.com/talks/lang/es/jeremy_forbes_how_to_start_a_conversation_about_suicide" title="Charla TED" loading="lazy" allow="autoplay; fullscreen; encrypted-media" allowfullscreen></iframe></div><p class="tipo">TED · 12 min · subtítulos en español</p><h3><a href="https://www.ted.com/talks/jeremy_forbes_how_to_start_a_conversation_about_suicide">Cómo entablar una conversación sobre el suicidio</a></h3><p class="autor">Jeremy Forbes</p><p class="r">Un neozelandés que trabajó en la construcción cuenta cómo logró que hombres muy callados de su comunidad hablaran de lo que les pasaba. Sirve para pensar cómo acercarse a un compañero de trabajo.</p></div>
     <div class="recurso"><div class="video"><iframe src="https://www.youtube.com/embed/JidcriWvw8g" title="¿Cómo salvar a alguien del suicidio?" loading="lazy" allow="autoplay; fullscreen; encrypted-media" allowfullscreen></iframe></div><p class="tipo">TEDx · en español</p><h3><a href="https://www.youtube.com/watch?v=JidcriWvw8g">¿Cómo salvar a alguien del suicidio?</a></h3><p class="autor">Jessica Wolf, TEDxCancún</p><p class="r">Una charla para personas sin formación clínica sobre qué hacer cuando alguien cercano está en riesgo. Ayuda a perder el miedo a la primera pregunta.</p></div>
     <div class="recurso"><div class="video"><iframe src="https://www.youtube.com/embed/-Cm9sTYmGK8" title="Cómo generar un plan de seguridad en salud mental" loading="lazy" allow="autoplay; fullscreen; encrypted-media" allowfullscreen></iframe></div><p class="tipo">Video · chileno</p><h3><a href="https://www.youtube.com/watch?v=-Cm9sTYmGK8">Cómo generar un plan de seguridad en salud mental</a></h3><p class="autor">Núcleo Milenio Imhay</p><p class="r">Un centro de investigación chileno explica qué lleva un plan de seguridad y cómo se arma. Sirve a quien ha tenido una crisis y a las personas que lo acompañan.</p></div>
-    <div class="recurso"><div class="video"><iframe src="https://www.youtube.com/embed/ZnPb9ItKy0M" title="Emociones y pensamientos habituales en el duelo y recuperación del sobreviviente" loading="lazy" allow="autoplay; fullscreen; encrypted-media" allowfullscreen></iframe></div><p class="tipo">Charla · chilena</p><h3><a href="https://www.youtube.com/watch?v=ZnPb9ItKy0M">Emociones y pensamientos habituales en el duelo y recuperación del sobreviviente</a></h3><p class="autor">Ministerio de Salud y Red de Equipos para la Prevención del Suicidio</p><p class="r">La primera de cuatro charlas para quienes perdieron a alguien por suicidio.<sup><a href="#n9">9</a></sup> También orienta a quien quiere acompañarlos y no sabe cómo.</p></div>
-    <h3 class="sub">Libros</h3>
-    <div class="recurso lectura"><span class="mini tipo-txt" style="background:#2459C4">Diana<small>2026</small></span><div><p class="tipo">Libro · chileno · Diana, 2026</p><h3>Prevenir el suicidio. Por qué hablar salva vidas</h3><p class="autor">Daniela Ibacache y Felipe Lecannelier</p><p class="r">Dos psicólogos chilenos explican en lenguaje simple cómo se llega a una crisis, qué señales mirar y cómo abrir la conversación.<sup><a href="#n51">51</a></sup> Está escrito para familias, profesores y compañeros de trabajo.</p></div></div>
-    <div class="recurso lectura"><span class="mini tipo-txt" style="background:#B8321D">Pirámide<small>2023</small></span><div><p class="tipo">Libro · Pirámide, 2023</p><h3>Muerte por suicidio. El sufrimiento de las víctimas y el duelo de los supervivientes</h3><p class="autor">Enrique Echeburúa</p><p class="r">Un psicólogo español aborda lo que vive quien piensa en morir y el duelo de los que quedan.<sup><a href="#n52">52</a></sup> Ayuda a entender la culpa y las preguntas que siguen a una pérdida así.</p></div></div>
-    <h3 class="sub">Guías</h3>
-    <div class="recurso lectura"><a class="mini tipo-txt" style="background:#123F2B" href="https://www.minsal.cl/wp-content/uploads/2019/10/2019.10.08_Gu%C3%ADa-Pr%C3%A1ctica-Salud-Mental-y-prevenci%C3%B3n-de-suicidio-en-Personas-Mayores_versi%C3%B3n-digital.pdf">Minsal<small>2019</small></a><div><p class="tipo">Guía · gratuita · chilena · PDF</p><h3><a href="https://www.minsal.cl/wp-content/uploads/2019/10/2019.10.08_Gu%C3%ADa-Pr%C3%A1ctica-Salud-Mental-y-prevenci%C3%B3n-de-suicidio-en-Personas-Mayores_versi%C3%B3n-digital.pdf">Guía práctica de salud mental y prevención de suicidio en personas mayores</a></h3><p class="autor">Ministerio de Salud</p><p class="r">Trae las señales de alerta y ejemplos de frases para iniciar la conversación. Es breve y sirve para acercarse a un padre, una abuela o un vecino.</p></div></div>
-    <div class="recurso lectura"><a class="mini tipo-txt" style="background:#7A4B00" href="https://www.achs.cl/docs/librariesprovider2/2025/achs-361249/manual-directrices-minimas-para-el-manejo-de-riesgo-de-suicidio.pdf?sfvrsn=6737851b_1">ACHS<small>2025</small></a><div><p class="tipo">Manual · gratuito · chileno · PDF</p><h3><a href="https://www.achs.cl/docs/librariesprovider2/2025/achs-361249/manual-directrices-minimas-para-el-manejo-de-riesgo-de-suicidio.pdf?sfvrsn=6737851b_1">Directrices mínimas para manejo de riesgo de suicidio en el trabajo</a></h3><p class="autor">Asociación Chilena de Seguridad</p><p class="r">Explica qué señales mirar en un colega, cómo acercarse y qué hacer si dice que piensa en morir. Se puede compartir en el equipo.</p></div></div>
-    <div class="recurso lectura"><a class="mini tipo-txt" style="background:#5B3A8C" href="https://www.imhay.org/wp-content/uploads/2022/01/C%C3%B3mo-hablar-del-suicidio-en-forma-segura.pdf">Imhay<small>2022</small></a><div><p class="tipo">Guía · gratuita · chilena · PDF</p><h3><a href="https://www.imhay.org/wp-content/uploads/2022/01/C%C3%B3mo-hablar-del-suicidio-en-forma-segura.pdf">¿Cómo hablar del suicidio en forma segura?</a></h3><p class="autor">Núcleo Milenio Imhay</p><p class="r">Muestra qué palabras hieren y cuáles usar en su lugar. Sirve antes de escribir en un chat, dar una charla o conversar con una familia en duelo.</p></div></div>
-  </section>
-  <section class="notas" id="notas">
-    <h2>Notas y fuentes</h2>
+    <div class="recurso"><div class="video"><iframe src="https://www.youtube.com/embed/ZnPb9ItKy0M" title="Emociones y pensamientos habituales en el duelo y recuperación del sobreviviente" loading="lazy" allow="autoplay; fullscreen; encrypted-media" allowfullscreen></iframe></div><p class="tipo">Charla · chilena</p><h3><a href="https://www.youtube.com/watch?v=ZnPb9ItKy0M">Emociones y pensamientos habituales en el duelo y recuperación del sobreviviente</a></h3><p class="autor">Ministerio de Salud y Red de Equipos para la Prevención del Suicidio</p><p class="r">La primera de cuatro charlas para quienes perdieron a alguien por suicidio.<sup><a href="#n18">18</a></sup> También orienta a quien quiere acompañarlos y no sabe cómo.</p></div>
+    </div></div>
+<div><h3 class="sub">Libros</h3><div class="recs">
+    <div class="recurso"><p class="tipo">Libro · chileno · Diana, 2026</p><h3>Prevenir el suicidio. Por qué hablar salva vidas</h3><p class="autor">Daniela Ibacache y Felipe Lecannelier</p><p class="r">Dos psicólogos chilenos explican en lenguaje simple cómo se llega a una crisis, qué señales mirar y cómo abrir la conversación.<sup><a href="#n51">51</a></sup> Está escrito para familias, profesores y compañeros de trabajo.</p></div>
+    <div class="recurso"><p class="tipo">Libro · Pirámide, 2023</p><h3>Muerte por suicidio. El sufrimiento de las víctimas y el duelo de los supervivientes</h3><p class="autor">Enrique Echeburúa</p><p class="r">Un psicólogo español aborda lo que vive quien piensa en morir y el duelo de los que quedan.<sup><a href="#n52">52</a></sup> Ayuda a entender la culpa y las preguntas que siguen a una pérdida así.</p></div>
+    </div></div>
+<div><h3 class="sub">Guías</h3><div class="recs">
+    <div class="recurso"><p class="tipo">Guía · gratuita · chilena · PDF</p><h3><a href="https://www.minsal.cl/wp-content/uploads/2019/10/2019.10.08_Gu%C3%ADa-Pr%C3%A1ctica-Salud-Mental-y-prevenci%C3%B3n-de-suicidio-en-Personas-Mayores_versi%C3%B3n-digital.pdf">Guía práctica de salud mental y prevención de suicidio en personas mayores</a></h3><p class="autor">Ministerio de Salud</p><p class="r">Trae las señales de alerta y ejemplos de frases para iniciar la conversación. Es breve y sirve para acercarse a un padre, una abuela o un vecino.</p></div>
+    <div class="recurso"><p class="tipo">Manual · gratuito · chileno · PDF</p><h3><a href="https://www.achs.cl/docs/librariesprovider2/2025/achs-361249/manual-directrices-minimas-para-el-manejo-de-riesgo-de-suicidio.pdf?sfvrsn=6737851b_1">Directrices mínimas para manejo de riesgo de suicidio en el trabajo</a></h3><p class="autor">Asociación Chilena de Seguridad</p><p class="r">Explica qué señales mirar en un colega, cómo acercarse y qué hacer si dice que piensa en morir. Se puede compartir en el equipo.</p></div>
+    <div class="recurso"><p class="tipo">Guía · gratuita · chilena · PDF</p><h3><a href="https://www.imhay.org/wp-content/uploads/2022/01/C%C3%B3mo-hablar-del-suicidio-en-forma-segura.pdf">¿Cómo hablar del suicidio en forma segura?</a></h3><p class="autor">Núcleo Milenio Imhay</p><p class="r">Muestra qué palabras hieren y cuáles usar en su lugar. Sirve antes de escribir en un chat, dar una charla o conversar con una familia en duelo.</p></div>
+    </div></div>
+  </div></details></section>
+  </div>
+</div>
+
+<nav class="relacionados w" aria-label="Desafíos relacionados"><p>Desafíos relacionados</p><ul><li><a href="estigma.html">Salud mental: hablar y acompañar</a></li><li><a href="salud-mental-jovenes.html">Salud mental en niños y jóvenes</a></li><li><a href="soledad.html">Soledad en personas mayores</a></li><li><a href="cuidar-a-quien-cuida.html">Cuidar a quien cuida</a></li><li><a href="adicciones.html">Adicciones</a></li><li><a href="fin-de-mes.html">Llegar a fin de mes</a></li><li><a href="trastornos-alimentarios.html">Trastornos alimentarios</a></li></ul></nav>
+
+<section class="notas w" id="notas"><details><summary><h2>Notas y fuentes</h2></summary>
     <ol>
       <li id="n1">Ministerio de Salud, <a href="https://www.minsal.cl/prevencion-del-suicidio-subsecretaria-alejandra-pizarro-llama-a-identificar-las-senales-y-acompanar-a-quienes-esten-en-riesgo/">nota del 8 de septiembre de 2026</a>. Incluye las muertes de 2025, la línea *4141 y la formación de <i>gatekeepers</i>.</li>
       <li id="n2">Ministerio de Salud, <a href="https://www.minsal.cl/wp-content/uploads/2020/09/20200910_Gu%C3%ADaPrevSuicidioCOVID-19.pdf">Guía de prevención del suicidio en tiempos de COVID-19</a> (2020). Mitos, cómo acompañar y teléfonos de ayuda.</li>
-      <li id="n3">UNICEF Chile, <a href="https://www.unicef.org/chile/media/13176/file/SITAN%202025.pdf">Análisis de la situación de la niñez y adolescencia en Chile, SITAN 2025</a>, tabla 15, con datos del Ministerio de Salud. En 2024: 1.980 muertes en total y 81 entre los 15 y los 19 años. Las cifras son preliminares.</li>
-      <li id="n4">Organización Mundial de la Salud, <a href="https://www.who.int/es/news-room/fact-sheets/detail/suicide">Suicidio</a>, nota descriptiva.</li>
-      <li id="n5">Ministerio de Salud, <a href="https://diprece.minsal.cl/wp-content/uploads/2025/02/Estrategia-Nacional-de-Prevencio%CC%81n-del-Suicidio-Consulta-Publica.pdf">Estrategia Nacional de Prevención del Suicidio</a>, versión para consulta pública (2025). Secciones sobre hombres, factores de riesgo y postvención.</li>
-      <li id="n6">Ministerio de Salud, <a href="https://etesa-sbe.minsal.cl/wp-content/uploads/2025/12/04-08-2023-Estrategias-de-Prevencion-del-Suicidio_-Resumen-de-evidencia-para-politica.pdf">Implementación de estrategias de prevención del suicidio: resumen de evidencia para política</a> (2023). Tasas de 2022: 10,91 en el país; 24,29 en hombres de 30 a 34 años, 26,28 en los de 75 a 79 y 37,32 en los de 80 o más.</li>
-      <li id="n7">M. Pompili y otros, <a href="https://doi.org/10.1017/S0033291716000696">«The communication of suicidal intentions: a meta-analysis»</a>, <i>Psychological Medicine</i> (2016). 36 estudios, 14.601 muertes; 44,5% había comunicado su intención.</li>
-      <li id="n8">Ministerio de Salud, <a href="https://www.minsal.cl/wp-content/uploads/2019/10/2019.10.08_Gu%C3%ADa-Pr%C3%A1ctica-Salud-Mental-y-prevenci%C3%B3n-de-suicidio-en-Personas-Mayores_versi%C3%B3n-digital.pdf">Guía práctica de salud mental y prevención de suicidio en personas mayores</a> (2019).</li>
-      <li id="n9">Ministerio de Salud, <a href="https://www.minsal.cl/wp-content/uploads/2021/09/Herramientas_SaludMental_Sept2021.pdf">Herramientas de apoyo para la prevención del suicidio</a> (2021). Señales de alerta y catálogo de materiales chilenos.</li>
-      <li id="n10">C. Blades y otros, <a href="https://doi.org/10.1016/j.cpr.2018.07.001">«The benefits and risks of asking research participants about suicide»</a>, <i>Clinical Psychology Review</i> (2018). 18 estudios.</li>
-      <li id="n11">Ministerio de Salud, <a href="https://www.minsal.cl/conversar-nos-cuida-minsal-presenta-guia-ciudadana-para-la-prevencion-del-suicidio/">«Conversar nos cuida»: guía ciudadana para la prevención del suicidio</a> (septiembre de 2025).</li>
-      <li id="n12">Ministerio de Salud, Salud Responde, <a href="https://saludresponde.minsal.cl/gatekeepers-prevencion-del-suicidio/">Gatekeepers: prevención del suicidio</a> (septiembre de 2026).</li>
-      <li id="n13"><i>RDN</i>, <a href="https://rdn.cl/2026/09/10/chile-registro-mas-de-cinco-muertes-por-suicidio-al-dia-durante-2025/">Chile registró más de cinco muertes por suicidio al día durante 2025</a> (10 de septiembre de 2026), con datos del Ministerio de Salud.</li>
-      <li id="n14"><i>Radio Universidad de Chile</i>, <a href="https://radio.uchile.cl/2026/10/16/gobierno-propone-permiso-laboral-de-hasta-30-dias-para-padres-de-hijos-que-intenten-suicidarse/">nota del 16 de octubre de 2026</a>, con cifras de los primeros ocho meses de la línea *4141.</li>
-      <li id="n15">Dirección de Presupuestos, <a href="https://www.dipres.gob.cl/597/articles-212538_doc_pdf1.pdf">informe de detalle del Programa Nacional de Prevención del Suicidio</a>. Cita la Encuesta Nacional de Salud 2016-2017, en personas de 18 años o más.</li>
-      <li id="n16">Biblioteca del Congreso Nacional, <a href="https://obtienearchivo.bcn.cl/obtienearchivo?id=repositorio%2F10221%2F35814%2F1%2FBCN_programas_nacionales_salud_mental_FINAL.pdf">Plan Nacional de Salud Mental</a>, asesoría técnica (febrero de 2024). Cita la Encuesta Nacional de Salud 2016-2017.</li>
-      <li id="n17">D. Owens, J. Horrocks y A. House, <a href="https://doi.org/10.1192/bjp.181.3.193">«Fatal and non-fatal repetition of self-harm: systematic review»</a>, <i>The British Journal of Psychiatry</i> 181(3) (2002). 90 estudios, la mayoría europeos.</li>
-      <li id="n18">P. Fusar-Poli y otros, <a href="https://doi.org/10.1002/wps.70003">«The lived experience of persons who attempt suicide»</a>, <i>World Psychiatry</i> (2026). Escrito junto a personas que lo vivieron.</li>
-      <li id="n19">F. Zhou y otros, <a href="https://doi.org/10.1111/inm.70413">«Reorganising family life after adolescent suicide attempt»</a>, <i>International Journal of Mental Health Nursing</i> (2026). 21 trabajos sobre familias de adolescentes.</li>
-      <li id="n20">Á. Jiménez, <a href="https://psicologia.udp.cl/columna-de-alvaro-jimenez-vivir-despues-del-suicidio/">Vivir después del suicidio</a>, Facultad de Psicología, Universidad Diego Portales. Incluye testimonios de una investigación chilena.</li>
-      <li id="n21">A. Pitman y otros, <a href="https://doi.org/10.1016/j.jpsychores.2016.05.009">«The stigma perceived by people bereaved by suicide and other sudden deaths»</a>, <i>Journal of Psychosomatic Research</i> (2016). Personas de 18 a 40 años de universidades británicas.</li>
-      <li id="n22">Ministerio de Salud y Red de Equipos para la Prevención del Suicidio, Vivir después de la muerte (2021). Se puede descargar desde la <a href="https://psiconecta.org/blog/vivir-despues-de-la-muerte-guia-de-apoyo-a-sobrevivientes-de-perdida-por-suicidio-de-un-ser-querido">página de PsiConecta</a>.</li>
-      <li id="n23">Defensoría de la Niñez, informe citado por <i>Radio Paulina</i>, <a href="https://radiopaulina.cl/2025/04/03/informe-de-la-defensoria-de-la-ninez-alerta-sobre-entornos-violentos-y-aumento-de-suicidios-en-adolescentes/">nota del 3 de abril de 2025</a>. La tasa fue de 2 por cada 100 mil, contra 1,8 en 2022.</li>
-      <li id="n24">Ministerio de Salud, <a href="https://www.minsal.cl/wp-content/uploads/2019/03/GUIA-PREVENCION-SUICIDIO-EN-ESTABLECIMIENTOS-EDUCACIONALES-web.pdf">Recomendaciones para la prevención de la conducta suicida en establecimientos educacionales</a> (2019). Sección de mitos y realidades.</li>
-      <li id="n25">F. Baeza, F. González, T. Benmarhnia y A. Vives, <a href="https://doi.org/10.1016/j.ssmmh.2022.100104">«Effects of the Great Recession on suicide mortality in Chile and contributing factors»</a>, <i>SSM - Mental Health</i> (2022). Rango de la estimación: de 181 a 422 muertes.</li>
-      <li id="n26">Á. Jiménez y otros, <a href="https://www.ciperchile.cl/2021/01/29/suicidios-durante-la-pandemia-por-que-bajan-y-que-podemos-esperar-para-adelante/">Suicidios durante la pandemia: ¿por qué bajan y qué podemos esperar para adelante?</a>, CIPER (29 de enero de 2021). Datos de la cuarta versión del Termómetro Social.</li>
-      <li id="n27">X. Hou y otros, <a href="https://doi.org/10.1136/ebmental-2021-300318">«Methods and efficacy of social support interventions in preventing suicide»</a>, <i>Evidence-Based Mental Health</i> (2021). Diez estudios midieron muertes y 14 midieron intentos.</li>
-      <li id="n28">Asociación Chilena de Seguridad, <a href="https://www.achs.cl/docs/librariesprovider2/2025/achs-361249/manual-directrices-minimas-para-el-manejo-de-riesgo-de-suicidio.pdf?sfvrsn=6737851b_1">Directrices mínimas para manejo de riesgo de suicidio en el trabajo</a> (2025).</li>
-      <li id="n29">H. Liu y otros, <a href="https://doi.org/10.1186/s12889-025-21736-1">«Gatekeeper training for suicide prevention»</a>, <i>BMC Public Health</i> (2025). 16 ensayos.</li>
-      <li id="n30">M. Lyu y M. Zhou, <a href="https://doi.org/10.1080/07481187.2026.2727636">«Effectiveness of suicide prevention gatekeeper training programs in low- and middle-income countries»</a>, <i>Death Studies</i> (2026). 46 estudios, 8.569 personas capacitadas.</li>
-      <li id="n31"><i>G5noticias</i>, <a href="https://g5noticias.cl/2026/09/11/san-felipe-seremi-de-salud-certifica-a-nuevos-gatekeepers-para-fortalecer-la-prevencion-del-suicidio-desde-las-comunidades/">nota del 11 de septiembre de 2026</a>.</li>
-      <li id="n32">Universidad Austral de Chile, <a href="https://diario.uach.cl/jornada-de-formacion-gatekeepers-aborda-la-prevencion-del-suicidio-en-el-mes-de-la-salud-mental/">jornada de formación de <i>gatekeepers</i></a>, sede Puerto Montt (2026).</li>
-      <li id="n33">Universidad de Chile y Núcleo Milenio Imhay, <a href="https://www.coursera.org/learn/abordaje-del-riesgo-suicida-en-adolescentes-y-jvenes">Abordaje del riesgo suicida en adolescentes y jóvenes</a>, curso en Coursera. La Universidad lo presenta como <a href="https://uchile.cl/noticias/214318/curso-online-busca-fortalecer-la-prevencion-del-suicido-en-jovenes">gratuito y en línea</a>.</li>
+      <li id="n3">X. Hou y otros, <a href="https://doi.org/10.1136/ebmental-2021-300318">«Methods and efficacy of social support interventions in preventing suicide»</a>, <i>Evidence-Based Mental Health</i> (2021). Diez estudios midieron muertes y 14 midieron intentos.</li>
+      <li id="n4">Ministerio de Salud, <a href="https://www.minsal.cl/wp-content/uploads/2019/10/2019.10.08_Gu%C3%ADa-Pr%C3%A1ctica-Salud-Mental-y-prevenci%C3%B3n-de-suicidio-en-Personas-Mayores_versi%C3%B3n-digital.pdf">Guía práctica de salud mental y prevención de suicidio en personas mayores</a> (2019).</li>
+      <li id="n5">Asociación Chilena de Seguridad, <a href="https://www.achs.cl/docs/librariesprovider2/2025/achs-361249/manual-directrices-minimas-para-el-manejo-de-riesgo-de-suicidio.pdf?sfvrsn=6737851b_1">Directrices mínimas para manejo de riesgo de suicidio en el trabajo</a> (2025).</li>
+      <li id="n6">Ministerio de Salud, <a href="https://www.minsal.cl/wp-content/uploads/2019/03/GUIA-PREVENCION-SUICIDIO-EN-ESTABLECIMIENTOS-EDUCACIONALES-web.pdf">Recomendaciones para la prevención de la conducta suicida en establecimientos educacionales</a> (2019). Sección de mitos y realidades.</li>
+      <li id="n7">Ministerio de Salud, Salud Responde, <a href="https://saludresponde.minsal.cl/gatekeepers-prevencion-del-suicidio/">Gatekeepers: prevención del suicidio</a> (septiembre de 2026).</li>
+      <li id="n8">H. Liu y otros, <a href="https://doi.org/10.1186/s12889-025-21736-1">«Gatekeeper training for suicide prevention»</a>, <i>BMC Public Health</i> (2025). 16 ensayos.</li>
+      <li id="n9">M. Lyu y M. Zhou, <a href="https://doi.org/10.1080/07481187.2026.2727636">«Effectiveness of suicide prevention gatekeeper training programs in low- and middle-income countries»</a>, <i>Death Studies</i> (2026). 46 estudios, 8.569 personas capacitadas.</li>
+      <li id="n10"><i>G5noticias</i>, <a href="https://g5noticias.cl/2026/09/11/san-felipe-seremi-de-salud-certifica-a-nuevos-gatekeepers-para-fortalecer-la-prevencion-del-suicidio-desde-las-comunidades/">nota del 11 de septiembre de 2026</a>.</li>
+      <li id="n11">Universidad Austral de Chile, <a href="https://diario.uach.cl/jornada-de-formacion-gatekeepers-aborda-la-prevencion-del-suicidio-en-el-mes-de-la-salud-mental/">jornada de formación de <i>gatekeepers</i></a>, sede Puerto Montt (2026).</li>
+      <li id="n12">Universidad de Chile y Núcleo Milenio Imhay, <a href="https://www.coursera.org/learn/abordaje-del-riesgo-suicida-en-adolescentes-y-jvenes">Abordaje del riesgo suicida en adolescentes y jóvenes</a>, curso en Coursera. La Universidad lo presenta como <a href="https://uchile.cl/noticias/214318/curso-online-busca-fortalecer-la-prevencion-del-suicido-en-jovenes">gratuito y en línea</a>.</li>
+      <li id="n13">UNICEF Chile, <a href="https://www.unicef.org/chile/media/13176/file/SITAN%202025.pdf">Análisis de la situación de la niñez y adolescencia en Chile, SITAN 2025</a>, tabla 15, con datos del Ministerio de Salud. En 2024: 1.980 muertes en total y 81 entre los 15 y los 19 años. Las cifras son preliminares.</li>
+      <li id="n14">Organización Mundial de la Salud, <a href="https://www.who.int/es/news-room/fact-sheets/detail/suicide">Suicidio</a>, nota descriptiva.</li>
+      <li id="n15">Ministerio de Salud, <a href="https://diprece.minsal.cl/wp-content/uploads/2025/02/Estrategia-Nacional-de-Prevencio%CC%81n-del-Suicidio-Consulta-Publica.pdf">Estrategia Nacional de Prevención del Suicidio</a>, versión para consulta pública (2025). Secciones sobre hombres, factores de riesgo y postvención.</li>
+      <li id="n16">Ministerio de Salud, <a href="https://etesa-sbe.minsal.cl/wp-content/uploads/2025/12/04-08-2023-Estrategias-de-Prevencion-del-Suicidio_-Resumen-de-evidencia-para-politica.pdf">Implementación de estrategias de prevención del suicidio: resumen de evidencia para política</a> (2023). Tasas de 2022: 10,91 en el país; 24,29 en hombres de 30 a 34 años, 26,28 en los de 75 a 79 y 37,32 en los de 80 o más.</li>
+      <li id="n17">M. Pompili y otros, <a href="https://doi.org/10.1017/S0033291716000696">«The communication of suicidal intentions: a meta-analysis»</a>, <i>Psychological Medicine</i> (2016). 36 estudios, 14.601 muertes; 44,5% había comunicado su intención.</li>
+      <li id="n18">Ministerio de Salud, <a href="https://www.minsal.cl/wp-content/uploads/2021/09/Herramientas_SaludMental_Sept2021.pdf">Herramientas de apoyo para la prevención del suicidio</a> (2021). Señales de alerta y catálogo de materiales chilenos.</li>
+      <li id="n19">C. Blades y otros, <a href="https://doi.org/10.1016/j.cpr.2018.07.001">«The benefits and risks of asking research participants about suicide»</a>, <i>Clinical Psychology Review</i> (2018). 18 estudios.</li>
+      <li id="n20">Ministerio de Salud, <a href="https://www.minsal.cl/conversar-nos-cuida-minsal-presenta-guia-ciudadana-para-la-prevencion-del-suicidio/">«Conversar nos cuida»: guía ciudadana para la prevención del suicidio</a> (septiembre de 2025).</li>
+      <li id="n21"><i>RDN</i>, <a href="https://rdn.cl/2026/09/10/chile-registro-mas-de-cinco-muertes-por-suicidio-al-dia-durante-2025/">Chile registró más de cinco muertes por suicidio al día durante 2025</a> (10 de septiembre de 2026), con datos del Ministerio de Salud.</li>
+      <li id="n22"><i>Radio Universidad de Chile</i>, <a href="https://radio.uchile.cl/2026/10/16/gobierno-propone-permiso-laboral-de-hasta-30-dias-para-padres-de-hijos-que-intenten-suicidarse/">nota del 16 de octubre de 2026</a>, con cifras de los primeros ocho meses de la línea *4141.</li>
+      <li id="n23">Dirección de Presupuestos, <a href="https://www.dipres.gob.cl/597/articles-212538_doc_pdf1.pdf">informe de detalle del Programa Nacional de Prevención del Suicidio</a>. Cita la Encuesta Nacional de Salud 2016-2017, en personas de 18 años o más.</li>
+      <li id="n24">Biblioteca del Congreso Nacional, <a href="https://obtienearchivo.bcn.cl/obtienearchivo?id=repositorio%2F10221%2F35814%2F1%2FBCN_programas_nacionales_salud_mental_FINAL.pdf">Plan Nacional de Salud Mental</a>, asesoría técnica (febrero de 2024). Cita la Encuesta Nacional de Salud 2016-2017.</li>
+      <li id="n25">D. Owens, J. Horrocks y A. House, <a href="https://doi.org/10.1192/bjp.181.3.193">«Fatal and non-fatal repetition of self-harm: systematic review»</a>, <i>The British Journal of Psychiatry</i> 181(3) (2002). 90 estudios, la mayoría europeos.</li>
+      <li id="n26">P. Fusar-Poli y otros, <a href="https://doi.org/10.1002/wps.70003">«The lived experience of persons who attempt suicide»</a>, <i>World Psychiatry</i> (2026). Escrito junto a personas que lo vivieron.</li>
+      <li id="n27">F. Zhou y otros, <a href="https://doi.org/10.1111/inm.70413">«Reorganising family life after adolescent suicide attempt»</a>, <i>International Journal of Mental Health Nursing</i> (2026). 21 trabajos sobre familias de adolescentes.</li>
+      <li id="n28">Á. Jiménez, <a href="https://psicologia.udp.cl/columna-de-alvaro-jimenez-vivir-despues-del-suicidio/">Vivir después del suicidio</a>, Facultad de Psicología, Universidad Diego Portales. Incluye testimonios de una investigación chilena.</li>
+      <li id="n29">A. Pitman y otros, <a href="https://doi.org/10.1016/j.jpsychores.2016.05.009">«The stigma perceived by people bereaved by suicide and other sudden deaths»</a>, <i>Journal of Psychosomatic Research</i> (2016). Personas de 18 a 40 años de universidades británicas.</li>
+      <li id="n30">Ministerio de Salud y Red de Equipos para la Prevención del Suicidio, Vivir después de la muerte (2021). Se puede descargar desde la <a href="https://psiconecta.org/blog/vivir-despues-de-la-muerte-guia-de-apoyo-a-sobrevivientes-de-perdida-por-suicidio-de-un-ser-querido">página de PsiConecta</a>.</li>
+      <li id="n31">Defensoría de la Niñez, informe citado por <i>Radio Paulina</i>, <a href="https://radiopaulina.cl/2025/04/03/informe-de-la-defensoria-de-la-ninez-alerta-sobre-entornos-violentos-y-aumento-de-suicidios-en-adolescentes/">nota del 3 de abril de 2025</a>. La tasa fue de 2 por cada 100 mil, contra 1,8 en 2022.</li>
+      <li id="n32">F. Baeza, F. González, T. Benmarhnia y A. Vives, <a href="https://doi.org/10.1016/j.ssmmh.2022.100104">«Effects of the Great Recession on suicide mortality in Chile and contributing factors»</a>, <i>SSM - Mental Health</i> (2022). Rango de la estimación: de 181 a 422 muertes.</li>
+      <li id="n33">Á. Jiménez y otros, <a href="https://www.ciperchile.cl/2021/01/29/suicidios-durante-la-pandemia-por-que-bajan-y-que-podemos-esperar-para-adelante/">Suicidios durante la pandemia: ¿por qué bajan y qué podemos esperar para adelante?</a>, CIPER (29 de enero de 2021). Datos de la cuarta versión del Termómetro Social.</li>
       <li id="n34">T. Dazzi y otros, <a href="https://doi.org/10.1017/S0033291714001299">«Does asking about suicide and related behaviours induce suicidal ideation?»</a>, <i>Psychological Medicine</i> (2014).</li>
       <li id="n35">C. Polihronis y otros, <a href="https://doi.org/10.1080/13811118.2020.1793857">«What’s the harm in asking?»</a>, <i>Archives of Suicide Research</i> (2022). 17 estudios; el análisis conjunto usó ocho.</li>
       <li id="n36">S. Homan y otros, <a href="https://doi.org/10.21203/rs.3.rs-5544491/v1">«Brief interventions and contacts after suicide attempt: a meta-analysis»</a>, versión preliminar sin revisión de pares.</li>
@@ -374,75 +246,10 @@ blockquote footer{font:500 14px/1.45 var(--f-ui); color:var(--gris)}
       <li id="n51">Planeta de Libros Chile, <a href="https://www.planetadelibros.cl/libro-prevenir-el-suicidio/461146">ficha del libro</a>. 176 páginas, publicado en septiembre de 2026.</li>
       <li id="n52">Consejo General de la Psicología de España, <a href="https://www.infocop.es/muerte-por-suicidio/">reseña del libro en <i>Infocop</i></a> (2023).</li>
     </ol>
-  </section>
-</div>
+</details></section>
 </main>
 
-
-<style id="guia-css">
-.guia{position:fixed; z-index:20; font-family:var(--f-ui); opacity:0; pointer-events:none; transition:opacity .2s}
-.guia.ver{opacity:1; pointer-events:auto}
-.guia ol{list-style:none; margin:0; padding:0}
-.guia a{display:flex; gap:10px; align-items:baseline; text-decoration:none; color:var(--gris); font:500 14px/1.3 var(--f-ui); padding:7px 0 7px 14px; border-left:3px solid var(--linea)}
-.guia a b{font:400 16px/1 'Anton',Impact,sans-serif; color:inherit; min-width:.8em}
-.guia a:hover{color:var(--negro)}
-.guia a.activo{color:var(--negro); font-weight:700; border-left-color:var(--coral)}
-.guia a.activo b{color:var(--coral)}
-.guia .g-tit{font:italic 400 15px/1.2 var(--f-texto); color:var(--gris); margin:0 0 10px}
-.guia-fila{display:none}
-@media (min-width:1180px){
-  .guia{top:110px; left:max(24px, calc(50% - 340px - 250px)); width:210px; background:var(--crema); padding:16px 16px 12px; border:1px solid var(--linea)}
-}
-@media (max-width:1179px){
-  .guia{top:var(--guia-top,0px); left:0; right:0; background:var(--crema); border-bottom:1px solid var(--linea); box-shadow:0 2px 10px rgba(0,0,0,.06)}
-  .guia .g-tit{display:none}
-  .cab{padding-top:calc(clamp(48px,7vw,96px) + 52px)}
-  .guia-fila{display:flex; align-items:center; gap:4px; padding:0 8px 0 18px; height:52px}
-  .guia-btn{display:flex; align-items:center; gap:10px; flex:1; min-width:0; background:none; border:0; padding:0; font:700 15px/1.2 var(--f-ui); color:var(--negro); text-align:left; cursor:pointer}
-  .guia-btn b{font:400 20px/1 'Anton',Impact,sans-serif; color:var(--coral)}
-  .guia-btn span{overflow:hidden; text-overflow:ellipsis; white-space:nowrap}
-  .guia-btn i{font-style:normal; color:var(--gris); margin-left:auto; transition:transform .2s}
-  .guia.abierta .guia-btn i{transform:rotate(180deg)}
-  .guia-flecha{flex:none; width:40px; height:40px; border:0; background:none; font:700 20px/1 var(--f-ui); color:var(--negro); cursor:pointer}
-  .guia-flecha:disabled{color:var(--linea); cursor:default}
-  .guia ol{display:none; padding:4px 18px 14px}
-  .guia.abierta ol{display:block}
-}
-.parte{scroll-margin-top:72px}
-@media (prefers-reduced-motion:reduce){.guia{transition:none}}
-</style>
-<script>
-(function(){
-  var links=[].slice.call(document.querySelectorAll('.indice ol a'));
-  if(!links.length) return;
-  var items=links.map(function(a,i){return {id:a.getAttribute('href').slice(1), txt:a.textContent, n:i+1}});
-  var nav=document.createElement('nav'); nav.className='guia'; nav.setAttribute('aria-label','Capítulos de este desafío');
-  nav.innerHTML='<div class="guia-fila"><button class="guia-flecha" data-d="-1" aria-label="Capítulo anterior">‹</button><button class="guia-btn" aria-expanded="false"><b></b><span></span><i>▾</i></button><button class="guia-flecha" data-d="1" aria-label="Capítulo siguiente">›</button></div><p class="g-tit">En este desafío</p><ol>'+
-    items.map(function(it){return '<li><a href="#'+it.id+'"><b>'+it.n+'</b>'+it.txt+'</a></li>'}).join('')+'</ol>';
-  document.body.appendChild(nav);
-  var as=[].slice.call(nav.querySelectorAll('ol a')), btn=nav.querySelector('.guia-btn'), actual=0;
-  function ir(i){var el=document.getElementById(items[i].id); if(el) el.scrollIntoView({behavior: matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'}); nav.classList.remove('abierta'); btn.setAttribute('aria-expanded','false');}
-  as.forEach(function(a,i){a.addEventListener('click',function(e){e.preventDefault(); ir(i);})});
-  btn.addEventListener('click',function(){var ab=nav.classList.toggle('abierta'); btn.setAttribute('aria-expanded',ab)});
-  [].forEach.call(nav.querySelectorAll('.guia-flecha'),function(f){f.addEventListener('click',function(){var j=actual+ +f.dataset.d; if(j>=0&&j<items.length) ir(j);})});
-  var indice=document.querySelector('.indice');
-  function marcar(){
-    var y=innerHeight*0.3, k=0;
-    items.forEach(function(it,i){var el=document.getElementById(it.id); if(el && el.getBoundingClientRect().top<=y) k=i;});
-    actual=k;
-    as.forEach(function(a,i){a.classList.toggle('activo',i===k); if(i===k) a.setAttribute('aria-current','true'); else a.removeAttribute('aria-current');});
-    btn.querySelector('b').textContent=items[k].n; btn.querySelector('span').textContent=items[k].txt;
-    var fl=nav.querySelectorAll('.guia-flecha'); fl[0].disabled=k===0; fl[1].disabled=k===items.length-1;
-    var r=indice.getBoundingClientRect(); var notas=document.getElementById('notas');
-    var fin=notas && notas.getBoundingClientRect().top<innerHeight*0.5;
-    var mg=document.querySelector('.migas'); nav.style.setProperty('--guia-top', (mg ? Math.max(0, Math.round(mg.getBoundingClientRect().bottom)) : 0)+'px');
-    var movil=matchMedia('(max-width:1179px)').matches; /* en móvil la barra se ve desde el inicio */
-    nav.classList.toggle('ver', (movil || r.bottom<0) && !fin);
-    if(!nav.classList.contains('ver')) nav.classList.remove('abierta');
-  }
-  addEventListener('scroll',marcar,{passive:true}); addEventListener('resize',marcar); marcar();
-})();
-</script>
+<script src="../js/desafio.js?v=1"></script>
 <script src="../js/datos/areas.js?v=46"></script>
 <script src="../js/menu.js?v=5" data-base="../"></script>
 </body>

@@ -7,275 +7,84 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@500;600;700;800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
-<style>
-:root{--coral:#F0503A; --oscuro:#123F2B; --negro:#151515; --crema:#FBF6EC; --lila:#B8A4F2; --helecho:#70B865; --gris:#5b5750; --coral-txt:#B8321D; --linea:#e4dccb;
-  --f-ui:'Archivo',system-ui,sans-serif; --f-texto:'Source Serif 4',Georgia,serif}
-*{box-sizing:border-box}
-body{margin:0; background:var(--crema); color:var(--negro); font:400 20px/1.65 var(--f-texto); -webkit-font-smoothing:antialiased}
-a{color:inherit}
-.barra{display:flex; align-items:center; justify-content:space-between; padding:18px clamp(20px,4vw,48px); border-bottom:1px solid var(--linea)}
-.marca{font:400 24px/1 'Anton',sans-serif; color:var(--coral); letter-spacing:.02em; text-transform:uppercase; text-decoration:none}
-.nav{display:flex; gap:24px; font:600 15px/1 var(--f-ui)}
-.nav a{text-decoration:none}
-.col{max-width:680px; margin:0 auto; padding:0 22px}
-.cab{padding-top:clamp(48px,7vw,96px); padding-bottom:36px}
-.ruta{font:600 14px/1.4 var(--f-ui); color:var(--gris); margin:0 0 22px}
-.ruta a{text-decoration:none; color:var(--oscuro)}
-h1{font:800 clamp(38px,5.2vw,60px)/1.05 var(--f-ui); letter-spacing:-.025em; margin:0 0 26px; text-wrap:balance}
-.ir{margin:4px 0 14px}
-.ir a{display:inline-flex; align-items:center; gap:18px; padding:10px 10px 10px 24px; background:var(--coral); color:var(--negro); border-radius:999px; text-decoration:none; transition:transform .25s cubic-bezier(.16,1,.3,1), background .2s}
-.ir-txt{display:flex; flex-direction:column; line-height:1.15}
-.ir-txt em{font:italic 400 17px/1.15 var(--f-texto)}
-.ir-txt b{font:800 19px/1.15 var(--f-ui); letter-spacing:-.01em}
-.ir-flecha{display:grid; place-items:center; width:46px; height:46px; border-radius:50%; background:var(--negro); color:#fff; flex:none; transition:transform .25s cubic-bezier(.16,1,.3,1)}
-.ir-flecha svg{width:20px; height:20px; fill:none; stroke:currentColor; stroke-width:2.2; stroke-linecap:round; stroke-linejoin:round}
-.ir a:hover{transform:translateY(-2px); background:#F26A55}
-.ir a:hover .ir-flecha{transform:translateY(3px)}
-.ir a:focus-visible{outline:3px solid var(--negro); outline-offset:3px}
-@media (prefers-reduced-motion:reduce){.ir a,.ir-flecha{transition:none}}
-.entrada{font:400 clamp(21px,2vw,24px)/1.5 var(--f-texto); color:#2b2824; margin:0 0 28px}
-.meta{font:500 14px/1.5 var(--f-ui); color:var(--gris); margin:0; padding-top:18px; border-top:1px solid var(--linea)}
-figure.foto{margin:0 auto 12px; max-width:1100px; padding:0 22px}
-figure.foto img{width:100%; aspect-ratio:16/8; object-fit:cover; display:block}
-figure.foto figcaption{font:500 14px/1.5 var(--f-ui); color:var(--gris); margin-top:10px}
-.indice{margin:56px 0 8px; padding:22px 0; border-top:2px solid var(--negro); border-bottom:1px solid var(--linea); font:600 16px/1.5 var(--f-ui)}
-.indice p{margin:0 0 10px; font:italic 400 18px/1.2 var(--f-texto); color:var(--gris)}
-.indice ol{margin:0; padding-left:22px}
-.indice a{text-decoration:none}
-.indice a:hover{text-decoration:underline}
-section.parte{padding-top:64px}
-h2{font:700 clamp(27px,3vw,34px)/1.15 var(--f-ui); letter-spacing:-.02em; margin:0 0 22px; text-wrap:balance}
-h2:has(.n){display:flex; align-items:center; gap:.42em; font-size:clamp(30px,3.6vw,42px); line-height:1.08}
-h2 .n{flex:none; font:400 1.5em/1 'Anton',Impact,sans-serif; color:var(--coral); letter-spacing:0; padding-right:.36em; border-right:3px solid currentColor}
-h3{font:700 21px/1.3 var(--f-ui); letter-spacing:-.01em; margin:40px 0 10px}
-p{margin:0 0 22px}
-sup a{font:700 12px/1 var(--f-ui); color:var(--coral-txt); text-decoration:none; padding:0 1px}
-.grafico{margin:34px 0 34px; padding:24px 0; border-top:1px solid var(--linea); border-bottom:1px solid var(--linea)}
-.grafico h3{font:700 16px/1.35 var(--f-ui); margin:0 0 18px}
-.barras{display:grid; grid-template-columns:repeat(4,1fr); gap:18px; align-items:end; height:210px}
-.barras div{display:flex; flex-direction:column; justify-content:flex-end; height:calc(100% - 78px)}
-.barras span{display:block; flex:none; background:var(--coral); opacity:.45}
-.barras div:last-child span{opacity:1}
-.barras.tres{grid-template-columns:repeat(3,1fr); max-width:560px}
-.barras.dos{grid-template-columns:repeat(2,1fr); max-width:460px}
-.barras b{font:700 26px/1 var(--f-ui); margin-bottom:8px}
-.barras i{font:500 14px/1.25 var(--f-ui); font-style:normal; color:var(--gris); margin-top:8px; height:2.5em; flex:none}
-.grafico small{display:block; font:500 13px/1.45 var(--f-ui); color:var(--gris); margin-top:16px}
-blockquote{margin:40px 0; padding:0 0 0 24px; border-left:3px solid var(--coral)}
-blockquote p{font:400 italic 24px/1.45 var(--f-texto); margin:0 0 12px}
-blockquote footer{font:500 14px/1.45 var(--f-ui); color:var(--gris)}
-.tuyo{background:var(--oscuro); color:#fff; margin-top:72px; padding:clamp(56px,7vw,88px) 0}
-.tuyo h2 .n{color:var(--helecho)}
-.tuyo p{color:#eef2ee}
-.tuyo blockquote{border-left-color:var(--helecho)}
-.tuyo blockquote p{color:#fff}
-.tuyo blockquote footer{color:#fff}
-.tuyo sup a{color:var(--helecho)}
-.preguntas{list-style:none; margin:40px 0 0; padding:0; border-top:1px solid rgba(255,255,255,.2)}
-.preguntas li{font:600 clamp(22px,2.4vw,27px)/1.35 var(--f-ui); letter-spacing:-.01em; padding:22px 0; border-bottom:1px solid rgba(255,255,255,.2)}
-.circulos{margin-top:8px}
-.circulos{position:relative}
-.circulos{--col:64px}
-.circulo{position:relative; display:grid; grid-template-columns:var(--col) 1fr; column-gap:22px; padding:0 0 40px}
-.circulo>*{grid-column:2}
-.circulo::before{content:""; grid-column:1; grid-row:1 / span 9; justify-self:center; align-self:start; margin-top:2px; width:var(--d,16px); height:var(--d,16px); border-radius:50%; border:2px solid var(--coral); background:var(--crema); position:relative; z-index:1}
-.circulo:not(:last-child)::after{content:""; position:absolute; left:calc(var(--col) / 2 - 1px); top:calc(var(--d,16px) + 4px); bottom:0; width:2px; background:var(--linea)}
-.circulo:nth-child(1){--d:14px}.circulo:nth-child(2){--d:22px}.circulo:nth-child(3){--d:30px}.circulo:nth-child(4){--d:38px}.circulo:nth-child(5){--d:46px}.circulo:nth-child(6){--d:54px}.circulo:nth-child(n+7){--d:60px}
-.circulo:last-child::before{background:var(--coral)}
-@media (max-width:600px){.circulos{--col:40px}.circulo{column-gap:12px}.circulo:nth-child(n+4){--d:34px}}
-.circulo .donde{font:italic 400 18px/1.2 var(--f-texto); color:var(--coral-txt); margin:0 0 6px}
-.circulo h3{margin:0 0 10px; font-size:24px}
-.circulo p:last-child{margin-bottom:0}
-.org{display:flex; gap:10px; flex-wrap:wrap; margin-top:16px}
-.org a{font:600 15px/1 var(--f-ui); border:1.5px solid var(--negro); border-radius:999px; padding:10px 16px; text-decoration:none}
-.nosabe{background:#f3ecdd; padding:30px 28px; margin-top:28px}
-.nosabe p:last-child{margin:0}
-.profundizar{margin-top:72px}
-.profundizar h3.sub{font:italic 400 22px/1.2 var(--f-texto); color:var(--negro); margin:44px 0 4px; padding-bottom:10px; border-bottom:1px solid var(--linea)}
-.recurso{padding:24px 0; border-bottom:1px solid var(--linea)}
-.recurso:first-of-type{border-top:2px solid var(--negro)}
-.recurso .tipo{font:600 14px/1.4 var(--f-ui); color:var(--gris); margin:0 0 6px}
-.recurso h3{font:700 20px/1.3 var(--f-ui); letter-spacing:-.01em; margin:0 0 4px}
-.recurso h3 a{text-decoration:none} .recurso h3 a:hover{text-decoration:underline}
-.recurso .autor{font:500 15px/1.4 var(--f-ui); margin:0 0 10px}
-.recurso p.r{font-size:18px; margin:0}
-.orgs{margin-top:20px; display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px}
-.orgs a{display:flex; flex-direction:column; gap:12px; padding:22px 22px 20px; background:#fff; border:1px solid var(--linea); border-top:3px solid var(--oscuro); text-decoration:none; color:inherit; transition:border-color .2s}
-.orgs img{width:48px; height:48px; border-radius:50%; background:#fff; border:1px solid var(--linea); padding:9px; flex:none}
-.orgs a>div{display:flex; flex-direction:column; flex:1}
-.orgs h3{font:700 19px/1.25 var(--f-ui); margin:0 0 6px}
-.orgs p{font-size:17px; line-height:1.45; margin:0 0 14px; flex:1}
-.orgs span{font:600 14px/1 var(--f-ui); color:var(--coral-txt)}
-.orgs a:hover{border-top-color:var(--coral)}
-.orgs a:hover h4{text-decoration:underline}
-.orgs a:focus-visible{outline:3px solid var(--coral); outline-offset:2px}
-@media (max-width:560px){.orgs{grid-template-columns:1fr}}
-.buscar-orgs{display:flex; align-items:center; justify-content:space-between; gap:18px; margin-top:16px; padding:22px 24px; background:var(--oscuro); color:#fff; text-decoration:none}
-.buscar-orgs b{display:block; font:700 20px/1.25 var(--f-ui); margin-bottom:4px}
-.buscar-orgs span{display:block; font:500 16px/1.4 var(--f-ui); color:#d9e6dc}
-.buscar-orgs i{font:700 26px/1 var(--f-ui); font-style:normal; flex:none}
-.buscar-orgs:hover b{text-decoration:underline}
-.buscar-orgs:focus-visible{outline:3px solid var(--coral); outline-offset:2px}
-
-.video{position:relative; aspect-ratio:16/9; background:#000; margin:0 0 16px}
-.video iframe{position:absolute; inset:0; width:100%; height:100%; border:0}
-.recurso.lectura{display:flex; gap:20px; align-items:flex-start}
-.mini{flex:none; width:120px; height:90px; object-fit:cover; border:1px solid var(--linea); background:#fff; display:block}
-.mini.tipo-txt{display:flex; flex-direction:column; justify-content:space-between; padding:10px; font:700 13px/1.2 var(--f-ui); color:#fff; text-decoration:none}
-.mini.tipo-txt small{font:600 11px/1.2 var(--f-ui); opacity:.85}
-@media (max-width:640px){.mini{width:88px; height:68px}}
-.ayuda{font:500 16px/1.5 var(--f-ui); border-top:2px solid var(--negro); padding-top:20px; margin-top:64px}
-.ayuda b{font-weight:700}
-.ayuda p{margin:0 0 8px}
-.notas{font:400 15px/1.55 var(--f-ui); color:#3a3631; margin-top:56px; padding:28px 0 96px; border-top:1px solid var(--linea)}
-.notas h2{font-size:20px; margin-bottom:16px}
-.notas ol{padding-left:22px; margin:0}
-.notas li{margin-bottom:8px}
-@media (max-width:640px){body{font-size:18px} .nav{gap:16px; font-size:14px} .nav .nb{display:none} .barra{flex-wrap:wrap; row-gap:12px} .nav{width:100%; justify-content:space-between} figure.foto{padding:0} figure.foto figcaption{padding:0 22px} .barras{height:180px; margin-bottom:40px}}
-
-.relacionados{margin:56px 0 0; padding:22px 0 18px; border-top:2px solid var(--negro)}
-.relacionados+.indice{margin-top:28px}
-.relacionados p{margin:0 0 10px; font:italic 400 18px/1.2 var(--f-texto); color:var(--gris)}
-.relacionados ul{list-style:none; margin:0; padding:0; columns:2; column-gap:28px}
-.relacionados li{font:600 16px/1.35 var(--f-ui); padding:5px 0; break-inside:avoid}
-.relacionados a{text-decoration:none}
-.relacionados a:hover{text-decoration:underline}
-.relacionados small{font:500 13px/1 var(--f-ui); color:var(--gris)}
-@media (max-width:560px){.relacionados ul{columns:1}}
-.migas{position:sticky; top:0; z-index:40; background:rgba(251,246,236,.95); -webkit-backdrop-filter:blur(10px); backdrop-filter:blur(10px); border-bottom:1px solid var(--linea); padding:11px clamp(20px,4vw,48px)}
-.migas ol{list-style:none; margin:0; padding:0; display:flex; align-items:center; gap:8px; font:600 14px/1.3 var(--f-ui); color:var(--gris); white-space:nowrap; overflow:hidden}
-.migas li{display:flex; align-items:center; gap:8px; min-width:0}
-.migas li:not([aria-current]){flex:none}
-.migas li+li::before{content:"›"; color:var(--coral); font-weight:700}
-.migas a{color:var(--gris); text-decoration:none}
-.migas a:hover{color:var(--negro); text-decoration:underline; text-underline-offset:3px}
-.migas [aria-current]{color:var(--negro); overflow:hidden; text-overflow:ellipsis}
-.migas [aria-current] span{overflow:hidden; text-overflow:ellipsis}
-.circulo{scroll-margin-top:64px}
-.nav a{white-space:nowrap}
-@media (max-width:760px){.nav{overflow-x:auto; scrollbar-width:none; gap:18px}.nav::-webkit-scrollbar{display:none}}
-.puerta{margin:30px 0 34px; padding:20px 22px; background:#f3ecdd; border-left:4px solid var(--coral)}
-.puerta p{font:500 17px/1.5 var(--f-ui); margin:0 0 10px}
-.puerta a{font:700 16px/1.3 var(--f-ui); color:var(--coral-txt); text-underline-offset:3px}
-.puerta a i{font-style:normal}
-.puerta a:hover{color:var(--negro)}
-.puerta a[data-prep] i::after{content:"  En preparación"; font:500 13px/1 var(--f-ui); color:var(--gris)}
-</style>
+<link rel="stylesheet" href="../css/desafio.css?v=4">
 </head>
 <body>
 <header class="barra"><a class="marca" href="../#/">Minga Social</a><nav class="nav"><a href="../#/temas">Causas</a><a href="../que-puedo-hacer.html">¿Qué puedo hacer?</a><a href="../#/noticias">Noticias</a><a href="../organizaciones.html">Organizaciones</a><a href="../#/minga">¿Qué es una minga?</a><a class="nb" href="../#/buscar">Buscar</a></nav></header>
-<nav class="migas" aria-label="Estás en"><ol><li><a href="../#/temas">Causas</a></li><li><a href="../#/area/trabajo">Trabajo</a></li><li aria-current="page"><span>Capacitación y empleo</span></li></ol></nav>
-<main>
-<div class="col cab">
-  <h1>Capacitación y empleo</h1>
-  <p class="entrada">Alguien envía su currículum, revisa el correo y al otro día vuelve a enviarlo. En 2026, más de un millón de personas en Chile buscaba trabajo y no lo encontraba: una de cada diez entre las que trabajaban o querían trabajar. Entre los jóvenes de 15 a 24 años era una de cada cuatro. Y quienes buscaban después de los 50 llevaban, en promedio, más de un año en eso.</p>
-  <p class="entrada">Muchos trabajos llegan por alguien. Un experimento con más de 20 millones de personas mostró que los conocidos abren más puertas que los amigos íntimos. Y en una revisión de 47 estudios, quienes recibieron ayuda para buscar encontraron empleo con más frecuencia que los demás. Esa ayuda puede darla un tío que lleva años en una empresa, la dueña de una peluquería o un compañero de curso. En la lista de contactos de tu teléfono hay nombres que a otra persona le faltan.</p>
-  <p class="ir"><a href="#p3"><span class="ir-txt"><em>Esto me importa.</em><b>¿Qué puedo hacer?</b></span><span class="ir-flecha" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 5v14M6 13l6 6 6-6"/></svg></span></a></p>
+
+<main class="dos-puertas" data-color="oscuro">
+<div class="poster"><img src="https://images.unsplash.com/photo-1769353086138-19ee65291a04?w=1800&q=72&auto=format&fit=crop" style="object-position:50% 40%" alt="Un hombre con sombrero trabaja una pieza de madera en su taller">
+  <div class="w">
+    <nav class="migas" aria-label="Estás en"><ol><li><a href="../#/temas">Causas</a></li><li><a href="../#/area/trabajo">Trabajo</a></li><li aria-current="page"><span>Capacitación y empleo</span></li></ol></nav>
+    <h1>Capacitación y empleo</h1>
+  </div>
 </div>
-<figure class="foto"><img src="https://images.unsplash.com/photo-1769353086138-19ee65291a04?w=1800&q=72&auto=format&fit=crop" style="object-position:50% 40%" alt="Un hombre con sombrero trabaja una pieza de madera en su taller"><figcaption>En 2026, más de un millón de personas en Chile buscaba trabajo y no lo encontraba.</figcaption></figure>
-<div class="col">
-  <nav class="relacionados" aria-label="Desafíos relacionados"><p>Desafíos relacionados</p><ul><li><a href="proyecto-de-vida.html">Proyecto de vida</a></li><li><a href="emprendedores.html">Emprendedores</a></li><li><a href="nivelacion.html">Nivelación de estudios</a></li><li><a href="edadismo.html">Edadismo</a></li><li><a href="migrantes.html">Migrantes</a></li><li><a href="buen-trato.html">Buen trato en el trabajo</a></li><li><a href="reinsercion.html">Reinserción</a></li></ul></nav>
-  <nav class="indice" aria-label="En este desafío"><p>En este desafío</p><ol>
-    <li><a href="#p1">Lo que está pasando</a></li>
-    <li><a href="#p2">Por qué también es asunto tuyo</a></li>
-    <li><a href="#p3">Cómo hacerse cargo</a></li>
-    <li><a href="#p7">Organizaciones que trabajan en esto</a></li>
-    <li><a href="#p4">Lo que muestra la evidencia</a></li>
-    <li><a href="#p5">Lo que todavía no sabemos</a></li>
-    <li><a href="#p6">Para profundizar</a></li>
-  </ol></nav>
-  <section class="parte" id="p1">
-    <h2><span class="n">1</span>Lo que está pasando</h2>
-    <p>Buscar trabajo es una tarea que nadie ve. Se hace en la casa, muchas veces a solas, y casi todas las respuestas son un silencio. Entre agosto y octubre de 2026 había en Chile 1.036.291 personas en esa situación, el 10,0% de quienes trabajan o quieren trabajar. Un año antes era el 8,4%.<sup><a href="#n1">1</a></sup> Casi tres de cada diez son el principal sostén de su hogar.<sup><a href="#n2">2</a></sup> Otros 2,5 millones trabajan de manera informal, es decir, sin contrato o sin cotizar.<sup><a href="#n1">1</a></sup></p>
-    <p>Los avisos en internet son la vía más usada, y las personas cercanas también pesan. En una encuesta de 2026, el 27% dijo haber conseguido su empleo por un conocido o una recomendación.<sup><a href="#n3">3</a></sup> Quien tiene pocos conocidos con trabajo parte con menos avisos.</p>
-    <p>La falta de empleo pesa mucho más en los hogares con menos ingresos. En el 10% más pobre del país, casi cuatro de cada diez personas que quieren trabajar no encuentran dónde. En el 10% con más ingresos no llegan a tres de cada cien.<sup><a href="#n4">4</a></sup> Y quien sí consigue algo en esos hogares lo hace casi siempre sin protección: tres de cada cuatro tienen un trabajo informal.<sup><a href="#n5">5</a></sup> El dato se lee en los dos sentidos, porque quedar sin trabajo también empobrece.</p>
-    <div class="grafico" role="img" aria-label="Personas que buscan trabajo y no lo encuentran, entre las que trabajan o quieren trabajar, según los ingresos del hogar. Chile, 2024. 10% más rico, 2,7%. 10% más pobre, 37,8%.">
-      <h3>Personas que buscan trabajo y no lo encuentran, según los ingresos del hogar, 2024</h3>
-      <div class="barras"><div><b>2,7%</b><span style="height:7%"></span><i>10% más rico</i></div><div><b>37,8%</b><span style="height:100%"></span><i>10% más pobre</i></div></div>
-      <small>Ministerio de Desarrollo Social y Familia, encuesta Casen 2024.<sup><a href="#n4">4</a></sup></small>
+
+<div class="w trio">
+  <div class="resumen">
+    <p class="entrada">Alguien envía su currículum, revisa el correo y al otro día vuelve a enviarlo. En 2026, más de un millón de personas en Chile buscaba trabajo y no lo encontraba: una de cada diez entre las que trabajaban o querían trabajar. Entre los jóvenes de 15 a 24 años era una de cada cuatro. Y quienes buscaban después de los 50 llevaban, en promedio, más de un año en eso.</p>
+    <p class="entrada">Muchos trabajos llegan por alguien. Un experimento con más de 20 millones de personas mostró que los conocidos abren más puertas que los amigos íntimos. Y en una revisión de 47 estudios, quienes recibieron ayuda para buscar encontraron empleo con más frecuencia que los demás. Esa ayuda puede darla un tío que lleva años en una empresa, la dueña de una peluquería o un compañero de curso. En la lista de contactos de tu teléfono hay nombres que a otra persona le faltan.</p>
+    <p class="ir"><a href="#p3"><span class="ir-txt"><em>Esto me importa.</em><b>¿Qué puedo hacer?</b></span><span class="ir-flecha" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 5v14M6 13l6 6 6-6"/></svg></span></a></p>
+  </div>
+  <section class="parte tuyo" id="p2">
+    <h2>Por qué también es asunto tuyo</h2>
+    <div class="col">
+    <p>Piensa en cómo llegaste a tu primer trabajo. Casi siempre hubo alguien: un tío que avisó, una profesora que te recomendó, un jefe que te enseñó desde cero y tuvo paciencia con tus errores. Esa mano no venía escrita en ningún aviso. Hoy hay un joven que envía currículums sin que nadie le explique qué falta, y una mujer que crió a sus hijos y no sabe por dónde volver. El vecino que quedó sin trabajo pasados los cincuenta saluda igual que siempre y no cuenta que lleva meses buscando. Quien llegó de otro país conoce su oficio y todavía no conoce a nadie. Y quien cumplió una condena necesita que alguien lo mire por lo que puede hacer mañana. Tú sabes cosas que a ellos les sirven, como quién está contratando, cómo se responde en una entrevista o cómo se hace tu trabajo. Un barrio donde la gente tiene en qué trabajar es también más tranquilo para ti y para tus hijos. Lo que recibiste cuando empezabas ahora puede pasar por tus manos.</p>
     </div>
-
-    <h3>El primer trabajo de los jóvenes</h3>
-    <p>Para el primer empleo se pide experiencia, y la experiencia se consigue trabajando. Un ingeniero de 28 años contó que para su carrera piden entre cinco y diez años, y que él tiene uno y medio. Al terminar su práctica no encontró dónde ejercer y trabajó diez meses vendiendo zapatos.<sup><a href="#n6">6</a></sup> Entre los jóvenes de 15 a 24 años, el 25,4% busca trabajo y no lo encuentra, cinco puntos más que un año antes.<sup><a href="#n7">7</a></sup> A comienzos de 2026, más de 100 mil personas buscaban un empleo por primera vez en su vida.<sup><a href="#n2">2</a></sup></p>
-    <p>En Chile trabaja cerca del 23% de los jóvenes. En los países de la OCDE, el promedio ronda el 40%.<sup><a href="#n8">8</a></sup> Una parte de esa distancia se explica porque muchos estudian durante más años que antes y entran más tarde a trabajar.<sup><a href="#n8">8</a></sup></p>
-    <div class="grafico" role="img" aria-label="Personas que buscan trabajo y no lo encuentran, entre las que trabajan o quieren trabajar. Chile, agosto a octubre de 2026. Total del país, 10,0%. Jóvenes de 15 a 24 años, 25,4%.">
-      <h3>Personas que buscan trabajo y no lo encuentran, agosto a octubre de 2026</h3>
-      <div class="barras"><div><b>10,0%</b><span style="height:39%"></span><i>Total</i></div><div><b>25,4%</b><span style="height:100%"></span><i>15 a 24 años</i></div></div>
-      <small>Instituto Nacional de Estadísticas y análisis de Criss-lab con sus datos.<sup><a href="#n7">7</a></sup></small>
-    </div>
-    <p>Quien logra entrar no siempre entra bien. A fines de 2025, el 37% de los jóvenes ocupados tenía un trabajo informal, contra el 26,8% del total.<sup><a href="#n9">9</a></sup> Suele significar trabajar sin cotizar para la salud ni para la vejez justo cuando se empieza. Y muchos terminan en algo que no es lo que aprendieron: casi cuatro de cada diez trabajadores con estudios superiores están en un puesto que pide menos de lo que saben.<sup><a href="#n10">10</a></sup></p>
-    <aside class="puerta"><p>Elegir qué estudiar, encontrar un mentor y aprender un oficio en una empresa, antes de salir a buscar.</p><a href="proyecto-de-vida.html" data-desafio="proyecto-de-vida">Ver Proyecto de vida <i aria-hidden="true">›</i></a></aside>
-
-    <h3>Mujeres que vuelven a trabajar</h3>
-    <p>Muchas mujeres dejan de trabajar para cuidar a un hijo o a un familiar, y años después quieren volver. De las que salieron de su último empleo, el 42,4% lo hizo por tareas de cuidado o del hogar. De los hombres, el 10%.<sup><a href="#n11">11</a></sup> Y entre las mujeres que hoy no trabajan ni buscan, una de cada tres lo explica por esas mismas tareas.<sup><a href="#n12">12</a></sup> Al regresar, el currículum tiene un vacío que hay que explicar. En un experimento de Estados Unidos, las personas que habían dejado de trabajar para cuidar a su familia recibieron menos llamados que las que habían perdido el empleo.<sup><a href="#n13">13</a></sup></p>
-    <p>En los hogares con menos recursos la vuelta es todavía más difícil. En el 20% de menores ingresos, tres de cada diez mujeres trabajan o buscan trabajo. En el 20% de mayores ingresos son casi ocho de cada diez. Entre las que buscan, además, a las más pobres les cuesta mucho más encontrar: una de cada cuatro no lo logra.<sup><a href="#n14">14</a></sup></p>
-    <p>La espera también se alarga. A comienzos de 2026, casi una de cada cuatro mujeres sin empleo llevaba más de un año buscando.<sup><a href="#n15">15</a></sup> Ese tiempo desgasta, y lo que se sabía hacer empieza a sentirse lejano, aunque siga ahí. Organizar una casa, llevar las cuentas o cuidar a un enfermo durante años también enseña cosas que un trabajo necesita. A veces hace falta otra persona para ponerlas por escrito.</p>
-    <aside class="puerta"><p>Una hora de relevo a la semana puede ser la que alguien necesita para ir a una entrevista.</p><a href="cuidar-a-quien-cuida.html" data-desafio="cuidar-a-quien-cuida">Ver Cuidar a quien cuida <i aria-hidden="true">›</i></a></aside>
-
-    <h3>Buscar trabajo después de los 50</h3>
-    <p>Una secretaria ejecutiva de 51 años, con más de dos décadas en su oficio, contó que lee un aviso y piensa que el puesto es para ella. Después le explican que buscan a alguien de hasta 35 o 40.<sup><a href="#n6">6</a></sup> En una encuesta de 2026, el 52% de los mayores de 50 dijo haber vivido discriminación laboral por su edad en los últimos tres años, sobre todo al postular o en la entrevista.<sup><a href="#n16">16</a></sup></p>
-    <p>El tiempo lo confirma. Entre agosto y octubre de 2026, las personas de 50 años y más que estaban sin empleo llevaban en promedio 12,7 meses buscando. En el total del país eran 8,6. Entre las mujeres de esa edad la espera llegaba a 15,8 meses.<sup><a href="#n17">17</a></sup> La capacitación tampoco les resulta cercana: la mitad de los encuestados cree que los cursos disponibles no están pensados para gente como ellos. Un tercio piensa que nunca encontraría un puesto acorde a lo que sabe.<sup><a href="#n18">18</a></sup></p>
-    <p>Muchos tienen lo que cuesta años conseguir: conocen el oficio, saben tratar a un cliente difícil y han resuelto el mismo problema cien veces. Lo que a veces les falta es manejar un programa nuevo o saber cómo se postula hoy, y eso se aprende mejor con alguien al lado. En Chile, cuando un trabajador siente que le faltan habilidades para su puesto, las que más nombra son las de computación.<sup><a href="#n19">19</a></sup></p>
-    <aside class="puerta"><p>Las ideas sobre la edad que repetimos sin darnos cuenta, y cómo cambian cuando nos conocemos.</p><a href="edadismo.html" data-desafio="edadismo">Ver Edadismo <i aria-hidden="true">›</i></a></aside>
-
-    <h3>Migrantes que trabajan</h3>
-    <p>Las personas extranjeras que viven en Chile trabajan más que el promedio: tres de cada cuatro tienen un empleo. Aun así, entre agosto y octubre de 2026 el 7,6% buscaba y no encontraba, y entre las mujeres era el 10,0%. Lo que más había crecido era el trabajo informal. En un año pasó de 28,2% a 34,7%.<sup><a href="#n20">20</a></sup></p>
-    <p>También hay conocimientos que se pierden. Cerca del 23% trabaja en las tareas que piden menos calificación, contra el 16% de los chilenos.<sup><a href="#n21">21</a></sup> Parte de ellos estudió una profesión en su país. En una encuesta de 2022, solo el 12% había logrado validar aquí sus títulos, y a más de la mitad el trámite le tomó más de seis meses.<sup><a href="#n22">22</a></sup> Una enfermera puede pasar años en una caja mientras espera. Quien llegó hace poco tampoco conoce a los antiguos compañeros de estudio o de trabajo que avisan cuando hay un puesto.</p>
-    <aside class="puerta"><p>Qué significa llegar a un país, y cómo se le abre camino a quien recién empieza.</p><a href="migrantes.html" data-desafio="migrantes">Ver Migrantes <i aria-hidden="true">›</i></a></aside>
-
-    <h3>Dar una oportunidad a quien sale de la cárcel</h3>
-    <p>De aquí a 2030, unas 30 mil personas saldrán de las cárceles chilenas y volverán a sus barrios.<sup><a href="#n23">23</a></sup> La mayoría viene de las familias más pobres del país.<sup><a href="#n24">24</a></sup> Una investigación siguió a 207 mujeres durante el año posterior a su salida. Dos de cada tres trabajaron en algún momento, en promedio cinco meses, sobre todo por cuenta propia y sin contrato. Con un empleo formal hubo menos de una de cada diez. Pasar de un trabajo informal a uno mejor fue muy poco frecuente.<sup><a href="#n25">25</a></sup></p>
-    <p>El miedo de quien contrata es comprensible, y hay datos que ayudan a mirarlo con calma. En Estados Unidos, un estudio en empresas encontró que los trabajadores con antecedentes duraban más en el puesto que sus compañeros y renunciaban menos. En los cargos de ventas, eso sí, hubo más despidos por mala conducta.<sup><a href="#n26">26</a></sup> Cada persona y cada puesto se miran por separado. En Chile ya hay empresas que lo hacen: el proyecto Juntos por la Reinserción ha abierto con ellas más de 400 oportunidades de trabajo.<sup><a href="#n27">27</a></sup></p>
-    <aside class="puerta"><p>Lo que viene después de cumplir una condena: la familia, el barrio y la posibilidad de empezar de nuevo.</p><a href="reinsercion.html" data-desafio="reinsercion">Ver Reinserción <i aria-hidden="true">›</i></a></aside>
   </section>
 </div>
-<section class="parte tuyo" id="p2">
-  <div class="col">
-    <h2><span class="n">2</span>Por qué también es asunto tuyo</h2>
-    <p>Piensa en cómo llegaste a tu primer trabajo. Casi siempre hubo alguien: un tío que avisó, una profesora que te recomendó, un jefe que te enseñó desde cero y tuvo paciencia con tus errores. Esa mano no venía escrita en ningún aviso. Hoy hay un joven que envía currículums sin que nadie le explique qué falta, y una mujer que crió a sus hijos y no sabe por dónde volver. El vecino que quedó sin trabajo pasados los cincuenta saluda igual que siempre y no cuenta que lleva meses buscando. Quien llegó de otro país conoce su oficio y todavía no conoce a nadie. Y quien cumplió una condena necesita que alguien lo mire por lo que puede hacer mañana. Tú sabes cosas que a ellos les sirven, como quién está contratando, cómo se responde en una entrevista o cómo se hace tu trabajo. Un barrio donde la gente tiene en qué trabajar es también más tranquilo para ti y para tus hijos. Lo que recibiste cuando empezabas ahora puede pasar por tus manos.</p>
-  </div>
-</section>
-<div class="col">
-  <section class="parte" id="p3">
-    <h2><span class="n">3</span>Cómo hacerse cargo</h2>
-    <p>Son tres acciones. La primera se hace con una persona que ya conoces. La segunda toma algunas horas en un programa que prepara a otros para trabajar. La tercera es para quien tiene un negocio, dirige un equipo o puede proponerlo donde trabaja, y dura varios meses.</p>
+
+<nav class="puertas w" aria-label="Las dos partes de este desafío">
+  <a href="#p3"><b>Lo que puedes hacer tú</b><span>Tres acciones y las organizaciones que ya trabajan en esto. 5 minutos de lectura.</span></a>
+  <a href="#p1"><b>El desafío en profundidad</b><span>Lo que está pasando, la evidencia y dónde seguir leyendo. 10 minutos de lectura.</span></a>
+</nav>
+
+<div id="parte1">
+  <section class="parte w" id="p3">
+    <div class="cabeza"><h2>Cómo hacerse cargo</h2><div><p>Son tres acciones. La primera se hace con una persona que ya conoces. La segunda toma algunas horas en un programa que prepara a otros para trabajar. La tercera es para quien tiene un negocio, dirige un equipo o puede proponerlo donde trabaja, y dura varios meses.</p></div></div>
     <div class="circulos">
       <div class="circulo" id="hacer-1">
         <p class="donde">Con alguien que conozcas, una vez a la semana</p>
         <h3>Acompañar a alguien que busca trabajo con tus contactos y tu apoyo</h3>
-        <p>En Chile, más de una de cada cuatro personas consiguió su empleo por conexiones personales o recomendaciones.<sup><a href="#n3">3</a></sup> Los programas que enseñan a buscar y además mantienen el ánimo aumentan la probabilidad de encontrar.<sup><a href="#n28">28</a></sup> Esas dos cosas las puede dar una persona cercana.</p>
-        <p><b>Pregúntale qué sabe hacer.</b> Escuchen también lo que aprendió fuera de un empleo. Escriban juntos el currículum en una página. ChileAtiende explica qué debe llevar.<sup><a href="#n29">29</a></sup></p>
-        <p><b>Armen un plan por escrito.</b> Anoten a cuántos lugares postulará esta semana, qué días y por qué medios. En un experimento con jóvenes de Sudáfrica, quienes hicieron un plan así enviaron más postulaciones y consiguieron más empleo.<sup><a href="#n30">30</a></sup></p>
-        <p><b>Preséntalo a tres conocidos.</b> Un antiguo jefe, una apoderada del curso o un proveedor suelen saber de puestos que tu grupo cercano no conoce.<sup><a href="#n31">31</a></sup> Envía un mensaje corto que diga qué hace bien.</p>
-        <p><b>Si trabajó contigo, escribe una carta.</b> Cuenta solo lo que viste. En otro estudio de Sudáfrica, incluir una carta de recomendación aumentó los llamados en 60%, sobre todo a mujeres.<sup><a href="#n32">32</a></sup></p>
-        <p><b>Acompáñalo a inscribirse.</b> La Bolsa Nacional de Empleo es gratuita y se usa por internet. En la municipalidad hay además una oficina que orienta y avisa cuando aparece una vacante.<sup><a href="#n33">33</a></sup></p>
+        <p>En Chile, más de una de cada cuatro personas consiguió su empleo por conexiones personales o recomendaciones.<sup><a href="#n1">1</a></sup> Los programas que enseñan a buscar y además mantienen el ánimo aumentan la probabilidad de encontrar.<sup><a href="#n2">2</a></sup> Esas dos cosas las puede dar una persona cercana.</p>
+        <details><summary>Cómo hacerlo, paso a paso</summary>
+        <p><b>Pregúntale qué sabe hacer.</b> Escuchen también lo que aprendió fuera de un empleo. Escriban juntos el currículum en una página. ChileAtiende explica qué debe llevar.<sup><a href="#n3">3</a></sup></p>
+        <p><b>Armen un plan por escrito.</b> Anoten a cuántos lugares postulará esta semana, qué días y por qué medios. En un experimento con jóvenes de Sudáfrica, quienes hicieron un plan así enviaron más postulaciones y consiguieron más empleo.<sup><a href="#n4">4</a></sup></p>
+        <p><b>Preséntalo a tres conocidos.</b> Un antiguo jefe, una apoderada del curso o un proveedor suelen saber de puestos que tu grupo cercano no conoce.<sup><a href="#n5">5</a></sup> Envía un mensaje corto que diga qué hace bien.</p>
+        <p><b>Si trabajó contigo, escribe una carta.</b> Cuenta solo lo que viste. En otro estudio de Sudáfrica, incluir una carta de recomendación aumentó los llamados en 60%, sobre todo a mujeres.<sup><a href="#n6">6</a></sup></p>
+        <p><b>Acompáñalo a inscribirse.</b> La Bolsa Nacional de Empleo es gratuita y se usa por internet. En la municipalidad hay además una oficina que orienta y avisa cuando aparece una vacante.<sup><a href="#n7">7</a></sup></p>
         <p>Cuida no preguntar cada día si ya encontró. Un paseo o un almuerzo donde se hable de otra cosa también acompaña.</p>
+        </details>
       </div>
       <div class="circulo" id="hacer-2">
         <p class="donde">Algunas horas al mes, en un programa que ya funciona</p>
         <h3>Ser voluntario en un programa de capacitación para adultos</h3>
-        <p>Una evaluación hecha en la Universidad Católica comparó a egresados de los cursos de oficio de Infocap con personas parecidas que no los habían hecho. Después, los egresados estaban ocupados con más frecuencia y cotizaban más. El resultado cambió mucho según el oficio.<sup><a href="#n34">34</a></sup> Ningún estudio separa cuánto de eso se debe a los voluntarios.</p>
-        <p><b>Ensaya entrevistas por internet.</b> Generation Chile forma a personas para su primer empleo y busca voluntarios para practicar entrevistas en sesiones en línea de dos horas. Se inscriben en su sitio.<sup><a href="#n35">35</a></sup></p>
-        <p><b>Acompaña a una madre joven.</b> Fundación Soymás les enseña un oficio y recibe voluntarios que aporten tiempo o experiencia.<sup><a href="#n36">36</a></sup> En 2026, unas 40 profesionales acompañaron a sus estudiantes durante seis semanas en la búsqueda de una práctica.<sup><a href="#n37">37</a></sup></p>
-        <p><b>Enseña lo que haces.</b> Infocap tuvo 287 voluntarios en 2018, entre ellos profesores.<sup><a href="#n38">38</a></sup> Escribe antes para preguntar si están recibiendo.</p>
+        <p>Una evaluación hecha en la Universidad Católica comparó a egresados de los cursos de oficio de Infocap con personas parecidas que no los habían hecho. Después, los egresados estaban ocupados con más frecuencia y cotizaban más. El resultado cambió mucho según el oficio.<sup><a href="#n8">8</a></sup> Ningún estudio separa cuánto de eso se debe a los voluntarios.</p>
+        <details><summary>Cómo hacerlo, paso a paso</summary>
+        <p><b>Ensaya entrevistas por internet.</b> Generation Chile forma a personas para su primer empleo y busca voluntarios para practicar entrevistas en sesiones en línea de dos horas. Se inscriben en su sitio.<sup><a href="#n9">9</a></sup></p>
+        <p><b>Acompaña a una madre joven.</b> Fundación Soymás les enseña un oficio y recibe voluntarios que aporten tiempo o experiencia.<sup><a href="#n10">10</a></sup> En 2026, unas 40 profesionales acompañaron a sus estudiantes durante seis semanas en la búsqueda de una práctica.<sup><a href="#n11">11</a></sup></p>
+        <p><b>Enseña lo que haces.</b> Infocap tuvo 287 voluntarios en 2018, entre ellos profesores.<sup><a href="#n12">12</a></sup> Escribe antes para preguntar si están recibiendo.</p>
         <p><b>Quédate hasta el final del curso.</b> Elige un horario que puedas cumplir. Llega con ejemplos de tu trabajo y habla como hablarías con un colega: son adultos y muchos ya saben bastante.</p>
+        </details>
       </div>
       <div class="circulo" id="hacer-3">
         <p class="donde">En tu negocio o tu empresa, durante los primeros meses</p>
         <h3>Contratar, con capacitación en el trabajo, a quien más le cuesta encontrar empleo</h3>
-        <p>Una primera oportunidad deja huella. En un experimento, contratar a personas sin experiencia para tareas cortas y dejar una evaluación de lo que hicieron mejoró sus empleos posteriores.<sup><a href="#n39">39</a></sup> En Filipinas, un trabajo breve aumentó el empleo de jóvenes de familias pobres casi un año después.<sup><a href="#n40">40</a></sup></p>
+        <p>Una primera oportunidad deja huella. En un experimento, contratar a personas sin experiencia para tareas cortas y dejar una evaluación de lo que hicieron mejoró sus empleos posteriores.<sup><a href="#n13">13</a></sup> En Filipinas, un trabajo breve aumentó el empleo de jóvenes de familias pobres casi un año después.<sup><a href="#n14">14</a></sup></p>
+        <details><summary>Cómo hacerlo, paso a paso</summary>
         <p><b>Escribe el aviso de nuevo.</b> Pide solo lo que el puesto necesita desde el primer día. Saca la edad y los años de experiencia si la tarea se puede enseñar.</p>
-        <p><b>Busca a través de una organización.</b> Infocap selecciona y forma personas para el puesto que necesitas.<sup><a href="#n41">41</a></sup> Para contratar a quien cumplió una condena, Juntos por la Reinserción ayuda a las empresas,<sup><a href="#n27">27</a></sup> y Gendarmería recibe ofertas todo el año, también de personas naturales.<sup><a href="#n42">42</a></sup></p>
-        <p><b>Infórmate sobre los apoyos.</b> Existe un subsidio para contratar a jóvenes, mujeres, personas de 55 a 64 años y personas con discapacidad que cumplan ciertos requisitos.<sup><a href="#n43">43</a></sup> El Sence también apoya la contratación con capacitación de jóvenes y de mayores de 50. Los cupos son limitados.<sup><a href="#n44">44</a></sup></p>
+        <p><b>Busca a través de una organización.</b> Infocap selecciona y forma personas para el puesto que necesitas.<sup><a href="#n15">15</a></sup> Para contratar a quien cumplió una condena, Juntos por la Reinserción ayuda a las empresas,<sup><a href="#n16">16</a></sup> y Gendarmería recibe ofertas todo el año, también de personas naturales.<sup><a href="#n17">17</a></sup></p>
+        <p><b>Infórmate sobre los apoyos.</b> Existe un subsidio para contratar a jóvenes, mujeres, personas de 55 a 64 años y personas con discapacidad que cumplan ciertos requisitos.<sup><a href="#n18">18</a></sup> El Sence también apoya la contratación con capacitación de jóvenes y de mayores de 50. Los cupos son limitados.<sup><a href="#n19">19</a></sup></p>
         <p><b>Nombra a alguien que enseñe.</b> Que sea un compañero con paciencia y con tiempo reservado. Acuerden qué debe saber hacer la persona al primer mes y al tercero, y conversen cada semana.</p>
         <p><b>Haz un contrato desde el primer día.</b> Y si no sigue, entrégale una carta honesta que cuente lo que aprendió.</p>
         <p>Si no decides las contrataciones, puedes llevar esta propuesta a quien sí lo hace, con un puesto concreto en mente. La historia personal de quien llega es suya: no la cuentes al equipo sin su permiso.</p>
+        </details>
       </div>
     </div>
   </section>
-  <section class="parte" id="p7">
-    <h2><span class="n">4</span>Organizaciones que trabajan en esto</h2>
-    <p>Hay personas que ya están trabajando en esto. Conoce lo que hacen y, si quieres hacer más, súmate.</p>
+
+  <section class="parte banda arena" id="p7"><div class="w">
+    <div class="cabeza"><h2>Organizaciones que trabajan en esto</h2><p>Hay personas que ya están trabajando en esto. Conoce lo que hacen y, si quieres hacer más, súmate.</p></div>
     <div class="orgs">
       <a href="https://fundacionemplea.cl/"><img src="https://www.google.com/s2/favicons?domain=fundacionemplea.cl&sz=64" alt=""><div><h3>Fundación Emplea</h3><p>Capacita a personas que están fuera del mercado laboral y las conecta con empresas que buscan trabajadores.</p><span>fundacionemplea.cl</span></div></a>
       <a href="https://www.infocap.cl/"><img src="https://www.google.com/s2/favicons?domain=infocap.cl&sz=64" alt=""><div><h3>INFOCAP</h3><p>Enseña oficios como carpintería, soldadura, gasfitería y cocina, y acompaña a sus alumnos hasta que encuentran empleo.</p><span>infocap.cl</span></div></a>
@@ -288,96 +97,158 @@ blockquote footer{font:500 14px/1.45 var(--f-ui); color:var(--gris)}
       <a href="https://reinventarse.cl/"><img src="https://www.google.com/s2/favicons?domain=reinventarse.cl&sz=64" alt=""><div><h3>Fundación Reinventarse</h3><p>Prepara para el trabajo a personas que cumplieron una condena y las acompaña en su llegada a una empresa.</p><span>reinventarse.cl</span></div></a>
     </div>
     <a class="buscar-orgs" href="../organizaciones.html?area=trabajo&amp;desde=empleo"><div><b>Busca organizaciones cerca de ti</b><span>Más de 17 mil organizaciones de todo Chile, por región, comuna y causa.</span></div><i aria-hidden="true">›</i></a>
+  </div></section>
+  <a class="sigue" href="#p1"><div class="w"><b>El desafío en profundidad</b><span>Lo que está pasando, la evidencia y dónde seguir leyendo. 10 minutos de lectura.</span></div></a>
+</div>
+
+<div id="parte2">
+  <section class="parte w" id="p1">
+    <h2>Lo que está pasando</h2>
+    <div class="fila uno"><div class="lee">
+    <p>Buscar trabajo es una tarea que nadie ve. Se hace en la casa, muchas veces a solas, y casi todas las respuestas son un silencio. Entre agosto y octubre de 2026 había en Chile 1.036.291 personas en esa situación, el 10,0% de quienes trabajan o quieren trabajar. Un año antes era el 8,4%.<sup><a href="#n20">20</a></sup> Casi tres de cada diez son el principal sostén de su hogar.<sup><a href="#n21">21</a></sup> Otros 2,5 millones trabajan de manera informal, es decir, sin contrato o sin cotizar.<sup><a href="#n20">20</a></sup></p>
+    <p>Los avisos en internet son la vía más usada, y las personas cercanas también pesan. En una encuesta de 2026, el 27% dijo haber conseguido su empleo por un conocido o una recomendación.<sup><a href="#n1">1</a></sup> Quien tiene pocos conocidos con trabajo parte con menos avisos.</p>
+    <p>La falta de empleo pesa mucho más en los hogares con menos ingresos. En el 10% más pobre del país, casi cuatro de cada diez personas que quieren trabajar no encuentran dónde. En el 10% con más ingresos no llegan a tres de cada cien.<sup><a href="#n22">22</a></sup> Y quien sí consigue algo en esos hogares lo hace casi siempre sin protección: tres de cada cuatro tienen un trabajo informal.<sup><a href="#n23">23</a></sup> El dato se lee en los dos sentidos, porque quedar sin trabajo también empobrece.</p>
+    </div><div class="lado"><div class="cien" role="img" aria-label="27 de cada 100"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    <p class="cien-t">El 27% de las personas consiguió su empleo por un conocido o una recomendación.<sup><a href="#n1">1</a></sup></p>
+    <div class="grafico" role="img" aria-label="Personas que buscan trabajo y no lo encuentran, entre las que trabajan o quieren trabajar, según los ingresos del hogar. Chile, 2024. 10% más rico, 2,7%. 10% más pobre, 37,8%.">
+      <h3>Personas que buscan trabajo y no lo encuentran, según los ingresos del hogar, 2024</h3>
+      <div class="barras"><div style="--v:7"><b>2,7%</b><span></span><i>10% más rico</i></div><div style="--v:100"><b>37,8%</b><span></span><i>10% más pobre</i></div></div>
+      <small>Ministerio de Desarrollo Social y Familia, encuesta Casen 2024.<sup><a href="#n22">22</a></sup></small>
+    </div></div></div>
+    <details class="cap"><summary><h3>El primer trabajo de los jóvenes</h3><p>Entre los jóvenes de 15 a 24 años, el 25,4% busca trabajo y no lo encuentra.</p><b>25,4%</b></summary>
+      <div class="fila"><div class="lee">
+        <p>Para el primer empleo se pide experiencia, y la experiencia se consigue trabajando. Un ingeniero de 28 años contó que para su carrera piden entre cinco y diez años, y que él tiene uno y medio. Al terminar su práctica no encontró dónde ejercer y trabajó diez meses vendiendo zapatos.<sup><a href="#n24">24</a></sup> Entre los jóvenes de 15 a 24 años, el 25,4% busca trabajo y no lo encuentra, cinco puntos más que un año antes.<sup><a href="#n25">25</a></sup> A comienzos de 2026, más de 100 mil personas buscaban un empleo por primera vez en su vida.<sup><a href="#n21">21</a></sup></p>
+    <p>En Chile trabaja cerca del 23% de los jóvenes. En los países de la OCDE, el promedio ronda el 40%.<sup><a href="#n26">26</a></sup> Una parte de esa distancia se explica porque muchos estudian durante más años que antes y entran más tarde a trabajar.<sup><a href="#n26">26</a></sup></p>
+    
+    <p>Quien logra entrar no siempre entra bien. A fines de 2025, el 37% de los jóvenes ocupados tenía un trabajo informal, contra el 26,8% del total.<sup><a href="#n27">27</a></sup> Suele significar trabajar sin cotizar para la salud ni para la vejez justo cuando se empieza. Y muchos terminan en algo que no es lo que aprendieron: casi cuatro de cada diez trabajadores con estudios superiores están en un puesto que pide menos de lo que saben.<sup><a href="#n28">28</a></sup></p>
+      </div><div class="lado"><div class="grafico" role="img" aria-label="Personas que buscan trabajo y no lo encuentran, entre las que trabajan o quieren trabajar. Chile, agosto a octubre de 2026. Total del país, 10,0%. Jóvenes de 15 a 24 años, 25,4%.">
+      <h3>Personas que buscan trabajo y no lo encuentran, agosto a octubre de 2026</h3>
+      <div class="barras"><div style="--v:39"><b>10,0%</b><span></span><i>Total</i></div><div style="--v:100"><b>25,4%</b><span></span><i>15 a 24 años</i></div></div>
+      <small>Instituto Nacional de Estadísticas y análisis de Criss-lab con sus datos.<sup><a href="#n25">25</a></sup></small>
+    </div>
+        <aside class="puerta"><p>Elegir qué estudiar, encontrar un mentor y aprender un oficio en una empresa, antes de salir a buscar.</p><a href="proyecto-de-vida.html" data-desafio="proyecto-de-vida">Ver Proyecto de vida <i aria-hidden="true">›</i></a></aside></div></div>
+    </details>
+    <details class="cap"><summary><h3>Mujeres que vuelven a trabajar</h3><p>De las mujeres que salieron de su último empleo, el 42,4% lo hizo por tareas de cuidado o del hogar.</p><b>42,4%</b></summary>
+      <div class="fila"><div class="lee">
+        <p>Muchas mujeres dejan de trabajar para cuidar a un hijo o a un familiar, y años después quieren volver. De las que salieron de su último empleo, el 42,4% lo hizo por tareas de cuidado o del hogar. De los hombres, el 10%.<sup><a href="#n29">29</a></sup> Y entre las mujeres que hoy no trabajan ni buscan, una de cada tres lo explica por esas mismas tareas.<sup><a href="#n30">30</a></sup> Al regresar, el currículum tiene un vacío que hay que explicar. En un experimento de Estados Unidos, las personas que habían dejado de trabajar para cuidar a su familia recibieron menos llamados que las que habían perdido el empleo.<sup><a href="#n31">31</a></sup></p>
+    <p>En los hogares con menos recursos la vuelta es todavía más difícil. En el 20% de menores ingresos, tres de cada diez mujeres trabajan o buscan trabajo. En el 20% de mayores ingresos son casi ocho de cada diez. Entre las que buscan, además, a las más pobres les cuesta mucho más encontrar: una de cada cuatro no lo logra.<sup><a href="#n32">32</a></sup></p>
+    <p>La espera también se alarga. A comienzos de 2026, casi una de cada cuatro mujeres sin empleo llevaba más de un año buscando.<sup><a href="#n33">33</a></sup> Ese tiempo desgasta, y lo que se sabía hacer empieza a sentirse lejano, aunque siga ahí. Organizar una casa, llevar las cuentas o cuidar a un enfermo durante años también enseña cosas que un trabajo necesita. A veces hace falta otra persona para ponerlas por escrito.</p>
+      </div><div class="lado"><div class="grafico" role="img" aria-label="Mujeres que trabajan o buscan trabajo, según los ingresos del hogar: 20% más pobre, 3 de 10, 20% más rico, 8 de 10"><h3>Mujeres que trabajan o buscan trabajo, según los ingresos del hogar</h3><div class="barras"><div style="--v:38"><b>3 de 10</b><span></span><i>20% más pobre</i></div><div style="--v:100"><b>8 de 10</b><span></span><i>20% más rico</i></div></div><small>El Mostrador.<sup><a href="#n32">32</a></sup></small></div>
+        <aside class="puerta"><p>Una hora de relevo a la semana puede ser la que alguien necesita para ir a una entrevista.</p><a href="cuidar-a-quien-cuida.html" data-desafio="cuidar-a-quien-cuida">Ver Cuidar a quien cuida <i aria-hidden="true">›</i></a></aside></div></div>
+    </details>
+    <details class="cap"><summary><h3>Buscar trabajo después de los 50</h3><p>El 52% de los mayores de 50 dijo haber vivido discriminación laboral por su edad en los últimos tres años.</p><b>52%</b></summary>
+      <div class="fila"><div class="lee">
+        <p>Una secretaria ejecutiva de 51 años, con más de dos décadas en su oficio, contó que lee un aviso y piensa que el puesto es para ella. Después le explican que buscan a alguien de hasta 35 o 40.<sup><a href="#n24">24</a></sup> En una encuesta de 2026, el 52% de los mayores de 50 dijo haber vivido discriminación laboral por su edad en los últimos tres años, sobre todo al postular o en la entrevista.<sup><a href="#n34">34</a></sup></p>
+    <p>El tiempo lo confirma. Entre agosto y octubre de 2026, las personas de 50 años y más que estaban sin empleo llevaban en promedio 12,7 meses buscando. En el total del país eran 8,6. Entre las mujeres de esa edad la espera llegaba a 15,8 meses.<sup><a href="#n35">35</a></sup> La capacitación tampoco les resulta cercana: la mitad de los encuestados cree que los cursos disponibles no están pensados para gente como ellos. Un tercio piensa que nunca encontraría un puesto acorde a lo que sabe.<sup><a href="#n36">36</a></sup></p>
+    <p>Muchos tienen lo que cuesta años conseguir: conocen el oficio, saben tratar a un cliente difícil y han resuelto el mismo problema cien veces. Lo que a veces les falta es manejar un programa nuevo o saber cómo se postula hoy, y eso se aprende mejor con alguien al lado. En Chile, cuando un trabajador siente que le faltan habilidades para su puesto, las que más nombra son las de computación.<sup><a href="#n37">37</a></sup></p>
+      </div><div class="lado"><div class="grafico" role="img" aria-label="Meses que llevaban buscando empleo las personas de 50 años y más: Total, 12,7, Mujeres, 15,8"><h3>Meses que llevaban buscando empleo las personas de 50 años y más</h3><div class="barras"><div style="--v:80"><b>12,7</b><span></span><i>Total</i></div><div style="--v:100"><b>15,8</b><span></span><i>Mujeres</i></div></div><small>Puranoticia.<sup><a href="#n35">35</a></sup></small></div>
+        <aside class="puerta"><p>Las ideas sobre la edad que repetimos sin darnos cuenta, y cómo cambian cuando nos conocemos.</p><a href="edadismo.html" data-desafio="edadismo">Ver Edadismo <i aria-hidden="true">›</i></a></aside></div></div>
+    </details>
+    <details class="cap"><summary><h3>Migrantes que trabajan</h3><p>Tres de cada cuatro personas extranjeras que viven en Chile tienen un empleo.</p><b>3 de 4</b></summary>
+      <div class="fila"><div class="lee">
+        <p>Las personas extranjeras que viven en Chile trabajan más que el promedio: tres de cada cuatro tienen un empleo. Aun así, entre agosto y octubre de 2026 el 7,6% buscaba y no encontraba, y entre las mujeres era el 10,0%. Lo que más había crecido era el trabajo informal. En un año pasó de 28,2% a 34,7%.<sup><a href="#n38">38</a></sup></p>
+    <p>También hay conocimientos que se pierden. Cerca del 23% trabaja en las tareas que piden menos calificación, contra el 16% de los chilenos.<sup><a href="#n39">39</a></sup> Parte de ellos estudió una profesión en su país. En una encuesta de 2022, solo el 12% había logrado validar aquí sus títulos, y a más de la mitad el trámite le tomó más de seis meses.<sup><a href="#n40">40</a></sup> Una enfermera puede pasar años en una caja mientras espera. Quien llegó hace poco tampoco conoce a los antiguos compañeros de estudio o de trabajo que avisan cuando hay un puesto.</p>
+      </div><div class="lado"><div class="grafico" role="img" aria-label="Personas que trabajan en las tareas que piden menos calificación: Chilenos, 16%, Extranjeros, 23%"><h3>Personas que trabajan en las tareas que piden menos calificación</h3><div class="barras"><div style="--v:70"><b>16%</b><span></span><i>Chilenos</i></div><div style="--v:100"><b>23%</b><span></span><i>Extranjeros</i></div></div><small>Subsecretaría de Previsión Social.<sup><a href="#n39">39</a></sup></small></div>
+        <aside class="puerta"><p>Qué significa llegar a un país, y cómo se le abre camino a quien recién empieza.</p><a href="migrantes.html" data-desafio="migrantes">Ver Migrantes <i aria-hidden="true">›</i></a></aside></div></div>
+    </details>
+    <details class="cap"><summary><h3>Dar una oportunidad a quien sale de la cárcel</h3><p>De aquí a 2030, unas 30 mil personas saldrán de las cárceles y volverán a sus barrios.</p></summary>
+      <div class="fila"><div class="lee">
+        <p>De aquí a 2030, unas 30 mil personas saldrán de las cárceles chilenas y volverán a sus barrios.<sup><a href="#n41">41</a></sup> La mayoría viene de las familias más pobres del país.<sup><a href="#n42">42</a></sup> Una investigación siguió a 207 mujeres durante el año posterior a su salida. Dos de cada tres trabajaron en algún momento, en promedio cinco meses, sobre todo por cuenta propia y sin contrato. Con un empleo formal hubo menos de una de cada diez. Pasar de un trabajo informal a uno mejor fue muy poco frecuente.<sup><a href="#n43">43</a></sup></p>
+    <p>El miedo de quien contrata es comprensible, y hay datos que ayudan a mirarlo con calma. En Estados Unidos, un estudio en empresas encontró que los trabajadores con antecedentes duraban más en el puesto que sus compañeros y renunciaban menos. En los cargos de ventas, eso sí, hubo más despidos por mala conducta.<sup><a href="#n44">44</a></sup> Cada persona y cada puesto se miran por separado. En Chile ya hay empresas que lo hacen: el proyecto Juntos por la Reinserción ha abierto con ellas más de 400 oportunidades de trabajo.<sup><a href="#n16">16</a></sup></p>
+      </div><div class="lado"><aside class="puerta"><p>Lo que viene después de cumplir una condena: la familia, el barrio y la posibilidad de empezar de nuevo.</p><a href="reinsercion.html" data-desafio="reinsercion">Ver Reinserción <i aria-hidden="true">›</i></a></aside></div></div>
+    </details>
   </section>
-  <section class="parte" id="p4">
-    <h2><span class="n">5</span>Lo que muestra la evidencia</h2>
-    <h3>Buscar con ayuda funciona mejor</h3>
-    <p>Una revisión reunió 47 evaluaciones de programas para personas que buscan empleo. La relación entre los que encontraban y los que no era 2,7 veces mayor en quienes participaban. Funcionaron los que enseñaban a buscar y además sostenían la motivación. Los que hacían una sola de esas cosas, no.<sup><a href="#n28">28</a></sup> Otra revisión, con más de 165 mil personas, encontró que buscar con más intensidad se asocia con encontrar trabajo, pero no con encontrar uno mejor.<sup><a href="#n45">45</a></sup></p>
-    <h3>Los conocidos abren más puertas</h3>
-    <p>Un experimento en la red LinkedIn, con más de 20 millones de personas, mostró que los contactos relativamente lejanos llevaron a más cambios de empleo que los cercanos. En los rubros menos digitales pesaron más los vínculos cercanos.<sup><a href="#n31">31</a></sup> En una empresa de Estados Unidos, además, las personas recomendadas por un trabajador duraban más en el puesto.<sup><a href="#n46">46</a></sup></p>
-    <h3>Mostrar lo que alguien sabe hacer cambia el resultado</h3>
-    <p>En Sudáfrica se evaluaron las habilidades de personas que buscaban trabajo y se les entregó un certificado para mostrar. Aumentaron su empleo y sus ingresos.<sup><a href="#n47">47</a></sup> Las cartas de recomendación tuvieron un efecto parecido en las mujeres.<sup><a href="#n32">32</a></sup> Los recordatorios semanales y el apoyo entre pares, en cambio, no agregaron nada al plan por escrito.<sup><a href="#n30">30</a></sup></p>
-    <h3>La capacitación rinde con el tiempo</h3>
-    <p>Una revisión de más de 200 estudios encontró efectos cercanos a cero al comienzo y mejores dos o tres años después. Fueron mayores en mujeres y en quienes llevaban mucho tiempo sin trabajo.<sup><a href="#n48">48</a></sup> Otra, más escéptica, advierte que muchos programas logran bastante menos de lo que se espera de ellos.<sup><a href="#n49">49</a></sup> Entre los jóvenes, el efecto promedio es positivo y pequeño.<sup><a href="#n50">50</a></sup></p>
-    <p>Los mejores resultados aparecen en cursos pensados para un rubro que está contratando, que eligen a los participantes, enseñan el oficio y acompañan. En Estados Unidos aumentaron los ingresos entre 12% y 34%.<sup><a href="#n51">51</a></sup></p>
-    <h3>En Chile, el oficio importa</h3>
-    <p>En la evaluación de Infocap en Santiago, la ocupación de los egresados aumentó en 28% frente al grupo de comparación. El curso de instalaciones sanitarias mostró efectos claros. En el de cuidados de salud, que cursan sobre todo mujeres, no se encontró un efecto.<sup><a href="#n34">34</a></sup> Es un informe universitario de 2019 y no un experimento.</p>
-    <h3>La edad cierra puertas antes de la entrevista</h3>
-    <p>En Estados Unidos se enviaron más de 40 mil postulaciones ficticias, iguales salvo por la edad. Las mujeres mayores recibieron bastante menos llamados que las jóvenes. En los hombres la diferencia fue menos clara.<sup><a href="#n52">52</a></sup></p>
-    <h3>Tener antecedentes no basta para anticipar un mal desempeño</h3>
-    <p>Un estudio siguió a 1,3 millones de personas que entraron a las fuerzas armadas de Estados Unidos. Quienes tenían una condena grave no salieron más por mal desempeño, y ascendieron más rápido. Cometieron faltas legales un poco más seguido: 6,6% contra 5%.<sup><a href="#n53">53</a></sup> Habían pasado por una selección cuidadosa, así que no representan a todos.</p>
-    <h3>Estar sin trabajo afecta la salud mental</h3>
-    <p>Una revisión de más de 300 estudios encontró problemas psicológicos en el 34% de las personas sin empleo y en el 16% de las que trabajaban. Los estudios que siguen a las mismas personas indican que la falta de trabajo contribuye a causarlos.<sup><a href="#n54">54</a></sup> Por eso acompañar importa aunque el empleo tarde.</p>
+
+  <section class="parte w" id="p4">
+    <h2>Lo que muestra la evidencia</h2>
+    <div class="evc">
+      <details><summary><h3>Buscar con ayuda funciona mejor</h3></summary><p>Una revisión reunió 47 evaluaciones de programas para personas que buscan empleo. La relación entre los que encontraban y los que no era 2,7 veces mayor en quienes participaban. Funcionaron los que enseñaban a buscar y además sostenían la motivación. Los que hacían una sola de esas cosas, no.<sup><a href="#n2">2</a></sup> Otra revisión, con más de 165 mil personas, encontró que buscar con más intensidad se asocia con encontrar trabajo, pero no con encontrar uno mejor.<sup><a href="#n45">45</a></sup></p></details>
+      <details><summary><h3>Los conocidos abren más puertas</h3></summary><p>Un experimento en la red LinkedIn, con más de 20 millones de personas, mostró que los contactos relativamente lejanos llevaron a más cambios de empleo que los cercanos. En los rubros menos digitales pesaron más los vínculos cercanos.<sup><a href="#n5">5</a></sup> En una empresa de Estados Unidos, además, las personas recomendadas por un trabajador duraban más en el puesto.<sup><a href="#n46">46</a></sup></p></details>
+      <details><summary><h3>Mostrar lo que alguien sabe hacer cambia el resultado</h3></summary><p>En Sudáfrica se evaluaron las habilidades de personas que buscaban trabajo y se les entregó un certificado para mostrar. Aumentaron su empleo y sus ingresos.<sup><a href="#n47">47</a></sup> Las cartas de recomendación tuvieron un efecto parecido en las mujeres.<sup><a href="#n6">6</a></sup> Los recordatorios semanales y el apoyo entre pares, en cambio, no agregaron nada al plan por escrito.<sup><a href="#n4">4</a></sup></p></details>
+      <details><summary><h3>La capacitación rinde con el tiempo</h3></summary><p>Una revisión de más de 200 estudios encontró efectos cercanos a cero al comienzo y mejores dos o tres años después. Fueron mayores en mujeres y en quienes llevaban mucho tiempo sin trabajo.<sup><a href="#n48">48</a></sup> Otra, más escéptica, advierte que muchos programas logran bastante menos de lo que se espera de ellos.<sup><a href="#n49">49</a></sup> Entre los jóvenes, el efecto promedio es positivo y pequeño.<sup><a href="#n50">50</a></sup></p>
+    <p>Los mejores resultados aparecen en cursos pensados para un rubro que está contratando, que eligen a los participantes, enseñan el oficio y acompañan. En Estados Unidos aumentaron los ingresos entre 12% y 34%.<sup><a href="#n51">51</a></sup></p></details>
+      <details><summary><h3>En Chile, el oficio importa</h3></summary><p>En la evaluación de Infocap en Santiago, la ocupación de los egresados aumentó en 28% frente al grupo de comparación. El curso de instalaciones sanitarias mostró efectos claros. En el de cuidados de salud, que cursan sobre todo mujeres, no se encontró un efecto.<sup><a href="#n8">8</a></sup> Es un informe universitario de 2019 y no un experimento.</p></details>
+      <details><summary><h3>La edad cierra puertas antes de la entrevista</h3></summary><p>En Estados Unidos se enviaron más de 40 mil postulaciones ficticias, iguales salvo por la edad. Las mujeres mayores recibieron bastante menos llamados que las jóvenes. En los hombres la diferencia fue menos clara.<sup><a href="#n52">52</a></sup></p></details>
+      <details><summary><h3>Tener antecedentes no basta para anticipar un mal desempeño</h3></summary><p>Un estudio siguió a 1,3 millones de personas que entraron a las fuerzas armadas de Estados Unidos. Quienes tenían una condena grave no salieron más por mal desempeño, y ascendieron más rápido. Cometieron faltas legales un poco más seguido: 6,6% contra 5%.<sup><a href="#n53">53</a></sup> Habían pasado por una selección cuidadosa, así que no representan a todos.</p></details>
+      <details><summary><h3>Estar sin trabajo afecta la salud mental</h3></summary><p>Una revisión de más de 300 estudios encontró problemas psicológicos en el 34% de las personas sin empleo y en el 16% de las que trabajaban. Los estudios que siguen a las mismas personas indican que la falta de trabajo contribuye a causarlos.<sup><a href="#n54">54</a></sup> Por eso acompañar importa aunque el empleo tarde.</p></details>
+    </div>
   </section>
-  <section class="parte" id="p5">
-    <h2><span class="n">6</span>Lo que todavía no sabemos</h2>
+
+  <div class="w resto">
+  <section class="parte" id="p5"><details class="cap"><summary><h2>Lo que todavía no sabemos</h2><p>No encontramos ningún estudio que mida cuánto ayuda un vecino o un familiar que acompaña a alguien a buscar trabajo.</p></summary><div class="cols">
     <p>No encontramos ningún estudio que mida cuánto ayuda un vecino o un familiar que acompaña a alguien a buscar trabajo. Lo que hay son programas con profesionales, casi todos en otros países, y también experimentos con redes sociales o cartas.</p>
-    <p>En Chile se sabe poco de lo que ocurre después de una capacitación. La evaluación de Infocap tiene varios años y no pudo medir si los nuevos empleos eran formales.<sup><a href="#n34">34</a></sup></p>
-    <p>De quienes salen de la cárcel hay menos información aún. El estudio que citamos siguió a mujeres, y no encontramos uno igual de detallado sobre los hombres, que son la gran mayoría.<sup><a href="#n25">25</a></sup> Y las encuestas de empleo cuentan a quien busca, pero dejan fuera a quien quería trabajar y se cansó de intentarlo.</p>
+    <p>En Chile se sabe poco de lo que ocurre después de una capacitación. La evaluación de Infocap tiene varios años y no pudo medir si los nuevos empleos eran formales.<sup><a href="#n8">8</a></sup></p>
+    <p>De quienes salen de la cárcel hay menos información aún. El estudio que citamos siguió a mujeres, y no encontramos uno igual de detallado sobre los hombres, que son la gran mayoría.<sup><a href="#n43">43</a></sup> Y las encuestas de empleo cuentan a quien busca, pero dejan fuera a quien quería trabajar y se cansó de intentarlo.</p>
     <div class="nosabe"><p>Aun así, hay base para actuar. Sabemos que buscar con apoyo da mejores resultados, que los datos de un puesto circulan entre conocidos y que una primera oportunidad sirve para conseguir la siguiente. Las tres cosas dependen de personas, y presentar a alguien toma lo que demora un mensaje.</p></div>
-  </section>
-  <section class="parte profundizar" id="p6">
-    <h2>Para profundizar</h2>
-    <h3 class="sub">Charlas</h3>
+  </div></details></section>
+  <section class="parte profundizar" id="p6"><details class="cap"><summary><h2>Para profundizar</h2><p>Charlas, libros y guías.</p></summary><div class="rec">
+    <div><h3 class="sub">Charlas</h3><div class="recs">
     <div class="recurso"><div class="video"><iframe src="https://embed.ted.com/talks/lang/es/carol_fishman_cohen_how_to_get_back_to_work_after_a_career_break" title="Charla TED" loading="lazy" allow="autoplay; fullscreen; encrypted-media" allowfullscreen></iframe></div><p class="tipo">Charla TED · 12 min · subtítulos en español</p><h3><a href="https://www.ted.com/talks/carol_fishman_cohen_how_to_get_back_to_work_after_a_career_break">Cómo volver al trabajo después de una pausa en la carrera</a></h3><p class="autor">Carol Fishman Cohen</p><p class="r">Volvió a trabajar después de once años dedicada a sus cuatro hijos y cuenta cómo perdió la seguridad y cómo la recuperó. Sirve para animar a alguien que siente que ya se quedó atrás.</p></div>
     <div class="recurso"><div class="video"><iframe src="https://embed.ted.com/talks/lang/es/regina_hartley_why_the_best_hire_might_not_have_the_perfect_resume" title="Charla TED" loading="lazy" allow="autoplay; fullscreen; encrypted-media" allowfullscreen></iframe></div><p class="tipo">Charla TED · 10 min · subtítulos en español</p><h3><a href="https://www.ted.com/talks/regina_hartley_why_the_best_hire_might_not_have_the_perfect_resume">Por qué el mejor no siempre tiene un currículo perfecto</a></h3><p class="autor">Regina Hartley</p><p class="r">Una encargada de selección explica por qué entrevista a personas con historias difíciles. Mírala antes de descartar un currículum desordenado o con años en blanco.</p></div>
     <div class="recurso"><div class="video"><iframe src="https://embed.ted.com/talks/lang/es/nyra_jordan_4_steps_to_hiring_fairly_and_supporting_criminal_justice_reform" title="Charla TED" loading="lazy" allow="autoplay; fullscreen; encrypted-media" allowfullscreen></iframe></div><p class="tipo">Charla TED · 14 min · subtítulos en español</p><h3><a href="https://www.ted.com/talks/nyra_jordan_4_steps_to_hiring_fairly_and_supporting_criminal_justice_reform">4 pasos para la contratación justa</a></h3><p class="autor">Nyra Jordan</p><p class="r">Cuenta cómo una empresa cambió sus avisos y sus preguntas para recibir a personas que cumplieron una condena. Da ideas que se pueden copiar en un negocio pequeño.</p></div>
     <div class="recurso"><div class="video"><iframe src="https://www.youtube.com/embed/42Kw8SZkfgc" title="Reinserción social en Chile, el desafío de derribar muros invisibles" loading="lazy" allow="autoplay; fullscreen; encrypted-media" allowfullscreen></iframe></div><p class="tipo">Programa de televisión · 7 min · Chile · en español</p><h3><a href="https://www.youtube.com/watch?v=42Kw8SZkfgc">Reinserción social en Chile, el desafío de derribar muros invisibles</a></h3><p class="autor">Pares Impares, CNN Chile</p><p class="r">Una conversación chilena y breve sobre lo que encuentra una persona al salir de la cárcel. Puedes compartirla con tu equipo antes de proponer una contratación.</p></div>
-    <h3 class="sub">Libros</h3>
-    <div class="recurso lectura"><a class="mini tipo-txt" style="background:#1F3A5F" href="https://www.anagrama-ed.es/libro/argumentos/el-artesano/9788433960917/A_403">Anagrama<small>2021</small></a><div><p class="tipo">Ensayo · Anagrama, 2021 · 416 páginas</p><h3><a href="https://www.anagrama-ed.es/libro/argumentos/el-artesano/9788433960917/A_403">El artesano</a></h3><p class="autor">Richard Sennett</p><p class="r">Un sociólogo explica cómo se aprende a hacer algo bien y por qué ese saber pasa de una persona a otra. Ayuda a quien va a enseñar su oficio y no sabe bien por dónde empezar a explicarlo.</p></div></div>
-    <div class="recurso lectura"><a class="mini tipo-txt" style="background:#B8321D" href="https://www.marcialpons.es/libros/pais-nomada/9788412135527/">Capitán Swing<small>2020</small></a><div><p class="tipo">Crónica · Capitán Swing, 2020 · 328 páginas</p><h3><a href="https://www.marcialpons.es/libros/pais-nomada/9788412135527/">País nómada</a></h3><p class="autor">Jessica Bruder</p><p class="r">Una periodista acompaña a trabajadores mayores que recorren Estados Unidos de un empleo temporal a otro. Permite entender, con nombres y caras, lo que es buscar trabajo a esa edad y lo que cada uno sabe hacer.</p></div></div>
-    <h3 class="sub">Guías</h3>
-    <div class="recurso lectura"><a class="mini tipo-txt" style="background:#123F2B" href="https://www.chileatiende.gob.cl/momentos-de-vida/Quedar+sin+trabajo/Busca+un+nuevo+trabajo">ChileAtiende</a><div><p class="tipo">Página web · gratuita · Chile</p><h3><a href="https://www.chileatiende.gob.cl/momentos-de-vida/Quedar+sin+trabajo/Busca+un+nuevo+trabajo">Busca un nuevo trabajo</a></h3><p class="autor">ChileAtiende</p><p class="r">Reúne los documentos que se piden, qué poner en el currículum y dónde buscar. Ábrela con la persona que acompañas y avancen por pasos.</p></div></div>
-    <div class="recurso lectura"><a class="mini tipo-txt" style="background:#6B4A12" href="https://www.chileatiende.gob.cl/fichas/1609-realizar-oferta-de-trabajo-para-personas-en-proceso-de-reinsercion">ChileAtiende</a><div><p class="tipo">Trámite en línea · gratuito · Chile</p><h3><a href="https://www.chileatiende.gob.cl/fichas/1609-realizar-oferta-de-trabajo-para-personas-en-proceso-de-reinsercion">Ofrecer trabajo a personas en proceso de reinserción</a></h3><p class="autor">Gendarmería de Chile</p><p class="r">Explica cómo una empresa o una persona puede ofrecer un puesto o encargar un servicio. Úsala si tienes una vacante concreta. Se hace en línea, en cualquier época del año.</p></div></div>
-    <div class="recurso lectura"><a class="mini tipo-txt" style="background:#4A2545" href="https://www.mintrab.gob.cl/subsidio-unificado-al-empleo/">Mintrab</a><div><p class="tipo">Página web · gratuita · Chile</p><h3><a href="https://www.mintrab.gob.cl/subsidio-unificado-al-empleo/">Subsidio Unificado al Empleo</a></h3><p class="autor">Ministerio del Trabajo y Previsión Social</p><p class="r">Responde quiénes pueden pedirlo, con qué requisitos y cómo se hace. Revísala antes de contratar, porque también la puede usar un negocio chico.</p></div></div>
-  </section>
-  <section class="notas" id="notas">
-    <h2>Notas y fuentes</h2>
+    </div></div>
+<div><h3 class="sub">Libros</h3><div class="recs">
+    <div class="recurso"><p class="tipo">Ensayo · Anagrama, 2021 · 416 páginas</p><h3><a href="https://www.anagrama-ed.es/libro/argumentos/el-artesano/9788433960917/A_403">El artesano</a></h3><p class="autor">Richard Sennett</p><p class="r">Un sociólogo explica cómo se aprende a hacer algo bien y por qué ese saber pasa de una persona a otra. Ayuda a quien va a enseñar su oficio y no sabe bien por dónde empezar a explicarlo.</p></div>
+    <div class="recurso"><p class="tipo">Crónica · Capitán Swing, 2020 · 328 páginas</p><h3><a href="https://www.marcialpons.es/libros/pais-nomada/9788412135527/">País nómada</a></h3><p class="autor">Jessica Bruder</p><p class="r">Una periodista acompaña a trabajadores mayores que recorren Estados Unidos de un empleo temporal a otro. Permite entender, con nombres y caras, lo que es buscar trabajo a esa edad y lo que cada uno sabe hacer.</p></div>
+    </div></div>
+<div><h3 class="sub">Guías</h3><div class="recs">
+    <div class="recurso"><p class="tipo">Página web · gratuita · Chile</p><h3><a href="https://www.chileatiende.gob.cl/momentos-de-vida/Quedar+sin+trabajo/Busca+un+nuevo+trabajo">Busca un nuevo trabajo</a></h3><p class="autor">ChileAtiende</p><p class="r">Reúne los documentos que se piden, qué poner en el currículum y dónde buscar. Ábrela con la persona que acompañas y avancen por pasos.</p></div>
+    <div class="recurso"><p class="tipo">Trámite en línea · gratuito · Chile</p><h3><a href="https://www.chileatiende.gob.cl/fichas/1609-realizar-oferta-de-trabajo-para-personas-en-proceso-de-reinsercion">Ofrecer trabajo a personas en proceso de reinserción</a></h3><p class="autor">Gendarmería de Chile</p><p class="r">Explica cómo una empresa o una persona puede ofrecer un puesto o encargar un servicio. Úsala si tienes una vacante concreta. Se hace en línea, en cualquier época del año.</p></div>
+    <div class="recurso"><p class="tipo">Página web · gratuita · Chile</p><h3><a href="https://www.mintrab.gob.cl/subsidio-unificado-al-empleo/">Subsidio Unificado al Empleo</a></h3><p class="autor">Ministerio del Trabajo y Previsión Social</p><p class="r">Responde quiénes pueden pedirlo, con qué requisitos y cómo se hace. Revísala antes de contratar, porque también la puede usar un negocio chico.</p></div>
+    </div></div>
+  </div></details></section>
+  </div>
+</div>
+
+<nav class="relacionados w" aria-label="Desafíos relacionados"><p>Desafíos relacionados</p><ul><li><a href="proyecto-de-vida.html">Proyecto de vida</a></li><li><a href="emprendedores.html">Emprendedores</a></li><li><a href="nivelacion.html">Nivelación de estudios</a></li><li><a href="edadismo.html">Edadismo</a></li><li><a href="migrantes.html">Migrantes</a></li><li><a href="buen-trato.html">Buen trato en el trabajo</a></li><li><a href="reinsercion.html">Reinserción</a></li></ul></nav>
+
+<section class="notas w" id="notas"><details><summary><h2>Notas y fuentes</h2></summary>
     <ol>
-      <li id="n1">Instituto Nacional de Estadísticas, <a href="https://www.ine.gob.cl/docs/default-source/ocupacion-y-desocupacion/boletines/2026/nacional/ene-nacional-337.pdf">Boletín Estadístico de Empleo Trimestral N.º 337</a> (noviembre de 2026). Trimestre agosto-octubre. La ocupación informal fue 27,0%, unas 2.525.000 personas.</li>
-      <li id="n2">Observatorio del Contexto Económico, Universidad Diego Portales, <a href="https://ocec.udp.cl/proyecto/enfoque-laboral-no67-los-rostros-de-la-desocupacion-caracterizacion-de-los-945-mil-desempleados-en-chile/">Enfoque Laboral N.º 67: los rostros de la desocupación</a> (2026). Trimestre febrero-abril: 29,6% son proveedores principales y 100.544 buscan trabajo por primera vez.</li>
-      <li id="n3">Randstad, en <a href="https://www.elboyaldia.cl/noticia/economia/linkedin-facebook-y-contactos-personales-asi-buscan-trabajo-hoy-los-chilenos">El Boyaldía: así buscan trabajo hoy los chilenos</a> (2026). Es el 27%. Los portales de empleo llegan al 39%. Los porcentajes suman más de 100 porque se superponen.</li>
-      <li id="n4">Ministerio de Desarrollo Social y Familia, <a href="https://observatorio.ministeriodesarrollosocial.gob.cl/storage/docs/casen/2024/Resultados_Informalidad_Casen2024.pdf"><i>Informalidad laboral en Chile pre y post pandemia</i></a>, encuesta Casen 2024. Desocupación por decil de ingresos: 37,8% en el primero y 2,7% en el décimo.</li>
-      <li id="n5">Ministerio de Desarrollo Social y Familia, <a href="https://observatorio.ministeriodesarrollosocial.gob.cl/storage/docs/casen/2024/Resultados_Informalidad_Casen2024.pdf"><i>Informalidad laboral en Chile pre y post pandemia</i></a>, encuesta Casen 2024. Ocupación informal en el primer decil: 74,6%. En el décimo: 11,9%.</li>
-      <li id="n6">EFE, <a href="https://www.cnnchile.com/pais/chile-registra-el-mayor-desempleo-de-sudamerica-jovenes-y-mayores-enfrentan-barreras-para-encontrar-trabajo/">Jóvenes y mayores enfrentan barreras para encontrar trabajo</a>, CNN Chile (2026).</li>
-      <li id="n7">Criss-lab, <a href="https://criss-lab.com/blog/desempleo-joven-chile/"><i>103,000 more young people unemployed in Chile</i></a> (diciembre de 2026). Cálculo con las bases de la Encuesta Nacional de Empleo del INE. Un año antes era 20,4%.</li>
-      <li id="n8">Libertad y Desarrollo, <a href="https://lyd.org/wp-content/uploads/2026/11/SIE-338-Empleo-juvenil-en-Chile-tendencias-desafios-y-propuestas-oct26.pdf"><i>Empleo juvenil en Chile</i></a>, Serie Informe Económico 338 (2026). Usa datos del INE y de la OCDE.</li>
-      <li id="n9">Observatorio del Contexto Económico, Universidad Diego Portales, <a href="https://ocec.udp.cl/cms/wp-content/uploads/2026/02/Informe-68-VF.pdf">Informe N.º 68</a> (2026). Trimestre octubre-diciembre de 2025.</li>
-      <li id="n10">Chócale, <a href="https://fen.uchile.cl/wp-content/uploads/2026/08/chocale.cl-Centro-de-Microdatos.pdf">reportaje sobre trabajadores con más estudios que los que pide su puesto</a>, con el Centro de Microdatos de la Universidad de Chile (2026). Es el 37,7% de los ocupados con educación superior.</li>
-      <li id="n11">Ministerio del Trabajo y Previsión Social, <a href="https://www.mintrab.gob.cl/wp-content/uploads/2026/06/Mesa-Reactivacion-Laboral-Informe-Final-1.pdf">informe final de la Mesa de Reactivación Laboral</a> (2026). Cita registros del INE.</li>
-      <li id="n12">Ministerio del Trabajo y Previsión Social, <a href="https://www.mintrab.gob.cl/wp-content/uploads/2026/06/Mesa-Reactivacion-Laboral-Informe-Final-1.pdf">informe final de la Mesa de Reactivación Laboral</a> (2026), con datos de la Casen 2024. Es el 33,6%.</li>
-      <li id="n13">Weisshaar, K., <a href="https://doi.org/10.1177/0003122417752355">«From Opt Out to Blocked Out: The Challenges for Labor Market Re-entry after Family-Related Employment Lapses»</a>, <i>American Sociological Review</i> (2018).</li>
-      <li id="n14">El Mostrador, <a href="https://www.elmostrador.cl/braga/2026/04/08/pobreza-profundiza-brecha-laboral-de-genero-solo-4-de-cada-10-mujeres-participa-del-mercado-laboral/">Pobreza profundiza brecha laboral de género</a> (2026). Con datos de la Casen 2024: participación de 29,2% y 78%; desocupación de 26,7% y 3,3%.</li>
-      <li id="n15">Diario Financiero, <a href="https://www.df.cl/economia-y-politica/laboral-personas/aumenta-el-tiempo-del-desempleo-entre-las-mujeres-y-casi-un-23-de-ellas">Aumenta el tiempo del desempleo entre las mujeres</a> (2026). Con datos del OCEC para enero-marzo: 22,9%, contra 19,5% un año antes.</li>
-      <li id="n16">Cadem, <a href="https://cadem.cl/la-tercera-52-de-los-mayores-de-50-anos-ha-enfrentado-discriminacion-laboral-por-su-edad/">estudio Cincuentímeter, con Caja Los Andes</a> (2026). De quienes la vivieron, el 63% dice que ocurrió en la entrevista o al postular.</li>
-      <li id="n17">Puranoticia, <a href="https://puranoticia.pnt.cl/nacional/desempleo-golpea-a-mayores-de-50-anos-llevan-en-promedio-12-7-meses">Desempleo golpea a mayores de 50 años</a> (2026). Con datos del INE para agosto-octubre y análisis del OCEC. Un año antes eran 11,2 meses.</li>
-      <li id="n18">La Tercera, <a href="https://www.latercera.com/pulso/noticia/casi-un-tercio-de-las-personas-de-mas-50-anos-esta-fuera-del-mercado-laboral-y-mayoria-se-ha-sentido-discriminada-por-la-edad/">reportaje sobre el estudio Cincuentímeter</a> (2026). Es el 49%.</li>
-      <li id="n19">OCDE, <a href="https://www.oecd.org/content/dam/oecd/es/publications/reports/2024/12/survey-of-adults-skills-2023-country-notes_df7b4a60/chile_043083fb/dbf64059-es.pdf"><i>Evaluación de competencias de la población adulta 2023: Chile</i></a> (2024). El 7% siente que le faltan habilidades. De ellos, el 41% nombra computación o programas y el 33%, trabajo en equipo o liderazgo.</li>
-      <li id="n20">Instituto Nacional de Estadísticas, <a href="https://www.ine.gob.cl/docs/default-source/ocupacion-y-desocupacion/boletines/2026/poblacion-extranjera/ene-extranjeros-61.pdf">Boletín de empleo de la población extranjera N.º 61</a> (diciembre de 2026). Trimestre agosto-octubre. Ocupación de 74,5%.</li>
-      <li id="n21">Subsecretaría de Previsión Social, <a href="https://previsionsocial.gob.cl/wp-content/uploads/2025/12/Estudio-Analisis-de-la-migracion-en-Chile.pdf"><i>Análisis de la migración en Chile</i></a> (2025). Ocupaciones elementales: 23,0% de los migrantes y 16,1% de los chilenos.</li>
-      <li id="n22">Subsecretaría de Previsión Social, <a href="https://previsionsocial.gob.cl/wp-content/uploads/2025/12/Estudio-Analisis-de-la-migracion-en-Chile.pdf"><i>Análisis de la migración en Chile</i></a> (2025). Cita una encuesta del Centro UC de Encuestas y Estudios Longitudinales (2022).</li>
-      <li id="n23">CIPER, <a href="https://www.ciperchile.cl/2025/10/25/seguridad-con-evidencia-por-que-invertir-en-reinsercion-funciona/">columna sobre reinserción con datos de Juntos por la Reinserción y Paz Ciudadana</a> (2025).</li>
-      <li id="n24">Juntos por la Reinserción, <a href="https://www.juntosporlareinsercion.cl/">cifras sobre la población penal</a>. Revisado en diciembre de 2026.</li>
-      <li id="n25">Larroulet, P., Daza, S. y Bórquez, I., <a href="https://doi.org/10.1016/j.ssresearch.2022.102844">«From prison to work? Job-crime patterns for women in a precarious labor market»</a>, <i>Social Science Research</i> (2023). Hay <a href="https://viodemos.cl/en/noticia/cuales-son-los-patrones-de-empleo-tras-el-encarcelamiento-que-viven-las-mujeres/">un resumen en español</a> del Instituto Milenio VioDemos.</li>
-      <li id="n26">Minor, D., Persico, N. y Weiss, D., <a href="https://doi.org/10.1186/s40173-018-0101-0">«Criminal background and job performance»</a>, <i>IZA Journal of Labor Policy</i> (2018). Compara a personas ya contratadas, sobre todo en centros de llamados.</li>
-      <li id="n27">Pauta, <a href="https://www.pauta.cl/economia/2025/07/17/reinsercion-laboral-la-apuesta-por-un-chile-mas-justo-que-ya-cambia-vidas-y-reduce-la-reincidencia.html">reportaje sobre Juntos por la Reinserción</a> (2025). El proyecto había articulado más de 400 oportunidades de trabajo.</li>
-      <li id="n28">Liu, S., Huang, J. y Wang, M., <a href="https://doi.org/10.1037/a0035923">«Effectiveness of job search interventions: a meta-analytic review»</a>, <i>Psychological Bulletin</i> (2014). Razón de posibilidades de 2,67.</li>
-      <li id="n29">ChileAtiende, <a href="https://www.chileatiende.gob.cl/momentos-de-vida/Quedar+sin+trabajo/Busca+un+nuevo+trabajo">Busca un nuevo trabajo</a>.</li>
-      <li id="n30">Abel, M., Burger, R., Carranza, E. y Piraino, P., <a href="https://doi.org/10.1257/app.20170566">«Bridging the Intention-Behavior Gap? The Effect of Plan-Making Prompts on Job Search and Employment»</a>, <i>American Economic Journal: Applied Economics</i> (2019). Postulaciones, 15% más; empleo, 26% más.</li>
-      <li id="n31">Rajkumar, K., Saint-Jacques, G., Bojinov, I., Brynjolfsson, E. y Aral, S., <a href="https://doi.org/10.1126/science.abl4476">«A causal test of the strength of weak ties»</a>, <i>Science</i> (2022).</li>
-      <li id="n32">Abel, M., Burger, R. y Piraino, P., <a href="https://doi.org/10.1257/app.20180666">«The Value of Reference Letters: Experimental Evidence from South Africa»</a>, <i>American Economic Journal: Applied Economics</i> (2020).</li>
-      <li id="n33">ChileAtiende, <a href="https://www.chileatiende.gob.cl/fichas/5072">Bolsa Nacional de Empleo</a>. Las oficinas municipales se explican en <a href="https://www.chileatiende.gob.cl/momentos-de-vida/Quedar+sin+trabajo/Busca+un+nuevo+trabajo">Busca un nuevo trabajo</a>.</li>
-      <li id="n34">Munita, V. y Stuardo, C., <a href="https://www.infocap.cl/wp-content/uploads/2020/05/Munita-Stuardo-Evaluacion-de-Impacto-a-las-Capacitaciones-de-Infocap-Santiago.pdf"><i>Evaluación de impacto a las capacitaciones de Infocap (Santiago)</i></a>, Instituto de Economía, Pontificia Universidad Católica de Chile (2019). Ocupación, 28% más; cotización, 16% más.</li>
-      <li id="n35">Generation Chile, <a href="https://chile.generation.org/volunteer/">voluntariado</a>. Revisado en diciembre de 2026.</li>
-      <li id="n36">Fundación Soymás, <a href="https://soymas.cl/postulacion-para-voluntarios/">postulación para voluntarios</a>. Revisado en diciembre de 2026.</li>
-      <li id="n37">El Mostrador, <a href="https://www.elmostrador.cl/braga/2026/10/03/el-desafio-de-las-madres-jovenes-que-buscan-entrar-al-mundo-laboral/">El desafío de las madres jóvenes que buscan entrar al mundo laboral</a> (2026).</li>
-      <li id="n38">Fundación Infocap, <a href="http://www.infocap.cl/wp-content/uploads/2020/05/FECU-SOCIAL-2018-Fundacion-INFOCAP-Jovenes.pdf">memoria social 2018</a>. 197 voluntarios en Santiago y 90 en Concepción.</li>
-      <li id="n39">Pallais, A., <a href="https://doi.org/10.1257/aer.104.11.3565">«Inefficient Hiring in Entry-Level Labor Markets»</a>, <i>American Economic Review</i> (2014). 952 trabajadores contratados al azar en una plataforma de internet.</li>
-      <li id="n40">Beam, E. y Quimbo, S., <a href="https://doi.org/10.1162/rest_a_01135">«The Impact of Short-Term Employment for Low-Income Youth: Experimental Evidence from the Philippines»</a>, <i>The Review of Economics and Statistics</i> (2023). Medido entre ocho y doce meses después.</li>
-      <li id="n41">INFOCAP, <a href="https://www.infocap.cl/empresas/">servicios para empresas</a>. Revisado en diciembre de 2026.</li>
-      <li id="n42">ChileAtiende y Gendarmería de Chile, <a href="https://www.chileatiende.gob.cl/fichas/1609-realizar-oferta-de-trabajo-para-personas-en-proceso-de-reinsercion">Realizar oferta de trabajo para personas en proceso de reinserción</a>.</li>
-      <li id="n43">Ministerio del Trabajo y Previsión Social, <a href="https://www.mintrab.gob.cl/subsidio-unificado-al-empleo/">Subsidio Unificado al Empleo</a> (2026). Ahí están los requisitos de cada grupo.</li>
-      <li id="n44">El Norte Noticias, <a href="https://elnortenoticias.cl/2026/03/03/formacion-en-el-puesto-de-trabajo-sence-impulsa-contratacion-y-formacion-laboral-con-programa-que-une-empleo-y-capacitacion/">Formación en el Puesto de Trabajo, programa del Sence</a> (2026). Tiene una línea para jóvenes de 15 a 24 años y otra para personas de 50 o más. En 2026 partió con 1.100 cupos en el país.</li>
+      <li id="n1">Randstad, en <a href="https://www.elboyaldia.cl/noticia/economia/linkedin-facebook-y-contactos-personales-asi-buscan-trabajo-hoy-los-chilenos">El Boyaldía: así buscan trabajo hoy los chilenos</a> (2026). Es el 27%. Los portales de empleo llegan al 39%. Los porcentajes suman más de 100 porque se superponen.</li>
+      <li id="n2">Liu, S., Huang, J. y Wang, M., <a href="https://doi.org/10.1037/a0035923">«Effectiveness of job search interventions: a meta-analytic review»</a>, <i>Psychological Bulletin</i> (2014). Razón de posibilidades de 2,67.</li>
+      <li id="n3">ChileAtiende, <a href="https://www.chileatiende.gob.cl/momentos-de-vida/Quedar+sin+trabajo/Busca+un+nuevo+trabajo">Busca un nuevo trabajo</a>.</li>
+      <li id="n4">Abel, M., Burger, R., Carranza, E. y Piraino, P., <a href="https://doi.org/10.1257/app.20170566">«Bridging the Intention-Behavior Gap? The Effect of Plan-Making Prompts on Job Search and Employment»</a>, <i>American Economic Journal: Applied Economics</i> (2019). Postulaciones, 15% más; empleo, 26% más.</li>
+      <li id="n5">Rajkumar, K., Saint-Jacques, G., Bojinov, I., Brynjolfsson, E. y Aral, S., <a href="https://doi.org/10.1126/science.abl4476">«A causal test of the strength of weak ties»</a>, <i>Science</i> (2022).</li>
+      <li id="n6">Abel, M., Burger, R. y Piraino, P., <a href="https://doi.org/10.1257/app.20180666">«The Value of Reference Letters: Experimental Evidence from South Africa»</a>, <i>American Economic Journal: Applied Economics</i> (2020).</li>
+      <li id="n7">ChileAtiende, <a href="https://www.chileatiende.gob.cl/fichas/5072">Bolsa Nacional de Empleo</a>. Las oficinas municipales se explican en <a href="https://www.chileatiende.gob.cl/momentos-de-vida/Quedar+sin+trabajo/Busca+un+nuevo+trabajo">Busca un nuevo trabajo</a>.</li>
+      <li id="n8">Munita, V. y Stuardo, C., <a href="https://www.infocap.cl/wp-content/uploads/2020/05/Munita-Stuardo-Evaluacion-de-Impacto-a-las-Capacitaciones-de-Infocap-Santiago.pdf"><i>Evaluación de impacto a las capacitaciones de Infocap (Santiago)</i></a>, Instituto de Economía, Pontificia Universidad Católica de Chile (2019). Ocupación, 28% más; cotización, 16% más.</li>
+      <li id="n9">Generation Chile, <a href="https://chile.generation.org/volunteer/">voluntariado</a>. Revisado en diciembre de 2026.</li>
+      <li id="n10">Fundación Soymás, <a href="https://soymas.cl/postulacion-para-voluntarios/">postulación para voluntarios</a>. Revisado en diciembre de 2026.</li>
+      <li id="n11">El Mostrador, <a href="https://www.elmostrador.cl/braga/2026/10/03/el-desafio-de-las-madres-jovenes-que-buscan-entrar-al-mundo-laboral/">El desafío de las madres jóvenes que buscan entrar al mundo laboral</a> (2026).</li>
+      <li id="n12">Fundación Infocap, <a href="http://www.infocap.cl/wp-content/uploads/2020/05/FECU-SOCIAL-2018-Fundacion-INFOCAP-Jovenes.pdf">memoria social 2018</a>. 197 voluntarios en Santiago y 90 en Concepción.</li>
+      <li id="n13">Pallais, A., <a href="https://doi.org/10.1257/aer.104.11.3565">«Inefficient Hiring in Entry-Level Labor Markets»</a>, <i>American Economic Review</i> (2014). 952 trabajadores contratados al azar en una plataforma de internet.</li>
+      <li id="n14">Beam, E. y Quimbo, S., <a href="https://doi.org/10.1162/rest_a_01135">«The Impact of Short-Term Employment for Low-Income Youth: Experimental Evidence from the Philippines»</a>, <i>The Review of Economics and Statistics</i> (2023). Medido entre ocho y doce meses después.</li>
+      <li id="n15">INFOCAP, <a href="https://www.infocap.cl/empresas/">servicios para empresas</a>. Revisado en diciembre de 2026.</li>
+      <li id="n16">Pauta, <a href="https://www.pauta.cl/economia/2025/07/17/reinsercion-laboral-la-apuesta-por-un-chile-mas-justo-que-ya-cambia-vidas-y-reduce-la-reincidencia.html">reportaje sobre Juntos por la Reinserción</a> (2025). El proyecto había articulado más de 400 oportunidades de trabajo.</li>
+      <li id="n17">ChileAtiende y Gendarmería de Chile, <a href="https://www.chileatiende.gob.cl/fichas/1609-realizar-oferta-de-trabajo-para-personas-en-proceso-de-reinsercion">Realizar oferta de trabajo para personas en proceso de reinserción</a>.</li>
+      <li id="n18">Ministerio del Trabajo y Previsión Social, <a href="https://www.mintrab.gob.cl/subsidio-unificado-al-empleo/">Subsidio Unificado al Empleo</a> (2026). Ahí están los requisitos de cada grupo.</li>
+      <li id="n19">El Norte Noticias, <a href="https://elnortenoticias.cl/2026/03/03/formacion-en-el-puesto-de-trabajo-sence-impulsa-contratacion-y-formacion-laboral-con-programa-que-une-empleo-y-capacitacion/">Formación en el Puesto de Trabajo, programa del Sence</a> (2026). Tiene una línea para jóvenes de 15 a 24 años y otra para personas de 50 o más. En 2026 partió con 1.100 cupos en el país.</li>
+      <li id="n20">Instituto Nacional de Estadísticas, <a href="https://www.ine.gob.cl/docs/default-source/ocupacion-y-desocupacion/boletines/2026/nacional/ene-nacional-337.pdf">Boletín Estadístico de Empleo Trimestral N.º 337</a> (noviembre de 2026). Trimestre agosto-octubre. La ocupación informal fue 27,0%, unas 2.525.000 personas.</li>
+      <li id="n21">Observatorio del Contexto Económico, Universidad Diego Portales, <a href="https://ocec.udp.cl/proyecto/enfoque-laboral-no67-los-rostros-de-la-desocupacion-caracterizacion-de-los-945-mil-desempleados-en-chile/">Enfoque Laboral N.º 67: los rostros de la desocupación</a> (2026). Trimestre febrero-abril: 29,6% son proveedores principales y 100.544 buscan trabajo por primera vez.</li>
+      <li id="n22">Ministerio de Desarrollo Social y Familia, <a href="https://observatorio.ministeriodesarrollosocial.gob.cl/storage/docs/casen/2024/Resultados_Informalidad_Casen2024.pdf"><i>Informalidad laboral en Chile pre y post pandemia</i></a>, encuesta Casen 2024. Desocupación por decil de ingresos: 37,8% en el primero y 2,7% en el décimo.</li>
+      <li id="n23">Ministerio de Desarrollo Social y Familia, <a href="https://observatorio.ministeriodesarrollosocial.gob.cl/storage/docs/casen/2024/Resultados_Informalidad_Casen2024.pdf"><i>Informalidad laboral en Chile pre y post pandemia</i></a>, encuesta Casen 2024. Ocupación informal en el primer decil: 74,6%. En el décimo: 11,9%.</li>
+      <li id="n24">EFE, <a href="https://www.cnnchile.com/pais/chile-registra-el-mayor-desempleo-de-sudamerica-jovenes-y-mayores-enfrentan-barreras-para-encontrar-trabajo/">Jóvenes y mayores enfrentan barreras para encontrar trabajo</a>, CNN Chile (2026).</li>
+      <li id="n25">Criss-lab, <a href="https://criss-lab.com/blog/desempleo-joven-chile/"><i>103,000 more young people unemployed in Chile</i></a> (diciembre de 2026). Cálculo con las bases de la Encuesta Nacional de Empleo del INE. Un año antes era 20,4%.</li>
+      <li id="n26">Libertad y Desarrollo, <a href="https://lyd.org/wp-content/uploads/2026/11/SIE-338-Empleo-juvenil-en-Chile-tendencias-desafios-y-propuestas-oct26.pdf"><i>Empleo juvenil en Chile</i></a>, Serie Informe Económico 338 (2026). Usa datos del INE y de la OCDE.</li>
+      <li id="n27">Observatorio del Contexto Económico, Universidad Diego Portales, <a href="https://ocec.udp.cl/cms/wp-content/uploads/2026/02/Informe-68-VF.pdf">Informe N.º 68</a> (2026). Trimestre octubre-diciembre de 2025.</li>
+      <li id="n28">Chócale, <a href="https://fen.uchile.cl/wp-content/uploads/2026/08/chocale.cl-Centro-de-Microdatos.pdf">reportaje sobre trabajadores con más estudios que los que pide su puesto</a>, con el Centro de Microdatos de la Universidad de Chile (2026). Es el 37,7% de los ocupados con educación superior.</li>
+      <li id="n29">Ministerio del Trabajo y Previsión Social, <a href="https://www.mintrab.gob.cl/wp-content/uploads/2026/06/Mesa-Reactivacion-Laboral-Informe-Final-1.pdf">informe final de la Mesa de Reactivación Laboral</a> (2026). Cita registros del INE.</li>
+      <li id="n30">Ministerio del Trabajo y Previsión Social, <a href="https://www.mintrab.gob.cl/wp-content/uploads/2026/06/Mesa-Reactivacion-Laboral-Informe-Final-1.pdf">informe final de la Mesa de Reactivación Laboral</a> (2026), con datos de la Casen 2024. Es el 33,6%.</li>
+      <li id="n31">Weisshaar, K., <a href="https://doi.org/10.1177/0003122417752355">«From Opt Out to Blocked Out: The Challenges for Labor Market Re-entry after Family-Related Employment Lapses»</a>, <i>American Sociological Review</i> (2018).</li>
+      <li id="n32">El Mostrador, <a href="https://www.elmostrador.cl/braga/2026/04/08/pobreza-profundiza-brecha-laboral-de-genero-solo-4-de-cada-10-mujeres-participa-del-mercado-laboral/">Pobreza profundiza brecha laboral de género</a> (2026). Con datos de la Casen 2024: participación de 29,2% y 78%; desocupación de 26,7% y 3,3%.</li>
+      <li id="n33">Diario Financiero, <a href="https://www.df.cl/economia-y-politica/laboral-personas/aumenta-el-tiempo-del-desempleo-entre-las-mujeres-y-casi-un-23-de-ellas">Aumenta el tiempo del desempleo entre las mujeres</a> (2026). Con datos del OCEC para enero-marzo: 22,9%, contra 19,5% un año antes.</li>
+      <li id="n34">Cadem, <a href="https://cadem.cl/la-tercera-52-de-los-mayores-de-50-anos-ha-enfrentado-discriminacion-laboral-por-su-edad/">estudio Cincuentímeter, con Caja Los Andes</a> (2026). De quienes la vivieron, el 63% dice que ocurrió en la entrevista o al postular.</li>
+      <li id="n35">Puranoticia, <a href="https://puranoticia.pnt.cl/nacional/desempleo-golpea-a-mayores-de-50-anos-llevan-en-promedio-12-7-meses">Desempleo golpea a mayores de 50 años</a> (2026). Con datos del INE para agosto-octubre y análisis del OCEC. Un año antes eran 11,2 meses.</li>
+      <li id="n36">La Tercera, <a href="https://www.latercera.com/pulso/noticia/casi-un-tercio-de-las-personas-de-mas-50-anos-esta-fuera-del-mercado-laboral-y-mayoria-se-ha-sentido-discriminada-por-la-edad/">reportaje sobre el estudio Cincuentímeter</a> (2026). Es el 49%.</li>
+      <li id="n37">OCDE, <a href="https://www.oecd.org/content/dam/oecd/es/publications/reports/2024/12/survey-of-adults-skills-2023-country-notes_df7b4a60/chile_043083fb/dbf64059-es.pdf"><i>Evaluación de competencias de la población adulta 2023: Chile</i></a> (2024). El 7% siente que le faltan habilidades. De ellos, el 41% nombra computación o programas y el 33%, trabajo en equipo o liderazgo.</li>
+      <li id="n38">Instituto Nacional de Estadísticas, <a href="https://www.ine.gob.cl/docs/default-source/ocupacion-y-desocupacion/boletines/2026/poblacion-extranjera/ene-extranjeros-61.pdf">Boletín de empleo de la población extranjera N.º 61</a> (diciembre de 2026). Trimestre agosto-octubre. Ocupación de 74,5%.</li>
+      <li id="n39">Subsecretaría de Previsión Social, <a href="https://previsionsocial.gob.cl/wp-content/uploads/2025/12/Estudio-Analisis-de-la-migracion-en-Chile.pdf"><i>Análisis de la migración en Chile</i></a> (2025). Ocupaciones elementales: 23,0% de los migrantes y 16,1% de los chilenos.</li>
+      <li id="n40">Subsecretaría de Previsión Social, <a href="https://previsionsocial.gob.cl/wp-content/uploads/2025/12/Estudio-Analisis-de-la-migracion-en-Chile.pdf"><i>Análisis de la migración en Chile</i></a> (2025). Cita una encuesta del Centro UC de Encuestas y Estudios Longitudinales (2022).</li>
+      <li id="n41">CIPER, <a href="https://www.ciperchile.cl/2025/10/25/seguridad-con-evidencia-por-que-invertir-en-reinsercion-funciona/">columna sobre reinserción con datos de Juntos por la Reinserción y Paz Ciudadana</a> (2025).</li>
+      <li id="n42">Juntos por la Reinserción, <a href="https://www.juntosporlareinsercion.cl/">cifras sobre la población penal</a>. Revisado en diciembre de 2026.</li>
+      <li id="n43">Larroulet, P., Daza, S. y Bórquez, I., <a href="https://doi.org/10.1016/j.ssresearch.2022.102844">«From prison to work? Job-crime patterns for women in a precarious labor market»</a>, <i>Social Science Research</i> (2023). Hay <a href="https://viodemos.cl/en/noticia/cuales-son-los-patrones-de-empleo-tras-el-encarcelamiento-que-viven-las-mujeres/">un resumen en español</a> del Instituto Milenio VioDemos.</li>
+      <li id="n44">Minor, D., Persico, N. y Weiss, D., <a href="https://doi.org/10.1186/s40173-018-0101-0">«Criminal background and job performance»</a>, <i>IZA Journal of Labor Policy</i> (2018). Compara a personas ya contratadas, sobre todo en centros de llamados.</li>
       <li id="n45">Van Hooft, E., Kammeyer-Mueller, J., Wanberg, C., Kanfer, R. y Basbug, G., <a href="https://doi.org/10.1037/apl0000675">«Job search and employment success: A quantitative review and future research agenda»</a>, <i>Journal of Applied Psychology</i> (2021).</li>
       <li id="n46">Brown, M., Setren, E. y Topa, G., <a href="https://doi.org/10.1086/682338">«Do Informal Referrals Lead to Better Matches? Evidence from a Firm’s Employee Referral System»</a>, <i>Journal of Labor Economics</i> (2016).</li>
       <li id="n47">Carranza, E., Garlick, R., Orkin, K. y Rankin, N., <a href="https://doi.org/10.17848/wp20-328">«Job Search and Hiring with Two-sided Limited Information about Workseekers’ Skills»</a>, W.E. Upjohn Institute (2020).</li>
@@ -389,75 +260,10 @@ blockquote footer{font:500 14px/1.45 var(--f-ui); color:var(--gris)}
       <li id="n53">Lundquist, J., Pager, D. y Strader, E., <a href="https://doi.org/10.1093/sf/sox092">«Does a Criminal Past Predict Worker Performance? Evidence from One of America’s Largest Employers»</a>, <i>Social Forces</i> (2018).</li>
       <li id="n54">Paul, K. y Moser, K., <a href="https://doi.org/10.1016/j.jvb.2009.01.001">«Unemployment impairs mental health: Meta-analyses»</a>, <i>Journal of Vocational Behavior</i> (2009). 237 estudios de un momento y 87 que siguen a las personas.</li>
     </ol>
-  </section>
-</div>
+</details></section>
 </main>
 
-
-<style id="guia-css">
-.guia{position:fixed; z-index:20; font-family:var(--f-ui); opacity:0; pointer-events:none; transition:opacity .2s}
-.guia.ver{opacity:1; pointer-events:auto}
-.guia ol{list-style:none; margin:0; padding:0}
-.guia a{display:flex; gap:10px; align-items:baseline; text-decoration:none; color:var(--gris); font:500 14px/1.3 var(--f-ui); padding:7px 0 7px 14px; border-left:3px solid var(--linea)}
-.guia a b{font:400 16px/1 'Anton',Impact,sans-serif; color:inherit; min-width:.8em}
-.guia a:hover{color:var(--negro)}
-.guia a.activo{color:var(--negro); font-weight:700; border-left-color:var(--coral)}
-.guia a.activo b{color:var(--coral)}
-.guia .g-tit{font:italic 400 15px/1.2 var(--f-texto); color:var(--gris); margin:0 0 10px}
-.guia-fila{display:none}
-@media (min-width:1180px){
-  .guia{top:110px; left:max(24px, calc(50% - 340px - 250px)); width:210px; background:var(--crema); padding:16px 16px 12px; border:1px solid var(--linea)}
-}
-@media (max-width:1179px){
-  .guia{top:var(--guia-top,0px); left:0; right:0; background:var(--crema); border-bottom:1px solid var(--linea); box-shadow:0 2px 10px rgba(0,0,0,.06)}
-  .guia .g-tit{display:none}
-  .cab{padding-top:calc(clamp(48px,7vw,96px) + 52px)}
-  .guia-fila{display:flex; align-items:center; gap:4px; padding:0 8px 0 18px; height:52px}
-  .guia-btn{display:flex; align-items:center; gap:10px; flex:1; min-width:0; background:none; border:0; padding:0; font:700 15px/1.2 var(--f-ui); color:var(--negro); text-align:left; cursor:pointer}
-  .guia-btn b{font:400 20px/1 'Anton',Impact,sans-serif; color:var(--coral)}
-  .guia-btn span{overflow:hidden; text-overflow:ellipsis; white-space:nowrap}
-  .guia-btn i{font-style:normal; color:var(--gris); margin-left:auto; transition:transform .2s}
-  .guia.abierta .guia-btn i{transform:rotate(180deg)}
-  .guia-flecha{flex:none; width:40px; height:40px; border:0; background:none; font:700 20px/1 var(--f-ui); color:var(--negro); cursor:pointer}
-  .guia-flecha:disabled{color:var(--linea); cursor:default}
-  .guia ol{display:none; padding:4px 18px 14px}
-  .guia.abierta ol{display:block}
-}
-.parte{scroll-margin-top:72px}
-@media (prefers-reduced-motion:reduce){.guia{transition:none}}
-</style>
-<script>
-(function(){
-  var links=[].slice.call(document.querySelectorAll('.indice ol a'));
-  if(!links.length) return;
-  var items=links.map(function(a,i){return {id:a.getAttribute('href').slice(1), txt:a.textContent, n:i+1}});
-  var nav=document.createElement('nav'); nav.className='guia'; nav.setAttribute('aria-label','Capítulos de este desafío');
-  nav.innerHTML='<div class="guia-fila"><button class="guia-flecha" data-d="-1" aria-label="Capítulo anterior">‹</button><button class="guia-btn" aria-expanded="false"><b></b><span></span><i>▾</i></button><button class="guia-flecha" data-d="1" aria-label="Capítulo siguiente">›</button></div><p class="g-tit">En este desafío</p><ol>'+
-    items.map(function(it){return '<li><a href="#'+it.id+'"><b>'+it.n+'</b>'+it.txt+'</a></li>'}).join('')+'</ol>';
-  document.body.appendChild(nav);
-  var as=[].slice.call(nav.querySelectorAll('ol a')), btn=nav.querySelector('.guia-btn'), actual=0;
-  function ir(i){var el=document.getElementById(items[i].id); if(el) el.scrollIntoView({behavior: matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'}); nav.classList.remove('abierta'); btn.setAttribute('aria-expanded','false');}
-  as.forEach(function(a,i){a.addEventListener('click',function(e){e.preventDefault(); ir(i);})});
-  btn.addEventListener('click',function(){var ab=nav.classList.toggle('abierta'); btn.setAttribute('aria-expanded',ab)});
-  [].forEach.call(nav.querySelectorAll('.guia-flecha'),function(f){f.addEventListener('click',function(){var j=actual+ +f.dataset.d; if(j>=0&&j<items.length) ir(j);})});
-  var indice=document.querySelector('.indice');
-  function marcar(){
-    var y=innerHeight*0.3, k=0;
-    items.forEach(function(it,i){var el=document.getElementById(it.id); if(el && el.getBoundingClientRect().top<=y) k=i;});
-    actual=k;
-    as.forEach(function(a,i){a.classList.toggle('activo',i===k); if(i===k) a.setAttribute('aria-current','true'); else a.removeAttribute('aria-current');});
-    btn.querySelector('b').textContent=items[k].n; btn.querySelector('span').textContent=items[k].txt;
-    var fl=nav.querySelectorAll('.guia-flecha'); fl[0].disabled=k===0; fl[1].disabled=k===items.length-1;
-    var r=indice.getBoundingClientRect(); var notas=document.getElementById('notas');
-    var fin=notas && notas.getBoundingClientRect().top<innerHeight*0.5;
-    var mg=document.querySelector('.migas'); nav.style.setProperty('--guia-top', (mg ? Math.max(0, Math.round(mg.getBoundingClientRect().bottom)) : 0)+'px');
-    var movil=matchMedia('(max-width:1179px)').matches; /* en móvil la barra se ve desde el inicio */
-    nav.classList.toggle('ver', (movil || r.bottom<0) && !fin);
-    if(!nav.classList.contains('ver')) nav.classList.remove('abierta');
-  }
-  addEventListener('scroll',marcar,{passive:true}); addEventListener('resize',marcar); marcar();
-})();
-</script>
+<script src="../js/desafio.js?v=1"></script>
 <script src="../js/datos/areas.js?v=46"></script>
 <script src="../js/menu.js?v=5" data-base="../"></script>
 </body>

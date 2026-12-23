@@ -7,262 +7,65 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@500;600;700;800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
-<style>
-:root{--coral:#F0503A; --oscuro:#123F2B; --negro:#151515; --crema:#FBF6EC; --lila:#B8A4F2; --helecho:#70B865; --gris:#5b5750; --coral-txt:#B8321D; --linea:#e4dccb;
-  --f-ui:'Archivo',system-ui,sans-serif; --f-texto:'Source Serif 4',Georgia,serif}
-*{box-sizing:border-box}
-body{margin:0; background:var(--crema); color:var(--negro); font:400 20px/1.65 var(--f-texto); -webkit-font-smoothing:antialiased}
-a{color:inherit}
-.barra{display:flex; align-items:center; justify-content:space-between; padding:18px clamp(20px,4vw,48px); border-bottom:1px solid var(--linea)}
-.marca{font:400 24px/1 'Anton',sans-serif; color:var(--coral); letter-spacing:.02em; text-transform:uppercase; text-decoration:none}
-.nav{display:flex; gap:24px; font:600 15px/1 var(--f-ui)}
-.nav a{text-decoration:none}
-.col{max-width:680px; margin:0 auto; padding:0 22px}
-.cab{padding-top:clamp(48px,7vw,96px); padding-bottom:36px}
-.ruta{font:600 14px/1.4 var(--f-ui); color:var(--gris); margin:0 0 22px}
-.ruta a{text-decoration:none; color:var(--oscuro)}
-h1{font:800 clamp(38px,5.2vw,60px)/1.05 var(--f-ui); letter-spacing:-.025em; margin:0 0 26px; text-wrap:balance}
-.ir{margin:4px 0 14px}
-.ir a{display:inline-flex; align-items:center; gap:18px; padding:10px 10px 10px 24px; background:var(--coral); color:var(--negro); border-radius:999px; text-decoration:none; transition:transform .25s cubic-bezier(.16,1,.3,1), background .2s}
-.ir-txt{display:flex; flex-direction:column; line-height:1.15}
-.ir-txt em{font:italic 400 17px/1.15 var(--f-texto)}
-.ir-txt b{font:800 19px/1.15 var(--f-ui); letter-spacing:-.01em}
-.ir-flecha{display:grid; place-items:center; width:46px; height:46px; border-radius:50%; background:var(--negro); color:#fff; flex:none; transition:transform .25s cubic-bezier(.16,1,.3,1)}
-.ir-flecha svg{width:20px; height:20px; fill:none; stroke:currentColor; stroke-width:2.2; stroke-linecap:round; stroke-linejoin:round}
-.ir a:hover{transform:translateY(-2px); background:#F26A55}
-.ir a:hover .ir-flecha{transform:translateY(3px)}
-.ir a:focus-visible{outline:3px solid var(--negro); outline-offset:3px}
-@media (prefers-reduced-motion:reduce){.ir a,.ir-flecha{transition:none}}
-.entrada{font:400 clamp(21px,2vw,24px)/1.5 var(--f-texto); color:#2b2824; margin:0 0 28px}
-.meta{font:500 14px/1.5 var(--f-ui); color:var(--gris); margin:0; padding-top:18px; border-top:1px solid var(--linea)}
-figure.foto{margin:0 auto 12px; max-width:1100px; padding:0 22px}
-figure.foto img{width:100%; aspect-ratio:16/8; object-fit:cover; display:block}
-figure.foto figcaption{font:500 14px/1.5 var(--f-ui); color:var(--gris); margin-top:10px}
-.indice{margin:56px 0 8px; padding:22px 0; border-top:2px solid var(--negro); border-bottom:1px solid var(--linea); font:600 16px/1.5 var(--f-ui)}
-.indice p{margin:0 0 10px; font:italic 400 18px/1.2 var(--f-texto); color:var(--gris)}
-.indice ol{margin:0; padding-left:22px}
-.indice a{text-decoration:none}
-.indice a:hover{text-decoration:underline}
-section.parte{padding-top:64px}
-h2{font:700 clamp(27px,3vw,34px)/1.15 var(--f-ui); letter-spacing:-.02em; margin:0 0 22px; text-wrap:balance}
-h2:has(.n){display:flex; align-items:center; gap:.42em; font-size:clamp(30px,3.6vw,42px); line-height:1.08}
-h2 .n{flex:none; font:400 1.5em/1 'Anton',Impact,sans-serif; color:var(--coral); letter-spacing:0; padding-right:.36em; border-right:3px solid currentColor}
-h3{font:700 21px/1.3 var(--f-ui); letter-spacing:-.01em; margin:40px 0 10px}
-p{margin:0 0 22px}
-sup a{font:700 12px/1 var(--f-ui); color:var(--coral-txt); text-decoration:none; padding:0 1px}
-.grafico{margin:34px 0 34px; padding:24px 0; border-top:1px solid var(--linea); border-bottom:1px solid var(--linea)}
-.grafico h3{font:700 16px/1.35 var(--f-ui); margin:0 0 18px}
-.barras{display:grid; grid-template-columns:repeat(4,1fr); gap:18px; align-items:end; height:210px}
-.barras div{display:flex; flex-direction:column; justify-content:flex-end; height:calc(100% - 78px)}
-.barras span{display:block; flex:none; background:var(--coral); opacity:.45}
-.barras div:last-child span{opacity:1}
-.barras.tres{grid-template-columns:repeat(3,1fr); max-width:560px}
-.barras.dos{grid-template-columns:repeat(2,1fr); max-width:460px}
-.barras b{font:700 26px/1 var(--f-ui); margin-bottom:8px}
-.barras i{font:500 14px/1.25 var(--f-ui); font-style:normal; color:var(--gris); margin-top:8px; height:2.5em; flex:none}
-.grafico small{display:block; font:500 13px/1.45 var(--f-ui); color:var(--gris); margin-top:16px}
-blockquote{margin:40px 0; padding:0 0 0 24px; border-left:3px solid var(--coral)}
-blockquote p{font:400 italic 24px/1.45 var(--f-texto); margin:0 0 12px}
-blockquote footer{font:500 14px/1.45 var(--f-ui); color:var(--gris)}
-.tuyo{background:var(--oscuro); color:#fff; margin-top:72px; padding:clamp(56px,7vw,88px) 0}
-.tuyo h2 .n{color:var(--helecho)}
-.tuyo p{color:#eef2ee}
-.tuyo blockquote{border-left-color:var(--helecho)}
-.tuyo blockquote p{color:#fff}
-.tuyo blockquote footer{color:#fff}
-.tuyo sup a{color:var(--helecho)}
-.preguntas{list-style:none; margin:40px 0 0; padding:0; border-top:1px solid rgba(255,255,255,.2)}
-.preguntas li{font:600 clamp(22px,2.4vw,27px)/1.35 var(--f-ui); letter-spacing:-.01em; padding:22px 0; border-bottom:1px solid rgba(255,255,255,.2)}
-.circulos{margin-top:8px}
-.circulos{position:relative}
-.circulos{--col:64px}
-.circulo{position:relative; display:grid; grid-template-columns:var(--col) 1fr; column-gap:22px; padding:0 0 40px}
-.circulo>*{grid-column:2}
-.circulo::before{content:""; grid-column:1; grid-row:1 / span 9; justify-self:center; align-self:start; margin-top:2px; width:var(--d,16px); height:var(--d,16px); border-radius:50%; border:2px solid var(--coral); background:var(--crema); position:relative; z-index:1}
-.circulo:not(:last-child)::after{content:""; position:absolute; left:calc(var(--col) / 2 - 1px); top:calc(var(--d,16px) + 4px); bottom:0; width:2px; background:var(--linea)}
-.circulo:nth-child(1){--d:14px}.circulo:nth-child(2){--d:22px}.circulo:nth-child(3){--d:30px}.circulo:nth-child(4){--d:38px}.circulo:nth-child(5){--d:46px}.circulo:nth-child(6){--d:54px}.circulo:nth-child(n+7){--d:60px}
-.circulo:last-child::before{background:var(--coral)}
-@media (max-width:600px){.circulos{--col:40px}.circulo{column-gap:12px}.circulo:nth-child(n+4){--d:34px}}
-.circulo .donde{font:italic 400 18px/1.2 var(--f-texto); color:var(--coral-txt); margin:0 0 6px}
-.circulo h3{margin:0 0 10px; font-size:24px}
-.circulo p:last-child{margin-bottom:0}
-.org{display:flex; gap:10px; flex-wrap:wrap; margin-top:16px}
-.org a{font:600 15px/1 var(--f-ui); border:1.5px solid var(--negro); border-radius:999px; padding:10px 16px; text-decoration:none}
-.nosabe{background:#f3ecdd; padding:30px 28px; margin-top:28px}
-.nosabe p:last-child{margin:0}
-.profundizar{margin-top:72px}
-.profundizar h3.sub{font:italic 400 22px/1.2 var(--f-texto); color:var(--negro); margin:44px 0 4px; padding-bottom:10px; border-bottom:1px solid var(--linea)}
-.recurso{padding:24px 0; border-bottom:1px solid var(--linea)}
-.recurso:first-of-type{border-top:2px solid var(--negro)}
-.recurso .tipo{font:600 14px/1.4 var(--f-ui); color:var(--gris); margin:0 0 6px}
-.recurso h3{font:700 20px/1.3 var(--f-ui); letter-spacing:-.01em; margin:0 0 4px}
-.recurso h3 a{text-decoration:none} .recurso h3 a:hover{text-decoration:underline}
-.recurso .autor{font:500 15px/1.4 var(--f-ui); margin:0 0 10px}
-.recurso p.r{font-size:18px; margin:0}
-.orgs{margin-top:20px; display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px}
-.orgs a{display:flex; flex-direction:column; gap:12px; padding:22px 22px 20px; background:#fff; border:1px solid var(--linea); border-top:3px solid var(--oscuro); text-decoration:none; color:inherit; transition:border-color .2s}
-.orgs img{width:48px; height:48px; border-radius:50%; background:#fff; border:1px solid var(--linea); padding:9px; flex:none}
-.orgs a>div{display:flex; flex-direction:column; flex:1}
-.orgs h3{font:700 19px/1.25 var(--f-ui); margin:0 0 6px}
-.orgs p{font-size:17px; line-height:1.45; margin:0 0 14px; flex:1}
-.orgs span{font:600 14px/1 var(--f-ui); color:var(--coral-txt)}
-.orgs a:hover{border-top-color:var(--coral)}
-.orgs a:hover h4{text-decoration:underline}
-.orgs a:focus-visible{outline:3px solid var(--coral); outline-offset:2px}
-@media (max-width:560px){.orgs{grid-template-columns:1fr}}
-.buscar-orgs{display:flex; align-items:center; justify-content:space-between; gap:18px; margin-top:16px; padding:22px 24px; background:var(--oscuro); color:#fff; text-decoration:none}
-.buscar-orgs b{display:block; font:700 20px/1.25 var(--f-ui); margin-bottom:4px}
-.buscar-orgs span{display:block; font:500 16px/1.4 var(--f-ui); color:#d9e6dc}
-.buscar-orgs i{font:700 26px/1 var(--f-ui); font-style:normal; flex:none}
-.buscar-orgs:hover b{text-decoration:underline}
-.buscar-orgs:focus-visible{outline:3px solid var(--coral); outline-offset:2px}
-
-.video{position:relative; aspect-ratio:16/9; background:#000; margin:0 0 16px}
-.video iframe{position:absolute; inset:0; width:100%; height:100%; border:0}
-.recurso.lectura{display:flex; gap:20px; align-items:flex-start}
-.mini{flex:none; width:120px; height:90px; object-fit:cover; border:1px solid var(--linea); background:#fff; display:block}
-.mini.tipo-txt{display:flex; flex-direction:column; justify-content:space-between; padding:10px; font:700 13px/1.2 var(--f-ui); color:#fff; text-decoration:none}
-.mini.tipo-txt small{font:600 11px/1.2 var(--f-ui); opacity:.85}
-@media (max-width:640px){.mini{width:88px; height:68px}}
-.ayuda{font:500 16px/1.5 var(--f-ui); border-top:2px solid var(--negro); padding-top:20px; margin-top:64px}
-.ayuda b{font-weight:700}
-.ayuda p{margin:0 0 8px}
-.notas{font:400 15px/1.55 var(--f-ui); color:#3a3631; margin-top:56px; padding:28px 0 96px; border-top:1px solid var(--linea)}
-.notas h2{font-size:20px; margin-bottom:16px}
-.notas ol{padding-left:22px; margin:0}
-.notas li{margin-bottom:8px}
-@media (max-width:640px){body{font-size:18px} .nav{gap:16px; font-size:14px} .nav .nb{display:none} .barra{flex-wrap:wrap; row-gap:12px} .nav{width:100%; justify-content:space-between} figure.foto{padding:0} figure.foto figcaption{padding:0 22px} .barras{height:180px; margin-bottom:40px}}
-
-.relacionados{margin:56px 0 0; padding:22px 0 18px; border-top:2px solid var(--negro)}
-.relacionados+.indice{margin-top:28px}
-.relacionados p{margin:0 0 10px; font:italic 400 18px/1.2 var(--f-texto); color:var(--gris)}
-.relacionados ul{list-style:none; margin:0; padding:0; columns:2; column-gap:28px}
-.relacionados li{font:600 16px/1.35 var(--f-ui); padding:5px 0; break-inside:avoid}
-.relacionados a{text-decoration:none}
-.relacionados a:hover{text-decoration:underline}
-.relacionados small{font:500 13px/1 var(--f-ui); color:var(--gris)}
-@media (max-width:560px){.relacionados ul{columns:1}}
-.migas{position:sticky; top:0; z-index:40; background:rgba(251,246,236,.95); -webkit-backdrop-filter:blur(10px); backdrop-filter:blur(10px); border-bottom:1px solid var(--linea); padding:11px clamp(20px,4vw,48px)}
-.migas ol{list-style:none; margin:0; padding:0; display:flex; align-items:center; gap:8px; font:600 14px/1.3 var(--f-ui); color:var(--gris); white-space:nowrap; overflow:hidden}
-.migas li{display:flex; align-items:center; gap:8px; min-width:0}
-.migas li:not([aria-current]){flex:none}
-.migas li+li::before{content:"›"; color:var(--coral); font-weight:700}
-.migas a{color:var(--gris); text-decoration:none}
-.migas a:hover{color:var(--negro); text-decoration:underline; text-underline-offset:3px}
-.migas [aria-current]{color:var(--negro); overflow:hidden; text-overflow:ellipsis}
-.migas [aria-current] span{overflow:hidden; text-overflow:ellipsis}
-.circulo{scroll-margin-top:64px}
-.nav a{white-space:nowrap}
-@media (max-width:760px){.nav{overflow-x:auto; scrollbar-width:none; gap:18px}.nav::-webkit-scrollbar{display:none}}
-.puerta{margin:30px 0 34px; padding:20px 22px; background:#f3ecdd; border-left:4px solid var(--coral)}
-.puerta p{font:500 17px/1.5 var(--f-ui); margin:0 0 10px}
-.puerta a{font:700 16px/1.3 var(--f-ui); color:var(--coral-txt); text-underline-offset:3px}
-.puerta a i{font-style:normal}
-.puerta a:hover{color:var(--negro)}
-.puerta a[data-prep] i::after{content:"  En preparación"; font:500 13px/1 var(--f-ui); color:var(--gris)}
-</style>
+<link rel="stylesheet" href="../css/desafio.css?v=4">
 </head>
 <body>
 <header class="barra"><a class="marca" href="../#/">Minga Social</a><nav class="nav"><a href="../#/temas">Causas</a><a href="../que-puedo-hacer.html">¿Qué puedo hacer?</a><a href="../#/noticias">Noticias</a><a href="../organizaciones.html">Organizaciones</a><a href="../#/minga">¿Qué es una minga?</a><a class="nb" href="../#/buscar">Buscar</a></nav></header>
-<nav class="migas" aria-label="Estás en"><ol><li><a href="../#/temas">Causas</a></li><li><a href="../#/area/ninez">Niñez y juventud</a></li><li aria-current="page"><span>Pobreza infantil</span></li></ol></nav>
 
-<main>
-<div class="col cab">
-  <h1>Pobreza infantil</h1>
-  <p class="entrada">En Chile, la edad con más pobreza es la primera. Uno de cada cuatro niños vive en un hogar donde los ingresos no alcanzan para lo básico, casi el doble que entre los mayores de 60 años. Se nota en el plato, y también en la pieza que se comparte con toda la familia, en la mesa que falta para hacer las tareas y en la preocupación de los padres por llegar a fin de mes. Lo que se pierde en esos años cuesta recuperarlo.</p>
-  <p class="entrada">Una parte de lo que falta la puede dar alguien que no es de la familia. En Chile, niños de escuelas vulnerables que tuvieron un tutor voluntario durante unos meses habían dejado menos el colegio siete años después. Eran estudiantes con un solo día de capacitación. También puede hacerlo una jubilada, un vecino o quien sepa leer un cuento con gracia. Una tarde a la semana con un adulto que vuelve puede cambiar el camino.</p>
-  <p class="ir"><a href="#p3"><span class="ir-txt"><em>Esto me importa.</em><b>¿Qué puedo hacer?</b></span><span class="ir-flecha" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 5v14M6 13l6 6 6-6"/></svg></span></a></p>
+<main class="dos-puertas" data-color="azul">
+<div class="poster"><img src="https://images.unsplash.com/photo-1456439663599-95b042d50252?w=1800&q=72&auto=format&fit=crop" style="object-position:50% 35%" alt="Una niña de Icalma, en La Araucanía, sonríe apoyada en una cama">
+  <div class="w">
+    <nav class="migas" aria-label="Estás en"><ol><li><a href="../#/temas">Causas</a></li><li><a href="../#/area/ninez">Niñez y juventud</a></li><li aria-current="page"><span>Pobreza infantil</span></li></ol></nav>
+    <h1>Pobreza infantil</h1>
+  </div>
 </div>
 
-<figure class="foto"><img src="https://images.unsplash.com/photo-1456439663599-95b042d50252?w=1800&q=72&auto=format&fit=crop" style="object-position:50% 35%" alt="Una niña de Icalma, en La Araucanía, sonríe apoyada en una cama"><figcaption>Uno de cada cuatro niños chilenos vive en un hogar pobre. Entre los mayores de 60 años, la proporción es casi la mitad.</figcaption></figure>
-
-<div class="col">
-  <nav class="relacionados" aria-label="Desafíos relacionados"><p>Desafíos relacionados</p><ul><li><a href="primera-infancia.html">Primera infancia y crianza</a></li><li><a href="proyecto-de-vida.html">Proyecto de vida</a></li><li><a href="riesgos-adolescencia.html">Riesgos en la adolescencia</a></li><li><a href="redes-de-cuidado.html">Redes de cuidado</a></li><li><a href="fin-de-mes.html">Llegar a fin de mes</a></li><li><a href="calle-vivienda.html">Vivienda y situación de calle</a></li><li><a href="leer-comprender.html">Leer y comprender</a></li><li><a href="alimentacion.html">Alimentación y actividad física</a></li></ul></nav>
-  <nav class="indice" aria-label="En este desafío"><p>En este desafío</p><ol>
-    <li><a href="#p1">Lo que está pasando</a></li>
-    <li><a href="#p2">Por qué también es asunto tuyo</a></li>
-    <li><a href="#p3">Cómo hacerse cargo</a></li>
-    <li><a href="#p7">Organizaciones que trabajan en esto</a></li>
-    <li><a href="#p4">Lo que muestra la evidencia</a></li>
-    <li><a href="#p5">Lo que todavía no sabemos</a></li>
-    <li><a href="#p6">Para profundizar</a></li>
-  </ol></nav>
-
-  <section class="parte" id="p1">
-    <h2><span class="n">1</span>Lo que está pasando</h2>
-    <p>La pobreza se mide por hogar, y por eso casi siempre se cuenta en familias. Contada en niños, se ve distinta. Los menores de 18 años son el 22% de la población y el 32% de las personas pobres.<sup><a href="#n1">1</a></sup> Son más de un millón, y viven en todas las regiones del país.</p>
-
-    <h3>Cuántos niños viven en pobreza y dónde</h3>
-    <p>La forma de medir la pobreza cambió en enero de 2026. La línea nueva es más exigente, porque usa una canasta de alimentos más saludable y distingue a quienes pagan arriendo. Con ella, el 17,3% de las personas vive en pobreza, y la cifra no se puede comparar con las que se publicaban antes.<sup><a href="#n2">2</a></sup> En los niños es más alta: 25,7% entre los de 0 a 3 años y 24,6% entre los de 4 a 17. En las personas de 60 años y más es de 13,5%.<sup><a href="#n3">3</a></sup> Uno de cada diez niños vive en pobreza extrema.<sup><a href="#n4">4</a></sup></p>
-    <div class="grafico" role="img" aria-label="Personas en pobreza por ingresos según edad en 2024: 13,5% de 60 años y más, 18,2% de 18 a 29 años y 25,7% de 0 a 3 años">
-      <h3>Personas en pobreza según su edad</h3>
-      <div class="barras"><div><b>13,5%</b><span style="height:53%"></span><i>60 y más</i></div><div><b>18,2%</b><span style="height:71%"></span><i>18 a 29</i></div><div><b>25,7%</b><span style="height:100%"></span><i>0 a 3</i></div></div>
-      <small>Pobreza por ingresos en 2024. Encuesta Casen, Ministerio de Desarrollo Social y Familia.<sup><a href="#n3">3</a></sup></small>
+<div class="w trio">
+  <div class="resumen">
+    <p class="entrada">En Chile, la edad con más pobreza es la primera. Uno de cada cuatro niños vive en un hogar donde los ingresos no alcanzan para lo básico, casi el doble que entre los mayores de 60 años. Se nota en el plato, y también en la pieza que se comparte con toda la familia, en la mesa que falta para hacer las tareas y en la preocupación de los padres por llegar a fin de mes. Lo que se pierde en esos años cuesta recuperarlo.</p>
+    <p class="entrada">Una parte de lo que falta la puede dar alguien que no es de la familia. En Chile, niños de escuelas vulnerables que tuvieron un tutor voluntario durante unos meses habían dejado menos el colegio siete años después. Eran estudiantes con un solo día de capacitación. También puede hacerlo una jubilada, un vecino o quien sepa leer un cuento con gracia. Una tarde a la semana con un adulto que vuelve puede cambiar el camino.</p>
+    <p class="ir"><a href="#p3"><span class="ir-txt"><em>Esto me importa.</em><b>¿Qué puedo hacer?</b></span><span class="ir-flecha" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 5v14M6 13l6 6 6-6"/></svg></span></a></p>
+  </div>
+  <section class="parte tuyo" id="p2">
+    <h2>Por qué también es asunto tuyo</h2>
+    <div class="col">
+    <p>Ningún niño elige la casa en que nace. Lo que le pasa en sus primeros años depende de sus padres, y también de los demás adultos que se cruzan con él. A veces lo que falta es comida, y alguien en el barrio lo nota antes que nadie. A veces es una mesa tranquila donde estudiar, porque en la pieza duermen cinco. A veces es una voz que le lea un cuento, le pregunte qué cree que viene después y espere la respuesta. Son cosas que otra persona puede dar durante una tarde, y que un niño recuerda por años. Esos niños van al mismo consultorio que tú, esperan la micro en el mismo paradero y son compañeros de los hijos de alguien que conoces. En veinte años van a enseñar, manejar buses y cuidar enfermos, quizás a ti. Lo que cada uno haga por ellos ahora, o deje pasar, es también una decisión sobre el lugar donde todos vamos a vivir.</p>
     </div>
-    <p>Si además del ingreso se mira lo que falta en educación, salud, trabajo y vivienda, el resultado es parecido: los menores de 18 años vuelven a ser el grupo con más pobreza, con 22,5%.<sup><a href="#n5">5</a></sup></p>
-    <p>La tendencia larga es buena. Medida de la misma forma, la pobreza de los niños menores de cuatro años bajó de 48,8% en 2009 a 25,7% en 2024. La de las personas mayores bajó más rápido, y la distancia entre unos y otros creció.<sup><a href="#n6">6</a></sup></p>
-    <p>El lugar y el origen pesan. La pobreza infantil llega a 37% en La Araucanía. En el campo es de 31%, frente a 24% en las ciudades, y alcanza al 39% de los niños nacidos en otro país y al 31% de los que pertenecen a un pueblo originario.<sup><a href="#n7">7</a></sup> En dos de cada tres hogares pobres con niños, quien está a cargo es una mujer.<sup><a href="#n8">8</a></sup></p>
-    <p>En la comparación internacional, Chile está atrás. En el último informe de UNICEF sobre bienestar infantil en países de ingresos altos quedó en el lugar 37 de 37.<sup><a href="#n9">9</a></sup> Y el 38% de los niños chilenos dice preocuparse a menudo por el dinero de su familia. En Noruega, cerca del 8%.<sup><a href="#n10">10</a></sup> Los niños se dan cuenta, aunque en la casa nadie lo converse con ellos.</p>
-
-    <h3>Hambre y anemia</h3>
-    <p>La desnutrición es muy poco frecuente hoy en Chile, pero a muchas familias les falta comida en algún momento. En 2022, en el 21,7% de los hogares con niños alguien había comido menos, había comido peor o se había saltado una comida por falta de recursos. En los hogares sin niños era el 17,1%.<sup><a href="#n11">11</a></sup> En el 3,7% la situación era grave: se acabó la comida o alguien pasó un día entero sin comer. Entre los hogares pobres, la falta de comida segura llegaba al 41,3%.<sup><a href="#n12">12</a></sup></p>
-    <p>Hace cincuenta años el problema era la desnutrición. Chile la enfrentó con la leche de los consultorios, y cuando esa leche se fortificó con hierro, la anemia de los niños de 11 a 18 meses de un consultorio de Santiago bajó de 27% a 9% en un año.<sup><a href="#n13">13</a></sup> El hierro de los primeros años deja huella. Un grupo de niños de Santiago fue seguido desde guaguas, y los que habían tenido poco hierro todavía mostraban a los 21 años un control de la atención algo más débil.<sup><a href="#n14">14</a></sup></p>
-    <p>Hoy la mala alimentación tiene otra cara. En los colegios que reciben financiamiento público, el 51,7% de los estudiantes tiene sobrepeso u obesidad y el 1,3%, desnutrición.<sup><a href="#n15">15</a></sup> Más de siete millones de personas en Chile no pueden pagar una dieta sana.<sup><a href="#n16">16</a></sup> Para muchos niños, la comida más completa del día es la del colegio o el jardín, donde comen a diario cerca de dos millones de estudiantes.<sup><a href="#n17">17</a></sup></p>
-    <aside class="puerta"><p>Cuando la comida no alcanza, detrás hay un sueldo que no llega a fin de mes, deudas y, a veces, una olla común.</p><a href="fin-de-mes.html" data-desafio="fin-de-mes">Ver Llegar a fin de mes <i aria-hidden="true">›</i></a></aside>
-    <aside class="puerta"><p>El sobrepeso infantil tiene que ver con lo que se come y con cuánto se mueven los niños en la casa, el barrio y el colegio.</p><a href="alimentacion.html" data-desafio="alimentacion">Ver Alimentación y actividad física <i aria-hidden="true">›</i></a></aside>
-
-    <h3>Hacinamiento y niños en campamentos</h3>
-    <p>Uno de cada diez hogares con niños vive hacinado. Entre los hogares sin niños, casi ninguno.<sup><a href="#n18">18</a></sup> El 13% de los niños vive en una casa con más de dos personas y media por dormitorio.<sup><a href="#n19">19</a></sup> Uno de cada cuatro niños en edad de jardín infantil no tiene una cama solo para él.<sup><a href="#n20">20</a></sup></p>
-    <p>Dormir con varios adultos en la pieza es dormir menos, no tener dónde hacer las tareas y estar más cerca de las discusiones. En Francia, el hacinamiento explicaba buena parte del menor rendimiento escolar de los niños de familias numerosas.<sup><a href="#n21">21</a></sup> En Inglaterra se asoció a más problemas de conducta a los tres años, en parte por el mal dormir y el cansancio de los padres.<sup><a href="#n22">22</a></sup> En Chile el hacinamiento bajó mucho desde 2002, pero en los siete años anteriores a 2024 no se movió.<sup><a href="#n23">23</a></sup></p>
-    <p>Los campamentos son la forma más dura de este problema. El catastro 2024-2025 de TECHO-Chile contó 1.428, con 120.584 familias, la cifra más alta desde 1996. Entre 2019 y 2025, las familias que viven ahí aumentaron 156%.<sup><a href="#n24">24</a></sup></p>
-    <p>Allí crecen cerca de 84 mil niños y adolescentes.<sup><a href="#n25">25</a></sup> A un tercio de las familias el agua les llega en camión aljibe, y en tres de cada diez campamentos ha habido incendios.<sup><a href="#n26">26</a></sup> Además, 43 mil familias viven con una amenaza de desalojo.<sup><a href="#n27">27</a></sup> TECHO siguió a familias que ya habían pasado por uno en Santiago. Tres de cada cuatro no habían encontrado una solución, y las que se movieron más de una vez lo hicieron cada nueve meses en promedio.<sup><a href="#n28">28</a></sup> Para un niño, cada cambio es otra casa, otro barrio y a veces otro colegio.</p>
-    <aside class="puerta"><p>Las familias allegadas, los campamentos y la calle son partes de un mismo problema, el de no tener dónde vivir.</p><a href="calle-vivienda.html" data-desafio="calle-vivienda">Ver Vivienda y situación de calle <i aria-hidden="true">›</i></a></aside>
-
-    <h3>Lo que la pobreza deja en el desarrollo</h3>
-    <p>Cuando las dificultades son fuertes y duran, el estrés constante de la casa puede afectar el desarrollo del cerebro de un niño. Lo que más protege es una relación estable con un adulto que le responde.<sup><a href="#n29">29</a></sup></p>
-    <p>Las diferencias aparecen pronto. En un estudio de Estados Unidos, a los dos años los niños de familias con menos recursos ya llevaban seis meses de retraso en la comprensión del lenguaje.<sup><a href="#n30">30</a></sup> En Chile, una encuesta sigue a los mismos niños desde 2010. Cuando tenían entre 0 y 4 años, el 34,1% de los del quinto de menos ingresos tenía un vocabulario sobre el promedio, frente al 56,4% de los del quinto de más ingresos. En 2024, ya adolescentes, eran el 61,1% y el 82,7%. Todos avanzaron, y la distancia casi no cambió.<sup><a href="#n31">31</a></sup></p>
-    <div class="grafico" role="img" aria-label="Niños de 0 a 4 años con un vocabulario sobre el promedio en 2010: 56,4% en el quinto de hogares con más ingresos y 34,1% en el quinto con menos ingresos">
-      <h3>Niños de 0 a 4 años con un vocabulario sobre el promedio, según el ingreso de su hogar</h3>
-      <div class="barras dos"><div><b>56,4%</b><span style="height:100%"></span><i>Más ingresos</i></div><div><b>34,1%</b><span style="height:60%"></span><i>Menos ingresos</i></div></div>
-      <small>Quinto de hogares con más y con menos ingresos, 2010. Encuesta Longitudinal de Primera Infancia.<sup><a href="#n31">31</a></sup></small>
-    </div>
-    <p>Donde más falta hace, hay menos apoyo. Va a la educación parvularia el 48,5% de los niños del quinto con menos ingresos, frente al 63,4% del quinto con más.<sup><a href="#n32">32</a></sup> A los 15 años, uno de cada cuatro estudiantes de menos recursos alcanza lo básico en lectura y matemática. Entre los de más recursos, dos de cada tres.<sup><a href="#n33">33</a></sup> La OCDE calculó que en Chile una familia del 10% más pobre tardaría seis generaciones en llegar al ingreso promedio.<sup><a href="#n34">34</a></sup></p>
-    <aside class="puerta"><p>Conversar, jugar y leer con un niño en sus primeros años es la base de lo que viene después.</p><a href="primera-infancia.html" data-desafio="primera-infancia">Ver Primera infancia y crianza <i aria-hidden="true">›</i></a></aside>
   </section>
 </div>
 
-<section class="parte tuyo" id="p2">
-  <div class="col">
-    <h2><span class="n">2</span>Por qué también es asunto tuyo</h2>
-    <p>Ningún niño elige la casa en que nace. Lo que le pasa en sus primeros años depende de sus padres, y también de los demás adultos que se cruzan con él. A veces lo que falta es comida, y alguien en el barrio lo nota antes que nadie. A veces es una mesa tranquila donde estudiar, porque en la pieza duermen cinco. A veces es una voz que le lea un cuento, le pregunte qué cree que viene después y espere la respuesta. Son cosas que otra persona puede dar durante una tarde, y que un niño recuerda por años. Esos niños van al mismo consultorio que tú, esperan la micro en el mismo paradero y son compañeros de los hijos de alguien que conoces. En veinte años van a enseñar, manejar buses y cuidar enfermos, quizás a ti. Lo que cada uno haga por ellos ahora, o deje pasar, es también una decisión sobre el lugar donde todos vamos a vivir.</p>
-  </div>
-</section>
+<nav class="puertas w" aria-label="Las dos partes de este desafío">
+  <a href="#p3"><b>Lo que puedes hacer tú</b><span>Dos acciones y las organizaciones que ya trabajan en esto. 4 minutos de lectura.</span></a>
+  <a href="#p1"><b>El desafío en profundidad</b><span>Lo que está pasando, la evidencia y dónde seguir leyendo. 9 minutos de lectura.</span></a>
+</nav>
 
-<div class="col">
-  <section class="parte" id="p3">
-    <h2><span class="n">3</span>Cómo hacerse cargo</h2>
-    <p>Una persona sola no saca a una familia de la pobreza. Sí puede cambiar algo muy concreto para un niño. Aquí hay dos formas con estudios detrás. La primera es para los más pequeños, antes de que entren al colegio, y sirve para que escuchen y digan más palabras. La segunda es para los que ya están en la sala de clases y se están quedando atrás. Las dos piden lo mismo: volver cada semana.</p>
-    <div class="circulos">
+<div id="parte1">
+  <section class="parte w" id="p3">
+    <div class="cabeza"><h2>Cómo hacerse cargo</h2><div><p>Una persona sola no saca a una familia de la pobreza. Sí puede cambiar algo muy concreto para un niño. Aquí hay dos formas con estudios detrás. La primera es para los más pequeños, antes de que entren al colegio, y sirve para que escuchen y digan más palabras. La segunda es para los que ya están en la sala de clases y se están quedando atrás. Las dos piden lo mismo: volver cada semana.</p></div></div>
+    <div class="circulos par">
       <div class="circulo" id="hacer-1">
         <p class="donde">Una vez a la semana, cerca de tu casa</p>
         <h3>Leerles a niños pequeños en el consultorio o el jardín de un barrio vulnerable</h3>
-        <p>Los niños aprenden más palabras cuando el adulto que lee también pregunta, los deja contar y relaciona la historia con su vida.<sup><a href="#n35">35</a></sup> El efecto es modesto y depende de la constancia: con pocas sesiones casi no se nota.<sup><a href="#n36">36</a></sup> En dos consultas pediátricas de Nueva York, voluntarios leían en la sala de espera y cada niño se llevaba un libro. Las familias que participaron leían más en la casa, y sus hijos conocían más palabras.<sup><a href="#n37">37</a></sup></p>
-        <p>En Chile no encontramos un programa abierto como ese, así que hay que proponerlo. Pide hora con la directora del jardín o con el encargado de participación del consultorio, y ofrece algo simple: el mismo día, la misma hora, treinta minutos. Lleva pocos libros, con dibujos grandes. Lee lento, muestra las imágenes y pregunta «¿qué crees que va a pasar?». Si la mamá o el papá está al lado, pásale el libro, porque lo que más dura es que sigan en la casa. Pregunta también en la biblioteca pública: varias tienen un espacio para niños de 0 a 4 años y pueden prestar libros o sumar voluntarios.<sup><a href="#n38">38</a></sup></p>
-        <p>Si prefieres entrar a algo que ya funciona, la Fundación Giracuentos lee a niños hospitalizados en el Calvo Mackenna y el Roberto del Río.<sup><a href="#n39">39</a></sup> En cualquier lugar te pedirán un certificado de antecedentes. Nunca te quedes a solas con un niño ni lo fotografíes.</p>
+        <p>Los niños aprenden más palabras cuando el adulto que lee también pregunta, los deja contar y relaciona la historia con su vida.<sup><a href="#n1">1</a></sup> El efecto es modesto y depende de la constancia: con pocas sesiones casi no se nota.<sup><a href="#n2">2</a></sup> En dos consultas pediátricas de Nueva York, voluntarios leían en la sala de espera y cada niño se llevaba un libro. Las familias que participaron leían más en la casa, y sus hijos conocían más palabras.<sup><a href="#n3">3</a></sup></p>
+        <details><summary>Cómo hacerlo, paso a paso</summary>
+        <p>En Chile no encontramos un programa abierto como ese, así que hay que proponerlo. Pide hora con la directora del jardín o con el encargado de participación del consultorio, y ofrece algo simple: el mismo día, la misma hora, treinta minutos. Lleva pocos libros, con dibujos grandes. Lee lento, muestra las imágenes y pregunta «¿qué crees que va a pasar?». Si la mamá o el papá está al lado, pásale el libro, porque lo que más dura es que sigan en la casa. Pregunta también en la biblioteca pública: varias tienen un espacio para niños de 0 a 4 años y pueden prestar libros o sumar voluntarios.<sup><a href="#n4">4</a></sup></p>
+        <p>Si prefieres entrar a algo que ya funciona, la Fundación Giracuentos lee a niños hospitalizados en el Calvo Mackenna y el Roberto del Río.<sup><a href="#n5">5</a></sup> En cualquier lugar te pedirán un certificado de antecedentes. Nunca te quedes a solas con un niño ni lo fotografíes.</p>
+        </details>
       </div>
       <div class="circulo" id="hacer-2">
         <p class="donde">Con regularidad, durante al menos unos meses</p>
         <h3>Hacer tutorías a niños de un colegio de un barrio vulnerable</h3>
-        <p>Las tutorías están entre lo que mejor funciona en educación, sobre todo en los primeros cursos y con varias sesiones por semana.<sup><a href="#n40">40</a></sup> No hace falta ser profesor: en 21 ensayos, los niños con un tutor voluntario leyeron y escribieron mejor que sus compañeros.<sup><a href="#n41">41</a></sup> En Chile, voluntarios universitarios hicieron tutorías de lectura en 45 escuelas. La lectura mejoró poco al principio, y siete años después esos niños habían dejado menos el colegio. Avanzaron más los que se llevaban mejor con su tutor.<sup><a href="#n42">42</a></sup></p>
-        <p>Puedes empezar desde tu casa. La Fundación Letra Libre enseña a leer a niños de los primeros cursos, en línea, con una hora a la semana durante tres meses. Entrega el material y la capacitación.<sup><a href="#n43">43</a></sup> Conectado Aprendo hace lo mismo en lenguaje y matemática, con dos sesiones a la semana durante dos meses.<sup><a href="#n44">44</a></sup> Si prefieres hacerlo en persona, en el verano Leer es Poderoso reúne a niños en talleres de lectura, y en algunas comunas los tutores son personas mayores.<sup><a href="#n45">45</a></sup> También puedes ofrecerte al colegio más cercano, por medio de su dirección o de la encargada de biblioteca.</p>
-        <p>Antes de decir que sí, revisa tu calendario. Llega a la hora, aprende qué le gusta y celebra lo que logra. Si un día no puedes, avísale tú. Un vínculo que se corta antes de tiempo puede dejar a un niño peor que al comienzo,<sup><a href="#n46">46</a></sup> así que es mejor un compromiso corto que se cumple que uno largo a medias.</p>
+        <p>Las tutorías están entre lo que mejor funciona en educación, sobre todo en los primeros cursos y con varias sesiones por semana.<sup><a href="#n6">6</a></sup> No hace falta ser profesor: en 21 ensayos, los niños con un tutor voluntario leyeron y escribieron mejor que sus compañeros.<sup><a href="#n7">7</a></sup> En Chile, voluntarios universitarios hicieron tutorías de lectura en 45 escuelas. La lectura mejoró poco al principio, y siete años después esos niños habían dejado menos el colegio. Avanzaron más los que se llevaban mejor con su tutor.<sup><a href="#n8">8</a></sup></p>
+        <details><summary>Cómo hacerlo, paso a paso</summary>
+        <p>Puedes empezar desde tu casa. La Fundación Letra Libre enseña a leer a niños de los primeros cursos, en línea, con una hora a la semana durante tres meses. Entrega el material y la capacitación.<sup><a href="#n9">9</a></sup> Conectado Aprendo hace lo mismo en lenguaje y matemática, con dos sesiones a la semana durante dos meses.<sup><a href="#n10">10</a></sup> Si prefieres hacerlo en persona, en el verano Leer es Poderoso reúne a niños en talleres de lectura, y en algunas comunas los tutores son personas mayores.<sup><a href="#n11">11</a></sup> También puedes ofrecerte al colegio más cercano, por medio de su dirección o de la encargada de biblioteca.</p>
+        <p>Antes de decir que sí, revisa tu calendario. Llega a la hora, aprende qué le gusta y celebra lo que logra. Si un día no puedes, avísale tú. Un vínculo que se corta antes de tiempo puede dejar a un niño peor que al comienzo,<sup><a href="#n12">12</a></sup> así que es mejor un compromiso corto que se cumple que uno largo a medias.</p>
+        </details>
       </div>
     </div>
   </section>
 
-  <section class="parte" id="p7">
-    <h2><span class="n">4</span>Organizaciones que trabajan en esto</h2>
-    <p>Hay personas que ya están trabajando en esto. Conoce lo que hacen y, si quieres hacer más, súmate.</p>
+  <section class="parte banda arena" id="p7"><div class="w">
+    <div class="cabeza"><h2>Organizaciones que trabajan en esto</h2><p>Hay personas que ya están trabajando en esto. Conoce lo que hacen y, si quieres hacer más, súmate.</p></div>
     <div class="orgs">
       <a href="https://cl.techo.org"><img src="https://www.google.com/s2/favicons?domain=cl.techo.org&sz=64" alt=""><div><h3>TECHO-Chile</h3><p>Trabaja con las familias de los campamentos en vivienda, organización comunitaria e inclusión. Recibe voluntarios jóvenes y socios.</p><span>cl.techo.org</span></div></a>
       <a href="https://www.hogardecristo.cl"><img src="https://www.google.com/s2/favicons?domain=hogardecristo.cl&sz=64" alt=""><div><h3>Hogar de Cristo</h3><p>Salas cuna y jardines infantiles en barrios pobres, residencias de protección y programas de reingreso escolar. Recibe voluntarios y donaciones.</p><span>hogardecristo.cl</span></div></a>
@@ -274,105 +77,158 @@ blockquote footer{font:500 14px/1.45 var(--f-ui); color:var(--gris)}
       <a href="https://fundacioncrecercontodos.cl"><img src="https://www.google.com/s2/favicons?domain=fundacioncrecercontodos.cl&sz=64" alt=""><div><h3>Fundación Crecer con Todos</h3><p>Programa de lectura y escritura en escuelas vulnerables desde 1° básico. Se apoya con donaciones y alianzas.</p><span>fundacioncrecercontodos.cl</span></div></a>
     </div>
     <a class="buscar-orgs" href="../organizaciones.html?area=ninez&amp;desde=pobreza-infantil"><div><b>Busca organizaciones cerca de ti</b><span>Más de 17 mil organizaciones de todo Chile, por región, comuna y causa.</span></div><i aria-hidden="true">›</i></a>
+  </div></section>
+  <a class="sigue" href="#p1"><div class="w"><b>El desafío en profundidad</b><span>Lo que está pasando, la evidencia y dónde seguir leyendo. 9 minutos de lectura.</span></div></a>
+</div>
+
+<div id="parte2">
+  <section class="parte w" id="p1">
+    <h2>Lo que está pasando</h2>
+    <div class="fila uno"><div class="lee">
+    <p>La pobreza se mide por hogar, y por eso casi siempre se cuenta en familias. Contada en niños, se ve distinta. Los menores de 18 años son el 22% de la población y el 32% de las personas pobres.<sup><a href="#n13">13</a></sup> Son más de un millón, y viven en todas las regiones del país.</p>
+    </div><div class="lado"><div class="cien" role="img" aria-label="32 de cada 100"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    <p class="cien-t">Los menores de 18 años son el 32% de las personas pobres y el 22% de la población.<sup><a href="#n13">13</a></sup></p></div></div>
+    <details class="cap"><summary><h3>Cuántos niños viven en pobreza y dónde</h3><p>El 25,7% de los niños de 0 a 3 años vive en pobreza.</p><b>25,7%</b></summary>
+      <div class="fila"><div class="lee">
+        <p>La forma de medir la pobreza cambió en enero de 2026. La línea nueva es más exigente, porque usa una canasta de alimentos más saludable y distingue a quienes pagan arriendo. Con ella, el 17,3% de las personas vive en pobreza, y la cifra no se puede comparar con las que se publicaban antes.<sup><a href="#n14">14</a></sup> En los niños es más alta: 25,7% entre los de 0 a 3 años y 24,6% entre los de 4 a 17. En las personas de 60 años y más es de 13,5%.<sup><a href="#n15">15</a></sup> Uno de cada diez niños vive en pobreza extrema.<sup><a href="#n16">16</a></sup></p>
+    
+    <p>Si además del ingreso se mira lo que falta en educación, salud, trabajo y vivienda, el resultado es parecido: los menores de 18 años vuelven a ser el grupo con más pobreza, con 22,5%.<sup><a href="#n17">17</a></sup></p>
+    <p>La tendencia larga es buena. Medida de la misma forma, la pobreza de los niños menores de cuatro años bajó de 48,8% en 2009 a 25,7% en 2024. La de las personas mayores bajó más rápido, y la distancia entre unos y otros creció.<sup><a href="#n18">18</a></sup></p>
+    <p>El lugar y el origen pesan. La pobreza infantil llega a 37% en La Araucanía. En el campo es de 31%, frente a 24% en las ciudades, y alcanza al 39% de los niños nacidos en otro país y al 31% de los que pertenecen a un pueblo originario.<sup><a href="#n19">19</a></sup> En dos de cada tres hogares pobres con niños, quien está a cargo es una mujer.<sup><a href="#n20">20</a></sup></p>
+    <p>En la comparación internacional, Chile está atrás. En el último informe de UNICEF sobre bienestar infantil en países de ingresos altos quedó en el lugar 37 de 37.<sup><a href="#n21">21</a></sup> Y el 38% de los niños chilenos dice preocuparse a menudo por el dinero de su familia. En Noruega, cerca del 8%.<sup><a href="#n22">22</a></sup> Los niños se dan cuenta, aunque en la casa nadie lo converse con ellos.</p>
+      </div><div class="lado"><div class="grafico" role="img" aria-label="Personas en pobreza por ingresos según edad en 2024: 13,5% de 60 años y más, 18,2% de 18 a 29 años y 25,7% de 0 a 3 años">
+      <h3>Personas en pobreza según su edad</h3>
+      <div class="barras"><div style="--v:53"><b>13,5%</b><span></span><i>60 y más</i></div><div style="--v:71"><b>18,2%</b><span></span><i>18 a 29</i></div><div style="--v:100"><b>25,7%</b><span></span><i>0 a 3</i></div></div>
+      <small>Pobreza por ingresos en 2024. Encuesta Casen, Ministerio de Desarrollo Social y Familia.<sup><a href="#n15">15</a></sup></small>
+    </div></div></div>
+    </details>
+    <details class="cap"><summary><h3>Hambre y anemia</h3><p>En el 21,7% de los hogares con niños alguien comió menos o peor por falta de recursos.</p><b>21,7%</b></summary>
+      <div class="fila"><div class="lee">
+        <p>La desnutrición es muy poco frecuente hoy en Chile, pero a muchas familias les falta comida en algún momento. En 2022, en el 21,7% de los hogares con niños alguien había comido menos, había comido peor o se había saltado una comida por falta de recursos. En los hogares sin niños era el 17,1%.<sup><a href="#n23">23</a></sup> En el 3,7% la situación era grave: se acabó la comida o alguien pasó un día entero sin comer. Entre los hogares pobres, la falta de comida segura llegaba al 41,3%.<sup><a href="#n24">24</a></sup></p>
+    <p>Hace cincuenta años el problema era la desnutrición. Chile la enfrentó con la leche de los consultorios, y cuando esa leche se fortificó con hierro, la anemia de los niños de 11 a 18 meses de un consultorio de Santiago bajó de 27% a 9% en un año.<sup><a href="#n25">25</a></sup> El hierro de los primeros años deja huella. Un grupo de niños de Santiago fue seguido desde guaguas, y los que habían tenido poco hierro todavía mostraban a los 21 años un control de la atención algo más débil.<sup><a href="#n26">26</a></sup></p>
+    <p>Hoy la mala alimentación tiene otra cara. En los colegios que reciben financiamiento público, el 51,7% de los estudiantes tiene sobrepeso u obesidad y el 1,3%, desnutrición.<sup><a href="#n27">27</a></sup> Más de siete millones de personas en Chile no pueden pagar una dieta sana.<sup><a href="#n28">28</a></sup> Para muchos niños, la comida más completa del día es la del colegio o el jardín, donde comen a diario cerca de dos millones de estudiantes.<sup><a href="#n29">29</a></sup></p>
+      </div><div class="lado"><div class="grafico" role="img" aria-label="Hogares donde alguien comió menos o peor por falta de recursos, 2022: Sin niños, 17,1%, Con niños, 21,7%"><h3>Hogares donde alguien comió menos o peor por falta de recursos, 2022</h3><div class="barras"><div style="--v:79"><b>17,1%</b><span></span><i>Sin niños</i></div><div style="--v:100"><b>21,7%</b><span></span><i>Con niños</i></div></div><small>Ministerio de Desarrollo Social y Familia.<sup><a href="#n23">23</a></sup></small></div>
+        <aside class="puerta"><p>Cuando la comida no alcanza, detrás hay un sueldo que no llega a fin de mes, deudas y, a veces, una olla común.</p><a href="fin-de-mes.html" data-desafio="fin-de-mes">Ver Llegar a fin de mes <i aria-hidden="true">›</i></a></aside>
+        <aside class="puerta"><p>El sobrepeso infantil tiene que ver con lo que se come y con cuánto se mueven los niños en la casa, el barrio y el colegio.</p><a href="alimentacion.html" data-desafio="alimentacion">Ver Alimentación y actividad física <i aria-hidden="true">›</i></a></aside></div></div>
+    </details>
+    <details class="cap"><summary><h3>Hacinamiento y niños en campamentos</h3><p>Uno de cada diez hogares con niños vive hacinado.</p><b>1 de 10</b></summary>
+      <div class="fila"><div class="lee">
+        <p>Uno de cada diez hogares con niños vive hacinado. Entre los hogares sin niños, casi ninguno.<sup><a href="#n30">30</a></sup> El 13% de los niños vive en una casa con más de dos personas y media por dormitorio.<sup><a href="#n31">31</a></sup> Uno de cada cuatro niños en edad de jardín infantil no tiene una cama solo para él.<sup><a href="#n32">32</a></sup></p>
+    <p>Dormir con varios adultos en la pieza es dormir menos, no tener dónde hacer las tareas y estar más cerca de las discusiones. En Francia, el hacinamiento explicaba buena parte del menor rendimiento escolar de los niños de familias numerosas.<sup><a href="#n33">33</a></sup> En Inglaterra se asoció a más problemas de conducta a los tres años, en parte por el mal dormir y el cansancio de los padres.<sup><a href="#n34">34</a></sup> En Chile el hacinamiento bajó mucho desde 2002, pero en los siete años anteriores a 2024 no se movió.<sup><a href="#n35">35</a></sup></p>
+    <p>Los campamentos son la forma más dura de este problema. El catastro 2024-2025 de TECHO-Chile contó 1.428, con 120.584 familias, la cifra más alta desde 1996. Entre 2019 y 2025, las familias que viven ahí aumentaron 156%.<sup><a href="#n36">36</a></sup></p>
+    <p>Allí crecen cerca de 84 mil niños y adolescentes.<sup><a href="#n37">37</a></sup> A un tercio de las familias el agua les llega en camión aljibe, y en tres de cada diez campamentos ha habido incendios.<sup><a href="#n38">38</a></sup> Además, 43 mil familias viven con una amenaza de desalojo.<sup><a href="#n39">39</a></sup> TECHO siguió a familias que ya habían pasado por uno en Santiago. Tres de cada cuatro no habían encontrado una solución, y las que se movieron más de una vez lo hicieron cada nueve meses en promedio.<sup><a href="#n40">40</a></sup> Para un niño, cada cambio es otra casa, otro barrio y a veces otro colegio.</p>
+      </div><div class="lado"><aside class="puerta"><p>Las familias allegadas, los campamentos y la calle son partes de un mismo problema, el de no tener dónde vivir.</p><a href="calle-vivienda.html" data-desafio="calle-vivienda">Ver Vivienda y situación de calle <i aria-hidden="true">›</i></a></aside></div></div>
+    </details>
+    <details class="cap"><summary><h3>Lo que la pobreza deja en el desarrollo</h3><p>Va a la educación parvularia el 48,5% de los niños del quinto de hogares con menos ingresos.</p><b>48,5%</b></summary>
+      <div class="fila"><div class="lee">
+        <p>Cuando las dificultades son fuertes y duran, el estrés constante de la casa puede afectar el desarrollo del cerebro de un niño. Lo que más protege es una relación estable con un adulto que le responde.<sup><a href="#n41">41</a></sup></p>
+    <p>Las diferencias aparecen pronto. En un estudio de Estados Unidos, a los dos años los niños de familias con menos recursos ya llevaban seis meses de retraso en la comprensión del lenguaje.<sup><a href="#n42">42</a></sup> En Chile, una encuesta sigue a los mismos niños desde 2010. Cuando tenían entre 0 y 4 años, el 34,1% de los del quinto de menos ingresos tenía un vocabulario sobre el promedio, frente al 56,4% de los del quinto de más ingresos. En 2024, ya adolescentes, eran el 61,1% y el 82,7%. Todos avanzaron, y la distancia casi no cambió.<sup><a href="#n43">43</a></sup></p>
+    
+    <p>Donde más falta hace, hay menos apoyo. Va a la educación parvularia el 48,5% de los niños del quinto con menos ingresos, frente al 63,4% del quinto con más.<sup><a href="#n44">44</a></sup> A los 15 años, uno de cada cuatro estudiantes de menos recursos alcanza lo básico en lectura y matemática. Entre los de más recursos, dos de cada tres.<sup><a href="#n45">45</a></sup> La OCDE calculó que en Chile una familia del 10% más pobre tardaría seis generaciones en llegar al ingreso promedio.<sup><a href="#n46">46</a></sup></p>
+      </div><div class="lado"><div class="grafico" role="img" aria-label="Niños de 0 a 4 años con un vocabulario sobre el promedio en 2010: 56,4% en el quinto de hogares con más ingresos y 34,1% en el quinto con menos ingresos">
+      <h3>Niños de 0 a 4 años con un vocabulario sobre el promedio, según el ingreso de su hogar</h3>
+      <div class="barras dos"><div style="--v:100"><b>56,4%</b><span></span><i>Más ingresos</i></div><div style="--v:60"><b>34,1%</b><span></span><i>Menos ingresos</i></div></div>
+      <small>Quinto de hogares con más y con menos ingresos, 2010. Encuesta Longitudinal de Primera Infancia.<sup><a href="#n43">43</a></sup></small>
+    </div>
+        <aside class="puerta"><p>Conversar, jugar y leer con un niño en sus primeros años es la base de lo que viene después.</p><a href="primera-infancia.html" data-desafio="primera-infancia">Ver Primera infancia y crianza <i aria-hidden="true">›</i></a></aside></div></div>
+    </details>
   </section>
 
-  <div class="ayuda">
-    <p><b>Para saber qué apoyos le corresponden a una familia:</b> ChileAtiende, 101; orientación del Registro Social de Hogares, 800 104 777; o la Oficina Local de la Niñez de tu comuna. <b>Si un niño está siendo vulnerado en sus derechos:</b> Fono Niños de Carabineros, 147.</p>
-  </div>
-
-  <section class="parte" id="p4">
-    <h2><span class="n">5</span>Lo que muestra la evidencia</h2>
-    <h3>Leer en voz alta ayuda, con efectos modestos</h3>
-    <p>La revisión más exigente encontró que leerles a los niños mejora su lenguaje menos de lo que se creía. Comparado con otra actividad junto a un adulto, el efecto casi desaparece.<sup><a href="#n47">47</a></sup> Eso apunta a que lo valioso es el tiempo de conversación, y el libro es una buena forma de provocarlo.</p>
-    <h3>Funciona mejor cuando se suma la familia</h3>
-    <p>En 19 ensayos, enseñar a los padres a compartir un libro mejoró mucho su manera de leer con los niños y algo el lenguaje de ellos.<sup><a href="#n48">48</a></sup> En un barrio informal de Sudáfrica, ocho semanas de talleres para madres de niños de poco más de un año bastaron para que entendieran más palabras y se concentraran por más tiempo.<sup><a href="#n49">49</a></sup></p>
-    <h3>La sala de espera es un buen lugar para empezar</h3>
-    <p>En las consultas de Nueva York que leían en la sala de espera, las familias sumaban un día más de lectura por semana. No fue un estudio con grupos al azar, y nadie ha medido por separado cuánto aporta el voluntario.<sup><a href="#n50">50</a></sup></p>
-    <h3>Las tutorías son de lo más probado en educación</h3>
-    <p>Una revisión de decenas de ensayos encontró mejoras claras en lectura y matemática. Los tutores voluntarios logran menos que los profesores, y aun así logran.<sup><a href="#n51">51</a></sup> En el estudio chileno, los voluntarios tuvieron un solo día de capacitación. Entre los niños con más riesgo de dejar el colegio, el abandono bajó 3,7 puntos.<sup><a href="#n52">52</a></sup></p>
-    <h3>Acompañar un trámite sirve más que informarlo</h3>
-    <p>En Estados Unidos, el 6% de los adultos mayores que podían pedir ayuda para comprar alimentos la pidió por su cuenta. Lo hizo el 11% de los que recibieron información y el 18% de los que además tuvieron a alguien que los ayudó.<sup><a href="#n53">53</a></sup> En Chile, las visitas de un profesional a la casa aumentaron las familias que cobraban un subsidio al que ya tenían derecho.<sup><a href="#n54">54</a></sup></p>
-    <h3>El ingreso importa y no lo resuelve todo</h3>
-    <p>Un experimento en Estados Unidos entregó dinero cada mes a madres pobres desde el nacimiento de sus hijos. A los cuatro años no encontró diferencias en el lenguaje ni en la conducta de los niños.<sup><a href="#n55">55</a></sup> Un estudio de más largo plazo sí las encontró: los hijos hombres de madres que recibieron una pensión hace un siglo vivieron más y estudiaron más.<sup><a href="#n56">56</a></sup></p>
-    <h3>Una casa mejor cambia la vida diaria</h3>
-    <p>Las viviendas de emergencia de TECHO mejoraron la satisfacción de las familias, y la salud de los niños en dos de los tres países estudiados.<sup><a href="#n57">57</a></sup> En Estados Unidos, los niños que se mudaron a un barrio con menos pobreza antes de los 13 años ganaban de adultos 31% más.<sup><a href="#n58">58</a></sup></p>
-    <h3>Las ollas comunes alivian la urgencia</h3>
-    <p>Los bancos de alimentos ayudan en el momento. Por sí solos no resuelven la falta de comida, sobre todo cuando entregan poca fruta, verdura y lácteos.<sup><a href="#n59">59</a></sup></p>
+  <section class="parte w" id="p4">
+    <h2>Lo que muestra la evidencia</h2>
+    <div class="evc">
+      <details><summary><h3>Leer en voz alta ayuda, con efectos modestos</h3></summary><p>La revisión más exigente encontró que leerles a los niños mejora su lenguaje menos de lo que se creía. Comparado con otra actividad junto a un adulto, el efecto casi desaparece.<sup><a href="#n47">47</a></sup> Eso apunta a que lo valioso es el tiempo de conversación, y el libro es una buena forma de provocarlo.</p></details>
+      <details><summary><h3>Funciona mejor cuando se suma la familia</h3></summary><p>En 19 ensayos, enseñar a los padres a compartir un libro mejoró mucho su manera de leer con los niños y algo el lenguaje de ellos.<sup><a href="#n48">48</a></sup> En un barrio informal de Sudáfrica, ocho semanas de talleres para madres de niños de poco más de un año bastaron para que entendieran más palabras y se concentraran por más tiempo.<sup><a href="#n49">49</a></sup></p></details>
+      <details><summary><h3>La sala de espera es un buen lugar para empezar</h3></summary><p>En las consultas de Nueva York que leían en la sala de espera, las familias sumaban un día más de lectura por semana. No fue un estudio con grupos al azar, y nadie ha medido por separado cuánto aporta el voluntario.<sup><a href="#n50">50</a></sup></p></details>
+      <details><summary><h3>Las tutorías son de lo más probado en educación</h3></summary><p>Una revisión de decenas de ensayos encontró mejoras claras en lectura y matemática. Los tutores voluntarios logran menos que los profesores, y aun así logran.<sup><a href="#n51">51</a></sup> En el estudio chileno, los voluntarios tuvieron un solo día de capacitación. Entre los niños con más riesgo de dejar el colegio, el abandono bajó 3,7 puntos.<sup><a href="#n52">52</a></sup></p></details>
+      <details><summary><h3>Acompañar un trámite sirve más que informarlo</h3></summary><p>En Estados Unidos, el 6% de los adultos mayores que podían pedir ayuda para comprar alimentos la pidió por su cuenta. Lo hizo el 11% de los que recibieron información y el 18% de los que además tuvieron a alguien que los ayudó.<sup><a href="#n53">53</a></sup> En Chile, las visitas de un profesional a la casa aumentaron las familias que cobraban un subsidio al que ya tenían derecho.<sup><a href="#n54">54</a></sup></p></details>
+      <details><summary><h3>El ingreso importa y no lo resuelve todo</h3></summary><p>Un experimento en Estados Unidos entregó dinero cada mes a madres pobres desde el nacimiento de sus hijos. A los cuatro años no encontró diferencias en el lenguaje ni en la conducta de los niños.<sup><a href="#n55">55</a></sup> Un estudio de más largo plazo sí las encontró: los hijos hombres de madres que recibieron una pensión hace un siglo vivieron más y estudiaron más.<sup><a href="#n56">56</a></sup></p></details>
+      <details><summary><h3>Una casa mejor cambia la vida diaria</h3></summary><p>Las viviendas de emergencia de TECHO mejoraron la satisfacción de las familias, y la salud de los niños en dos de los tres países estudiados.<sup><a href="#n57">57</a></sup> En Estados Unidos, los niños que se mudaron a un barrio con menos pobreza antes de los 13 años ganaban de adultos 31% más.<sup><a href="#n58">58</a></sup></p></details>
+      <details><summary><h3>Las ollas comunes alivian la urgencia</h3></summary><p>Los bancos de alimentos ayudan en el momento. Por sí solos no resuelven la falta de comida, sobre todo cuando entregan poca fruta, verdura y lácteos.<sup><a href="#n59">59</a></sup></p></details>
+    </div>
   </section>
 
-  <section class="parte" id="p5">
-    <h2><span class="n">6</span>Lo que todavía no sabemos</h2>
+  <div class="w resto">
+  <section class="parte" id="p5"><details class="cap"><summary><h2>Lo que todavía no sabemos</h2><p>Chile no tiene una medición nacional reciente de anemia en niños pequeños.</p></summary><div class="cols">
     <p>Chile no tiene una medición nacional reciente de anemia en niños pequeños. El dato más citado viene de un consultorio de Santiago y tiene más de veinte años.</p>
     <p>La encuesta que mide la falta de comida es de 2022 y le pregunta a un adulto por todo el hogar. No dice si fueron los niños los que dejaron de comer. Tampoco encontramos cifras de 2024 sobre cuántos niños viven hacinados.</p>
     <p>Lo que se sabe de los niños en campamentos viene casi por completo del catastro de TECHO-Chile, que cuenta familias y viviendas. Hay muy poco sobre su salud, su asistencia al colegio o lo que les pasa después de un desalojo.</p>
     <p>No existe en Chile una evaluación de voluntarios que lean en jardines o consultorios. Y las fundaciones que hacen tutorías en línea publican cuántos niños atienden, pero no encontramos estudios independientes que comparen a esos niños con otros parecidos.</p>
     <div class="nosabe"><p>Hay suficiente para empezar. Las tutorías tienen decenas de ensayos detrás y uno se hizo en Chile, con voluntarios. Leer con un niño y dejarlo hablar suma palabras cuando se hace seguido. Ninguna de las dos cosas necesita esperar una nueva encuesta. Necesitan a alguien que llegue el martes, y también el martes siguiente.</p></div>
-  </section>
-
-  <section class="parte profundizar" id="p6">
-    <h2>Para profundizar</h2>
-    <h3 class="sub">Charlas</h3>
+  </div></details></section>
+  <section class="parte profundizar" id="p6"><details class="cap"><summary><h2>Para profundizar</h2><p>Charlas, libros y guías.</p></summary><div class="rec">
+    <div><h3 class="sub">Charlas</h3><div class="recs">
     <div class="recurso"><div class="video"><iframe src="https://embed.ted.com/talks/lang/es/kimberly_noble_how_does_income_affect_childhood_brain_development" title="Charla TED" loading="lazy" allow="autoplay; fullscreen; encrypted-media" allowfullscreen></iframe></div><p class="tipo">TED · 12 min · subtítulos en español</p><h3><a href="https://www.ted.com/talks/kimberly_noble_how_does_income_affect_childhood_brain_development">¿Cómo afectan los ingresos al desarrollo cerebral de los niños?</a></h3><p class="autor">Kimberly Noble</p><p class="r">Una neurocientífica cuenta qué se sabe de la relación entre el ingreso de la familia y el cerebro de los niños, y presenta el experimento cuyos resultados resumimos más arriba. Ayuda a entender por qué los primeros años importan tanto.</p></div>
     <div class="recurso"><div class="video"><iframe src="https://www.youtube.com/embed/VVGUDN-iBt8" title="Un esfuerzo colectivo para promover la lectoescritura en Chile" loading="lazy" allow="autoplay; fullscreen; encrypted-media" allowfullscreen></iframe></div><p class="tipo">TVN y Canal 24 Horas · 10 min · en español</p><h3><a href="https://www.youtube.com/watch?v=VVGUDN-iBt8">Un esfuerzo colectivo para promover la lectoescritura en Chile</a></h3><p class="autor">Fundación Letra Libre, en ¿Cuál es tu huella?</p><p class="r">Muestra cómo trabajan los tutores voluntarios que enseñan a leer en línea. Míralo si estás pensando en ofrecerte y no sabes si vas a poder, porque los tutores no son profesores.</p></div>
     <div class="recurso"><div class="video"><iframe src="https://www.youtube.com/embed/3T2v8M8Gzo4" title="Pobreza infantil en Chile, radiografía y desafíos pendientes" loading="lazy" allow="autoplay; fullscreen; encrypted-media" allowfullscreen></iframe></div><p class="tipo">CNN Chile · 13 min · en español</p><h3><a href="https://www.youtube.com/watch?v=3T2v8M8Gzo4">Pobreza infantil en Chile, radiografía y desafíos pendientes</a></h3><p class="autor">Paloma del Villar, Observatorio Niñez de Fundación Colunga</p><p class="r">Una especialista explica con calma las cifras de la medición de 2026. Sirve para ponerse al día antes de conversar el tema con otros.</p></div>
     <div class="recurso"><div class="video"><iframe src="https://www.youtube.com/embed/6Hn1xub6kTw" title="Cifra histórica de campamentos en Chile" loading="lazy" allow="autoplay; fullscreen; encrypted-media" allowfullscreen></iframe></div><p class="tipo">24 Horas, TVN · 10 min · en español</p><h3><a href="https://www.youtube.com/watch?v=6Hn1xub6kTw">Cifra histórica de campamentos en Chile</a></h3><p class="autor">24 Horas</p><p class="r">Un reportaje de 2025 que entra a los campamentos y escucha a las familias. Permite ver de cerca lo que las cifras no cuentan.</p></div>
-    <h3 class="sub">Libros</h3>
-    <div class="recurso lectura"><a class="mini tipo-txt" style="background:#B8321D" href="https://www.marcialpons.es/libros/escasez/9786071631701/">Libro<small>2016</small></a><div><p class="tipo">Libro · Fondo de Cultura Económica · 2016</p><h3><a href="https://www.marcialpons.es/libros/escasez/9786071631701/">Escasez. ¿Por qué tener poco significa tanto?</a></h3><p class="autor">Sendhil Mullainathan y Eldar Shafir</p><p class="r">Un economista y un psicólogo muestran que vivir con poco ocupa la mente y deja menos espacio para planificar. Explica decisiones que desde afuera parecen errores, y ayuda a acompañar a una familia sin juzgarla.</p></div></div>
-    <div class="recurso lectura"><a class="mini tipo-txt" style="background:#123F2B" href="https://www.hogardecristo.cl/wp-content/uploads/2025/06/LIBRO-HOGAR-DE-CRISTO_WEB_1.pdf">Libro<small>2024</small></a><div><p class="tipo">Libro · Editorial Hogar de Cristo · 2024 · descarga gratuita</p><h3><a href="https://www.hogardecristo.cl/wp-content/uploads/2025/06/LIBRO-HOGAR-DE-CRISTO_WEB_1.pdf">1944-2024: 80 avances para reducir la pobreza en Chile</a></h3><p class="autor">Hogar de Cristo, edición de Ximena Torres Cautivo</p><p class="r">Ocho décadas de cambios, desde la leche en los consultorios hasta hoy. Recuerda que la pobreza ya ha bajado antes, y cuántas personas participaron en eso.</p></div></div>
-    <h3 class="sub">Guías</h3>
-    <div class="recurso lectura"><a class="mini tipo-txt" style="background:#2459C4" href="https://www.conectadoaprendo.cl/_files/ugd/9da067_775de7c8220548619217a27c33a721e2.pdf">Tutores<small>2024</small></a><div><p class="tipo">Guía · 2024 · gratis, chilena</p><h3><a href="https://www.conectadoaprendo.cl/_files/ugd/9da067_775de7c8220548619217a27c33a721e2.pdf">Manual del tutor</a></h3><p class="autor">Fundación Conectado Aprendo</p><p class="r">Explica cómo se prepara y se conduce una tutoría, sesión por sesión. Es útil también si vas a hacerla en el colegio de tu barrio.</p></div></div>
-    <div class="recurso lectura"><a class="mini tipo-txt" style="background:#151515" href="https://www.bibliotecaspublicas.gob.cl/sites/www.bibliotecaspublicas.gob.cl/files/2026-06/libro_orientaciones_guaguatecas_2026_digital.pdf">Lectura<small>2026</small></a><div><p class="tipo">Guía · 2026 · gratis, chilena</p><h3><a href="https://www.bibliotecaspublicas.gob.cl/sites/www.bibliotecaspublicas.gob.cl/files/2026-06/libro_orientaciones_guaguatecas_2026_digital.pdf">La biblioteca pública desde la cuna</a></h3><p class="autor">Sistema Nacional de Bibliotecas Públicas</p><p class="r">Enseña a leer con niños de 0 a 4 años, qué libros elegir y qué preguntar. Está escrita para bibliotecas y le sirve a cualquiera que quiera leer en un jardín.</p></div></div>
-  </section>
+    </div></div>
+<div><h3 class="sub">Libros</h3><div class="recs">
+    <div class="recurso"><p class="tipo">Libro · Fondo de Cultura Económica · 2016</p><h3><a href="https://www.marcialpons.es/libros/escasez/9786071631701/">Escasez. ¿Por qué tener poco significa tanto?</a></h3><p class="autor">Sendhil Mullainathan y Eldar Shafir</p><p class="r">Un economista y un psicólogo muestran que vivir con poco ocupa la mente y deja menos espacio para planificar. Explica decisiones que desde afuera parecen errores, y ayuda a acompañar a una familia sin juzgarla.</p></div>
+    <div class="recurso"><p class="tipo">Libro · Editorial Hogar de Cristo · 2024 · descarga gratuita</p><h3><a href="https://www.hogardecristo.cl/wp-content/uploads/2025/06/LIBRO-HOGAR-DE-CRISTO_WEB_1.pdf">1944-2024: 80 avances para reducir la pobreza en Chile</a></h3><p class="autor">Hogar de Cristo, edición de Ximena Torres Cautivo</p><p class="r">Ocho décadas de cambios, desde la leche en los consultorios hasta hoy. Recuerda que la pobreza ya ha bajado antes, y cuántas personas participaron en eso.</p></div>
+    </div></div>
+<div><h3 class="sub">Guías</h3><div class="recs">
+    <div class="recurso"><p class="tipo">Guía · 2024 · gratis, chilena</p><h3><a href="https://www.conectadoaprendo.cl/_files/ugd/9da067_775de7c8220548619217a27c33a721e2.pdf">Manual del tutor</a></h3><p class="autor">Fundación Conectado Aprendo</p><p class="r">Explica cómo se prepara y se conduce una tutoría, sesión por sesión. Es útil también si vas a hacerla en el colegio de tu barrio.</p></div>
+    <div class="recurso"><p class="tipo">Guía · 2026 · gratis, chilena</p><h3><a href="https://www.bibliotecaspublicas.gob.cl/sites/www.bibliotecaspublicas.gob.cl/files/2026-06/libro_orientaciones_guaguatecas_2026_digital.pdf">La biblioteca pública desde la cuna</a></h3><p class="autor">Sistema Nacional de Bibliotecas Públicas</p><p class="r">Enseña a leer con niños de 0 a 4 años, qué libros elegir y qué preguntar. Está escrita para bibliotecas y le sirve a cualquiera que quiera leer en un jardín.</p></div>
+    </div></div>
+  </div></details></section>
+  </div>
+</div>
 
-  <section class="notas" id="notas">
-    <h2>Notas y fuentes</h2>
+<div class="ayuda w">
+    <p><b>Para saber qué apoyos le corresponden a una familia:</b> ChileAtiende, 101; orientación del Registro Social de Hogares, 800 104 777; o la Oficina Local de la Niñez de tu comuna. <b>Si un niño está siendo vulnerado en sus derechos:</b> Fono Niños de Carabineros, 147.</p>
+  </div>
+
+<nav class="relacionados w" aria-label="Desafíos relacionados"><p>Desafíos relacionados</p><ul><li><a href="primera-infancia.html">Primera infancia y crianza</a></li><li><a href="proyecto-de-vida.html">Proyecto de vida</a></li><li><a href="riesgos-adolescencia.html">Riesgos en la adolescencia</a></li><li><a href="redes-de-cuidado.html">Redes de cuidado</a></li><li><a href="fin-de-mes.html">Llegar a fin de mes</a></li><li><a href="calle-vivienda.html">Vivienda y situación de calle</a></li><li><a href="leer-comprender.html">Leer y comprender</a></li><li><a href="alimentacion.html">Alimentación y actividad física</a></li></ul></nav>
+
+<section class="notas w" id="notas"><details><summary><h2>Notas y fuentes</h2></summary>
     <ol>
-      <li id="n1">UNICEF Chile y Fundación Colunga, <a href="https://www.unicef.org/chile/informes/pobreza-infantil-en-chile-unicef-colunga-2026"><i>Pobreza infantil en Chile: diagnóstico actualizado</i></a> (2026), con la Casen 2024. Los niños son el 22% de la población y el 32% de las personas en pobreza por ingresos.</li>
-      <li id="n2">Ministerio de Desarrollo Social y Familia, <a href="https://observatorio.ministeriodesarrollosocial.gob.cl/storage/docs/casen/2024/Resultados_Pobreza_Ingresos_Casen_2024.pdf"><i>Pobreza por ingresos en Chile. Encuesta Casen 2024</i></a> (enero de 2026). Pobreza por ingresos en la población total: 17,3%.</li>
-      <li id="n3">Ministerio de Desarrollo Social y Familia, <a href="https://observatorio.ministeriodesarrollosocial.gob.cl/storage/docs/casen/2024/Resultados_Pobreza_Ingresos_Casen_2024.pdf"><i>Pobreza por ingresos en Chile. Encuesta Casen 2024</i></a> (enero de 2026). De 0 a 3 años, 25,7%; de 4 a 17 años, 24,6%; 60 años y más, 13,5%.</li>
-      <li id="n4">Ministerio de Desarrollo Social y Familia, <a href="https://observatorio.ministeriodesarrollosocial.gob.cl/storage/docs/casen/2024/Resultados_Pobreza_Ingresos_Casen_2024.pdf"><i>Pobreza por ingresos en Chile. Encuesta Casen 2024</i></a> (enero de 2026). Pobreza extrema: 10,2% de 0 a 3 años y 9,9% de 4 a 17 años.</li>
-      <li id="n5">Ministerio de Desarrollo Social y Familia, <a href="https://observatorio.ministeriodesarrollosocial.gob.cl/storage/docs/casen/2024/Resultados_pobreza_multidimensional_Casen_2024.pdf"><i>Resultados de pobreza multidimensional, Casen 2024</i></a> (2026).</li>
-      <li id="n6">Ministerio de Desarrollo Social y Familia, <a href="https://observatorio.ministeriodesarrollosocial.gob.cl/storage/docs/casen/2024/Resultados_Pobreza_Ingresos_Casen_2024.pdf"><i>Pobreza por ingresos en Chile. Encuesta Casen 2024</i></a> (enero de 2026). Serie calculada con la metodología nueva. Personas de 60 años y más: de 32,5% a 13,5%.</li>
-      <li id="n7">UNICEF Chile y Fundación Colunga, <a href="https://www.unicef.org/chile/informes/pobreza-infantil-en-chile-unicef-colunga-2026"><i>Pobreza infantil en Chile: diagnóstico actualizado</i></a> (2026), con la Casen 2024. Zonas rurales, 31% y urbanas, 24%. Niños nacidos fuera de Chile, 39%; niños de pueblos originarios, 31%. La Araucanía, 37%.</li>
-      <li id="n8">UNICEF Chile y Fundación Colunga, <a href="https://www.unicef.org/chile/informes/pobreza-infantil-en-chile-unicef-colunga-2026"><i>Pobreza infantil en Chile: diagnóstico actualizado</i></a> (2026), con la Casen 2024. El 65% de las jefaturas de hogares pobres con niños son mujeres. En el conjunto de hogares con niños, el 55%.</li>
-      <li id="n9">UNICEF Chile, <a href="https://www.unicef.org/chile/comunicados-prensa/la-desigualdad-economica-perjudica-el-bienestar-de-la-ninez-en-los-paises">«La desigualdad económica perjudica el bienestar de la niñez en los países de ingresos altos»</a> (18 de mayo de 2026). Entre los 37 países que tienen información para todos los indicadores.</li>
-      <li id="n10">UNICEF Innocenti, <a href="https://www.unicef.org/innocenti/reports/child-poverty-midst-wealth"><i>Report Card 18. Child poverty in the midst of wealth</i></a> (diciembre de 2023), con la encuesta Children’s Worlds (2016-2019). En Chile se hizo en ciudades, a niños de 8 a 12 años.</li>
-      <li id="n11">Ministerio de Desarrollo Social y Familia, <a href="https://observatorio.ministeriodesarrollosocial.gob.cl/storage/docs/casen/2022/Resultados_Inseguridad_Alimentaria_Casen_2022_dic2024.pdf"><i>Evolución de los indicadores de inseguridad alimentaria, Casen 2017-2022</i></a> (diciembre de 2024). Hogares con niños, 21,7%; sin niños, 17,1%.</li>
-      <li id="n12">Ministerio de Desarrollo Social y Familia, <a href="https://observatorio.ministeriodesarrollosocial.gob.cl/storage/docs/casen/2022/Resultados_Inseguridad_Alimentaria_Casen_2022_dic2024.pdf"><i>Evolución de los indicadores de inseguridad alimentaria, Casen 2017-2022</i></a> (diciembre de 2024). Inseguridad alimentaria severa en hogares con niños, 3,7%. En hogares pobres, inseguridad alimentaria moderada o severa, 41,3%.</li>
-      <li id="n13">Brito, A. y otros, «Effect of fortification of the national milk program on iron status», <i>Food and Nutrition Bulletin</i> (2013), <a href="https://investigadores.anid.cl//en/public_search/work?id=673914">ficha en ANID</a>.</li>
-      <li id="n14">East, P. y otros, <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8386013">«Iron deficiency in infancy and neurocognitive and educational outcomes in young adulthood»</a>, <i>Developmental Psychology</i> (2021).</li>
-      <li id="n15">Junaeb, <a href="https://www.sochob.cl/web1/wp-content/uploads/2026/03/Informe-Ejecutivo-Mapa-Nutricional-2025.pdf"><i>Informe ejecutivo Mapa Nutricional 2025</i></a> (marzo de 2026). Exceso de peso, 51,7%; desnutrición, 1,3%.</li>
-      <li id="n16">CIPER, <a href="https://www.ciperchile.cl/2026/08/04/chile-ya-no-pasa-hambre-pero-cada-vez-mas-chilenos-no-pueden-comer-bien/">«Chile ya no pasa hambre, pero cada vez más chilenos no pueden comer bien»</a> (4 de agosto de 2026), sobre el informe SOFI 2026 de la FAO.</li>
-      <li id="n17">Emol, <a href="https://www.emol.com/noticias/Nacional/2026/11/17/1217296/junaeb-busca-corregir-problemas.html">nota sobre el Programa de Alimentación Escolar</a> (17 de noviembre de 2026).</li>
-      <li id="n18">Instituto de Políticas Públicas UNAB, <a href="https://noticias.unab.cl/assets/uploads/2023/08/20230804-Informe-IPP-UNAB_Ninez-y-adolescencia-segun-la-Casen-2022-1.pdf"><i>Niñez y adolescencia según la Casen 2022</i></a> (agosto de 2023). Sin hacinamiento: 89,5% de los hogares con niños y 99,2% de los demás.</li>
-      <li id="n19">Observatorio Niñez de Fundación Colunga y Déficit Cero, «Niñez y vivienda», según <a href="https://www.emol.com/noticias/Nacional/2025/07/22/1172814/estudio-ninez-deficit-vivienda-chile.html">Emol</a> (22 de julio de 2025). Hacinamiento: más de 2,5 personas por dormitorio.</li>
-      <li id="n20">Observatorio Niñez de Fundación Colunga y Déficit Cero, «Niñez y vivienda», según <a href="https://www.emol.com/noticias/Nacional/2025/07/22/1172814/estudio-ninez-deficit-vivienda-chile.html">Emol</a> (22 de julio de 2025). Datos de 2023. Entre quienes viven con hacinamiento, el 44% de los párvulos no tiene cama propia.</li>
-      <li id="n21">Goux, D. y Maurin, E., <a href="https://ideas.repec.org/a/eee/pubeco/v89y2005i5-6p797-819.html">«The effect of overcrowded housing on children’s performance at school»</a>, <i>Journal of Public Economics</i> (2005).</li>
-      <li id="n22">Marsh, R. y otros, <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6563047">estudio sobre hacinamiento y conducta a los tres años</a>, <i>Paediatric and Perinatal Epidemiology</i> (2019).</li>
-      <li id="n23">INE, <a href="https://www.ine.gob.cl/sala-de-prensa/prensa/general/noticia/2025/05/30/censo-2024-el-61-1-de-los-hogares-residen-en-una-vivienda-propia-y-el-26-2-en-una-vivienda-arrendada"><i>Censo 2024: vivienda y hogares</i></a> (30 de mayo de 2025). Viviendas con hacinamiento: 17,3% en 2002 y 6,1% en 2024.</li>
-      <li id="n24">TECHO-Chile, <a href="https://cl.techo.org/wp-content/uploads/sites/9/2025/05/CN24-25-resumen_c.pdf"><i>Catastro Nacional de Campamentos 2024-2025</i></a> (2025). La comparación del 156% va de 2019 a 2025.</li>
-      <li id="n25"><i>24 Horas</i>, <a href="https://www.24horas.cl/data/campamentos-en-chile-han-aumentado-en-un-10-84-mil-son-ninos-ninas">«Campamentos en Chile: más de 84 mil niños viven en ellos»</a> (30 de abril de 2025), con datos del catastro de TECHO-Chile.</li>
-      <li id="n26">TECHO-Chile, <a href="https://cl.techo.org/wp-content/uploads/sites/9/2025/05/CN24-25-resumen_c.pdf"><i>Catastro Nacional de Campamentos 2024-2025</i></a> (2025). Camión aljibe, 32,5%; campamentos con incendios, 29,8%.</li>
-      <li id="n27">TECHO-Chile, <a href="https://cl.techo.org/wp-content/uploads/sites/9/2025/05/CN24-25-resumen_c.pdf"><i>Catastro Nacional de Campamentos 2024-2025</i></a> (2025). 447 campamentos con 43.583 familias.</li>
-      <li id="n28">TECHO-Chile, <a href="https://cl.techo.org/wp-content/uploads/sites/9/2026/08/Trayectorias-habitacionales-post-desalojos.pdf"><i>Sin destino fijo: trayectorias habitacionales después de los desalojos</i></a> (agosto de 2026). Estudio de casos en Santiago; no representa a todas las familias desalojadas.</li>
-      <li id="n29">Center on the Developing Child, Universidad de Harvard, <a href="https://developingchild.harvard.edu/science/key-concepts/toxic-stress/">«Toxic stress»</a>.</li>
-      <li id="n30">Fernald, A., Marchman, V. y Weisleder, A., <a href="https://doi.org/10.1111/desc.12019">«SES differences in language processing skill and vocabulary are evident at 18 months»</a>, <i>Developmental Science</i> (2013). Seguimiento de 48 niños.</li>
-      <li id="n31">Ministerio de Desarrollo Social y Familia, <a href="https://observatorio.ministeriodesarrollosocial.gob.cl/storage/docs/elpi/2024/Presentacion_de_principales_resultados-ELPI_2024.pdf"><i>Encuesta Longitudinal de Primera Infancia, principales resultados</i></a> (noviembre de 2025). Test de vocabulario en imágenes, según quintil de ingreso: 34,1% y 56,4% en 2010; 61,1% y 82,7% en 2024.</li>
-      <li id="n32">Ministerio de Desarrollo Social y Familia, <a href="https://bid-ckan.ministeriodesarrollosocial.gob.cl/dataset/f3a35d5e-ea19-4bc3-bf65-644b86d84d98/resource/767315ba-9486-43e5-964c-80ca0a6861d1/download/informe-educacion-casen-2024.pdf"><i>Situación educacional de la población, Casen 2024</i></a> (agosto de 2026).</li>
-      <li id="n33">UNICEF Chile, <a href="https://www.unicef.org/chile/comunicados-prensa/la-desigualdad-economica-perjudica-el-bienestar-de-la-ninez-en-los-paises">«La desigualdad económica perjudica el bienestar de la niñez en los países de ingresos altos»</a> (18 de mayo de 2026). Con datos de PISA 2022: en el quintil superior, 67% alcanza las competencias básicas.</li>
-      <li id="n34">OCDE, <a href="https://www.oecd.org/en/publications/broken-elevator-how-to-promote-social-mobility_9789264301085-en.html"><i>A broken social elevator? How to promote social mobility</i></a> (2018).</li>
-      <li id="n35">Mol, S. y otros, <a href="https://doi.org/10.1080/10409280701838603">«Added value of dialogic parent–child book readings: a meta-analysis»</a>, <i>Early Education and Development</i> (2008). Dieciséis estudios.</li>
-      <li id="n36">Dowdall, N. y otros, <a href="https://doi.org/10.1111/cdev.13225">«Shared picture book reading interventions for child language development»</a>, <i>Child Development</i> (2020). Diecinueve ensayos con 2.594 familias. Con pocas sesiones, el efecto fue mínimo.</li>
-      <li id="n37">Mendelsohn, A. y otros, <a href="https://reachoutandread.org/mendelsohn_2001_the-impact-of-a-clinic-based-literacy-intervention-on-language-development-in-inner-city-preschool-children">«The impact of a clinic-based literacy intervention on language development in inner-city preschool children»</a>, <i>Pediatrics</i> (2001). Comparación entre dos clínicas de Nueva York, sin asignación al azar.</li>
-      <li id="n38">Sistema Nacional de Bibliotecas Públicas, <a href="https://www.bibliotecaspublicas.gob.cl/sites/www.bibliotecaspublicas.gob.cl/files/2026-06/libro_orientaciones_guaguatecas_2026_digital.pdf"><i>La biblioteca pública desde la cuna. Orientaciones para la gestión y mediación de guaguatecas</i></a> (2026). La guía propone voluntariados de «abuelas y abuelos cuentacuentos».</li>
-      <li id="n39">Fundación Giracuentos, <a href="https://giracuentos.cl/voluntario.html">«Quiero ser voluntario»</a>. Pide dos horas a la semana y un año de compromiso como mínimo.</li>
-      <li id="n40">Nickow, A., Oreopoulos, P. y Quan, V., <a href="https://doi.org/10.3102/00028312231208687">«The promise of tutoring for PreK–12 learning»</a>, <i>American Educational Research Journal</i> (2023). Mejores resultados con tres o más sesiones a la semana y en los primeros cursos.</li>
-      <li id="n41">Ritter, G. y otros, <a href="https://doi.org/10.3102/0034654308325690">«The effectiveness of volunteer tutoring programs for elementary and middle school students: a meta-analysis»</a>, <i>Review of Educational Research</i> (2009). Veintiún ensayos en Estados Unidos.</li>
-      <li id="n42">Cabezas, V., Cuesta, J. y Gallego, F., <a href="https://www.povertyactionlab.org/es/print/pdf/node/7800691?lang=en">evaluación de Servicio País Educación</a>, J-PAL. Voluntarios universitarios en 45 escuelas.</li>
-      <li id="n43">Fundación Letra Libre, <a href="https://www.letralibre.cl/tutores-letra-libre">«Tutores»</a>. Desde los 18 años, con enseñanza media completa y certificado de antecedentes.</li>
-      <li id="n44">Fundación Conectado Aprendo, <a href="https://www.conectadoaprendo.cl/_files/ugd/9da067_775de7c8220548619217a27c33a721e2.pdf"><i>Manual del tutor</i></a> (2024). Dieciséis sesiones, dos por semana.</li>
-      <li id="n45">G5 Noticias, <a href="https://g5noticias.cl/2026/12/14/leer-es-poderoso-inicia-nueva-edicion-para-acompanar-la-lectura-de-los-ninos-durante-el-verano/">«Leer es Poderoso inicia nueva edición»</a> (14 de diciembre de 2026).</li>
-      <li id="n46">Grossman, J. y Rhodes, J., <a href="https://pubmed.ncbi.nlm.nih.gov/12002243/">«The test of time: predictors and effects of duration in youth mentoring relationships»</a>, <i>American Journal of Community Psychology</i> (2002).</li>
+      <li id="n1">Mol, S. y otros, <a href="https://doi.org/10.1080/10409280701838603">«Added value of dialogic parent–child book readings: a meta-analysis»</a>, <i>Early Education and Development</i> (2008). Dieciséis estudios.</li>
+      <li id="n2">Dowdall, N. y otros, <a href="https://doi.org/10.1111/cdev.13225">«Shared picture book reading interventions for child language development»</a>, <i>Child Development</i> (2020). Diecinueve ensayos con 2.594 familias. Con pocas sesiones, el efecto fue mínimo.</li>
+      <li id="n3">Mendelsohn, A. y otros, <a href="https://reachoutandread.org/mendelsohn_2001_the-impact-of-a-clinic-based-literacy-intervention-on-language-development-in-inner-city-preschool-children">«The impact of a clinic-based literacy intervention on language development in inner-city preschool children»</a>, <i>Pediatrics</i> (2001). Comparación entre dos clínicas de Nueva York, sin asignación al azar.</li>
+      <li id="n4">Sistema Nacional de Bibliotecas Públicas, <a href="https://www.bibliotecaspublicas.gob.cl/sites/www.bibliotecaspublicas.gob.cl/files/2026-06/libro_orientaciones_guaguatecas_2026_digital.pdf"><i>La biblioteca pública desde la cuna. Orientaciones para la gestión y mediación de guaguatecas</i></a> (2026). La guía propone voluntariados de «abuelas y abuelos cuentacuentos».</li>
+      <li id="n5">Fundación Giracuentos, <a href="https://giracuentos.cl/voluntario.html">«Quiero ser voluntario»</a>. Pide dos horas a la semana y un año de compromiso como mínimo.</li>
+      <li id="n6">Nickow, A., Oreopoulos, P. y Quan, V., <a href="https://doi.org/10.3102/00028312231208687">«The promise of tutoring for PreK–12 learning»</a>, <i>American Educational Research Journal</i> (2023). Mejores resultados con tres o más sesiones a la semana y en los primeros cursos.</li>
+      <li id="n7">Ritter, G. y otros, <a href="https://doi.org/10.3102/0034654308325690">«The effectiveness of volunteer tutoring programs for elementary and middle school students: a meta-analysis»</a>, <i>Review of Educational Research</i> (2009). Veintiún ensayos en Estados Unidos.</li>
+      <li id="n8">Cabezas, V., Cuesta, J. y Gallego, F., <a href="https://www.povertyactionlab.org/es/print/pdf/node/7800691?lang=en">evaluación de Servicio País Educación</a>, J-PAL. Voluntarios universitarios en 45 escuelas.</li>
+      <li id="n9">Fundación Letra Libre, <a href="https://www.letralibre.cl/tutores-letra-libre">«Tutores»</a>. Desde los 18 años, con enseñanza media completa y certificado de antecedentes.</li>
+      <li id="n10">Fundación Conectado Aprendo, <a href="https://www.conectadoaprendo.cl/_files/ugd/9da067_775de7c8220548619217a27c33a721e2.pdf"><i>Manual del tutor</i></a> (2024). Dieciséis sesiones, dos por semana.</li>
+      <li id="n11">G5 Noticias, <a href="https://g5noticias.cl/2026/12/14/leer-es-poderoso-inicia-nueva-edicion-para-acompanar-la-lectura-de-los-ninos-durante-el-verano/">«Leer es Poderoso inicia nueva edición»</a> (14 de diciembre de 2026).</li>
+      <li id="n12">Grossman, J. y Rhodes, J., <a href="https://pubmed.ncbi.nlm.nih.gov/12002243/">«The test of time: predictors and effects of duration in youth mentoring relationships»</a>, <i>American Journal of Community Psychology</i> (2002).</li>
+      <li id="n13">UNICEF Chile y Fundación Colunga, <a href="https://www.unicef.org/chile/informes/pobreza-infantil-en-chile-unicef-colunga-2026"><i>Pobreza infantil en Chile: diagnóstico actualizado</i></a> (2026), con la Casen 2024. Los niños son el 22% de la población y el 32% de las personas en pobreza por ingresos.</li>
+      <li id="n14">Ministerio de Desarrollo Social y Familia, <a href="https://observatorio.ministeriodesarrollosocial.gob.cl/storage/docs/casen/2024/Resultados_Pobreza_Ingresos_Casen_2024.pdf"><i>Pobreza por ingresos en Chile. Encuesta Casen 2024</i></a> (enero de 2026). Pobreza por ingresos en la población total: 17,3%.</li>
+      <li id="n15">Ministerio de Desarrollo Social y Familia, <a href="https://observatorio.ministeriodesarrollosocial.gob.cl/storage/docs/casen/2024/Resultados_Pobreza_Ingresos_Casen_2024.pdf"><i>Pobreza por ingresos en Chile. Encuesta Casen 2024</i></a> (enero de 2026). De 0 a 3 años, 25,7%; de 4 a 17 años, 24,6%; 60 años y más, 13,5%.</li>
+      <li id="n16">Ministerio de Desarrollo Social y Familia, <a href="https://observatorio.ministeriodesarrollosocial.gob.cl/storage/docs/casen/2024/Resultados_Pobreza_Ingresos_Casen_2024.pdf"><i>Pobreza por ingresos en Chile. Encuesta Casen 2024</i></a> (enero de 2026). Pobreza extrema: 10,2% de 0 a 3 años y 9,9% de 4 a 17 años.</li>
+      <li id="n17">Ministerio de Desarrollo Social y Familia, <a href="https://observatorio.ministeriodesarrollosocial.gob.cl/storage/docs/casen/2024/Resultados_pobreza_multidimensional_Casen_2024.pdf"><i>Resultados de pobreza multidimensional, Casen 2024</i></a> (2026).</li>
+      <li id="n18">Ministerio de Desarrollo Social y Familia, <a href="https://observatorio.ministeriodesarrollosocial.gob.cl/storage/docs/casen/2024/Resultados_Pobreza_Ingresos_Casen_2024.pdf"><i>Pobreza por ingresos en Chile. Encuesta Casen 2024</i></a> (enero de 2026). Serie calculada con la metodología nueva. Personas de 60 años y más: de 32,5% a 13,5%.</li>
+      <li id="n19">UNICEF Chile y Fundación Colunga, <a href="https://www.unicef.org/chile/informes/pobreza-infantil-en-chile-unicef-colunga-2026"><i>Pobreza infantil en Chile: diagnóstico actualizado</i></a> (2026), con la Casen 2024. Zonas rurales, 31% y urbanas, 24%. Niños nacidos fuera de Chile, 39%; niños de pueblos originarios, 31%. La Araucanía, 37%.</li>
+      <li id="n20">UNICEF Chile y Fundación Colunga, <a href="https://www.unicef.org/chile/informes/pobreza-infantil-en-chile-unicef-colunga-2026"><i>Pobreza infantil en Chile: diagnóstico actualizado</i></a> (2026), con la Casen 2024. El 65% de las jefaturas de hogares pobres con niños son mujeres. En el conjunto de hogares con niños, el 55%.</li>
+      <li id="n21">UNICEF Chile, <a href="https://www.unicef.org/chile/comunicados-prensa/la-desigualdad-economica-perjudica-el-bienestar-de-la-ninez-en-los-paises">«La desigualdad económica perjudica el bienestar de la niñez en los países de ingresos altos»</a> (18 de mayo de 2026). Entre los 37 países que tienen información para todos los indicadores.</li>
+      <li id="n22">UNICEF Innocenti, <a href="https://www.unicef.org/innocenti/reports/child-poverty-midst-wealth"><i>Report Card 18. Child poverty in the midst of wealth</i></a> (diciembre de 2023), con la encuesta Children’s Worlds (2016-2019). En Chile se hizo en ciudades, a niños de 8 a 12 años.</li>
+      <li id="n23">Ministerio de Desarrollo Social y Familia, <a href="https://observatorio.ministeriodesarrollosocial.gob.cl/storage/docs/casen/2022/Resultados_Inseguridad_Alimentaria_Casen_2022_dic2024.pdf"><i>Evolución de los indicadores de inseguridad alimentaria, Casen 2017-2022</i></a> (diciembre de 2024). Hogares con niños, 21,7%; sin niños, 17,1%.</li>
+      <li id="n24">Ministerio de Desarrollo Social y Familia, <a href="https://observatorio.ministeriodesarrollosocial.gob.cl/storage/docs/casen/2022/Resultados_Inseguridad_Alimentaria_Casen_2022_dic2024.pdf"><i>Evolución de los indicadores de inseguridad alimentaria, Casen 2017-2022</i></a> (diciembre de 2024). Inseguridad alimentaria severa en hogares con niños, 3,7%. En hogares pobres, inseguridad alimentaria moderada o severa, 41,3%.</li>
+      <li id="n25">Brito, A. y otros, «Effect of fortification of the national milk program on iron status», <i>Food and Nutrition Bulletin</i> (2013), <a href="https://investigadores.anid.cl//en/public_search/work?id=673914">ficha en ANID</a>.</li>
+      <li id="n26">East, P. y otros, <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8386013">«Iron deficiency in infancy and neurocognitive and educational outcomes in young adulthood»</a>, <i>Developmental Psychology</i> (2021).</li>
+      <li id="n27">Junaeb, <a href="https://www.sochob.cl/web1/wp-content/uploads/2026/03/Informe-Ejecutivo-Mapa-Nutricional-2025.pdf"><i>Informe ejecutivo Mapa Nutricional 2025</i></a> (marzo de 2026). Exceso de peso, 51,7%; desnutrición, 1,3%.</li>
+      <li id="n28">CIPER, <a href="https://www.ciperchile.cl/2026/08/04/chile-ya-no-pasa-hambre-pero-cada-vez-mas-chilenos-no-pueden-comer-bien/">«Chile ya no pasa hambre, pero cada vez más chilenos no pueden comer bien»</a> (4 de agosto de 2026), sobre el informe SOFI 2026 de la FAO.</li>
+      <li id="n29">Emol, <a href="https://www.emol.com/noticias/Nacional/2026/11/17/1217296/junaeb-busca-corregir-problemas.html">nota sobre el Programa de Alimentación Escolar</a> (17 de noviembre de 2026).</li>
+      <li id="n30">Instituto de Políticas Públicas UNAB, <a href="https://noticias.unab.cl/assets/uploads/2023/08/20230804-Informe-IPP-UNAB_Ninez-y-adolescencia-segun-la-Casen-2022-1.pdf"><i>Niñez y adolescencia según la Casen 2022</i></a> (agosto de 2023). Sin hacinamiento: 89,5% de los hogares con niños y 99,2% de los demás.</li>
+      <li id="n31">Observatorio Niñez de Fundación Colunga y Déficit Cero, «Niñez y vivienda», según <a href="https://www.emol.com/noticias/Nacional/2025/07/22/1172814/estudio-ninez-deficit-vivienda-chile.html">Emol</a> (22 de julio de 2025). Hacinamiento: más de 2,5 personas por dormitorio.</li>
+      <li id="n32">Observatorio Niñez de Fundación Colunga y Déficit Cero, «Niñez y vivienda», según <a href="https://www.emol.com/noticias/Nacional/2025/07/22/1172814/estudio-ninez-deficit-vivienda-chile.html">Emol</a> (22 de julio de 2025). Datos de 2023. Entre quienes viven con hacinamiento, el 44% de los párvulos no tiene cama propia.</li>
+      <li id="n33">Goux, D. y Maurin, E., <a href="https://ideas.repec.org/a/eee/pubeco/v89y2005i5-6p797-819.html">«The effect of overcrowded housing on children’s performance at school»</a>, <i>Journal of Public Economics</i> (2005).</li>
+      <li id="n34">Marsh, R. y otros, <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6563047">estudio sobre hacinamiento y conducta a los tres años</a>, <i>Paediatric and Perinatal Epidemiology</i> (2019).</li>
+      <li id="n35">INE, <a href="https://www.ine.gob.cl/sala-de-prensa/prensa/general/noticia/2025/05/30/censo-2024-el-61-1-de-los-hogares-residen-en-una-vivienda-propia-y-el-26-2-en-una-vivienda-arrendada"><i>Censo 2024: vivienda y hogares</i></a> (30 de mayo de 2025). Viviendas con hacinamiento: 17,3% en 2002 y 6,1% en 2024.</li>
+      <li id="n36">TECHO-Chile, <a href="https://cl.techo.org/wp-content/uploads/sites/9/2025/05/CN24-25-resumen_c.pdf"><i>Catastro Nacional de Campamentos 2024-2025</i></a> (2025). La comparación del 156% va de 2019 a 2025.</li>
+      <li id="n37"><i>24 Horas</i>, <a href="https://www.24horas.cl/data/campamentos-en-chile-han-aumentado-en-un-10-84-mil-son-ninos-ninas">«Campamentos en Chile: más de 84 mil niños viven en ellos»</a> (30 de abril de 2025), con datos del catastro de TECHO-Chile.</li>
+      <li id="n38">TECHO-Chile, <a href="https://cl.techo.org/wp-content/uploads/sites/9/2025/05/CN24-25-resumen_c.pdf"><i>Catastro Nacional de Campamentos 2024-2025</i></a> (2025). Camión aljibe, 32,5%; campamentos con incendios, 29,8%.</li>
+      <li id="n39">TECHO-Chile, <a href="https://cl.techo.org/wp-content/uploads/sites/9/2025/05/CN24-25-resumen_c.pdf"><i>Catastro Nacional de Campamentos 2024-2025</i></a> (2025). 447 campamentos con 43.583 familias.</li>
+      <li id="n40">TECHO-Chile, <a href="https://cl.techo.org/wp-content/uploads/sites/9/2026/08/Trayectorias-habitacionales-post-desalojos.pdf"><i>Sin destino fijo: trayectorias habitacionales después de los desalojos</i></a> (agosto de 2026). Estudio de casos en Santiago; no representa a todas las familias desalojadas.</li>
+      <li id="n41">Center on the Developing Child, Universidad de Harvard, <a href="https://developingchild.harvard.edu/science/key-concepts/toxic-stress/">«Toxic stress»</a>.</li>
+      <li id="n42">Fernald, A., Marchman, V. y Weisleder, A., <a href="https://doi.org/10.1111/desc.12019">«SES differences in language processing skill and vocabulary are evident at 18 months»</a>, <i>Developmental Science</i> (2013). Seguimiento de 48 niños.</li>
+      <li id="n43">Ministerio de Desarrollo Social y Familia, <a href="https://observatorio.ministeriodesarrollosocial.gob.cl/storage/docs/elpi/2024/Presentacion_de_principales_resultados-ELPI_2024.pdf"><i>Encuesta Longitudinal de Primera Infancia, principales resultados</i></a> (noviembre de 2025). Test de vocabulario en imágenes, según quintil de ingreso: 34,1% y 56,4% en 2010; 61,1% y 82,7% en 2024.</li>
+      <li id="n44">Ministerio de Desarrollo Social y Familia, <a href="https://bid-ckan.ministeriodesarrollosocial.gob.cl/dataset/f3a35d5e-ea19-4bc3-bf65-644b86d84d98/resource/767315ba-9486-43e5-964c-80ca0a6861d1/download/informe-educacion-casen-2024.pdf"><i>Situación educacional de la población, Casen 2024</i></a> (agosto de 2026).</li>
+      <li id="n45">UNICEF Chile, <a href="https://www.unicef.org/chile/comunicados-prensa/la-desigualdad-economica-perjudica-el-bienestar-de-la-ninez-en-los-paises">«La desigualdad económica perjudica el bienestar de la niñez en los países de ingresos altos»</a> (18 de mayo de 2026). Con datos de PISA 2022: en el quintil superior, 67% alcanza las competencias básicas.</li>
+      <li id="n46">OCDE, <a href="https://www.oecd.org/en/publications/broken-elevator-how-to-promote-social-mobility_9789264301085-en.html"><i>A broken social elevator? How to promote social mobility</i></a> (2018).</li>
       <li id="n47">Noble, C. y otros, <a href="https://doi.org/10.1016/j.edurev.2019.100290">«The impact of shared book reading on children’s language skills: a meta-analysis»</a>, <i>Educational Research Review</i> (2019). Con grupos de comparación que hacían otra actividad, el efecto casi desaparece.</li>
       <li id="n48">Dowdall, N. y otros, <a href="https://doi.org/10.1111/cdev.13225">«Shared picture book reading interventions for child language development»</a>, <i>Child Development</i> (2020). Los adultos entrenados leían mucho mejor con los niños.</li>
       <li id="n49">Vally, Z. y otros, <a href="https://doi.org/10.1111/jcpp.12352">«The impact of dialogic book-sharing training on infant language and attention»</a>, <i>Journal of Child Psychology and Psychiatry</i> (2015). Ensayo con 91 familias de Khayelitsha, Sudáfrica.</li>
@@ -387,75 +243,10 @@ blockquote footer{font:500 14px/1.45 var(--f-ui); color:var(--gris)}
       <li id="n58">Chetty, R., Hendren, N. y Katz, L., <a href="https://www.nber.org/papers/w21156">«The effects of exposure to better neighborhoods on children»</a>, NBER (2015).</li>
       <li id="n59">Bazerghi, C., McKay, F. y Dunn, M., <a href="https://pubmed.ncbi.nlm.nih.gov/26728281/">«The role of food banks in addressing food insecurity: a systematic review»</a>, <i>Journal of Community Health</i> (2016).</li>
     </ol>
-  </section>
-</div>
+</details></section>
 </main>
 
-
-<style id="guia-css">
-.guia{position:fixed; z-index:20; font-family:var(--f-ui); opacity:0; pointer-events:none; transition:opacity .2s}
-.guia.ver{opacity:1; pointer-events:auto}
-.guia ol{list-style:none; margin:0; padding:0}
-.guia a{display:flex; gap:10px; align-items:baseline; text-decoration:none; color:var(--gris); font:500 14px/1.3 var(--f-ui); padding:7px 0 7px 14px; border-left:3px solid var(--linea)}
-.guia a b{font:400 16px/1 'Anton',Impact,sans-serif; color:inherit; min-width:.8em}
-.guia a:hover{color:var(--negro)}
-.guia a.activo{color:var(--negro); font-weight:700; border-left-color:var(--coral)}
-.guia a.activo b{color:var(--coral)}
-.guia .g-tit{font:italic 400 15px/1.2 var(--f-texto); color:var(--gris); margin:0 0 10px}
-.guia-fila{display:none}
-@media (min-width:1180px){
-  .guia{top:110px; left:max(24px, calc(50% - 340px - 250px)); width:210px; background:var(--crema); padding:16px 16px 12px; border:1px solid var(--linea)}
-}
-@media (max-width:1179px){
-  .guia{top:var(--guia-top,0px); left:0; right:0; background:var(--crema); border-bottom:1px solid var(--linea); box-shadow:0 2px 10px rgba(0,0,0,.06)}
-  .guia .g-tit{display:none}
-  .cab{padding-top:calc(clamp(48px,7vw,96px) + 52px)}
-  .guia-fila{display:flex; align-items:center; gap:4px; padding:0 8px 0 18px; height:52px}
-  .guia-btn{display:flex; align-items:center; gap:10px; flex:1; min-width:0; background:none; border:0; padding:0; font:700 15px/1.2 var(--f-ui); color:var(--negro); text-align:left; cursor:pointer}
-  .guia-btn b{font:400 20px/1 'Anton',Impact,sans-serif; color:var(--coral)}
-  .guia-btn span{overflow:hidden; text-overflow:ellipsis; white-space:nowrap}
-  .guia-btn i{font-style:normal; color:var(--gris); margin-left:auto; transition:transform .2s}
-  .guia.abierta .guia-btn i{transform:rotate(180deg)}
-  .guia-flecha{flex:none; width:40px; height:40px; border:0; background:none; font:700 20px/1 var(--f-ui); color:var(--negro); cursor:pointer}
-  .guia-flecha:disabled{color:var(--linea); cursor:default}
-  .guia ol{display:none; padding:4px 18px 14px}
-  .guia.abierta ol{display:block}
-}
-.parte{scroll-margin-top:72px}
-@media (prefers-reduced-motion:reduce){.guia{transition:none}}
-</style>
-<script>
-(function(){
-  var links=[].slice.call(document.querySelectorAll('.indice ol a'));
-  if(!links.length) return;
-  var items=links.map(function(a,i){return {id:a.getAttribute('href').slice(1), txt:a.textContent, n:i+1}});
-  var nav=document.createElement('nav'); nav.className='guia'; nav.setAttribute('aria-label','Capítulos de este desafío');
-  nav.innerHTML='<div class="guia-fila"><button class="guia-flecha" data-d="-1" aria-label="Capítulo anterior">‹</button><button class="guia-btn" aria-expanded="false"><b></b><span></span><i>▾</i></button><button class="guia-flecha" data-d="1" aria-label="Capítulo siguiente">›</button></div><p class="g-tit">En este desafío</p><ol>'+
-    items.map(function(it){return '<li><a href="#'+it.id+'"><b>'+it.n+'</b>'+it.txt+'</a></li>'}).join('')+'</ol>';
-  document.body.appendChild(nav);
-  var as=[].slice.call(nav.querySelectorAll('ol a')), btn=nav.querySelector('.guia-btn'), actual=0;
-  function ir(i){var el=document.getElementById(items[i].id); if(el) el.scrollIntoView({behavior: matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'}); nav.classList.remove('abierta'); btn.setAttribute('aria-expanded','false');}
-  as.forEach(function(a,i){a.addEventListener('click',function(e){e.preventDefault(); ir(i);})});
-  btn.addEventListener('click',function(){var ab=nav.classList.toggle('abierta'); btn.setAttribute('aria-expanded',ab)});
-  [].forEach.call(nav.querySelectorAll('.guia-flecha'),function(f){f.addEventListener('click',function(){var j=actual+ +f.dataset.d; if(j>=0&&j<items.length) ir(j);})});
-  var indice=document.querySelector('.indice');
-  function marcar(){
-    var y=innerHeight*0.3, k=0;
-    items.forEach(function(it,i){var el=document.getElementById(it.id); if(el && el.getBoundingClientRect().top<=y) k=i;});
-    actual=k;
-    as.forEach(function(a,i){a.classList.toggle('activo',i===k); if(i===k) a.setAttribute('aria-current','true'); else a.removeAttribute('aria-current');});
-    btn.querySelector('b').textContent=items[k].n; btn.querySelector('span').textContent=items[k].txt;
-    var fl=nav.querySelectorAll('.guia-flecha'); fl[0].disabled=k===0; fl[1].disabled=k===items.length-1;
-    var r=indice.getBoundingClientRect(); var notas=document.getElementById('notas');
-    var fin=notas && notas.getBoundingClientRect().top<innerHeight*0.5;
-    var mg=document.querySelector('.migas'); nav.style.setProperty('--guia-top', (mg ? Math.max(0, Math.round(mg.getBoundingClientRect().bottom)) : 0)+'px');
-    var movil=matchMedia('(max-width:1179px)').matches; /* en móvil la barra se ve desde el inicio */
-    nav.classList.toggle('ver', (movil || r.bottom<0) && !fin);
-    if(!nav.classList.contains('ver')) nav.classList.remove('abierta');
-  }
-  addEventListener('scroll',marcar,{passive:true}); addEventListener('resize',marcar); marcar();
-})();
-</script>
+<script src="../js/desafio.js?v=1"></script>
 <script src="../js/datos/areas.js?v=46"></script>
 <script src="../js/menu.js?v=5" data-base="../"></script>
 </body>

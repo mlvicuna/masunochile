@@ -7,269 +7,71 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@500;600;700;800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
-<style>
-:root{--coral:#F0503A; --oscuro:#123F2B; --negro:#151515; --crema:#FBF6EC; --lila:#B8A4F2; --helecho:#70B865; --gris:#5b5750; --coral-txt:#B8321D; --linea:#e4dccb;
-  --f-ui:'Archivo',system-ui,sans-serif; --f-texto:'Source Serif 4',Georgia,serif}
-*{box-sizing:border-box}
-body{margin:0; background:var(--crema); color:var(--negro); font:400 20px/1.65 var(--f-texto); -webkit-font-smoothing:antialiased}
-a{color:inherit}
-.barra{display:flex; align-items:center; justify-content:space-between; padding:18px clamp(20px,4vw,48px); border-bottom:1px solid var(--linea)}
-.marca{font:400 24px/1 'Anton',sans-serif; color:var(--coral); letter-spacing:.02em; text-transform:uppercase; text-decoration:none}
-.nav{display:flex; gap:24px; font:600 15px/1 var(--f-ui)}
-.nav a{text-decoration:none}
-.col{max-width:680px; margin:0 auto; padding:0 22px}
-.cab{padding-top:clamp(48px,7vw,96px); padding-bottom:36px}
-.ruta{font:600 14px/1.4 var(--f-ui); color:var(--gris); margin:0 0 22px}
-.ruta a{text-decoration:none; color:var(--oscuro)}
-h1{font:800 clamp(38px,5.2vw,60px)/1.05 var(--f-ui); letter-spacing:-.025em; margin:0 0 26px; text-wrap:balance}
-.ir{margin:4px 0 14px}
-.ir a{display:inline-flex; align-items:center; gap:18px; padding:10px 10px 10px 24px; background:var(--coral); color:var(--negro); border-radius:999px; text-decoration:none; transition:transform .25s cubic-bezier(.16,1,.3,1), background .2s}
-.ir-txt{display:flex; flex-direction:column; line-height:1.15}
-.ir-txt em{font:italic 400 17px/1.15 var(--f-texto)}
-.ir-txt b{font:800 19px/1.15 var(--f-ui); letter-spacing:-.01em}
-.ir-flecha{display:grid; place-items:center; width:46px; height:46px; border-radius:50%; background:var(--negro); color:#fff; flex:none; transition:transform .25s cubic-bezier(.16,1,.3,1)}
-.ir-flecha svg{width:20px; height:20px; fill:none; stroke:currentColor; stroke-width:2.2; stroke-linecap:round; stroke-linejoin:round}
-.ir a:hover{transform:translateY(-2px); background:#F26A55}
-.ir a:hover .ir-flecha{transform:translateY(3px)}
-.ir a:focus-visible{outline:3px solid var(--negro); outline-offset:3px}
-@media (prefers-reduced-motion:reduce){.ir a,.ir-flecha{transition:none}}
-.entrada{font:400 clamp(21px,2vw,24px)/1.5 var(--f-texto); color:#2b2824; margin:0 0 28px}
-.meta{font:500 14px/1.5 var(--f-ui); color:var(--gris); margin:0; padding-top:18px; border-top:1px solid var(--linea)}
-figure.foto{margin:0 auto 12px; max-width:1100px; padding:0 22px}
-figure.foto img{width:100%; aspect-ratio:16/8; object-fit:cover; display:block}
-figure.foto figcaption{font:500 14px/1.5 var(--f-ui); color:var(--gris); margin-top:10px}
-.indice{margin:56px 0 8px; padding:22px 0; border-top:2px solid var(--negro); border-bottom:1px solid var(--linea); font:600 16px/1.5 var(--f-ui)}
-.indice p{margin:0 0 10px; font:italic 400 18px/1.2 var(--f-texto); color:var(--gris)}
-.indice ol{margin:0; padding-left:22px}
-.indice a{text-decoration:none}
-.indice a:hover{text-decoration:underline}
-section.parte{padding-top:64px}
-h2{font:700 clamp(27px,3vw,34px)/1.15 var(--f-ui); letter-spacing:-.02em; margin:0 0 22px; text-wrap:balance}
-h2:has(.n){display:flex; align-items:center; gap:.42em; font-size:clamp(30px,3.6vw,42px); line-height:1.08}
-h2 .n{flex:none; font:400 1.5em/1 'Anton',Impact,sans-serif; color:var(--coral); letter-spacing:0; padding-right:.36em; border-right:3px solid currentColor}
-h3{font:700 21px/1.3 var(--f-ui); letter-spacing:-.01em; margin:40px 0 10px}
-p{margin:0 0 22px}
-sup a{font:700 12px/1 var(--f-ui); color:var(--coral-txt); text-decoration:none; padding:0 1px}
-.grafico{margin:34px 0 34px; padding:24px 0; border-top:1px solid var(--linea); border-bottom:1px solid var(--linea)}
-.grafico h3{font:700 16px/1.35 var(--f-ui); margin:0 0 18px}
-.barras{display:grid; grid-template-columns:repeat(4,1fr); gap:18px; align-items:end; height:210px}
-.barras div{display:flex; flex-direction:column; justify-content:flex-end; height:calc(100% - 78px)}
-.barras span{display:block; flex:none; background:var(--coral); opacity:.45}
-.barras div:last-child span{opacity:1}
-.barras.tres{grid-template-columns:repeat(3,1fr); max-width:560px}
-.barras.dos{grid-template-columns:repeat(2,1fr); max-width:460px}
-.barras b{font:700 26px/1 var(--f-ui); margin-bottom:8px}
-.barras i{font:500 14px/1.25 var(--f-ui); font-style:normal; color:var(--gris); margin-top:8px; height:2.5em; flex:none}
-.grafico small{display:block; font:500 13px/1.45 var(--f-ui); color:var(--gris); margin-top:16px}
-blockquote{margin:40px 0; padding:0 0 0 24px; border-left:3px solid var(--coral)}
-blockquote p{font:400 italic 24px/1.45 var(--f-texto); margin:0 0 12px}
-blockquote footer{font:500 14px/1.45 var(--f-ui); color:var(--gris)}
-.tuyo{background:var(--oscuro); color:#fff; margin-top:72px; padding:clamp(56px,7vw,88px) 0}
-.tuyo h2 .n{color:var(--helecho)}
-.tuyo p{color:#eef2ee}
-.tuyo blockquote{border-left-color:var(--helecho)}
-.tuyo blockquote p{color:#fff}
-.tuyo blockquote footer{color:#fff}
-.tuyo sup a{color:var(--helecho)}
-.preguntas{list-style:none; margin:40px 0 0; padding:0; border-top:1px solid rgba(255,255,255,.2)}
-.preguntas li{font:600 clamp(22px,2.4vw,27px)/1.35 var(--f-ui); letter-spacing:-.01em; padding:22px 0; border-bottom:1px solid rgba(255,255,255,.2)}
-.circulos{margin-top:8px}
-.circulos{position:relative}
-.circulos{--col:64px}
-.circulo{position:relative; display:grid; grid-template-columns:var(--col) 1fr; column-gap:22px; padding:0 0 40px}
-.circulo>*{grid-column:2}
-.circulo::before{content:""; grid-column:1; grid-row:1 / span 9; justify-self:center; align-self:start; margin-top:2px; width:var(--d,16px); height:var(--d,16px); border-radius:50%; border:2px solid var(--coral); background:var(--crema); position:relative; z-index:1}
-.circulo:not(:last-child)::after{content:""; position:absolute; left:calc(var(--col) / 2 - 1px); top:calc(var(--d,16px) + 4px); bottom:0; width:2px; background:var(--linea)}
-.circulo:nth-child(1){--d:14px}.circulo:nth-child(2){--d:22px}.circulo:nth-child(3){--d:30px}.circulo:nth-child(4){--d:38px}.circulo:nth-child(5){--d:46px}.circulo:nth-child(6){--d:54px}.circulo:nth-child(n+7){--d:60px}
-.circulo:last-child::before{background:var(--coral)}
-@media (max-width:600px){.circulos{--col:40px}.circulo{column-gap:12px}.circulo:nth-child(n+4){--d:34px}}
-.circulo .donde{font:italic 400 18px/1.2 var(--f-texto); color:var(--coral-txt); margin:0 0 6px}
-.circulo h3{margin:0 0 10px; font-size:24px}
-.circulo p:last-child{margin-bottom:0}
-.org{display:flex; gap:10px; flex-wrap:wrap; margin-top:16px}
-.org a{font:600 15px/1 var(--f-ui); border:1.5px solid var(--negro); border-radius:999px; padding:10px 16px; text-decoration:none}
-.nosabe{background:#f3ecdd; padding:30px 28px; margin-top:28px}
-.nosabe p:last-child{margin:0}
-.profundizar{margin-top:72px}
-.profundizar h3.sub{font:italic 400 22px/1.2 var(--f-texto); color:var(--negro); margin:44px 0 4px; padding-bottom:10px; border-bottom:1px solid var(--linea)}
-.recurso{padding:24px 0; border-bottom:1px solid var(--linea)}
-.recurso:first-of-type{border-top:2px solid var(--negro)}
-.recurso .tipo{font:600 14px/1.4 var(--f-ui); color:var(--gris); margin:0 0 6px}
-.recurso h3{font:700 20px/1.3 var(--f-ui); letter-spacing:-.01em; margin:0 0 4px}
-.recurso h3 a{text-decoration:none} .recurso h3 a:hover{text-decoration:underline}
-.recurso .autor{font:500 15px/1.4 var(--f-ui); margin:0 0 10px}
-.recurso p.r{font-size:18px; margin:0}
-.orgs{margin-top:20px; display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px}
-.orgs a{display:flex; flex-direction:column; gap:12px; padding:22px 22px 20px; background:#fff; border:1px solid var(--linea); border-top:3px solid var(--oscuro); text-decoration:none; color:inherit; transition:border-color .2s}
-.orgs img{width:48px; height:48px; border-radius:50%; background:#fff; border:1px solid var(--linea); padding:9px; flex:none}
-.orgs a>div{display:flex; flex-direction:column; flex:1}
-.orgs h3{font:700 19px/1.25 var(--f-ui); margin:0 0 6px}
-.orgs p{font-size:17px; line-height:1.45; margin:0 0 14px; flex:1}
-.orgs span{font:600 14px/1 var(--f-ui); color:var(--coral-txt)}
-.orgs a:hover{border-top-color:var(--coral)}
-.orgs a:hover h4{text-decoration:underline}
-.orgs a:focus-visible{outline:3px solid var(--coral); outline-offset:2px}
-@media (max-width:560px){.orgs{grid-template-columns:1fr}}
-.buscar-orgs{display:flex; align-items:center; justify-content:space-between; gap:18px; margin-top:16px; padding:22px 24px; background:var(--oscuro); color:#fff; text-decoration:none}
-.buscar-orgs b{display:block; font:700 20px/1.25 var(--f-ui); margin-bottom:4px}
-.buscar-orgs span{display:block; font:500 16px/1.4 var(--f-ui); color:#d9e6dc}
-.buscar-orgs i{font:700 26px/1 var(--f-ui); font-style:normal; flex:none}
-.buscar-orgs:hover b{text-decoration:underline}
-.buscar-orgs:focus-visible{outline:3px solid var(--coral); outline-offset:2px}
-
-.video{position:relative; aspect-ratio:16/9; background:#000; margin:0 0 16px}
-.video iframe{position:absolute; inset:0; width:100%; height:100%; border:0}
-.recurso.lectura{display:flex; gap:20px; align-items:flex-start}
-.mini{flex:none; width:120px; height:90px; object-fit:cover; border:1px solid var(--linea); background:#fff; display:block}
-.mini.tipo-txt{display:flex; flex-direction:column; justify-content:space-between; padding:10px; font:700 13px/1.2 var(--f-ui); color:#fff; text-decoration:none}
-.mini.tipo-txt small{font:600 11px/1.2 var(--f-ui); opacity:.85}
-@media (max-width:640px){.mini{width:88px; height:68px}}
-.ayuda{font:500 16px/1.5 var(--f-ui); border-top:2px solid var(--negro); padding-top:20px; margin-top:64px}
-.ayuda b{font-weight:700}
-.ayuda p{margin:0 0 8px}
-.notas{font:400 15px/1.55 var(--f-ui); color:#3a3631; margin-top:56px; padding:28px 0 96px; border-top:1px solid var(--linea)}
-.notas h2{font-size:20px; margin-bottom:16px}
-.notas ol{padding-left:22px; margin:0}
-.notas li{margin-bottom:8px}
-@media (max-width:640px){body{font-size:18px} .nav{gap:16px; font-size:14px} .nav .nb{display:none} .barra{flex-wrap:wrap; row-gap:12px} .nav{width:100%; justify-content:space-between} figure.foto{padding:0} figure.foto figcaption{padding:0 22px} .barras{height:180px; margin-bottom:40px}}
-
-.relacionados{margin:56px 0 0; padding:22px 0 18px; border-top:2px solid var(--negro)}
-.relacionados+.indice{margin-top:28px}
-.relacionados p{margin:0 0 10px; font:italic 400 18px/1.2 var(--f-texto); color:var(--gris)}
-.relacionados ul{list-style:none; margin:0; padding:0; columns:2; column-gap:28px}
-.relacionados li{font:600 16px/1.35 var(--f-ui); padding:5px 0; break-inside:avoid}
-.relacionados a{text-decoration:none}
-.relacionados a:hover{text-decoration:underline}
-.relacionados small{font:500 13px/1 var(--f-ui); color:var(--gris)}
-@media (max-width:560px){.relacionados ul{columns:1}}
-.migas{position:sticky; top:0; z-index:40; background:rgba(251,246,236,.95); -webkit-backdrop-filter:blur(10px); backdrop-filter:blur(10px); border-bottom:1px solid var(--linea); padding:11px clamp(20px,4vw,48px)}
-.migas ol{list-style:none; margin:0; padding:0; display:flex; align-items:center; gap:8px; font:600 14px/1.3 var(--f-ui); color:var(--gris); white-space:nowrap; overflow:hidden}
-.migas li{display:flex; align-items:center; gap:8px; min-width:0}
-.migas li:not([aria-current]){flex:none}
-.migas li+li::before{content:"›"; color:var(--coral); font-weight:700}
-.migas a{color:var(--gris); text-decoration:none}
-.migas a:hover{color:var(--negro); text-decoration:underline; text-underline-offset:3px}
-.migas [aria-current]{color:var(--negro); overflow:hidden; text-overflow:ellipsis}
-.migas [aria-current] span{overflow:hidden; text-overflow:ellipsis}
-.circulo{scroll-margin-top:64px}
-.nav a{white-space:nowrap}
-@media (max-width:760px){.nav{overflow-x:auto; scrollbar-width:none; gap:18px}.nav::-webkit-scrollbar{display:none}}
-.puerta{margin:30px 0 34px; padding:20px 22px; background:#f3ecdd; border-left:4px solid var(--coral)}
-.puerta p{font:500 17px/1.5 var(--f-ui); margin:0 0 10px}
-.puerta a{font:700 16px/1.3 var(--f-ui); color:var(--coral-txt); text-underline-offset:3px}
-.puerta a i{font-style:normal}
-.puerta a:hover{color:var(--negro)}
-.puerta a[data-prep] i::after{content:"  En preparación"; font:500 13px/1 var(--f-ui); color:var(--gris)}
-</style>
+<link rel="stylesheet" href="../css/desafio.css?v=4">
 </head>
 <body>
 <header class="barra"><a class="marca" href="../#/">Minga Social</a><nav class="nav"><a href="../#/temas">Causas</a><a href="../que-puedo-hacer.html">¿Qué puedo hacer?</a><a href="../#/noticias">Noticias</a><a href="../organizaciones.html">Organizaciones</a><a href="../#/minga">¿Qué es una minga?</a><a class="nb" href="../#/buscar">Buscar</a></nav></header>
-<nav class="migas" aria-label="Estás en"><ol><li><a href="../#/temas">Causas</a></li><li><a href="../#/area/inclusion">Inclusión</a></li><li aria-current="page"><span>Personas con discapacidad</span></li></ol></nav>
-<main>
-<div class="col cab">
-  <h1>Personas con discapacidad</h1>
-  <p class="entrada">Un hombre en silla de ruedas entra a una tienda con su hermana. El vendedor le pregunta a ella qué talla usa él. En la encuesta nacional de 2022, una de cada cuatro personas adultas con discapacidad dijo que se sintió discriminada en el último año, el doble que el resto. Y poco más de una de cada cuatro tiene trabajo, cuando entre las demás son seis de cada diez.</p>
-  <p class="entrada">Una parte de esa distancia se acorta pasando tiempo juntos. En Canadá, un estudio siguió durante 20 años a más de 50 mil jóvenes con discapacidad intelectual o del desarrollo. Quienes hacían deporte en Olimpiadas Especiales tenían la mitad del riesgo de recibir un diagnóstico de depresión. Esos equipos necesitan compañeros, y las oficinas también. Cualquiera que juegue a la pelota, salga a caminar o tenga un puesto de trabajo puede ser uno de ellos. ¿En qué equipo tuyo cabe una persona más?</p>
-  <p class="ir"><a href="#p3"><span class="ir-txt"><em>Esto me importa.</em><b>¿Qué puedo hacer?</b></span><span class="ir-flecha" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 5v14M6 13l6 6 6-6"/></svg></span></a></p>
+
+<main class="dos-puertas" data-color="rosado">
+<div class="poster"><img src="https://images.unsplash.com/photo-1772723246506-6fd0892fbb9a?w=1800&q=72&auto=format&fit=crop" style="object-position:50% 25%" alt="Dos amigas sonríen apoyadas una en la otra; una de ellas tiene síndrome de Down">
+  <div class="w">
+    <nav class="migas" aria-label="Estás en"><ol><li><a href="../#/temas">Causas</a></li><li><a href="../#/area/inclusion">Inclusión</a></li><li aria-current="page"><span>Personas con discapacidad</span></li></ol></nav>
+    <h1>Personas con discapacidad</h1>
+  </div>
 </div>
-<figure class="foto"><img src="https://images.unsplash.com/photo-1772723246506-6fd0892fbb9a?w=1800&q=72&auto=format&fit=crop" style="object-position:50% 25%" alt="Dos amigas sonríen apoyadas una en la otra; una de ellas tiene síndrome de Down"><figcaption>En 2022, una de cada cuatro personas adultas con discapacidad en Chile dijo que se sintió discriminada en el último año.</figcaption></figure>
-<div class="col">
-  <nav class="relacionados" aria-label="Desafíos relacionados"><p>Desafíos relacionados</p><ul><li><a href="cuidar-a-quien-cuida.html">Cuidar a quien cuida</a></li><li><a href="neurodivergencias.html">Neurodivergencias</a></li><li><a href="cohesion.html">Tolerancia y diversidad</a></li><li><a href="edadismo.html">Edadismo</a></li><li><a href="convivencia-escolar.html">Vida escolar</a></li><li><a href="pobreza-infantil.html">Pobreza infantil</a></li><li><a href="buen-trato.html">Buen trato en el trabajo</a></li></ul></nav>
-  <nav class="indice" aria-label="En este desafío"><p>En este desafío</p><ol>
-    <li><a href="#p1">Lo que está pasando</a></li>
-    <li><a href="#p2">Por qué también es asunto tuyo</a></li>
-    <li><a href="#p3">Cómo hacerse cargo</a></li>
-    <li><a href="#p7">Organizaciones que trabajan en esto</a></li>
-    <li><a href="#p4">Lo que muestra la evidencia</a></li>
-    <li><a href="#p5">Lo que todavía no sabemos</a></li>
-    <li><a href="#p6">Para profundizar</a></li>
-  </ol></nav>
-  <section class="parte" id="p1">
-    <h2><span class="n">1</span>Lo que está pasando</h2>
-    <p>Hay discapacidades que se ven y otras que no. Está la vecina que se mueve en silla de ruedas, el primo que escucha poco de un oído, la mujer que necesita que le expliquen el trámite con calma. En Chile, el 17,6% de las personas adultas tiene alguna discapacidad.<sup><a href="#n1">1</a></sup> El censo, que solo cuenta las dificultades grandes, llega al 11,1% desde los cinco años.<sup><a href="#n2">2</a></sup> Lo más frecuente es que cueste caminar o ver.<sup><a href="#n3">3</a></sup> Más de la mitad tiene 60 años o más, así que muchos llegaremos a vivirlo.<sup><a href="#n4">4</a></sup></p>
 
-    <h3>Cómo hablar y tratar a una persona con discapacidad</h3>
-    <p>En la encuesta nacional de 2022, el 26,2% de los adultos con discapacidad dijo que se sintió discriminado en el último año. Entre el resto fue el 13%.<sup><a href="#n5">5</a></sup> A veces es un insulto. Muchas otras es algo chico y repetido: hablarle al acompañante, tratar a un adulto como niño, empujar una silla sin preguntar.</p>
-    <p>Las recomendaciones del Servicio Nacional de la Discapacidad caben en una conversación. A un adulto se le habla como adulto.<sup><a href="#n6">6</a></sup> Antes de ayudar se pregunta si quiere ayuda y cómo. La silla de ruedas es parte del espacio personal, y nadie la mueve ni se apoya en ella sin permiso. Con una persona ciega, preséntate, avisa cuando te vas y di «a tu izquierda» en vez de «ahí». Con una persona sorda, ponte de frente y con luz en la cara. Con alguien con discapacidad intelectual, usa frases claras y dale tiempo.<sup><a href="#n7">7</a></sup></p>
-    <p>También importan las palabras. Se dice «persona con discapacidad» o «en situación de discapacidad», y «persona ciega» o «persona sorda». No se dice que alguien «sufre» una discapacidad, y se evitan «discapacitado» y «minusválido».<sup><a href="#n8">8</a></sup> Si te equivocas, corriges y sigues conversando.</p>
-    <p>La distancia es mayor con la discapacidad intelectual. En una encuesta chilena a 395 adultos, casi nadie la reconoció en un caso descrito, y fue alto el deseo de mantenerse lejos de esa persona.<sup><a href="#n9">9</a></sup></p>
-    <aside class="puerta"><p>Más de la mitad de las personas con discapacidad tiene 60 años o más, y a muchas les hablan como a niños por las dos razones.</p><a href="edadismo.html" data-desafio="edadismo">Ver Edadismo <i aria-hidden="true">›</i></a></aside>
-
-    <h3>Accesibilidad en la calle y en los lugares</h3>
-    <p>Siete de cada diez adultos con discapacidad encuentran obstáculos en su entorno para hacer su vida. Entre los demás son dos o tres de cada diez.<sup><a href="#n10">10</a></sup> El lugar que más cuesta es el transporte público.</p>
-    <div class="grafico" role="img" aria-label="Personas adultas con discapacidad a las que les es difícil usar cada lugar. Espacios públicos, 36,0%. Comercio, 38,6%. Transporte público, 50,0%.">
-      <h3>Personas con discapacidad a las que les cuesta usar cada lugar</h3>
-      <div class="barras"><div><b>36,0%</b><span style="height:72%"></span><i>Espacios públicos</i></div><div><b>38,6%</b><span style="height:77%"></span><i>Comercio</i></div><div><b>50,0%</b><span style="height:100%"></span><i>Transporte público</i></div></div>
-      <small>III Estudio Nacional de la Discapacidad, 2022. Entre las personas sin discapacidad son 6,0%, 6,8% y 10,0%.<sup><a href="#n11">11</a></sup></small>
+<div class="w trio">
+  <div class="resumen">
+    <p class="entrada">Un hombre en silla de ruedas entra a una tienda con su hermana. El vendedor le pregunta a ella qué talla usa él. En la encuesta nacional de 2022, una de cada cuatro personas adultas con discapacidad dijo que se sintió discriminada en el último año, el doble que el resto. Y poco más de una de cada cuatro tiene trabajo, cuando entre las demás son seis de cada diez.</p>
+    <p class="entrada">Una parte de esa distancia se acorta pasando tiempo juntos. En Canadá, un estudio siguió durante 20 años a más de 50 mil jóvenes con discapacidad intelectual o del desarrollo. Quienes hacían deporte en Olimpiadas Especiales tenían la mitad del riesgo de recibir un diagnóstico de depresión. Esos equipos necesitan compañeros, y las oficinas también. Cualquiera que juegue a la pelota, salga a caminar o tenga un puesto de trabajo puede ser uno de ellos. ¿En qué equipo tuyo cabe una persona más?</p>
+    <p class="ir"><a href="#p3"><span class="ir-txt"><em>Esto me importa.</em><b>¿Qué puedo hacer?</b></span><span class="ir-flecha" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 5v14M6 13l6 6 6-6"/></svg></span></a></p>
+  </div>
+  <section class="parte tuyo" id="p2">
+    <h2>Por qué también es asunto tuyo</h2>
+    <div class="col">
+    <p>Una ciudad se arma con muchas decisiones pequeñas, y varias son tuyas. A quién miras cuando haces una pregunta. Dónde dejas el auto mientras compras el pan. Si te mueves cuando sube una silla a la micro, o si sigues mirando el teléfono. Si tu hija invita al cumpleaños al compañero que se comunica con las manos. Si en tu trabajo alguien dice «no sabríamos cómo hacerlo» y tú respondes que se puede averiguar. Si el equipo del domingo tiene lugar para quien corre más lento. Casi nunca hay mala intención cuando una persona queda fuera; basta con que nadie haya pensado en ella. Y pensar en ella está en tus manos. Además, lo que se abre para otro queda abierto para ti, para tu papá cuando camine con bastón o para el hijo de tu hijo. Los lugares donde caben todos se construyen entre los que ya están adentro, y tú estás adentro de varios.</p>
     </div>
-    <p>En una medición pequeña de 2026, un grupo de investigadores comparó viajes por Santiago de personas con y sin movilidad reducida. Las primeras tardaron hasta un 40% más, entre 15 y 20 minutos extra por viaje.<sup><a href="#n12">12</a></sup> Lo que más complicó en los buses a quienes tenían una discapacidad física fue la gente: los otros pasajeros no les cedían los asientos ni los espacios reservados.<sup><a href="#n13">13</a></sup></p>
-    <p>Hay una parte que depende de cada uno. No ocupar el estacionamiento reservado ni siquiera por un minuto.<sup><a href="#n14">14</a></sup> No dejar la bicicleta, la basura o el auto sobre la vereda, porque quien va en silla tiene que bajar a la calle. Dejar pasar primero en la fila: desde 2025, las personas con credencial de discapacidad y quienes las cuidan tienen atención preferente en todo lugar que atiende público.<sup><a href="#n15">15</a></sup></p>
-    <p>Los apoyos tampoco llegan igual a todos. Con bastones, sillas, audífonos u otras ayudas técnicas cuenta el 72,3% de las personas con discapacidad de los hogares con más ingresos. En los hogares con menos ingresos es el 47,1%.<sup><a href="#n16">16</a></sup></p>
-
-    <h3>Lengua de señas</h3>
-    <p>En Chile, 399 mil personas tienen mucha dificultad para oír o no oyen.<sup><a href="#n17">17</a></sup> Algunas perdieron la audición con los años y siguen hablando español. Otras crecieron sordas, y su idioma es la lengua de señas chilena, con su propia gramática. Desde 2021 la ley la reconoce como lengua oficial de las personas sordas.<sup><a href="#n18">18</a></sup> Se dice «lengua» y no «lenguaje», porque es un idioma como cualquier otro.<sup><a href="#n8">8</a></sup></p>
-    <p>La mayoría de los niños sordos nace en familias que oyen.<sup><a href="#n19">19</a></sup> Si nadie en la casa aprende señas, el niño se queda fuera de lo que se conversa. En un estudio con adultos sordos de Estados Unidos, ocho de cada diez hijos de padres oyentes contaron que de niños casi no entendían lo que hablaba su familia en la mesa.<sup><a href="#n20">20</a></sup> Una mujer sorda chilena lo dice así: «mi familia no sabe lengua de señas, mi papá y mi mamá no saben nada».<sup><a href="#n21">21</a></sup></p>
-    <p>Aprender lo básico está al alcance. Hay municipios que han abierto cursos gratuitos, como Cerro Navia y San Miguel, y fundaciones con profesores sordos que enseñan por internet.<sup><a href="#n22">22</a></sup><sup><a href="#n23">23</a></sup><sup><a href="#n24">24</a></sup> Saludar, preguntar el nombre y ofrecer ayuda ya cambia una compra en el almacén.</p>
-
-    <h3>Inclusión en el trabajo</h3>
-    <p>En 2024 trabajaba el 27,6% de las personas con discapacidad de 15 años y más. Entre las demás, el 61,3%.<sup><a href="#n25">25</a></sup> La distancia creció desde 2017.<sup><a href="#n26">26</a></sup> Una parte puede explicarse por la edad, porque más de la mitad tiene 60 años o más. En los países de la OCDE la diferencia también es grande, de 27 puntos.<sup><a href="#n27">27</a></sup></p>
-    <div class="grafico" role="img" aria-label="Personas de 15 años y más que trabajan en Chile, 2024. Con discapacidad, 27,6%. Sin discapacidad, 61,3%.">
-      <h3>Personas de 15 años y más que trabajan, 2024</h3>
-      <div class="barras"><div><b>27,6%</b><span style="height:45%"></span><i>Con discapacidad</i></div><div><b>61,3%</b><span style="height:100%"></span><i>Sin discapacidad</i></div></div>
-      <small>Instituto UNAB de Políticas Públicas, con Casen 2024.<sup><a href="#n25">25</a></sup></small>
-    </div>
-    <p>Las empresas de 100 trabajadores o más deben tener al menos un 1% de personas con discapacidad en su equipo.<sup><a href="#n28">28</a></sup> En 2025, una de cada cuatro tenía esas contrataciones; la ley también permite cumplir de otras formas.<sup><a href="#n29">29</a></sup> Quedarse también cuesta: de los más de 150 mil contratos registrados desde que existe la ley, en 2026 seguía vigente poco más de un tercio.<sup><a href="#n30">30</a></sup></p>
-    <p>La falta de trabajo pesa sobre toda la casa. Un hogar chileno donde vive una persona con discapacidad necesitaría casi la mitad más de ingresos para vivir igual que uno parecido sin ella.<sup><a href="#n31">31</a></sup> El gasto en salud es más del doble.<sup><a href="#n32">32</a></sup> Y muchas veces alguien deja su empleo para cuidar. La pobreza que mira la salud, la educación, el trabajo y la vivienda alcanza al 27,4% de las personas con discapacidad y al 16,2% de las demás.<sup><a href="#n33">33</a></sup> En los hogares con menos ingresos trabaja apenas el 13,4% de las personas con discapacidad, y en los de más ingresos, el 56,7%.<sup><a href="#n34">34</a></sup></p>
-    <aside class="puerta"><p>Detrás de muchas personas con discapacidad hay alguien, la mayoría de las veces una mujer, que cuida todos los días.</p><a href="cuidar-a-quien-cuida.html" data-desafio="cuidar-a-quien-cuida">Ver Cuidar a quien cuida <i aria-hidden="true">›</i></a></aside>
-    <aside class="puerta"><p>Llegar a un trabajo es el primer paso. Cómo te tratan ahí adentro decide si te quedas.</p><a href="buen-trato.html" data-desafio="buen-trato-trabajo">Ver Buen trato en el trabajo <i aria-hidden="true">›</i></a></aside>
-
-    <h3>Deporte y recreación para todos</h3>
-    <p>En el último mes, el 11,0% de los adultos con discapacidad hizo ejercicio o deporte. Entre los demás, el 22,9%. También salen menos al aire libre y se juntan menos con familia y amigos.<sup><a href="#n35">35</a></sup> A veces falta la rampa o el camarín. Otras veces falta alguien que pase a buscar, o que haya pensado en invitar.</p>
-    <p>En Chile ya existe dónde jugar juntos. El Comité Paralímpico tiene un buscador de clubes en todo el país.<sup><a href="#n36">36</a></sup> Olimpiadas Especiales, además, tiene competencias de deporte unificado, con equipos que mezclan a personas con y sin discapacidad intelectual.<sup><a href="#n37">37</a></sup></p>
-
-    <h3>Niños con discapacidad en el barrio</h3>
-    <p>El 14,7% de los niños y adolescentes de Chile tiene alguna discapacidad.<sup><a href="#n38">38</a></sup> En una semana cualquiera, siete de cada diez se juntan a jugar o a conversar con amigos. Entre los demás son casi nueve de cada diez.<sup><a href="#n39">39</a></sup> También cuentan más veces que los tratan mal o los discriminan: el 67,8%, frente al 38,1%.<sup><a href="#n40">40</a></sup></p>
-    <p>Para uno de cada cinco, los lugares donde se juntan los niños son un obstáculo.<sup><a href="#n41">41</a></sup> La plaza es un buen ejemplo. El columpio, el resbalín y la arena, que están en casi todas, son los que dejan fuera a muchos.<sup><a href="#n42">42</a></sup> Un suelo firme y algunos juegos accesibles cambian eso.<sup><a href="#n43">43</a></sup> También ayuda que otro niño se acerque y diga «¿jugamos?», y que en su casa ya hayan conversado de lo que se puede preguntar y cómo.</p>
-    <p>En las familias con menos recursos hay menos tiempo para la plaza. En entrevistas a cuidadoras de la zona poniente de Santiago aparecen los viajes largos a las terapias, las tardes de trabajo que se pierden y las redes de vecinas que ayudan a seguir.<sup><a href="#n44">44</a></sup></p>
-    <aside class="puerta"><p>El recreo es el lugar donde más se nota quién queda fuera, y donde un compañero puede cambiarlo.</p><a href="convivencia-escolar.html" data-desafio="convivencia-escolar">Ver Vida escolar <i aria-hidden="true">›</i></a></aside>
   </section>
 </div>
-<section class="parte tuyo" id="p2">
-  <div class="col">
-    <h2><span class="n">2</span>Por qué también es asunto tuyo</h2>
-    <p>Una ciudad se arma con muchas decisiones pequeñas, y varias son tuyas. A quién miras cuando haces una pregunta. Dónde dejas el auto mientras compras el pan. Si te mueves cuando sube una silla a la micro, o si sigues mirando el teléfono. Si tu hija invita al cumpleaños al compañero que se comunica con las manos. Si en tu trabajo alguien dice «no sabríamos cómo hacerlo» y tú respondes que se puede averiguar. Si el equipo del domingo tiene lugar para quien corre más lento. Casi nunca hay mala intención cuando una persona queda fuera; basta con que nadie haya pensado en ella. Y pensar en ella está en tus manos. Además, lo que se abre para otro queda abierto para ti, para tu papá cuando camine con bastón o para el hijo de tu hijo. Los lugares donde caben todos se construyen entre los que ya están adentro, y tú estás adentro de varios.</p>
-  </div>
-</section>
-<div class="col">
-  <section class="parte" id="p3">
-    <h2><span class="n">3</span>Cómo hacerse cargo</h2>
-    <p>Son dos acciones. La primera es para tu tiempo libre: ir y participar, como uno más. La segunda es para tu trabajo y toma más tiempo, porque hay que convencer a otros. Ninguna pide ser experto. En las dos hay una organización que sabe cómo hacerlo y que te acompaña.</p>
-    <div class="circulos">
+
+<nav class="puertas w" aria-label="Las dos partes de este desafío">
+  <a href="#p3"><b>Lo que puedes hacer tú</b><span>Dos acciones y las organizaciones que ya trabajan en esto. 4 minutos de lectura.</span></a>
+  <a href="#p1"><b>El desafío en profundidad</b><span>Lo que está pasando, la evidencia y dónde seguir leyendo. 10 minutos de lectura.</span></a>
+</nav>
+
+<div id="parte1">
+  <section class="parte w" id="p3">
+    <div class="cabeza"><h2>Cómo hacerse cargo</h2><div><p>Son dos acciones. La primera es para tu tiempo libre: ir y participar, como uno más. La segunda es para tu trabajo y toma más tiempo, porque hay que convencer a otros. Ninguna pide ser experto. En las dos hay una organización que sabe cómo hacerlo y que te acompaña.</p></div></div>
+    <div class="circulos par">
       <div class="circulo" id="hacer-1">
         <p class="donde">En tu tiempo libre, una vez a la semana o al mes</p>
         <h3>Participar en actividades inclusivas junto a personas con discapacidad</h3>
-        <p>El trato directo cambia la mirada. En una revisión de doce estudios en colegios, pasar tiempo con personas con discapacidad mejoró la actitud de los niños. Verlas en un video no alcanzó.<sup><a href="#n45">45</a></sup> En quienes tienen una discapacidad, participar se asocia con menos depresión: en Canadá, los jóvenes que hacían deporte en Olimpiadas Especiales tenían la mitad del riesgo de recibir un diagnóstico de depresión.<sup><a href="#n46">46</a></sup></p>
-        <p><b>Elige algo que te guste.</b> Si juegas fútbol o básquetbol, inscríbete como deportista unificado en Olimpiadas Especiales Chile y entrena en el mismo equipo que personas con discapacidad intelectual.<sup><a href="#n47">47</a></sup> Si prefieres los paseos, el Programa Amistad de Best Buddies organiza salidas al cine, caminatas y picnics.<sup><a href="#n48">48</a></sup> Coanil recibe voluntarios regulares en distintas regiones, desde una vez al mes.<sup><a href="#n49">49</a></sup> También puedes buscar un club cerca con el Comité Paralímpico.<sup><a href="#n36">36</a></sup></p>
+        <p>El trato directo cambia la mirada. En una revisión de doce estudios en colegios, pasar tiempo con personas con discapacidad mejoró la actitud de los niños. Verlas en un video no alcanzó.<sup><a href="#n1">1</a></sup> En quienes tienen una discapacidad, participar se asocia con menos depresión: en Canadá, los jóvenes que hacían deporte en Olimpiadas Especiales tenían la mitad del riesgo de recibir un diagnóstico de depresión.<sup><a href="#n2">2</a></sup></p>
+        <details><summary>Cómo hacerlo, paso a paso</summary>
+        <p><b>Elige algo que te guste.</b> Si juegas fútbol o básquetbol, inscríbete como deportista unificado en Olimpiadas Especiales Chile y entrena en el mismo equipo que personas con discapacidad intelectual.<sup><a href="#n3">3</a></sup> Si prefieres los paseos, el Programa Amistad de Best Buddies organiza salidas al cine, caminatas y picnics.<sup><a href="#n4">4</a></sup> Coanil recibe voluntarios regulares en distintas regiones, desde una vez al mes.<sup><a href="#n5">5</a></sup> También puedes buscar un club cerca con el Comité Paralímpico.<sup><a href="#n6">6</a></sup></p>
         <p><b>Ve como compañero.</b> Vas a jugar, a conversar y a pasarlo bien. Pregunta antes de ayudar y deja que cada uno haga lo que puede hacer.</p>
         <p><b>Vuelve.</b> Una amistad necesita repetirse. Anota la fecha del mes siguiente antes de irte, y avisa con tiempo si no puedes ir.</p>
         <p><b>Lleva a alguien.</b> Un hijo, una amiga, el grupo de la oficina. Y si después nace una amistad, invita tú: a tu casa, a tu asado, a tu partido.</p>
-        <p>Lo que hay que cuidar es que el vínculo siga fuera de la actividad. Un estudio en diez países encontró que los deportistas se sentían menos incluidos en su barrio que sus compañeros sin discapacidad, también cuando jugaban en el mismo equipo.<sup><a href="#n50">50</a></sup></p>
+        <p>Lo que hay que cuidar es que el vínculo siga fuera de la actividad. Un estudio en diez países encontró que los deportistas se sentían menos incluidos en su barrio que sus compañeros sin discapacidad, también cuando jugaban en el mismo equipo.<sup><a href="#n7">7</a></sup></p>
+        </details>
       </div>
       <div class="circulo" id="hacer-2">
         <p class="donde">En tu trabajo, durante los próximos meses</p>
         <h3>Promover en tu trabajo el empleo con apoyo para personas con discapacidad</h3>
-        <p>En el empleo con apoyo, la persona entra a un trabajo común, con contrato, y un preparador laboral la acompaña a ella y al equipo mientras aprende. Se busca primero el puesto y se aprende ahí. En 17 ensayos con personas con enfermedades mentales graves, este camino más que duplicó la probabilidad de conseguir un empleo, comparado con los programas tradicionales.<sup><a href="#n51">51</a></sup></p>
-        <p><b>Ponlo en la conversación.</b> Pregunta a quien contrata si han trabajado con personas con discapacidad y qué los frena. Lleva el dato de una encuesta a empleadores de Estados Unidos: seis de cada diez ajustes no tuvieron ningún costo.<sup><a href="#n52">52</a></sup></p>
-        <p><b>Lleva un contacto concreto.</b> En Chile, Best Buddies, Fundación Avanzar y ConTrabajo buscan a la persona, preparan al equipo y la acompañan en el puesto.<sup><a href="#n53">53</a></sup><sup><a href="#n54">54</a></sup><sup><a href="#n55">55</a></sup> Propón una reunión de media hora con una de ellas. Sirve también para una empresa chica, aunque la ley no la obligue.</p>
+        <p>En el empleo con apoyo, la persona entra a un trabajo común, con contrato, y un preparador laboral la acompaña a ella y al equipo mientras aprende. Se busca primero el puesto y se aprende ahí. En 17 ensayos con personas con enfermedades mentales graves, este camino más que duplicó la probabilidad de conseguir un empleo, comparado con los programas tradicionales.<sup><a href="#n8">8</a></sup></p>
+        <details><summary>Cómo hacerlo, paso a paso</summary>
+        <p><b>Ponlo en la conversación.</b> Pregunta a quien contrata si han trabajado con personas con discapacidad y qué los frena. Lleva el dato de una encuesta a empleadores de Estados Unidos: seis de cada diez ajustes no tuvieron ningún costo.<sup><a href="#n9">9</a></sup></p>
+        <p><b>Lleva un contacto concreto.</b> En Chile, Best Buddies, Fundación Avanzar y ConTrabajo buscan a la persona, preparan al equipo y la acompañan en el puesto.<sup><a href="#n10">10</a></sup><sup><a href="#n11">11</a></sup><sup><a href="#n12">12</a></sup> Propón una reunión de media hora con una de ellas. Sirve también para una empresa chica, aunque la ley no la obligue.</p>
         <p><b>Piensen en un puesto real.</b> Hagan la lista de tareas que hoy nadie alcanza a hacer bien. Un puesto con tareas claras es mejor punto de partida que un cupo sin función.</p>
-        <p><b>Ofrécete para enseñar.</b> Este paso no depende de ningún jefe. Explica la tarea, almuerza con la persona nueva, dile a quién preguntarle. En un estudio de Estados Unidos, quienes aprendieron el trabajo con sus propios compañeros duraron en promedio un año más en el puesto.<sup><a href="#n56">56</a></sup></p>
-        <p>El momento delicado viene después de los primeros meses, cuando el preparador se va. En Chile, según un informe de 2026, solo un 37% de las personas contratadas con programas de organizaciones seguía en su puesto a los nueve meses.<sup><a href="#n57">57</a></sup> Acuerden desde el inicio quién la seguirá acompañando.</p>
+        <p><b>Ofrécete para enseñar.</b> Este paso no depende de ningún jefe. Explica la tarea, almuerza con la persona nueva, dile a quién preguntarle. En un estudio de Estados Unidos, quienes aprendieron el trabajo con sus propios compañeros duraron en promedio un año más en el puesto.<sup><a href="#n13">13</a></sup></p>
+        <p>El momento delicado viene después de los primeros meses, cuando el preparador se va. En Chile, según un informe de 2026, solo un 37% de las personas contratadas con programas de organizaciones seguía en su puesto a los nueve meses.<sup><a href="#n14">14</a></sup> Acuerden desde el inicio quién la seguirá acompañando.</p>
+        </details>
       </div>
     </div>
   </section>
-  <section class="parte" id="p7">
-    <h2><span class="n">4</span>Organizaciones que trabajan en esto</h2>
-    <p>Hay personas que ya están trabajando en esto. Conoce lo que hacen y, si quieres hacer más, súmate.</p>
+
+  <section class="parte banda arena" id="p7"><div class="w">
+    <div class="cabeza"><h2>Organizaciones que trabajan en esto</h2><p>Hay personas que ya están trabajando en esto. Conoce lo que hacen y, si quieres hacer más, súmate.</p></div>
     <div class="orgs">
       <a href="https://www.olimpiadasespecialeschile.org/"><img src="https://www.google.com/s2/favicons?domain=olimpiadasespecialeschile.org&sz=64" alt=""><div><h3>Olimpiadas Especiales Chile</h3><p>Organiza entrenamientos y competencias para personas con discapacidad intelectual. Recibe voluntarios y deportistas sin discapacidad para sus equipos mixtos.</p><span>olimpiadasespecialeschile.org</span></div></a>
       <a href="https://bestbuddieschile.org/"><img src="https://www.google.com/s2/favicons?domain=bestbuddieschile.org&sz=64" alt=""><div><h3>Best Buddies Chile</h3><p>Crea amistades entre personas con y sin discapacidad intelectual, y las acompaña a encontrar trabajo.</p><span>bestbuddieschile.org</span></div></a>
@@ -282,108 +84,178 @@ blockquote footer{font:500 14px/1.45 var(--f-ui); color:var(--gris)}
       <a href="https://fundacionlsch.cl/"><img src="https://www.google.com/s2/favicons?domain=fundacionlsch.cl&sz=64" alt=""><div><h3>Fundación LSCh</h3><p>Enseña lengua de señas chilena por internet, con profesores sordos.</p><span>fundacionlsch.cl</span></div></a>
     </div>
     <a class="buscar-orgs" href="../organizaciones.html?area=inclusion&amp;desde=trato-digno"><div><b>Busca organizaciones cerca de ti</b><span>Más de 17 mil organizaciones de todo Chile, por región, comuna y causa.</span></div><i aria-hidden="true">›</i></a>
+  </div></section>
+  <a class="sigue" href="#p1"><div class="w"><b>El desafío en profundidad</b><span>Lo que está pasando, la evidencia y dónde seguir leyendo. 10 minutos de lectura.</span></div></a>
+</div>
+
+<div id="parte2">
+  <section class="parte w" id="p1">
+    <h2>Lo que está pasando</h2>
+    <div class="fila uno"><div class="lee">
+    <p>Hay discapacidades que se ven y otras que no. Está la vecina que se mueve en silla de ruedas, el primo que escucha poco de un oído, la mujer que necesita que le expliquen el trámite con calma. En Chile, el 17,6% de las personas adultas tiene alguna discapacidad.<sup><a href="#n15">15</a></sup> El censo, que solo cuenta las dificultades grandes, llega al 11,1% desde los cinco años.<sup><a href="#n16">16</a></sup> Lo más frecuente es que cueste caminar o ver.<sup><a href="#n17">17</a></sup> Más de la mitad tiene 60 años o más, así que muchos llegaremos a vivirlo.<sup><a href="#n18">18</a></sup></p>
+    </div><div class="lado"><div class="cien" role="img" aria-label="18 de cada 100"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    <p class="cien-t">En Chile, el 17,6% de las personas adultas tiene alguna discapacidad.<sup><a href="#n15">15</a></sup></p></div></div>
+    <details class="cap"><summary><h3>Cómo hablar y tratar a una persona con discapacidad</h3><p>El 26,2% de los adultos con discapacidad se sintió discriminado en el último año.</p><b>26,2%</b></summary>
+      <div class="fila"><div class="lee">
+        <p>En la encuesta nacional de 2022, el 26,2% de los adultos con discapacidad dijo que se sintió discriminado en el último año. Entre el resto fue el 13%.<sup><a href="#n19">19</a></sup> A veces es un insulto. Muchas otras es algo chico y repetido: hablarle al acompañante, tratar a un adulto como niño, empujar una silla sin preguntar.</p>
+    <p>Las recomendaciones del Servicio Nacional de la Discapacidad caben en una conversación. A un adulto se le habla como adulto.<sup><a href="#n20">20</a></sup> Antes de ayudar se pregunta si quiere ayuda y cómo. La silla de ruedas es parte del espacio personal, y nadie la mueve ni se apoya en ella sin permiso. Con una persona ciega, preséntate, avisa cuando te vas y di «a tu izquierda» en vez de «ahí». Con una persona sorda, ponte de frente y con luz en la cara. Con alguien con discapacidad intelectual, usa frases claras y dale tiempo.<sup><a href="#n21">21</a></sup></p>
+    <p>También importan las palabras. Se dice «persona con discapacidad» o «en situación de discapacidad», y «persona ciega» o «persona sorda». No se dice que alguien «sufre» una discapacidad, y se evitan «discapacitado» y «minusválido».<sup><a href="#n22">22</a></sup> Si te equivocas, corriges y sigues conversando.</p>
+    <p>La distancia es mayor con la discapacidad intelectual. En una encuesta chilena a 395 adultos, casi nadie la reconoció en un caso descrito, y fue alto el deseo de mantenerse lejos de esa persona.<sup><a href="#n23">23</a></sup></p>
+      </div><div class="lado"><div class="grafico" role="img" aria-label="Adultos que se sintieron discriminados en el último año: Sin discapacidad, 13%, Con discapacidad, 26,2%"><h3>Adultos que se sintieron discriminados en el último año</h3><div class="barras"><div style="--v:50"><b>13%</b><span></span><i>Sin discapacidad</i></div><div style="--v:100"><b>26,2%</b><span></span><i>Con discapacidad</i></div></div><small>Servicio Nacional de la Discapacidad.<sup><a href="#n19">19</a></sup></small></div>
+        <aside class="puerta"><p>Más de la mitad de las personas con discapacidad tiene 60 años o más, y a muchas les hablan como a niños por las dos razones.</p><a href="edadismo.html" data-desafio="edadismo">Ver Edadismo <i aria-hidden="true">›</i></a></aside></div></div>
+    </details>
+    <details class="cap"><summary><h3>Accesibilidad en la calle y en los lugares</h3><p>Siete de cada diez adultos con discapacidad encuentran obstáculos en su entorno para hacer su vida.</p><b>7 de 10</b></summary>
+      <div class="fila"><div class="lee">
+        <p>Siete de cada diez adultos con discapacidad encuentran obstáculos en su entorno para hacer su vida. Entre los demás son dos o tres de cada diez.<sup><a href="#n24">24</a></sup> El lugar que más cuesta es el transporte público.</p>
+    
+    <p>En una medición pequeña de 2026, un grupo de investigadores comparó viajes por Santiago de personas con y sin movilidad reducida. Las primeras tardaron hasta un 40% más, entre 15 y 20 minutos extra por viaje.<sup><a href="#n25">25</a></sup> Lo que más complicó en los buses a quienes tenían una discapacidad física fue la gente: los otros pasajeros no les cedían los asientos ni los espacios reservados.<sup><a href="#n26">26</a></sup></p>
+    <p>Hay una parte que depende de cada uno. No ocupar el estacionamiento reservado ni siquiera por un minuto.<sup><a href="#n27">27</a></sup> No dejar la bicicleta, la basura o el auto sobre la vereda, porque quien va en silla tiene que bajar a la calle. Dejar pasar primero en la fila: desde 2025, las personas con credencial de discapacidad y quienes las cuidan tienen atención preferente en todo lugar que atiende público.<sup><a href="#n28">28</a></sup></p>
+    <p>Los apoyos tampoco llegan igual a todos. Con bastones, sillas, audífonos u otras ayudas técnicas cuenta el 72,3% de las personas con discapacidad de los hogares con más ingresos. En los hogares con menos ingresos es el 47,1%.<sup><a href="#n29">29</a></sup></p>
+      </div><div class="lado"><div class="grafico" role="img" aria-label="Personas adultas con discapacidad a las que les es difícil usar cada lugar. Espacios públicos, 36,0%. Comercio, 38,6%. Transporte público, 50,0%.">
+      <h3>Personas con discapacidad a las que les cuesta usar cada lugar</h3>
+      <div class="barras"><div style="--v:72"><b>36,0%</b><span></span><i>Espacios públicos</i></div><div style="--v:77"><b>38,6%</b><span></span><i>Comercio</i></div><div style="--v:100"><b>50,0%</b><span></span><i>Transporte público</i></div></div>
+      <small>III Estudio Nacional de la Discapacidad, 2022. Entre las personas sin discapacidad son 6,0%, 6,8% y 10,0%.<sup><a href="#n30">30</a></sup></small>
+    </div></div></div>
+    </details>
+    <details class="cap"><summary><h3>Lengua de señas</h3><p>Desde 2021, la lengua de señas es la lengua oficial de las personas sordas en Chile.</p></summary>
+      <div class="fila sola"><div class="lee">
+        <p>En Chile, 399 mil personas tienen mucha dificultad para oír o no oyen.<sup><a href="#n31">31</a></sup> Algunas perdieron la audición con los años y siguen hablando español. Otras crecieron sordas, y su idioma es la lengua de señas chilena, con su propia gramática. Desde 2021 la ley la reconoce como lengua oficial de las personas sordas.<sup><a href="#n32">32</a></sup> Se dice «lengua» y no «lenguaje», porque es un idioma como cualquier otro.<sup><a href="#n22">22</a></sup></p>
+    <p>La mayoría de los niños sordos nace en familias que oyen.<sup><a href="#n33">33</a></sup> Si nadie en la casa aprende señas, el niño se queda fuera de lo que se conversa. En un estudio con adultos sordos de Estados Unidos, ocho de cada diez hijos de padres oyentes contaron que de niños casi no entendían lo que hablaba su familia en la mesa.<sup><a href="#n34">34</a></sup> Una mujer sorda chilena lo dice así: «mi familia no sabe lengua de señas, mi papá y mi mamá no saben nada».<sup><a href="#n35">35</a></sup></p>
+    <p>Aprender lo básico está al alcance. Hay municipios que han abierto cursos gratuitos, como Cerro Navia y San Miguel, y fundaciones con profesores sordos que enseñan por internet.<sup><a href="#n36">36</a></sup><sup><a href="#n37">37</a></sup><sup><a href="#n38">38</a></sup> Saludar, preguntar el nombre y ofrecer ayuda ya cambia una compra en el almacén.</p>
+      </div></div>
+    </details>
+    <details class="cap"><summary><h3>Inclusión en el trabajo</h3><p>En 2024 trabajaba el 27,6% de las personas con discapacidad de 15 años y más.</p><b>27,6%</b></summary>
+      <div class="fila"><div class="lee">
+        <p>En 2024 trabajaba el 27,6% de las personas con discapacidad de 15 años y más. Entre las demás, el 61,3%.<sup><a href="#n39">39</a></sup> La distancia creció desde 2017.<sup><a href="#n40">40</a></sup> Una parte puede explicarse por la edad, porque más de la mitad tiene 60 años o más. En los países de la OCDE la diferencia también es grande, de 27 puntos.<sup><a href="#n41">41</a></sup></p>
+    
+    <p>Las empresas de 100 trabajadores o más deben tener al menos un 1% de personas con discapacidad en su equipo.<sup><a href="#n42">42</a></sup> En 2025, una de cada cuatro tenía esas contrataciones; la ley también permite cumplir de otras formas.<sup><a href="#n43">43</a></sup> Quedarse también cuesta: de los más de 150 mil contratos registrados desde que existe la ley, en 2026 seguía vigente poco más de un tercio.<sup><a href="#n44">44</a></sup></p>
+    <p>La falta de trabajo pesa sobre toda la casa. Un hogar chileno donde vive una persona con discapacidad necesitaría casi la mitad más de ingresos para vivir igual que uno parecido sin ella.<sup><a href="#n45">45</a></sup> El gasto en salud es más del doble.<sup><a href="#n46">46</a></sup> Y muchas veces alguien deja su empleo para cuidar. La pobreza que mira la salud, la educación, el trabajo y la vivienda alcanza al 27,4% de las personas con discapacidad y al 16,2% de las demás.<sup><a href="#n47">47</a></sup> En los hogares con menos ingresos trabaja apenas el 13,4% de las personas con discapacidad, y en los de más ingresos, el 56,7%.<sup><a href="#n48">48</a></sup></p>
+      </div><div class="lado"><div class="grafico" role="img" aria-label="Personas de 15 años y más que trabajan en Chile, 2024. Con discapacidad, 27,6%. Sin discapacidad, 61,3%.">
+      <h3>Personas de 15 años y más que trabajan, 2024</h3>
+      <div class="barras"><div style="--v:45"><b>27,6%</b><span></span><i>Con discapacidad</i></div><div style="--v:100"><b>61,3%</b><span></span><i>Sin discapacidad</i></div></div>
+      <small>Instituto UNAB de Políticas Públicas, con Casen 2024.<sup><a href="#n39">39</a></sup></small>
+    </div>
+        <aside class="puerta"><p>Detrás de muchas personas con discapacidad hay alguien, la mayoría de las veces una mujer, que cuida todos los días.</p><a href="cuidar-a-quien-cuida.html" data-desafio="cuidar-a-quien-cuida">Ver Cuidar a quien cuida <i aria-hidden="true">›</i></a></aside>
+        <aside class="puerta"><p>Llegar a un trabajo es el primer paso. Cómo te tratan ahí adentro decide si te quedas.</p><a href="buen-trato.html" data-desafio="buen-trato-trabajo">Ver Buen trato en el trabajo <i aria-hidden="true">›</i></a></aside></div></div>
+    </details>
+    <details class="cap"><summary><h3>Deporte y recreación para todos</h3><p>En el último mes, el 11,0% de los adultos con discapacidad hizo ejercicio o deporte.</p><b>11,0%</b></summary>
+      <div class="fila"><div class="lee">
+        <p>En el último mes, el 11,0% de los adultos con discapacidad hizo ejercicio o deporte. Entre los demás, el 22,9%. También salen menos al aire libre y se juntan menos con familia y amigos.<sup><a href="#n49">49</a></sup> A veces falta la rampa o el camarín. Otras veces falta alguien que pase a buscar, o que haya pensado en invitar.</p>
+    <p>En Chile ya existe dónde jugar juntos. El Comité Paralímpico tiene un buscador de clubes en todo el país.<sup><a href="#n6">6</a></sup> Olimpiadas Especiales, además, tiene competencias de deporte unificado, con equipos que mezclan a personas con y sin discapacidad intelectual.<sup><a href="#n50">50</a></sup></p>
+      </div><div class="lado"><div class="grafico" role="img" aria-label="Adultos que hicieron ejercicio o deporte en el último mes: Sin discapacidad, 22,9%, Con discapacidad, 11,0%"><h3>Adultos que hicieron ejercicio o deporte en el último mes</h3><div class="barras"><div style="--v:100"><b>22,9%</b><span></span><i>Sin discapacidad</i></div><div style="--v:48"><b>11,0%</b><span></span><i>Con discapacidad</i></div></div><small>Servicio Nacional de la Discapacidad.<sup><a href="#n49">49</a></sup></small></div></div></div>
+    </details>
+    <details class="cap"><summary><h3>Niños con discapacidad en el barrio</h3><p>El 14,7% de los niños y adolescentes de Chile tiene alguna discapacidad.</p><b>14,7%</b></summary>
+      <div class="fila"><div class="lee">
+        <p>El 14,7% de los niños y adolescentes de Chile tiene alguna discapacidad.<sup><a href="#n51">51</a></sup> En una semana cualquiera, siete de cada diez se juntan a jugar o a conversar con amigos. Entre los demás son casi nueve de cada diez.<sup><a href="#n52">52</a></sup> También cuentan más veces que los tratan mal o los discriminan: el 67,8%, frente al 38,1%.<sup><a href="#n53">53</a></sup></p>
+    <p>Para uno de cada cinco, los lugares donde se juntan los niños son un obstáculo.<sup><a href="#n54">54</a></sup> La plaza es un buen ejemplo. El columpio, el resbalín y la arena, que están en casi todas, son los que dejan fuera a muchos.<sup><a href="#n55">55</a></sup> Un suelo firme y algunos juegos accesibles cambian eso.<sup><a href="#n56">56</a></sup> También ayuda que otro niño se acerque y diga «¿jugamos?», y que en su casa ya hayan conversado de lo que se puede preguntar y cómo.</p>
+    <p>En las familias con menos recursos hay menos tiempo para la plaza. En entrevistas a cuidadoras de la zona poniente de Santiago aparecen los viajes largos a las terapias, las tardes de trabajo que se pierden y las redes de vecinas que ayudan a seguir.<sup><a href="#n57">57</a></sup></p>
+      </div><div class="lado"><div class="grafico" role="img" aria-label="Niños y adolescentes a los que tratan mal o discriminan: Sin discapacidad, 38,1%, Con discapacidad, 67,8%"><h3>Niños y adolescentes a los que tratan mal o discriminan</h3><div class="barras"><div style="--v:56"><b>38,1%</b><span></span><i>Sin discapacidad</i></div><div style="--v:100"><b>67,8%</b><span></span><i>Con discapacidad</i></div></div><small>Servicio Nacional de la Discapacidad.<sup><a href="#n53">53</a></sup></small></div>
+        <aside class="puerta"><p>El recreo es el lugar donde más se nota quién queda fuera, y donde un compañero puede cambiarlo.</p><a href="convivencia-escolar.html" data-desafio="convivencia-escolar">Ver Vida escolar <i aria-hidden="true">›</i></a></aside></div></div>
+    </details>
   </section>
-  <section class="parte" id="p4">
-    <h2><span class="n">5</span>Lo que muestra la evidencia</h2>
-    <h3>Conocer a alguien cambia lo que se piensa</h3>
-    <p>Una revisión de doce estudios en colegios encontró que el contacto directo mejora la actitud de los niños hacia sus compañeros con discapacidad. También ayuda saber que un amigo tiene un amigo con discapacidad. Con el contacto a través de películas o videos no hubo evidencia de cambio.<sup><a href="#n45">45</a></sup> En adultos, una encuesta en Quebec encontró que la actitud variaba según cuántas personas con discapacidad intelectual conocía cada uno y según la calidad de ese trato.<sup><a href="#n58">58</a></sup></p>
-    <h3>Quienes hacen deporte con otros tienen menos depresión</h3>
-    <p>Durante 20 años se siguió a jóvenes de 19 a 29 años con discapacidad intelectual o del desarrollo en Ontario. Los 8.710 que participaban en Olimpiadas Especiales tuvieron un 49% menos de riesgo de recibir un diagnóstico de depresión que los más de 42 mil que no participaban.<sup><a href="#n46">46</a></sup> Es una asociación: puede que quienes ya estaban mejor se inscribieran más. No se sabe cuánto se debe al ejercicio y cuánto a la compañía. Y el estudio recibió fondos de la propia organización.</p>
-    <h3>Jugar en el mismo equipo crea vínculos</h3>
-    <p>En entrevistas a unas 200 personas de cinco países europeos, jugadores, compañeros y entrenadores describieron lazos de igual a igual y más confianza.<sup><a href="#n59">59</a></sup> El estudio en diez países pone un límite: jugar en equipos mixtos no se tradujo en más inclusión en el barrio que hacerlo en equipos solo de personas con discapacidad.<sup><a href="#n50">50</a></sup> El equipo abre la puerta, y la invitación a la casa la tiene que hacer alguien.</p>
-    <h3>El apoyo dentro del puesto funciona</h3>
-    <p>Los 17 ensayos sobre empleo con apoyo dieron resultados parecidos en distintos países y con distinta situación económica, y el beneficio seguía a los dos años.<sup><a href="#n51">51</a></sup> Otro metaanálisis confirmó que consiguen más empleo y duran más en él. En salud mental y calidad de vida no encontró un efecto claro.<sup><a href="#n60">60</a></sup> Casi todos los participantes tenían una enfermedad mental grave. Con jóvenes autistas que necesitaban bastante apoyo, un ensayo en Estados Unidos que combinó prácticas y acompañamiento logró que el 73,4% tuviera empleo un año después, frente al 17% del grupo de comparación.<sup><a href="#n61">61</a></sup></p>
-    <h3>Los compañeros de trabajo sostienen el puesto</h3>
-    <p>Una revisión de 17 artículos encontró que, con el apoyo de sus colegas, las personas con discapacidad intelectual o del desarrollo hacen mejor sus tareas, conversan más con el equipo y duran más en el empleo.<sup><a href="#n62">62</a></sup> En otro estudio, quienes fueron capacitados por compañeros se mantuvieron unos 44 meses en el trabajo, y los demás, unos 32.<sup><a href="#n56">56</a></sup> No fue un sorteo, así que parte de la diferencia puede deberse a las empresas.</p>
-    <h3>El equipo también gana</h3>
-    <p>De 39 estudios sobre contratar a personas con discapacidad, varios describen menos rotación, más puntualidad y un mejor ambiente de trabajo. Los autores piden investigar cómo cambia según el tipo de discapacidad y el rubro.<sup><a href="#n63">63</a></sup></p>
-    <h3>En el colegio, los amigos llegan por los compañeros</h3>
-    <p>En un ensayo en Estados Unidos, unos estudiantes con discapacidad severa recibieron apoyo de compañeros de curso y otros, solo de adultos. Los primeros participaron más e hicieron más amistades nuevas. Una parte de ellas seguía uno o dos semestres después.<sup><a href="#n64">64</a></sup></p>
-    <h3>Acompañar de a uno es prometedor</h3>
-    <p>En el Reino Unido se probó que un voluntario visitara o saliera durante seis meses con una persona con discapacidad intelectual y síntomas de depresión. Los participantes lo encontraron bueno y ninguno se retiró. Eran solo 16 personas, muy pocas para saber si mejora el ánimo.<sup><a href="#n65">65</a></sup></p>
+
+  <section class="parte w" id="p4">
+    <h2>Lo que muestra la evidencia</h2>
+    <div class="evc">
+      <details><summary><h3>Conocer a alguien cambia lo que se piensa</h3></summary><p>Una revisión de doce estudios en colegios encontró que el contacto directo mejora la actitud de los niños hacia sus compañeros con discapacidad. También ayuda saber que un amigo tiene un amigo con discapacidad. Con el contacto a través de películas o videos no hubo evidencia de cambio.<sup><a href="#n1">1</a></sup> En adultos, una encuesta en Quebec encontró que la actitud variaba según cuántas personas con discapacidad intelectual conocía cada uno y según la calidad de ese trato.<sup><a href="#n58">58</a></sup></p></details>
+      <details><summary><h3>Quienes hacen deporte con otros tienen menos depresión</h3></summary><p>Durante 20 años se siguió a jóvenes de 19 a 29 años con discapacidad intelectual o del desarrollo en Ontario. Los 8.710 que participaban en Olimpiadas Especiales tuvieron un 49% menos de riesgo de recibir un diagnóstico de depresión que los más de 42 mil que no participaban.<sup><a href="#n2">2</a></sup> Es una asociación: puede que quienes ya estaban mejor se inscribieran más. No se sabe cuánto se debe al ejercicio y cuánto a la compañía. Y el estudio recibió fondos de la propia organización.</p></details>
+      <details><summary><h3>Jugar en el mismo equipo crea vínculos</h3></summary><p>En entrevistas a unas 200 personas de cinco países europeos, jugadores, compañeros y entrenadores describieron lazos de igual a igual y más confianza.<sup><a href="#n59">59</a></sup> El estudio en diez países pone un límite: jugar en equipos mixtos no se tradujo en más inclusión en el barrio que hacerlo en equipos solo de personas con discapacidad.<sup><a href="#n7">7</a></sup> El equipo abre la puerta, y la invitación a la casa la tiene que hacer alguien.</p></details>
+      <details><summary><h3>El apoyo dentro del puesto funciona</h3></summary><p>Los 17 ensayos sobre empleo con apoyo dieron resultados parecidos en distintos países y con distinta situación económica, y el beneficio seguía a los dos años.<sup><a href="#n8">8</a></sup> Otro metaanálisis confirmó que consiguen más empleo y duran más en él. En salud mental y calidad de vida no encontró un efecto claro.<sup><a href="#n60">60</a></sup> Casi todos los participantes tenían una enfermedad mental grave. Con jóvenes autistas que necesitaban bastante apoyo, un ensayo en Estados Unidos que combinó prácticas y acompañamiento logró que el 73,4% tuviera empleo un año después, frente al 17% del grupo de comparación.<sup><a href="#n61">61</a></sup></p></details>
+      <details><summary><h3>Los compañeros de trabajo sostienen el puesto</h3></summary><p>Una revisión de 17 artículos encontró que, con el apoyo de sus colegas, las personas con discapacidad intelectual o del desarrollo hacen mejor sus tareas, conversan más con el equipo y duran más en el empleo.<sup><a href="#n62">62</a></sup> En otro estudio, quienes fueron capacitados por compañeros se mantuvieron unos 44 meses en el trabajo, y los demás, unos 32.<sup><a href="#n13">13</a></sup> No fue un sorteo, así que parte de la diferencia puede deberse a las empresas.</p></details>
+      <details><summary><h3>El equipo también gana</h3></summary><p>De 39 estudios sobre contratar a personas con discapacidad, varios describen menos rotación, más puntualidad y un mejor ambiente de trabajo. Los autores piden investigar cómo cambia según el tipo de discapacidad y el rubro.<sup><a href="#n63">63</a></sup></p></details>
+      <details><summary><h3>En el colegio, los amigos llegan por los compañeros</h3></summary><p>En un ensayo en Estados Unidos, unos estudiantes con discapacidad severa recibieron apoyo de compañeros de curso y otros, solo de adultos. Los primeros participaron más e hicieron más amistades nuevas. Una parte de ellas seguía uno o dos semestres después.<sup><a href="#n64">64</a></sup></p></details>
+      <details><summary><h3>Acompañar de a uno es prometedor</h3></summary><p>En el Reino Unido se probó que un voluntario visitara o saliera durante seis meses con una persona con discapacidad intelectual y síntomas de depresión. Los participantes lo encontraron bueno y ninguno se retiró. Eran solo 16 personas, muy pocas para saber si mejora el ánimo.<sup><a href="#n65">65</a></sup></p></details>
+    </div>
   </section>
-  <section class="parte" id="p5">
-    <h2><span class="n">6</span>Lo que todavía no sabemos</h2>
-    <p>Ni siquiera el total es uno solo. La encuesta nacional habla de 17,6% de los adultos y el censo de 11,1% de las personas, porque preguntan cosas distintas.<sup><a href="#n1">1</a></sup><sup><a href="#n2">2</a></sup> Los datos más completos sobre trato y vida diaria son de 2022. Tampoco hay una cuenta clara de cuántas personas usan la lengua de señas chilena: circula la cifra de 30 mil, y otras fuentes dan números muy diferentes.<sup><a href="#n66">66</a></sup></p>
+
+  <div class="w resto">
+  <section class="parte" id="p5"><details class="cap"><summary><h2>Lo que todavía no sabemos</h2><p>Ni siquiera el total es uno solo.</p></summary><div class="cols">
+    <p>Ni siquiera el total es uno solo. La encuesta nacional habla de 17,6% de los adultos y el censo de 11,1% de las personas, porque preguntan cosas distintas.<sup><a href="#n15">15</a></sup><sup><a href="#n16">16</a></sup> Los datos más completos sobre trato y vida diaria son de 2022. Tampoco hay una cuenta clara de cuántas personas usan la lengua de señas chilena: circula la cifra de 30 mil, y otras fuentes dan números muy diferentes.<sup><a href="#n66">66</a></sup></p>
     <p>Sabemos que la discapacidad y la pobreza van juntas. Lo que estas encuestas no muestran es cuánto empuja la una a la otra.<sup><a href="#n67">67</a></sup></p>
-    <p>No encontramos ensayos chilenos sobre empleo con apoyo ni sobre deporte unificado. Los mejores estudios de empleo se hicieron afuera, sobre todo con personas con enfermedades mentales, y no se pueden trasladar tal cual a alguien ciego o con discapacidad intelectual. En Chile, las cifras de quienes siguen en su puesto varían mucho entre una organización y otra.<sup><a href="#n57">57</a></sup><sup><a href="#n55">55</a></sup> Sobre las amistades de los niños con discapacidad en su barrio encontramos muy poca investigación nacional.</p>
+    <p>No encontramos ensayos chilenos sobre empleo con apoyo ni sobre deporte unificado. Los mejores estudios de empleo se hicieron afuera, sobre todo con personas con enfermedades mentales, y no se pueden trasladar tal cual a alguien ciego o con discapacidad intelectual. En Chile, las cifras de quienes siguen en su puesto varían mucho entre una organización y otra.<sup><a href="#n14">14</a></sup><sup><a href="#n12">12</a></sup> Sobre las amistades de los niños con discapacidad en su barrio encontramos muy poca investigación nacional.</p>
     <div class="nosabe"><p>Aun así, hay base para actuar. Entrenar en un equipo mixto, o enseñarle el trabajo a un compañero nuevo, no tiene riesgos importantes y responde a dos cosas que los datos chilenos muestran con claridad: falta compañía y falta trabajo.</p></div>
-  </section>
-  <section class="parte profundizar" id="p6">
-    <h2>Para profundizar</h2>
-    <h3 class="sub">Charlas</h3>
+  </div></details></section>
+  <section class="parte profundizar" id="p6"><details class="cap"><summary><h2>Para profundizar</h2><p>Charlas, libros y guías.</p></summary><div class="rec">
+    <div><h3 class="sub">Charlas</h3><div class="recs">
     <div class="recurso"><div class="video"><iframe src="https://embed.ted.com/talks/lang/es/stella_young_i_m_not_your_inspiration_thank_you_very_much" title="Charla TED" loading="lazy" allow="autoplay; fullscreen; encrypted-media" allowfullscreen></iframe></div><p class="tipo">Charla TED · 9 min · subtítulos en español</p><h3><a href="https://www.ted.com/talks/stella_young_i_m_not_your_inspiration_thank_you_very_much">No soy tu fuente de inspiración, muchas gracias</a></h3><p class="autor">Stella Young</p><p class="r">Una comediante australiana en silla de ruedas pide, con mucho humor, que no la admiren por levantarse en la mañana. Sirve para revisar cómo miramos y qué felicitamos.</p></div>
     <div class="recurso"><div class="video"><iframe src="https://www.youtube.com/embed/4NuF4HD94Qs" title="Discapacidad, poder distinto" loading="lazy" allow="autoplay; fullscreen; encrypted-media" allowfullscreen></iframe></div><p class="tipo">TEDx · 13 min · en español</p><h3><a href="https://www.youtube.com/watch?v=4NuF4HD94Qs">Discapacidad, poder distinto</a></h3><p class="autor">Constanza Orbaiz, TEDxRíodelaPlata</p><p class="r">Una psicopedagoga argentina con parálisis cerebral cuenta qué pasa cuando la gente ve primero la discapacidad. Buena para verla antes de tu primera actividad.</p></div>
     <div class="recurso"><div class="video"><iframe src="https://www.youtube.com/embed/WtBIp72Og-M" title="Discapacidad no significa incapacidad" loading="lazy" allow="autoplay; fullscreen; encrypted-media" allowfullscreen></iframe></div><p class="tipo">TEDx · 10 min · Chile · en español</p><h3><a href="https://www.youtube.com/watch?v=WtBIp72Og-M">Discapacidad no significa incapacidad</a></h3><p class="autor">Miguel Morales, TEDxPUCdeChile</p><p class="r">Una experiencia contada desde Chile. Es corta y se puede mostrar en una reunión de equipo para abrir la conversación.</p></div>
     <div class="recurso"><div class="video"><iframe src="https://embed.ted.com/talks/lang/es/sinead_burke_why_design_should_include_everyone" title="Charla TED" loading="lazy" allow="autoplay; fullscreen; encrypted-media" allowfullscreen></iframe></div><p class="tipo">Charla TED · 10 min · subtítulos en español</p><h3><a href="https://www.ted.com/talks/sinead_burke_why_design_should_include_everyone">Por qué el diseño debería incluir a todos</a></h3><p class="autor">Sinéad Burke</p><p class="r">Una profesora irlandesa de baja estatura recorre un aeropuerto, un baño y una cafetería a su altura. Después de verla se miran distinto los lugares de siempre.</p></div>
-    <h3 class="sub">Libros</h3>
-    <div class="recurso lectura"><a class="mini tipo-txt" style="background:#1F3A5F" href="https://nucleodisca.cl/publicaciones/discapacidad-en-chile-una-introduccion/">UDP<small>2024</small></a><div><p class="tipo">Ensayos · Chile · Ediciones UDP, 2024 · PDF gratuito</p><h3><a href="https://nucleodisca.cl/publicaciones/discapacidad-en-chile-una-introduccion/">Discapacidad en Chile: una introducción</a></h3><p class="autor">Florencia Herrera y Pablo Marshall, editores</p><p class="r">Capítulos sobre salud, educación, trabajo y familia, con voces de personas con discapacidad. Ayuda a entender el tema completo antes de proponer algo en tu trabajo o tu barrio.</p></div></div>
-    <div class="recurso lectura"><span class="mini tipo-txt" style="background:#B8321D">Nube de Tinta<small>2012</small></span><div><p class="tipo">Novela juvenil · Nube de Tinta, 2012</p><h3>La lección de August (Wonder)</h3><p class="autor">R. J. Palacio</p><p class="r">Un niño con una malformación en la cara va al colegio por primera vez. La cuentan él y quienes lo rodean. Léela con tus hijos y conversen sobre quién se sentó con él y por qué.<sup><a href="#n68">68</a></sup></p></div></div>
-    <h3 class="sub">Guías</h3>
-    <div class="recurso lectura"><a class="mini tipo-txt" style="background:#123F2B" href="https://www.senadis.gob.cl/descarga/i/7661/documento">Senadis</a><div><p class="tipo">Guía · gratuita · Chile · PDF</p><h3><a href="https://www.senadis.gob.cl/descarga/i/7661/documento">Recomendaciones para una atención inclusiva</a></h3><p class="autor">Servicio Nacional de la Discapacidad</p><p class="r">Una lámina para cada tipo de discapacidad, con lo que ayuda y lo que molesta. Imprímela y déjala donde tu equipo atiende público.</p></div></div>
-    <div class="recurso lectura"><a class="mini tipo-txt" style="background:#6B4A12" href="https://www.ciudadaccesible.cl/wp-content/uploads/2021/04/Ficha-13-Plazas-y-Parques-Urbanos-accesibles-2021.pdf">Ciudad Accesible</a><div><p class="tipo">Ficha técnica · gratuita · Chile · PDF</p><h3><a href="https://www.ciudadaccesible.cl/wp-content/uploads/2021/04/Ficha-13-Plazas-y-Parques-Urbanos-accesibles-2021.pdf">Plazas y parques urbanos accesibles</a></h3><p class="autor">Corporación Ciudad Accesible</p><p class="r">Muestra qué necesita una plaza para que jueguen todos. Llévala a la junta de vecinos cuando se hable de arreglar la del barrio.</p></div></div>
-    <div class="recurso lectura"><a class="mini tipo-txt" style="background:#4A2545" href="https://www.descubreme.cl/wp-content/uploads/2019/04/Empleo-con-apoyo_Una-estratega-para-jo%CC%81venes.pdf">UCM</a><div><p class="tipo">Artículo · gratuito · Chile · PDF</p><h3><a href="https://www.descubreme.cl/wp-content/uploads/2019/04/Empleo-con-apoyo_Una-estratega-para-jo%CC%81venes.pdf">Empleo con apoyo: una estrategia de inserción laboral para jóvenes con discapacidad intelectual</a></h3><p class="autor">Rubén Vidal y Carolina Cornejo, Universidad Católica del Maule</p><p class="r">Explica qué es el empleo con apoyo y paso a paso cómo se hace. Es de 2012, y sigue siendo útil para presentar la idea a quien contrata.</p></div></div>
-  </section>
-  <section class="notas" id="notas">
-    <h2>Notas y fuentes</h2>
+    </div></div>
+<div><h3 class="sub">Libros</h3><div class="recs">
+    <div class="recurso"><p class="tipo">Ensayos · Chile · Ediciones UDP, 2024 · PDF gratuito</p><h3><a href="https://nucleodisca.cl/publicaciones/discapacidad-en-chile-una-introduccion/">Discapacidad en Chile: una introducción</a></h3><p class="autor">Florencia Herrera y Pablo Marshall, editores</p><p class="r">Capítulos sobre salud, educación, trabajo y familia, con voces de personas con discapacidad. Ayuda a entender el tema completo antes de proponer algo en tu trabajo o tu barrio.</p></div>
+    <div class="recurso"><p class="tipo">Novela juvenil · Nube de Tinta, 2012</p><h3>La lección de August (Wonder)</h3><p class="autor">R. J. Palacio</p><p class="r">Un niño con una malformación en la cara va al colegio por primera vez. La cuentan él y quienes lo rodean. Léela con tus hijos y conversen sobre quién se sentó con él y por qué.<sup><a href="#n68">68</a></sup></p></div>
+    </div></div>
+<div><h3 class="sub">Guías</h3><div class="recs">
+    <div class="recurso"><p class="tipo">Guía · gratuita · Chile · PDF</p><h3><a href="https://www.senadis.gob.cl/descarga/i/7661/documento">Recomendaciones para una atención inclusiva</a></h3><p class="autor">Servicio Nacional de la Discapacidad</p><p class="r">Una lámina para cada tipo de discapacidad, con lo que ayuda y lo que molesta. Imprímela y déjala donde tu equipo atiende público.</p></div>
+    <div class="recurso"><p class="tipo">Ficha técnica · gratuita · Chile · PDF</p><h3><a href="https://www.ciudadaccesible.cl/wp-content/uploads/2021/04/Ficha-13-Plazas-y-Parques-Urbanos-accesibles-2021.pdf">Plazas y parques urbanos accesibles</a></h3><p class="autor">Corporación Ciudad Accesible</p><p class="r">Muestra qué necesita una plaza para que jueguen todos. Llévala a la junta de vecinos cuando se hable de arreglar la del barrio.</p></div>
+    <div class="recurso"><p class="tipo">Artículo · gratuito · Chile · PDF</p><h3><a href="https://www.descubreme.cl/wp-content/uploads/2019/04/Empleo-con-apoyo_Una-estratega-para-jo%CC%81venes.pdf">Empleo con apoyo: una estrategia de inserción laboral para jóvenes con discapacidad intelectual</a></h3><p class="autor">Rubén Vidal y Carolina Cornejo, Universidad Católica del Maule</p><p class="r">Explica qué es el empleo con apoyo y paso a paso cómo se hace. Es de 2012, y sigue siendo útil para presentar la idea a quien contrata.</p></div>
+    </div></div>
+  </div></details></section>
+  </div>
+</div>
+
+<nav class="relacionados w" aria-label="Desafíos relacionados"><p>Desafíos relacionados</p><ul><li><a href="cuidar-a-quien-cuida.html">Cuidar a quien cuida</a></li><li><a href="neurodivergencias.html">Neurodivergencias</a></li><li><a href="cohesion.html">Tolerancia y diversidad</a></li><li><a href="edadismo.html">Edadismo</a></li><li><a href="convivencia-escolar.html">Vida escolar</a></li><li><a href="pobreza-infantil.html">Pobreza infantil</a></li><li><a href="buen-trato.html">Buen trato en el trabajo</a></li></ul></nav>
+
+<section class="notas w" id="notas"><details><summary><h2>Notas y fuentes</h2></summary>
     <ol>
-      <li id="n1">Servicio Nacional de la Discapacidad, <a href="https://www.senadis.gob.cl/descarga/i/7442/documento"><i>III Estudio Nacional de la Discapacidad</i></a> (datos de 2022). 17,6% de las personas de 18 años y más. La encuesta incluyó a 35.536 personas.</li>
-      <li id="n2">Servicio Nacional de la Discapacidad, <a href="https://www.senadis.gob.cl/descarga/i/7962">«Censo 2024: resultados de discapacidad»</a> (2025). 1.950.388 personas de 5 años y más. Cuenta a quienes tienen mucha dificultad, o no pueden, en alguna de seis actividades.</li>
-      <li id="n3">Servicio Nacional de la Discapacidad, <a href="https://www.senadis.gob.cl/descarga/i/7962">«Censo 2024: resultados de discapacidad»</a> (2025). De quienes tienen discapacidad, 46,6% por caminar o subir escaleras, 43,4% por ver, 25,5% por recordar o concentrarse, 20,5% por oír y 10,2% por comunicarse. Una persona puede tener más de una.</li>
-      <li id="n4">Instituto UNAB de Políticas Públicas, <a href="https://ipp.unab.cl/wp-content/uploads/2026/09/20260916-IPP-UNAB_Informe-Caracterizacion-socioeconomica-de-personas-en-situacion-de-discapacidad.pdf"><i>Caracterización socioeconómica de personas en situación de discapacidad</i></a> (septiembre de 2026), con datos de Casen. 56%, según Casen 2024.</li>
-      <li id="n5">Servicio Nacional de la Discapacidad, <a href="https://www.senadis.gob.cl/descarga/i/7442/documento"><i>III Estudio Nacional de la Discapacidad</i></a> (datos de 2022). 26,2% de los adultos con discapacidad y 13% de los adultos sin ella.</li>
-      <li id="n6">Servicio Nacional de la Discapacidad, <a href="https://www.senadis.gob.cl/descarga/i/3408/documento">guía para la atención de personas en situación de discapacidad</a>. «Trate a los adultos como adultos».</li>
-      <li id="n7">Servicio Nacional de la Discapacidad, <a href="https://www.senadis.gob.cl/descarga/i/7661/documento">recomendaciones para una atención inclusiva</a>.</li>
-      <li id="n8">Servicio Nacional de la Discapacidad, <a href="https://www.senadis.gob.cl/descarga/i/2989/documento">recomendaciones para el uso correcto del lenguaje en temas de discapacidad</a> y <a href="https://www.senadis.gob.cl/descarga/i/1926">listado de términos</a>.</li>
-      <li id="n9">Tenorio, M. y otros, <a href="https://nucleodisca.cl/publicaciones/as-far-as-possible-the-relationship-between-public-awareness-social-distance-and-stigma-towards-people-with-intellectual-disability/">«As far as possible: the relationship between public awareness, social distance and stigma towards people with intellectual disability»</a>, <i>Journal of Policy and Practice in Intellectual Disability</i>. Encuesta a 395 adultos.</li>
-      <li id="n10">Servicio Nacional de la Discapacidad, <a href="https://www.senadis.gob.cl/descarga/i/7442/documento"><i>III Estudio Nacional de la Discapacidad</i></a> (datos de 2022). 72,6% de los adultos con discapacidad y 24,7% de los adultos sin ella.</li>
-      <li id="n11">Servicio Nacional de la Discapacidad, <a href="https://www.senadis.gob.cl/descarga/i/7442/documento"><i>III Estudio Nacional de la Discapacidad</i></a> (datos de 2022). Personas con discapacidad: transporte público 50,0%, servicios de salud 39,5%, comercio 38,6%, espacios públicos 36,0%. Personas sin discapacidad: 10,0%, 10,6%, 6,8% y 6,0%.</li>
-      <li id="n12">Centro Avanzado de Transporte, Logística y Competitividad Económica, <a href="https://catlec.cl/en-us/medicion-de-accesibilidad-universal-en-el-transporte-de-santiago/">medición de accesibilidad en el transporte de Santiago</a> (octubre de 2026). Más de 40 participantes, 13 de ellos con movilidad reducida. Es una medición chica.</li>
-      <li id="n13">Centro Avanzado de Transporte, Logística y Competitividad Económica, <a href="https://catlec.cl/en-us/medicion-de-accesibilidad-universal-en-el-transporte-de-santiago/">medición de accesibilidad en el transporte de Santiago</a> (octubre de 2026). Lo explica la investigadora Patricia Galilea.</li>
-      <li id="n14">Servicio Nacional de la Discapacidad, <a href="https://www.senadis.gob.cl/sala_prensa/d/noticias/9734/estacionamientos-inclusivos">«Estacionamientos inclusivos»</a> (febrero de 2026).</li>
-      <li id="n15">Biblioteca del Congreso Nacional, <a href="https://www.bcn.cl/leychile/navegar?idLey=21768">Ley 21.768</a> (2025).</li>
-      <li id="n16">Servicio Nacional de la Discapacidad, <a href="https://www.senadis.gob.cl/descarga/i/7442/documento"><i>III Estudio Nacional de la Discapacidad</i></a> (datos de 2022). Usa alguna ayuda técnica el 47,1% de las personas con discapacidad del quintil de menores ingresos y el 72,3% de las del quintil de mayores ingresos.</li>
-      <li id="n17">Servicio Nacional de la Discapacidad, <a href="https://www.senadis.gob.cl/descarga/i/7962">«Censo 2024: resultados de discapacidad»</a> (2025). 399.070 personas de 5 años y más.</li>
-      <li id="n18">Biblioteca del Congreso Nacional, <a href="https://www.bcn.cl/leychile/navegar?idLey=21303">Ley 21.303</a> (2021), artículo 26. La ley pide también que la enseñen, de preferencia, personas sordas.</li>
-      <li id="n19">Hall, W. C. y otros, <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6124705/">«Considering parental hearing status as a social determinant of deaf population health»</a>, <i>PLoS ONE</i> (2018). Encuesta de 2013 (211 adultos sordos de Estados Unidos). Más del 90% de los niños sordos nace en familias oyentes.</li>
-      <li id="n20">Hall, W. C. y otros, <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6124705/">«Considering parental hearing status as a social determinant of deaf population health»</a>, <i>PLoS ONE</i> (2018). Encuesta de 2013 (211 adultos sordos de Estados Unidos). Entre quienes tenían padres oyentes, el 80,6% entendía solo a veces, poco o nunca. Con al menos un padre sordo era el 19,0%.</li>
-      <li id="n21">Herrera, F. y Marshall, P. (eds.), <a href="https://nucleodisca.cl/publicaciones/discapacidad-en-chile-una-introduccion/"><i>Discapacidad en Chile: una introducción</i></a>, Ediciones UDP (2024), p. 153.</li>
-      <li id="n22">Portal Metropolitano, <a href="https://portalmetropolitano.cl/cerro-navia-abre-inscripciones-para-curso-gratuito-de-lengua-de-senas/">«Cerro Navia abre inscripciones para curso gratuito de Lengua de Señas»</a> (2026).</li>
-      <li id="n23">Municipalidad de San Miguel, <a href="https://web.sanmiguel.cl/sumate-al-taller-gratuito-de-lengua-de-senas-chilena/">taller gratuito de lengua de señas chilena</a> (agosto de 2026).</li>
-      <li id="n24">Fundación LSCh, <a href="https://fundacionlsch.cl/Cursos/">cursos de lengua de señas chilena</a>.</li>
-      <li id="n25">Instituto UNAB de Políticas Públicas, <a href="https://ipp.unab.cl/wp-content/uploads/2026/09/20260916-IPP-UNAB_Informe-Caracterizacion-socioeconomica-de-personas-en-situacion-de-discapacidad.pdf"><i>Caracterización socioeconómica de personas en situación de discapacidad</i></a> (septiembre de 2026), con datos de Casen. Personas de 15 años y más ocupadas en 2024: 27,6% con discapacidad y 61,3% sin ella.</li>
-      <li id="n26">Instituto UNAB de Políticas Públicas, <a href="https://ipp.unab.cl/wp-content/uploads/2026/09/20260916-IPP-UNAB_Informe-Caracterizacion-socioeconomica-de-personas-en-situacion-de-discapacidad.pdf"><i>Caracterización socioeconómica de personas en situación de discapacidad</i></a> (septiembre de 2026), con datos de Casen. En 2017 eran 32,3% y 59,5%.</li>
-      <li id="n27">OCDE, <a href="https://www.oecd.org/en/publications/disability-work-and-inclusion_1eaa5e9c-en.html"><i>Disability, Work and Inclusion</i></a> (2022). Diferencia de 27 puntos porcentuales en 2019, en 32 países. Cada país mide la discapacidad a su manera.</li>
-      <li id="n28">Dirección del Trabajo, <a href="https://www.dt.gob.cl/portal/1626/w3-propertyvalue-167780.html">Ley 21.015 de inclusión laboral</a>. Vale para empresas de 100 trabajadores o más.</li>
-      <li id="n29">Instituto UNAB de Políticas Públicas, <a href="https://ipp.unab.cl/wp-content/uploads/2026/09/20260916-IPP-UNAB_Informe-Caracterizacion-socioeconomica-de-personas-en-situacion-de-discapacidad.pdf"><i>Caracterización socioeconómica de personas en situación de discapacidad</i></a> (septiembre de 2026), con datos de Casen. A agosto de 2025, 1.545 de 6.463 empresas obligadas (23,9%). La ley también permite cumplir de otras formas.</li>
-      <li id="n30">Fundación Chilena para la Discapacidad, <a href="https://observatoriodiscapacidad.cl/wp-content/uploads/2026/05/N%C2%B01-Analisis-y-propuestas-para-impulsar-una-inclusion-laboral-de-calidad-en-personas-en-situacion-de-discapacidad.pdf">análisis sobre inclusión laboral de calidad</a>, Observatorio de la Discapacidad (mayo de 2026). Según la Dirección del Trabajo, a marzo de 2026: 150.311 contratos registrados desde 2018 y 56.439 vigentes.</li>
-      <li id="n31">Mayorga Camus, J., <a href="https://doi.org/10.1007/s11205-026-03817-9">«The extra costs of disability in Chile»</a>, <i>Social Indicators Research</i> (2026). Los hogares necesitarían un 46% más de ingreso disponible.</li>
-      <li id="n32">Martínez, C. y Vial, B., <a href="https://doi.org/10.38178/07183089/1312220128">«Discapacidad en adultos en Chile: menores ingresos del trabajo y mayores gastos»</a>, <i>Estudios Públicos</i> 169 (2023). Usa datos de 2015 y 2017.</li>
-      <li id="n33">Instituto UNAB de Políticas Públicas, <a href="https://ipp.unab.cl/wp-content/uploads/2026/09/20260916-IPP-UNAB_Informe-Caracterizacion-socioeconomica-de-personas-en-situacion-de-discapacidad.pdf"><i>Caracterización socioeconómica de personas en situación de discapacidad</i></a> (septiembre de 2026), con datos de Casen. 27,4% y 16,2% en 2024. La pobreza multidimensional mira la educación, la salud, el trabajo, la vivienda y las redes, además de los ingresos.</li>
-      <li id="n34">Instituto UNAB de Políticas Públicas, <a href="https://ipp.unab.cl/wp-content/uploads/2026/09/20260916-IPP-UNAB_Informe-Caracterizacion-socioeconomica-de-personas-en-situacion-de-discapacidad.pdf"><i>Caracterización socioeconómica de personas en situación de discapacidad</i></a> (septiembre de 2026), con datos de Casen. 13,4% en el quintil de menores ingresos y 56,7% en el de mayores ingresos.</li>
-      <li id="n35">Servicio Nacional de la Discapacidad, <a href="https://www.senadis.gob.cl/descarga/i/7442/documento"><i>III Estudio Nacional de la Discapacidad</i></a> (datos de 2022). Ejercicio o deporte: 11,0% y 22,9%. Reuniones sociales o familiares: 43,9% y 58,4%. Actividades al aire libre: 23,8% y 37,0%. Personas adultas, en el último mes.</li>
-      <li id="n36">Comité Paralímpico de Chile, <a href="https://paralimpico.cl/donde-practicar-2/">«¿Dónde practicar?»</a>.</li>
-      <li id="n37">RedGol, <a href="https://redgol.cl/chile/olimpiadas-especiales-santiago-2027-presentan-su-programa-de-23-deportes-y-sus-sedes">«Olimpiadas Especiales Santiago 2027 presentan su programa de 23 deportes y sus sedes»</a> (2026).</li>
-      <li id="n38">Servicio Nacional de la Discapacidad, <a href="https://www.senadis.gob.cl/descarga/i/7442/documento"><i>III Estudio Nacional de la Discapacidad</i></a> (datos de 2022). 14,7% de quienes tienen entre 2 y 17 años, 587.709 niños y adolescentes.</li>
-      <li id="n39">Servicio Nacional de la Discapacidad, <a href="https://www.senadis.gob.cl/descarga/i/7442/documento"><i>III Estudio Nacional de la Discapacidad</i></a> (datos de 2022). 71,9% y 86,2% de quienes tienen entre 10 y 17 años, en la última semana.</li>
-      <li id="n40">Servicio Nacional de la Discapacidad, <a href="https://www.senadis.gob.cl/descarga/i/7442/documento"><i>III Estudio Nacional de la Discapacidad</i></a> (datos de 2022). 67,8% y 38,1% de quienes tienen entre 10 y 17 años. Pregunta por cualquier motivo, no solo por la discapacidad.</li>
-      <li id="n41">Servicio Nacional de la Discapacidad, <a href="https://www.senadis.gob.cl/descarga/i/7442/documento"><i>III Estudio Nacional de la Discapacidad</i></a> (datos de 2022). 20,5% y 4,3%, según quien responde por el niño.</li>
-      <li id="n42">Brown, D. y otros, <a href="https://doi.org/10.3389/fresc.2021.664595">«A scoping review of evidence-informed recommendations for designing inclusive playgrounds»</a>, <i>Frontiers in Rehabilitation Sciences</i> (2021). 35 estudios.</li>
-      <li id="n43">Corporación Ciudad Accesible, <a href="https://www.ciudadaccesible.cl/wp-content/uploads/2021/04/Ficha-13-Plazas-y-Parques-Urbanos-accesibles-2021.pdf">Ficha 13: plazas y parques urbanos accesibles</a> (2021).</li>
-      <li id="n44">Muñoz-Lizana, N. y otros, <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12788990/">«"Vivir el paso a paso": itinerarios de rehabilitación de la niñez con discapacidad en narrativas de mujeres cuidadoras en la zona poniente de Santiago de Chile»</a>, <i>Salud Colectiva</i> (2025). 30 entrevistas entre 2023 y 2024.</li>
-      <li id="n45">Armstrong, M. y otros, <a href="https://doi.org/10.1016/j.dhjo.2016.10.003">«Interventions utilising contact with people with disabilities to improve children’s attitudes towards disability»</a>, <i>Disability and Health Journal</i> (2017). 12 estudios. El efecto del contacto directo fue mediano (d = 0,55). Con el contacto a través de los medios no hubo evidencia de cambio.</li>
-      <li id="n46">Lloyd, M. y otros, <a href="https://doi.org/10.1007/s00127-022-02406-8">«Young adults with intellectual and developmental disabilities who participate in Special Olympics are less likely to be diagnosed with depression»</a>, <i>Social Psychiatry and Psychiatric Epidemiology</i> (2022). 8.710 participantes y 42.393 no participantes de Ontario. Razón de riesgo ajustada de 0,51. Financiado en parte por Olimpiadas Especiales de Canadá.</li>
-      <li id="n47">Olimpiadas Especiales Chile, <a href="https://www.olimpiadasespecialeschile.org/registro-deportista-voluntario">registro de deportistas voluntarios</a>.</li>
-      <li id="n48">Best Buddies Chile, <a href="https://bestbuddieschile.org/que-hacemos/amistad/">Programa Amistad</a>.</li>
-      <li id="n49">Fundación Coanil, <a href="https://coanil.cl/voluntariado/">voluntariado</a>.</li>
-      <li id="n50">McConkey, R. y Menke, S., <a href="https://doi.org/10.1080/17430437.2020.1807515">«The community inclusion of athletes with intellectual disability»</a>, <i>Sport in Society</i> (2022). Cerca de mil deportistas de 10 países.</li>
-      <li id="n51">Modini, M. y otros, <a href="https://doi.org/10.1192/bjp.bp.115.165092">«Supported employment for people with severe mental illness»</a>, <i>The British Journal of Psychiatry</i> (2016). 17 ensayos: 2,4 veces más probabilidad de conseguir un empleo común que con los programas tradicionales.</li>
-      <li id="n52">Job Accommodation Network, <a href="https://askjan.org/topics/costs.cfm">encuesta a empleadores sobre ajustes en el trabajo</a>, Estados Unidos (2025). 61% de los ajustes no tuvo costo.</li>
-      <li id="n53">Best Buddies Chile, <a href="https://bestbuddieschile.org/que-hacemos/empleo/">Programa Inclusión Laboral</a>.</li>
-      <li id="n54">Fundación Avanzar Juntos, <a href="https://www.fundacionavanzar.cl/programas/empleo-apoyo">Empleo con Apoyo</a>.</li>
-      <li id="n55">Fundación ConTrabajo, <a href="https://fundacioncontrabajo.cl/servicio/inclusion-laboral/">programas de inclusión laboral</a>.</li>
-      <li id="n56">Cimera, R., <a href="https://doi.org/10.2511/rpsd.32.3.184">«Utilizing natural supports to lower the cost of supported employment»</a>, <i>Research and Practice for Persons with Severe Disabilities</i> (2007), que cita su estudio de 2001: 44,51 meses en promedio frente a 32,15.</li>
-      <li id="n57">Fundación Chilena para la Discapacidad, <a href="https://observatoriodiscapacidad.cl/wp-content/uploads/2026/05/N%C2%B01-Analisis-y-propuestas-para-impulsar-una-inclusion-laboral-de-calidad-en-personas-en-situacion-de-discapacidad.pdf">análisis sobre inclusión laboral de calidad</a>, Observatorio de la Discapacidad (mayo de 2026). 37% de 3.487 personas, según una minuta interna de la fundación con datos hasta 2024.</li>
+      <li id="n1">Armstrong, M. y otros, <a href="https://doi.org/10.1016/j.dhjo.2016.10.003">«Interventions utilising contact with people with disabilities to improve children’s attitudes towards disability»</a>, <i>Disability and Health Journal</i> (2017). 12 estudios. El efecto del contacto directo fue mediano (d = 0,55). Con el contacto a través de los medios no hubo evidencia de cambio.</li>
+      <li id="n2">Lloyd, M. y otros, <a href="https://doi.org/10.1007/s00127-022-02406-8">«Young adults with intellectual and developmental disabilities who participate in Special Olympics are less likely to be diagnosed with depression»</a>, <i>Social Psychiatry and Psychiatric Epidemiology</i> (2022). 8.710 participantes y 42.393 no participantes de Ontario. Razón de riesgo ajustada de 0,51. Financiado en parte por Olimpiadas Especiales de Canadá.</li>
+      <li id="n3">Olimpiadas Especiales Chile, <a href="https://www.olimpiadasespecialeschile.org/registro-deportista-voluntario">registro de deportistas voluntarios</a>.</li>
+      <li id="n4">Best Buddies Chile, <a href="https://bestbuddieschile.org/que-hacemos/amistad/">Programa Amistad</a>.</li>
+      <li id="n5">Fundación Coanil, <a href="https://coanil.cl/voluntariado/">voluntariado</a>.</li>
+      <li id="n6">Comité Paralímpico de Chile, <a href="https://paralimpico.cl/donde-practicar-2/">«¿Dónde practicar?»</a>.</li>
+      <li id="n7">McConkey, R. y Menke, S., <a href="https://doi.org/10.1080/17430437.2020.1807515">«The community inclusion of athletes with intellectual disability»</a>, <i>Sport in Society</i> (2022). Cerca de mil deportistas de 10 países.</li>
+      <li id="n8">Modini, M. y otros, <a href="https://doi.org/10.1192/bjp.bp.115.165092">«Supported employment for people with severe mental illness»</a>, <i>The British Journal of Psychiatry</i> (2016). 17 ensayos: 2,4 veces más probabilidad de conseguir un empleo común que con los programas tradicionales.</li>
+      <li id="n9">Job Accommodation Network, <a href="https://askjan.org/topics/costs.cfm">encuesta a empleadores sobre ajustes en el trabajo</a>, Estados Unidos (2025). 61% de los ajustes no tuvo costo.</li>
+      <li id="n10">Best Buddies Chile, <a href="https://bestbuddieschile.org/que-hacemos/empleo/">Programa Inclusión Laboral</a>.</li>
+      <li id="n11">Fundación Avanzar Juntos, <a href="https://www.fundacionavanzar.cl/programas/empleo-apoyo">Empleo con Apoyo</a>.</li>
+      <li id="n12">Fundación ConTrabajo, <a href="https://fundacioncontrabajo.cl/servicio/inclusion-laboral/">programas de inclusión laboral</a>.</li>
+      <li id="n13">Cimera, R., <a href="https://doi.org/10.2511/rpsd.32.3.184">«Utilizing natural supports to lower the cost of supported employment»</a>, <i>Research and Practice for Persons with Severe Disabilities</i> (2007), que cita su estudio de 2001: 44,51 meses en promedio frente a 32,15.</li>
+      <li id="n14">Fundación Chilena para la Discapacidad, <a href="https://observatoriodiscapacidad.cl/wp-content/uploads/2026/05/N%C2%B01-Analisis-y-propuestas-para-impulsar-una-inclusion-laboral-de-calidad-en-personas-en-situacion-de-discapacidad.pdf">análisis sobre inclusión laboral de calidad</a>, Observatorio de la Discapacidad (mayo de 2026). 37% de 3.487 personas, según una minuta interna de la fundación con datos hasta 2024.</li>
+      <li id="n15">Servicio Nacional de la Discapacidad, <a href="https://www.senadis.gob.cl/descarga/i/7442/documento"><i>III Estudio Nacional de la Discapacidad</i></a> (datos de 2022). 17,6% de las personas de 18 años y más. La encuesta incluyó a 35.536 personas.</li>
+      <li id="n16">Servicio Nacional de la Discapacidad, <a href="https://www.senadis.gob.cl/descarga/i/7962">«Censo 2024: resultados de discapacidad»</a> (2025). 1.950.388 personas de 5 años y más. Cuenta a quienes tienen mucha dificultad, o no pueden, en alguna de seis actividades.</li>
+      <li id="n17">Servicio Nacional de la Discapacidad, <a href="https://www.senadis.gob.cl/descarga/i/7962">«Censo 2024: resultados de discapacidad»</a> (2025). De quienes tienen discapacidad, 46,6% por caminar o subir escaleras, 43,4% por ver, 25,5% por recordar o concentrarse, 20,5% por oír y 10,2% por comunicarse. Una persona puede tener más de una.</li>
+      <li id="n18">Instituto UNAB de Políticas Públicas, <a href="https://ipp.unab.cl/wp-content/uploads/2026/09/20260916-IPP-UNAB_Informe-Caracterizacion-socioeconomica-de-personas-en-situacion-de-discapacidad.pdf"><i>Caracterización socioeconómica de personas en situación de discapacidad</i></a> (septiembre de 2026), con datos de Casen. 56%, según Casen 2024.</li>
+      <li id="n19">Servicio Nacional de la Discapacidad, <a href="https://www.senadis.gob.cl/descarga/i/7442/documento"><i>III Estudio Nacional de la Discapacidad</i></a> (datos de 2022). 26,2% de los adultos con discapacidad y 13% de los adultos sin ella.</li>
+      <li id="n20">Servicio Nacional de la Discapacidad, <a href="https://www.senadis.gob.cl/descarga/i/3408/documento">guía para la atención de personas en situación de discapacidad</a>. «Trate a los adultos como adultos».</li>
+      <li id="n21">Servicio Nacional de la Discapacidad, <a href="https://www.senadis.gob.cl/descarga/i/7661/documento">recomendaciones para una atención inclusiva</a>.</li>
+      <li id="n22">Servicio Nacional de la Discapacidad, <a href="https://www.senadis.gob.cl/descarga/i/2989/documento">recomendaciones para el uso correcto del lenguaje en temas de discapacidad</a> y <a href="https://www.senadis.gob.cl/descarga/i/1926">listado de términos</a>.</li>
+      <li id="n23">Tenorio, M. y otros, <a href="https://nucleodisca.cl/publicaciones/as-far-as-possible-the-relationship-between-public-awareness-social-distance-and-stigma-towards-people-with-intellectual-disability/">«As far as possible: the relationship between public awareness, social distance and stigma towards people with intellectual disability»</a>, <i>Journal of Policy and Practice in Intellectual Disability</i>. Encuesta a 395 adultos.</li>
+      <li id="n24">Servicio Nacional de la Discapacidad, <a href="https://www.senadis.gob.cl/descarga/i/7442/documento"><i>III Estudio Nacional de la Discapacidad</i></a> (datos de 2022). 72,6% de los adultos con discapacidad y 24,7% de los adultos sin ella.</li>
+      <li id="n25">Centro Avanzado de Transporte, Logística y Competitividad Económica, <a href="https://catlec.cl/en-us/medicion-de-accesibilidad-universal-en-el-transporte-de-santiago/">medición de accesibilidad en el transporte de Santiago</a> (octubre de 2026). Más de 40 participantes, 13 de ellos con movilidad reducida. Es una medición chica.</li>
+      <li id="n26">Centro Avanzado de Transporte, Logística y Competitividad Económica, <a href="https://catlec.cl/en-us/medicion-de-accesibilidad-universal-en-el-transporte-de-santiago/">medición de accesibilidad en el transporte de Santiago</a> (octubre de 2026). Lo explica la investigadora Patricia Galilea.</li>
+      <li id="n27">Servicio Nacional de la Discapacidad, <a href="https://www.senadis.gob.cl/sala_prensa/d/noticias/9734/estacionamientos-inclusivos">«Estacionamientos inclusivos»</a> (febrero de 2026).</li>
+      <li id="n28">Biblioteca del Congreso Nacional, <a href="https://www.bcn.cl/leychile/navegar?idLey=21768">Ley 21.768</a> (2025).</li>
+      <li id="n29">Servicio Nacional de la Discapacidad, <a href="https://www.senadis.gob.cl/descarga/i/7442/documento"><i>III Estudio Nacional de la Discapacidad</i></a> (datos de 2022). Usa alguna ayuda técnica el 47,1% de las personas con discapacidad del quintil de menores ingresos y el 72,3% de las del quintil de mayores ingresos.</li>
+      <li id="n30">Servicio Nacional de la Discapacidad, <a href="https://www.senadis.gob.cl/descarga/i/7442/documento"><i>III Estudio Nacional de la Discapacidad</i></a> (datos de 2022). Personas con discapacidad: transporte público 50,0%, servicios de salud 39,5%, comercio 38,6%, espacios públicos 36,0%. Personas sin discapacidad: 10,0%, 10,6%, 6,8% y 6,0%.</li>
+      <li id="n31">Servicio Nacional de la Discapacidad, <a href="https://www.senadis.gob.cl/descarga/i/7962">«Censo 2024: resultados de discapacidad»</a> (2025). 399.070 personas de 5 años y más.</li>
+      <li id="n32">Biblioteca del Congreso Nacional, <a href="https://www.bcn.cl/leychile/navegar?idLey=21303">Ley 21.303</a> (2021), artículo 26. La ley pide también que la enseñen, de preferencia, personas sordas.</li>
+      <li id="n33">Hall, W. C. y otros, <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6124705/">«Considering parental hearing status as a social determinant of deaf population health»</a>, <i>PLoS ONE</i> (2018). Encuesta de 2013 (211 adultos sordos de Estados Unidos). Más del 90% de los niños sordos nace en familias oyentes.</li>
+      <li id="n34">Hall, W. C. y otros, <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6124705/">«Considering parental hearing status as a social determinant of deaf population health»</a>, <i>PLoS ONE</i> (2018). Encuesta de 2013 (211 adultos sordos de Estados Unidos). Entre quienes tenían padres oyentes, el 80,6% entendía solo a veces, poco o nunca. Con al menos un padre sordo era el 19,0%.</li>
+      <li id="n35">Herrera, F. y Marshall, P. (eds.), <a href="https://nucleodisca.cl/publicaciones/discapacidad-en-chile-una-introduccion/"><i>Discapacidad en Chile: una introducción</i></a>, Ediciones UDP (2024), p. 153.</li>
+      <li id="n36">Portal Metropolitano, <a href="https://portalmetropolitano.cl/cerro-navia-abre-inscripciones-para-curso-gratuito-de-lengua-de-senas/">«Cerro Navia abre inscripciones para curso gratuito de Lengua de Señas»</a> (2026).</li>
+      <li id="n37">Municipalidad de San Miguel, <a href="https://web.sanmiguel.cl/sumate-al-taller-gratuito-de-lengua-de-senas-chilena/">taller gratuito de lengua de señas chilena</a> (agosto de 2026).</li>
+      <li id="n38">Fundación LSCh, <a href="https://fundacionlsch.cl/Cursos/">cursos de lengua de señas chilena</a>.</li>
+      <li id="n39">Instituto UNAB de Políticas Públicas, <a href="https://ipp.unab.cl/wp-content/uploads/2026/09/20260916-IPP-UNAB_Informe-Caracterizacion-socioeconomica-de-personas-en-situacion-de-discapacidad.pdf"><i>Caracterización socioeconómica de personas en situación de discapacidad</i></a> (septiembre de 2026), con datos de Casen. Personas de 15 años y más ocupadas en 2024: 27,6% con discapacidad y 61,3% sin ella.</li>
+      <li id="n40">Instituto UNAB de Políticas Públicas, <a href="https://ipp.unab.cl/wp-content/uploads/2026/09/20260916-IPP-UNAB_Informe-Caracterizacion-socioeconomica-de-personas-en-situacion-de-discapacidad.pdf"><i>Caracterización socioeconómica de personas en situación de discapacidad</i></a> (septiembre de 2026), con datos de Casen. En 2017 eran 32,3% y 59,5%.</li>
+      <li id="n41">OCDE, <a href="https://www.oecd.org/en/publications/disability-work-and-inclusion_1eaa5e9c-en.html"><i>Disability, Work and Inclusion</i></a> (2022). Diferencia de 27 puntos porcentuales en 2019, en 32 países. Cada país mide la discapacidad a su manera.</li>
+      <li id="n42">Dirección del Trabajo, <a href="https://www.dt.gob.cl/portal/1626/w3-propertyvalue-167780.html">Ley 21.015 de inclusión laboral</a>. Vale para empresas de 100 trabajadores o más.</li>
+      <li id="n43">Instituto UNAB de Políticas Públicas, <a href="https://ipp.unab.cl/wp-content/uploads/2026/09/20260916-IPP-UNAB_Informe-Caracterizacion-socioeconomica-de-personas-en-situacion-de-discapacidad.pdf"><i>Caracterización socioeconómica de personas en situación de discapacidad</i></a> (septiembre de 2026), con datos de Casen. A agosto de 2025, 1.545 de 6.463 empresas obligadas (23,9%). La ley también permite cumplir de otras formas.</li>
+      <li id="n44">Fundación Chilena para la Discapacidad, <a href="https://observatoriodiscapacidad.cl/wp-content/uploads/2026/05/N%C2%B01-Analisis-y-propuestas-para-impulsar-una-inclusion-laboral-de-calidad-en-personas-en-situacion-de-discapacidad.pdf">análisis sobre inclusión laboral de calidad</a>, Observatorio de la Discapacidad (mayo de 2026). Según la Dirección del Trabajo, a marzo de 2026: 150.311 contratos registrados desde 2018 y 56.439 vigentes.</li>
+      <li id="n45">Mayorga Camus, J., <a href="https://doi.org/10.1007/s11205-026-03817-9">«The extra costs of disability in Chile»</a>, <i>Social Indicators Research</i> (2026). Los hogares necesitarían un 46% más de ingreso disponible.</li>
+      <li id="n46">Martínez, C. y Vial, B., <a href="https://doi.org/10.38178/07183089/1312220128">«Discapacidad en adultos en Chile: menores ingresos del trabajo y mayores gastos»</a>, <i>Estudios Públicos</i> 169 (2023). Usa datos de 2015 y 2017.</li>
+      <li id="n47">Instituto UNAB de Políticas Públicas, <a href="https://ipp.unab.cl/wp-content/uploads/2026/09/20260916-IPP-UNAB_Informe-Caracterizacion-socioeconomica-de-personas-en-situacion-de-discapacidad.pdf"><i>Caracterización socioeconómica de personas en situación de discapacidad</i></a> (septiembre de 2026), con datos de Casen. 27,4% y 16,2% en 2024. La pobreza multidimensional mira la educación, la salud, el trabajo, la vivienda y las redes, además de los ingresos.</li>
+      <li id="n48">Instituto UNAB de Políticas Públicas, <a href="https://ipp.unab.cl/wp-content/uploads/2026/09/20260916-IPP-UNAB_Informe-Caracterizacion-socioeconomica-de-personas-en-situacion-de-discapacidad.pdf"><i>Caracterización socioeconómica de personas en situación de discapacidad</i></a> (septiembre de 2026), con datos de Casen. 13,4% en el quintil de menores ingresos y 56,7% en el de mayores ingresos.</li>
+      <li id="n49">Servicio Nacional de la Discapacidad, <a href="https://www.senadis.gob.cl/descarga/i/7442/documento"><i>III Estudio Nacional de la Discapacidad</i></a> (datos de 2022). Ejercicio o deporte: 11,0% y 22,9%. Reuniones sociales o familiares: 43,9% y 58,4%. Actividades al aire libre: 23,8% y 37,0%. Personas adultas, en el último mes.</li>
+      <li id="n50">RedGol, <a href="https://redgol.cl/chile/olimpiadas-especiales-santiago-2027-presentan-su-programa-de-23-deportes-y-sus-sedes">«Olimpiadas Especiales Santiago 2027 presentan su programa de 23 deportes y sus sedes»</a> (2026).</li>
+      <li id="n51">Servicio Nacional de la Discapacidad, <a href="https://www.senadis.gob.cl/descarga/i/7442/documento"><i>III Estudio Nacional de la Discapacidad</i></a> (datos de 2022). 14,7% de quienes tienen entre 2 y 17 años, 587.709 niños y adolescentes.</li>
+      <li id="n52">Servicio Nacional de la Discapacidad, <a href="https://www.senadis.gob.cl/descarga/i/7442/documento"><i>III Estudio Nacional de la Discapacidad</i></a> (datos de 2022). 71,9% y 86,2% de quienes tienen entre 10 y 17 años, en la última semana.</li>
+      <li id="n53">Servicio Nacional de la Discapacidad, <a href="https://www.senadis.gob.cl/descarga/i/7442/documento"><i>III Estudio Nacional de la Discapacidad</i></a> (datos de 2022). 67,8% y 38,1% de quienes tienen entre 10 y 17 años. Pregunta por cualquier motivo, no solo por la discapacidad.</li>
+      <li id="n54">Servicio Nacional de la Discapacidad, <a href="https://www.senadis.gob.cl/descarga/i/7442/documento"><i>III Estudio Nacional de la Discapacidad</i></a> (datos de 2022). 20,5% y 4,3%, según quien responde por el niño.</li>
+      <li id="n55">Brown, D. y otros, <a href="https://doi.org/10.3389/fresc.2021.664595">«A scoping review of evidence-informed recommendations for designing inclusive playgrounds»</a>, <i>Frontiers in Rehabilitation Sciences</i> (2021). 35 estudios.</li>
+      <li id="n56">Corporación Ciudad Accesible, <a href="https://www.ciudadaccesible.cl/wp-content/uploads/2021/04/Ficha-13-Plazas-y-Parques-Urbanos-accesibles-2021.pdf">Ficha 13: plazas y parques urbanos accesibles</a> (2021).</li>
+      <li id="n57">Muñoz-Lizana, N. y otros, <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12788990/">«"Vivir el paso a paso": itinerarios de rehabilitación de la niñez con discapacidad en narrativas de mujeres cuidadoras en la zona poniente de Santiago de Chile»</a>, <i>Salud Colectiva</i> (2025). 30 entrevistas entre 2023 y 2024.</li>
       <li id="n58">Morin, D. y otros, <a href="https://doi.org/10.1111/jir.12008">«Public attitudes towards intellectual disability: a multidimensional perspective»</a>, <i>Journal of Intellectual Disability Research</i> (2012). 1.605 adultos de Quebec elegidos al azar.</li>
       <li id="n59">McConkey, R. y otros, <a href="https://doi.org/10.1111/j.1365-2788.2012.01587.x">«Promoting social inclusion through Unified Sports for youth with intellectual disabilities: a five-nation study»</a>, <i>Journal of Intellectual Disability Research</i> (2013). Entrevistas a cerca de 200 personas.</li>
       <li id="n60">Frederick, D. y VanderWeele, T., <a href="https://doi.org/10.1371/journal.pone.0212208">«Supported employment: meta-analysis and review of randomized controlled trials»</a>, <i>PLoS ONE</i> (2019).</li>
@@ -396,75 +268,10 @@ blockquote footer{font:500 14px/1.45 var(--f-ui); color:var(--gris)}
       <li id="n67">Instituto UNAB de Políticas Públicas, <a href="https://ipp.unab.cl/wp-content/uploads/2026/09/20260916-IPP-UNAB_Informe-Caracterizacion-socioeconomica-de-personas-en-situacion-de-discapacidad.pdf"><i>Caracterización socioeconómica de personas en situación de discapacidad</i></a> (septiembre de 2026), con datos de Casen. El informe advierte que muestra una asociación y no su dirección.</li>
       <li id="n68">Ficha del libro en <a href="https://anikaentrelibros.com/la-leccion-de-august">Anika entre libros</a>.</li>
     </ol>
-  </section>
-</div>
+</details></section>
 </main>
 
-
-<style id="guia-css">
-.guia{position:fixed; z-index:20; font-family:var(--f-ui); opacity:0; pointer-events:none; transition:opacity .2s}
-.guia.ver{opacity:1; pointer-events:auto}
-.guia ol{list-style:none; margin:0; padding:0}
-.guia a{display:flex; gap:10px; align-items:baseline; text-decoration:none; color:var(--gris); font:500 14px/1.3 var(--f-ui); padding:7px 0 7px 14px; border-left:3px solid var(--linea)}
-.guia a b{font:400 16px/1 'Anton',Impact,sans-serif; color:inherit; min-width:.8em}
-.guia a:hover{color:var(--negro)}
-.guia a.activo{color:var(--negro); font-weight:700; border-left-color:var(--coral)}
-.guia a.activo b{color:var(--coral)}
-.guia .g-tit{font:italic 400 15px/1.2 var(--f-texto); color:var(--gris); margin:0 0 10px}
-.guia-fila{display:none}
-@media (min-width:1180px){
-  .guia{top:110px; left:max(24px, calc(50% - 340px - 250px)); width:210px; background:var(--crema); padding:16px 16px 12px; border:1px solid var(--linea)}
-}
-@media (max-width:1179px){
-  .guia{top:var(--guia-top,0px); left:0; right:0; background:var(--crema); border-bottom:1px solid var(--linea); box-shadow:0 2px 10px rgba(0,0,0,.06)}
-  .guia .g-tit{display:none}
-  .cab{padding-top:calc(clamp(48px,7vw,96px) + 52px)}
-  .guia-fila{display:flex; align-items:center; gap:4px; padding:0 8px 0 18px; height:52px}
-  .guia-btn{display:flex; align-items:center; gap:10px; flex:1; min-width:0; background:none; border:0; padding:0; font:700 15px/1.2 var(--f-ui); color:var(--negro); text-align:left; cursor:pointer}
-  .guia-btn b{font:400 20px/1 'Anton',Impact,sans-serif; color:var(--coral)}
-  .guia-btn span{overflow:hidden; text-overflow:ellipsis; white-space:nowrap}
-  .guia-btn i{font-style:normal; color:var(--gris); margin-left:auto; transition:transform .2s}
-  .guia.abierta .guia-btn i{transform:rotate(180deg)}
-  .guia-flecha{flex:none; width:40px; height:40px; border:0; background:none; font:700 20px/1 var(--f-ui); color:var(--negro); cursor:pointer}
-  .guia-flecha:disabled{color:var(--linea); cursor:default}
-  .guia ol{display:none; padding:4px 18px 14px}
-  .guia.abierta ol{display:block}
-}
-.parte{scroll-margin-top:72px}
-@media (prefers-reduced-motion:reduce){.guia{transition:none}}
-</style>
-<script>
-(function(){
-  var links=[].slice.call(document.querySelectorAll('.indice ol a'));
-  if(!links.length) return;
-  var items=links.map(function(a,i){return {id:a.getAttribute('href').slice(1), txt:a.textContent, n:i+1}});
-  var nav=document.createElement('nav'); nav.className='guia'; nav.setAttribute('aria-label','Capítulos de este desafío');
-  nav.innerHTML='<div class="guia-fila"><button class="guia-flecha" data-d="-1" aria-label="Capítulo anterior">‹</button><button class="guia-btn" aria-expanded="false"><b></b><span></span><i>▾</i></button><button class="guia-flecha" data-d="1" aria-label="Capítulo siguiente">›</button></div><p class="g-tit">En este desafío</p><ol>'+
-    items.map(function(it){return '<li><a href="#'+it.id+'"><b>'+it.n+'</b>'+it.txt+'</a></li>'}).join('')+'</ol>';
-  document.body.appendChild(nav);
-  var as=[].slice.call(nav.querySelectorAll('ol a')), btn=nav.querySelector('.guia-btn'), actual=0;
-  function ir(i){var el=document.getElementById(items[i].id); if(el) el.scrollIntoView({behavior: matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'}); nav.classList.remove('abierta'); btn.setAttribute('aria-expanded','false');}
-  as.forEach(function(a,i){a.addEventListener('click',function(e){e.preventDefault(); ir(i);})});
-  btn.addEventListener('click',function(){var ab=nav.classList.toggle('abierta'); btn.setAttribute('aria-expanded',ab)});
-  [].forEach.call(nav.querySelectorAll('.guia-flecha'),function(f){f.addEventListener('click',function(){var j=actual+ +f.dataset.d; if(j>=0&&j<items.length) ir(j);})});
-  var indice=document.querySelector('.indice');
-  function marcar(){
-    var y=innerHeight*0.3, k=0;
-    items.forEach(function(it,i){var el=document.getElementById(it.id); if(el && el.getBoundingClientRect().top<=y) k=i;});
-    actual=k;
-    as.forEach(function(a,i){a.classList.toggle('activo',i===k); if(i===k) a.setAttribute('aria-current','true'); else a.removeAttribute('aria-current');});
-    btn.querySelector('b').textContent=items[k].n; btn.querySelector('span').textContent=items[k].txt;
-    var fl=nav.querySelectorAll('.guia-flecha'); fl[0].disabled=k===0; fl[1].disabled=k===items.length-1;
-    var r=indice.getBoundingClientRect(); var notas=document.getElementById('notas');
-    var fin=notas && notas.getBoundingClientRect().top<innerHeight*0.5;
-    var mg=document.querySelector('.migas'); nav.style.setProperty('--guia-top', (mg ? Math.max(0, Math.round(mg.getBoundingClientRect().bottom)) : 0)+'px');
-    var movil=matchMedia('(max-width:1179px)').matches; /* en móvil la barra se ve desde el inicio */
-    nav.classList.toggle('ver', (movil || r.bottom<0) && !fin);
-    if(!nav.classList.contains('ver')) nav.classList.remove('abierta');
-  }
-  addEventListener('scroll',marcar,{passive:true}); addEventListener('resize',marcar); marcar();
-})();
-</script>
+<script src="../js/desafio.js?v=1"></script>
 <script src="../js/datos/areas.js?v=46"></script>
 <script src="../js/menu.js?v=5" data-base="../"></script>
 </body>

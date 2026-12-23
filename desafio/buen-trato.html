@@ -7,272 +7,84 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@500;600;700;800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
-<style>
-:root{--coral:#F0503A; --oscuro:#123F2B; --negro:#151515; --crema:#FBF6EC; --lila:#B8A4F2; --helecho:#70B865; --gris:#5b5750; --coral-txt:#B8321D; --linea:#e4dccb;
-  --f-ui:'Archivo',system-ui,sans-serif; --f-texto:'Source Serif 4',Georgia,serif}
-*{box-sizing:border-box}
-body{margin:0; background:var(--crema); color:var(--negro); font:400 20px/1.65 var(--f-texto); -webkit-font-smoothing:antialiased}
-a{color:inherit}
-.barra{display:flex; align-items:center; justify-content:space-between; padding:18px clamp(20px,4vw,48px); border-bottom:1px solid var(--linea)}
-.marca{font:400 24px/1 'Anton',sans-serif; color:var(--coral); letter-spacing:.02em; text-transform:uppercase; text-decoration:none}
-.nav{display:flex; gap:24px; font:600 15px/1 var(--f-ui)}
-.nav a{text-decoration:none}
-.col{max-width:680px; margin:0 auto; padding:0 22px}
-.cab{padding-top:clamp(48px,7vw,96px); padding-bottom:36px}
-.ruta{font:600 14px/1.4 var(--f-ui); color:var(--gris); margin:0 0 22px}
-.ruta a{text-decoration:none; color:var(--oscuro)}
-h1{font:800 clamp(38px,5.2vw,60px)/1.05 var(--f-ui); letter-spacing:-.025em; margin:0 0 26px; text-wrap:balance}
-.ir{margin:4px 0 14px}
-.ir a{display:inline-flex; align-items:center; gap:18px; padding:10px 10px 10px 24px; background:var(--coral); color:var(--negro); border-radius:999px; text-decoration:none; transition:transform .25s cubic-bezier(.16,1,.3,1), background .2s}
-.ir-txt{display:flex; flex-direction:column; line-height:1.15}
-.ir-txt em{font:italic 400 17px/1.15 var(--f-texto)}
-.ir-txt b{font:800 19px/1.15 var(--f-ui); letter-spacing:-.01em}
-.ir-flecha{display:grid; place-items:center; width:46px; height:46px; border-radius:50%; background:var(--negro); color:#fff; flex:none; transition:transform .25s cubic-bezier(.16,1,.3,1)}
-.ir-flecha svg{width:20px; height:20px; fill:none; stroke:currentColor; stroke-width:2.2; stroke-linecap:round; stroke-linejoin:round}
-.ir a:hover{transform:translateY(-2px); background:#F26A55}
-.ir a:hover .ir-flecha{transform:translateY(3px)}
-.ir a:focus-visible{outline:3px solid var(--negro); outline-offset:3px}
-@media (prefers-reduced-motion:reduce){.ir a,.ir-flecha{transition:none}}
-.entrada{font:400 clamp(21px,2vw,24px)/1.5 var(--f-texto); color:#2b2824; margin:0 0 28px}
-.meta{font:500 14px/1.5 var(--f-ui); color:var(--gris); margin:0; padding-top:18px; border-top:1px solid var(--linea)}
-figure.foto{margin:0 auto 12px; max-width:1100px; padding:0 22px}
-figure.foto img{width:100%; aspect-ratio:16/8; object-fit:cover; display:block}
-figure.foto figcaption{font:500 14px/1.5 var(--f-ui); color:var(--gris); margin-top:10px}
-.indice{margin:56px 0 8px; padding:22px 0; border-top:2px solid var(--negro); border-bottom:1px solid var(--linea); font:600 16px/1.5 var(--f-ui)}
-.indice p{margin:0 0 10px; font:italic 400 18px/1.2 var(--f-texto); color:var(--gris)}
-.indice ol{margin:0; padding-left:22px}
-.indice a{text-decoration:none}
-.indice a:hover{text-decoration:underline}
-section.parte{padding-top:64px}
-h2{font:700 clamp(27px,3vw,34px)/1.15 var(--f-ui); letter-spacing:-.02em; margin:0 0 22px; text-wrap:balance}
-h2:has(.n){display:flex; align-items:center; gap:.42em; font-size:clamp(30px,3.6vw,42px); line-height:1.08}
-h2 .n{flex:none; font:400 1.5em/1 'Anton',Impact,sans-serif; color:var(--coral); letter-spacing:0; padding-right:.36em; border-right:3px solid currentColor}
-h3{font:700 21px/1.3 var(--f-ui); letter-spacing:-.01em; margin:40px 0 10px}
-p{margin:0 0 22px}
-sup a{font:700 12px/1 var(--f-ui); color:var(--coral-txt); text-decoration:none; padding:0 1px}
-.grafico{margin:34px 0 34px; padding:24px 0; border-top:1px solid var(--linea); border-bottom:1px solid var(--linea)}
-.grafico h3{font:700 16px/1.35 var(--f-ui); margin:0 0 18px}
-.barras{display:grid; grid-template-columns:repeat(4,1fr); gap:18px; align-items:end; height:210px}
-.barras div{display:flex; flex-direction:column; justify-content:flex-end; height:calc(100% - 78px)}
-.barras span{display:block; flex:none; background:var(--coral); opacity:.45}
-.barras div:last-child span{opacity:1}
-.barras.tres{grid-template-columns:repeat(3,1fr); max-width:560px}
-.barras.dos{grid-template-columns:repeat(2,1fr); max-width:460px}
-.barras b{font:700 26px/1 var(--f-ui); margin-bottom:8px}
-.barras i{font:500 14px/1.25 var(--f-ui); font-style:normal; color:var(--gris); margin-top:8px; height:2.5em; flex:none}
-.grafico small{display:block; font:500 13px/1.45 var(--f-ui); color:var(--gris); margin-top:16px}
-blockquote{margin:40px 0; padding:0 0 0 24px; border-left:3px solid var(--coral)}
-blockquote p{font:400 italic 24px/1.45 var(--f-texto); margin:0 0 12px}
-blockquote footer{font:500 14px/1.45 var(--f-ui); color:var(--gris)}
-.tuyo{background:var(--oscuro); color:#fff; margin-top:72px; padding:clamp(56px,7vw,88px) 0}
-.tuyo h2 .n{color:var(--helecho)}
-.tuyo p{color:#eef2ee}
-.tuyo blockquote{border-left-color:var(--helecho)}
-.tuyo blockquote p{color:#fff}
-.tuyo blockquote footer{color:#fff}
-.tuyo sup a{color:var(--helecho)}
-.preguntas{list-style:none; margin:40px 0 0; padding:0; border-top:1px solid rgba(255,255,255,.2)}
-.preguntas li{font:600 clamp(22px,2.4vw,27px)/1.35 var(--f-ui); letter-spacing:-.01em; padding:22px 0; border-bottom:1px solid rgba(255,255,255,.2)}
-.circulos{margin-top:8px}
-.circulos{position:relative}
-.circulos{--col:64px}
-.circulo{position:relative; display:grid; grid-template-columns:var(--col) 1fr; column-gap:22px; padding:0 0 40px}
-.circulo>*{grid-column:2}
-.circulo::before{content:""; grid-column:1; grid-row:1 / span 9; justify-self:center; align-self:start; margin-top:2px; width:var(--d,16px); height:var(--d,16px); border-radius:50%; border:2px solid var(--coral); background:var(--crema); position:relative; z-index:1}
-.circulo:not(:last-child)::after{content:""; position:absolute; left:calc(var(--col) / 2 - 1px); top:calc(var(--d,16px) + 4px); bottom:0; width:2px; background:var(--linea)}
-.circulo:nth-child(1){--d:14px}.circulo:nth-child(2){--d:22px}.circulo:nth-child(3){--d:30px}.circulo:nth-child(4){--d:38px}.circulo:nth-child(5){--d:46px}.circulo:nth-child(6){--d:54px}.circulo:nth-child(n+7){--d:60px}
-.circulo:last-child::before{background:var(--coral)}
-@media (max-width:600px){.circulos{--col:40px}.circulo{column-gap:12px}.circulo:nth-child(n+4){--d:34px}}
-.circulo .donde{font:italic 400 18px/1.2 var(--f-texto); color:var(--coral-txt); margin:0 0 6px}
-.circulo h3{margin:0 0 10px; font-size:24px}
-.circulo p:last-child{margin-bottom:0}
-.org{display:flex; gap:10px; flex-wrap:wrap; margin-top:16px}
-.org a{font:600 15px/1 var(--f-ui); border:1.5px solid var(--negro); border-radius:999px; padding:10px 16px; text-decoration:none}
-.nosabe{background:#f3ecdd; padding:30px 28px; margin-top:28px}
-.nosabe p:last-child{margin:0}
-.profundizar{margin-top:72px}
-.profundizar h3.sub{font:italic 400 22px/1.2 var(--f-texto); color:var(--negro); margin:44px 0 4px; padding-bottom:10px; border-bottom:1px solid var(--linea)}
-.recurso{padding:24px 0; border-bottom:1px solid var(--linea)}
-.recurso:first-of-type{border-top:2px solid var(--negro)}
-.recurso .tipo{font:600 14px/1.4 var(--f-ui); color:var(--gris); margin:0 0 6px}
-.recurso h3{font:700 20px/1.3 var(--f-ui); letter-spacing:-.01em; margin:0 0 4px}
-.recurso h3 a{text-decoration:none} .recurso h3 a:hover{text-decoration:underline}
-.recurso .autor{font:500 15px/1.4 var(--f-ui); margin:0 0 10px}
-.recurso p.r{font-size:18px; margin:0}
-.orgs{margin-top:20px; display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px}
-.orgs a{display:flex; flex-direction:column; gap:12px; padding:22px 22px 20px; background:#fff; border:1px solid var(--linea); border-top:3px solid var(--oscuro); text-decoration:none; color:inherit; transition:border-color .2s}
-.orgs img{width:48px; height:48px; border-radius:50%; background:#fff; border:1px solid var(--linea); padding:9px; flex:none}
-.orgs a>div{display:flex; flex-direction:column; flex:1}
-.orgs h3{font:700 19px/1.25 var(--f-ui); margin:0 0 6px}
-.orgs p{font-size:17px; line-height:1.45; margin:0 0 14px; flex:1}
-.orgs span{font:600 14px/1 var(--f-ui); color:var(--coral-txt)}
-.orgs a:hover{border-top-color:var(--coral)}
-.orgs a:hover h4{text-decoration:underline}
-.orgs a:focus-visible{outline:3px solid var(--coral); outline-offset:2px}
-@media (max-width:560px){.orgs{grid-template-columns:1fr}}
-.buscar-orgs{display:flex; align-items:center; justify-content:space-between; gap:18px; margin-top:16px; padding:22px 24px; background:var(--oscuro); color:#fff; text-decoration:none}
-.buscar-orgs b{display:block; font:700 20px/1.25 var(--f-ui); margin-bottom:4px}
-.buscar-orgs span{display:block; font:500 16px/1.4 var(--f-ui); color:#d9e6dc}
-.buscar-orgs i{font:700 26px/1 var(--f-ui); font-style:normal; flex:none}
-.buscar-orgs:hover b{text-decoration:underline}
-.buscar-orgs:focus-visible{outline:3px solid var(--coral); outline-offset:2px}
-
-.video{position:relative; aspect-ratio:16/9; background:#000; margin:0 0 16px}
-.video iframe{position:absolute; inset:0; width:100%; height:100%; border:0}
-.recurso.lectura{display:flex; gap:20px; align-items:flex-start}
-.mini{flex:none; width:120px; height:90px; object-fit:cover; border:1px solid var(--linea); background:#fff; display:block}
-.mini.tipo-txt{display:flex; flex-direction:column; justify-content:space-between; padding:10px; font:700 13px/1.2 var(--f-ui); color:#fff; text-decoration:none}
-.mini.tipo-txt small{font:600 11px/1.2 var(--f-ui); opacity:.85}
-@media (max-width:640px){.mini{width:88px; height:68px}}
-.ayuda{font:500 16px/1.5 var(--f-ui); border-top:2px solid var(--negro); padding-top:20px; margin-top:64px}
-.ayuda b{font-weight:700}
-.ayuda p{margin:0 0 8px}
-.notas{font:400 15px/1.55 var(--f-ui); color:#3a3631; margin-top:56px; padding:28px 0 96px; border-top:1px solid var(--linea)}
-.notas h2{font-size:20px; margin-bottom:16px}
-.notas ol{padding-left:22px; margin:0}
-.notas li{margin-bottom:8px}
-@media (max-width:640px){body{font-size:18px} .nav{gap:16px; font-size:14px} .nav .nb{display:none} .barra{flex-wrap:wrap; row-gap:12px} .nav{width:100%; justify-content:space-between} figure.foto{padding:0} figure.foto figcaption{padding:0 22px} .barras{height:180px; margin-bottom:40px}}
-
-.relacionados{margin:56px 0 0; padding:22px 0 18px; border-top:2px solid var(--negro)}
-.relacionados+.indice{margin-top:28px}
-.relacionados p{margin:0 0 10px; font:italic 400 18px/1.2 var(--f-texto); color:var(--gris)}
-.relacionados ul{list-style:none; margin:0; padding:0; columns:2; column-gap:28px}
-.relacionados li{font:600 16px/1.35 var(--f-ui); padding:5px 0; break-inside:avoid}
-.relacionados a{text-decoration:none}
-.relacionados a:hover{text-decoration:underline}
-.relacionados small{font:500 13px/1 var(--f-ui); color:var(--gris)}
-@media (max-width:560px){.relacionados ul{columns:1}}
-.migas{position:sticky; top:0; z-index:40; background:rgba(251,246,236,.95); -webkit-backdrop-filter:blur(10px); backdrop-filter:blur(10px); border-bottom:1px solid var(--linea); padding:11px clamp(20px,4vw,48px)}
-.migas ol{list-style:none; margin:0; padding:0; display:flex; align-items:center; gap:8px; font:600 14px/1.3 var(--f-ui); color:var(--gris); white-space:nowrap; overflow:hidden}
-.migas li{display:flex; align-items:center; gap:8px; min-width:0}
-.migas li:not([aria-current]){flex:none}
-.migas li+li::before{content:"›"; color:var(--coral); font-weight:700}
-.migas a{color:var(--gris); text-decoration:none}
-.migas a:hover{color:var(--negro); text-decoration:underline; text-underline-offset:3px}
-.migas [aria-current]{color:var(--negro); overflow:hidden; text-overflow:ellipsis}
-.migas [aria-current] span{overflow:hidden; text-overflow:ellipsis}
-.circulo{scroll-margin-top:64px}
-.nav a{white-space:nowrap}
-@media (max-width:760px){.nav{overflow-x:auto; scrollbar-width:none; gap:18px}.nav::-webkit-scrollbar{display:none}}
-.puerta{margin:30px 0 34px; padding:20px 22px; background:#f3ecdd; border-left:4px solid var(--coral)}
-.puerta p{font:500 17px/1.5 var(--f-ui); margin:0 0 10px}
-.puerta a{font:700 16px/1.3 var(--f-ui); color:var(--coral-txt); text-underline-offset:3px}
-.puerta a i{font-style:normal}
-.puerta a:hover{color:var(--negro)}
-.puerta a[data-prep] i::after{content:"  En preparación"; font:500 13px/1 var(--f-ui); color:var(--gris)}
-</style>
+<link rel="stylesheet" href="../css/desafio.css?v=4">
 </head>
 <body>
 <header class="barra"><a class="marca" href="../#/">Minga Social</a><nav class="nav"><a href="../#/temas">Causas</a><a href="../que-puedo-hacer.html">¿Qué puedo hacer?</a><a href="../#/noticias">Noticias</a><a href="../organizaciones.html">Organizaciones</a><a href="../#/minga">¿Qué es una minga?</a><a class="nb" href="../#/buscar">Buscar</a></nav></header>
-<nav class="migas" aria-label="Estás en"><ol><li><a href="../#/temas">Causas</a></li><li><a href="../#/area/trabajo">Trabajo</a></li><li aria-current="page"><span>Buen trato en el trabajo</span></li></ol></nav>
-<main>
-<div class="col cab">
-  <h1>Buen trato en el trabajo</h1>
-  <p class="entrada">En la reunión, alguien se burla de lo que acaba de decir un compañero. Varios se ríen, otros miran el teléfono y se pasa al punto siguiente. En Chile, una de cada tres personas encuestadas en su lugar de trabajo vivió en el último año al menos una situación de violencia o acoso. Y uno de cada cuatro asalariados siente temor de pedir mejores condiciones.</p>
-  <p class="entrada">Lo que hacen los demás pesa mucho. Un estudio en Suecia siguió a casi 800 trabajadores. Quienes intervinieron al ver un maltrato no tuvieron más riesgo de ser los próximos. Quienes lo vieron y no hicieron nada tuvieron el triple. Para acercarse a alguien después de una reunión así no se necesita un cargo. Puede hacerlo quien lleva veinte años en la bodega o quien llegó el lunes. ¿A quién invitarías mañana a almorzar contigo?</p>
-  <p class="ir"><a href="#p3"><span class="ir-txt"><em>Esto me importa.</em><b>¿Qué puedo hacer?</b></span><span class="ir-flecha" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 5v14M6 13l6 6 6-6"/></svg></span></a></p>
+
+<main class="dos-puertas" data-color="oscuro">
+<div class="poster"><img src="https://images.unsplash.com/photo-1719329468392-2a1a5687a3a4?w=1800&q=72&auto=format&fit=crop" style="object-position:50% 30%" alt="Tres compañeros de trabajo en la cocina de un restaurante; dos conversan mientras la tercera prepara un plato">
+  <div class="w">
+    <nav class="migas" aria-label="Estás en"><ol><li><a href="../#/temas">Causas</a></li><li><a href="../#/area/trabajo">Trabajo</a></li><li aria-current="page"><span>Buen trato en el trabajo</span></li></ol></nav>
+    <h1>Buen trato en el trabajo</h1>
+  </div>
 </div>
-<figure class="foto"><img src="https://images.unsplash.com/photo-1719329468392-2a1a5687a3a4?w=1800&q=72&auto=format&fit=crop" style="object-position:50% 30%" alt="Tres compañeros de trabajo en la cocina de un restaurante; dos conversan mientras la tercera prepara un plato"><figcaption>Una de cada tres personas encuestadas en su trabajo vivió alguna situación de violencia o acoso en el último año.</figcaption></figure>
-<div class="col">
-  <nav class="relacionados" aria-label="Desafíos relacionados"><p>Desafíos relacionados</p><ul><li><a href="estigma.html">Salud mental: hablar y acompañar</a></li><li><a href="cuidar-a-quien-cuida.html">Cuidar a quien cuida</a></li><li><a href="discapacidad.html">Personas con discapacidad</a></li><li><a href="edadismo.html">Edadismo</a></li><li><a href="migrantes.html">Migrantes</a></li><li><a href="neurodivergencias.html">Neurodivergencias</a></li><li><a href="enfermedades-graves.html">Vivir con una enfermedad grave o crónica</a></li></ul></nav>
-  <nav class="indice" aria-label="En este desafío"><p>En este desafío</p><ol>
-    <li><a href="#p1">Lo que está pasando</a></li>
-    <li><a href="#p2">Por qué también es asunto tuyo</a></li>
-    <li><a href="#p3">Cómo hacerse cargo</a></li>
-    <li><a href="#p7">Organizaciones que trabajan en esto</a></li>
-    <li><a href="#p4">Lo que muestra la evidencia</a></li>
-    <li><a href="#p5">Lo que todavía no sabemos</a></li>
-    <li><a href="#p6">Para profundizar</a></li>
-  </ol></nav>
-  <section class="parte" id="p1">
-    <h2><span class="n">1</span>Lo que está pasando</h2>
-    <p>En el trabajo pasamos buena parte del día con personas que no elegimos. Ahí nacen amistades que duran décadas, y ahí también alguien puede pasar meses almorzando solo. En 2025, más de un millón de trabajadores de casi 21 mil lugares de trabajo del país respondieron un cuestionario sobre cómo es su día a día. El 33,9% había vivido al menos una situación de violencia o acoso en los últimos doce meses.<sup><a href="#n1">1</a></sup> El año anterior había sido el 35,7%.<sup><a href="#n2">2</a></sup> Entre las mujeres llega al 37,1% y entre los hombres, al 31,2%.<sup><a href="#n3">3</a></sup></p>
 
-    <h3>Acoso laboral y cómo actuar como compañero</h3>
-    <p>Lo más frecuente son las disputas y las bromas desagradables. Un 11,3% contó algo más duro, ocurrido unas pocas veces en el año: intimidación, burlas o críticas injustas delante de otros.<sup><a href="#n4">4</a></sup> La ley chilena llama acoso laboral a una agresión u hostigamiento que humilla o perjudica a la persona, o que amenaza su situación en el empleo. Desde 2024 basta con que ocurra una vez.<sup><a href="#n5">5</a></sup> En el mundo también es común: una encuesta en 121 países encontró que el 22,8% de los trabajadores lo había vivido alguna vez en su vida laboral.<sup><a href="#n6">6</a></sup></p>
-    <p>No todo roce es acoso. Los desacuerdos y las tensiones aparecen en cualquier grupo, y si se conversan a tiempo pueden terminar en algo mejor.<sup><a href="#n7">7</a></sup> El problema empieza cuando no se resuelven, cuando siempre le toca al mismo o cuando alguien sale humillado. De las denuncias que la Dirección del Trabajo ha investigado desde 2024, casi nueve de cada diez son por acoso laboral, y dos de cada tres las presentaron mujeres.<sup><a href="#n8">8</a></sup></p>
-    <p>El cuestionario chileno trae un dato que mira a los compañeros. En casi ocho de cada diez lugares de trabajo, el compañerismo, es decir, la ayuda entre colegas y el sentirse parte de un equipo, aparece como un riesgo medio o alto. Es casi el doble de los lugares donde el riesgo viene de cómo dirigen las jefaturas. En conjunto, la gente valora mejor a sus jefes que la conducta de sus propios compañeros.<sup><a href="#n9">9</a></sup></p>
-    <div class="grafico" role="img" aria-label="Lugares de trabajo evaluados en Chile en 2025 donde cada aspecto es un riesgo para la salud mental. Liderazgo, 40,9%. Compañerismo, 78,9%.">
-      <h3>Lugares de trabajo donde cada aspecto es un riesgo para la salud mental, 2025</h3>
-      <div class="barras"><div><b>40,9%</b><span style="height:52%"></span><i>Liderazgo</i></div><div><b>78,9%</b><span style="height:100%"></span><i>Compañerismo</i></div></div>
-      <small>Superintendencia de Seguridad Social. Suma los lugares con riesgo medio y alto.<sup><a href="#n9">9</a></sup></small>
+<div class="w trio">
+  <div class="resumen">
+    <p class="entrada">En la reunión, alguien se burla de lo que acaba de decir un compañero. Varios se ríen, otros miran el teléfono y se pasa al punto siguiente. En Chile, una de cada tres personas encuestadas en su lugar de trabajo vivió en el último año al menos una situación de violencia o acoso. Y uno de cada cuatro asalariados siente temor de pedir mejores condiciones.</p>
+    <p class="entrada">Lo que hacen los demás pesa mucho. Un estudio en Suecia siguió a casi 800 trabajadores. Quienes intervinieron al ver un maltrato no tuvieron más riesgo de ser los próximos. Quienes lo vieron y no hicieron nada tuvieron el triple. Para acercarse a alguien después de una reunión así no se necesita un cargo. Puede hacerlo quien lleva veinte años en la bodega o quien llegó el lunes. ¿A quién invitarías mañana a almorzar contigo?</p>
+    <p class="ir"><a href="#p3"><span class="ir-txt"><em>Esto me importa.</em><b>¿Qué puedo hacer?</b></span><span class="ir-flecha" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 5v14M6 13l6 6 6-6"/></svg></span></a></p>
+  </div>
+  <section class="parte tuyo" id="p2">
+    <h2>Por qué también es asunto tuyo</h2>
+    <div class="col">
+    <p>El ambiente de un lugar de trabajo lo arman todos los que entran cada mañana, y tú eres uno de ellos. Está en cómo saludas a la persona que hace el aseo y en si te ríes cuando la broma va contra el de siempre. Un silencio en ese momento también dice algo, y quien recibe el golpe lo escucha. Quizás ya notaste que un compañero dejó de hablar en las reuniones, y pensaste preguntarle, y pasó la semana. Quizás eres quien sabe hacer la tarea que a otro le está costando aprender, o quien puede tomar el turno de una colega con un hijo enfermo. Nadie más está sentado exactamente donde estás tú. Desde ahí ves cosas que no llegan a ningún jefe ni a ningún informe. Y el trato que ayudas a instalar hoy es el mismo que vas a encontrar cuando seas tú quien llegue nuevo, quien se enferme o quien tenga que irse antes. Un equipo donde da gusto trabajar se cuida entre varios, y hay una parte que solo puedes poner tú.</p>
     </div>
-    <p>Muchas veces hay alguien que ve. La Dirección del Trabajo estudió 26 denuncias comprobadas de acoso sexual, y en la mitad los hechos habían ocurrido delante de otras personas. En ninguna encontró que un testigo interviniera para frenarlo.<sup><a href="#n10">10</a></sup> El miedo a perder el empleo o a las represalias frena también a quien mira.<sup><a href="#n11">11</a></sup> Por eso la ley protege a los testigos.<sup><a href="#n12">12</a></sup></p>
-    <p>También se acude a los compañeros. En la encuesta mundial, poco más de la mitad de los afectados se lo contó a alguien. De ellos, siete de cada diez hablaron con un colega. Entre quienes callaron, la razón más repetida fue que contarlo sería perder el tiempo.<sup><a href="#n13">13</a></sup> Lo que hagas cuando alguien se atreve a decírtelo puede cambiar esa idea.</p>
-    <p>El miedo a perder el empleo no se reparte por igual. En Chile, uno de cada cuatro asalariados siente temor de pedir mejores condiciones, y uno de cada cinco teme que lo despidan. La inseguridad es mayor entre quienes tienen menos años de estudio.<sup><a href="#n14">14</a></sup> Entre los jefes de hogar con empleos poco calificados, más de la mitad está muy preocupada de quedar sin trabajo, más del doble que entre quienes tienen empleos de alta calificación.<sup><a href="#n15">15</a></sup> Quien no puede arriesgarse a perder el sueldo del mes tiene menos salidas cuando lo tratan mal. También cuenta dónde trabaja: ocho de cada diez personas dicen que en su empresa hay un protocolo contra el acoso, y en las microempresas, menos de la mitad.<sup><a href="#n16">16</a></sup> En una encuesta a casi dos mil asalariados de Santiago, Valparaíso y Concepción, el acoso alcanzaba a uno de cada seis entre los que se sentían más desprotegidos.<sup><a href="#n17">17</a></sup></p>
-    <aside class="puerta"><p>Quien recién llega a un país suele conocer menos las reglas y tener menos gente a quien contarle.</p><a href="migrantes.html" data-desafio="migrantes">Ver Migrantes <i aria-hidden="true">›</i></a></aside>
-
-    <h3>Salud mental en el trabajo</h3>
-    <p>En 2025, tres de cada cuatro enfermedades reconocidas en Chile como causadas por el trabajo fueron de salud mental. En 2020 eran la mitad.<sup><a href="#n18">18</a></sup> En las licencias médicas pasa algo parecido: los trastornos mentales explican el 30,9%.<sup><a href="#n19">19</a></sup></p>
-    <p>El trato y el ánimo van juntos. Entre quienes tienen su salud mental en mayor riesgo, casi seis de cada diez vivieron violencia o acoso en el último año. Entre quienes están bien, uno de cada seis.<sup><a href="#n20">20</a></sup> El dato no dice qué vino primero. Los estudios que siguen a las mismas personas por años muestran que ocurre en las dos direcciones: el acoso anticipa más malestar, y quien está mal queda más expuesto.<sup><a href="#n21">21</a></sup></p>
-    <div class="grafico" role="img" aria-label="Trabajadores de Chile que vivieron violencia o acoso en el último año, según el riesgo en que está su salud mental, 2025. Riesgo bajo, 16,5%. Riesgo medio, 34,0%. Riesgo alto, 59,2%.">
-      <h3>Trabajadores que vivieron violencia o acoso, según el riesgo de su salud mental, 2025</h3>
-      <div class="barras"><div><b>16,5%</b><span style="height:28%"></span><i>Riesgo bajo</i></div><div><b>34,0%</b><span style="height:57%"></span><i>Riesgo medio</i></div><div><b>59,2%</b><span style="height:100%"></span><i>Riesgo alto</i></div></div>
-      <small>Superintendencia de Seguridad Social. Muestra que van juntos, no cuál causa el otro.<sup><a href="#n20">20</a></sup></small>
-    </div>
-    <p>Cuando alguien lo está pasando mal, muchas veces se nota en el trabajo: llega distinto, se equivoca en lo que sabía hacer, deja de ir a almorzar. Un compañero de escritorio, de turno o de camión lo ve todos los días. Después de una denuncia por acoso, además, la persona tiene derecho a atención psicológica temprana. En el primer año hubo más de 33 mil atenciones.<sup><a href="#n22">22</a></sup></p>
-    <aside class="puerta"><p>Cómo reconocer que un compañero no está bien, qué decirle y dónde pedir ayuda.</p><a href="estigma.html" data-desafio="estigma">Ver Salud mental: hablar y acompañar <i aria-hidden="true">›</i></a></aside>
-
-    <h3>Incluir a personas con discapacidad</h3>
-    <p>En 2024 trabajaba el 27,6% de las personas con discapacidad de 15 años y más. Entre las demás, el 61,3%.<sup><a href="#n23">23</a></sup> Las empresas de 100 trabajadores o más deben tener al menos un 1% de personas con discapacidad en su equipo.<sup><a href="#n24">24</a></sup> Llegar es una parte. De los más de 150 mil contratos registrados desde que existe la ley, seguía vigente poco más de un tercio.<sup><a href="#n25">25</a></sup></p>
-    <p>Lo que pasa después de la firma del contrato también depende del equipo. Alguien explica la tarea con calma o deja a la persona nueva mirando. Alguien le avisa que hoy almuerzan más temprano. En un estudio de Estados Unidos, quienes aprendieron el trabajo con sus propios compañeros duraron en promedio un año más en el puesto.<sup><a href="#n26">26</a></sup> Otro encontró mejores sueldos y más integración donde los compañeros habían recibido una preparación.<sup><a href="#n27">27</a></sup></p>
-    <p>Lo que hace falta suele ser sencillo: instrucciones por escrito, una luz distinta, un horario que calce con el transporte. En una encuesta a empleadores de Estados Unidos, seis de cada diez ajustes no tuvieron ningún costo.<sup><a href="#n28">28</a></sup> Y la persona que mejor sabe qué necesita es ella misma, así que lo primero es preguntarle.</p>
-    <aside class="puerta"><p>Cómo tratar a una persona con discapacidad y cómo funciona el empleo con apoyo.</p><a href="discapacidad.html" data-desafio="trato-digno">Ver Personas con discapacidad <i aria-hidden="true">›</i></a></aside>
-
-    <h3>Conciliar trabajo y cuidados</h3>
-    <p>Muchas personas terminan un turno y empiezan otro en la casa. En Chile, una mujer con empleo trabaja en promedio casi once horas al día si se suma lo pagado y lo que hace en el hogar. Un hombre con empleo, poco menos de diez. La diferencia está en la casa: ella dedica casi cinco horas y él, casi tres.<sup><a href="#n29">29</a></sup> Cuando ya no se puede con todo, muchas veces se deja el empleo. De las mujeres que salieron de su último trabajo, el 42,4% lo hizo por tareas de cuidado o del hogar. De los hombres, el 10%. Y de todas las personas que hoy están fuera del mundo laboral por esas tareas, el 93% son mujeres.<sup><a href="#n30">30</a></sup></p>
-    <p>El equilibrio con la vida personal es lo que más se relaciona con la salud mental en el cuestionario chileno, por encima de la carga de trabajo.<sup><a href="#n31">31</a></sup> Una encuesta de 2026 a dos mil trabajadores con hijos menores de 14 años les pidió una nota de 0 a 10 para ese equilibrio, y el promedio fue 5,6. Entre quienes podían trabajar a distancia era 6,7.<sup><a href="#n32">32</a></sup></p>
-    <p>Desde 2024, quien cuida a un niño menor de 14 años o a una persona con discapacidad o dependencia puede pedir teletrabajo si su tarea lo permite.<sup><a href="#n33">33</a></sup> Solo la mitad de esos padres y madres había oído hablar de la ley.<sup><a href="#n34">34</a></sup> Para quien atiende una caja, maneja un bus o trabaja en una obra, esa salida casi no existe. Ahí ayuda el compañero que cambia un turno para que otro llegue a la reunión del colegio, y el equipo que no hace comentarios cuando alguien se va a la hora.</p>
-    <aside class="puerta"><p>Detrás de una salida apurada a las cinco puede haber una mamá enferma, y alguien que la cuida sin relevo.</p><a href="cuidar-a-quien-cuida.html" data-desafio="cuidar-a-quien-cuida">Ver Cuidar a quien cuida <i aria-hidden="true">›</i></a></aside>
   </section>
 </div>
-<section class="parte tuyo" id="p2">
-  <div class="col">
-    <h2><span class="n">2</span>Por qué también es asunto tuyo</h2>
-    <p>El ambiente de un lugar de trabajo lo arman todos los que entran cada mañana, y tú eres uno de ellos. Está en cómo saludas a la persona que hace el aseo y en si te ríes cuando la broma va contra el de siempre. Un silencio en ese momento también dice algo, y quien recibe el golpe lo escucha. Quizás ya notaste que un compañero dejó de hablar en las reuniones, y pensaste preguntarle, y pasó la semana. Quizás eres quien sabe hacer la tarea que a otro le está costando aprender, o quien puede tomar el turno de una colega con un hijo enfermo. Nadie más está sentado exactamente donde estás tú. Desde ahí ves cosas que no llegan a ningún jefe ni a ningún informe. Y el trato que ayudas a instalar hoy es el mismo que vas a encontrar cuando seas tú quien llegue nuevo, quien se enferme o quien tenga que irse antes. Un equipo donde da gusto trabajar se cuida entre varios, y hay una parte que solo puedes poner tú.</p>
-  </div>
-</section>
-<div class="col">
-  <section class="parte" id="p3">
-    <h2><span class="n">3</span>Cómo hacerse cargo</h2>
-    <p>Son tres acciones. La primera es para el día en que veas que tratan mal a alguien, y se hace de persona a persona. La segunda se repite cada mes con quien cuida a un familiar. La tercera toma algunos meses y suma al equipo completo. Ninguna exige ser jefe ni conocer la ley de memoria.</p>
+
+<nav class="puertas w" aria-label="Las dos partes de este desafío">
+  <a href="#p3"><b>Lo que puedes hacer tú</b><span>Tres acciones y las organizaciones que ya trabajan en esto. 5 minutos de lectura.</span></a>
+  <a href="#p1"><b>El desafío en profundidad</b><span>Lo que está pasando, la evidencia y dónde seguir leyendo. 11 minutos de lectura.</span></a>
+</nav>
+
+<div id="parte1">
+  <section class="parte w" id="p3">
+    <div class="cabeza"><h2>Cómo hacerse cargo</h2><div><p>Son tres acciones. La primera es para el día en que veas que tratan mal a alguien, y se hace de persona a persona. La segunda se repite cada mes con quien cuida a un familiar. La tercera toma algunos meses y suma al equipo completo. Ninguna exige ser jefe ni conocer la ley de memoria.</p></div></div>
     <div class="circulos">
       <div class="circulo" id="hacer-1">
         <p class="donde">En tu trabajo, el mismo día en que lo veas</p>
         <h3>Apoyar a quien es maltratado en tu trabajo y no quedarte callado</h3>
-        <p>En equipos donde más personas defendían al afectado, el acoso se asociaba menos con perder las ganas de trabajar. Donde más gente miraba sin hacer nada, se asociaba más.<sup><a href="#n35">35</a></sup> A muchos los frena el temor a ser los siguientes. El estudio sueco encontró que quienes intervinieron no tuvieron más riesgo de que les pasara después.<sup><a href="#n36">36</a></sup></p>
+        <p>En equipos donde más personas defendían al afectado, el acoso se asociaba menos con perder las ganas de trabajar. Donde más gente miraba sin hacer nada, se asociaba más.<sup><a href="#n1">1</a></sup> A muchos los frena el temor a ser los siguientes. El estudio sueco encontró que quienes intervinieron no tuvieron más riesgo de que les pasara después.<sup><a href="#n2">2</a></sup></p>
+        <details><summary>Cómo hacerlo, paso a paso</summary>
         <p><b>Acércate ese mismo día.</b> Busca un momento a solas y di algo simple: «Vi lo que pasó en la reunión y no me pareció bien. ¿Cómo estás?». Escucha sin apurar un consejo.</p>
         <p><b>Corta la escena si es seguro.</b> A veces basta con cambiar de tema, decir «sigamos con lo que él estaba explicando» o no reírse. Si la persona está agresiva, no la enfrentes: acompaña al otro a salir de ahí y busca a alguien más.</p>
-        <p><b>Ofrécete como testigo.</b> Anota la fecha, el lugar, lo que se dijo y quiénes estaban. La ley protege de represalias a quien denuncia y a quien declara.<sup><a href="#n12">12</a></sup></p>
-        <p><b>Acompaña a pedir ayuda, si quiere.</b> Se puede denunciar en la propia empresa o en la Dirección del Trabajo, por escrito o de palabra.<sup><a href="#n37">37</a></sup> La decisión es de la persona afectada. Pregúntale qué necesita y no lo comentes con otros.</p>
-        <p><b>Vuelve a preguntar.</b> Invítala a almorzar esa semana y la siguiente. Si la ves muy mal o habla de no querer vivir, quédate con ella y llamen al *4141, la línea gratuita y permanente de prevención del suicidio.<sup><a href="#n38">38</a></sup></p>
+        <p><b>Ofrécete como testigo.</b> Anota la fecha, el lugar, lo que se dijo y quiénes estaban. La ley protege de represalias a quien denuncia y a quien declara.<sup><a href="#n3">3</a></sup></p>
+        <p><b>Acompaña a pedir ayuda, si quiere.</b> Se puede denunciar en la propia empresa o en la Dirección del Trabajo, por escrito o de palabra.<sup><a href="#n4">4</a></sup> La decisión es de la persona afectada. Pregúntale qué necesita y no lo comentes con otros.</p>
+        <p><b>Vuelve a preguntar.</b> Invítala a almorzar esa semana y la siguiente. Si la ves muy mal o habla de no querer vivir, quédate con ella y llamen al *4141, la línea gratuita y permanente de prevención del suicidio.<sup><a href="#n5">5</a></sup></p>
         <p>Una advertencia: lo que viste puede tener más de una versión. Cuenta lo que presenciaste, sin agregar nada, y deja que la investigación haga su parte.</p>
+        </details>
       </div>
       <div class="circulo" id="hacer-2">
         <p class="donde">En tu trabajo, una vez al mes</p>
         <h3>Cubrir a un compañero que cuida a alguien, y ofrecerlo antes de que lo pida</h3>
-        <p>Una hora cubierta puede ser el control médico de una mamá o la reunión del colegio de un hijo. En una revisión que reunió 178 grupos de trabajadores, el apoyo de los compañeros apareció entre los factores ligados a cuánto chocan el trabajo y la familia.<sup><a href="#n39">39</a></sup> Es una asociación. No encontramos estudios que midan qué pasa cuando un colega cubre un turno.</p>
+        <p>Una hora cubierta puede ser el control médico de una mamá o la reunión del colegio de un hijo. En una revisión que reunió 178 grupos de trabajadores, el apoyo de los compañeros apareció entre los factores ligados a cuánto chocan el trabajo y la familia.<sup><a href="#n6">6</a></sup> Es una asociación. No encontramos estudios que midan qué pasa cuando un colega cubre un turno.</p>
+        <details><summary>Cómo hacerlo, paso a paso</summary>
         <p><b>Ofrece algo preciso.</b> «El jueves puedo tomar tu última hora, si te sirve para llevar a tu mamá al médico» es más fácil de aceptar que «avísame si necesitas algo».</p>
         <p><b>Acuérdenlo bien.</b> Avisen a quien organiza los turnos y dejen anotado el cambio, para que nadie tenga problemas después.</p>
         <p><b>Háganlo entre varios.</b> Una lista donde cada uno cubre una vez al mes evita que el peso caiga siempre en la misma persona. Quien recibe ayuda también puede cubrir a otro cuando le toque.</p>
         <p><b>Cuida la reserva.</b> No preguntes más de lo que te quieran contar ni comentes por qué alguien se fue antes.</p>
+        </details>
       </div>
       <div class="circulo" id="hacer-3">
         <p class="donde">Con tu equipo, durante unos seis meses</p>
         <h3>Proponer en tu trabajo un programa de buen trato para los equipos</h3>
-        <p>El programa más estudiado acompaña a cada equipo durante unos seis meses para que defina cómo se quiere tratar.<sup><a href="#n40">40</a></sup> En servicios de salud de Canadá, los ocho equipos que lo hicieron terminaron con más respeto entre compañeros y menos ausencias que otros 33 que no lo hicieron.<sup><a href="#n41">41</a></sup> La mejora en el trato seguía un año después.<sup><a href="#n42">42</a></sup> El efecto es modesto y la evidencia todavía es débil, así que sirve pensarlo como una prueba y medir qué pasa.<sup><a href="#n43">43</a></sup></p>
+        <p>El programa más estudiado acompaña a cada equipo durante unos seis meses para que defina cómo se quiere tratar.<sup><a href="#n7">7</a></sup> En servicios de salud de Canadá, los ocho equipos que lo hicieron terminaron con más respeto entre compañeros y menos ausencias que otros 33 que no lo hicieron.<sup><a href="#n8">8</a></sup> La mejora en el trato seguía un año después.<sup><a href="#n9">9</a></sup> El efecto es modesto y la evidencia todavía es débil, así que sirve pensarlo como una prueba y medir qué pasa.<sup><a href="#n10">10</a></sup></p>
+        <details><summary>Cómo hacerlo, paso a paso</summary>
         <p><b>Busca a dos o tres compañeros.</b> Una propuesta de varios se escucha mejor. Conversen antes qué les gustaría que cambiara, sin nombrar a nadie.</p>
-        <p><b>Llévala con un material listo.</b> El Instituto de Seguridad del Trabajo tiene una guía gratuita con una actividad para hacer en una sola reunión. El equipo elige tres valores, escribe qué conductas los demuestran y firma un compromiso que queda a la vista.<sup><a href="#n44">44</a></sup></p>
-        <p><b>Partan por lo que ya se midió.</b> Los lugares de trabajo aplican un cuestionario sobre el ambiente laboral. Pide los resultados del tuyo y elijan un solo punto para mejorar.<sup><a href="#n45">45</a></sup></p>
+        <p><b>Llévala con un material listo.</b> El Instituto de Seguridad del Trabajo tiene una guía gratuita con una actividad para hacer en una sola reunión. El equipo elige tres valores, escribe qué conductas los demuestran y firma un compromiso que queda a la vista.<sup><a href="#n11">11</a></sup></p>
+        <p><b>Partan por lo que ya se midió.</b> Los lugares de trabajo aplican un cuestionario sobre el ambiente laboral. Pide los resultados del tuyo y elijan un solo punto para mejorar.<sup><a href="#n12">12</a></sup></p>
         <p><b>Junten al equipo cada dos semanas.</b> Media hora alcanza para revisar un acuerdo concreto: no interrumpir, avisar los turnos con tiempo, recibir bien a quien entra. Incluyan a los que trabajan de noche o en terreno.</p>
-        <p><b>Practiquen qué decir.</b> Los talleres para testigos dan mejores resultados cuando se ensayan situaciones reales.<sup><a href="#n46">46</a></sup> Prueben con un caso inventado, diez minutos en cada reunión.</p>
+        <p><b>Practiquen qué decir.</b> Los talleres para testigos dan mejores resultados cuando se ensayan situaciones reales.<sup><a href="#n13">13</a></sup> Prueben con un caso inventado, diez minutos en cada reunión.</p>
         <p>Si en tu equipo hay un caso grave, esto no lo reemplaza. Primero se protege a la persona y se usa el canal de denuncia.</p>
+        </details>
       </div>
     </div>
   </section>
-  <section class="parte" id="p7">
-    <h2><span class="n">4</span>Organizaciones que trabajan en esto</h2>
-    <p>Hay personas que ya están trabajando en esto. Conoce lo que hacen y, si quieres hacer más, súmate.</p>
+
+  <section class="parte banda arena" id="p7"><div class="w">
+    <div class="cabeza"><h2>Organizaciones que trabajan en esto</h2><p>Hay personas que ya están trabajando en esto. Conoce lo que hacen y, si quieres hacer más, súmate.</p></div>
     <div class="orgs">
       <a href="https://www.isl.gob.cl/"><img src="https://www.google.com/s2/favicons?domain=isl.gob.cl&sz=64" alt=""><div><h3>Instituto de Seguridad Laboral</h3><p>Atiende a trabajadores por accidentes y enfermedades del trabajo. Explica cómo denunciar el acoso y ofrece atención psicológica temprana.</p><span>isl.gob.cl</span></div></a>
       <a href="https://www.achs.cl/buentrato"><img src="https://www.google.com/s2/favicons?domain=achs.cl&sz=64" alt=""><div><h3>Buen Trato, de la ACHS</h3><p>Reúne materiales de la Asociación Chilena de Seguridad para prevenir el maltrato y mejorar la convivencia en los equipos.</p><span>achs.cl</span></div></a>
@@ -285,101 +97,158 @@ blockquote footer{font:500 14px/1.45 var(--f-ui); color:var(--gris)}
       <a href="https://www.descubreme.cl/"><img src="https://www.google.com/s2/favicons?domain=descubreme.cl&sz=64" alt=""><div><h3>Fundación Descúbreme</h3><p>Promueve la inclusión laboral de personas con discapacidad cognitiva y prepara a las empresas que las contratan.</p><span>descubreme.cl</span></div></a>
     </div>
     <a class="buscar-orgs" href="../organizaciones.html?area=trabajo&amp;desde=buen-trato-trabajo"><div><b>Busca organizaciones cerca de ti</b><span>Más de 17 mil organizaciones de todo Chile, por región, comuna y causa.</span></div><i aria-hidden="true">›</i></a>
+  </div></section>
+  <a class="sigue" href="#p1"><div class="w"><b>El desafío en profundidad</b><span>Lo que está pasando, la evidencia y dónde seguir leyendo. 11 minutos de lectura.</span></div></a>
+</div>
+
+<div id="parte2">
+  <section class="parte w" id="p1">
+    <h2>Lo que está pasando</h2>
+    <div class="fila uno"><div class="lee">
+    <p>En el trabajo pasamos buena parte del día con personas que no elegimos. Ahí nacen amistades que duran décadas, y ahí también alguien puede pasar meses almorzando solo. En 2025, más de un millón de trabajadores de casi 21 mil lugares de trabajo del país respondieron un cuestionario sobre cómo es su día a día. El 33,9% había vivido al menos una situación de violencia o acoso en los últimos doce meses.<sup><a href="#n14">14</a></sup> El año anterior había sido el 35,7%.<sup><a href="#n15">15</a></sup> Entre las mujeres llega al 37,1% y entre los hombres, al 31,2%.<sup><a href="#n16">16</a></sup></p>
+    </div><div class="lado"><div class="cien" role="img" aria-label="34 de cada 100"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    <p class="cien-t">El 33,9% de los trabajadores vivió alguna situación de violencia o acoso en el último año.<sup><a href="#n14">14</a></sup></p></div></div>
+    <details class="cap"><summary><h3>Acoso laboral y cómo actuar como compañero</h3><p>Un 11,3% contó intimidación, burlas o críticas injustas delante de otros, ocurridas unas pocas veces en el año.</p><b>11,3%</b></summary>
+      <div class="fila"><div class="lee">
+        <p>Lo más frecuente son las disputas y las bromas desagradables. Un 11,3% contó algo más duro, ocurrido unas pocas veces en el año: intimidación, burlas o críticas injustas delante de otros.<sup><a href="#n17">17</a></sup> La ley chilena llama acoso laboral a una agresión u hostigamiento que humilla o perjudica a la persona, o que amenaza su situación en el empleo. Desde 2024 basta con que ocurra una vez.<sup><a href="#n18">18</a></sup> En el mundo también es común: una encuesta en 121 países encontró que el 22,8% de los trabajadores lo había vivido alguna vez en su vida laboral.<sup><a href="#n19">19</a></sup></p>
+    <p>No todo roce es acoso. Los desacuerdos y las tensiones aparecen en cualquier grupo, y si se conversan a tiempo pueden terminar en algo mejor.<sup><a href="#n20">20</a></sup> El problema empieza cuando no se resuelven, cuando siempre le toca al mismo o cuando alguien sale humillado. De las denuncias que la Dirección del Trabajo ha investigado desde 2024, casi nueve de cada diez son por acoso laboral, y dos de cada tres las presentaron mujeres.<sup><a href="#n21">21</a></sup></p>
+    <p>El cuestionario chileno trae un dato que mira a los compañeros. En casi ocho de cada diez lugares de trabajo, el compañerismo, es decir, la ayuda entre colegas y el sentirse parte de un equipo, aparece como un riesgo medio o alto. Es casi el doble de los lugares donde el riesgo viene de cómo dirigen las jefaturas. En conjunto, la gente valora mejor a sus jefes que la conducta de sus propios compañeros.<sup><a href="#n22">22</a></sup></p>
+    
+    <p>Muchas veces hay alguien que ve. La Dirección del Trabajo estudió 26 denuncias comprobadas de acoso sexual, y en la mitad los hechos habían ocurrido delante de otras personas. En ninguna encontró que un testigo interviniera para frenarlo.<sup><a href="#n23">23</a></sup> El miedo a perder el empleo o a las represalias frena también a quien mira.<sup><a href="#n24">24</a></sup> Por eso la ley protege a los testigos.<sup><a href="#n3">3</a></sup></p>
+    <p>También se acude a los compañeros. En la encuesta mundial, poco más de la mitad de los afectados se lo contó a alguien. De ellos, siete de cada diez hablaron con un colega. Entre quienes callaron, la razón más repetida fue que contarlo sería perder el tiempo.<sup><a href="#n25">25</a></sup> Lo que hagas cuando alguien se atreve a decírtelo puede cambiar esa idea.</p>
+    <p>El miedo a perder el empleo no se reparte por igual. En Chile, uno de cada cuatro asalariados siente temor de pedir mejores condiciones, y uno de cada cinco teme que lo despidan. La inseguridad es mayor entre quienes tienen menos años de estudio.<sup><a href="#n26">26</a></sup> Entre los jefes de hogar con empleos poco calificados, más de la mitad está muy preocupada de quedar sin trabajo, más del doble que entre quienes tienen empleos de alta calificación.<sup><a href="#n27">27</a></sup> Quien no puede arriesgarse a perder el sueldo del mes tiene menos salidas cuando lo tratan mal. También cuenta dónde trabaja: ocho de cada diez personas dicen que en su empresa hay un protocolo contra el acoso, y en las microempresas, menos de la mitad.<sup><a href="#n28">28</a></sup> En una encuesta a casi dos mil asalariados de Santiago, Valparaíso y Concepción, el acoso alcanzaba a uno de cada seis entre los que se sentían más desprotegidos.<sup><a href="#n29">29</a></sup></p>
+      </div><div class="lado"><div class="grafico" role="img" aria-label="Lugares de trabajo evaluados en Chile en 2025 donde cada aspecto es un riesgo para la salud mental. Liderazgo, 40,9%. Compañerismo, 78,9%.">
+      <h3>Lugares de trabajo donde cada aspecto es un riesgo para la salud mental, 2025</h3>
+      <div class="barras"><div style="--v:52"><b>40,9%</b><span></span><i>Liderazgo</i></div><div style="--v:100"><b>78,9%</b><span></span><i>Compañerismo</i></div></div>
+      <small>Superintendencia de Seguridad Social. Suma los lugares con riesgo medio y alto.<sup><a href="#n22">22</a></sup></small>
+    </div>
+        <aside class="puerta"><p>Quien recién llega a un país suele conocer menos las reglas y tener menos gente a quien contarle.</p><a href="migrantes.html" data-desafio="migrantes">Ver Migrantes <i aria-hidden="true">›</i></a></aside></div></div>
+    </details>
+    <details class="cap"><summary><h3>Salud mental en el trabajo</h3><p>Tres de cada cuatro enfermedades reconocidas en Chile como causadas por el trabajo son de salud mental.</p><b>3 de 4</b></summary>
+      <div class="fila"><div class="lee">
+        <p>En 2025, tres de cada cuatro enfermedades reconocidas en Chile como causadas por el trabajo fueron de salud mental. En 2020 eran la mitad.<sup><a href="#n30">30</a></sup> En las licencias médicas pasa algo parecido: los trastornos mentales explican el 30,9%.<sup><a href="#n31">31</a></sup></p>
+    <p>El trato y el ánimo van juntos. Entre quienes tienen su salud mental en mayor riesgo, casi seis de cada diez vivieron violencia o acoso en el último año. Entre quienes están bien, uno de cada seis.<sup><a href="#n32">32</a></sup> El dato no dice qué vino primero. Los estudios que siguen a las mismas personas por años muestran que ocurre en las dos direcciones: el acoso anticipa más malestar, y quien está mal queda más expuesto.<sup><a href="#n33">33</a></sup></p>
+    
+    <p>Cuando alguien lo está pasando mal, muchas veces se nota en el trabajo: llega distinto, se equivoca en lo que sabía hacer, deja de ir a almorzar. Un compañero de escritorio, de turno o de camión lo ve todos los días. Después de una denuncia por acoso, además, la persona tiene derecho a atención psicológica temprana. En el primer año hubo más de 33 mil atenciones.<sup><a href="#n34">34</a></sup></p>
+      </div><div class="lado"><div class="grafico" role="img" aria-label="Trabajadores de Chile que vivieron violencia o acoso en el último año, según el riesgo en que está su salud mental, 2025. Riesgo bajo, 16,5%. Riesgo medio, 34,0%. Riesgo alto, 59,2%.">
+      <h3>Trabajadores que vivieron violencia o acoso, según el riesgo de su salud mental, 2025</h3>
+      <div class="barras"><div style="--v:28"><b>16,5%</b><span></span><i>Riesgo bajo</i></div><div style="--v:57"><b>34,0%</b><span></span><i>Riesgo medio</i></div><div style="--v:100"><b>59,2%</b><span></span><i>Riesgo alto</i></div></div>
+      <small>Superintendencia de Seguridad Social. Muestra que van juntos, no cuál causa el otro.<sup><a href="#n32">32</a></sup></small>
+    </div>
+        <aside class="puerta"><p>Cómo reconocer que un compañero no está bien, qué decirle y dónde pedir ayuda.</p><a href="estigma.html" data-desafio="estigma">Ver Salud mental: hablar y acompañar <i aria-hidden="true">›</i></a></aside></div></div>
+    </details>
+    <details class="cap"><summary><h3>Incluir a personas con discapacidad</h3><p>En 2024 trabajaba el 27,6% de las personas con discapacidad de 15 años y más.</p><b>27,6%</b></summary>
+      <div class="fila"><div class="lee">
+        <p>En 2024 trabajaba el 27,6% de las personas con discapacidad de 15 años y más. Entre las demás, el 61,3%.<sup><a href="#n35">35</a></sup> Las empresas de 100 trabajadores o más deben tener al menos un 1% de personas con discapacidad en su equipo.<sup><a href="#n36">36</a></sup> Llegar es una parte. De los más de 150 mil contratos registrados desde que existe la ley, seguía vigente poco más de un tercio.<sup><a href="#n37">37</a></sup></p>
+    <p>Lo que pasa después de la firma del contrato también depende del equipo. Alguien explica la tarea con calma o deja a la persona nueva mirando. Alguien le avisa que hoy almuerzan más temprano. En un estudio de Estados Unidos, quienes aprendieron el trabajo con sus propios compañeros duraron en promedio un año más en el puesto.<sup><a href="#n38">38</a></sup> Otro encontró mejores sueldos y más integración donde los compañeros habían recibido una preparación.<sup><a href="#n39">39</a></sup></p>
+    <p>Lo que hace falta suele ser sencillo: instrucciones por escrito, una luz distinta, un horario que calce con el transporte. En una encuesta a empleadores de Estados Unidos, seis de cada diez ajustes no tuvieron ningún costo.<sup><a href="#n40">40</a></sup> Y la persona que mejor sabe qué necesita es ella misma, así que lo primero es preguntarle.</p>
+      </div><div class="lado"><div class="grafico" role="img" aria-label="Personas de 15 años y más que trabajan, 2024: Sin discapacidad, 61,3%, Con discapacidad, 27,6%"><h3>Personas de 15 años y más que trabajan, 2024</h3><div class="barras"><div style="--v:100"><b>61,3%</b><span></span><i>Sin discapacidad</i></div><div style="--v:45"><b>27,6%</b><span></span><i>Con discapacidad</i></div></div><small>Instituto UNAB de Políticas Públicas.<sup><a href="#n35">35</a></sup></small></div>
+        <aside class="puerta"><p>Cómo tratar a una persona con discapacidad y cómo funciona el empleo con apoyo.</p><a href="discapacidad.html" data-desafio="trato-digno">Ver Personas con discapacidad <i aria-hidden="true">›</i></a></aside></div></div>
+    </details>
+    <details class="cap"><summary><h3>Conciliar trabajo y cuidados</h3><p>De las mujeres que salieron de su último trabajo, el 42,4% lo hizo por tareas de cuidado o del hogar.</p><b>42,4%</b></summary>
+      <div class="fila"><div class="lee">
+        <p>Muchas personas terminan un turno y empiezan otro en la casa. En Chile, una mujer con empleo trabaja en promedio casi once horas al día si se suma lo pagado y lo que hace en el hogar. Un hombre con empleo, poco menos de diez. La diferencia está en la casa: ella dedica casi cinco horas y él, casi tres.<sup><a href="#n41">41</a></sup> Cuando ya no se puede con todo, muchas veces se deja el empleo. De las mujeres que salieron de su último trabajo, el 42,4% lo hizo por tareas de cuidado o del hogar. De los hombres, el 10%. Y de todas las personas que hoy están fuera del mundo laboral por esas tareas, el 93% son mujeres.<sup><a href="#n42">42</a></sup></p>
+    <p>El equilibrio con la vida personal es lo que más se relaciona con la salud mental en el cuestionario chileno, por encima de la carga de trabajo.<sup><a href="#n43">43</a></sup> Una encuesta de 2026 a dos mil trabajadores con hijos menores de 14 años les pidió una nota de 0 a 10 para ese equilibrio, y el promedio fue 5,6. Entre quienes podían trabajar a distancia era 6,7.<sup><a href="#n44">44</a></sup></p>
+    <p>Desde 2024, quien cuida a un niño menor de 14 años o a una persona con discapacidad o dependencia puede pedir teletrabajo si su tarea lo permite.<sup><a href="#n45">45</a></sup> Solo la mitad de esos padres y madres había oído hablar de la ley.<sup><a href="#n46">46</a></sup> Para quien atiende una caja, maneja un bus o trabaja en una obra, esa salida casi no existe. Ahí ayuda el compañero que cambia un turno para que otro llegue a la reunión del colegio, y el equipo que no hace comentarios cuando alguien se va a la hora.</p>
+      </div><div class="lado"><div class="grafico" role="img" aria-label="Personas que salieron de su último trabajo por tareas de cuidado o del hogar: Hombres, 10%, Mujeres, 42,4%"><h3>Personas que salieron de su último trabajo por tareas de cuidado o del hogar</h3><div class="barras"><div style="--v:24"><b>10%</b><span></span><i>Hombres</i></div><div style="--v:100"><b>42,4%</b><span></span><i>Mujeres</i></div></div><small>Mesa de Reactivación Laboral.<sup><a href="#n42">42</a></sup></small></div>
+        <aside class="puerta"><p>Detrás de una salida apurada a las cinco puede haber una mamá enferma, y alguien que la cuida sin relevo.</p><a href="cuidar-a-quien-cuida.html" data-desafio="cuidar-a-quien-cuida">Ver Cuidar a quien cuida <i aria-hidden="true">›</i></a></aside></div></div>
+    </details>
   </section>
-  <section class="parte" id="p4">
-    <h2><span class="n">5</span>Lo que muestra la evidencia</h2>
-    <h3>La reacción de los demás importa</h3>
-    <p>Un estudio con 572 trabajadores de 55 equipos preguntó cómo reaccionaban los demás ante el acoso. Con más compañeros que defendían, el vínculo entre el acoso y la pérdida de motivación era más débil. Con más compañeros pasivos, era más fuerte. En las molestias físicas, como el dolor de cabeza, no hubo diferencia.<sup><a href="#n35">35</a></sup> Se midió en un solo momento, así que muestra una asociación.</p>
-    <h3>Intervenir no aumentó el riesgo</h3>
-    <p>En Suecia se siguió a 788 trabajadores, y se descontaron la edad, el cargo y la salud mental de cada uno. Quienes habían intervenido no tuvieron más riesgo de convertirse en el próximo afectado. Quienes vieron el acoso y no hicieron nada tuvieron el triple.<sup><a href="#n36">36</a></sup> No sabemos si en Chile ocurre igual.</p>
-    <h3>Ver el maltrato también afecta</h3>
-    <p>En un grupo de 194 trabajadores, haber presenciado acoso se asoció con más ansiedad y ánimo bajo seis meses después, en quienes eran menos optimistas y recibían poco apoyo de su jefatura. El apoyo de los compañeros debilitaba la relación con el ánimo bajo y el agotamiento.<sup><a href="#n47">47</a></sup></p>
-    <h3>El acoso anticipa malestar</h3>
-    <p>Una revisión reunió estudios que siguieron a más de 54 mil personas. El acoso se asoció con más problemas de salud mental años después, y los problemas de salud mental, con más acoso.<sup><a href="#n21">21</a></sup> Otra revisión, sobre 59 estudios, encontró evidencia moderada de su relación con los síntomas de depresión.<sup><a href="#n48">48</a></sup> Quienes lo sufren también tienen más ausencias por enfermedad.<sup><a href="#n49">49</a></sup></p>
-    <h3>En Chile pesa más sobre los desprotegidos</h3>
-    <p>En la encuesta a 1.995 asalariados de tres ciudades, uno de cada diez vivía acoso. Entre las mujeres que se sentían desprotegidas en su empleo, la probabilidad era unas tres veces mayor que entre las demás, también al descontar otras diferencias. En los hombres la relación era menos clara.<sup><a href="#n17">17</a></sup> El miedo puede ser causa del silencio y también consecuencia del maltrato.</p>
-    <h3>Mejorar el trato en equipo es posible</h3>
-    <p>El programa probado en Canadá mejoró el respeto entre compañeros, la satisfacción y la confianza en quienes dirigen.<sup><a href="#n41">41</a></sup> Un año después, el trato seguía mejorando, aunque las ausencias habían vuelto al nivel inicial.<sup><a href="#n42">42</a></sup> La revisión más exigente encontró apenas cinco estudios, con unas 4.100 personas. Calculó un aumento de alrededor de 5% en el buen trato y calificó la evidencia como de muy baja calidad.<sup><a href="#n43">43</a></sup></p>
-    <h3>Ensayar qué decir ayuda a actuar</h3>
-    <p>Una revisión de 14 estudios sobre talleres para testigos de violencia de género en el trabajo encontró que pueden aumentar las conductas de ayuda, sobre todo si incluyen práctica. Pocos midieron qué pasaba meses después.<sup><a href="#n46">46</a></sup></p>
-    <h3>Los compañeros ayudan a que alguien se quede</h3>
-    <p>Una revisión de 17 artículos encontró que, con el apoyo de sus colegas, las personas con discapacidad intelectual o del desarrollo hacen mejor sus tareas, conversan más con el equipo y duran más en el empleo.<sup><a href="#n50">50</a></sup></p>
-    <p>Algo parecido se ve en quienes cuidan. Una revisión de 52 artículos sobre la vuelta al trabajo después del permiso maternal encontró que la salud de las mujeres se relaciona con un mayor apoyo de compañeros y jefaturas.<sup><a href="#n51">51</a></sup> Otra revisión, con datos de 46 países, sugiere que lo que más pesa es el apoyo de la organización completa.<sup><a href="#n52">52</a></sup> Por eso sirve que cubrir a otro sea un acuerdo de varios.</p>
-    <h3>El apoyo de quien dirige también cuenta</h3>
-    <p>En diez ensayos, las jefaturas que recibieron una capacitación en salud mental supieron más, tuvieron menos prejuicios y contaron que apoyaban mejor a sus equipos. Todavía no está claro que eso mejore el ánimo de los trabajadores, porque pocos estudios lo midieron.<sup><a href="#n53">53</a></sup></p>
-    <p>Con los cuidados hay resultados alentadores. En un ensayo con 867 trabajadores de una empresa de tecnología, dar más control sobre el horario y preparar a las jefaturas redujo el agotamiento y el estrés durante un año, salvo en el grupo que vivió la fusión de la empresa.<sup><a href="#n54">54</a></sup> En dos universidades de Estados Unidos, capacitar a las jefaturas aumentó el uso de los permisos familiares y la satisfacción.<sup><a href="#n55">55</a></sup></p>
+
+  <section class="parte w" id="p4">
+    <h2>Lo que muestra la evidencia</h2>
+    <div class="evc">
+      <details><summary><h3>La reacción de los demás importa</h3></summary><p>Un estudio con 572 trabajadores de 55 equipos preguntó cómo reaccionaban los demás ante el acoso. Con más compañeros que defendían, el vínculo entre el acoso y la pérdida de motivación era más débil. Con más compañeros pasivos, era más fuerte. En las molestias físicas, como el dolor de cabeza, no hubo diferencia.<sup><a href="#n1">1</a></sup> Se midió en un solo momento, así que muestra una asociación.</p></details>
+      <details><summary><h3>Intervenir no aumentó el riesgo</h3></summary><p>En Suecia se siguió a 788 trabajadores, y se descontaron la edad, el cargo y la salud mental de cada uno. Quienes habían intervenido no tuvieron más riesgo de convertirse en el próximo afectado. Quienes vieron el acoso y no hicieron nada tuvieron el triple.<sup><a href="#n2">2</a></sup> No sabemos si en Chile ocurre igual.</p></details>
+      <details><summary><h3>Ver el maltrato también afecta</h3></summary><p>En un grupo de 194 trabajadores, haber presenciado acoso se asoció con más ansiedad y ánimo bajo seis meses después, en quienes eran menos optimistas y recibían poco apoyo de su jefatura. El apoyo de los compañeros debilitaba la relación con el ánimo bajo y el agotamiento.<sup><a href="#n47">47</a></sup></p></details>
+      <details><summary><h3>El acoso anticipa malestar</h3></summary><p>Una revisión reunió estudios que siguieron a más de 54 mil personas. El acoso se asoció con más problemas de salud mental años después, y los problemas de salud mental, con más acoso.<sup><a href="#n33">33</a></sup> Otra revisión, sobre 59 estudios, encontró evidencia moderada de su relación con los síntomas de depresión.<sup><a href="#n48">48</a></sup> Quienes lo sufren también tienen más ausencias por enfermedad.<sup><a href="#n49">49</a></sup></p></details>
+      <details><summary><h3>En Chile pesa más sobre los desprotegidos</h3></summary><p>En la encuesta a 1.995 asalariados de tres ciudades, uno de cada diez vivía acoso. Entre las mujeres que se sentían desprotegidas en su empleo, la probabilidad era unas tres veces mayor que entre las demás, también al descontar otras diferencias. En los hombres la relación era menos clara.<sup><a href="#n29">29</a></sup> El miedo puede ser causa del silencio y también consecuencia del maltrato.</p></details>
+      <details><summary><h3>Mejorar el trato en equipo es posible</h3></summary><p>El programa probado en Canadá mejoró el respeto entre compañeros, la satisfacción y la confianza en quienes dirigen.<sup><a href="#n8">8</a></sup> Un año después, el trato seguía mejorando, aunque las ausencias habían vuelto al nivel inicial.<sup><a href="#n9">9</a></sup> La revisión más exigente encontró apenas cinco estudios, con unas 4.100 personas. Calculó un aumento de alrededor de 5% en el buen trato y calificó la evidencia como de muy baja calidad.<sup><a href="#n10">10</a></sup></p></details>
+      <details><summary><h3>Ensayar qué decir ayuda a actuar</h3></summary><p>Una revisión de 14 estudios sobre talleres para testigos de violencia de género en el trabajo encontró que pueden aumentar las conductas de ayuda, sobre todo si incluyen práctica. Pocos midieron qué pasaba meses después.<sup><a href="#n13">13</a></sup></p></details>
+      <details><summary><h3>Los compañeros ayudan a que alguien se quede</h3></summary><p>Una revisión de 17 artículos encontró que, con el apoyo de sus colegas, las personas con discapacidad intelectual o del desarrollo hacen mejor sus tareas, conversan más con el equipo y duran más en el empleo.<sup><a href="#n50">50</a></sup></p>
+    <p>Algo parecido se ve en quienes cuidan. Una revisión de 52 artículos sobre la vuelta al trabajo después del permiso maternal encontró que la salud de las mujeres se relaciona con un mayor apoyo de compañeros y jefaturas.<sup><a href="#n51">51</a></sup> Otra revisión, con datos de 46 países, sugiere que lo que más pesa es el apoyo de la organización completa.<sup><a href="#n52">52</a></sup> Por eso sirve que cubrir a otro sea un acuerdo de varios.</p></details>
+      <details><summary><h3>El apoyo de quien dirige también cuenta</h3></summary><p>En diez ensayos, las jefaturas que recibieron una capacitación en salud mental supieron más, tuvieron menos prejuicios y contaron que apoyaban mejor a sus equipos. Todavía no está claro que eso mejore el ánimo de los trabajadores, porque pocos estudios lo midieron.<sup><a href="#n53">53</a></sup></p>
+    <p>Con los cuidados hay resultados alentadores. En un ensayo con 867 trabajadores de una empresa de tecnología, dar más control sobre el horario y preparar a las jefaturas redujo el agotamiento y el estrés durante un año, salvo en el grupo que vivió la fusión de la empresa.<sup><a href="#n54">54</a></sup> En dos universidades de Estados Unidos, capacitar a las jefaturas aumentó el uso de los permisos familiares y la satisfacción.<sup><a href="#n55">55</a></sup></p></details>
+    </div>
   </section>
-  <section class="parte" id="p5">
-    <h2><span class="n">6</span>Lo que todavía no sabemos</h2>
-    <p>El cuestionario chileno tiene más de un millón de respuestas, pero no es una muestra elegida al azar. Cubre a cerca del 37% de los trabajadores que debían ser evaluados y mide lo que cada uno percibe.<sup><a href="#n45">45</a></sup> Quien trabaja sin contrato queda casi siempre fuera. Otra encuesta nacional, con otras preguntas, llegó a una cifra más baja: el 22,2%.<sup><a href="#n56">56</a></sup></p>
-    <p>Tampoco sabemos cuánto maltrato no se cuenta. En una encuesta mundial, poco más de la mitad de quienes lo vivieron se lo dijo a alguien.<sup><a href="#n6">6</a></sup> La Dirección del Trabajo recibió más de 92 mil presentaciones en casi dos años. Eso muestra cuántas veces alguien habló, y no cuántos casos existen.<sup><a href="#n57">57</a></sup></p>
+
+  <div class="w resto">
+  <section class="parte" id="p5"><details class="cap"><summary><h2>Lo que todavía no sabemos</h2><p>El cuestionario chileno tiene más de un millón de respuestas, pero no es una muestra elegida al azar.</p></summary><div class="cols">
+    <p>El cuestionario chileno tiene más de un millón de respuestas, pero no es una muestra elegida al azar. Cubre a cerca del 37% de los trabajadores que debían ser evaluados y mide lo que cada uno percibe.<sup><a href="#n12">12</a></sup> Quien trabaja sin contrato queda casi siempre fuera. Otra encuesta nacional, con otras preguntas, llegó a una cifra más baja: el 22,2%.<sup><a href="#n56">56</a></sup></p>
+    <p>Tampoco sabemos cuánto maltrato no se cuenta. En una encuesta mundial, poco más de la mitad de quienes lo vivieron se lo dijo a alguien.<sup><a href="#n19">19</a></sup> La Dirección del Trabajo recibió más de 92 mil presentaciones en casi dos años. Eso muestra cuántas veces alguien habló, y no cuántos casos existen.<sup><a href="#n57">57</a></sup></p>
     <p>No encontramos estudios chilenos que hayan seguido a testigos ni que hayan puesto a prueba un programa de buen trato. Los que citamos se hicieron en Suecia, Canadá y otros países, varios en servicios de salud. En una empresa de cinco personas, donde el jefe es también el dueño, podrían funcionar de otra manera.</p>
     <div class="nosabe"><p>Aun así, hay base para actuar. Preguntarle a un compañero cómo está toma un minuto y no depende de ningún programa. Y el dato chileno más claro es que en la mayoría de los lugares de trabajo el compañerismo aparece como un riesgo medio o alto, que es la parte que cada uno puede poner desde hoy.</p></div>
-  </section>
-  <section class="parte profundizar" id="p6">
-    <h2>Para profundizar</h2>
-    <h3 class="sub">Charlas</h3>
+  </div></details></section>
+  <section class="parte profundizar" id="p6"><details class="cap"><summary><h2>Para profundizar</h2><p>Charlas, libros y guías.</p></summary><div class="rec">
+    <div><h3 class="sub">Charlas</h3><div class="recs">
     <div class="recurso"><div class="video"><iframe src="https://embed.ted.com/talks/lang/es/christine_porath_why_being_respectful_to_your_coworkers_is_good_for_business" title="Charla TED" loading="lazy" allow="autoplay; fullscreen; encrypted-media" allowfullscreen></iframe></div><p class="tipo">Charla TEDx · 15 min · subtítulos en español</p><h3><a href="https://www.ted.com/talks/christine_porath_why_being_respectful_to_your_coworkers_is_good_for_business">Por qué ser respetuoso con tus compañeros es bueno para el negocio</a></h3><p class="autor">Christine Porath</p><p class="r">Una investigadora cuenta qué le pasa a un equipo cuando alguien es grosero, también a los que solo miran. Muestra gestos muy chicos que cambian el trato, y se puede ver en una reunión.</p></div>
     <div class="recurso"><div class="video"><iframe src="https://embed.ted.com/talks/lang/es/adam_whybrew_why_you_should_talk_about_your_anxiety_at_work" title="Charla TED" loading="lazy" allow="autoplay; fullscreen; encrypted-media" allowfullscreen></iframe></div><p class="tipo">Charla TED · 12 min · subtítulos en español</p><h3><a href="https://www.ted.com/talks/adam_whybrew_why_you_should_talk_about_your_anxiety_at_work">Por qué deberías hablar de tu ansiedad en el trabajo</a></h3><p class="autor">Adam Whybrew</p><p class="r">Cuenta su propia experiencia con la depresión y cómo reaccionaron sus colegas cuando la dijo en voz alta. Sirve para saber cómo recibir a un compañero que se atreve a contarlo.</p></div>
     <div class="recurso"><div class="video"><iframe src="https://www.youtube.com/embed/WehseBEyDZw" title="Salud mental en el trabajo, ¿cómo privilegiarla?" loading="lazy" allow="autoplay; fullscreen; encrypted-media" allowfullscreen></iframe></div><p class="tipo">Programa de televisión · 14 min · Chile · en español</p><h3><a href="https://www.youtube.com/watch?v=WehseBEyDZw">Salud mental en el trabajo, ¿cómo privilegiarla?</a></h3><p class="autor">Sana Mente, CNN Chile</p><p class="r">Una conversación chilena sobre el cuidado de la salud mental en el empleo. Es un buen comienzo para hablar del tema con tu equipo.</p></div>
     <div class="recurso"><div class="video"><iframe src="https://www.youtube.com/embed/BA6_4d59snE" title="Mi jefe tenía razón, la maternidad transformó mi vida" loading="lazy" allow="autoplay; fullscreen; encrypted-media" allowfullscreen></iframe></div><p class="tipo">TEDx · 12 min · en español</p><h3><a href="https://www.youtube.com/watch?v=BA6_4d59snE">Mi jefe tenía razón, la maternidad transformó mi vida</a></h3><p class="autor">Natalia Gherardi, TEDxSanIsidroWomen</p><p class="r">Una abogada argentina habla de lo que pasa con el trabajo cuando llegan los hijos. Ayuda a mirar de otra forma a quien vuelve de un permiso.</p></div>
-    <h3 class="sub">Libros</h3>
-    <div class="recurso lectura"><a class="mini tipo-txt" style="background:#1F3A5F" href="https://www.planetadelibros.com/libro-el-acoso-moral-en-el-trabajo/93230">Paidós<small>2013</small></a><div><p class="tipo">Ensayo · Paidós, 2013 · 304 páginas</p><h3><a href="https://www.planetadelibros.com/libro-el-acoso-moral-en-el-trabajo/93230">El acoso moral en el trabajo</a></h3><p class="autor">Marie-France Hirigoyen</p><p class="r">Una psiquiatra francesa explica, con cientos de testimonios, qué es acoso y qué es un conflicto común. Léelo si no sabes cómo nombrar algo que estás viendo.</p></div></div>
-    <div class="recurso lectura"><span class="mini tipo-txt" style="background:#B8321D">Arpa<small>2024</small></span><div><p class="tipo">Ensayo · Arpa Editores, 2024 · 288 páginas</p><h3>La organización sin miedo</h3><p class="autor">Amy C. Edmondson</p><p class="r">Explica por qué en algunos equipos la gente se atreve a preguntar, a disentir y a decir que se equivocó. Trae ideas para quien coordina a otros, aunque sean tres personas.</p></div></div>
-    <h3 class="sub">Guías</h3>
-    <div class="recurso lectura"><a class="mini tipo-txt" style="background:#123F2B" href="https://ist.cl/wp-content/uploads/2024/07/LeyKarin_GuiaConvivirTrabajo.pdf">IST</a><div><p class="tipo">Guía · gratuita · Chile · PDF</p><h3><a href="https://ist.cl/wp-content/uploads/2024/07/LeyKarin_GuiaConvivirTrabajo.pdf">Guía para convivir en el trabajo</a></h3><p class="autor">Instituto de Seguridad del Trabajo</p><p class="r">Describe conductas de respeto muy concretas y trae la actividad paso a paso para acordarlas en equipo. Imprímela para tu primera reunión.</p></div></div>
-    <div class="recurso lectura"><a class="mini tipo-txt" style="background:#6B4A12" href="https://www.chilemujeres.cl/wp-content/uploads/2025/07/GUIA_ACOSO_2025.pdf">ChileMujeres</a><div><p class="tipo">Guía · gratuita · Chile · PDF</p><h3><a href="https://www.chilemujeres.cl/wp-content/uploads/2025/07/GUIA_ACOSO_2025.pdf">Guía de prevención y trato del acoso sexual, laboral y violencia en el trabajo</a></h3><p class="autor">Fundación ChileMujeres</p><p class="r">Explica con ejemplos qué es acoso y qué no, y cómo se denuncia. Está escrita para personas y para empresas.</p></div></div>
-    <div class="recurso lectura"><a class="mini tipo-txt" style="background:#4A2545" href="https://www.isl.gob.cl/ley-karin/">ISL</a><div><p class="tipo">Página web · gratuita · Chile</p><h3><a href="https://www.isl.gob.cl/ley-karin/">Ley Karin: guía completa y cómo denunciar</a></h3><p class="autor">Instituto de Seguridad Laboral</p><p class="r">Dice dónde denunciar y qué protección tienen la persona afectada y los testigos. Tenla a mano para acompañar a alguien.</p></div></div>
-  </section>
-  <section class="notas" id="notas">
-    <h2>Notas y fuentes</h2>
+    </div></div>
+<div><h3 class="sub">Libros</h3><div class="recs">
+    <div class="recurso"><p class="tipo">Ensayo · Paidós, 2013 · 304 páginas</p><h3><a href="https://www.planetadelibros.com/libro-el-acoso-moral-en-el-trabajo/93230">El acoso moral en el trabajo</a></h3><p class="autor">Marie-France Hirigoyen</p><p class="r">Una psiquiatra francesa explica, con cientos de testimonios, qué es acoso y qué es un conflicto común. Léelo si no sabes cómo nombrar algo que estás viendo.</p></div>
+    <div class="recurso"><p class="tipo">Ensayo · Arpa Editores, 2024 · 288 páginas</p><h3>La organización sin miedo</h3><p class="autor">Amy C. Edmondson</p><p class="r">Explica por qué en algunos equipos la gente se atreve a preguntar, a disentir y a decir que se equivocó. Trae ideas para quien coordina a otros, aunque sean tres personas.</p></div>
+    </div></div>
+<div><h3 class="sub">Guías</h3><div class="recs">
+    <div class="recurso"><p class="tipo">Guía · gratuita · Chile · PDF</p><h3><a href="https://ist.cl/wp-content/uploads/2024/07/LeyKarin_GuiaConvivirTrabajo.pdf">Guía para convivir en el trabajo</a></h3><p class="autor">Instituto de Seguridad del Trabajo</p><p class="r">Describe conductas de respeto muy concretas y trae la actividad paso a paso para acordarlas en equipo. Imprímela para tu primera reunión.</p></div>
+    <div class="recurso"><p class="tipo">Guía · gratuita · Chile · PDF</p><h3><a href="https://www.chilemujeres.cl/wp-content/uploads/2025/07/GUIA_ACOSO_2025.pdf">Guía de prevención y trato del acoso sexual, laboral y violencia en el trabajo</a></h3><p class="autor">Fundación ChileMujeres</p><p class="r">Explica con ejemplos qué es acoso y qué no, y cómo se denuncia. Está escrita para personas y para empresas.</p></div>
+    <div class="recurso"><p class="tipo">Página web · gratuita · Chile</p><h3><a href="https://www.isl.gob.cl/ley-karin/">Ley Karin: guía completa y cómo denunciar</a></h3><p class="autor">Instituto de Seguridad Laboral</p><p class="r">Dice dónde denunciar y qué protección tienen la persona afectada y los testigos. Tenla a mano para acompañar a alguien.</p></div>
+    </div></div>
+  </div></details></section>
+  </div>
+</div>
+
+<nav class="relacionados w" aria-label="Desafíos relacionados"><p>Desafíos relacionados</p><ul><li><a href="estigma.html">Salud mental: hablar y acompañar</a></li><li><a href="cuidar-a-quien-cuida.html">Cuidar a quien cuida</a></li><li><a href="discapacidad.html">Personas con discapacidad</a></li><li><a href="edadismo.html">Edadismo</a></li><li><a href="migrantes.html">Migrantes</a></li><li><a href="neurodivergencias.html">Neurodivergencias</a></li><li><a href="enfermedades-graves.html">Vivir con una enfermedad grave o crónica</a></li></ul></nav>
+
+<section class="notas w" id="notas"><details><summary><h2>Notas y fuentes</h2></summary>
     <ol>
-      <li id="n1">Superintendencia de Seguridad Social, <a href="https://www.suseso.gob.cl/607/w3-article-787954.html">resultados del cuestionario CEAL-SM 2025</a>, Documento de Trabajo N.º 27 (2026). 1.021.129 respuestas de 20.913 centros de trabajo. Las personas responden lo que perciben de su propio trabajo.</li>
-      <li id="n2">Superintendencia de Seguridad Social, <a href="https://www.suseso.gob.cl/607/w3-article-787954.html">resultados del cuestionario CEAL-SM 2025</a>, Documento de Trabajo N.º 27 (2026). Compara con la medición de 2024.</li>
-      <li id="n3">Superintendencia de Seguridad Social, <a href="https://www.suseso.gob.cl/607/w3-article-787954.html">resultados del cuestionario CEAL-SM 2025</a>, Documento de Trabajo N.º 27 (2026). 37,1% de las mujeres y 31,2% de los hombres.</li>
-      <li id="n4">Superintendencia de Seguridad Social, <a href="https://www.suseso.gob.cl/607/w3-article-787954.html">resultados del cuestionario CEAL-SM 2025</a>, Documento de Trabajo N.º 27 (2026). En el último año y con la respuesta «unas pocas veces»: disputas o conflictos 17,6%, bromas desagradables 14,3%, hostigamiento 11,3%.</li>
-      <li id="n5">Dirección del Trabajo, <a href="https://www.dt.gob.cl/portal/1628/w3-article-126484.html">cómo saber si se es víctima o testigo de acoso laboral</a> (2025). La Ley 21.643 eliminó el requisito de que la conducta fuera repetida.</li>
-      <li id="n6">Organización Internacional del Trabajo, Lloyd’s Register Foundation y Gallup, <a href="https://www.ilo.org/sites/default/files/wcmsp5/groups/public/@dgreports/@dcomm/documents/publication/wcms_863095.pdf"><i>Experiences of violence and harassment at work: a global first survey</i></a> (2022). 22,8% de las personas con empleo, entre violencia física, psicológica y sexual. Lo contó a alguien el 54,4% de quienes lo vivieron.</li>
-      <li id="n7">Instituto de Seguridad Laboral, <a href="https://www.isl.gob.cl/ley-karin/">Ley Karin: guía completa y cómo denunciar</a>. Los problemas de convivencia habituales en todo grupo no se consideran acoso si se resuelven y no escalan.</li>
-      <li id="n8">Dirección del Trabajo, cuarto informe sobre la Ley Karin, en <a href="https://www.elperiodista.cl/2026/08/direccion-del-trabajo-registra-mas-de-92-mil-presentaciones-asociadas-a-la-ley-karin-y-refuerza-estrategia-de-prevencion/">El Periodista</a> (31 de agosto de 2026). De 14.658 denuncias que llegaron a investigación, 86,7% por acoso laboral y 66,7% presentadas por mujeres. De las 8.528 ya terminadas, 1.551 quedaron constatadas.</li>
-      <li id="n9">Superintendencia de Seguridad Social, <a href="https://www.suseso.gob.cl/607/w3-article-787954.html">resultados del cuestionario CEAL-SM 2025</a>, Documento de Trabajo N.º 27 (2026). Centros en riesgo no óptimo: compañerismo 78,9% y calidad del liderazgo 40,9%. En 2024, compañerismo había llegado a 87,4%.</li>
-      <li id="n10">Dirección del Trabajo, <a href="https://www.dt.gob.cl/portal/1629/articles-128243_archivo_01.pdf"><i>Acoso y violencia en el trabajo en Chile. La realidad que revelan las denuncias por Ley Karin</i></a>, Aporte al Debate Laboral N.º 46. Análisis de los 26 informes de acoso sexual constatados entre agosto de 2024 y marzo de 2025.</li>
-      <li id="n11">Dirección del Trabajo, <a href="https://www.dt.gob.cl/portal/1629/articles-128243_archivo_01.pdf"><i>Acoso y violencia en el trabajo en Chile. La realidad que revelan las denuncias por Ley Karin</i></a>, Aporte al Debate Laboral N.º 46. Resume una investigación anterior, basada en informes de fiscalización, que menciona el temor de los testigos a declarar.</li>
-      <li id="n12">Instituto de Seguridad Laboral, <a href="https://www.isl.gob.cl/ley-karin/">Ley Karin: guía completa y cómo denunciar</a>. La entidad empleadora debe proteger a denunciantes, víctimas y testigos de represalias.</li>
-      <li id="n13">Organización Internacional del Trabajo, Lloyd’s Register Foundation y Gallup, <a href="https://www.ilo.org/sites/default/files/wcmsp5/groups/public/@dgreports/@dcomm/documents/publication/wcms_863095.pdf"><i>Experiences of violence and harassment at work: a global first survey</i></a> (2022). 54,4% lo contó; de ellos, 70,4% a un compañero de trabajo y 84,9% a amigos o familiares. Entre quienes no lo contaron, 55,0% creía que era una pérdida de tiempo.</li>
-      <li id="n14">Pontificia Universidad Católica de Chile, <a href="https://www.uc.cl/noticias/una-de-cada-cinco-personas-dice-haber-estado-expuesta-al-menos-a-una-conducta-ofensiva-en-el-trabajo/">Termómetro de la Salud Mental en el Trabajo ACHS-UC</a> (2025). 25,9% teme pedir mejores condiciones y 20,9% teme que lo despidan. La percepción es más alta en personas jóvenes y con menor nivel educativo.</li>
-      <li id="n15">Datavoz, estudio GPS Ciudadano, en <a href="https://www.elmostrador.cl/noticias/pais/2026/04/30/gps-ciudadano-y-1-de-mayo-316-tiene-alta-preocupacion-por-perder-su-empleo-en-proximos-3-meses/">El Mostrador</a> (30 de abril de 2026). 53,5% de los jefes de hogar con trabajos de baja calificación. Entre todos los trabajadores, 31,6%.</li>
-      <li id="n16">Pontificia Universidad Católica de Chile, <a href="https://www.uc.cl/noticias/una-de-cada-cinco-personas-dice-haber-estado-expuesta-al-menos-a-una-conducta-ofensiva-en-el-trabajo/">Termómetro de la Salud Mental en el Trabajo ACHS-UC</a> (2025). 81,8% de los trabajadores y 45,2% en las microempresas.</li>
-      <li id="n17">Ansoleaga, E., Ahumada, M. y González-Santa Cruz, A., <a href="https://doi.org/10.3390/ijerph16204039">«Association of workplace bullying and workplace vulnerability in the psychological distress of Chilean workers»</a>, <i>International Journal of Environmental Research and Public Health</i> (2019). Encuesta a 1.995 asalariados. Vivía acoso el 9,8% de las mujeres y el 10,5% de los hombres; entre quienes se sentían vulnerables, el 16,8% y el 16,3%.</li>
-      <li id="n18">Superintendencia de Seguridad Social, <a href="https://www.suseso.gob.cl/605/w3-article-779289.html">balance 2025 en seguridad y salud laboral</a> (2026). 76% de las enfermedades profesionales en 2025 y 50% en 2020.</li>
-      <li id="n19">Superintendencia de Seguridad Social, <a href="https://www.suseso.gob.cl/605/w3-article-774684.html">informe anual de licencias médicas 2025</a> (2026).</li>
-      <li id="n20">Superintendencia de Seguridad Social, <a href="https://www.suseso.gob.cl/607/w3-article-787954.html">resultados del cuestionario CEAL-SM 2025</a>, Documento de Trabajo N.º 27 (2026). 59,24% en el grupo de riesgo alto de salud mental, 34,03% en el medio y 16,45% en el bajo. Es una asociación.</li>
-      <li id="n21">Verkuil, B. y otros, <a href="https://doi.org/10.1371/journal.pone.0135225">«Workplace bullying and mental health: a meta-analysis on cross-sectional and longitudinal data»</a>, <i>PLoS ONE</i> (2015). Los estudios longitudinales suman 54.450 personas.</li>
-      <li id="n22">Superintendencia de Seguridad Social, <a href="https://www.suseso.gob.cl/605/w3-article-775293.html">atención psicológica temprana en el marco de la Ley Karin</a> (marzo de 2026). 33.131 atenciones entre agosto de 2024 y julio de 2025.</li>
-      <li id="n23">Instituto UNAB de Políticas Públicas, <a href="https://ipp.unab.cl/wp-content/uploads/2026/09/20260916-IPP-UNAB_Informe-Caracterizacion-socioeconomica-de-personas-en-situacion-de-discapacidad.pdf"><i>Caracterización socioeconómica de personas en situación de discapacidad</i></a> (septiembre de 2026), con datos de Casen. Personas de 15 años y más ocupadas en 2024: 27,6% con discapacidad y 61,3% sin ella.</li>
-      <li id="n24">Dirección del Trabajo, <a href="https://www.dt.gob.cl/portal/1626/w3-propertyvalue-167780.html">Ley 21.015 de inclusión laboral</a>. Vale para empresas de 100 trabajadores o más.</li>
-      <li id="n25">Fundación Chilena para la Discapacidad, <a href="https://observatoriodiscapacidad.cl/wp-content/uploads/2026/05/N%C2%B01-Analisis-y-propuestas-para-impulsar-una-inclusion-laboral-de-calidad-en-personas-en-situacion-de-discapacidad.pdf">análisis sobre inclusión laboral de calidad</a>, Observatorio de la Discapacidad (mayo de 2026). Según la Dirección del Trabajo, a marzo de 2026: 150.311 contratos registrados desde 2018 y 56.439 vigentes.</li>
-      <li id="n26">Cimera, R., <a href="https://doi.org/10.2511/rpsd.32.3.184">«Utilizing natural supports to lower the cost of supported employment»</a>, <i>Research and Practice for Persons with Severe Disabilities</i> (2007), que cita su estudio de 2001: 44,51 meses en promedio frente a 32,15.</li>
-      <li id="n27">Mank, D. y otros, <a href="https://doi.org/10.1352/0047-6765(2000)038&lt;0506:dsisea&gt;2.0.co;2">«Direct support in supported employment and its relation to job typicalness, coworker involvement, and employment outcomes»</a>, <i>Mental Retardation</i> (2000).</li>
-      <li id="n28">Job Accommodation Network, <a href="https://askjan.org/topics/costs.cfm">encuesta a empleadores sobre ajustes en el trabajo</a>, Estados Unidos (2025). 61% de los ajustes no tuvo costo.</li>
-      <li id="n29">Instituto Nacional de Estadísticas, <a href="https://www.ine.gob.cl/docs/default-source/uso-del-tiempo-tiempo-libre/publicaciones-y-anuarios/ii-enut/sintesis-de-resultados-ii-enut-2023.pdf?sfvrsn=b2f4183c_4">síntesis de la II Encuesta Nacional sobre Uso del Tiempo, 2023</a> (2025). Mujeres ocupadas: 10:58 horas en total y 4:49 no remuneradas. Hombres ocupados: 9:49 y 2:53.</li>
-      <li id="n30">Mesa de Reactivación Laboral, <a href="https://www.mintrab.gob.cl/wp-content/uploads/2026/06/Mesa-Reactivacion-Laboral-Informe-Final-1.pdf">informe final</a> (junio de 2026), con registros del Instituto Nacional de Estadísticas.</li>
-      <li id="n31">Superintendencia de Seguridad Social, <a href="https://www.suseso.gob.cl/607/w3-article-787954.html">resultados del cuestionario CEAL-SM 2025</a>, Documento de Trabajo N.º 27 (2026). De las dimensiones medidas, es la que tiene la asociación más alta con la salud mental, seguida de cerca por el reconocimiento y la claridad de rol.</li>
-      <li id="n32">Labofam, <a href="https://labofam.cl/2026/09/23/labofam-presento-primeros-resultados-de-estudio-sobre-modalidades-de-trabajo-flexibles-conciliacion-y-cuidados/">primeros resultados sobre trabajo flexible, conciliación y cuidados</a> (septiembre de 2026). 2.024 trabajadores con hijos menores de 14 años, de empresas de servicios medianas y grandes con sindicato, en cuatro regiones. Son resultados preliminares y no muestran causa.</li>
-      <li id="n33">Lizama Abogados, <a href="https://www.lizamabogados.cl/teletrabajo-bajo-la-ley-n-21-645-exigencia-de-acreditacion-en-el-rechazo-del-empleador-ordinario-n-228-2026-direccion-del-trabajo/">comentario al Ordinario N.º 228 de 2026 de la Dirección del Trabajo sobre la Ley 21.645</a>. La ley rige desde el 29 de enero de 2024.</li>
-      <li id="n34">Labofam, <a href="https://labofam.cl/2026/09/23/labofam-presento-primeros-resultados-de-estudio-sobre-modalidades-de-trabajo-flexibles-conciliacion-y-cuidados/">primeros resultados sobre trabajo flexible, conciliación y cuidados</a> (septiembre de 2026). 52% había oído hablar de la Ley de Conciliación de la Vida Laboral, Familiar y Personal.</li>
-      <li id="n35">Ng, K., Niven, K. y Notelaers, G., <a href="https://doi.org/10.1037/ocp0000296">«Does bystander behavior make a difference? How passive and active bystanders in the group moderate the effects of bullying exposure»</a>, <i>Journal of Occupational Health Psychology</i> (2022).</li>
-      <li id="n36">Rosander, M. y Nielsen, M. B., <a href="https://doi.org/10.1037/vio0000406">«Witnessing bullying at work: inactivity and the risk of becoming the next target»</a>, <i>Psychology of Violence</i> (2023). Muestra de 788 trabajadores de Suecia.</li>
-      <li id="n37">Instituto de Seguridad Laboral, <a href="https://www.isl.gob.cl/ley-karin/">Ley Karin: guía completa y cómo denunciar</a>. También se puede acudir a los tribunales laborales. En el sector público hay un procedimiento propio.</li>
-      <li id="n38">Ministerio de Salud, <a href="https://www.minsal.cl/?p=157613">información sobre la línea *4141</a> (septiembre de 2026).</li>
-      <li id="n39">Michel, J. S. y otros, <a href="https://doi.org/10.1002/job.695">«Antecedents of work–family conflict: a meta-analytic review»</a>, <i>Journal of Organizational Behavior</i> (2011). 1.080 correlaciones de 178 muestras.</li>
-      <li id="n40">Newswise, <a href="https://www.newswise.com/articles/a-success-story-program-deals-with-incivility-with-positive-results">«A success story! Program deals with incivility with positive results»</a>. Describe el programa CREW, creado en los servicios de salud para veteranos de Estados Unidos.</li>
-      <li id="n41">Leiter, M. P. y otros, <a href="https://doi.org/10.1037/a0024442">«The impact of civility interventions on employee social behavior, distress, and attitudes»</a>, <i>Journal of Applied Psychology</i> (2011). 1.173 trabajadores de la salud al inicio y 907 al final. Los equipos no se sortearon.</li>
-      <li id="n42">Leiter, M. P. y otros, <a href="https://doi.org/10.1037/a0029540">«Getting better and staying better: assessing civility, incivility, distress, and job attitudes one year after a civility intervention»</a>, <i>Journal of Occupational Health Psychology</i> (2012). 1.957 participantes.</li>
-      <li id="n43">Gillen, P. A. y otros, <a href="https://doi.org/10.1002/14651858.CD009778.pub2">«Interventions for prevention of bullying in the workplace»</a>, <i>Cochrane Database of Systematic Reviews</i> (2017). Cinco estudios, 4.116 participantes.</li>
-      <li id="n44">Instituto de Seguridad del Trabajo, <a href="https://ist.cl/wp-content/uploads/2024/07/LeyKarin_GuiaConvivirTrabajo.pdf"><i>Guía para convivir en el trabajo</i></a> (2024).</li>
-      <li id="n45">Superintendencia de Seguridad Social, <a href="https://www.suseso.gob.cl/607/w3-article-787954.html">resultados del cuestionario CEAL-SM 2025</a>, Documento de Trabajo N.º 27 (2026). Lo respondió cerca de un 37% de las personas que debían ser evaluadas ese año.</li>
-      <li id="n46">Nielsen, K., Hansen, M. y Mikkelsen, E. G., <a href="https://doi.org/10.3389/fpsyg.2025.1570812">«Bystander interventions against gender-based violence and harassment in the workplace: a scoping review»</a>, <i>Frontiers in Psychology</i> (2025).</li>
+      <li id="n1">Ng, K., Niven, K. y Notelaers, G., <a href="https://doi.org/10.1037/ocp0000296">«Does bystander behavior make a difference? How passive and active bystanders in the group moderate the effects of bullying exposure»</a>, <i>Journal of Occupational Health Psychology</i> (2022).</li>
+      <li id="n2">Rosander, M. y Nielsen, M. B., <a href="https://doi.org/10.1037/vio0000406">«Witnessing bullying at work: inactivity and the risk of becoming the next target»</a>, <i>Psychology of Violence</i> (2023). Muestra de 788 trabajadores de Suecia.</li>
+      <li id="n3">Instituto de Seguridad Laboral, <a href="https://www.isl.gob.cl/ley-karin/">Ley Karin: guía completa y cómo denunciar</a>. La entidad empleadora debe proteger a denunciantes, víctimas y testigos de represalias.</li>
+      <li id="n4">Instituto de Seguridad Laboral, <a href="https://www.isl.gob.cl/ley-karin/">Ley Karin: guía completa y cómo denunciar</a>. También se puede acudir a los tribunales laborales. En el sector público hay un procedimiento propio.</li>
+      <li id="n5">Ministerio de Salud, <a href="https://www.minsal.cl/?p=157613">información sobre la línea *4141</a> (septiembre de 2026).</li>
+      <li id="n6">Michel, J. S. y otros, <a href="https://doi.org/10.1002/job.695">«Antecedents of work–family conflict: a meta-analytic review»</a>, <i>Journal of Organizational Behavior</i> (2011). 1.080 correlaciones de 178 muestras.</li>
+      <li id="n7">Newswise, <a href="https://www.newswise.com/articles/a-success-story-program-deals-with-incivility-with-positive-results">«A success story! Program deals with incivility with positive results»</a>. Describe el programa CREW, creado en los servicios de salud para veteranos de Estados Unidos.</li>
+      <li id="n8">Leiter, M. P. y otros, <a href="https://doi.org/10.1037/a0024442">«The impact of civility interventions on employee social behavior, distress, and attitudes»</a>, <i>Journal of Applied Psychology</i> (2011). 1.173 trabajadores de la salud al inicio y 907 al final. Los equipos no se sortearon.</li>
+      <li id="n9">Leiter, M. P. y otros, <a href="https://doi.org/10.1037/a0029540">«Getting better and staying better: assessing civility, incivility, distress, and job attitudes one year after a civility intervention»</a>, <i>Journal of Occupational Health Psychology</i> (2012). 1.957 participantes.</li>
+      <li id="n10">Gillen, P. A. y otros, <a href="https://doi.org/10.1002/14651858.CD009778.pub2">«Interventions for prevention of bullying in the workplace»</a>, <i>Cochrane Database of Systematic Reviews</i> (2017). Cinco estudios, 4.116 participantes.</li>
+      <li id="n11">Instituto de Seguridad del Trabajo, <a href="https://ist.cl/wp-content/uploads/2024/07/LeyKarin_GuiaConvivirTrabajo.pdf"><i>Guía para convivir en el trabajo</i></a> (2024).</li>
+      <li id="n12">Superintendencia de Seguridad Social, <a href="https://www.suseso.gob.cl/607/w3-article-787954.html">resultados del cuestionario CEAL-SM 2025</a>, Documento de Trabajo N.º 27 (2026). Lo respondió cerca de un 37% de las personas que debían ser evaluadas ese año.</li>
+      <li id="n13">Nielsen, K., Hansen, M. y Mikkelsen, E. G., <a href="https://doi.org/10.3389/fpsyg.2025.1570812">«Bystander interventions against gender-based violence and harassment in the workplace: a scoping review»</a>, <i>Frontiers in Psychology</i> (2025).</li>
+      <li id="n14">Superintendencia de Seguridad Social, <a href="https://www.suseso.gob.cl/607/w3-article-787954.html">resultados del cuestionario CEAL-SM 2025</a>, Documento de Trabajo N.º 27 (2026). 1.021.129 respuestas de 20.913 centros de trabajo. Las personas responden lo que perciben de su propio trabajo.</li>
+      <li id="n15">Superintendencia de Seguridad Social, <a href="https://www.suseso.gob.cl/607/w3-article-787954.html">resultados del cuestionario CEAL-SM 2025</a>, Documento de Trabajo N.º 27 (2026). Compara con la medición de 2024.</li>
+      <li id="n16">Superintendencia de Seguridad Social, <a href="https://www.suseso.gob.cl/607/w3-article-787954.html">resultados del cuestionario CEAL-SM 2025</a>, Documento de Trabajo N.º 27 (2026). 37,1% de las mujeres y 31,2% de los hombres.</li>
+      <li id="n17">Superintendencia de Seguridad Social, <a href="https://www.suseso.gob.cl/607/w3-article-787954.html">resultados del cuestionario CEAL-SM 2025</a>, Documento de Trabajo N.º 27 (2026). En el último año y con la respuesta «unas pocas veces»: disputas o conflictos 17,6%, bromas desagradables 14,3%, hostigamiento 11,3%.</li>
+      <li id="n18">Dirección del Trabajo, <a href="https://www.dt.gob.cl/portal/1628/w3-article-126484.html">cómo saber si se es víctima o testigo de acoso laboral</a> (2025). La Ley 21.643 eliminó el requisito de que la conducta fuera repetida.</li>
+      <li id="n19">Organización Internacional del Trabajo, Lloyd’s Register Foundation y Gallup, <a href="https://www.ilo.org/sites/default/files/wcmsp5/groups/public/@dgreports/@dcomm/documents/publication/wcms_863095.pdf"><i>Experiences of violence and harassment at work: a global first survey</i></a> (2022). 22,8% de las personas con empleo, entre violencia física, psicológica y sexual. Lo contó a alguien el 54,4% de quienes lo vivieron.</li>
+      <li id="n20">Instituto de Seguridad Laboral, <a href="https://www.isl.gob.cl/ley-karin/">Ley Karin: guía completa y cómo denunciar</a>. Los problemas de convivencia habituales en todo grupo no se consideran acoso si se resuelven y no escalan.</li>
+      <li id="n21">Dirección del Trabajo, cuarto informe sobre la Ley Karin, en <a href="https://www.elperiodista.cl/2026/08/direccion-del-trabajo-registra-mas-de-92-mil-presentaciones-asociadas-a-la-ley-karin-y-refuerza-estrategia-de-prevencion/">El Periodista</a> (31 de agosto de 2026). De 14.658 denuncias que llegaron a investigación, 86,7% por acoso laboral y 66,7% presentadas por mujeres. De las 8.528 ya terminadas, 1.551 quedaron constatadas.</li>
+      <li id="n22">Superintendencia de Seguridad Social, <a href="https://www.suseso.gob.cl/607/w3-article-787954.html">resultados del cuestionario CEAL-SM 2025</a>, Documento de Trabajo N.º 27 (2026). Centros en riesgo no óptimo: compañerismo 78,9% y calidad del liderazgo 40,9%. En 2024, compañerismo había llegado a 87,4%.</li>
+      <li id="n23">Dirección del Trabajo, <a href="https://www.dt.gob.cl/portal/1629/articles-128243_archivo_01.pdf"><i>Acoso y violencia en el trabajo en Chile. La realidad que revelan las denuncias por Ley Karin</i></a>, Aporte al Debate Laboral N.º 46. Análisis de los 26 informes de acoso sexual constatados entre agosto de 2024 y marzo de 2025.</li>
+      <li id="n24">Dirección del Trabajo, <a href="https://www.dt.gob.cl/portal/1629/articles-128243_archivo_01.pdf"><i>Acoso y violencia en el trabajo en Chile. La realidad que revelan las denuncias por Ley Karin</i></a>, Aporte al Debate Laboral N.º 46. Resume una investigación anterior, basada en informes de fiscalización, que menciona el temor de los testigos a declarar.</li>
+      <li id="n25">Organización Internacional del Trabajo, Lloyd’s Register Foundation y Gallup, <a href="https://www.ilo.org/sites/default/files/wcmsp5/groups/public/@dgreports/@dcomm/documents/publication/wcms_863095.pdf"><i>Experiences of violence and harassment at work: a global first survey</i></a> (2022). 54,4% lo contó; de ellos, 70,4% a un compañero de trabajo y 84,9% a amigos o familiares. Entre quienes no lo contaron, 55,0% creía que era una pérdida de tiempo.</li>
+      <li id="n26">Pontificia Universidad Católica de Chile, <a href="https://www.uc.cl/noticias/una-de-cada-cinco-personas-dice-haber-estado-expuesta-al-menos-a-una-conducta-ofensiva-en-el-trabajo/">Termómetro de la Salud Mental en el Trabajo ACHS-UC</a> (2025). 25,9% teme pedir mejores condiciones y 20,9% teme que lo despidan. La percepción es más alta en personas jóvenes y con menor nivel educativo.</li>
+      <li id="n27">Datavoz, estudio GPS Ciudadano, en <a href="https://www.elmostrador.cl/noticias/pais/2026/04/30/gps-ciudadano-y-1-de-mayo-316-tiene-alta-preocupacion-por-perder-su-empleo-en-proximos-3-meses/">El Mostrador</a> (30 de abril de 2026). 53,5% de los jefes de hogar con trabajos de baja calificación. Entre todos los trabajadores, 31,6%.</li>
+      <li id="n28">Pontificia Universidad Católica de Chile, <a href="https://www.uc.cl/noticias/una-de-cada-cinco-personas-dice-haber-estado-expuesta-al-menos-a-una-conducta-ofensiva-en-el-trabajo/">Termómetro de la Salud Mental en el Trabajo ACHS-UC</a> (2025). 81,8% de los trabajadores y 45,2% en las microempresas.</li>
+      <li id="n29">Ansoleaga, E., Ahumada, M. y González-Santa Cruz, A., <a href="https://doi.org/10.3390/ijerph16204039">«Association of workplace bullying and workplace vulnerability in the psychological distress of Chilean workers»</a>, <i>International Journal of Environmental Research and Public Health</i> (2019). Encuesta a 1.995 asalariados. Vivía acoso el 9,8% de las mujeres y el 10,5% de los hombres; entre quienes se sentían vulnerables, el 16,8% y el 16,3%.</li>
+      <li id="n30">Superintendencia de Seguridad Social, <a href="https://www.suseso.gob.cl/605/w3-article-779289.html">balance 2025 en seguridad y salud laboral</a> (2026). 76% de las enfermedades profesionales en 2025 y 50% en 2020.</li>
+      <li id="n31">Superintendencia de Seguridad Social, <a href="https://www.suseso.gob.cl/605/w3-article-774684.html">informe anual de licencias médicas 2025</a> (2026).</li>
+      <li id="n32">Superintendencia de Seguridad Social, <a href="https://www.suseso.gob.cl/607/w3-article-787954.html">resultados del cuestionario CEAL-SM 2025</a>, Documento de Trabajo N.º 27 (2026). 59,24% en el grupo de riesgo alto de salud mental, 34,03% en el medio y 16,45% en el bajo. Es una asociación.</li>
+      <li id="n33">Verkuil, B. y otros, <a href="https://doi.org/10.1371/journal.pone.0135225">«Workplace bullying and mental health: a meta-analysis on cross-sectional and longitudinal data»</a>, <i>PLoS ONE</i> (2015). Los estudios longitudinales suman 54.450 personas.</li>
+      <li id="n34">Superintendencia de Seguridad Social, <a href="https://www.suseso.gob.cl/605/w3-article-775293.html">atención psicológica temprana en el marco de la Ley Karin</a> (marzo de 2026). 33.131 atenciones entre agosto de 2024 y julio de 2025.</li>
+      <li id="n35">Instituto UNAB de Políticas Públicas, <a href="https://ipp.unab.cl/wp-content/uploads/2026/09/20260916-IPP-UNAB_Informe-Caracterizacion-socioeconomica-de-personas-en-situacion-de-discapacidad.pdf"><i>Caracterización socioeconómica de personas en situación de discapacidad</i></a> (septiembre de 2026), con datos de Casen. Personas de 15 años y más ocupadas en 2024: 27,6% con discapacidad y 61,3% sin ella.</li>
+      <li id="n36">Dirección del Trabajo, <a href="https://www.dt.gob.cl/portal/1626/w3-propertyvalue-167780.html">Ley 21.015 de inclusión laboral</a>. Vale para empresas de 100 trabajadores o más.</li>
+      <li id="n37">Fundación Chilena para la Discapacidad, <a href="https://observatoriodiscapacidad.cl/wp-content/uploads/2026/05/N%C2%B01-Analisis-y-propuestas-para-impulsar-una-inclusion-laboral-de-calidad-en-personas-en-situacion-de-discapacidad.pdf">análisis sobre inclusión laboral de calidad</a>, Observatorio de la Discapacidad (mayo de 2026). Según la Dirección del Trabajo, a marzo de 2026: 150.311 contratos registrados desde 2018 y 56.439 vigentes.</li>
+      <li id="n38">Cimera, R., <a href="https://doi.org/10.2511/rpsd.32.3.184">«Utilizing natural supports to lower the cost of supported employment»</a>, <i>Research and Practice for Persons with Severe Disabilities</i> (2007), que cita su estudio de 2001: 44,51 meses en promedio frente a 32,15.</li>
+      <li id="n39">Mank, D. y otros, <a href="https://doi.org/10.1352/0047-6765(2000)038&lt;0506:dsisea&gt;2.0.co;2">«Direct support in supported employment and its relation to job typicalness, coworker involvement, and employment outcomes»</a>, <i>Mental Retardation</i> (2000).</li>
+      <li id="n40">Job Accommodation Network, <a href="https://askjan.org/topics/costs.cfm">encuesta a empleadores sobre ajustes en el trabajo</a>, Estados Unidos (2025). 61% de los ajustes no tuvo costo.</li>
+      <li id="n41">Instituto Nacional de Estadísticas, <a href="https://www.ine.gob.cl/docs/default-source/uso-del-tiempo-tiempo-libre/publicaciones-y-anuarios/ii-enut/sintesis-de-resultados-ii-enut-2023.pdf?sfvrsn=b2f4183c_4">síntesis de la II Encuesta Nacional sobre Uso del Tiempo, 2023</a> (2025). Mujeres ocupadas: 10:58 horas en total y 4:49 no remuneradas. Hombres ocupados: 9:49 y 2:53.</li>
+      <li id="n42">Mesa de Reactivación Laboral, <a href="https://www.mintrab.gob.cl/wp-content/uploads/2026/06/Mesa-Reactivacion-Laboral-Informe-Final-1.pdf">informe final</a> (junio de 2026), con registros del Instituto Nacional de Estadísticas.</li>
+      <li id="n43">Superintendencia de Seguridad Social, <a href="https://www.suseso.gob.cl/607/w3-article-787954.html">resultados del cuestionario CEAL-SM 2025</a>, Documento de Trabajo N.º 27 (2026). De las dimensiones medidas, es la que tiene la asociación más alta con la salud mental, seguida de cerca por el reconocimiento y la claridad de rol.</li>
+      <li id="n44">Labofam, <a href="https://labofam.cl/2026/09/23/labofam-presento-primeros-resultados-de-estudio-sobre-modalidades-de-trabajo-flexibles-conciliacion-y-cuidados/">primeros resultados sobre trabajo flexible, conciliación y cuidados</a> (septiembre de 2026). 2.024 trabajadores con hijos menores de 14 años, de empresas de servicios medianas y grandes con sindicato, en cuatro regiones. Son resultados preliminares y no muestran causa.</li>
+      <li id="n45">Lizama Abogados, <a href="https://www.lizamabogados.cl/teletrabajo-bajo-la-ley-n-21-645-exigencia-de-acreditacion-en-el-rechazo-del-empleador-ordinario-n-228-2026-direccion-del-trabajo/">comentario al Ordinario N.º 228 de 2026 de la Dirección del Trabajo sobre la Ley 21.645</a>. La ley rige desde el 29 de enero de 2024.</li>
+      <li id="n46">Labofam, <a href="https://labofam.cl/2026/09/23/labofam-presento-primeros-resultados-de-estudio-sobre-modalidades-de-trabajo-flexibles-conciliacion-y-cuidados/">primeros resultados sobre trabajo flexible, conciliación y cuidados</a> (septiembre de 2026). 52% había oído hablar de la Ley de Conciliación de la Vida Laboral, Familiar y Personal.</li>
       <li id="n47">Sprigg, C. A. y otros, <a href="https://doi.org/10.1037/ocp0000137">«Witnessing workplace bullying and employee well-being: a two-wave field study»</a>, <i>Journal of Occupational Health Psychology</i> (2019).</li>
       <li id="n48">Theorell, T. y otros, <a href="https://doi.org/10.1186/s12889-015-1954-4">«A systematic review including meta-analysis of work environment and depressive symptoms»</a>, <i>BMC Public Health</i> (2015).</li>
       <li id="n49">Nielsen, M. B., Indregard, A. M. y Øverland, S., <a href="https://doi.org/10.5271/sjweh.3579">«Workplace bullying and sickness absence: a systematic review and meta-analysis of the research literature»</a>, <i>Scandinavian Journal of Work, Environment &amp; Health</i> (2016).</li>
@@ -392,75 +261,10 @@ blockquote footer{font:500 14px/1.45 var(--f-ui); color:var(--gris)}
       <li id="n56">Pontificia Universidad Católica de Chile, <a href="https://www.uc.cl/noticias/una-de-cada-cinco-personas-dice-haber-estado-expuesta-al-menos-a-una-conducta-ofensiva-en-el-trabajo/">Termómetro de la Salud Mental en el Trabajo ACHS-UC</a> (2025). 22,2% de los trabajadores estuvo expuesto al menos a una conducta ofensiva.</li>
       <li id="n57">Dirección del Trabajo, cuarto informe sobre la Ley Karin, en <a href="https://www.elperiodista.cl/2026/08/direccion-del-trabajo-registra-mas-de-92-mil-presentaciones-asociadas-a-la-ley-karin-y-refuerza-estrategia-de-prevencion/">El Periodista</a> (31 de agosto de 2026). 92.643 ingresos entre agosto de 2024 y junio de 2026. No todos corresponden a denuncias de acoso.</li>
     </ol>
-  </section>
-</div>
+</details></section>
 </main>
 
-
-<style id="guia-css">
-.guia{position:fixed; z-index:20; font-family:var(--f-ui); opacity:0; pointer-events:none; transition:opacity .2s}
-.guia.ver{opacity:1; pointer-events:auto}
-.guia ol{list-style:none; margin:0; padding:0}
-.guia a{display:flex; gap:10px; align-items:baseline; text-decoration:none; color:var(--gris); font:500 14px/1.3 var(--f-ui); padding:7px 0 7px 14px; border-left:3px solid var(--linea)}
-.guia a b{font:400 16px/1 'Anton',Impact,sans-serif; color:inherit; min-width:.8em}
-.guia a:hover{color:var(--negro)}
-.guia a.activo{color:var(--negro); font-weight:700; border-left-color:var(--coral)}
-.guia a.activo b{color:var(--coral)}
-.guia .g-tit{font:italic 400 15px/1.2 var(--f-texto); color:var(--gris); margin:0 0 10px}
-.guia-fila{display:none}
-@media (min-width:1180px){
-  .guia{top:110px; left:max(24px, calc(50% - 340px - 250px)); width:210px; background:var(--crema); padding:16px 16px 12px; border:1px solid var(--linea)}
-}
-@media (max-width:1179px){
-  .guia{top:var(--guia-top,0px); left:0; right:0; background:var(--crema); border-bottom:1px solid var(--linea); box-shadow:0 2px 10px rgba(0,0,0,.06)}
-  .guia .g-tit{display:none}
-  .cab{padding-top:calc(clamp(48px,7vw,96px) + 52px)}
-  .guia-fila{display:flex; align-items:center; gap:4px; padding:0 8px 0 18px; height:52px}
-  .guia-btn{display:flex; align-items:center; gap:10px; flex:1; min-width:0; background:none; border:0; padding:0; font:700 15px/1.2 var(--f-ui); color:var(--negro); text-align:left; cursor:pointer}
-  .guia-btn b{font:400 20px/1 'Anton',Impact,sans-serif; color:var(--coral)}
-  .guia-btn span{overflow:hidden; text-overflow:ellipsis; white-space:nowrap}
-  .guia-btn i{font-style:normal; color:var(--gris); margin-left:auto; transition:transform .2s}
-  .guia.abierta .guia-btn i{transform:rotate(180deg)}
-  .guia-flecha{flex:none; width:40px; height:40px; border:0; background:none; font:700 20px/1 var(--f-ui); color:var(--negro); cursor:pointer}
-  .guia-flecha:disabled{color:var(--linea); cursor:default}
-  .guia ol{display:none; padding:4px 18px 14px}
-  .guia.abierta ol{display:block}
-}
-.parte{scroll-margin-top:72px}
-@media (prefers-reduced-motion:reduce){.guia{transition:none}}
-</style>
-<script>
-(function(){
-  var links=[].slice.call(document.querySelectorAll('.indice ol a'));
-  if(!links.length) return;
-  var items=links.map(function(a,i){return {id:a.getAttribute('href').slice(1), txt:a.textContent, n:i+1}});
-  var nav=document.createElement('nav'); nav.className='guia'; nav.setAttribute('aria-label','Capítulos de este desafío');
-  nav.innerHTML='<div class="guia-fila"><button class="guia-flecha" data-d="-1" aria-label="Capítulo anterior">‹</button><button class="guia-btn" aria-expanded="false"><b></b><span></span><i>▾</i></button><button class="guia-flecha" data-d="1" aria-label="Capítulo siguiente">›</button></div><p class="g-tit">En este desafío</p><ol>'+
-    items.map(function(it){return '<li><a href="#'+it.id+'"><b>'+it.n+'</b>'+it.txt+'</a></li>'}).join('')+'</ol>';
-  document.body.appendChild(nav);
-  var as=[].slice.call(nav.querySelectorAll('ol a')), btn=nav.querySelector('.guia-btn'), actual=0;
-  function ir(i){var el=document.getElementById(items[i].id); if(el) el.scrollIntoView({behavior: matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'}); nav.classList.remove('abierta'); btn.setAttribute('aria-expanded','false');}
-  as.forEach(function(a,i){a.addEventListener('click',function(e){e.preventDefault(); ir(i);})});
-  btn.addEventListener('click',function(){var ab=nav.classList.toggle('abierta'); btn.setAttribute('aria-expanded',ab)});
-  [].forEach.call(nav.querySelectorAll('.guia-flecha'),function(f){f.addEventListener('click',function(){var j=actual+ +f.dataset.d; if(j>=0&&j<items.length) ir(j);})});
-  var indice=document.querySelector('.indice');
-  function marcar(){
-    var y=innerHeight*0.3, k=0;
-    items.forEach(function(it,i){var el=document.getElementById(it.id); if(el && el.getBoundingClientRect().top<=y) k=i;});
-    actual=k;
-    as.forEach(function(a,i){a.classList.toggle('activo',i===k); if(i===k) a.setAttribute('aria-current','true'); else a.removeAttribute('aria-current');});
-    btn.querySelector('b').textContent=items[k].n; btn.querySelector('span').textContent=items[k].txt;
-    var fl=nav.querySelectorAll('.guia-flecha'); fl[0].disabled=k===0; fl[1].disabled=k===items.length-1;
-    var r=indice.getBoundingClientRect(); var notas=document.getElementById('notas');
-    var fin=notas && notas.getBoundingClientRect().top<innerHeight*0.5;
-    var mg=document.querySelector('.migas'); nav.style.setProperty('--guia-top', (mg ? Math.max(0, Math.round(mg.getBoundingClientRect().bottom)) : 0)+'px');
-    var movil=matchMedia('(max-width:1179px)').matches; /* en móvil la barra se ve desde el inicio */
-    nav.classList.toggle('ver', (movil || r.bottom<0) && !fin);
-    if(!nav.classList.contains('ver')) nav.classList.remove('abierta');
-  }
-  addEventListener('scroll',marcar,{passive:true}); addEventListener('resize',marcar); marcar();
-})();
-</script>
+<script src="../js/desafio.js?v=1"></script>
 <script src="../js/datos/areas.js?v=46"></script>
 <script src="../js/menu.js?v=5" data-base="../"></script>
 </body>

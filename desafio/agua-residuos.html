@@ -7,271 +7,78 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@500;600;700;800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
-<style>
-:root{--coral:#F0503A; --oscuro:#123F2B; --negro:#151515; --crema:#FBF6EC; --lila:#B8A4F2; --helecho:#70B865; --gris:#5b5750; --coral-txt:#B8321D; --linea:#e4dccb;
-  --f-ui:'Archivo',system-ui,sans-serif; --f-texto:'Source Serif 4',Georgia,serif}
-*{box-sizing:border-box}
-body{margin:0; background:var(--crema); color:var(--negro); font:400 20px/1.65 var(--f-texto); -webkit-font-smoothing:antialiased}
-a{color:inherit}
-.barra{display:flex; align-items:center; justify-content:space-between; padding:18px clamp(20px,4vw,48px); border-bottom:1px solid var(--linea)}
-.marca{font:400 24px/1 'Anton',sans-serif; color:var(--coral); letter-spacing:.02em; text-transform:uppercase; text-decoration:none}
-.nav{display:flex; gap:24px; font:600 15px/1 var(--f-ui)}
-.nav a{text-decoration:none}
-.col{max-width:680px; margin:0 auto; padding:0 22px}
-.cab{padding-top:clamp(48px,7vw,96px); padding-bottom:36px}
-.ruta{font:600 14px/1.4 var(--f-ui); color:var(--gris); margin:0 0 22px}
-.ruta a{text-decoration:none; color:var(--oscuro)}
-h1{font:800 clamp(38px,5.2vw,60px)/1.05 var(--f-ui); letter-spacing:-.025em; margin:0 0 26px; text-wrap:balance}
-.ir{margin:4px 0 14px}
-.ir a{display:inline-flex; align-items:center; gap:18px; padding:10px 10px 10px 24px; background:var(--coral); color:var(--negro); border-radius:999px; text-decoration:none; transition:transform .25s cubic-bezier(.16,1,.3,1), background .2s}
-.ir-txt{display:flex; flex-direction:column; line-height:1.15}
-.ir-txt em{font:italic 400 17px/1.15 var(--f-texto)}
-.ir-txt b{font:800 19px/1.15 var(--f-ui); letter-spacing:-.01em}
-.ir-flecha{display:grid; place-items:center; width:46px; height:46px; border-radius:50%; background:var(--negro); color:#fff; flex:none; transition:transform .25s cubic-bezier(.16,1,.3,1)}
-.ir-flecha svg{width:20px; height:20px; fill:none; stroke:currentColor; stroke-width:2.2; stroke-linecap:round; stroke-linejoin:round}
-.ir a:hover{transform:translateY(-2px); background:#F26A55}
-.ir a:hover .ir-flecha{transform:translateY(3px)}
-.ir a:focus-visible{outline:3px solid var(--negro); outline-offset:3px}
-@media (prefers-reduced-motion:reduce){.ir a,.ir-flecha{transition:none}}
-.entrada{font:400 clamp(21px,2vw,24px)/1.5 var(--f-texto); color:#2b2824; margin:0 0 28px}
-.meta{font:500 14px/1.5 var(--f-ui); color:var(--gris); margin:0; padding-top:18px; border-top:1px solid var(--linea)}
-figure.foto{margin:0 auto 12px; max-width:1100px; padding:0 22px}
-figure.foto img{width:100%; aspect-ratio:16/8; object-fit:cover; display:block}
-figure.foto figcaption{font:500 14px/1.5 var(--f-ui); color:var(--gris); margin-top:10px}
-.indice{margin:56px 0 8px; padding:22px 0; border-top:2px solid var(--negro); border-bottom:1px solid var(--linea); font:600 16px/1.5 var(--f-ui)}
-.indice p{margin:0 0 10px; font:italic 400 18px/1.2 var(--f-texto); color:var(--gris)}
-.indice ol{margin:0; padding-left:22px}
-.indice a{text-decoration:none}
-.indice a:hover{text-decoration:underline}
-section.parte{padding-top:64px}
-h2{font:700 clamp(27px,3vw,34px)/1.15 var(--f-ui); letter-spacing:-.02em; margin:0 0 22px; text-wrap:balance}
-h2:has(.n){display:flex; align-items:center; gap:.42em; font-size:clamp(30px,3.6vw,42px); line-height:1.08}
-h2 .n{flex:none; font:400 1.5em/1 'Anton',Impact,sans-serif; color:var(--coral); letter-spacing:0; padding-right:.36em; border-right:3px solid currentColor}
-h3{font:700 21px/1.3 var(--f-ui); letter-spacing:-.01em; margin:40px 0 10px}
-p{margin:0 0 22px}
-sup a{font:700 12px/1 var(--f-ui); color:var(--coral-txt); text-decoration:none; padding:0 1px}
-.grafico{margin:34px 0 34px; padding:24px 0; border-top:1px solid var(--linea); border-bottom:1px solid var(--linea)}
-.grafico h3{font:700 16px/1.35 var(--f-ui); margin:0 0 18px}
-.barras{display:grid; grid-template-columns:repeat(4,1fr); gap:18px; align-items:end; height:210px}
-.barras div{display:flex; flex-direction:column; justify-content:flex-end; height:calc(100% - 78px)}
-.barras span{display:block; flex:none; background:var(--coral); opacity:.45}
-.barras div:last-child span{opacity:1}
-.barras.tres{grid-template-columns:repeat(3,1fr); max-width:560px}
-.barras.dos{grid-template-columns:repeat(2,1fr); max-width:460px}
-.barras b{font:700 26px/1 var(--f-ui); margin-bottom:8px}
-.barras i{font:500 14px/1.25 var(--f-ui); font-style:normal; color:var(--gris); margin-top:8px; height:2.5em; flex:none}
-.grafico small{display:block; font:500 13px/1.45 var(--f-ui); color:var(--gris); margin-top:16px}
-blockquote{margin:40px 0; padding:0 0 0 24px; border-left:3px solid var(--coral)}
-blockquote p{font:400 italic 24px/1.45 var(--f-texto); margin:0 0 12px}
-blockquote footer{font:500 14px/1.45 var(--f-ui); color:var(--gris)}
-.tuyo{background:var(--oscuro); color:#fff; margin-top:72px; padding:clamp(56px,7vw,88px) 0}
-.tuyo h2 .n{color:var(--helecho)}
-.tuyo p{color:#eef2ee}
-.tuyo blockquote{border-left-color:var(--helecho)}
-.tuyo blockquote p{color:#fff}
-.tuyo blockquote footer{color:#fff}
-.tuyo sup a{color:var(--helecho)}
-.preguntas{list-style:none; margin:40px 0 0; padding:0; border-top:1px solid rgba(255,255,255,.2)}
-.preguntas li{font:600 clamp(22px,2.4vw,27px)/1.35 var(--f-ui); letter-spacing:-.01em; padding:22px 0; border-bottom:1px solid rgba(255,255,255,.2)}
-.circulos{margin-top:8px}
-.circulos{position:relative}
-.circulos{--col:64px}
-.circulo{position:relative; display:grid; grid-template-columns:var(--col) 1fr; column-gap:22px; padding:0 0 40px}
-.circulo>*{grid-column:2}
-.circulo::before{content:""; grid-column:1; grid-row:1 / span 9; justify-self:center; align-self:start; margin-top:2px; width:var(--d,16px); height:var(--d,16px); border-radius:50%; border:2px solid var(--coral); background:var(--crema); position:relative; z-index:1}
-.circulo:not(:last-child)::after{content:""; position:absolute; left:calc(var(--col) / 2 - 1px); top:calc(var(--d,16px) + 4px); bottom:0; width:2px; background:var(--linea)}
-.circulo:nth-child(1){--d:14px}.circulo:nth-child(2){--d:22px}.circulo:nth-child(3){--d:30px}.circulo:nth-child(4){--d:38px}.circulo:nth-child(5){--d:46px}.circulo:nth-child(6){--d:54px}.circulo:nth-child(n+7){--d:60px}
-.circulo:last-child::before{background:var(--coral)}
-@media (max-width:600px){.circulos{--col:40px}.circulo{column-gap:12px}.circulo:nth-child(n+4){--d:34px}}
-.circulo .donde{font:italic 400 18px/1.2 var(--f-texto); color:var(--coral-txt); margin:0 0 6px}
-.circulo h3{margin:0 0 10px; font-size:24px}
-.circulo p:last-child{margin-bottom:0}
-.org{display:flex; gap:10px; flex-wrap:wrap; margin-top:16px}
-.org a{font:600 15px/1 var(--f-ui); border:1.5px solid var(--negro); border-radius:999px; padding:10px 16px; text-decoration:none}
-.nosabe{background:#f3ecdd; padding:30px 28px; margin-top:28px}
-.nosabe p:last-child{margin:0}
-.profundizar{margin-top:72px}
-.profundizar h3.sub{font:italic 400 22px/1.2 var(--f-texto); color:var(--negro); margin:44px 0 4px; padding-bottom:10px; border-bottom:1px solid var(--linea)}
-.recurso{padding:24px 0; border-bottom:1px solid var(--linea)}
-.recurso:first-of-type{border-top:2px solid var(--negro)}
-.recurso .tipo{font:600 14px/1.4 var(--f-ui); color:var(--gris); margin:0 0 6px}
-.recurso h3{font:700 20px/1.3 var(--f-ui); letter-spacing:-.01em; margin:0 0 4px}
-.recurso h3 a{text-decoration:none} .recurso h3 a:hover{text-decoration:underline}
-.recurso .autor{font:500 15px/1.4 var(--f-ui); margin:0 0 10px}
-.recurso p.r{font-size:18px; margin:0}
-.orgs{margin-top:20px; display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px}
-.orgs a{display:flex; flex-direction:column; gap:12px; padding:22px 22px 20px; background:#fff; border:1px solid var(--linea); border-top:3px solid var(--oscuro); text-decoration:none; color:inherit; transition:border-color .2s}
-.orgs img{width:48px; height:48px; border-radius:50%; background:#fff; border:1px solid var(--linea); padding:9px; flex:none}
-.orgs a>div{display:flex; flex-direction:column; flex:1}
-.orgs h3{font:700 19px/1.25 var(--f-ui); margin:0 0 6px}
-.orgs p{font-size:17px; line-height:1.45; margin:0 0 14px; flex:1}
-.orgs span{font:600 14px/1 var(--f-ui); color:var(--coral-txt)}
-.orgs a:hover{border-top-color:var(--coral)}
-.orgs a:hover h4{text-decoration:underline}
-.orgs a:focus-visible{outline:3px solid var(--coral); outline-offset:2px}
-@media (max-width:560px){.orgs{grid-template-columns:1fr}}
-.buscar-orgs{display:flex; align-items:center; justify-content:space-between; gap:18px; margin-top:16px; padding:22px 24px; background:var(--oscuro); color:#fff; text-decoration:none}
-.buscar-orgs b{display:block; font:700 20px/1.25 var(--f-ui); margin-bottom:4px}
-.buscar-orgs span{display:block; font:500 16px/1.4 var(--f-ui); color:#d9e6dc}
-.buscar-orgs i{font:700 26px/1 var(--f-ui); font-style:normal; flex:none}
-.buscar-orgs:hover b{text-decoration:underline}
-.buscar-orgs:focus-visible{outline:3px solid var(--coral); outline-offset:2px}
-
-.video{position:relative; aspect-ratio:16/9; background:#000; margin:0 0 16px}
-.video iframe{position:absolute; inset:0; width:100%; height:100%; border:0}
-.recurso.lectura{display:flex; gap:20px; align-items:flex-start}
-.mini{flex:none; width:120px; height:90px; object-fit:cover; border:1px solid var(--linea); background:#fff; display:block}
-.mini.tipo-txt{display:flex; flex-direction:column; justify-content:space-between; padding:10px; font:700 13px/1.2 var(--f-ui); color:#fff; text-decoration:none}
-.mini.tipo-txt small{font:600 11px/1.2 var(--f-ui); opacity:.85}
-@media (max-width:640px){.mini{width:88px; height:68px}}
-.ayuda{font:500 16px/1.5 var(--f-ui); border-top:2px solid var(--negro); padding-top:20px; margin-top:64px}
-.ayuda b{font-weight:700}
-.ayuda p{margin:0 0 8px}
-.notas{font:400 15px/1.55 var(--f-ui); color:#3a3631; margin-top:56px; padding:28px 0 96px; border-top:1px solid var(--linea)}
-.notas h2{font-size:20px; margin-bottom:16px}
-.notas ol{padding-left:22px; margin:0}
-.notas li{margin-bottom:8px}
-@media (max-width:640px){body{font-size:18px} .nav{gap:16px; font-size:14px} .nav .nb{display:none} .barra{flex-wrap:wrap; row-gap:12px} .nav{width:100%; justify-content:space-between} figure.foto{padding:0} figure.foto figcaption{padding:0 22px} .barras{height:180px; margin-bottom:40px}}
-
-.relacionados{margin:56px 0 0; padding:22px 0 18px; border-top:2px solid var(--negro)}
-.relacionados+.indice{margin-top:28px}
-.relacionados p{margin:0 0 10px; font:italic 400 18px/1.2 var(--f-texto); color:var(--gris)}
-.relacionados ul{list-style:none; margin:0; padding:0; columns:2; column-gap:28px}
-.relacionados li{font:600 16px/1.35 var(--f-ui); padding:5px 0; break-inside:avoid}
-.relacionados a{text-decoration:none}
-.relacionados a:hover{text-decoration:underline}
-.relacionados small{font:500 13px/1 var(--f-ui); color:var(--gris)}
-@media (max-width:560px){.relacionados ul{columns:1}}
-.migas{position:sticky; top:0; z-index:40; background:rgba(251,246,236,.95); -webkit-backdrop-filter:blur(10px); backdrop-filter:blur(10px); border-bottom:1px solid var(--linea); padding:11px clamp(20px,4vw,48px)}
-.migas ol{list-style:none; margin:0; padding:0; display:flex; align-items:center; gap:8px; font:600 14px/1.3 var(--f-ui); color:var(--gris); white-space:nowrap; overflow:hidden}
-.migas li{display:flex; align-items:center; gap:8px; min-width:0}
-.migas li:not([aria-current]){flex:none}
-.migas li+li::before{content:"›"; color:var(--coral); font-weight:700}
-.migas a{color:var(--gris); text-decoration:none}
-.migas a:hover{color:var(--negro); text-decoration:underline; text-underline-offset:3px}
-.migas [aria-current]{color:var(--negro); overflow:hidden; text-overflow:ellipsis}
-.migas [aria-current] span{overflow:hidden; text-overflow:ellipsis}
-.circulo{scroll-margin-top:64px}
-.nav a{white-space:nowrap}
-@media (max-width:760px){.nav{overflow-x:auto; scrollbar-width:none; gap:18px}.nav::-webkit-scrollbar{display:none}}
-.puerta{margin:30px 0 34px; padding:20px 22px; background:#f3ecdd; border-left:4px solid var(--coral)}
-.puerta p{font:500 17px/1.5 var(--f-ui); margin:0 0 10px}
-.puerta a{font:700 16px/1.3 var(--f-ui); color:var(--coral-txt); text-underline-offset:3px}
-.puerta a i{font-style:normal}
-.puerta a:hover{color:var(--negro)}
-.puerta a[data-prep] i::after{content:"  En preparación"; font:500 13px/1 var(--f-ui); color:var(--gris)}
-</style>
+<link rel="stylesheet" href="../css/desafio.css?v=4">
 </head>
 <body>
 <header class="barra"><a class="marca" href="../#/">Minga Social</a><nav class="nav"><a href="../#/temas">Causas</a><a href="../que-puedo-hacer.html">¿Qué puedo hacer?</a><a href="../#/noticias">Noticias</a><a href="../organizaciones.html">Organizaciones</a><a href="../#/minga">¿Qué es una minga?</a><a class="nb" href="../#/buscar">Buscar</a></nav></header>
-<nav class="migas" aria-label="Estás en"><ol><li><a href="../#/temas">Causas</a></li><li><a href="../#/area/ambiente">Medio ambiente y animales</a></li><li aria-current="page"><span>Agua y residuos</span></li></ol></nav>
-<main>
-<div class="col cab">
-  <h1>Agua y residuos</h1>
-  <p class="entrada">Termina el almuerzo y todo va a la misma bolsa: las cáscaras, el pan de ayer, el frasco vacío. Cada persona genera más de un kilo de basura al día en Chile. Cerca del 58% de los residuos municipales son restos orgánicos, y menos del 1% de ellos se aprovecha. Con el agua también hay una distancia grande: mientras cada persona usa en promedio unos 170 litros al día, unos 490 mil hogares viven sin conexión a la red pública.</p>
-  <p class="entrada">Mucho de esto se decide en la cocina, en el baño y en la sala de basura. A veces basta con mover un contenedor. En un edificio de Canadá pusieron el de los restos de comida en cada piso, y no solo en el primero. Lo que se separó para compost aumentó un 70%. Quien lo proponga puede ser una arrendataria, el conserje o alguien de tu oficina. ¿Cuántos pasos hay desde tu cocina hasta el lugar donde podrías reciclar?</p>
-  <p class="ir"><a href="#p3"><span class="ir-txt"><em>Esto me importa.</em><b>¿Qué puedo hacer?</b></span><span class="ir-flecha" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 5v14M6 13l6 6 6-6"/></svg></span></a></p>
+
+<main class="dos-puertas" data-color="helecho">
+<div class="poster"><img src="https://images.unsplash.com/photo-1616680214084-22670de1bc82?w=1800&q=72&auto=format&fit=crop" style="object-position:50% 45%" alt="Un grupo de voluntarios con polera celeste y bolsas blancas se prepara para limpiar una playa">
+  <div class="w">
+    <nav class="migas" aria-label="Estás en"><ol><li><a href="../#/temas">Causas</a></li><li><a href="../#/area/ambiente">Medio ambiente y animales</a></li><li aria-current="page"><span>Agua y residuos</span></li></ol></nav>
+    <h1>Agua y residuos</h1>
+  </div>
 </div>
-<figure class="foto"><img src="https://images.unsplash.com/photo-1616680214084-22670de1bc82?w=1800&q=72&auto=format&fit=crop" style="object-position:50% 45%" alt="Un grupo de voluntarios con polera celeste y bolsas blancas se prepara para limpiar una playa"><figcaption>Cerca del 58% de los residuos municipales de Chile son restos orgánicos, y menos del 1% de ellos se aprovecha.</figcaption></figure>
-<div class="col">
-  <nav class="relacionados" aria-label="Desafíos relacionados"><p>Desafíos relacionados</p><ul><li><a href="alimentacion.html">Alimentación y actividad física</a></li><li><a href="emprendedores.html">Emprendedores</a></li><li><a href="calle-vivienda.html">Vivienda y situación de calle</a></li><li><a href="seguridad-barrio.html">Seguridad en el barrio</a></li><li><a href="fin-de-mes.html">Llegar a fin de mes</a></li><li><a href="incendios.html">Incendios, emergencias y primeros auxilios</a></li><li><a href="animales.html">Animales abandonados</a></li></ul></nav>
-  <nav class="indice" aria-label="En este desafío"><p>En este desafío</p><ol>
-    <li><a href="#p1">Lo que está pasando</a></li>
-    <li><a href="#p2">Por qué también es asunto tuyo</a></li>
-    <li><a href="#p3">Cómo hacerse cargo</a></li>
-    <li><a href="#p7">Organizaciones que trabajan en esto</a></li>
-    <li><a href="#p4">Lo que muestra la evidencia</a></li>
-    <li><a href="#p5">Lo que todavía no sabemos</a></li>
-    <li><a href="#p6">Para profundizar</a></li>
-  </ol></nav>
-  <section class="parte" id="p1">
-    <h2><span class="n">1</span>Lo que está pasando</h2>
-    <p>El agua llega cuando se abre la llave y la basura desaparece cuando pasa el camión. Por eso cuesta ver de dónde viene una y adónde va la otra. Pero las dos recorren un camino largo, y ese camino empieza a notarse: ríos con menos agua, rellenos sanitarios que se llenan, sitios eriazos que se convierten en basurales.</p>
-    <p>Son temas grandes, y una casa sola no los resuelve. Aun así, buena parte del agua potable y de la basura pasa por las casas. Lo que se hace ahí todos los días, repetido por muchos, pesa.</p>
-    <h3>Cuidar el agua en la casa</h3>
-    <p>Según la Superintendencia de Servicios Sanitarios, cada persona usa en promedio 170 litros de agua potable al día en Chile.<sup><a href="#n1">1</a></sup> Otra estimación habla de 172 litros, contra 128 en Europa.<sup><a href="#n2">2</a></sup> El promedio esconde diferencias grandes: en algunas comunas de Santiago se superan los 600 litros por persona y en otras no se llega a 100.<sup><a href="#n3">3</a></sup> En la Región Metropolitana, el 84,5% del agua potable se usa en las casas.<sup><a href="#n4">4</a></sup></p>
-    <div class="grafico" role="img" aria-label="Litros de agua potable que usa cada persona al día. Europa, 128 litros. Chile, 172 litros.">
-      <h3>Litros de agua por persona al día</h3>
-      <div class="barras">
-        <div><b>128</b><span style="height:63%"></span><i>Europa</i></div>
-        <div><b>172</b><span style="height:85%"></span><i>Chile</i></div>
-      </div>
-      <small>Consumo promedio de agua potable. Fuente: La Tercera, con datos de una especialista en eficiencia hídrica.<sup><a href="#n5">5</a></sup></small>
+
+<div class="w trio">
+  <div class="resumen">
+    <p class="entrada">Termina el almuerzo y todo va a la misma bolsa: las cáscaras, el pan de ayer, el frasco vacío. Cada persona genera más de un kilo de basura al día en Chile. Cerca del 58% de los residuos municipales son restos orgánicos, y menos del 1% de ellos se aprovecha. Con el agua también hay una distancia grande: mientras cada persona usa en promedio unos 170 litros al día, unos 490 mil hogares viven sin conexión a la red pública.</p>
+    <p class="entrada">Mucho de esto se decide en la cocina, en el baño y en la sala de basura. A veces basta con mover un contenedor. En un edificio de Canadá pusieron el de los restos de comida en cada piso, y no solo en el primero. Lo que se separó para compost aumentó un 70%. Quien lo proponga puede ser una arrendataria, el conserje o alguien de tu oficina. ¿Cuántos pasos hay desde tu cocina hasta el lugar donde podrías reciclar?</p>
+    <p class="ir"><a href="#p3"><span class="ir-txt"><em>Esto me importa.</em><b>¿Qué puedo hacer?</b></span><span class="ir-flecha" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 5v14M6 13l6 6 6-6"/></svg></span></a></p>
+  </div>
+  <section class="parte tuyo" id="p2">
+    <h2>Por qué también es asunto tuyo</h2>
+    <div class="col">
+    <p>El agua con que lavaste el plato esta mañana venía de un río o de un pozo que comparten millones de personas. Lo que dejes correr hoy no estará para otro mañana, aunque ese otro viva lejos y nunca sepas quién es. Con la basura pasa al revés: tú dejas de verla, y alguien empieza a vivir cerca de ella. Cada bolsa va a dar a un lugar, y ese lugar siempre es el barrio de una familia. Así estamos unidos, por cañerías y caminos que casi no miramos. Eso también es una buena noticia, porque lo que haces en tu cocina llega más lejos de lo que parece. Si separas las cáscaras, alguien tendrá tierra para su huerto. Si arreglas la tetera, tu hijo aprende que las cosas se cuidan. Y si recoges lo que otro dejó en la plaza, el que viene detrás la encontrará limpia y quizás la deje igual. Nadie tiene que hacerlo todo. Hace falta que muchos hagan una parte, y la tuya empieza en un lugar que conoces bien.</p>
     </div>
-    <p>Mucha de esa agua se pierde sin que nadie la aproveche. Un estanque de baño que filtra puede botar hasta 200 mil litros en un año, y una llave que gotea, unos 10 mil.<sup><a href="#n6">6</a></sup> En una ducha de cinco minutos se van cerca de 100 litros.<sup><a href="#n7">7</a></sup> Cerrar la llave mientras te jabonas o te cepillas los dientes no pide comprar nada. La pieza de goma que cierra el estanque es la causa más común de esas filtraciones, y cambiarla es sencillo.<sup><a href="#n8">8</a></sup> Para saber si filtra, se echan unas gotas de colorante en el estanque y se espera: si el color aparece en la taza sin tirar la cadena, hay una fuga.<sup><a href="#n9">9</a></sup></p>
-    <p>El agua también depende del clima. Bajo Santiago, el agua subterránea baja cerca de un metro al año.<sup><a href="#n10">10</a></sup> Un invierno lluvioso puede llenar parte de los embalses, pero los científicos advierten que no compensa el déficit acumulado durante muchos años.<sup><a href="#n11">11</a></sup> Por eso sirve cuidar cada litro también cuando llueve.</p>
-    <p>Hay familias para las que el agua segura no es algo de todos los días. El Censo 2024 contó 492.693 hogares sin conexión a la red pública: unos sacan agua de un pozo, otros de un río o una vertiente, y 131.141 la reciben de un camión aljibe. En la Región de Los Ríos, casi uno de cada cinco hogares está fuera de la red.<sup><a href="#n12">12</a></sup> Esto pasa sobre todo en el campo: en el censo anterior, la falta de agua por red alcanzaba al 47,2% de la población rural.<sup><a href="#n13">13</a></sup> Beber agua contaminada puede transmitir diarrea y otras enfermedades.<sup><a href="#n14">14</a></sup></p>
-    <aside class="puerta"><p>En los campamentos y en las viviendas más precarias, lavar, cocinar y bañar a una guagua depende muchas veces de un bidón.</p><a href="calle-vivienda.html" data-desafio="calle-vivienda">Ver Vivienda y situación de calle <i aria-hidden="true">›</i></a></aside>
-    <h3>Reciclar y compostar</h3>
-    <p>En 2023 los hogares chilenos generaron cerca de ocho millones de toneladas de basura: 1,09 kilos por persona al día.<sup><a href="#n15">15</a></sup> De eso se recuperó menos del 2%.<sup><a href="#n16">16</a></sup> En 2017 la proporción era parecida, de 1,8%, cuando el promedio de los países de la OCDE pasaba del 30%.<sup><a href="#n17">17</a></sup> Las ganas de reciclar, en cambio, han crecido mucho. En 2009 el 20% de las personas decía que reciclaba, y en 2026 lo dijo el 53%.<sup><a href="#n18">18</a></sup></p>
-    <p>La costumbre es más frecuente entre las personas mayores. Recicla el 67% de quienes tienen 58 años o más y el 40% de los más jóvenes.<sup><a href="#n19">19</a></sup> Otra encuesta, que preguntó por la frecuencia, encontró que solo el 29% recicla todos los días o todas las semanas. Lo que más les dificulta hacerlo es no tener un lugar cerca, según el 34%.<sup><a href="#n20">20</a></sup> Entre quienes viven en un departamento, el 44% recicla con esa frecuencia. En las casas que no están en condominio, el 24%.<sup><a href="#n21">21</a></sup></p>
-    <p>También se pierde material en el camino. Si un envase va con restos de comida, puede echar a perder a los demás. Por eso se entrega limpio y seco. Y cuando las cáscaras van dentro de una bolsa plástica, ya no sirven para hacer compost.<sup><a href="#n22">22</a></sup></p>
-    <p>La parte más grande de la basura es orgánica. Cerca del 58% de los residuos municipales son orgánicos, y menos del 1% de ellos se aprovecha.<sup><a href="#n23">23</a></sup> Enterrados en un relleno, se descomponen sin aire y producen metano, un gas que calienta el planeta.<sup><a href="#n24">24</a></sup> En una compostera se transforman en tierra para las plantas. Una de cada cuatro personas ya composta en su casa, en una compostera del barrio o con un servicio que retira los restos. Otra mitad dice que le gustaría hacerlo.<sup><a href="#n25">25</a></sup> A muchos los frenan la falta de espacio (48%) y no saber cómo se hace (40%).<sup><a href="#n26">26</a></sup></p>
-    <div class="grafico" role="img" aria-label="Personas según su relación con el compostaje. Ya composta, 25%. No le interesa, 25%. No composta, pero le gustaría, 50%.">
-      <h3>¿Compostas en tu casa?</h3>
-      <div class="barras">
-        <div><b>25%</b><span style="height:43%"></span><i>Sí</i></div>
-        <div><b>25%</b><span style="height:43%"></span><i>No le interesa</i></div>
-        <div><b>50%</b><span style="height:86%"></span><i>Le gustaría</i></div>
-      </div>
-      <small>Encuesta nacional, marzo de 2026. Fuente: Fundación Chile y NielsenIQ.<sup><a href="#n27">27</a></sup></small>
-    </div>
-    <p>Antes del compost está la comida que se podía comer. Una estimación calcula que en cada hogar chileno se botan 88 kilos de comida por persona al año, sobre todo pan, verduras y frutas.<sup><a href="#n28">28</a></sup> En una encuesta a 600 personas, el 92% reconoció que en su casa se desperdicia comida, y a casi todas les molesta que pase. La mitad dijo que compra de más y el 43%, que cocina de más.<sup><a href="#n29">29</a></sup></p>
-    <aside class="puerta"><p>Planificar las comidas de la semana ayuda a comer mejor y también a botar menos.</p><a href="alimentacion.html" data-desafio="alimentacion">Ver Alimentación y actividad física <i aria-hidden="true">›</i></a></aside>
-    <h3>Reparar y reutilizar</h3>
-    <p>El 56% de las personas dice que intenta arreglar sus cosas antes de comprar otras nuevas.<sup><a href="#n30">30</a></sup> No siempre resulta. A veces falta el repuesto, a veces falta quien sepa. En diez años, los residuos de aparatos eléctricos y electrónicos se duplicaron en Chile: de 3,9 kilos por persona en 2009 a 7,9 en 2019. Solo el 3,4% de ellos recibe tratamiento en el país.<sup><a href="#n31">31</a></sup></p>
-    <p>Con la ropa pasa algo parecido. Un estudio de la Universidad Central calculó que Chile importa 5,46 kilos de ropa usada por persona al año, la tercera cantidad más alta del mundo. Una parte vuelve a usarse. Otra termina en el desierto, cerca de Alto Hospicio.<sup><a href="#n32">32</a></sup> Comprar en una feria de segunda mano ayuda cuando reemplaza una compra nueva, no cuando se suma a ella.</p>
-    <p>En varias comunas ya hay encuentros para arreglar en vez de botar. En Independencia se invitó a los vecinos a llevar textiles, objetos tecnológicos y bicicletas para aprender juntos a repararlos.<sup><a href="#n33">33</a></sup> En Peñalolén se convocó a una jornada gratuita de reparación de ropa y aparatos.<sup><a href="#n34">34</a></sup> La Fundación Reparemos reúne a voluntarios que enseñan a arreglar cosas en encuentros de barrio.<sup><a href="#n35">35</a></sup> El saber que hace falta muchas veces está cerca: una abuela que zurce, un vecino que abre radios desde niño.</p>
-    <aside class="puerta"><p>Quien arregla ropa, muebles o artefactos en tu comuna también es alguien que vive de su oficio.</p><a href="emprendedores.html" data-desafio="emprendedores">Ver Emprendedores <i aria-hidden="true">›</i></a></aside>
-    <h3>La basura del barrio</h3>
-    <p>Un microbasural suele empezar con un colchón o una bolsa de escombros en una esquina que nadie usa. Después alguien deja otra. En 2023 se contaban 3.941 en 299 comunas, y la Región Metropolitana reunía 1.307.<sup><a href="#n36">36</a></sup> En la comuna de Santiago, los propios vecinos mapearon al menos 183.<sup><a href="#n37">37</a></sup> No toda esa basura viene de quienes viven al lado.</p>
-    <p>Tampoco está repartida por igual. En Chile no encontramos un conteo de microbasurales según ingresos, pero hay investigaciones locales. Una memoria de la Universidad de Chile estudió sitios de desechos ilegales en Lampa y concluye que los sectores más vulnerables son los principales afectados por ellos.<sup><a href="#n38">38</a></sup> Quienes viven cerca soportan el olor, el humo de las quemas y la pérdida de una plaza o de un lugar para jugar.</p>
-    <p>La basura chica también suma. En el verano de 2026 cerca de 500 voluntarios revisaron 60 playas de Chile, y en 46 de ellas encontraron colillas de cigarro, el residuo que más se repitió.<sup><a href="#n39">39</a></sup></p>
-    <p>El espacio para enterrar la basura es limitado. En 2025, el 20% de los residuos domiciliarios llegaba a rellenos que ya habían pasado su vida útil, y otro 21%, a lugares que debían cerrar en menos de cinco años. Cerca del 80% de lo que se bota se podría recuperar.<sup><a href="#n40">40</a></sup> Separar en la casa cambia ese destino. En La Pintana, un camión retira aparte los restos de comida desde las casas, y ahí se convierten en abono.<sup><a href="#n41">41</a></sup></p>
-    <aside class="puerta"><p>Una cuadra que se junta a limpiar un sitio abandonado también empieza a conocerse.</p><a href="seguridad-barrio.html" data-desafio="seguridad-barrio">Ver Seguridad en el barrio <i aria-hidden="true">›</i></a></aside>
   </section>
 </div>
-<section class="parte tuyo" id="p2">
-  <div class="col">
-    <h2><span class="n">2</span>Por qué también es asunto tuyo</h2>
-    <p>El agua con que lavaste el plato esta mañana venía de un río o de un pozo que comparten millones de personas. Lo que dejes correr hoy no estará para otro mañana, aunque ese otro viva lejos y nunca sepas quién es. Con la basura pasa al revés: tú dejas de verla, y alguien empieza a vivir cerca de ella. Cada bolsa va a dar a un lugar, y ese lugar siempre es el barrio de una familia. Así estamos unidos, por cañerías y caminos que casi no miramos. Eso también es una buena noticia, porque lo que haces en tu cocina llega más lejos de lo que parece. Si separas las cáscaras, alguien tendrá tierra para su huerto. Si arreglas la tetera, tu hijo aprende que las cosas se cuidan. Y si recoges lo que otro dejó en la plaza, el que viene detrás la encontrará limpia y quizás la deje igual. Nadie tiene que hacerlo todo. Hace falta que muchos hagan una parte, y la tuya empieza en un lugar que conoces bien.</p>
-  </div>
-</section>
-<div class="col">
-  <section class="parte" id="p3">
-    <h2><span class="n">3</span>Cómo hacerse cargo</h2>
-    <p>Son tres acciones. La primera parte hoy en tu cocina. La segunda te lleva a un taller, una feria o la casa de un vecino. La tercera cambia el lugar donde vives o trabajas, y hace que reciclar sea más fácil para todos los que pasan por ahí.</p>
+
+<nav class="puertas w" aria-label="Las dos partes de este desafío">
+  <a href="#p3"><b>Lo que puedes hacer tú</b><span>Tres acciones y las organizaciones que ya trabajan en esto. 4 minutos de lectura.</span></a>
+  <a href="#p1"><b>El desafío en profundidad</b><span>Lo que está pasando, la evidencia y dónde seguir leyendo. 10 minutos de lectura.</span></a>
+</nav>
+
+<div id="parte1">
+  <section class="parte w" id="p3">
+    <div class="cabeza"><h2>Cómo hacerse cargo</h2><div><p>Son tres acciones. La primera parte hoy en tu cocina. La segunda te lleva a un taller, una feria o la casa de un vecino. La tercera cambia el lugar donde vives o trabajas, y hace que reciclar sea más fácil para todos los que pasan por ahí.</p></div></div>
     <div class="circulos">
       <div class="circulo" id="hacer-1">
         <p class="donde">En tu cocina, desde esta semana</p>
         <h3>Hacer compost en tu casa y no botar comida</h3>
-        <p>Más de la mitad de la basura municipal son restos orgánicos, así que aquí una casa puede hacer un cambio importante. Un programa que entregó siete mil composteras y capacitación en 52 comunas de la Región Metropolitana estima que esos hogares redujeron su basura en cerca de un 38%.<sup><a href="#n42">42</a></sup></p>
-        <p><b>Parte por la comida que ya tienes.</b> Elige una noche a la semana para cocinar con lo que queda en el refrigerador. En dos experimentos con familias de Canadá y Estados Unidos, esa sola costumbre bajó el desperdicio entre un 27% y un 33% mientras duró la prueba.<sup><a href="#n43">43</a></sup> Haz la lista antes de comprar y deja adelante lo que vence primero.</p>
-        <p><b>Arma la compostera.</b> Ponla sobre tierra y protegida de la lluvia. Empieza con una capa de unos diez centímetros de hojas secas o cartón, y encima pon cáscaras y restos de verdura picados. Agrega la misma cantidad de material seco cada vez, y revuelve una vez por semana. Si huele mal o llegan moscas, le falta material seco.<sup><a href="#n44">44</a></sup></p>
-        <p><b>Si tienes poco espacio.</b> Las lombrices californianas trabajan en un cajón pequeño, también en un departamento.<sup><a href="#n45">45</a></sup> O pregunta en tu junta de vecinos por una compostera comunitaria. En el Gran Concepción, cinco juntas recibieron la suya junto con talleres.<sup><a href="#n46">46</a></sup></p>
+        <p>Más de la mitad de la basura municipal son restos orgánicos, así que aquí una casa puede hacer un cambio importante. Un programa que entregó siete mil composteras y capacitación en 52 comunas de la Región Metropolitana estima que esos hogares redujeron su basura en cerca de un 38%.<sup><a href="#n1">1</a></sup></p>
+        <details><summary>Cómo hacerlo, paso a paso</summary>
+        <p><b>Parte por la comida que ya tienes.</b> Elige una noche a la semana para cocinar con lo que queda en el refrigerador. En dos experimentos con familias de Canadá y Estados Unidos, esa sola costumbre bajó el desperdicio entre un 27% y un 33% mientras duró la prueba.<sup><a href="#n2">2</a></sup> Haz la lista antes de comprar y deja adelante lo que vence primero.</p>
+        <p><b>Arma la compostera.</b> Ponla sobre tierra y protegida de la lluvia. Empieza con una capa de unos diez centímetros de hojas secas o cartón, y encima pon cáscaras y restos de verdura picados. Agrega la misma cantidad de material seco cada vez, y revuelve una vez por semana. Si huele mal o llegan moscas, le falta material seco.<sup><a href="#n3">3</a></sup></p>
+        <p><b>Si tienes poco espacio.</b> Las lombrices californianas trabajan en un cajón pequeño, también en un departamento.<sup><a href="#n4">4</a></sup> O pregunta en tu junta de vecinos por una compostera comunitaria. En el Gran Concepción, cinco juntas recibieron la suya junto con talleres.<sup><a href="#n5">5</a></sup></p>
+        </details>
       </div>
       <div class="circulo" id="hacer-2">
         <p class="donde">Cuando algo se rompe o ya no te queda</p>
         <h3>Arreglar, reutilizar y comprar de segunda mano</h3>
-        <p>Sirve porque evita compras nuevas. Según un estudio británico, cuatro de cada cinco prendas reparadas reemplazan la compra de una nueva. Con la ropa de segunda mano ocurre en unas tres de cada cinco.<sup><a href="#n47">47</a></sup></p>
+        <p>Sirve porque evita compras nuevas. Según un estudio británico, cuatro de cada cinco prendas reparadas reemplazan la compra de una nueva. Con la ropa de segunda mano ocurre en unas tres de cada cinco.<sup><a href="#n6">6</a></sup></p>
+        <details><summary>Cómo hacerlo, paso a paso</summary>
         <p><b>Antes de comprar, prueba esto.</b> Revisa si tiene arreglo, si alguien te la presta o si está usada en buen estado. Espera unos días. Muchas veces el repuesto es una pieza pequeña.</p>
-        <p><b>Busca dónde aprender.</b> La Fundación Reparemos organiza encuentros abiertos y talleres gratuitos en los que voluntarios ayudan y enseñan a reparar.<sup><a href="#n48">48</a></sup> En Valparaíso, la Universidad Católica de esa ciudad hizo un taller para transformar prendas antiguas.<sup><a href="#n49">49</a></sup> Pregunta también en tu municipio.</p>
+        <p><b>Busca dónde aprender.</b> La Fundación Reparemos organiza encuentros abiertos y talleres gratuitos en los que voluntarios ayudan y enseñan a reparar.<sup><a href="#n7">7</a></sup> En Valparaíso, la Universidad Católica de esa ciudad hizo un taller para transformar prendas antiguas.<sup><a href="#n8">8</a></sup> Pregunta también en tu municipio.</p>
         <p><b>Arma una fecha en tu barrio.</b> Una mesa en la sede vecinal, dos personas que sepan coser o usar un destornillador y una hora de inicio alcanzan para la primera vez. Agrega un perchero para intercambiar ropa de niños, que queda chica casi nueva. Con los aparatos eléctricos, desenchufa antes de abrir y deja los microondas a un técnico.</p>
+        </details>
       </div>
       <div class="circulo" id="hacer-3">
         <p class="donde">Donde vives o trabajas, durante algunos meses</p>
         <h3>Proponer el reciclaje en tu edificio o tu trabajo</h3>
-        <p>Es la acción con mejor respaldo de las tres. En los edificios de Canadá donde se acercaron los contenedores a los departamentos, aumentó mucho lo que la gente separaba.<sup><a href="#n50">50</a></sup></p>
-        <p><b>Primero, averigua.</b> Mira qué se bota y pregunta en el municipio qué materiales retira y qué días. El Ministerio del Medio Ambiente tiene un mapa de puntos limpios.<sup><a href="#n51">51</a></sup></p>
+        <p>Es la acción con mejor respaldo de las tres. En los edificios de Canadá donde se acercaron los contenedores a los departamentos, aumentó mucho lo que la gente separaba.<sup><a href="#n9">9</a></sup></p>
+        <details><summary>Cómo hacerlo, paso a paso</summary>
+        <p><b>Primero, averigua.</b> Mira qué se bota y pregunta en el municipio qué materiales retira y qué días. El Ministerio del Medio Ambiente tiene un mapa de puntos limpios.<sup><a href="#n10">10</a></sup></p>
         <p><b>Lleva una propuesta corta.</b> Presenta en la asamblea o a tu jefatura una prueba de tres meses, con pocos materiales, un lugar y una persona encargada por turno. Es más fácil decir que sí a una prueba.</p>
-        <p><b>Ponlo cerca y a la vista.</b> Deja los contenedores donde la gente ya pasa, con dibujos de lo que va en cada uno. Todo debe llegar limpio y seco.<sup><a href="#n52">52</a></sup> Conversa antes con quienes hacen el aseo, porque su trabajo va a cambiar y saben qué funciona.</p>
+        <p><b>Ponlo cerca y a la vista.</b> Deja los contenedores donde la gente ya pasa, con dibujos de lo que va en cada uno. Todo debe llegar limpio y seco.<sup><a href="#n11">11</a></sup> Conversa antes con quienes hacen el aseo, porque su trabajo va a cambiar y saben qué funciona.</p>
         <p><b>Cuenta los resultados.</b> Anota cuántas bolsas salieron y publícalo en el ascensor o en el comedor. Si hay patio y entusiasmo, el paso siguiente puede ser una compostera compartida.</p>
+        </details>
       </div>
     </div>
   </section>
-  <section class="parte" id="p7">
-    <h2><span class="n">4</span>Organizaciones que trabajan en esto</h2>
-    <p>Hay personas que ya están trabajando en esto. Conoce lo que hacen y, si quieres hacer más, súmate.</p>
+
+  <section class="parte banda arena" id="p7"><div class="w">
+    <div class="cabeza"><h2>Organizaciones que trabajan en esto</h2><p>Hay personas que ya están trabajando en esto. Conoce lo que hacen y, si quieres hacer más, súmate.</p></div>
     <div class="orgs">
       <a href="https://fundacionbasura.org/"><img src="https://www.google.com/s2/favicons?domain=fundacionbasura.org&sz=64" alt=""><div><h3>Fundación Basura</h3><p>Enseña a reducir la basura y trabaja con ferias libres, colegios y vecinos.</p><span>fundacionbasura.org</span></div></a>
       <a href="https://reparemos.org/"><img src="https://www.google.com/s2/favicons?domain=reparemos.org&sz=64" alt=""><div><h3>Fundación Reparemos</h3><p>Reúne a voluntarios que ayudan y enseñan a arreglar objetos en encuentros abiertos.</p><span>reparemos.org</span></div></a>
@@ -284,101 +91,168 @@ blockquote footer{font:500 14px/1.45 var(--f-ui); color:var(--gris)}
       <a href="https://www.fashionrevolution.org/south-america/chile/"><img src="https://www.google.com/s2/favicons?domain=fashionrevolution.org&sz=64" alt=""><div><h3>Fashion Revolution Chile</h3><p>Promueve la producción local y una moda más sustentable.</p><span>fashionrevolution.org</span></div></a>
     </div>
     <a class="buscar-orgs" href="../organizaciones.html?area=ambiente&amp;desde=agua-residuos"><div><b>Busca organizaciones cerca de ti</b><span>Más de 17 mil organizaciones de todo Chile, por región, comuna y causa.</span></div><i aria-hidden="true">›</i></a>
+  </div></section>
+  <a class="sigue" href="#p1"><div class="w"><b>El desafío en profundidad</b><span>Lo que está pasando, la evidencia y dónde seguir leyendo. 10 minutos de lectura.</span></div></a>
+</div>
+
+<div id="parte2">
+  <section class="parte w" id="p1">
+    <h2>Lo que está pasando</h2>
+    <div class="fila uno"><div class="lee">
+    <p>El agua llega cuando se abre la llave y la basura desaparece cuando pasa el camión. Por eso cuesta ver de dónde viene una y adónde va la otra. Pero las dos recorren un camino largo, y ese camino empieza a notarse: ríos con menos agua, rellenos sanitarios que se llenan, sitios eriazos que se convierten en basurales.</p>
+    <p>Son temas grandes, y una casa sola no los resuelve. Aun así, buena parte del agua potable y de la basura pasa por las casas. Lo que se hace ahí todos los días, repetido por muchos, pesa.</p>
+    </div><div class="lado"><div class="cien" role="img" aria-label="53 de cada 100"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    <p class="cien-t">En 2026, el 53% de las personas dijo que reciclaba. En 2009 era el 20%.<sup><a href="#n12">12</a></sup></p></div></div>
+    <details class="cap"><summary><h3>Cuidar el agua en la casa</h3><p>En la Región Metropolitana, el 84,5% del agua potable se usa en las casas.</p><b>84,5%</b></summary>
+      <div class="fila"><div class="lee">
+        <p>Según la Superintendencia de Servicios Sanitarios, cada persona usa en promedio 170 litros de agua potable al día en Chile.<sup><a href="#n13">13</a></sup> Otra estimación habla de 172 litros, contra 128 en Europa.<sup><a href="#n14">14</a></sup> El promedio esconde diferencias grandes: en algunas comunas de Santiago se superan los 600 litros por persona y en otras no se llega a 100.<sup><a href="#n15">15</a></sup> En la Región Metropolitana, el 84,5% del agua potable se usa en las casas.<sup><a href="#n16">16</a></sup></p>
+    
+    <p>Mucha de esa agua se pierde sin que nadie la aproveche. Un estanque de baño que filtra puede botar hasta 200 mil litros en un año, y una llave que gotea, unos 10 mil.<sup><a href="#n17">17</a></sup> En una ducha de cinco minutos se van cerca de 100 litros.<sup><a href="#n18">18</a></sup> Cerrar la llave mientras te jabonas o te cepillas los dientes no pide comprar nada. La pieza de goma que cierra el estanque es la causa más común de esas filtraciones, y cambiarla es sencillo.<sup><a href="#n19">19</a></sup> Para saber si filtra, se echan unas gotas de colorante en el estanque y se espera: si el color aparece en la taza sin tirar la cadena, hay una fuga.<sup><a href="#n20">20</a></sup></p>
+    <p>El agua también depende del clima. Bajo Santiago, el agua subterránea baja cerca de un metro al año.<sup><a href="#n21">21</a></sup> Un invierno lluvioso puede llenar parte de los embalses, pero los científicos advierten que no compensa el déficit acumulado durante muchos años.<sup><a href="#n22">22</a></sup> Por eso sirve cuidar cada litro también cuando llueve.</p>
+    <p>Hay familias para las que el agua segura no es algo de todos los días. El Censo 2024 contó 492.693 hogares sin conexión a la red pública: unos sacan agua de un pozo, otros de un río o una vertiente, y 131.141 la reciben de un camión aljibe. En la Región de Los Ríos, casi uno de cada cinco hogares está fuera de la red.<sup><a href="#n23">23</a></sup> Esto pasa sobre todo en el campo: en el censo anterior, la falta de agua por red alcanzaba al 47,2% de la población rural.<sup><a href="#n24">24</a></sup> Beber agua contaminada puede transmitir diarrea y otras enfermedades.<sup><a href="#n25">25</a></sup></p>
+      </div><div class="lado"><div class="grafico" role="img" aria-label="Litros de agua potable que usa cada persona al día. Europa, 128 litros. Chile, 172 litros.">
+      <h3>Litros de agua por persona al día</h3>
+      <div class="barras">
+        <div style="--v:63"><b>128</b><span></span><i>Europa</i></div>
+        <div style="--v:85"><b>172</b><span></span><i>Chile</i></div>
+      </div>
+      <small>Consumo promedio de agua potable. Fuente: La Tercera, con datos de una especialista en eficiencia hídrica.<sup><a href="#n26">26</a></sup></small>
+    </div>
+        <aside class="puerta"><p>En los campamentos y en las viviendas más precarias, lavar, cocinar y bañar a una guagua depende muchas veces de un bidón.</p><a href="calle-vivienda.html" data-desafio="calle-vivienda">Ver Vivienda y situación de calle <i aria-hidden="true">›</i></a></aside></div></div>
+    </details>
+    <details class="cap"><summary><h3>Reciclar y compostar</h3><p>De la basura que generaron los hogares en 2023 se recuperó menos del 2%.</p><b>2%</b></summary>
+      <div class="fila"><div class="lee">
+        <p>En 2023 los hogares chilenos generaron cerca de ocho millones de toneladas de basura: 1,09 kilos por persona al día.<sup><a href="#n27">27</a></sup> De eso se recuperó menos del 2%.<sup><a href="#n28">28</a></sup> En 2017 la proporción era parecida, de 1,8%, cuando el promedio de los países de la OCDE pasaba del 30%.<sup><a href="#n29">29</a></sup> Las ganas de reciclar, en cambio, han crecido mucho. En 2009 el 20% de las personas decía que reciclaba, y en 2026 lo dijo el 53%.<sup><a href="#n12">12</a></sup></p>
+    <p>La costumbre es más frecuente entre las personas mayores. Recicla el 67% de quienes tienen 58 años o más y el 40% de los más jóvenes.<sup><a href="#n30">30</a></sup> Otra encuesta, que preguntó por la frecuencia, encontró que solo el 29% recicla todos los días o todas las semanas. Lo que más les dificulta hacerlo es no tener un lugar cerca, según el 34%.<sup><a href="#n31">31</a></sup> Entre quienes viven en un departamento, el 44% recicla con esa frecuencia. En las casas que no están en condominio, el 24%.<sup><a href="#n32">32</a></sup></p>
+    <p>También se pierde material en el camino. Si un envase va con restos de comida, puede echar a perder a los demás. Por eso se entrega limpio y seco. Y cuando las cáscaras van dentro de una bolsa plástica, ya no sirven para hacer compost.<sup><a href="#n33">33</a></sup></p>
+    <p>La parte más grande de la basura es orgánica. Cerca del 58% de los residuos municipales son orgánicos, y menos del 1% de ellos se aprovecha.<sup><a href="#n34">34</a></sup> Enterrados en un relleno, se descomponen sin aire y producen metano, un gas que calienta el planeta.<sup><a href="#n35">35</a></sup> En una compostera se transforman en tierra para las plantas. Una de cada cuatro personas ya composta en su casa, en una compostera del barrio o con un servicio que retira los restos. Otra mitad dice que le gustaría hacerlo.<sup><a href="#n36">36</a></sup> A muchos los frenan la falta de espacio (48%) y no saber cómo se hace (40%).<sup><a href="#n37">37</a></sup></p>
+    
+    <p>Antes del compost está la comida que se podía comer. Una estimación calcula que en cada hogar chileno se botan 88 kilos de comida por persona al año, sobre todo pan, verduras y frutas.<sup><a href="#n38">38</a></sup> En una encuesta a 600 personas, el 92% reconoció que en su casa se desperdicia comida, y a casi todas les molesta que pase. La mitad dijo que compra de más y el 43%, que cocina de más.<sup><a href="#n39">39</a></sup></p>
+      </div><div class="lado"><div class="grafico" role="img" aria-label="Personas según su relación con el compostaje. Ya composta, 25%. No le interesa, 25%. No composta, pero le gustaría, 50%.">
+      <h3>¿Compostas en tu casa?</h3>
+      <div class="barras">
+        <div style="--v:43"><b>25%</b><span></span><i>Sí</i></div>
+        <div style="--v:43"><b>25%</b><span></span><i>No le interesa</i></div>
+        <div style="--v:86"><b>50%</b><span></span><i>Le gustaría</i></div>
+      </div>
+      <small>Encuesta nacional, marzo de 2026. Fuente: Fundación Chile y NielsenIQ.<sup><a href="#n40">40</a></sup></small>
+    </div>
+        <aside class="puerta"><p>Planificar las comidas de la semana ayuda a comer mejor y también a botar menos.</p><a href="alimentacion.html" data-desafio="alimentacion">Ver Alimentación y actividad física <i aria-hidden="true">›</i></a></aside></div></div>
+    </details>
+    <details class="cap"><summary><h3>Reparar y reutilizar</h3><p>El 56% de las personas intenta arreglar sus cosas antes de comprar otras nuevas.</p><b>56%</b></summary>
+      <div class="fila"><div class="lee">
+        <p>El 56% de las personas dice que intenta arreglar sus cosas antes de comprar otras nuevas.<sup><a href="#n41">41</a></sup> No siempre resulta. A veces falta el repuesto, a veces falta quien sepa. En diez años, los residuos de aparatos eléctricos y electrónicos se duplicaron en Chile: de 3,9 kilos por persona en 2009 a 7,9 en 2019. Solo el 3,4% de ellos recibe tratamiento en el país.<sup><a href="#n42">42</a></sup></p>
+    <p>Con la ropa pasa algo parecido. Un estudio de la Universidad Central calculó que Chile importa 5,46 kilos de ropa usada por persona al año, la tercera cantidad más alta del mundo. Una parte vuelve a usarse. Otra termina en el desierto, cerca de Alto Hospicio.<sup><a href="#n43">43</a></sup> Comprar en una feria de segunda mano ayuda cuando reemplaza una compra nueva, no cuando se suma a ella.</p>
+    <p>En varias comunas ya hay encuentros para arreglar en vez de botar. En Independencia se invitó a los vecinos a llevar textiles, objetos tecnológicos y bicicletas para aprender juntos a repararlos.<sup><a href="#n44">44</a></sup> En Peñalolén se convocó a una jornada gratuita de reparación de ropa y aparatos.<sup><a href="#n45">45</a></sup> La Fundación Reparemos reúne a voluntarios que enseñan a arreglar cosas en encuentros de barrio.<sup><a href="#n46">46</a></sup> El saber que hace falta muchas veces está cerca: una abuela que zurce, un vecino que abre radios desde niño.</p>
+      </div><div class="lado"><div class="grafico" role="img" aria-label="Kilos de residuos eléctricos y electrónicos por persona al año en Chile: 2009, 3,9, 2019, 7,9"><h3>Kilos de residuos eléctricos y electrónicos por persona al año en Chile</h3><div class="barras"><div style="--v:49"><b>3,9</b><span></span><i>2009</i></div><div style="--v:100"><b>7,9</b><span></span><i>2019</i></div></div><small>Fundación Heinrich Böll y Fundación Basura.<sup><a href="#n42">42</a></sup></small></div>
+        <aside class="puerta"><p>Quien arregla ropa, muebles o artefactos en tu comuna también es alguien que vive de su oficio.</p><a href="emprendedores.html" data-desafio="emprendedores">Ver Emprendedores <i aria-hidden="true">›</i></a></aside></div></div>
+    </details>
+    <details class="cap"><summary><h3>La basura del barrio</h3><p>Cerca del 80% de lo que se bota se podría recuperar.</p><b>80%</b></summary>
+      <div class="fila"><div class="lee">
+        <p>Un microbasural suele empezar con un colchón o una bolsa de escombros en una esquina que nadie usa. Después alguien deja otra. En 2023 se contaban 3.941 en 299 comunas, y la Región Metropolitana reunía 1.307.<sup><a href="#n47">47</a></sup> En la comuna de Santiago, los propios vecinos mapearon al menos 183.<sup><a href="#n48">48</a></sup> No toda esa basura viene de quienes viven al lado.</p>
+    <p>Tampoco está repartida por igual. En Chile no encontramos un conteo de microbasurales según ingresos, pero hay investigaciones locales. Una memoria de la Universidad de Chile estudió sitios de desechos ilegales en Lampa y concluye que los sectores más vulnerables son los principales afectados por ellos.<sup><a href="#n49">49</a></sup> Quienes viven cerca soportan el olor, el humo de las quemas y la pérdida de una plaza o de un lugar para jugar.</p>
+    <p>La basura chica también suma. En el verano de 2026 cerca de 500 voluntarios revisaron 60 playas de Chile, y en 46 de ellas encontraron colillas de cigarro, el residuo que más se repitió.<sup><a href="#n50">50</a></sup></p>
+    <p>El espacio para enterrar la basura es limitado. En 2025, el 20% de los residuos domiciliarios llegaba a rellenos que ya habían pasado su vida útil, y otro 21%, a lugares que debían cerrar en menos de cinco años. Cerca del 80% de lo que se bota se podría recuperar.<sup><a href="#n51">51</a></sup> Separar en la casa cambia ese destino. En La Pintana, un camión retira aparte los restos de comida desde las casas, y ahí se convierten en abono.<sup><a href="#n52">52</a></sup></p>
+      </div><div class="lado"><aside class="puerta"><p>Una cuadra que se junta a limpiar un sitio abandonado también empieza a conocerse.</p><a href="seguridad-barrio.html" data-desafio="seguridad-barrio">Ver Seguridad en el barrio <i aria-hidden="true">›</i></a></aside></div></div>
+    </details>
   </section>
-  <section class="parte" id="p4">
-    <h2><span class="n">5</span>Lo que muestra la evidencia</h2>
-    <h3>Acercar el contenedor cambia la conducta</h3>
-    <p>Investigadores de la Universidad de Columbia Británica hicieron dos experimentos. En el primero sortearon en tres edificios de departamentos dónde iba el contenedor de restos de comida. Donde estaba en cada piso, el compost aumentó un 70%, equivalente a 27 kilos por departamento al año.<sup><a href="#n53">53</a></sup> En el segundo, pusieron estaciones de reciclaje a pocos metros de los dormitorios de una residencia universitaria. El reciclaje de envases subió 147%, y el de papel, 137%.<sup><a href="#n54">54</a></sup> El mismo artículo recuerda que no siempre resulta: un estudio de un año en 122 edificios de Hong Kong no encontró que tener contenedores en cada piso hiciera una diferencia.<sup><a href="#n55">55</a></sup></p>
-    <h3>Una comida con lo que queda reduce el desperdicio</h3>
-    <p>En dos estudios de cinco semanas, se eligió al azar a familias de Canadá y Estados Unidos para que cocinaran una vez por semana con los alimentos que estaban por botar. Comparado con las demás familias, el desperdicio bajó 27% en un país y 33% en el otro. Ocho semanas después seguían botando menos que al principio, pero la diferencia con el otro grupo ya no era clara.<sup><a href="#n56">56</a></sup> Las cantidades las informaron las propias familias. Otra revisión encontró que las campañas informativas lograron reducciones de hasta 28%, en estudios con pocas personas.<sup><a href="#n57">57</a></sup></p>
-    <h3>Reparar evita compras nuevas</h3>
-    <p>En el Reino Unido, los voluntarios de los encuentros de reparación registraron 20.229 intentos en 2.081 jornadas. Lograron arreglar algo más de la mitad. Con las lámparas resultó en el 70% de los casos, y con las cámaras fotográficas digitales, en el 27%.<sup><a href="#n58">58</a></sup> Con la ropa, reparar reemplaza más compras nuevas que comprar usado.<sup><a href="#n59">59</a></sup></p>
-    <h3>Compararse con los vecinos baja el consumo de agua</h3>
-    <p>En Costa Rica pegaron en la cuenta del agua un adhesivo que comparaba el consumo de la casa con el del barrio. En los dos meses siguientes, esos hogares usaron 4,9% menos agua que los demás. Una postal que ayudaba a hacer un plan de ahorro consiguió casi lo mismo. Compararse con la ciudad completa no dio un cambio claro.<sup><a href="#n60">60</a></sup> Un experimento con más de cien mil hogares en Estados Unidos también vio que la comparación funcionaba mejor que los consejos, aunque el efecto se debilita con el tiempo.<sup><a href="#n61">61</a></sup> Son ahorros pequeños por casa, que importan cuando participan muchas.</p>
-    <h3>Un lugar limpio ayuda a que siga limpio</h3>
-    <p>Seis experimentos hechos en las calles de una ciudad holandesa mostraron que, cuando un lugar se ve descuidado, más personas botan basura o rompen otras reglas.<sup><a href="#n62">62</a></sup> Un trabajo clásico de Estados Unidos ya había encontrado que la gente se fija en lo que hicieron los demás antes de tirar un papel al suelo.<sup><a href="#n63">63</a></sup> Por eso ayuda retirar la primera bolsa el mismo día.</p>
-    <h3>Recuperar un sitio abandonado alivia a quienes viven cerca</h3>
-    <p>En Filadelfia sortearon 541 sitios eriazos. En unos retiraron la basura y plantaron pasto y árboles, en otros solo limpiaron y en el resto no hicieron nada. Entre quienes vivían junto a los que se limpiaron y plantaron, la proporción que decía sentirse deprimida bajó 41,5% en comparación con el grupo sin cambios. Limpiar sin plantar no tuvo un efecto claro.<sup><a href="#n64">64</a></sup> Plantar algo en el lugar parece hacer la diferencia.</p>
-    <h3>El compostaje de barrio motiva, y falta medirlo mejor</h3>
-    <p>En un programa comunitario de Florida, 71,5% de los participantes dijo que había reducido su basura, y 85,8%, que ahora estaba más atento a la comida que botaba.<sup><a href="#n65">65</a></sup> Fueron 107 personas que ya querían compostar, y esas respuestas son su propia impresión. En Santa Juana, en la Región del Biobío, la separación desde las casas se organizó para toda el área urbana. En un año llegó 19% menos basura al relleno.<sup><a href="#n66">66</a></sup></p>
+
+  <section class="parte w" id="p4">
+    <h2>Lo que muestra la evidencia</h2>
+    <div class="evc">
+      <details><summary><h3>Acercar el contenedor cambia la conducta</h3></summary><p>Investigadores de la Universidad de Columbia Británica hicieron dos experimentos. En el primero sortearon en tres edificios de departamentos dónde iba el contenedor de restos de comida. Donde estaba en cada piso, el compost aumentó un 70%, equivalente a 27 kilos por departamento al año.<sup><a href="#n53">53</a></sup> En el segundo, pusieron estaciones de reciclaje a pocos metros de los dormitorios de una residencia universitaria. El reciclaje de envases subió 147%, y el de papel, 137%.<sup><a href="#n54">54</a></sup> El mismo artículo recuerda que no siempre resulta: un estudio de un año en 122 edificios de Hong Kong no encontró que tener contenedores en cada piso hiciera una diferencia.<sup><a href="#n55">55</a></sup></p></details>
+      <details><summary><h3>Una comida con lo que queda reduce el desperdicio</h3></summary><p>En dos estudios de cinco semanas, se eligió al azar a familias de Canadá y Estados Unidos para que cocinaran una vez por semana con los alimentos que estaban por botar. Comparado con las demás familias, el desperdicio bajó 27% en un país y 33% en el otro. Ocho semanas después seguían botando menos que al principio, pero la diferencia con el otro grupo ya no era clara.<sup><a href="#n56">56</a></sup> Las cantidades las informaron las propias familias. Otra revisión encontró que las campañas informativas lograron reducciones de hasta 28%, en estudios con pocas personas.<sup><a href="#n57">57</a></sup></p></details>
+      <details><summary><h3>Reparar evita compras nuevas</h3></summary><p>En el Reino Unido, los voluntarios de los encuentros de reparación registraron 20.229 intentos en 2.081 jornadas. Lograron arreglar algo más de la mitad. Con las lámparas resultó en el 70% de los casos, y con las cámaras fotográficas digitales, en el 27%.<sup><a href="#n58">58</a></sup> Con la ropa, reparar reemplaza más compras nuevas que comprar usado.<sup><a href="#n59">59</a></sup></p></details>
+      <details><summary><h3>Compararse con los vecinos baja el consumo de agua</h3></summary><p>En Costa Rica pegaron en la cuenta del agua un adhesivo que comparaba el consumo de la casa con el del barrio. En los dos meses siguientes, esos hogares usaron 4,9% menos agua que los demás. Una postal que ayudaba a hacer un plan de ahorro consiguió casi lo mismo. Compararse con la ciudad completa no dio un cambio claro.<sup><a href="#n60">60</a></sup> Un experimento con más de cien mil hogares en Estados Unidos también vio que la comparación funcionaba mejor que los consejos, aunque el efecto se debilita con el tiempo.<sup><a href="#n61">61</a></sup> Son ahorros pequeños por casa, que importan cuando participan muchas.</p></details>
+      <details><summary><h3>Un lugar limpio ayuda a que siga limpio</h3></summary><p>Seis experimentos hechos en las calles de una ciudad holandesa mostraron que, cuando un lugar se ve descuidado, más personas botan basura o rompen otras reglas.<sup><a href="#n62">62</a></sup> Un trabajo clásico de Estados Unidos ya había encontrado que la gente se fija en lo que hicieron los demás antes de tirar un papel al suelo.<sup><a href="#n63">63</a></sup> Por eso ayuda retirar la primera bolsa el mismo día.</p></details>
+      <details><summary><h3>Recuperar un sitio abandonado alivia a quienes viven cerca</h3></summary><p>En Filadelfia sortearon 541 sitios eriazos. En unos retiraron la basura y plantaron pasto y árboles, en otros solo limpiaron y en el resto no hicieron nada. Entre quienes vivían junto a los que se limpiaron y plantaron, la proporción que decía sentirse deprimida bajó 41,5% en comparación con el grupo sin cambios. Limpiar sin plantar no tuvo un efecto claro.<sup><a href="#n64">64</a></sup> Plantar algo en el lugar parece hacer la diferencia.</p></details>
+      <details><summary><h3>El compostaje de barrio motiva, y falta medirlo mejor</h3></summary><p>En un programa comunitario de Florida, 71,5% de los participantes dijo que había reducido su basura, y 85,8%, que ahora estaba más atento a la comida que botaba.<sup><a href="#n65">65</a></sup> Fueron 107 personas que ya querían compostar, y esas respuestas son su propia impresión. En Santa Juana, en la Región del Biobío, la separación desde las casas se organizó para toda el área urbana. En un año llegó 19% menos basura al relleno.<sup><a href="#n66">66</a></sup></p></details>
+    </div>
   </section>
-  <section class="parte" id="p5">
-    <h2><span class="n">6</span>Lo que todavía no sabemos</h2>
+
+  <div class="w resto">
+  <section class="parte" id="p5"><details class="cap"><summary><h2>Lo que todavía no sabemos</h2><p>No encontramos un registro nacional que diga cuántos microbasurales hay en barrios de menos ingresos.</p></summary><div class="cols">
     <p>No encontramos un registro nacional que diga cuántos microbasurales hay en barrios de menos ingresos. Lo que se sabe viene de estudios de una sola comuna.<sup><a href="#n67">67</a></sup> El último conteo por comuna es de 2023, y no todas llevan un catastro.</p>
     <p>Las encuestas preguntan si la gente recicla, y muchos responden que sí. Pero lo que llega a las plantas es muy poco. No encontramos una medición de cuánto de esa distancia se debe a que falta un lugar cerca, a que el material llega sucio o a que contestamos lo que nos gustaría hacer.</p>
     <p>Los estudios más sólidos sobre contenedores, comida y reparación son de otros países. Para Chile no encontramos ensayos parecidos. El 38% de reducción con las composteras de Santiago es una estimación del propio programa. Tampoco hay una cifra única para el agua: el promedio por persona cambia según la fuente y el año.</p>
     <div class="nosabe"><p>Lo que se sabe alcanza para empezar. Los restos orgánicos son la parte más grande de la basura, y casi nada de eso se aprovecha. Una compostera, una llave que deja de gotear o un contenedor mejor ubicado tienen un efecto directo, que se puede ver en la propia casa. Si después lo hace también el piso de arriba, el cambio crece.</p></div>
-  </section>
-  <section class="parte profundizar" id="p6">
-    <h2>Para profundizar</h2>
-    <h3 class="sub">Charlas</h3>
+  </div></details></section>
+  <section class="parte profundizar" id="p6"><details class="cap"><summary><h2>Para profundizar</h2><p>Charlas, libros y guías.</p></summary><div class="rec">
+    <div><h3 class="sub">Charlas</h3><div class="recs">
     <div class="recurso"><div class="video"><iframe src="https://www.youtube.com/embed/JLkLyZuHEDI" title="La basura es un error de diseño" loading="lazy" allow="autoplay; fullscreen; encrypted-media" allowfullscreen></iframe></div><p class="tipo">Charla TEDx · 12 min · Chile · en español</p><h3><a href="https://www.youtube.com/watch?v=JLkLyZuHEDI">La basura es un error de diseño</a></h3><p class="autor">Gonzalo Muñoz</p><p class="r">Un emprendedor chileno propone mirar la basura como algo que alguien decidió fabricar así. Sirve para fijarse, antes de comprar, en qué va a pasar después con cada envase. Es una buena charla para abrir la conversación en un equipo de trabajo, antes de proponer que se recicle ahí.</p></div>
     <div class="recurso"><div class="video"><iframe src="https://www.youtube.com/embed/iJ_wKee0Hj4" title="Ingeniería al rescate del desperdicio de alimentos" loading="lazy" allow="autoplay; fullscreen; encrypted-media" allowfullscreen></iframe></div><p class="tipo">Charla TEDx · 12 min · Chile · en español</p><h3><a href="https://www.youtube.com/watch?v=iJ_wKee0Hj4">Ingeniería al rescate del desperdicio de alimentos</a></h3><p class="autor">Loreto Valenzuela</p><p class="r">Una ingeniera de la Universidad Católica muestra lo que todavía se puede aprovechar de la comida que se descarta. Ayuda a mirar de otra manera lo que queda en el refrigerador al final de la semana.</p></div>
     <div class="recurso"><div class="video"><iframe src="https://www.youtube.com/embed/sxpmSOTh7cs" title="¿Qué reparamos cuando reparamos?" loading="lazy" allow="autoplay; fullscreen; encrypted-media" allowfullscreen></iframe></div><p class="tipo">Charla TEDx · 19 min · Argentina · en español</p><h3><a href="https://www.youtube.com/watch?v=sxpmSOTh7cs">¿Qué reparamos cuando reparamos?</a></h3><p class="autor">Marina Pla</p><p class="r">Habla de lo que ocurre entre las personas cuando se juntan a arreglar cosas. Buena si estás pensando en organizar un encuentro de reparación en tu barrio.</p></div>
     <div class="recurso"><div class="video"><iframe src="https://www.youtube.com/embed/s8VERT01fnk" title="Con las manos en la tierra, el poder del compostaje" loading="lazy" allow="autoplay; fullscreen; encrypted-media" allowfullscreen></iframe></div><p class="tipo">Charla TEDx · 10 min · Argentina · en español</p><h3><a href="https://www.youtube.com/watch?v=s8VERT01fnk">Con las manos en la tierra, el poder del compostaje</a></h3><p class="autor">Juana Guimarey</p><p class="r">Una charla corta sobre lo que cambia cuando se empieza a compostar. Puede convencer a quien en tu casa todavía tiene dudas con la compostera.</p></div>
-    <h3 class="sub">Libros</h3>
-    <div class="recurso lectura"><a class="mini tipo-txt" style="background:#B8321D" href="https://www.elmostrador.cl/cultura/2021/12/08/lanzamiento-de-libro-basura-cero/">Zig-Zag<small>2021</small></a><div><p class="tipo">Libro práctico · Zig-Zag, 2021 · en español</p><h3><a href="https://www.elmostrador.cl/cultura/2021/12/08/lanzamiento-de-libro-basura-cero/">Basura cero</a></h3><p class="autor">Fernanda Piedra</p><p class="r">Una autora chilena explica cómo bajar la basura de la casa, paso a paso. Trae un desafío de treinta días, que sirve para probar en familia sin cambiarlo todo de una vez.</p></div></div>
-    <div class="recurso lectura"><a class="mini tipo-txt" style="background:#1F3A5F" href="https://educacion.mma.gob.cl/wp-content/uploads/2024/08/Manual-Verde.pdf">Cosas Maravillosas<small>2024</small></a><div><p class="tipo">Libro en PDF · gratuito · Ediciones Cosas Maravillosas, 2024</p><h3><a href="https://educacion.mma.gob.cl/wp-content/uploads/2024/08/Manual-Verde.pdf">Manual Verde</a></h3><p class="autor">Tomás Errázuriz</p><p class="r">Reúne ideas para cuidar el agua, la energía y los materiales en casas chilenas. Se puede abrir en la parte que necesites y partir por un arreglo sencillo. Trae ideas para el baño, la cocina y la ropa.</p></div></div>
-    <h3 class="sub">Guías</h3>
-    <div class="recurso lectura"><a class="mini tipo-txt" style="background:#123F2B" href="https://acuerdochilecanada.mma.gob.cl/wp-content/uploads/2020/02/Guia-Compostaje-Domiciliario.pdf">Reciclo Orgánicos<small>2019</small></a><div><p class="tipo">Guía en PDF · gratuita · Chile</p><h3><a href="https://acuerdochilecanada.mma.gob.cl/wp-content/uploads/2020/02/Guia-Compostaje-Domiciliario.pdf">Guía de compostaje domiciliario</a></h3><p class="autor">Ministerio del Medio Ambiente y Programa Reciclo Orgánicos</p><p class="r">Explica qué materiales van, en qué cantidad y qué hacer si algo sale mal. Es la guía para tener a mano el primer mes.</p></div></div>
-    <div class="recurso lectura"><a class="mini tipo-txt" style="background:#6B4A12" href="https://educacion.mma.gob.cl/wp-content/uploads/2022/10/Mini-libro-de-bolsillo-Como-compostar-en-casa.pdf">Reciclo Orgánicos</a><div><p class="tipo">Cartilla en PDF · gratuita · Chile</p><h3><a href="https://educacion.mma.gob.cl/wp-content/uploads/2022/10/Mini-libro-de-bolsillo-Como-compostar-en-casa.pdf">¿Cómo compostar o vermicompostar en casa?</a></h3><p class="autor">Programa Reciclo Orgánicos</p><p class="r">Una versión breve, con dibujos, que incluye el compostaje con lombrices. Sirve para departamentos y para hacerlo con niños, porque se lee en pocos minutos y va paso por paso.</p></div></div>
-    <div class="recurso lectura"><a class="mini tipo-txt" style="background:#2459C4" href="https://puntoslimpios.mma.gob.cl/">Puntos limpios</a><div><p class="tipo">Mapa en línea · gratuito · Chile</p><h3><a href="https://puntoslimpios.mma.gob.cl/">Puntos limpios</a></h3><p class="autor">Ministerio del Medio Ambiente</p><p class="r">Muestra dónde se puede dejar material para reciclar. Búscalo antes de proponer el reciclaje en tu edificio, para saber qué hay cerca.</p></div></div>
-  </section>
-  <section class="notas" id="notas">
-    <h2>Notas y fuentes</h2>
+    </div></div>
+<div><h3 class="sub">Libros</h3><div class="recs">
+    <div class="recurso"><p class="tipo">Libro práctico · Zig-Zag, 2021 · en español</p><h3><a href="https://www.elmostrador.cl/cultura/2021/12/08/lanzamiento-de-libro-basura-cero/">Basura cero</a></h3><p class="autor">Fernanda Piedra</p><p class="r">Una autora chilena explica cómo bajar la basura de la casa, paso a paso. Trae un desafío de treinta días, que sirve para probar en familia sin cambiarlo todo de una vez.</p></div>
+    <div class="recurso"><p class="tipo">Libro en PDF · gratuito · Ediciones Cosas Maravillosas, 2024</p><h3><a href="https://educacion.mma.gob.cl/wp-content/uploads/2024/08/Manual-Verde.pdf">Manual Verde</a></h3><p class="autor">Tomás Errázuriz</p><p class="r">Reúne ideas para cuidar el agua, la energía y los materiales en casas chilenas. Se puede abrir en la parte que necesites y partir por un arreglo sencillo. Trae ideas para el baño, la cocina y la ropa.</p></div>
+    </div></div>
+<div><h3 class="sub">Guías</h3><div class="recs">
+    <div class="recurso"><p class="tipo">Guía en PDF · gratuita · Chile</p><h3><a href="https://acuerdochilecanada.mma.gob.cl/wp-content/uploads/2020/02/Guia-Compostaje-Domiciliario.pdf">Guía de compostaje domiciliario</a></h3><p class="autor">Ministerio del Medio Ambiente y Programa Reciclo Orgánicos</p><p class="r">Explica qué materiales van, en qué cantidad y qué hacer si algo sale mal. Es la guía para tener a mano el primer mes.</p></div>
+    <div class="recurso"><p class="tipo">Cartilla en PDF · gratuita · Chile</p><h3><a href="https://educacion.mma.gob.cl/wp-content/uploads/2022/10/Mini-libro-de-bolsillo-Como-compostar-en-casa.pdf">¿Cómo compostar o vermicompostar en casa?</a></h3><p class="autor">Programa Reciclo Orgánicos</p><p class="r">Una versión breve, con dibujos, que incluye el compostaje con lombrices. Sirve para departamentos y para hacerlo con niños, porque se lee en pocos minutos y va paso por paso.</p></div>
+    <div class="recurso"><p class="tipo">Mapa en línea · gratuito · Chile</p><h3><a href="https://puntoslimpios.mma.gob.cl/">Puntos limpios</a></h3><p class="autor">Ministerio del Medio Ambiente</p><p class="r">Muestra dónde se puede dejar material para reciclar. Búscalo antes de proponer el reciclaje en tu edificio, para saber qué hay cerca.</p></div>
+    </div></div>
+  </div></details></section>
+  </div>
+</div>
+
+<nav class="relacionados w" aria-label="Desafíos relacionados"><p>Desafíos relacionados</p><ul><li><a href="alimentacion.html">Alimentación y actividad física</a></li><li><a href="emprendedores.html">Emprendedores</a></li><li><a href="calle-vivienda.html">Vivienda y situación de calle</a></li><li><a href="seguridad-barrio.html">Seguridad en el barrio</a></li><li><a href="fin-de-mes.html">Llegar a fin de mes</a></li><li><a href="incendios.html">Incendios, emergencias y primeros auxilios</a></li><li><a href="animales.html">Animales abandonados</a></li></ul></nav>
+
+<section class="notas w" id="notas"><details><summary><h2>Notas y fuentes</h2></summary>
     <ol>
-      <li id="n1">24 Horas, con datos de la Superintendencia de Servicios Sanitarios, <a href="https://www.24horas.cl/data/chilenos-gastamos-en-promedio-170-litros-de-agua-al-dia-enterate-de-cuanto-podrias-ahorrar-con-esta-calculadora-3134373">«Chilenos gastamos en promedio 170 litros de agua al día»</a>. La nota no dice de qué año es el promedio.</li>
-      <li id="n2">La Tercera, <a href="https://www.latercera.com/practico/noticia/eficiencia-hidrica-consejos-para-ahorrar-agua/DM24GBH2JJDARHYUWL5CWYLNFQ/">«Eficiencia hídrica: consejos y productos para ahorrar agua»</a>. La cifra la entrega una especialista entrevistada.</li>
-      <li id="n3">La Tercera, <a href="https://www.latercera.com/practico/noticia/eficiencia-hidrica-consejos-para-ahorrar-agua/DM24GBH2JJDARHYUWL5CWYLNFQ/">«Eficiencia hídrica: consejos y productos para ahorrar agua»</a>. Compara comunas del Gran Santiago.</li>
-      <li id="n4">Centro de Ciencia del Clima y la Resiliencia (CR2), <a href="https://www.cr2.cl/wp-content/uploads/2022/06/Infografia_UsoAgua_062022.pdf">«La crítica situación del agua potable en la Región Metropolitana»</a> (2022).</li>
-      <li id="n5">La Tercera, <a href="https://www.latercera.com/practico/noticia/eficiencia-hidrica-consejos-para-ahorrar-agua/DM24GBH2JJDARHYUWL5CWYLNFQ/">«Eficiencia hídrica: consejos y productos para ahorrar agua»</a>. Son los mismos promedios que se citan arriba.</li>
-      <li id="n6">24 Horas, con datos de la Superintendencia de Servicios Sanitarios, <a href="https://www.24horas.cl/data/chilenos-gastamos-en-promedio-170-litros-de-agua-al-dia-enterate-de-cuanto-podrias-ahorrar-con-esta-calculadora-3134373">«Chilenos gastamos en promedio 170 litros de agua al día»</a>. Son máximos aproximados para un año completo.</li>
-      <li id="n7">Emol, <a href="https://www.emol.com/noticias/Tendencias/2022/03/16/1049333/guia-practica-consumo-agua-eficiente.html">guía práctica para un consumo de agua eficiente</a> (16 de marzo de 2022).</li>
-      <li id="n8">Agencia de Protección Ambiental de Estados Unidos (EPA), <a href="https://www.epa.gov/watersense/fix-leak-week">«Fix a Leak Week»</a>. Se refiere a la pieza llamada «flapper».</li>
-      <li id="n9">Agencia de Protección Ambiental de Estados Unidos (EPA), <a href="https://www.epa.gov/watersense/fix-leak-week">«Fix a Leak Week»</a>. Recomienda esperar diez minutos y tirar la cadena después para no manchar.</li>
-      <li id="n10">Emol, <a href="https://www.emol.com/noticias/Nacional/2026/07/03/1204491/estres-hidrico-escasez-lluvias-embalses.html">nota sobre el estrés hídrico y la escasez de lluvias</a> (3 de julio de 2026).</li>
-      <li id="n11">El Desconcierto, <a href="https://eldesconcierto.cl/medio-ambiente/sigue-la-sequia-cientificos-advierten-que-agua-embalsada-lluvias-no-revierte-deficit-y-sobreexplotacion-n5461175">«Sigue la sequía: científicos advierten que agua embalsada por lluvias no revierte déficit»</a> (agosto de 2026).</li>
-      <li id="n12">Instituto Nacional de Estadísticas, <a href="https://www.ine.gob.cl/sala-de-prensa/prensa/general/noticia/2025/05/30/censo-2024-el-61-1-de-los-hogares-residen-en-una-vivienda-propia-y-el-26-2-en-una-vivienda-arrendada">resultados del Censo 2024 sobre viviendas y hogares</a> (30 de mayo de 2025). El total suma los hogares con pozo, camión aljibe y río, vertiente u otra fuente. En Los Ríos, el 80,1% tiene red pública.</li>
-      <li id="n13">Fundación Amulén y Pontificia Universidad Católica de Chile, <a href="https://derechoygestionaguas.uc.cl/wp-content/uploads/2025/05/Informe-Amulen-Pobres-de-Agua.pdf"><i>Pobres de agua</i></a>. Con datos del Censo 2017.</li>
-      <li id="n14">Organización Mundial de la Salud, <a href="https://www.who.int/news-room/fact-sheets/detail/drinking-water">ficha sobre agua para consumo humano</a>.</li>
-      <li id="n15">Kyklos y Asociación Chilena de Municipalidades, <a href="https://www.achm.cl/wp-content/uploads/2025/08/informeKiklos.pdf">informe sobre gestión municipal de residuos</a> (2025), con datos de 2023. Son 7.946.397 toneladas de residuos domiciliarios.</li>
-      <li id="n16">Kyklos y Asociación Chilena de Municipalidades, <a href="https://www.achm.cl/wp-content/uploads/2025/08/informeKiklos.pdf">informe sobre gestión municipal de residuos</a> (2025), con datos de 2023. Se recuperaron 133.797 toneladas. El porcentaje es un cálculo propio con esas dos cifras.</li>
-      <li id="n17">CIPER, <a href="https://www.ciperchile.cl/2021/04/09/reciclaje-domiciliario-en-chile-queremos-pero-no-nos-dejan/">columna sobre el reciclaje domiciliario en Chile</a> (9 de abril de 2021).</li>
-      <li id="n18">Fundación Chile y NielsenIQ, <a href="https://fch.cl/content/uploads/2026/08/Fundacion-Chile-Reciclando-Ando_2026.pdf"><i>Reciclando-Ando 2026</i></a>. Es lo que declaran las personas encuestadas.</li>
-      <li id="n19">Fundación Chile y NielsenIQ, <a href="https://fch.cl/content/uploads/2026/08/Fundacion-Chile-Reciclando-Ando_2026.pdf"><i>Reciclando-Ando 2026</i></a>. El grupo más joven tiene entre 15 y 29 años.</li>
-      <li id="n20">Barómetro del Reciclaje de ReSimple y Cadem, en Emol, <a href="https://www.emol.com/noticias/Nacional/2026/09/22/1212119/barometro-reciclaje-chile-frecuencia.html">nota sobre la frecuencia del reciclaje</a> (22 de septiembre de 2026). En 2025 era el 30%.</li>
-      <li id="n21">Barómetro del Reciclaje de ReSimple y Cadem, en El Desconcierto, <a href="https://eldesconcierto.cl/hoja-ruta/reciclaje-chile-la-gente-sabe-mejor-que-residuos-reciclar-pero-solo-un-52-cree-que-es-facil-n5462542">«Reciclaje en Chile: la gente sabe mejor qué residuos reciclar, pero solo un 52% cree que es fácil»</a> (24 de septiembre de 2026). En las casas de condominio, el 38%.</li>
-      <li id="n22">El Desconcierto, <a href="https://eldesconcierto.cl/hoja-ruta/alertan-que-organicos-compost-estan-llegando-mezclados-plastico-perdiendo-material-reciclaje-n5460203">«Alertan que orgánicos para compost están llegando mezclados con plástico»</a> (6 de julio de 2026). </li>
-      <li id="n23">Ministerio del Medio Ambiente, <a href="https://economiacircular.mma.gob.cl/wp-content/uploads/2021/03/Estrategia-Nacional-de-Residuos-Organicos-Chile-2040.pdf"><i>Estrategia Nacional de Residuos Orgánicos, Chile 2040</i></a> (2021). Se refiere al conjunto de los residuos municipales, no solo a los de las casas.</li>
-      <li id="n24">Ministerio del Medio Ambiente, <a href="https://economiacircular.mma.gob.cl/wp-content/uploads/2021/03/Estrategia-Nacional-de-Residuos-Organicos-Chile-2040.pdf"><i>Estrategia Nacional de Residuos Orgánicos, Chile 2040</i></a> (2021). Señala que son la principal fuente de gases de efecto invernadero del sector de residuos.</li>
-      <li id="n25">Fundación Chile y NielsenIQ, <a href="https://fch.cl/content/uploads/2026/08/Fundacion-Chile-Reciclando-Ando_2026.pdf"><i>Reciclando-Ando 2026</i></a>. El 12% lo hace en su casa, el 10% en una compostera comunitaria y el 3% con un servicio de retiro.</li>
-      <li id="n26">Fundación Chile y NielsenIQ, <a href="https://fch.cl/content/uploads/2026/08/Fundacion-Chile-Reciclando-Ando_2026.pdf"><i>Reciclando-Ando 2026</i></a>. Responde a la pregunta «¿Qué te impide compostar?».</li>
-      <li id="n27">Fundación Chile y NielsenIQ, <a href="https://fch.cl/content/uploads/2026/08/Fundacion-Chile-Reciclando-Ando_2026.pdf"><i>Reciclando-Ando 2026</i></a>. Suma las tres formas de compostar en una sola barra.</li>
-      <li id="n28">El Desconcierto, <a href="https://eldesconcierto.cl/hoja-ruta/casi-200-mil-al-ano-chile-desperdicia-88-kilos-comida-persona-mientras-la-estrategia-nacional-no-avanza-n5462656">nota sobre el desperdicio de comida en los hogares chilenos</a> (29 de septiembre de 2026).</li>
-      <li id="n29">CNN Chile, <a href="https://www.cnnchile.com/pais/estudio-ipsos-despercidio-alimentos-hogares-chile/">«Estudio Ipsos: 9 de cada 10 hogares desperdician alimentos en Chile»</a> (septiembre de 2023).</li>
-      <li id="n30">Fundación Chile y NielsenIQ, <a href="https://fch.cl/content/uploads/2026/08/Fundacion-Chile-Reciclando-Ando_2026.pdf"><i>Reciclando-Ando 2026</i></a>. La medición de 2025 dio un resultado parecido.</li>
-      <li id="n31">Fundación Heinrich Böll y Fundación Basura, <a href="https://cl.boell.org/sites/default/files/2025-07/reparacion-y-retornabilidad.pdf">informe sobre reparación y retornabilidad</a> (2025).</li>
-      <li id="n32">El Desconcierto, <a href="https://eldesconcierto.cl/hoja-ruta/la-ruta-la-ropa-usada-que-convirtio-chile-el-tercer-importador-mundial-y-al-desierto-su-vertedero-n5461794">«La ruta de la ropa usada que convirtió a Chile en el tercer importador mundial»</a> (agosto de 2026).</li>
-      <li id="n33">El Desconcierto, <a href="https://eldesconcierto.cl/2026/03/19/independencia-impulsa-jornada-sostenible-con-reparacion-comunitaria-de-textiles-objetos-tecnologicos-y-bicicletas-este-sabado">nota sobre la jornada de reparación comunitaria en Independencia</a> (19 de marzo de 2026). La convocó Independencia Ciudadana con la Fundación Reparemos.</li>
-      <li id="n34">El Desconcierto, <a href="https://eldesconcierto.cl/hoja-ruta/penalolen-prepara-masiva-jornada-gratuita-reparacion-ropa-y-aparatos-electronicos-talleres-y-teatro-n5459239">«Peñalolén prepara masiva jornada gratuita de reparación de ropa y aparatos electrónicos»</a>.</li>
-      <li id="n35">Diario Financiero, <a href="https://www.df.cl/df-mas/capital/estilo-de-vida-ed/el-arte-de-no-dejar-morir-las-cosas">«El arte de no dejar morir las cosas»</a> (31 de julio de 2026).</li>
-      <li id="n36">Kyklos y Asociación Chilena de Municipalidades, <a href="https://www.achm.cl/wp-content/uploads/2025/08/informeKiklos.pdf">informe sobre gestión municipal de residuos</a> (2025), con datos de 2023. Algunas comunas no tienen un catastro.</li>
-      <li id="n37">Emol, <a href="https://www.emol.com/noticias/Nacional/2025/05/30/1167784/microbasurales-santiago.html">nota sobre los microbasurales mapeados por vecinos de Santiago</a> (30 de mayo de 2025).</li>
-      <li id="n38">Bravo Cariqueo, E., <a href="https://repositorio.uchile.cl/handle/2250/170490">memoria de Geografía sobre sitios de desechos ilegales en Lampa</a>, Universidad de Chile (2019). Se consultó el resumen.</li>
-      <li id="n39">Emol, <a href="https://www.emol.com/noticias/Nacional/2026/02/05/1190670/colillas-plastico-lideran-basura-playa.html">nota sobre la basura en las playas de Chile</a> (5 de febrero de 2026). Con datos de Científicos de la Basura, de la Universidad Católica del Norte, y Oceana.</li>
-      <li id="n40">El Desconcierto, <a href="https://eldesconcierto.cl/2025/08/22/mas-de-40-de-la-basura-domiciliaria-de-chile-termina-en-rellenos-sanitarios-obsoletos-o-que-deben-cerrar-en-menos-de-5-anos">«Más de 40% de la basura domiciliaria de Chile termina en rellenos sanitarios obsoletos o que deben cerrar en menos de 5 años»</a> (22 de agosto de 2025).</li>
-      <li id="n41">EFE, en El Desconcierto, <a href="https://eldesconcierto.cl/2023/07/13/la-pintana-de-ser-uno-de-los-barrios-mas-pobres-de-chile-a-ejemplo-del-reciclaje-organico">reportaje sobre el reciclaje orgánico en La Pintana</a> (13 de julio de 2023).</li>
-      <li id="n42">24 Horas, <a href="https://www.24horas.cl/actualidad/nacional/gobierno-nos-compartamos-bien">«Inicia la segunda etapa del plan “Nos Compostamos Bien”»</a> (29 de marzo de 2026). La reducción es una estimación del programa.</li>
-      <li id="n43">Cooper, A. y otros, <a href="https://edepot.wur.nl/629394">«Use-up day and flexible recipes: Reducing household food waste by helping families prepare food they already have»</a>, <i>Resources, Conservation & Recycling</i> (2023). La reducción fue de 27% en Canadá y 33% en Estados Unidos, frente a familias que no lo hicieron.</li>
-      <li id="n44">Ministerio del Medio Ambiente y Programa Reciclo Orgánicos, <a href="https://acuerdochilecanada.mma.gob.cl/wp-content/uploads/2020/02/Guia-Compostaje-Domiciliario.pdf"><i>Guía de compostaje domiciliario</i></a> (2019).</li>
-      <li id="n45">Programa Reciclo Orgánicos, <a href="https://educacion.mma.gob.cl/wp-content/uploads/2022/10/Mini-libro-de-bolsillo-Como-compostar-en-casa.pdf"><i>¿Cómo compostar o vermicompostar en casa?</i></a>.</li>
-      <li id="n46">BioBioChile, <a href="https://www.biobiochile.cl/especial/aqui-tierra/noticias/2023/12/18/finaliza-proyecto-de-compostaje-vecinal-de-fundacion-el-arbol-en-el-gran-concepcion.shtml">«Finaliza proyecto de compostaje vecinal de Fundación El Árbol en el Gran Concepción»</a> (18 de diciembre de 2023).</li>
-      <li id="n47">WRAP, <a href="https://www.wrap.ngo/resources/report/displacement-rates-untangled"><i>Displacement Rates Untangled</i></a> (2025). Las tasas son 82,2% para la ropa reparada y 64,6% para la de segunda mano.</li>
-      <li id="n48">Fundación Reparemos, <a href="https://reparemos.org/">sitio web</a>. Describe sus jornadas y talleres.</li>
-      <li id="n49">Mediabanco, <a href="https://www.mediabanco.com/valparaiso-makerspace-pucv-impulsa-la-reparacion-como-alternativa-al-consumo-textil/">«Makerspace PUCV impulsa la reparación como alternativa al consumo textil»</a>.</li>
-      <li id="n50">DiGiacomo, A. y otros, <a href="https://doi.org/10.1080/09640568.2017.1305332">«Convenience improves composting and recycling rates in high-density residential buildings»</a>, <i>Journal of Environmental Planning and Management</i> (2018). El detalle está en «Lo que muestra la evidencia».</li>
-      <li id="n51">Ministerio del Medio Ambiente, <a href="https://puntoslimpios.mma.gob.cl/">mapa de puntos limpios</a>.</li>
-      <li id="n52">El Desconcierto, <a href="https://eldesconcierto.cl/hoja-ruta/alertan-que-organicos-compost-estan-llegando-mezclados-plastico-perdiendo-material-reciclaje-n5460203">«Alertan que orgánicos para compost están llegando mezclados con plástico»</a> (6 de julio de 2026). Recoge la recomendación de quienes reciben el material.</li>
+      <li id="n1">24 Horas, <a href="https://www.24horas.cl/actualidad/nacional/gobierno-nos-compartamos-bien">«Inicia la segunda etapa del plan “Nos Compostamos Bien”»</a> (29 de marzo de 2026). La reducción es una estimación del programa.</li>
+      <li id="n2">Cooper, A. y otros, <a href="https://edepot.wur.nl/629394">«Use-up day and flexible recipes: Reducing household food waste by helping families prepare food they already have»</a>, <i>Resources, Conservation & Recycling</i> (2023). La reducción fue de 27% en Canadá y 33% en Estados Unidos, frente a familias que no lo hicieron.</li>
+      <li id="n3">Ministerio del Medio Ambiente y Programa Reciclo Orgánicos, <a href="https://acuerdochilecanada.mma.gob.cl/wp-content/uploads/2020/02/Guia-Compostaje-Domiciliario.pdf"><i>Guía de compostaje domiciliario</i></a> (2019).</li>
+      <li id="n4">Programa Reciclo Orgánicos, <a href="https://educacion.mma.gob.cl/wp-content/uploads/2022/10/Mini-libro-de-bolsillo-Como-compostar-en-casa.pdf"><i>¿Cómo compostar o vermicompostar en casa?</i></a>.</li>
+      <li id="n5">BioBioChile, <a href="https://www.biobiochile.cl/especial/aqui-tierra/noticias/2023/12/18/finaliza-proyecto-de-compostaje-vecinal-de-fundacion-el-arbol-en-el-gran-concepcion.shtml">«Finaliza proyecto de compostaje vecinal de Fundación El Árbol en el Gran Concepción»</a> (18 de diciembre de 2023).</li>
+      <li id="n6">WRAP, <a href="https://www.wrap.ngo/resources/report/displacement-rates-untangled"><i>Displacement Rates Untangled</i></a> (2025). Las tasas son 82,2% para la ropa reparada y 64,6% para la de segunda mano.</li>
+      <li id="n7">Fundación Reparemos, <a href="https://reparemos.org/">sitio web</a>. Describe sus jornadas y talleres.</li>
+      <li id="n8">Mediabanco, <a href="https://www.mediabanco.com/valparaiso-makerspace-pucv-impulsa-la-reparacion-como-alternativa-al-consumo-textil/">«Makerspace PUCV impulsa la reparación como alternativa al consumo textil»</a>.</li>
+      <li id="n9">DiGiacomo, A. y otros, <a href="https://doi.org/10.1080/09640568.2017.1305332">«Convenience improves composting and recycling rates in high-density residential buildings»</a>, <i>Journal of Environmental Planning and Management</i> (2018). El detalle está en «Lo que muestra la evidencia».</li>
+      <li id="n10">Ministerio del Medio Ambiente, <a href="https://puntoslimpios.mma.gob.cl/">mapa de puntos limpios</a>.</li>
+      <li id="n11">El Desconcierto, <a href="https://eldesconcierto.cl/hoja-ruta/alertan-que-organicos-compost-estan-llegando-mezclados-plastico-perdiendo-material-reciclaje-n5460203">«Alertan que orgánicos para compost están llegando mezclados con plástico»</a> (6 de julio de 2026). Recoge la recomendación de quienes reciben el material.</li>
+      <li id="n12">Fundación Chile y NielsenIQ, <a href="https://fch.cl/content/uploads/2026/08/Fundacion-Chile-Reciclando-Ando_2026.pdf"><i>Reciclando-Ando 2026</i></a>. Es lo que declaran las personas encuestadas.</li>
+      <li id="n13">24 Horas, con datos de la Superintendencia de Servicios Sanitarios, <a href="https://www.24horas.cl/data/chilenos-gastamos-en-promedio-170-litros-de-agua-al-dia-enterate-de-cuanto-podrias-ahorrar-con-esta-calculadora-3134373">«Chilenos gastamos en promedio 170 litros de agua al día»</a>. La nota no dice de qué año es el promedio.</li>
+      <li id="n14">La Tercera, <a href="https://www.latercera.com/practico/noticia/eficiencia-hidrica-consejos-para-ahorrar-agua/DM24GBH2JJDARHYUWL5CWYLNFQ/">«Eficiencia hídrica: consejos y productos para ahorrar agua»</a>. La cifra la entrega una especialista entrevistada.</li>
+      <li id="n15">La Tercera, <a href="https://www.latercera.com/practico/noticia/eficiencia-hidrica-consejos-para-ahorrar-agua/DM24GBH2JJDARHYUWL5CWYLNFQ/">«Eficiencia hídrica: consejos y productos para ahorrar agua»</a>. Compara comunas del Gran Santiago.</li>
+      <li id="n16">Centro de Ciencia del Clima y la Resiliencia (CR2), <a href="https://www.cr2.cl/wp-content/uploads/2022/06/Infografia_UsoAgua_062022.pdf">«La crítica situación del agua potable en la Región Metropolitana»</a> (2022).</li>
+      <li id="n17">24 Horas, con datos de la Superintendencia de Servicios Sanitarios, <a href="https://www.24horas.cl/data/chilenos-gastamos-en-promedio-170-litros-de-agua-al-dia-enterate-de-cuanto-podrias-ahorrar-con-esta-calculadora-3134373">«Chilenos gastamos en promedio 170 litros de agua al día»</a>. Son máximos aproximados para un año completo.</li>
+      <li id="n18">Emol, <a href="https://www.emol.com/noticias/Tendencias/2022/03/16/1049333/guia-practica-consumo-agua-eficiente.html">guía práctica para un consumo de agua eficiente</a> (16 de marzo de 2022).</li>
+      <li id="n19">Agencia de Protección Ambiental de Estados Unidos (EPA), <a href="https://www.epa.gov/watersense/fix-leak-week">«Fix a Leak Week»</a>. Se refiere a la pieza llamada «flapper».</li>
+      <li id="n20">Agencia de Protección Ambiental de Estados Unidos (EPA), <a href="https://www.epa.gov/watersense/fix-leak-week">«Fix a Leak Week»</a>. Recomienda esperar diez minutos y tirar la cadena después para no manchar.</li>
+      <li id="n21">Emol, <a href="https://www.emol.com/noticias/Nacional/2026/07/03/1204491/estres-hidrico-escasez-lluvias-embalses.html">nota sobre el estrés hídrico y la escasez de lluvias</a> (3 de julio de 2026).</li>
+      <li id="n22">El Desconcierto, <a href="https://eldesconcierto.cl/medio-ambiente/sigue-la-sequia-cientificos-advierten-que-agua-embalsada-lluvias-no-revierte-deficit-y-sobreexplotacion-n5461175">«Sigue la sequía: científicos advierten que agua embalsada por lluvias no revierte déficit»</a> (agosto de 2026).</li>
+      <li id="n23">Instituto Nacional de Estadísticas, <a href="https://www.ine.gob.cl/sala-de-prensa/prensa/general/noticia/2025/05/30/censo-2024-el-61-1-de-los-hogares-residen-en-una-vivienda-propia-y-el-26-2-en-una-vivienda-arrendada">resultados del Censo 2024 sobre viviendas y hogares</a> (30 de mayo de 2025). El total suma los hogares con pozo, camión aljibe y río, vertiente u otra fuente. En Los Ríos, el 80,1% tiene red pública.</li>
+      <li id="n24">Fundación Amulén y Pontificia Universidad Católica de Chile, <a href="https://derechoygestionaguas.uc.cl/wp-content/uploads/2025/05/Informe-Amulen-Pobres-de-Agua.pdf"><i>Pobres de agua</i></a>. Con datos del Censo 2017.</li>
+      <li id="n25">Organización Mundial de la Salud, <a href="https://www.who.int/news-room/fact-sheets/detail/drinking-water">ficha sobre agua para consumo humano</a>.</li>
+      <li id="n26">La Tercera, <a href="https://www.latercera.com/practico/noticia/eficiencia-hidrica-consejos-para-ahorrar-agua/DM24GBH2JJDARHYUWL5CWYLNFQ/">«Eficiencia hídrica: consejos y productos para ahorrar agua»</a>. Son los mismos promedios que se citan arriba.</li>
+      <li id="n27">Kyklos y Asociación Chilena de Municipalidades, <a href="https://www.achm.cl/wp-content/uploads/2025/08/informeKiklos.pdf">informe sobre gestión municipal de residuos</a> (2025), con datos de 2023. Son 7.946.397 toneladas de residuos domiciliarios.</li>
+      <li id="n28">Kyklos y Asociación Chilena de Municipalidades, <a href="https://www.achm.cl/wp-content/uploads/2025/08/informeKiklos.pdf">informe sobre gestión municipal de residuos</a> (2025), con datos de 2023. Se recuperaron 133.797 toneladas. El porcentaje es un cálculo propio con esas dos cifras.</li>
+      <li id="n29">CIPER, <a href="https://www.ciperchile.cl/2021/04/09/reciclaje-domiciliario-en-chile-queremos-pero-no-nos-dejan/">columna sobre el reciclaje domiciliario en Chile</a> (9 de abril de 2021).</li>
+      <li id="n30">Fundación Chile y NielsenIQ, <a href="https://fch.cl/content/uploads/2026/08/Fundacion-Chile-Reciclando-Ando_2026.pdf"><i>Reciclando-Ando 2026</i></a>. El grupo más joven tiene entre 15 y 29 años.</li>
+      <li id="n31">Barómetro del Reciclaje de ReSimple y Cadem, en Emol, <a href="https://www.emol.com/noticias/Nacional/2026/09/22/1212119/barometro-reciclaje-chile-frecuencia.html">nota sobre la frecuencia del reciclaje</a> (22 de septiembre de 2026). En 2025 era el 30%.</li>
+      <li id="n32">Barómetro del Reciclaje de ReSimple y Cadem, en El Desconcierto, <a href="https://eldesconcierto.cl/hoja-ruta/reciclaje-chile-la-gente-sabe-mejor-que-residuos-reciclar-pero-solo-un-52-cree-que-es-facil-n5462542">«Reciclaje en Chile: la gente sabe mejor qué residuos reciclar, pero solo un 52% cree que es fácil»</a> (24 de septiembre de 2026). En las casas de condominio, el 38%.</li>
+      <li id="n33">El Desconcierto, <a href="https://eldesconcierto.cl/hoja-ruta/alertan-que-organicos-compost-estan-llegando-mezclados-plastico-perdiendo-material-reciclaje-n5460203">«Alertan que orgánicos para compost están llegando mezclados con plástico»</a> (6 de julio de 2026). </li>
+      <li id="n34">Ministerio del Medio Ambiente, <a href="https://economiacircular.mma.gob.cl/wp-content/uploads/2021/03/Estrategia-Nacional-de-Residuos-Organicos-Chile-2040.pdf"><i>Estrategia Nacional de Residuos Orgánicos, Chile 2040</i></a> (2021). Se refiere al conjunto de los residuos municipales, no solo a los de las casas.</li>
+      <li id="n35">Ministerio del Medio Ambiente, <a href="https://economiacircular.mma.gob.cl/wp-content/uploads/2021/03/Estrategia-Nacional-de-Residuos-Organicos-Chile-2040.pdf"><i>Estrategia Nacional de Residuos Orgánicos, Chile 2040</i></a> (2021). Señala que son la principal fuente de gases de efecto invernadero del sector de residuos.</li>
+      <li id="n36">Fundación Chile y NielsenIQ, <a href="https://fch.cl/content/uploads/2026/08/Fundacion-Chile-Reciclando-Ando_2026.pdf"><i>Reciclando-Ando 2026</i></a>. El 12% lo hace en su casa, el 10% en una compostera comunitaria y el 3% con un servicio de retiro.</li>
+      <li id="n37">Fundación Chile y NielsenIQ, <a href="https://fch.cl/content/uploads/2026/08/Fundacion-Chile-Reciclando-Ando_2026.pdf"><i>Reciclando-Ando 2026</i></a>. Responde a la pregunta «¿Qué te impide compostar?».</li>
+      <li id="n38">El Desconcierto, <a href="https://eldesconcierto.cl/hoja-ruta/casi-200-mil-al-ano-chile-desperdicia-88-kilos-comida-persona-mientras-la-estrategia-nacional-no-avanza-n5462656">nota sobre el desperdicio de comida en los hogares chilenos</a> (29 de septiembre de 2026).</li>
+      <li id="n39">CNN Chile, <a href="https://www.cnnchile.com/pais/estudio-ipsos-despercidio-alimentos-hogares-chile/">«Estudio Ipsos: 9 de cada 10 hogares desperdician alimentos en Chile»</a> (septiembre de 2023).</li>
+      <li id="n40">Fundación Chile y NielsenIQ, <a href="https://fch.cl/content/uploads/2026/08/Fundacion-Chile-Reciclando-Ando_2026.pdf"><i>Reciclando-Ando 2026</i></a>. Suma las tres formas de compostar en una sola barra.</li>
+      <li id="n41">Fundación Chile y NielsenIQ, <a href="https://fch.cl/content/uploads/2026/08/Fundacion-Chile-Reciclando-Ando_2026.pdf"><i>Reciclando-Ando 2026</i></a>. La medición de 2025 dio un resultado parecido.</li>
+      <li id="n42">Fundación Heinrich Böll y Fundación Basura, <a href="https://cl.boell.org/sites/default/files/2025-07/reparacion-y-retornabilidad.pdf">informe sobre reparación y retornabilidad</a> (2025).</li>
+      <li id="n43">El Desconcierto, <a href="https://eldesconcierto.cl/hoja-ruta/la-ruta-la-ropa-usada-que-convirtio-chile-el-tercer-importador-mundial-y-al-desierto-su-vertedero-n5461794">«La ruta de la ropa usada que convirtió a Chile en el tercer importador mundial»</a> (agosto de 2026).</li>
+      <li id="n44">El Desconcierto, <a href="https://eldesconcierto.cl/2026/03/19/independencia-impulsa-jornada-sostenible-con-reparacion-comunitaria-de-textiles-objetos-tecnologicos-y-bicicletas-este-sabado">nota sobre la jornada de reparación comunitaria en Independencia</a> (19 de marzo de 2026). La convocó Independencia Ciudadana con la Fundación Reparemos.</li>
+      <li id="n45">El Desconcierto, <a href="https://eldesconcierto.cl/hoja-ruta/penalolen-prepara-masiva-jornada-gratuita-reparacion-ropa-y-aparatos-electronicos-talleres-y-teatro-n5459239">«Peñalolén prepara masiva jornada gratuita de reparación de ropa y aparatos electrónicos»</a>.</li>
+      <li id="n46">Diario Financiero, <a href="https://www.df.cl/df-mas/capital/estilo-de-vida-ed/el-arte-de-no-dejar-morir-las-cosas">«El arte de no dejar morir las cosas»</a> (31 de julio de 2026).</li>
+      <li id="n47">Kyklos y Asociación Chilena de Municipalidades, <a href="https://www.achm.cl/wp-content/uploads/2025/08/informeKiklos.pdf">informe sobre gestión municipal de residuos</a> (2025), con datos de 2023. Algunas comunas no tienen un catastro.</li>
+      <li id="n48">Emol, <a href="https://www.emol.com/noticias/Nacional/2025/05/30/1167784/microbasurales-santiago.html">nota sobre los microbasurales mapeados por vecinos de Santiago</a> (30 de mayo de 2025).</li>
+      <li id="n49">Bravo Cariqueo, E., <a href="https://repositorio.uchile.cl/handle/2250/170490">memoria de Geografía sobre sitios de desechos ilegales en Lampa</a>, Universidad de Chile (2019). Se consultó el resumen.</li>
+      <li id="n50">Emol, <a href="https://www.emol.com/noticias/Nacional/2026/02/05/1190670/colillas-plastico-lideran-basura-playa.html">nota sobre la basura en las playas de Chile</a> (5 de febrero de 2026). Con datos de Científicos de la Basura, de la Universidad Católica del Norte, y Oceana.</li>
+      <li id="n51">El Desconcierto, <a href="https://eldesconcierto.cl/2025/08/22/mas-de-40-de-la-basura-domiciliaria-de-chile-termina-en-rellenos-sanitarios-obsoletos-o-que-deben-cerrar-en-menos-de-5-anos">«Más de 40% de la basura domiciliaria de Chile termina en rellenos sanitarios obsoletos o que deben cerrar en menos de 5 años»</a> (22 de agosto de 2025).</li>
+      <li id="n52">EFE, en El Desconcierto, <a href="https://eldesconcierto.cl/2023/07/13/la-pintana-de-ser-uno-de-los-barrios-mas-pobres-de-chile-a-ejemplo-del-reciclaje-organico">reportaje sobre el reciclaje orgánico en La Pintana</a> (13 de julio de 2023).</li>
       <li id="n53">DiGiacomo, A. y otros, <a href="https://doi.org/10.1080/09640568.2017.1305332">«Convenience improves composting and recycling rates in high-density residential buildings»</a>, <i>Journal of Environmental Planning and Management</i> (2018). Primer experimento, en edificios de departamentos.</li>
       <li id="n54">DiGiacomo, A. y otros, <a href="https://doi.org/10.1080/09640568.2017.1305332">«Convenience improves composting and recycling rates in high-density residential buildings»</a>, <i>Journal of Environmental Planning and Management</i> (2018). Segundo experimento, en una residencia de estudiantes.</li>
       <li id="n55">DiGiacomo, A. y otros, <a href="https://doi.org/10.1080/09640568.2017.1305332">«Convenience improves composting and recycling rates in high-density residential buildings»</a>, <i>Journal of Environmental Planning and Management</i> (2018). Cita un estudio de Yau (2012).</li>
@@ -395,75 +269,10 @@ blockquote footer{font:500 14px/1.45 var(--f-ui); color:var(--gris)}
       <li id="n66">Ministerio del Medio Ambiente, <a href="https://economiacircular.mma.gob.cl/wp-content/uploads/2021/03/Estrategia-Nacional-de-Residuos-Organicos-Chile-2040.pdf"><i>Estrategia Nacional de Residuos Orgánicos, Chile 2040</i></a> (2021). La comuna tiene 13.749 habitantes y retira por separado reciclables, orgánicos y descartables.</li>
       <li id="n67">Bravo Cariqueo, E., <a href="https://repositorio.uchile.cl/handle/2250/170490">memoria de Geografía sobre sitios de desechos ilegales en Lampa</a>, Universidad de Chile (2019). Es el estudio citado en «La basura del barrio».</li>
     </ol>
-  </section>
-</div>
+</details></section>
 </main>
 
-
-<style id="guia-css">
-.guia{position:fixed; z-index:20; font-family:var(--f-ui); opacity:0; pointer-events:none; transition:opacity .2s}
-.guia.ver{opacity:1; pointer-events:auto}
-.guia ol{list-style:none; margin:0; padding:0}
-.guia a{display:flex; gap:10px; align-items:baseline; text-decoration:none; color:var(--gris); font:500 14px/1.3 var(--f-ui); padding:7px 0 7px 14px; border-left:3px solid var(--linea)}
-.guia a b{font:400 16px/1 'Anton',Impact,sans-serif; color:inherit; min-width:.8em}
-.guia a:hover{color:var(--negro)}
-.guia a.activo{color:var(--negro); font-weight:700; border-left-color:var(--coral)}
-.guia a.activo b{color:var(--coral)}
-.guia .g-tit{font:italic 400 15px/1.2 var(--f-texto); color:var(--gris); margin:0 0 10px}
-.guia-fila{display:none}
-@media (min-width:1180px){
-  .guia{top:110px; left:max(24px, calc(50% - 340px - 250px)); width:210px; background:var(--crema); padding:16px 16px 12px; border:1px solid var(--linea)}
-}
-@media (max-width:1179px){
-  .guia{top:var(--guia-top,0px); left:0; right:0; background:var(--crema); border-bottom:1px solid var(--linea); box-shadow:0 2px 10px rgba(0,0,0,.06)}
-  .guia .g-tit{display:none}
-  .cab{padding-top:calc(clamp(48px,7vw,96px) + 52px)}
-  .guia-fila{display:flex; align-items:center; gap:4px; padding:0 8px 0 18px; height:52px}
-  .guia-btn{display:flex; align-items:center; gap:10px; flex:1; min-width:0; background:none; border:0; padding:0; font:700 15px/1.2 var(--f-ui); color:var(--negro); text-align:left; cursor:pointer}
-  .guia-btn b{font:400 20px/1 'Anton',Impact,sans-serif; color:var(--coral)}
-  .guia-btn span{overflow:hidden; text-overflow:ellipsis; white-space:nowrap}
-  .guia-btn i{font-style:normal; color:var(--gris); margin-left:auto; transition:transform .2s}
-  .guia.abierta .guia-btn i{transform:rotate(180deg)}
-  .guia-flecha{flex:none; width:40px; height:40px; border:0; background:none; font:700 20px/1 var(--f-ui); color:var(--negro); cursor:pointer}
-  .guia-flecha:disabled{color:var(--linea); cursor:default}
-  .guia ol{display:none; padding:4px 18px 14px}
-  .guia.abierta ol{display:block}
-}
-.parte{scroll-margin-top:72px}
-@media (prefers-reduced-motion:reduce){.guia{transition:none}}
-</style>
-<script>
-(function(){
-  var links=[].slice.call(document.querySelectorAll('.indice ol a'));
-  if(!links.length) return;
-  var items=links.map(function(a,i){return {id:a.getAttribute('href').slice(1), txt:a.textContent, n:i+1}});
-  var nav=document.createElement('nav'); nav.className='guia'; nav.setAttribute('aria-label','Capítulos de este desafío');
-  nav.innerHTML='<div class="guia-fila"><button class="guia-flecha" data-d="-1" aria-label="Capítulo anterior">‹</button><button class="guia-btn" aria-expanded="false"><b></b><span></span><i>▾</i></button><button class="guia-flecha" data-d="1" aria-label="Capítulo siguiente">›</button></div><p class="g-tit">En este desafío</p><ol>'+
-    items.map(function(it){return '<li><a href="#'+it.id+'"><b>'+it.n+'</b>'+it.txt+'</a></li>'}).join('')+'</ol>';
-  document.body.appendChild(nav);
-  var as=[].slice.call(nav.querySelectorAll('ol a')), btn=nav.querySelector('.guia-btn'), actual=0;
-  function ir(i){var el=document.getElementById(items[i].id); if(el) el.scrollIntoView({behavior: matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'}); nav.classList.remove('abierta'); btn.setAttribute('aria-expanded','false');}
-  as.forEach(function(a,i){a.addEventListener('click',function(e){e.preventDefault(); ir(i);})});
-  btn.addEventListener('click',function(){var ab=nav.classList.toggle('abierta'); btn.setAttribute('aria-expanded',ab)});
-  [].forEach.call(nav.querySelectorAll('.guia-flecha'),function(f){f.addEventListener('click',function(){var j=actual+ +f.dataset.d; if(j>=0&&j<items.length) ir(j);})});
-  var indice=document.querySelector('.indice');
-  function marcar(){
-    var y=innerHeight*0.3, k=0;
-    items.forEach(function(it,i){var el=document.getElementById(it.id); if(el && el.getBoundingClientRect().top<=y) k=i;});
-    actual=k;
-    as.forEach(function(a,i){a.classList.toggle('activo',i===k); if(i===k) a.setAttribute('aria-current','true'); else a.removeAttribute('aria-current');});
-    btn.querySelector('b').textContent=items[k].n; btn.querySelector('span').textContent=items[k].txt;
-    var fl=nav.querySelectorAll('.guia-flecha'); fl[0].disabled=k===0; fl[1].disabled=k===items.length-1;
-    var r=indice.getBoundingClientRect(); var notas=document.getElementById('notas');
-    var fin=notas && notas.getBoundingClientRect().top<innerHeight*0.5;
-    var mg=document.querySelector('.migas'); nav.style.setProperty('--guia-top', (mg ? Math.max(0, Math.round(mg.getBoundingClientRect().bottom)) : 0)+'px');
-    var movil=matchMedia('(max-width:1179px)').matches; /* en móvil la barra se ve desde el inicio */
-    nav.classList.toggle('ver', (movil || r.bottom<0) && !fin);
-    if(!nav.classList.contains('ver')) nav.classList.remove('abierta');
-  }
-  addEventListener('scroll',marcar,{passive:true}); addEventListener('resize',marcar); marcar();
-})();
-</script>
+<script src="../js/desafio.js?v=1"></script>
 <script src="../js/datos/areas.js?v=46"></script>
 <script src="../js/menu.js?v=5" data-base="../"></script>
 </body>

@@ -7,276 +7,81 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@500;600;700;800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
-<style>
-:root{--coral:#F0503A; --oscuro:#123F2B; --negro:#151515; --crema:#FBF6EC; --lila:#B8A4F2; --helecho:#70B865; --gris:#5b5750; --coral-txt:#B8321D; --linea:#e4dccb;
-  --f-ui:'Archivo',system-ui,sans-serif; --f-texto:'Source Serif 4',Georgia,serif}
-*{box-sizing:border-box}
-body{margin:0; background:var(--crema); color:var(--negro); font:400 20px/1.65 var(--f-texto); -webkit-font-smoothing:antialiased}
-a{color:inherit}
-.barra{display:flex; align-items:center; justify-content:space-between; padding:18px clamp(20px,4vw,48px); border-bottom:1px solid var(--linea)}
-.marca{font:400 24px/1 'Anton',sans-serif; color:var(--coral); letter-spacing:.02em; text-transform:uppercase; text-decoration:none}
-.nav{display:flex; gap:24px; font:600 15px/1 var(--f-ui)}
-.nav a{text-decoration:none}
-.col{max-width:680px; margin:0 auto; padding:0 22px}
-.cab{padding-top:clamp(48px,7vw,96px); padding-bottom:36px}
-.ruta{font:600 14px/1.4 var(--f-ui); color:var(--gris); margin:0 0 22px}
-.ruta a{text-decoration:none; color:var(--oscuro)}
-h1{font:800 clamp(38px,5.2vw,60px)/1.05 var(--f-ui); letter-spacing:-.025em; margin:0 0 26px; text-wrap:balance}
-.ir{margin:4px 0 14px}
-.ir a{display:inline-flex; align-items:center; gap:18px; padding:10px 10px 10px 24px; background:var(--coral); color:var(--negro); border-radius:999px; text-decoration:none; transition:transform .25s cubic-bezier(.16,1,.3,1), background .2s}
-.ir-txt{display:flex; flex-direction:column; line-height:1.15}
-.ir-txt em{font:italic 400 17px/1.15 var(--f-texto)}
-.ir-txt b{font:800 19px/1.15 var(--f-ui); letter-spacing:-.01em}
-.ir-flecha{display:grid; place-items:center; width:46px; height:46px; border-radius:50%; background:var(--negro); color:#fff; flex:none; transition:transform .25s cubic-bezier(.16,1,.3,1)}
-.ir-flecha svg{width:20px; height:20px; fill:none; stroke:currentColor; stroke-width:2.2; stroke-linecap:round; stroke-linejoin:round}
-.ir a:hover{transform:translateY(-2px); background:#F26A55}
-.ir a:hover .ir-flecha{transform:translateY(3px)}
-.ir a:focus-visible{outline:3px solid var(--negro); outline-offset:3px}
-@media (prefers-reduced-motion:reduce){.ir a,.ir-flecha{transition:none}}
-.entrada{font:400 clamp(21px,2vw,24px)/1.5 var(--f-texto); color:#2b2824; margin:0 0 28px}
-.meta{font:500 14px/1.5 var(--f-ui); color:var(--gris); margin:0; padding-top:18px; border-top:1px solid var(--linea)}
-figure.foto{margin:0 auto 12px; max-width:1100px; padding:0 22px}
-figure.foto img{width:100%; aspect-ratio:16/8; object-fit:cover; display:block}
-figure.foto figcaption{font:500 14px/1.5 var(--f-ui); color:var(--gris); margin-top:10px}
-.indice{margin:56px 0 8px; padding:22px 0; border-top:2px solid var(--negro); border-bottom:1px solid var(--linea); font:600 16px/1.5 var(--f-ui)}
-.indice p{margin:0 0 10px; font:italic 400 18px/1.2 var(--f-texto); color:var(--gris)}
-.indice ol{margin:0; padding-left:22px}
-.indice a{text-decoration:none}
-.indice a:hover{text-decoration:underline}
-section.parte{padding-top:64px}
-h2{font:700 clamp(27px,3vw,34px)/1.15 var(--f-ui); letter-spacing:-.02em; margin:0 0 22px; text-wrap:balance}
-h2:has(.n){display:flex; align-items:center; gap:.42em; font-size:clamp(30px,3.6vw,42px); line-height:1.08}
-h2 .n{flex:none; font:400 1.5em/1 'Anton',Impact,sans-serif; color:var(--coral); letter-spacing:0; padding-right:.36em; border-right:3px solid currentColor}
-h3{font:700 21px/1.3 var(--f-ui); letter-spacing:-.01em; margin:40px 0 10px}
-p{margin:0 0 22px}
-sup a{font:700 12px/1 var(--f-ui); color:var(--coral-txt); text-decoration:none; padding:0 1px}
-.grafico{margin:34px 0 34px; padding:24px 0; border-top:1px solid var(--linea); border-bottom:1px solid var(--linea)}
-.grafico h3{font:700 16px/1.35 var(--f-ui); margin:0 0 18px}
-.barras{display:grid; grid-template-columns:repeat(4,1fr); gap:18px; align-items:end; height:210px}
-.barras div{display:flex; flex-direction:column; justify-content:flex-end; height:calc(100% - 78px)}
-.barras span{display:block; flex:none; background:var(--coral); opacity:.45}
-.barras div:last-child span{opacity:1}
-.barras.tres{grid-template-columns:repeat(3,1fr); max-width:560px}
-.barras.dos{grid-template-columns:repeat(2,1fr); max-width:460px}
-.barras b{font:700 26px/1 var(--f-ui); margin-bottom:8px}
-.barras i{font:500 14px/1.25 var(--f-ui); font-style:normal; color:var(--gris); margin-top:8px; height:2.5em; flex:none}
-.grafico small{display:block; font:500 13px/1.45 var(--f-ui); color:var(--gris); margin-top:16px}
-blockquote{margin:40px 0; padding:0 0 0 24px; border-left:3px solid var(--coral)}
-blockquote p{font:400 italic 24px/1.45 var(--f-texto); margin:0 0 12px}
-blockquote footer{font:500 14px/1.45 var(--f-ui); color:var(--gris)}
-.tuyo{background:var(--oscuro); color:#fff; margin-top:72px; padding:clamp(56px,7vw,88px) 0}
-.tuyo h2 .n{color:var(--helecho)}
-.tuyo p{color:#eef2ee}
-.tuyo blockquote{border-left-color:var(--helecho)}
-.tuyo blockquote p{color:#fff}
-.tuyo blockquote footer{color:#fff}
-.tuyo sup a{color:var(--helecho)}
-.preguntas{list-style:none; margin:40px 0 0; padding:0; border-top:1px solid rgba(255,255,255,.2)}
-.preguntas li{font:600 clamp(22px,2.4vw,27px)/1.35 var(--f-ui); letter-spacing:-.01em; padding:22px 0; border-bottom:1px solid rgba(255,255,255,.2)}
-.circulos{margin-top:8px}
-.circulos{position:relative}
-.circulos{--col:64px}
-.circulo{position:relative; display:grid; grid-template-columns:var(--col) 1fr; column-gap:22px; padding:0 0 40px}
-.circulo>*{grid-column:2}
-.circulo::before{content:""; grid-column:1; grid-row:1 / span 9; justify-self:center; align-self:start; margin-top:2px; width:var(--d,16px); height:var(--d,16px); border-radius:50%; border:2px solid var(--coral); background:var(--crema); position:relative; z-index:1}
-.circulo:not(:last-child)::after{content:""; position:absolute; left:calc(var(--col) / 2 - 1px); top:calc(var(--d,16px) + 4px); bottom:0; width:2px; background:var(--linea)}
-.circulo:nth-child(1){--d:14px}.circulo:nth-child(2){--d:22px}.circulo:nth-child(3){--d:30px}.circulo:nth-child(4){--d:38px}.circulo:nth-child(5){--d:46px}.circulo:nth-child(6){--d:54px}.circulo:nth-child(n+7){--d:60px}
-.circulo:last-child::before{background:var(--coral)}
-@media (max-width:600px){.circulos{--col:40px}.circulo{column-gap:12px}.circulo:nth-child(n+4){--d:34px}}
-.circulo .donde{font:italic 400 18px/1.2 var(--f-texto); color:var(--coral-txt); margin:0 0 6px}
-.circulo h3{margin:0 0 10px; font-size:24px}
-.circulo p:last-child{margin-bottom:0}
-.org{display:flex; gap:10px; flex-wrap:wrap; margin-top:16px}
-.org a{font:600 15px/1 var(--f-ui); border:1.5px solid var(--negro); border-radius:999px; padding:10px 16px; text-decoration:none}
-.nosabe{background:#f3ecdd; padding:30px 28px; margin-top:28px}
-.nosabe p:last-child{margin:0}
-.profundizar{margin-top:72px}
-.profundizar h3.sub{font:italic 400 22px/1.2 var(--f-texto); color:var(--negro); margin:44px 0 4px; padding-bottom:10px; border-bottom:1px solid var(--linea)}
-.recurso{padding:24px 0; border-bottom:1px solid var(--linea)}
-.recurso:first-of-type{border-top:2px solid var(--negro)}
-.recurso .tipo{font:600 14px/1.4 var(--f-ui); color:var(--gris); margin:0 0 6px}
-.recurso h3{font:700 20px/1.3 var(--f-ui); letter-spacing:-.01em; margin:0 0 4px}
-.recurso h3 a{text-decoration:none} .recurso h3 a:hover{text-decoration:underline}
-.recurso .autor{font:500 15px/1.4 var(--f-ui); margin:0 0 10px}
-.recurso p.r{font-size:18px; margin:0}
-.orgs{margin-top:20px; display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px}
-.orgs a{display:flex; flex-direction:column; gap:12px; padding:22px 22px 20px; background:#fff; border:1px solid var(--linea); border-top:3px solid var(--oscuro); text-decoration:none; color:inherit; transition:border-color .2s}
-.orgs img{width:48px; height:48px; border-radius:50%; background:#fff; border:1px solid var(--linea); padding:9px; flex:none}
-.orgs a>div{display:flex; flex-direction:column; flex:1}
-.orgs h3{font:700 19px/1.25 var(--f-ui); margin:0 0 6px}
-.orgs p{font-size:17px; line-height:1.45; margin:0 0 14px; flex:1}
-.orgs span{font:600 14px/1 var(--f-ui); color:var(--coral-txt)}
-.orgs a:hover{border-top-color:var(--coral)}
-.orgs a:hover h4{text-decoration:underline}
-.orgs a:focus-visible{outline:3px solid var(--coral); outline-offset:2px}
-@media (max-width:560px){.orgs{grid-template-columns:1fr}}
-.buscar-orgs{display:flex; align-items:center; justify-content:space-between; gap:18px; margin-top:16px; padding:22px 24px; background:var(--oscuro); color:#fff; text-decoration:none}
-.buscar-orgs b{display:block; font:700 20px/1.25 var(--f-ui); margin-bottom:4px}
-.buscar-orgs span{display:block; font:500 16px/1.4 var(--f-ui); color:#d9e6dc}
-.buscar-orgs i{font:700 26px/1 var(--f-ui); font-style:normal; flex:none}
-.buscar-orgs:hover b{text-decoration:underline}
-.buscar-orgs:focus-visible{outline:3px solid var(--coral); outline-offset:2px}
-
-.video{position:relative; aspect-ratio:16/9; background:#000; margin:0 0 16px}
-.video iframe{position:absolute; inset:0; width:100%; height:100%; border:0}
-.recurso.lectura{display:flex; gap:20px; align-items:flex-start}
-.mini{flex:none; width:120px; height:90px; object-fit:cover; border:1px solid var(--linea); background:#fff; display:block}
-.mini.tipo-txt{display:flex; flex-direction:column; justify-content:space-between; padding:10px; font:700 13px/1.2 var(--f-ui); color:#fff; text-decoration:none}
-.mini.tipo-txt small{font:600 11px/1.2 var(--f-ui); opacity:.85}
-@media (max-width:640px){.mini{width:88px; height:68px}}
-.ayuda{font:500 16px/1.5 var(--f-ui); border-top:2px solid var(--negro); padding-top:20px; margin-top:64px}
-.ayuda b{font-weight:700}
-.ayuda p{margin:0 0 8px}
-.notas{font:400 15px/1.55 var(--f-ui); color:#3a3631; margin-top:56px; padding:28px 0 96px; border-top:1px solid var(--linea)}
-.notas h2{font-size:20px; margin-bottom:16px}
-.notas ol{padding-left:22px; margin:0}
-.notas li{margin-bottom:8px}
-@media (max-width:640px){body{font-size:18px} .nav{gap:16px; font-size:14px} .nav .nb{display:none} .barra{flex-wrap:wrap; row-gap:12px} .nav{width:100%; justify-content:space-between} figure.foto{padding:0} figure.foto figcaption{padding:0 22px} .barras{height:180px; margin-bottom:40px}}
-
-.relacionados{margin:56px 0 0; padding:22px 0 18px; border-top:2px solid var(--negro)}
-.relacionados+.indice{margin-top:28px}
-.relacionados p{margin:0 0 10px; font:italic 400 18px/1.2 var(--f-texto); color:var(--gris)}
-.relacionados ul{list-style:none; margin:0; padding:0; columns:2; column-gap:28px}
-.relacionados li{font:600 16px/1.35 var(--f-ui); padding:5px 0; break-inside:avoid}
-.relacionados a{text-decoration:none}
-.relacionados a:hover{text-decoration:underline}
-.relacionados small{font:500 13px/1 var(--f-ui); color:var(--gris)}
-@media (max-width:560px){.relacionados ul{columns:1}}
-.migas{position:sticky; top:0; z-index:40; background:rgba(251,246,236,.95); -webkit-backdrop-filter:blur(10px); backdrop-filter:blur(10px); border-bottom:1px solid var(--linea); padding:11px clamp(20px,4vw,48px)}
-.migas ol{list-style:none; margin:0; padding:0; display:flex; align-items:center; gap:8px; font:600 14px/1.3 var(--f-ui); color:var(--gris); white-space:nowrap; overflow:hidden}
-.migas li{display:flex; align-items:center; gap:8px; min-width:0}
-.migas li:not([aria-current]){flex:none}
-.migas li+li::before{content:"›"; color:var(--coral); font-weight:700}
-.migas a{color:var(--gris); text-decoration:none}
-.migas a:hover{color:var(--negro); text-decoration:underline; text-underline-offset:3px}
-.migas [aria-current]{color:var(--negro); overflow:hidden; text-overflow:ellipsis}
-.migas [aria-current] span{overflow:hidden; text-overflow:ellipsis}
-.circulo{scroll-margin-top:64px}
-.nav a{white-space:nowrap}
-@media (max-width:760px){.nav{overflow-x:auto; scrollbar-width:none; gap:18px}.nav::-webkit-scrollbar{display:none}}
-.puerta{margin:30px 0 34px; padding:20px 22px; background:#f3ecdd; border-left:4px solid var(--coral)}
-.puerta p{font:500 17px/1.5 var(--f-ui); margin:0 0 10px}
-.puerta a{font:700 16px/1.3 var(--f-ui); color:var(--coral-txt); text-underline-offset:3px}
-.puerta a i{font-style:normal}
-.puerta a:hover{color:var(--negro)}
-.puerta a[data-prep] i::after{content:"  En preparación"; font:500 13px/1 var(--f-ui); color:var(--gris)}
-</style>
+<link rel="stylesheet" href="../css/desafio.css?v=4">
 </head>
 <body>
 <header class="barra"><a class="marca" href="../#/">Minga Social</a><nav class="nav"><a href="../#/temas">Causas</a><a href="../que-puedo-hacer.html">¿Qué puedo hacer?</a><a href="../#/noticias">Noticias</a><a href="../organizaciones.html">Organizaciones</a><a href="../#/minga">¿Qué es una minga?</a><a class="nb" href="../#/buscar">Buscar</a></nav></header>
-<nav class="migas" aria-label="Estás en"><ol><li><a href="../#/temas">Causas</a></li><li><a href="../#/area/ambiente">Medio ambiente y animales</a></li><li aria-current="page"><span>Animales abandonados</span></li></ol></nav>
-<main>
-<div class="col cab">
-  <h1>Animales abandonados</h1>
-  <p class="entrada">Un perro duerme frente al almacén. Todos lo saludan y nadie sabe bien de quién es. En Chile se estima que hay unos cuatro millones de perros y gatos en la calle sin supervisión. Muchos tienen una casa: salen solos, se pierden o alguien los dejó ir. Y siguen naciendo camadas que nadie esperaba: entre los perros machos con dueño, solo está esterilizado el 21%.</p>
-  <p class="entrada">Como esto parte en las casas, desde ellas se puede cambiar. En el sur de Chile, un grupo de investigadores contó los perros calle por calle: había más donde más vecinos dejaban salir a los suyos. Lo que cada familia decide con su mascota también les toca a los vecinos. También ayuda quien no tiene mascota, como la vecina que consigue la sede o el sobrino que lleva en auto al gato de su tía. ¿De quién es el perro que duerme en tu esquina?</p>
-  <p class="ir"><a href="#p3"><span class="ir-txt"><em>Esto me importa.</em><b>¿Qué puedo hacer?</b></span><span class="ir-flecha" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 5v14M6 13l6 6 6-6"/></svg></span></a></p>
+
+<main class="dos-puertas" data-color="helecho">
+<div class="poster"><img src="https://images.unsplash.com/photo-1729707014853-bbbf52a97781?w=1800&q=72&auto=format&fit=crop" style="object-position:50% 18%" alt="Tres perros descansan en la vereda junto a unos hombres sentados en bancas azules, en Vicuña">
+  <div class="w">
+    <nav class="migas" aria-label="Estás en"><ol><li><a href="../#/temas">Causas</a></li><li><a href="../#/area/ambiente">Medio ambiente y animales</a></li><li aria-current="page"><span>Animales abandonados</span></li></ol></nav>
+    <h1>Animales abandonados</h1>
+  </div>
 </div>
-<figure class="foto"><img src="https://images.unsplash.com/photo-1729707014853-bbbf52a97781?w=1800&q=72&auto=format&fit=crop" style="object-position:50% 18%" alt="Tres perros descansan en la vereda junto a unos hombres sentados en bancas azules, en Vicuña"><figcaption>Perros en una calle de Vicuña. En Chile se estima que hay unos cuatro millones de perros y gatos en la calle sin supervisión, y muchos tienen casa.</figcaption></figure>
-<div class="col">
-  <nav class="relacionados" aria-label="Desafíos relacionados"><p>Desafíos relacionados</p><ul><li><a href="agua-residuos.html">Agua y residuos</a></li><li><a href="seguridad-barrio.html">Seguridad en el barrio</a></li><li><a href="soledad.html">Soledad en personas mayores</a></li><li><a href="fin-de-mes.html">Llegar a fin de mes</a></li><li><a href="redes-de-cuidado.html">Redes de cuidado</a></li><li><a href="calle-vivienda.html">Vivienda y situación de calle</a></li></ul></nav>
-  <nav class="indice" aria-label="En este desafío"><p>En este desafío</p><ol>
-    <li><a href="#p1">Lo que está pasando</a></li>
-    <li><a href="#p2">Por qué también es asunto tuyo</a></li>
-    <li><a href="#p3">Cómo hacerse cargo</a></li>
-    <li><a href="#p7">Organizaciones que trabajan en esto</a></li>
-    <li><a href="#p4">Lo que muestra la evidencia</a></li>
-    <li><a href="#p5">Lo que todavía no sabemos</a></li>
-    <li><a href="#p6">Para profundizar</a></li>
-  </ol></nav>
-  <section class="parte" id="p1">
-    <h2><span class="n">1</span>Lo que está pasando</h2>
-    <p>Casi todos los barrios de Chile tienen un perro conocido. Le ponen nombre, le dejan agua, le guardan un pedazo de pan. Es una costumbre llena de cariño. Al mismo tiempo, vivir en la calle es duro para el animal: pasa frío, se enferma y puede morir atropellado o intoxicado.<sup><a href="#n1">1</a></sup> También trae problemas para las personas, como mordeduras, bolsas de basura rotas y miedo al caminar.</p>
-    <p>Los perros y los gatos no eligen dónde vivir. Dependen de lo que hacen las personas con ellos, y por eso este problema tiene una parte que está en manos de cada familia.</p>
-    <h3>Tenencia responsable</h3>
-    <p>Tres de cada cuatro hogares chilenos tienen perros o gatos. En el campo son todavía más: 83%.<sup><a href="#n2">2</a></sup> Para la gran mayoría son parte de la familia. Lo dice más del 93% de quienes viven con uno.<sup><a href="#n3">3</a></sup></p>
-    <p>Un estudio de 2021, que encargó la Subdere a la Universidad Católica, calculó que hay 8,3 millones de perros y 4,2 millones de gatos con dueño. Estimó además que unos 3,5 millones de perros y casi 600 mil gatos andan en la calle sin supervisión. Sumados, son unos cuatro millones.<sup><a href="#n4">4</a></sup> Esa cifra se suele leer como si fueran animales sin dueño, y no es así: cuenta a los que se ven solos, tengan casa o no. La investigación chilena coincide en que una parte importante de los perros que circulan por calles y caminos tiene un hogar, o lo tuvo hasta que lo abandonaron.<sup><a href="#n5">5</a></sup> Los autores del cálculo advierten que puede tener sesgos.<sup><a href="#n6">6</a></sup></p>
-    <p>¿De dónde vienen? En el sur, un equipo recorrió 213 tramos de calles y caminos alrededor de Valdivia y La Unión, y conversó con 553 hogares. En la ciudad, el 23% de las casas dejaba salir solos a sus perros, al menos a veces. En el campo, el 62%. Donde más perros con dueño salían, más perros había en la calle.<sup><a href="#n7">7</a></sup> En más de diez mil kilómetros recorridos no encontraron ninguno que viviera de manera salvaje, lejos de las personas.<sup><a href="#n8">8</a></sup></p>
-    <p>Los vecinos lo notan. Más del 60% de esas familias consideraba que los perros sueltos eran un problema en su sector. Mencionaron las heces en la vereda (64%), las bolsas de basura rotas (51%) y haberse sentido amenazados (37%).<sup><a href="#n9">9</a></sup> En todo Chile, las mordeduras notificadas pasaron de 216 a 400 por cada cien mil habitantes entre 2019 y 2024. La tasa es el doble fuera de la casa que dentro de ella.<sup><a href="#n10">10</a></sup> Una parte del aumento puede deberse a que ahora se registran mejor.<sup><a href="#n11">11</a></sup></p>
-    <aside class="puerta"><p>Los perros sueltos rompen las bolsas que quedan en la vereda antes de que pase el camión.</p><a href="agua-residuos.html" data-desafio="agua-residuos">Ver Agua y residuos <i aria-hidden="true">›</i></a></aside>
-    <p>Hay un efecto que se ve menos. Los perros atacan o ahuyentan a animales silvestres como el pudú, el huemul y los zorros. En los estudios chilenos, la mayoría de esos perros tenía dueño o vivía cerca de una comunidad.<sup><a href="#n12">12</a></sup> En las playas del sur, el 45% de los perros andaba sin supervisión y solo el 13% llevaba correa.<sup><a href="#n13">13</a></sup></p>
-    <p>Recoger las heces también cuida a los demás. En 26 parques del Gran Santiago se analizaron 468 muestras, y el 31% tenía parásitos que pueden pasar a las personas. Aparecieron en todos los parques.<sup><a href="#n14">14</a></sup> Una bolsa y la desparasitación al día ayudan a que los niños jueguen en el pasto con menos riesgo.</p>
-    <p>Identificar al animal es otra parte del cuidado. La ley pide ponerle un microchip y anotarlo en el Registro Nacional de Mascotas.<sup><a href="#n15">15</a></sup> Según las propias familias, está inscrito el 38% de los perros y el 21% de los gatos.<sup><a href="#n16">16</a></sup> Si un animal se pierde y no tiene chip ni placa, quien lo encuentra no sabe a quién llamar.</p>
-    <h3>Esterilizar</h3>
-    <p>Una camada que nadie planeó puede ser el comienzo. En Chile está esterilizado el 39% de los perros con dueño y el 59% de los gatos.<sup><a href="#n17">17</a></sup> En Estados Unidos son el 64% y el 82%. En Nueva Zelanda, el 87% y el 97%.<sup><a href="#n18">18</a></sup></p>
-    <p>La diferencia más grande está entre machos y hembras. A las perras se las opera casi tres veces más que a los perros.<sup><a href="#n19">19</a></sup> Es comprensible, porque la camada nace en la casa de la hembra. Pero un macho que sale puede dejar crías en varias casas, sin que su familia se entere.</p>
-    <div class="grafico" role="img" aria-label="Perros con dueño que están esterilizados en Chile. Hembras, 59%. Machos, 21%.">
-      <h3>Perros con dueño que están esterilizados</h3>
-      <div class="barras">
-        <div><b>59%</b><span style="height:85%"></span><i>Hembras</i></div>
-        <div><b>21%</b><span style="height:30%"></span><i>Machos</i></div>
-      </div>
-      <small>Encuesta a 6.333 personas en 36 comunas. Fuente: Atero y otros, 2024.<sup><a href="#n20">20</a></sup></small>
+
+<div class="w trio">
+  <div class="resumen">
+    <p class="entrada">Un perro duerme frente al almacén. Todos lo saludan y nadie sabe bien de quién es. En Chile se estima que hay unos cuatro millones de perros y gatos en la calle sin supervisión. Muchos tienen una casa: salen solos, se pierden o alguien los dejó ir. Y siguen naciendo camadas que nadie esperaba: entre los perros machos con dueño, solo está esterilizado el 21%.</p>
+    <p class="entrada">Como esto parte en las casas, desde ellas se puede cambiar. En el sur de Chile, un grupo de investigadores contó los perros calle por calle: había más donde más vecinos dejaban salir a los suyos. Lo que cada familia decide con su mascota también les toca a los vecinos. También ayuda quien no tiene mascota, como la vecina que consigue la sede o el sobrino que lleva en auto al gato de su tía. ¿De quién es el perro que duerme en tu esquina?</p>
+    <p class="ir"><a href="#p3"><span class="ir-txt"><em>Esto me importa.</em><b>¿Qué puedo hacer?</b></span><span class="ir-flecha" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 5v14M6 13l6 6 6-6"/></svg></span></a></p>
+  </div>
+  <section class="parte tuyo" id="p2">
+    <h2>Por qué también es asunto tuyo</h2>
+    <div class="col">
+    <p>Hace miles de años trajimos a estos animales a vivir con nosotros, y desde entonces dependen de lo que decidamos. No pueden cerrar un portón, pedir una hora al veterinario ni decir dónde viven. Alguien tiene que hacerlo por ellos. Si es tu perro el que sale a dar una vuelta, la vuelta pasa por la puerta de tu vecino, por el jardín infantil y por la plaza. Si no tienes mascota, igual compartes esa vereda, y conoces mejor que nadie a los que duermen en ella. Una camada nacida en una casa termina repartida por todo el barrio. Lo mismo pasa con los cuidados: cuando una familia opera al suyo, la de al lado pregunta dónde lo hizo. Y el cachorro que alguien pensaba comprar puede ser uno que ya espera, a pocas calles, que lo miren. Un barrio que trata bien a sus animales se vuelve un lugar más amable para todos. Eso se construye entre los que viven ahí, y tú eres uno de ellos.</p>
     </div>
-    <p>También hay distancia entre la ciudad y el campo. En las zonas urbanas está esterilizado el 66% de los gatos, y en las rurales, el 39%.<sup><a href="#n21">21</a></sup> Llegar a una clínica desde un sector apartado toma tiempo y necesita un vehículo.</p>
-    <p>El dinero también pesa. La operación es pagada en las clínicas particulares, y su valor cambia mucho de un lugar a otro.<sup><a href="#n22">22</a></sup> En Santiago, la densidad de perros es mayor en las comunas con más pobreza.<sup><a href="#n23">23</a></sup> En el estudio del sur se vio lo mismo en los barrios de menos ingresos, y ahí los vecinos contaron más casos de abandono. También fue donde más familias habían adoptado a un perro de la calle.<sup><a href="#n24">24</a></sup> Los estudios muestran que las dos cosas van juntas. No permiten asegurar cuánto se debe al costo de operar y atender a los animales.</p>
-    <aside class="puerta"><p>Cuando el sueldo se acaba antes de tiempo, la hora al veterinario puede quedar para después.</p><a href="fin-de-mes.html" data-desafio="fin-de-mes">Ver Llegar a fin de mes <i aria-hidden="true">›</i></a></aside>
-    <p>Por eso importan los operativos gratuitos. En Ovalle se coordinan con las juntas de vecinos, y los requisitos se consultan en la sede vecinal.<sup><a href="#n25">25</a></sup> En Chonchi incluyen visitas a los sectores rurales.<sup><a href="#n26">26</a></sup> En Valparaíso, una campaña comenzó en una junta vecinal.<sup><a href="#n27">27</a></sup></p>
-    <h3>Adoptar</h3>
-    <p>La adopción ha crecido. En una encuesta de 2022, el 55% de las mascotas había llegado adoptada, regalada o recogida de la calle. El 13% se había comprado.<sup><a href="#n28">28</a></sup> La diferencia entre especies es grande: se compró el 18% de los perros y apenas el 1% de los gatos.<sup><a href="#n29">29</a></sup></p>
-    <div class="grafico" role="img" aria-label="Cómo llegó la mascota a la casa. Comprada, 13%. Adoptada, regalada o recogida de la calle, 55%.">
-      <h3>Cómo llegó la mascota a la casa</h3>
-      <div class="barras">
-        <div><b>13%</b><span style="height:20%"></span><i>Comprada</i></div>
-        <div><b>55%</b><span style="height:85%"></span><i>Adoptada</i></div>
-      </div>
-      <small>«Adoptada» incluye a las regaladas y recogidas de la calle. Encuesta por internet, 2022. Fuente: Cadem.<sup><a href="#n30">30</a></sup></small>
-    </div>
-    <p>Aun así, hay refugios que se llenan. La Fundación Adopta ha avisado en su sitio que no tenía capacidad para recibir más gatos.<sup><a href="#n31">31</a></sup> En Padre Hurtado, el refugio de Mirada Animal cuida a unos 140 perros.<sup><a href="#n32">32</a></sup> Los adultos suelen esperar más. «La gente siempre se lleva a los gatos chiquitos, pero los grandes no», cuenta Andrea Sanhueza, que lleva 19 años recibiendo gatos en su casa mientras les encuentra familia.<sup><a href="#n33">33</a></sup></p>
-    <p>Adoptar es una decisión de muchos años, y se puede pensar con calma. Quienes no tienen mascotas en Chile dan sobre todo tres razones: el espacio, el tiempo y la responsabilidad.<sup><a href="#n34">34</a></sup> Son buenas razones para conversarlas antes. Un perro adulto y tranquilo puede vivir bien en un departamento si alguien lo saca todos los días.</p>
-    <aside class="puerta"><p>Pasear al perro a la misma hora es también una manera de conocer a los vecinos.</p><a href="soledad.html" data-desafio="soledad-mayores">Ver Soledad en personas mayores <i aria-hidden="true">›</i></a></aside>
-    <h3>Ayudar a un animal en la calle</h3>
-    <p>Lo primero es saber si está perdido. Puede que alguien lo esté buscando a pocas cuadras. Acércate con calma y con cuidado, sin perseguirlo. Si es seguro, ofrécele agua y mira si lleva una placa. Pregunta a los vecinos si lo reconocen.<sup><a href="#n35">35</a></sup> Si gruñe o se esconde, no lo toques y pide ayuda a la municipalidad o a una fundación.</p>
-    <p>El microchip no se ve a simple vista. Lo lee una clínica veterinaria que tenga lector, y a veces también la municipalidad. Con ese número, de quince dígitos, se busca en la consulta pública del Registro Nacional de Mascotas. La página permite contactar a la persona responsable sin mostrar sus datos.<sup><a href="#n36">36</a></sup> Si no tiene chip, sirve pegar un aviso con una foto y avisar a la municipalidad.</p>
-    <p>Mucha gente ya ayuda. En el sur, el 46% de las personas entrevistadas alimentaba a perros de la calle en su sector.<sup><a href="#n37">37</a></sup> Es un gesto valioso, y rinde más si alguien se encarga además de operarlo, vacunarlo y buscarle una casa. En algunos operativos un vecino puede apadrinar a un perro sin dueño: lo inscribe, lo lleva y lo cuida mientras se recupera.<sup><a href="#n38">38</a></sup></p>
-    <p>También existen los hogares temporales, casas que reciben a un animal por unas semanas hasta que lo adoptan.<sup><a href="#n39">39</a></sup> Así queda un lugar libre en el refugio para otro que lo necesita.</p>
-    <aside class="puerta"><p>Una cuadra que se organiza por sus perros ya sabe cómo juntarse para otras cosas.</p><a href="seguridad-barrio.html" data-desafio="seguridad-barrio">Ver Seguridad en el barrio <i aria-hidden="true">›</i></a></aside>
   </section>
 </div>
-<section class="parte tuyo" id="p2">
-  <div class="col">
-    <h2><span class="n">2</span>Por qué también es asunto tuyo</h2>
-    <p>Hace miles de años trajimos a estos animales a vivir con nosotros, y desde entonces dependen de lo que decidamos. No pueden cerrar un portón, pedir una hora al veterinario ni decir dónde viven. Alguien tiene que hacerlo por ellos. Si es tu perro el que sale a dar una vuelta, la vuelta pasa por la puerta de tu vecino, por el jardín infantil y por la plaza. Si no tienes mascota, igual compartes esa vereda, y conoces mejor que nadie a los que duermen en ella. Una camada nacida en una casa termina repartida por todo el barrio. Lo mismo pasa con los cuidados: cuando una familia opera al suyo, la de al lado pregunta dónde lo hizo. Y el cachorro que alguien pensaba comprar puede ser uno que ya espera, a pocas calles, que lo miren. Un barrio que trata bien a sus animales se vuelve un lugar más amable para todos. Eso se construye entre los que viven ahí, y tú eres uno de ellos.</p>
-  </div>
-</section>
-<div class="col">
-  <section class="parte" id="p3">
-    <h2><span class="n">3</span>Cómo hacerse cargo</h2>
-    <p>Son tres acciones. La primera se hace en tu casa o acompañando a alguien cercano. La segunda sirve cuando una familia, la tuya o la de un amigo, está pensando en tener una mascota. La tercera junta a los vecinos con la municipalidad, para que la operación llegue a los animales de todo un barrio.</p>
+
+<nav class="puertas w" aria-label="Las dos partes de este desafío">
+  <a href="#p3"><b>Lo que puedes hacer tú</b><span>Tres acciones y las organizaciones que ya trabajan en esto. 4 minutos de lectura.</span></a>
+  <a href="#p1"><b>El desafío en profundidad</b><span>Lo que está pasando, la evidencia y dónde seguir leyendo. 10 minutos de lectura.</span></a>
+</nav>
+
+<div id="parte1">
+  <section class="parte w" id="p3">
+    <div class="cabeza"><h2>Cómo hacerse cargo</h2><div><p>Son tres acciones. La primera se hace en tu casa o acompañando a alguien cercano. La segunda sirve cuando una familia, la tuya o la de un amigo, está pensando en tener una mascota. La tercera junta a los vecinos con la municipalidad, para que la operación llegue a los animales de todo un barrio.</p></div></div>
     <div class="circulos">
       <div class="circulo" id="hacer-1">
         <p class="donde">En tu casa, durante este mes</p>
         <h3>Esterilizar a tu mascota</h3>
-        <p>Evita las camadas de tu animal para siempre. En los machos tiene otro efecto que ayuda: a seis de cada diez perros que se escapaban, la operación les redujo ese hábito al menos a la mitad.<sup><a href="#n40">40</a></sup></p>
-        <p><b>Pide una hora.</b> Llama a la municipalidad y pregunta por la oficina de tenencia responsable, o por medio ambiente. Muchas comunas tienen operativos gratuitos con cupos. Si no hay fecha cercana, consulta en una clínica. El veterinario te dirá a qué edad hacerlo, porque depende de la especie, el sexo y el tamaño.<sup><a href="#n41">41</a></sup></p>
-        <p><b>Prepárate para el día.</b> El animal debe ir sano y en ayunas, con las horas que te indiquen. La operación se hace con anestesia general, y la mayoría vuelve a la normalidad entre uno y tres días después.<sup><a href="#n42">42</a></sup> En casa necesita reposo, sus remedios a la hora y que no se lama la herida.<sup><a href="#n43">43</a></sup></p>
-        <p><b>Aprovecha la visita.</b> Pide que le pongan el microchip y luego inscríbelo a tu nombre, con un teléfono que uses. El chip sin inscripción no permite encontrarte.<sup><a href="#n44">44</a></sup> Y sigue cuidando el portón, porque un animal operado también se pierde.</p>
+        <p>Evita las camadas de tu animal para siempre. En los machos tiene otro efecto que ayuda: a seis de cada diez perros que se escapaban, la operación les redujo ese hábito al menos a la mitad.<sup><a href="#n1">1</a></sup></p>
+        <details><summary>Cómo hacerlo, paso a paso</summary>
+        <p><b>Pide una hora.</b> Llama a la municipalidad y pregunta por la oficina de tenencia responsable, o por medio ambiente. Muchas comunas tienen operativos gratuitos con cupos. Si no hay fecha cercana, consulta en una clínica. El veterinario te dirá a qué edad hacerlo, porque depende de la especie, el sexo y el tamaño.<sup><a href="#n2">2</a></sup></p>
+        <p><b>Prepárate para el día.</b> El animal debe ir sano y en ayunas, con las horas que te indiquen. La operación se hace con anestesia general, y la mayoría vuelve a la normalidad entre uno y tres días después.<sup><a href="#n3">3</a></sup> En casa necesita reposo, sus remedios a la hora y que no se lama la herida.<sup><a href="#n4">4</a></sup></p>
+        <p><b>Aprovecha la visita.</b> Pide que le pongan el microchip y luego inscríbelo a tu nombre, con un teléfono que uses. El chip sin inscripción no permite encontrarte.<sup><a href="#n5">5</a></sup> Y sigue cuidando el portón, porque un animal operado también se pierde.</p>
         <p><b>Si no tienes mascota.</b> Ofrécele llevar en auto a la gata de una vecina mayor, o quédate con ella mientras se recupera. A veces es eso lo que falta.</p>
+        </details>
       </div>
       <div class="circulo" id="hacer-2">
         <p class="donde">Cuando tú o alguien cercano quiera una mascota</p>
         <h3>Adoptar en vez de comprar</h3>
-        <p>El efecto es directo: un animal sale del refugio o de la calle y su lugar queda para otro. En Estados Unidos se preguntó a más de 22 mil personas que habían adoptado. Más del 94% evaluó bien la experiencia, tanto el primer día como un mes después.<sup><a href="#n45">45</a></sup></p>
+        <p>El efecto es directo: un animal sale del refugio o de la calle y su lugar queda para otro. En Estados Unidos se preguntó a más de 22 mil personas que habían adoptado. Más del 94% evaluó bien la experiencia, tanto el primer día como un mes después.<sup><a href="#n6">6</a></sup></p>
+        <details><summary>Cómo hacerlo, paso a paso</summary>
         <p><b>Conversen antes de mirar fotos.</b> Quién lo saca en la mañana, dónde duerme, quién lo cuida en vacaciones, si alguien tiene alergia, si el arriendo permite animales. Un perro o un gato puede acompañarlos más de diez años.</p>
-        <p><b>Busquen según la vida que llevan.</b> En PetMatch se puede filtrar por edad, tamaño y carácter, y escribir directo al refugio.<sup><a href="#n46">46</a></sup> Pregunten también en la municipalidad y en las fundaciones de más abajo. Consideren a un adulto: ya se sabe de qué porte es y cómo se comporta.</p>
+        <p><b>Busquen según la vida que llevan.</b> En PetMatch se puede filtrar por edad, tamaño y carácter, y escribir directo al refugio.<sup><a href="#n7">7</a></sup> Pregunten también en la municipalidad y en las fundaciones de más abajo. Consideren a un adulto: ya se sabe de qué porte es y cómo se comporta.</p>
         <p><b>Vayan a conocerlo.</b> Pregunten por su salud, si convive con niños o con otros animales y si está esterilizado. Es normal que la fundación les haga preguntas o visite la casa.</p>
-        <p><b>Denle tiempo.</b> En las primeras semanas muchos perros orinan adentro, muerden al jugar o lloran si se quedan solos.<sup><a href="#n47">47</a></sup> Una rutina fija le ayuda a acomodarse. Si se complica, llamen a la fundación antes de rendirse.</p>
+        <p><b>Denle tiempo.</b> En las primeras semanas muchos perros orinan adentro, muerden al jugar o lloran si se quedan solos.<sup><a href="#n8">8</a></sup> Una rutina fija le ayuda a acomodarse. Si se complica, llamen a la fundación antes de rendirse.</p>
+        </details>
       </div>
       <div class="circulo" id="hacer-3">
         <p class="donde">En tu barrio, durante unos dos o tres meses</p>
         <h3>Organizar con la municipalidad operativos de esterilización masiva en el barrio</h3>
-        <p>Esterilizar cambia las cosas cuando participan muchos y se repite en el tiempo. En una provincia de Tailandia donde se hizo así, después se veían menos perros por kilómetro y menos cachorros.<sup><a href="#n48">48</a></sup></p>
+        <p>Esterilizar cambia las cosas cuando participan muchos y se repite en el tiempo. En una provincia de Tailandia donde se hizo así, después se veían menos perros por kilómetro y menos cachorros.<sup><a href="#n9">9</a></sup></p>
+        <details><summary>Cómo hacerlo, paso a paso</summary>
         <p><b>Hagan una lista.</b> Entre tres o cuatro vecinos, pregunten casa por casa cuántos perros y gatos hay, si son machos o hembras y cuáles faltan por operar. Anoten también a los de la calle y quién los alimenta. Con esa lista la conversación con la municipalidad es mucho más fácil.</p>
-        <p><b>Pidan una fecha.</b> Vayan con la junta de vecinos a la oficina de tenencia responsable. Ofrezcan lo que ustedes pueden poner: la sede, las inscripciones y gente para ordenar la fila. En Ovalle, las sedes informan cómo inscribirse y cómo preparar al animal.<sup><a href="#n49">49</a></sup></p>
+        <p><b>Pidan una fecha.</b> Vayan con la junta de vecinos a la oficina de tenencia responsable. Ofrezcan lo que ustedes pueden poner: la sede, las inscripciones y gente para ordenar la fila. En Ovalle, las sedes informan cómo inscribirse y cómo preparar al animal.<sup><a href="#n10">10</a></sup></p>
         <p><b>Ayuden a que todos lleguen.</b> Recuerden la hora y el ayuno la noche anterior. Consigan un vehículo para quien no tiene. Pongan atención en los machos, que son los que menos se operan.</p>
-        <p><b>Repartan los de la calle.</b> Cada animal sin dueño necesita a alguien que lo cuide después de la operación.<sup><a href="#n50">50</a></sup> Busquen un patio techado y hagan turnos.</p>
-        <p><b>Fijen la siguiente.</b> Antes de irse, acuerden una nueva fecha y conversen sobre los portones. El operativo rinde poco si siguen llegando animales abandonados.<sup><a href="#n51">51</a></sup></p>
+        <p><b>Repartan los de la calle.</b> Cada animal sin dueño necesita a alguien que lo cuide después de la operación.<sup><a href="#n11">11</a></sup> Busquen un patio techado y hagan turnos.</p>
+        <p><b>Fijen la siguiente.</b> Antes de irse, acuerden una nueva fecha y conversen sobre los portones. El operativo rinde poco si siguen llegando animales abandonados.<sup><a href="#n12">12</a></sup></p>
+        </details>
       </div>
     </div>
   </section>
-  <section class="parte" id="p7">
-    <h2><span class="n">4</span>Organizaciones que trabajan en esto</h2>
-    <p>Hay personas que ya están trabajando en esto. Conoce lo que hacen y, si quieres hacer más, súmate.</p>
+
+  <section class="parte banda arena" id="p7"><div class="w">
+    <div class="cabeza"><h2>Organizaciones que trabajan en esto</h2><p>Hay personas que ya están trabajando en esto. Conoce lo que hacen y, si quieres hacer más, súmate.</p></div>
     <div class="orgs">
       <a href="https://fundacionadopta.cl/"><img src="https://www.google.com/s2/favicons?domain=fundacionadopta.cl&sz=64" alt=""><div><h3>Fundación Adopta</h3><p>Rescata gatos, los esteriliza y les busca familia. Hace operativos y jornadas de adopción.</p><span>fundacionadopta.cl</span></div></a>
       <a href="https://www.miradaanimal.cl"><img src="https://www.google.com/s2/favicons?domain=miradaanimal.cl&sz=64" alt=""><div><h3>Mirada Animal</h3><p>Rescata perros y los cuida en su refugio de Padre Hurtado, con ayuda de voluntarios.</p><span>miradaanimal.cl</span></div></a>
@@ -289,100 +94,171 @@ blockquote footer{font:500 14px/1.45 var(--f-ui); color:var(--gris)}
       <a href="https://colmevet.cl/"><img src="https://www.google.com/s2/favicons?domain=colmevet.cl&sz=64" alt=""><div><h3>Colegio Médico Veterinario</h3><p>Agrupa a veterinarios de todo el país y tiene una comisión de tenencia responsable.</p><span>colmevet.cl</span></div></a>
     </div>
     <a class="buscar-orgs" href="../organizaciones.html?area=ambiente&amp;desde=animales"><div><b>Busca organizaciones cerca de ti</b><span>Más de 17 mil organizaciones de todo Chile, por región, comuna y causa.</span></div><i aria-hidden="true">›</i></a>
+  </div></section>
+  <a class="sigue" href="#p1"><div class="w"><b>El desafío en profundidad</b><span>Lo que está pasando, la evidencia y dónde seguir leyendo. 10 minutos de lectura.</span></div></a>
+</div>
+
+<div id="parte2">
+  <section class="parte w" id="p1">
+    <h2>Lo que está pasando</h2>
+    <div class="fila uno"><div class="lee">
+    <p>Casi todos los barrios de Chile tienen un perro conocido. Le ponen nombre, le dejan agua, le guardan un pedazo de pan. Es una costumbre llena de cariño. Al mismo tiempo, vivir en la calle es duro para el animal: pasa frío, se enferma y puede morir atropellado o intoxicado.<sup><a href="#n13">13</a></sup> También trae problemas para las personas, como mordeduras, bolsas de basura rotas y miedo al caminar.</p>
+    <p>Los perros y los gatos no eligen dónde vivir. Dependen de lo que hacen las personas con ellos, y por eso este problema tiene una parte que está en manos de cada familia.</p>
+    </div><div class="lado"><div class="cien" role="img" aria-label="39 de cada 100"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    <p class="cien-t">En Chile está esterilizado el 39% de los perros con dueño.<sup><a href="#n14">14</a></sup></p></div></div>
+    <details class="cap"><summary><h3>Tenencia responsable</h3><p>Tres de cada cuatro hogares chilenos tienen perros o gatos.</p><b>3 de 4</b></summary>
+      <div class="fila"><div class="lee">
+        <p>Tres de cada cuatro hogares chilenos tienen perros o gatos. En el campo son todavía más: 83%.<sup><a href="#n15">15</a></sup> Para la gran mayoría son parte de la familia. Lo dice más del 93% de quienes viven con uno.<sup><a href="#n16">16</a></sup></p>
+    <p>Un estudio de 2021, que encargó la Subdere a la Universidad Católica, calculó que hay 8,3 millones de perros y 4,2 millones de gatos con dueño. Estimó además que unos 3,5 millones de perros y casi 600 mil gatos andan en la calle sin supervisión. Sumados, son unos cuatro millones.<sup><a href="#n17">17</a></sup> Esa cifra se suele leer como si fueran animales sin dueño, y no es así: cuenta a los que se ven solos, tengan casa o no. La investigación chilena coincide en que una parte importante de los perros que circulan por calles y caminos tiene un hogar, o lo tuvo hasta que lo abandonaron.<sup><a href="#n18">18</a></sup> Los autores del cálculo advierten que puede tener sesgos.<sup><a href="#n19">19</a></sup></p>
+    <p>¿De dónde vienen? En el sur, un equipo recorrió 213 tramos de calles y caminos alrededor de Valdivia y La Unión, y conversó con 553 hogares. En la ciudad, el 23% de las casas dejaba salir solos a sus perros, al menos a veces. En el campo, el 62%. Donde más perros con dueño salían, más perros había en la calle.<sup><a href="#n20">20</a></sup> En más de diez mil kilómetros recorridos no encontraron ninguno que viviera de manera salvaje, lejos de las personas.<sup><a href="#n21">21</a></sup></p>
+    <p>Los vecinos lo notan. Más del 60% de esas familias consideraba que los perros sueltos eran un problema en su sector. Mencionaron las heces en la vereda (64%), las bolsas de basura rotas (51%) y haberse sentido amenazados (37%).<sup><a href="#n22">22</a></sup> En todo Chile, las mordeduras notificadas pasaron de 216 a 400 por cada cien mil habitantes entre 2019 y 2024. La tasa es el doble fuera de la casa que dentro de ella.<sup><a href="#n23">23</a></sup> Una parte del aumento puede deberse a que ahora se registran mejor.<sup><a href="#n24">24</a></sup></p>
+    
+    <p>Hay un efecto que se ve menos. Los perros atacan o ahuyentan a animales silvestres como el pudú, el huemul y los zorros. En los estudios chilenos, la mayoría de esos perros tenía dueño o vivía cerca de una comunidad.<sup><a href="#n25">25</a></sup> En las playas del sur, el 45% de los perros andaba sin supervisión y solo el 13% llevaba correa.<sup><a href="#n26">26</a></sup></p>
+    <p>Recoger las heces también cuida a los demás. En 26 parques del Gran Santiago se analizaron 468 muestras, y el 31% tenía parásitos que pueden pasar a las personas. Aparecieron en todos los parques.<sup><a href="#n27">27</a></sup> Una bolsa y la desparasitación al día ayudan a que los niños jueguen en el pasto con menos riesgo.</p>
+    <p>Identificar al animal es otra parte del cuidado. La ley pide ponerle un microchip y anotarlo en el Registro Nacional de Mascotas.<sup><a href="#n28">28</a></sup> Según las propias familias, está inscrito el 38% de los perros y el 21% de los gatos.<sup><a href="#n29">29</a></sup> Si un animal se pierde y no tiene chip ni placa, quien lo encuentra no sabe a quién llamar.</p>
+      </div><div class="lado"><div class="grafico" role="img" aria-label="Casas que dejaban salir solos a sus perros: Ciudad, 23%, Campo, 62%"><h3>Casas que dejaban salir solos a sus perros</h3><div class="barras"><div style="--v:37"><b>23%</b><span></span><i>Ciudad</i></div><div style="--v:100"><b>62%</b><span></span><i>Campo</i></div></div><small>Silva-Rodríguez, E. y otros.<sup><a href="#n20">20</a></sup></small></div>
+        <aside class="puerta"><p>Los perros sueltos rompen las bolsas que quedan en la vereda antes de que pase el camión.</p><a href="agua-residuos.html" data-desafio="agua-residuos">Ver Agua y residuos <i aria-hidden="true">›</i></a></aside></div></div>
+    </details>
+    <details class="cap"><summary><h3>Esterilizar</h3><p>Está esterilizado el 59% de los gatos con dueño. En Nueva Zelanda, el 97%.</p><b>59%</b></summary>
+      <div class="fila"><div class="lee">
+        <p>Una camada que nadie planeó puede ser el comienzo. En Chile está esterilizado el 39% de los perros con dueño y el 59% de los gatos.<sup><a href="#n14">14</a></sup> En Estados Unidos son el 64% y el 82%. En Nueva Zelanda, el 87% y el 97%.<sup><a href="#n30">30</a></sup></p>
+    <p>La diferencia más grande está entre machos y hembras. A las perras se las opera casi tres veces más que a los perros.<sup><a href="#n31">31</a></sup> Es comprensible, porque la camada nace en la casa de la hembra. Pero un macho que sale puede dejar crías en varias casas, sin que su familia se entere.</p>
+    
+    <p>También hay distancia entre la ciudad y el campo. En las zonas urbanas está esterilizado el 66% de los gatos, y en las rurales, el 39%.<sup><a href="#n32">32</a></sup> Llegar a una clínica desde un sector apartado toma tiempo y necesita un vehículo.</p>
+    <p>El dinero también pesa. La operación es pagada en las clínicas particulares, y su valor cambia mucho de un lugar a otro.<sup><a href="#n33">33</a></sup> En Santiago, la densidad de perros es mayor en las comunas con más pobreza.<sup><a href="#n34">34</a></sup> En el estudio del sur se vio lo mismo en los barrios de menos ingresos, y ahí los vecinos contaron más casos de abandono. También fue donde más familias habían adoptado a un perro de la calle.<sup><a href="#n35">35</a></sup> Los estudios muestran que las dos cosas van juntas. No permiten asegurar cuánto se debe al costo de operar y atender a los animales.</p>
+    
+    <p>Por eso importan los operativos gratuitos. En Ovalle se coordinan con las juntas de vecinos, y los requisitos se consultan en la sede vecinal.<sup><a href="#n36">36</a></sup> En Chonchi incluyen visitas a los sectores rurales.<sup><a href="#n37">37</a></sup> En Valparaíso, una campaña comenzó en una junta vecinal.<sup><a href="#n38">38</a></sup></p>
+      </div><div class="lado"><div class="grafico" role="img" aria-label="Perros con dueño que están esterilizados en Chile. Hembras, 59%. Machos, 21%.">
+      <h3>Perros con dueño que están esterilizados</h3>
+      <div class="barras">
+        <div style="--v:85"><b>59%</b><span></span><i>Hembras</i></div>
+        <div style="--v:30"><b>21%</b><span></span><i>Machos</i></div>
+      </div>
+      <small>Encuesta a 6.333 personas en 36 comunas. Fuente: Atero y otros, 2024.<sup><a href="#n39">39</a></sup></small>
+    </div>
+        <aside class="puerta"><p>Cuando el sueldo se acaba antes de tiempo, la hora al veterinario puede quedar para después.</p><a href="fin-de-mes.html" data-desafio="fin-de-mes">Ver Llegar a fin de mes <i aria-hidden="true">›</i></a></aside></div></div>
+    </details>
+    <details class="cap"><summary><h3>Adoptar</h3><p>El 55% de las mascotas llegó adoptada, regalada o recogida de la calle.</p><b>55%</b></summary>
+      <div class="fila"><div class="lee">
+        <p>La adopción ha crecido. En una encuesta de 2022, el 55% de las mascotas había llegado adoptada, regalada o recogida de la calle. El 13% se había comprado.<sup><a href="#n40">40</a></sup> La diferencia entre especies es grande: se compró el 18% de los perros y apenas el 1% de los gatos.<sup><a href="#n41">41</a></sup></p>
+    
+    <p>Aun así, hay refugios que se llenan. La Fundación Adopta ha avisado en su sitio que no tenía capacidad para recibir más gatos.<sup><a href="#n42">42</a></sup> En Padre Hurtado, el refugio de Mirada Animal cuida a unos 140 perros.<sup><a href="#n43">43</a></sup> Los adultos suelen esperar más. «La gente siempre se lleva a los gatos chiquitos, pero los grandes no», cuenta Andrea Sanhueza, que lleva 19 años recibiendo gatos en su casa mientras les encuentra familia.<sup><a href="#n44">44</a></sup></p>
+    <p>Adoptar es una decisión de muchos años, y se puede pensar con calma. Quienes no tienen mascotas en Chile dan sobre todo tres razones: el espacio, el tiempo y la responsabilidad.<sup><a href="#n45">45</a></sup> Son buenas razones para conversarlas antes. Un perro adulto y tranquilo puede vivir bien en un departamento si alguien lo saca todos los días.</p>
+      </div><div class="lado"><div class="grafico" role="img" aria-label="Cómo llegó la mascota a la casa. Comprada, 13%. Adoptada, regalada o recogida de la calle, 55%.">
+      <h3>Cómo llegó la mascota a la casa</h3>
+      <div class="barras">
+        <div style="--v:20"><b>13%</b><span></span><i>Comprada</i></div>
+        <div style="--v:85"><b>55%</b><span></span><i>Adoptada</i></div>
+      </div>
+      <small>«Adoptada» incluye a las regaladas y recogidas de la calle. Encuesta por internet, 2022. Fuente: Cadem.<sup><a href="#n46">46</a></sup></small>
+    </div>
+        <aside class="puerta"><p>Pasear al perro a la misma hora es también una manera de conocer a los vecinos.</p><a href="soledad.html" data-desafio="soledad-mayores">Ver Soledad en personas mayores <i aria-hidden="true">›</i></a></aside></div></div>
+    </details>
+    <details class="cap"><summary><h3>Ayudar a un animal en la calle</h3><p>En el sur, el 46% de las personas entrevistadas alimentaba a perros de la calle en su sector.</p><b>46%</b></summary>
+      <div class="fila"><div class="lee">
+        <p>Lo primero es saber si está perdido. Puede que alguien lo esté buscando a pocas cuadras. Acércate con calma y con cuidado, sin perseguirlo. Si es seguro, ofrécele agua y mira si lleva una placa. Pregunta a los vecinos si lo reconocen.<sup><a href="#n47">47</a></sup> Si gruñe o se esconde, no lo toques y pide ayuda a la municipalidad o a una fundación.</p>
+    <p>El microchip no se ve a simple vista. Lo lee una clínica veterinaria que tenga lector, y a veces también la municipalidad. Con ese número, de quince dígitos, se busca en la consulta pública del Registro Nacional de Mascotas. La página permite contactar a la persona responsable sin mostrar sus datos.<sup><a href="#n48">48</a></sup> Si no tiene chip, sirve pegar un aviso con una foto y avisar a la municipalidad.</p>
+    <p>Mucha gente ya ayuda. En el sur, el 46% de las personas entrevistadas alimentaba a perros de la calle en su sector.<sup><a href="#n49">49</a></sup> Es un gesto valioso, y rinde más si alguien se encarga además de operarlo, vacunarlo y buscarle una casa. En algunos operativos un vecino puede apadrinar a un perro sin dueño: lo inscribe, lo lleva y lo cuida mientras se recupera.<sup><a href="#n50">50</a></sup></p>
+    <p>También existen los hogares temporales, casas que reciben a un animal por unas semanas hasta que lo adoptan.<sup><a href="#n51">51</a></sup> Así queda un lugar libre en el refugio para otro que lo necesita.</p>
+      </div><div class="lado"><aside class="puerta"><p>Una cuadra que se organiza por sus perros ya sabe cómo juntarse para otras cosas.</p><a href="seguridad-barrio.html" data-desafio="seguridad-barrio">Ver Seguridad en el barrio <i aria-hidden="true">›</i></a></aside></div></div>
+    </details>
   </section>
-  <section class="parte" id="p4">
-    <h2><span class="n">5</span>Lo que muestra la evidencia</h2>
-    <h3>Donde más perros salen de sus casas, más perros hay en la calle</h3>
-    <p>En el estudio del sur de Chile, dos cosas acompañaban a la cantidad de perros en la calle: cuántos perros con dueño salían y los ingresos del barrio. En las zonas rurales, al menos el 74% de los que se vieron sin supervisión tenía dueño.<sup><a href="#n52">52</a></sup> Es una fotografía de un momento, así que muestra que las cosas ocurren juntas y no prueba que una cause la otra. Los autores creen que lo primero es mantener dentro de la casa a los perros que ya tienen una. El equipo que hizo la encuesta nacional llega a una idea parecida.<sup><a href="#n53">53</a></sup></p>
-    <h3>Esterilizar ayuda más cuando se sostiene en el tiempo</h3>
-    <p>Una revisión de 39 estudios de 15 países encontró que controlar la reproducción es lo más estudiado y lo que muestra el mayor efecto en el número de perros. También advierte que muchos de esos trabajos no explican bien cómo se hicieron.<sup><a href="#n54">54</a></sup> En Tailandia, el efecto se fue sumando con los años de campaña, y los vecinos de la zona notaron menos perros en su calle.<sup><a href="#n55">55</a></sup> Con los gatos hay una señal parecida en un condado de California. Mientras funcionó un programa que facilitaba la operación, llegaron a los refugios menos gatos de lo que se esperaba.<sup><a href="#n56">56</a></sup></p>
-    <h3>La operación no alcanza si continúa el abandono</h3>
-    <p>En una ciudad de Brasil compararon durante 14 meses dos sectores parecidos y en uno esterilizaron a los perros de la calle. La población aumentó en los dos, sobre todo por animales domésticos abandonados.<sup><a href="#n57">57</a></sup> Un modelo matemático hecho en Chile apunta en la misma dirección: el abandono influye mucho en cuántos perros hay en la calle, y la adopción ayuda a que sean menos.<sup><a href="#n58">58</a></sup> Por eso las tres acciones de esta página funcionan mejor juntas.</p>
-    <h3>Los machos operados se escapan menos</h3>
-    <p>En 57 perros adultos con conductas difíciles, la operación redujo las escapadas, las montas y la costumbre de marcar con orina en al menos seis de cada diez. Con la agresión hacia personas desconocidas no hubo un cambio claro.<sup><a href="#n59">59</a></sup> Es un estudio pequeño y antiguo, basado en lo que contaron los dueños. Un perro que muerde necesita además la ayuda de un especialista.</p>
-    <h3>La edad para operar se conversa con el veterinario</h3>
-    <p>En más de 40 mil perros de Estados Unidos, los esterilizados vivían más. Tenían menos riesgo de morir por infecciones y más por algunos tipos de cáncer.<sup><a href="#n60">60</a></sup> Otro trabajo, con 35 razas, encontró que en algunas de ellas operar antes del año se asocia con más problemas en las articulaciones.<sup><a href="#n61">61</a></sup> Eso no quita razones para esterilizar. Indica que un perro grande de raza y una gata de departamento pueden tener fechas distintas.</p>
-    <h3>La mayoría queda conforme al adoptar, y muchos tienen alguna dificultad</h3>
-    <p>En la encuesta a más de 22 mil adoptantes, más del 78% de quienes llevaron un perro y la mitad de quienes llevaron un gato mencionaron al menos un problema.<sup><a href="#n62">62</a></sup> Solo respondieron los que todavía tenían al animal, de modo que faltan los casos en que no resultó. En un refugio de Estados Unidos, los motivos más comunes para entregar una mascota fueron la conducta (28%) y los cambios de casa (18%).<sup><a href="#n63">63</a></sup> Las dos cosas se pueden conversar antes de adoptar.</p>
-    <h3>Un teléfono al día permite el reencuentro</h3>
-    <p>Entre los animales perdidos con microchip que llegaron a 53 refugios de Estados Unidos, se encontró a la familia del 74% de los perros y del 64% de los gatos. Cuando no se pudo, la razón más frecuente fue un número de teléfono equivocado o desconectado.<sup><a href="#n64">64</a></sup> En ese país, la mayoría de los perros perdidos vuelve a su casa, muchas veces porque alguien recorrió el barrio.<sup><a href="#n65">65</a></sup></p>
+
+  <section class="parte w" id="p4">
+    <h2>Lo que muestra la evidencia</h2>
+    <div class="evc">
+      <details><summary><h3>Donde más perros salen de sus casas, más perros hay en la calle</h3></summary><p>En el estudio del sur de Chile, dos cosas acompañaban a la cantidad de perros en la calle: cuántos perros con dueño salían y los ingresos del barrio. En las zonas rurales, al menos el 74% de los que se vieron sin supervisión tenía dueño.<sup><a href="#n52">52</a></sup> Es una fotografía de un momento, así que muestra que las cosas ocurren juntas y no prueba que una cause la otra. Los autores creen que lo primero es mantener dentro de la casa a los perros que ya tienen una. El equipo que hizo la encuesta nacional llega a una idea parecida.<sup><a href="#n53">53</a></sup></p></details>
+      <details><summary><h3>Esterilizar ayuda más cuando se sostiene en el tiempo</h3></summary><p>Una revisión de 39 estudios de 15 países encontró que controlar la reproducción es lo más estudiado y lo que muestra el mayor efecto en el número de perros. También advierte que muchos de esos trabajos no explican bien cómo se hicieron.<sup><a href="#n54">54</a></sup> En Tailandia, el efecto se fue sumando con los años de campaña, y los vecinos de la zona notaron menos perros en su calle.<sup><a href="#n55">55</a></sup> Con los gatos hay una señal parecida en un condado de California. Mientras funcionó un programa que facilitaba la operación, llegaron a los refugios menos gatos de lo que se esperaba.<sup><a href="#n56">56</a></sup></p></details>
+      <details><summary><h3>La operación no alcanza si continúa el abandono</h3></summary><p>En una ciudad de Brasil compararon durante 14 meses dos sectores parecidos y en uno esterilizaron a los perros de la calle. La población aumentó en los dos, sobre todo por animales domésticos abandonados.<sup><a href="#n57">57</a></sup> Un modelo matemático hecho en Chile apunta en la misma dirección: el abandono influye mucho en cuántos perros hay en la calle, y la adopción ayuda a que sean menos.<sup><a href="#n58">58</a></sup> Por eso las tres acciones de esta página funcionan mejor juntas.</p></details>
+      <details><summary><h3>Los machos operados se escapan menos</h3></summary><p>En 57 perros adultos con conductas difíciles, la operación redujo las escapadas, las montas y la costumbre de marcar con orina en al menos seis de cada diez. Con la agresión hacia personas desconocidas no hubo un cambio claro.<sup><a href="#n59">59</a></sup> Es un estudio pequeño y antiguo, basado en lo que contaron los dueños. Un perro que muerde necesita además la ayuda de un especialista.</p></details>
+      <details><summary><h3>La edad para operar se conversa con el veterinario</h3></summary><p>En más de 40 mil perros de Estados Unidos, los esterilizados vivían más. Tenían menos riesgo de morir por infecciones y más por algunos tipos de cáncer.<sup><a href="#n60">60</a></sup> Otro trabajo, con 35 razas, encontró que en algunas de ellas operar antes del año se asocia con más problemas en las articulaciones.<sup><a href="#n61">61</a></sup> Eso no quita razones para esterilizar. Indica que un perro grande de raza y una gata de departamento pueden tener fechas distintas.</p></details>
+      <details><summary><h3>La mayoría queda conforme al adoptar, y muchos tienen alguna dificultad</h3></summary><p>En la encuesta a más de 22 mil adoptantes, más del 78% de quienes llevaron un perro y la mitad de quienes llevaron un gato mencionaron al menos un problema.<sup><a href="#n62">62</a></sup> Solo respondieron los que todavía tenían al animal, de modo que faltan los casos en que no resultó. En un refugio de Estados Unidos, los motivos más comunes para entregar una mascota fueron la conducta (28%) y los cambios de casa (18%).<sup><a href="#n63">63</a></sup> Las dos cosas se pueden conversar antes de adoptar.</p></details>
+      <details><summary><h3>Un teléfono al día permite el reencuentro</h3></summary><p>Entre los animales perdidos con microchip que llegaron a 53 refugios de Estados Unidos, se encontró a la familia del 74% de los perros y del 64% de los gatos. Cuando no se pudo, la razón más frecuente fue un número de teléfono equivocado o desconectado.<sup><a href="#n64">64</a></sup> En ese país, la mayoría de los perros perdidos vuelve a su casa, muchas veces porque alguien recorrió el barrio.<sup><a href="#n65">65</a></sup></p></details>
+    </div>
   </section>
-  <section class="parte" id="p5">
-    <h2><span class="n">6</span>Lo que todavía no sabemos</h2>
+
+  <div class="w resto">
+  <section class="parte" id="p5"><details class="cap"><summary><h2>Lo que todavía no sabemos</h2><p>Nadie sabe cuántos de los animales que se ven en la calle tienen casa y cuántos no.</p></summary><div class="cols">
     <p>Nadie sabe cuántos de los animales que se ven en la calle tienen casa y cuántos no. La cifra nacional es de 2021 y no encontramos una medición más nueva.<sup><a href="#n66">66</a></sup> Los datos de esterilización y registro salen de lo que responden las familias. Puede que la realidad sea algo más baja.</p>
-    <p>De los gatos se sabe menos que de los perros, porque en Chile se los ha estudiado muy poco.<sup><a href="#n67">67</a></sup> Tampoco hay investigaciones chilenas sobre cuánto vive un perro en la calle.<sup><a href="#n5">5</a></sup></p>
+    <p>De los gatos se sabe menos que de los perros, porque en Chile se los ha estudiado muy poco.<sup><a href="#n67">67</a></sup> Tampoco hay investigaciones chilenas sobre cuánto vive un perro en la calle.<sup><a href="#n18">18</a></sup></p>
     <p>No encontramos un estudio que mida en Chile qué pasa en un barrio después de un operativo masivo. Los resultados que mostramos vienen de Tailandia, Brasil y Estados Unidos. Y la relación con la pobreza está bien observada, pero no se ha medido cuánto pesan el costo, la distancia o la costumbre.</p>
     <div class="nosabe"><p>Con lo que se sabe se puede empezar. Un animal esterilizado no tendrá crías, y uno que se queda en su patio no se pierde ni asusta a nadie. Eso no depende de un gran estudio. Y cuenta más cuando lo hacen varias casas de la misma cuadra.</p></div>
-  </section>
-  <section class="parte profundizar" id="p6">
-    <h2>Para profundizar</h2>
-    <h3 class="sub">Charlas</h3>
+  </div></details></section>
+  <section class="parte profundizar" id="p6"><details class="cap"><summary><h2>Para profundizar</h2><p>Charlas, libros y guías.</p></summary><div class="rec">
+    <div><h3 class="sub">Charlas</h3><div class="recs">
     <div class="recurso"><div class="video"><iframe src="https://www.youtube.com/embed/VXQIs-eIUqA" title="Los perros de la calle se han vuelto invisibles" loading="lazy" allow="autoplay; fullscreen; encrypted-media" allowfullscreen></iframe></div><p class="tipo">Charla TEDx · 9 min · en español</p><h3><a href="https://www.youtube.com/watch?v=VXQIs-eIUqA">Los perros de la calle se han vuelto invisibles</a></h3><p class="autor">Gloria Cortez</p><p class="r">Una charla corta sobre los perros que vemos todos los días y ya no miramos. Sirve para abrir la conversación en una junta de vecinos o en un curso, antes de proponer un operativo en el barrio.</p></div>
     <div class="recurso"><div class="video"><iframe src="https://www.youtube.com/embed/6LCalueMZ6o" title="Cómo ser el mejor amigo del perro" loading="lazy" allow="autoplay; fullscreen; encrypted-media" allowfullscreen></iframe></div><p class="tipo">Charla TEDx · 8 min · en español</p><h3><a href="https://www.youtube.com/watch?v=6LCalueMZ6o">Cómo ser el mejor amigo del perro</a></h3><p class="autor">Cristian Kuperbank</p><p class="r">Trata sobre la relación entre las personas y sus perros, y qué necesita el animal de nosotros. Buena para verla en familia antes de adoptar, o en las primeras semanas con un perro nuevo.</p></div>
     <div class="recurso"><div class="video"><iframe src="https://www.youtube.com/embed/ruodMg4DTxI" title="¿Por qué es importante la tenencia responsable de mascotas?" loading="lazy" allow="autoplay; fullscreen; encrypted-media" allowfullscreen></iframe></div><p class="tipo">Video · 3 min · Chile · en español</p><h3><a href="https://www.youtube.com/watch?v=ruodMg4DTxI">¿Por qué es importante la tenencia responsable de mascotas?</a></h3><p class="autor">Universidad de Chile</p><p class="r">Un resumen muy breve, preparado por una universidad chilena. Por su duración, se puede mandar al grupo de vecinos junto con la fecha del próximo operativo.</p></div>
     <div class="recurso"><div class="video"><iframe src="https://www.youtube.com/embed/hOCVYZbqvgE" title="Los Reyes" loading="lazy" allow="autoplay; fullscreen; encrypted-media" allowfullscreen></iframe></div><p class="tipo">Tráiler de documental · 2 min · Chile</p><h3><a href="https://www.youtube.com/watch?v=hOCVYZbqvgE">Los Reyes</a></h3><p class="autor">Bettina Perut e Iván Osnovikoff</p><p class="r">Es el adelanto de un documental chileno de 2018 sobre Fútbol y Chola, dos perros que viven en la pista de skate del Parque de Los Reyes, en Santiago. La película completa muestra de cerca cómo es un día en la vida de un perro de la calle.</p></div>
-    <h3 class="sub">Libros</h3>
-    <div class="recurso lectura"><a class="mini tipo-txt" style="background:#B8321D" href="https://catalogoadquisiciondelibros.cultura.gob.cl/libro/abc-ilustrado-de-los-quiltros/">Planeta Lector<small>2019</small></a><div><p class="tipo">Libro ilustrado · Planeta Lector, 2019 · en español</p><h3><a href="https://catalogoadquisiciondelibros.cultura.gob.cl/libro/abc-ilustrado-de-los-quiltros/">ABC ilustrado de los quiltros</a></h3><p class="autor">Jorge de la Paz</p><p class="r">Presenta a 27 perros chilenos sin raza, uno por cada letra, con mucho humor. Explica también cómo adoptar y cuidar a un perro. Es una buena manera de conversar el tema con niños.</p></div></div>
-    <div class="recurso lectura"><a class="mini tipo-txt" style="background:#1F3A5F" href="https://books.google.com/books/about/En_la_mente_de_un_perro.html?id=5-_NDwAAQBAJ">RBA<small>2013</small></a><div><p class="tipo">Ensayo · RBA Libros, 2013 · en español</p><h3><a href="https://books.google.com/books/about/En_la_mente_de_un_perro.html?id=5-_NDwAAQBAJ">En la mente de un perro</a></h3><p class="autor">Alexandra Horowitz</p><p class="r">Una psicóloga que estudia a los perros explica qué ven, qué huelen y cómo entienden a las personas. Ayuda a leer lo que hace un perro asustado o recién llegado, y a tenerle más paciencia.</p></div></div>
-    <h3 class="sub">Guías</h3>
-    <div class="recurso lectura"><a class="mini tipo-txt" style="background:#123F2B" href="https://padrelascasas.cl/veterinaria/Tenencia%20responsable%20esterilizacion%20%20e%20identificacion%20mascota%202018.pdf">Padre Las Casas<small>2018</small></a><div><p class="tipo">Guía en PDF · gratuita · Chile</p><h3><a href="https://padrelascasas.cl/veterinaria/Tenencia%20responsable%20esterilizacion%20%20e%20identificacion%20mascota%202018.pdf">Preguntas y respuestas sobre la esterilización</a></h3><p class="autor">Municipalidad de Padre Las Casas</p><p class="r">Explica cómo es la operación, desde qué edad se hace, qué llevar y qué cuidar después. Las fechas son antiguas y las instrucciones siguen siendo útiles para preparar un operativo.</p></div></div>
-    <div class="recurso lectura"><a class="mini tipo-txt" style="background:#6B4A12" href="https://www.encuentravet.cl/consejos/buscar-mascota-por-chip-en-chile-paso-a-paso">Encuentra Vet<small>2026</small></a><div><p class="tipo">Guía en línea · gratuita · Chile</p><h3><a href="https://www.encuentravet.cl/consejos/buscar-mascota-por-chip-en-chile-paso-a-paso">Buscar una mascota por su chip, paso a paso</a></h3><p class="autor">EncuentraVet</p><p class="r">Muestra cómo buscar el número en el registro y cómo contactar a la familia. Guárdala en el teléfono para el día en que encuentres un perro perdido.</p></div></div>
-    <div class="recurso lectura"><a class="mini tipo-txt" style="background:#2459C4" href="https://www.chileatiende.gob.cl/fichas/53276">Chile Atiende</a><div><p class="tipo">Ficha en línea · gratuita · Chile</p><h3><a href="https://www.chileatiende.gob.cl/fichas/53276">Ley de Tenencia Responsable de Mascotas</a></h3><p class="autor">ChileAtiende</p><p class="r">Resume qué debe hacer quien tiene un perro o un gato, desde el registro hasta el cuidado diario. Léela antes de adoptar.</p></div></div>
-  </section>
-  <section class="notas" id="notas">
-    <h2>Notas y fuentes</h2>
+    </div></div>
+<div><h3 class="sub">Libros</h3><div class="recs">
+    <div class="recurso"><p class="tipo">Libro ilustrado · Planeta Lector, 2019 · en español</p><h3><a href="https://catalogoadquisiciondelibros.cultura.gob.cl/libro/abc-ilustrado-de-los-quiltros/">ABC ilustrado de los quiltros</a></h3><p class="autor">Jorge de la Paz</p><p class="r">Presenta a 27 perros chilenos sin raza, uno por cada letra, con mucho humor. Explica también cómo adoptar y cuidar a un perro. Es una buena manera de conversar el tema con niños.</p></div>
+    <div class="recurso"><p class="tipo">Ensayo · RBA Libros, 2013 · en español</p><h3><a href="https://books.google.com/books/about/En_la_mente_de_un_perro.html?id=5-_NDwAAQBAJ">En la mente de un perro</a></h3><p class="autor">Alexandra Horowitz</p><p class="r">Una psicóloga que estudia a los perros explica qué ven, qué huelen y cómo entienden a las personas. Ayuda a leer lo que hace un perro asustado o recién llegado, y a tenerle más paciencia.</p></div>
+    </div></div>
+<div><h3 class="sub">Guías</h3><div class="recs">
+    <div class="recurso"><p class="tipo">Guía en PDF · gratuita · Chile</p><h3><a href="https://padrelascasas.cl/veterinaria/Tenencia%20responsable%20esterilizacion%20%20e%20identificacion%20mascota%202018.pdf">Preguntas y respuestas sobre la esterilización</a></h3><p class="autor">Municipalidad de Padre Las Casas</p><p class="r">Explica cómo es la operación, desde qué edad se hace, qué llevar y qué cuidar después. Las fechas son antiguas y las instrucciones siguen siendo útiles para preparar un operativo.</p></div>
+    <div class="recurso"><p class="tipo">Guía en línea · gratuita · Chile</p><h3><a href="https://www.encuentravet.cl/consejos/buscar-mascota-por-chip-en-chile-paso-a-paso">Buscar una mascota por su chip, paso a paso</a></h3><p class="autor">EncuentraVet</p><p class="r">Muestra cómo buscar el número en el registro y cómo contactar a la familia. Guárdala en el teléfono para el día en que encuentres un perro perdido.</p></div>
+    <div class="recurso"><p class="tipo">Ficha en línea · gratuita · Chile</p><h3><a href="https://www.chileatiende.gob.cl/fichas/53276">Ley de Tenencia Responsable de Mascotas</a></h3><p class="autor">ChileAtiende</p><p class="r">Resume qué debe hacer quien tiene un perro o un gato, desde el registro hasta el cuidado diario. Léela antes de adoptar.</p></div>
+    </div></div>
+  </div></details></section>
+  </div>
+</div>
+
+<nav class="relacionados w" aria-label="Desafíos relacionados"><p>Desafíos relacionados</p><ul><li><a href="agua-residuos.html">Agua y residuos</a></li><li><a href="seguridad-barrio.html">Seguridad en el barrio</a></li><li><a href="soledad.html">Soledad en personas mayores</a></li><li><a href="fin-de-mes.html">Llegar a fin de mes</a></li><li><a href="redes-de-cuidado.html">Redes de cuidado</a></li><li><a href="calle-vivienda.html">Vivienda y situación de calle</a></li></ul></nav>
+
+<section class="notas w" id="notas"><details><summary><h2>Notas y fuentes</h2></summary>
     <ol>
-      <li id="n1">Ministerio del Medio Ambiente, <a href="https://estrategia-aves.mma.gob.cl/wp-content/uploads/2023/03/MMA-2022-Estrategia-Nacional-TRM-y-Conservacion.pdf">estrategia sobre tenencia responsable de mascotas y conservación de la biodiversidad</a> (2022). Menciona los atropellos y las intoxicaciones.</li>
-      <li id="n2">Atero, N. y otros, <a href="https://doi.org/10.1016/j.prevetmed.2024.106185">«An assessment of the owned canine and feline demographics in Chile: registration, sterilization, and unsupervised roaming indicators»</a>, <i>Preventive Veterinary Medicine</i> (2024). Encuesta a 6.333 personas en 36 comunas. En total, el 76% tiene perros o gatos.</li>
-      <li id="n3">Atero, N. y otros, <a href="https://doi.org/10.1016/j.prevetmed.2024.106185">«An assessment of the owned canine and feline demographics in Chile: registration, sterilization, and unsupervised roaming indicators»</a>, <i>Preventive Veterinary Medicine</i> (2024). Se refiere a quienes los consideran un miembro de la familia.</li>
-      <li id="n4">Subsecretaría de Desarrollo Regional y Pontificia Universidad Católica de Chile, <a href="https://proactiva.subdere.gov.cl/bitstream/handle/123456789/610/4.%20Bolet%C3%ADn-T%C3%A9cnico-Estudio-poblaci%C3%B3n-PTRAC.pdf?sequence=10&amp;isAllowed=y">boletín técnico del estudio de población de perros y gatos</a> (2022). Los cálculos exactos son 8.306.650 perros y 4.176.029 gatos con dueño, y 3.461.104 perros y 588.173 gatos vistos en la calle sin supervisión.</li>
-      <li id="n5">Evidencia Vet, <a href="https://evidenciavet.cl/clinica-pequenos-animales/perros-callejeros-chile-dueno-registro-zoonosis/">síntesis de estudios sobre perros callejeros en Chile</a> (4 de noviembre de 2026). Reúne 18 artículos científicos.</li>
-      <li id="n6">Subsecretaría de Desarrollo Regional y Pontificia Universidad Católica de Chile, <a href="https://proactiva.subdere.gov.cl/bitstream/handle/123456789/610/4.%20Bolet%C3%ADn-T%C3%A9cnico-Estudio-poblaci%C3%B3n-PTRAC.pdf?sequence=10&amp;isAllowed=y">boletín técnico del estudio de población de perros y gatos</a> (2022). Los hogares informaron cuántos animales veían en la calle.</li>
-      <li id="n7">Silva-Rodríguez, E. y otros, <a href="https://doi.org/10.1016/j.scitotenv.2023.164324">«On the causes and consequences of the free-roaming dog problem in southern Chile»</a>, <i>Science of the Total Environment</i> (2023). El trabajo de campo se hizo en la Región de Los Ríos. Los porcentajes son 23,1% y 62,3% de las propiedades.</li>
-      <li id="n8">Silva-Rodríguez, E. y otros, <a href="https://doi.org/10.1016/j.scitotenv.2023.164324">«On the causes and consequences of the free-roaming dog problem in southern Chile»</a>, <i>Science of the Total Environment</i> (2023). Se refiere a perros asilvestrados.</li>
-      <li id="n9">Silva-Rodríguez, E. y otros, <a href="https://doi.org/10.1016/j.scitotenv.2023.164324">«On the causes and consequences of the free-roaming dog problem in southern Chile»</a>, <i>Science of the Total Environment</i> (2023). El 63,3% los consideraba un problema.</li>
-      <li id="n10">Atero, N. y otros, <a href="https://doi.org/10.1016/j.prevetmed.2026.107039">«Increasing dog bites in humans: Indoor and outdoor risk factors and spatiotemporal patterns in Chile»</a>, <i>Preventive Veterinary Medicine</i> (2026). Se consultó el resumen.</li>
-      <li id="n11">Evidencia Vet, <a href="https://evidenciavet.cl/clinica-pequenos-animales/perros-callejeros-chile-dueno-registro-zoonosis/">síntesis de estudios sobre perros callejeros en Chile</a> (4 de noviembre de 2026). Comenta el estudio sobre mordeduras.</li>
-      <li id="n12">Ministerio del Medio Ambiente, <a href="https://estrategia-aves.mma.gob.cl/wp-content/uploads/2023/03/MMA-2022-Estrategia-Nacional-TRM-y-Conservacion.pdf">estrategia sobre tenencia responsable de mascotas y conservación de la biodiversidad</a> (2022). Reúne estudios chilenos sobre estas especies.</li>
-      <li id="n13">Cortés, E., Navedo, J. y Silva-Rodríguez, E., <a href="https://doi.org/10.3390/ani11010161">«Widespread presence of domestic dogs on sandy beaches of southern Chile»</a>, <i>Animals</i> (2021). Conteo en 14 playas.</li>
-      <li id="n14">Evidencia Vet, <a href="https://evidenciavet.cl/clinica-pequenos-animales/perros-callejeros-chile-dueno-registro-zoonosis/">síntesis de estudios sobre perros callejeros en Chile</a> (4 de noviembre de 2026). Cita el estudio de Fredes y otros (2026), publicado en <i>Veterinary Parasitology: Regional Studies and Reports</i>.</li>
-      <li id="n15">ChileAtiende, <a href="https://www.chileatiende.gob.cl/fichas/53276">ficha sobre la Ley de Tenencia Responsable de Mascotas y Animales de Compañía</a>.</li>
-      <li id="n16">Atero, N. y otros, <a href="https://doi.org/10.1016/j.prevetmed.2024.106185">«An assessment of the owned canine and feline demographics in Chile: registration, sterilization, and unsupervised roaming indicators»</a>, <i>Preventive Veterinary Medicine</i> (2024). Es lo que declararon las personas encuestadas.</li>
-      <li id="n17">Atero, N. y otros, <a href="https://doi.org/10.1016/j.prevetmed.2024.106185">«An assessment of the owned canine and feline demographics in Chile: registration, sterilization, and unsupervised roaming indicators»</a>, <i>Preventive Veterinary Medicine</i> (2024). Las cifras exactas son 38,7% y 58,8%.</li>
-      <li id="n18">Atero, N. y otros, <a href="https://doi.org/10.1016/j.prevetmed.2024.106185">«An assessment of the owned canine and feline demographics in Chile: registration, sterilization, and unsupervised roaming indicators»</a>, <i>Preventive Veterinary Medicine</i> (2024). Los datos de los otros dos países los recoge el mismo artículo.</li>
-      <li id="n19">Atero, N. y otros, <a href="https://doi.org/10.1016/j.prevetmed.2024.106185">«An assessment of the owned canine and feline demographics in Chile: registration, sterilization, and unsupervised roaming indicators»</a>, <i>Preventive Veterinary Medicine</i> (2024). Está esterilizado el 59,3% de las hembras y el 21,2% de los machos.</li>
-      <li id="n20">Atero, N. y otros, <a href="https://doi.org/10.1016/j.prevetmed.2024.106185">«An assessment of the owned canine and feline demographics in Chile: registration, sterilization, and unsupervised roaming indicators»</a>, <i>Preventive Veterinary Medicine</i> (2024). Solo considera a los perros con dueño.</li>
-      <li id="n21">Atero, N. y otros, <a href="https://doi.org/10.1016/j.prevetmed.2024.106185">«An assessment of the owned canine and feline demographics in Chile: registration, sterilization, and unsupervised roaming indicators»</a>, <i>Preventive Veterinary Medicine</i> (2024). Las cifras exactas son 65,5% y 38,7%.</li>
-      <li id="n22">Atero, N. y otros, <a href="https://doi.org/10.1016/j.prevetmed.2024.106185">«An assessment of the owned canine and feline demographics in Chile: registration, sterilization, and unsupervised roaming indicators»</a>, <i>Preventive Veterinary Medicine</i> (2024). El artículo cita una revisión del Servicio Nacional del Consumidor.</li>
-      <li id="n23">Crespín, S. y Contreras-Abarca, R., <a href="https://doi.org/10.1007/s13280-024-01984-y">«Urban dog densities reveal environmental inequities in Santiago, Chile»</a>, <i>Ambio</i> (2024). Se consultó el resumen.</li>
-      <li id="n24">Silva-Rodríguez, E. y otros, <a href="https://doi.org/10.1016/j.scitotenv.2023.164324">«On the causes and consequences of the free-roaming dog problem in southern Chile»</a>, <i>Science of the Total Environment</i> (2023). Los barrios se clasificaron según el avalúo de las propiedades. Parte de los casos contados como abandono pueden ser perros que se escaparon.</li>
-      <li id="n25">El Día, <a href="https://www.diarioeldia.cl/noticias/2026/10/01/152610-esterilizaciones-gratuitas-llegaran-a-distintos-sectores-urbanos-y-rurales-de-ovalle">«Esterilizaciones gratuitas llegarán a distintos sectores urbanos y rurales de Ovalle»</a> (1 de octubre de 2026). </li>
-      <li id="n26">Municipalidad de Chonchi, <a href="https://municipalidadchonchi.cl/web/mas-de-mil-mascotas-fueron-esterilizadas-este-2026-en-la-comuna-en-operativos-gratuitos-realizados-por-la-municipalidad-de-chonchi/">nota sobre los operativos de esterilización de 2026</a>.</li>
-      <li id="n27">PressLatam, <a href="https://presslatam.cl/2026/03/valparaiso-inicia-operativos-de-esterilizaciones-gratuitas-para-perros-y-gatos/">«Valparaíso inicia operativos de esterilizaciones gratuitas para perros y gatos»</a> (marzo de 2026).</li>
-      <li id="n28">Cadem, <a href="https://insight-chile.cl/storage/2022/05/Informe-Chile-que-Viene-Mar-2022-Mascotas.pdf">informe sobre mascotas de la serie Chile que Viene</a> (marzo de 2022). Encuesta por internet a 2.563 personas.</li>
-      <li id="n29">Cadem, <a href="https://insight-chile.cl/storage/2022/05/Informe-Chile-que-Viene-Mar-2022-Mascotas.pdf">informe sobre mascotas de la serie Chile que Viene</a> (marzo de 2022). El resto de los animales llegó por otras vías.</li>
-      <li id="n30">Cadem, <a href="https://insight-chile.cl/storage/2022/05/Informe-Chile-que-Viene-Mar-2022-Mascotas.pdf">informe sobre mascotas de la serie Chile que Viene</a> (marzo de 2022). La categoría del informe es «adoptada, regalada o recogida en la calle».</li>
-      <li id="n31">Fundación Adopta, <a href="https://fundacionadopta.cl/">sitio web</a>. Consultado en diciembre de 2026.</li>
-      <li id="n32">Mirada Animal, <a href="https://www.miradaanimal.cl">sitio web</a>. Consultado en diciembre de 2026.</li>
-      <li id="n33">The Clinic, <a href="https://www.theclinic.cl/2026/10/19/la-historia-de-la-mujer-que-ha-pasado-19-anos-de-su-vida-siendo-hogar-temporal-y-ha-cuidado-a-mas-de-tres-mil-gatos-rescatados/">reportaje sobre un hogar temporal de gatos</a> (19 de octubre de 2026).</li>
-      <li id="n34">Cadem, <a href="https://insight-chile.cl/storage/2022/05/Informe-Chile-que-Viene-Mar-2022-Mascotas.pdf">informe sobre mascotas de la serie Chile que Viene</a> (marzo de 2022). Las respuestas fueron espacio (40%), tiempo (29%) y responsabilidad (26%).</li>
-      <li id="n35">Clínica Veterinaria Parque Vespucio, <a href="https://vetparquevespucio.cl/joomla/index.php/noticias/tenencia-responsable/que-hacer-si-encuentras-un-perro-o-gato-abandonado-en-chile">«Qué hacer si encuentras un perro o gato abandonado en Chile»</a>.</li>
-      <li id="n36">EncuentraVet, <a href="https://www.encuentravet.cl/consejos/buscar-mascota-por-chip-en-chile-paso-a-paso">«Buscar una mascota por su chip en Chile: paso a paso»</a> (10 de noviembre de 2026). Se basa en la información oficial del registro.</li>
-      <li id="n37">Silva-Rodríguez, E. y otros, <a href="https://doi.org/10.1016/j.scitotenv.2023.164324">«On the causes and consequences of the free-roaming dog problem in southern Chile»</a>, <i>Science of the Total Environment</i> (2023). La cifra exacta es 45,7%.</li>
-      <li id="n38">Municipalidad de Padre Las Casas, <a href="https://padrelascasas.cl/veterinaria/Tenencia%20responsable%20esterilizacion%20%20e%20identificacion%20mascota%202018.pdf">preguntas y respuestas sobre el plan de esterilización</a> (2018). Lo llama «apadrinamiento temporal».</li>
-      <li id="n39">The Clinic, reportaje citado más arriba, y <a href="https://www.miradaanimal.cl">Mirada Animal</a>, que busca hogares temporales para sus perros.</li>
-      <li id="n40">Neilson, J., Eckstein, R. y Hart, B., <a href="https://doi.org/10.2460/javma.1997.211.02.180">«Effects of castration on problem behaviors in male dogs»</a>, <i>Journal of the American Veterinary Medical Association</i> (1997). El detalle está en «Lo que muestra la evidencia».</li>
-      <li id="n41">Municipalidad de Padre Las Casas, <a href="https://padrelascasas.cl/veterinaria/Tenencia%20responsable%20esterilizacion%20%20e%20identificacion%20mascota%202018.pdf">preguntas y respuestas sobre el plan de esterilización</a> (2018). Entrega edades de referencia para perros y gatos, machos y hembras.</li>
-      <li id="n42">Municipalidad de Padre Las Casas, <a href="https://padrelascasas.cl/veterinaria/Tenencia%20responsable%20esterilizacion%20%20e%20identificacion%20mascota%202018.pdf">preguntas y respuestas sobre el plan de esterilización</a> (2018). Habla de un plazo de 24 a 72 horas.</li>
-      <li id="n43">Fundación Callejeritos de la Vega, <a href="https://www.fundacioncallejeritosdelavega.cl/2025/02/03/como-cuidar-a-tu-perro-o-gato-despues-de-la-esterilizacion/">«¿Cómo cuidar a tu perro o gato después de la esterilización?»</a> (3 de febrero de 2025).</li>
-      <li id="n44">EncuentraVet, <a href="https://www.encuentravet.cl/consejos/buscar-mascota-por-chip-en-chile-paso-a-paso">«Buscar una mascota por su chip en Chile: paso a paso»</a> (10 de noviembre de 2026). Explica cómo revisar si tu mascota quedó inscrita.</li>
-      <li id="n45">Slater, M. y otros, <a href="https://doi.org/10.56771/jsmcah.v5.158">«Shelter to Home: Surveys of early post-adoption experiences with more than 22,000 dog and cat adopters»</a>, <i>Journal of Shelter Medicine and Community Animal Health</i> (2026). Se preguntó el primer día, la primera semana y el primer mes.</li>
-      <li id="n46">PetMatch, <a href="https://petmatch.cl/">sitio web</a>.</li>
-      <li id="n47">Slater, M. y otros, <a href="https://doi.org/10.56771/jsmcah.v5.158">«Shelter to Home: Surveys of early post-adoption experiences with more than 22,000 dog and cat adopters»</a>, <i>Journal of Shelter Medicine and Community Animal Health</i> (2026). Las dificultades más comunes fueron morder al jugar (34%), orinar o defecar adentro (32%) y la ansiedad al quedarse solos (24%).</li>
-      <li id="n48">Slote, B. y otros, <a href="https://doi.org/10.3389/fvets.2026.1926523">«The impacts of dog sterilization campaigns in Thailand»</a>, <i>Frontiers in Veterinary Science</i> (2026). Se trata de la provincia de Nakhon Nayok.</li>
-      <li id="n49">El Día, <a href="https://www.diarioeldia.cl/noticias/2026/10/01/152610-esterilizaciones-gratuitas-llegaran-a-distintos-sectores-urbanos-y-rurales-de-ovalle">«Esterilizaciones gratuitas llegarán a distintos sectores urbanos y rurales de Ovalle»</a> (1 de octubre de 2026). Describe el calendario de octubre.</li>
-      <li id="n50">Municipalidad de Padre Las Casas, <a href="https://padrelascasas.cl/veterinaria/Tenencia%20responsable%20esterilizacion%20%20e%20identificacion%20mascota%202018.pdf">preguntas y respuestas sobre el plan de esterilización</a> (2018). Pide albergue temporal y cuidados después de la operación.</li>
-      <li id="n51">Belo, V. y otros, <a href="https://doi.org/10.1371/journal.pone.0187233">«Abundance, survival, recruitment and effectiveness of sterilization of free-roaming dogs»</a>, <i>PLoS ONE</i> (2017). El detalle está en «Lo que muestra la evidencia».</li>
+      <li id="n1">Neilson, J., Eckstein, R. y Hart, B., <a href="https://doi.org/10.2460/javma.1997.211.02.180">«Effects of castration on problem behaviors in male dogs»</a>, <i>Journal of the American Veterinary Medical Association</i> (1997). El detalle está en «Lo que muestra la evidencia».</li>
+      <li id="n2">Municipalidad de Padre Las Casas, <a href="https://padrelascasas.cl/veterinaria/Tenencia%20responsable%20esterilizacion%20%20e%20identificacion%20mascota%202018.pdf">preguntas y respuestas sobre el plan de esterilización</a> (2018). Entrega edades de referencia para perros y gatos, machos y hembras.</li>
+      <li id="n3">Municipalidad de Padre Las Casas, <a href="https://padrelascasas.cl/veterinaria/Tenencia%20responsable%20esterilizacion%20%20e%20identificacion%20mascota%202018.pdf">preguntas y respuestas sobre el plan de esterilización</a> (2018). Habla de un plazo de 24 a 72 horas.</li>
+      <li id="n4">Fundación Callejeritos de la Vega, <a href="https://www.fundacioncallejeritosdelavega.cl/2025/02/03/como-cuidar-a-tu-perro-o-gato-despues-de-la-esterilizacion/">«¿Cómo cuidar a tu perro o gato después de la esterilización?»</a> (3 de febrero de 2025).</li>
+      <li id="n5">EncuentraVet, <a href="https://www.encuentravet.cl/consejos/buscar-mascota-por-chip-en-chile-paso-a-paso">«Buscar una mascota por su chip en Chile: paso a paso»</a> (10 de noviembre de 2026). Explica cómo revisar si tu mascota quedó inscrita.</li>
+      <li id="n6">Slater, M. y otros, <a href="https://doi.org/10.56771/jsmcah.v5.158">«Shelter to Home: Surveys of early post-adoption experiences with more than 22,000 dog and cat adopters»</a>, <i>Journal of Shelter Medicine and Community Animal Health</i> (2026). Se preguntó el primer día, la primera semana y el primer mes.</li>
+      <li id="n7">PetMatch, <a href="https://petmatch.cl/">sitio web</a>.</li>
+      <li id="n8">Slater, M. y otros, <a href="https://doi.org/10.56771/jsmcah.v5.158">«Shelter to Home: Surveys of early post-adoption experiences with more than 22,000 dog and cat adopters»</a>, <i>Journal of Shelter Medicine and Community Animal Health</i> (2026). Las dificultades más comunes fueron morder al jugar (34%), orinar o defecar adentro (32%) y la ansiedad al quedarse solos (24%).</li>
+      <li id="n9">Slote, B. y otros, <a href="https://doi.org/10.3389/fvets.2026.1926523">«The impacts of dog sterilization campaigns in Thailand»</a>, <i>Frontiers in Veterinary Science</i> (2026). Se trata de la provincia de Nakhon Nayok.</li>
+      <li id="n10">El Día, <a href="https://www.diarioeldia.cl/noticias/2026/10/01/152610-esterilizaciones-gratuitas-llegaran-a-distintos-sectores-urbanos-y-rurales-de-ovalle">«Esterilizaciones gratuitas llegarán a distintos sectores urbanos y rurales de Ovalle»</a> (1 de octubre de 2026). Describe el calendario de octubre.</li>
+      <li id="n11">Municipalidad de Padre Las Casas, <a href="https://padrelascasas.cl/veterinaria/Tenencia%20responsable%20esterilizacion%20%20e%20identificacion%20mascota%202018.pdf">preguntas y respuestas sobre el plan de esterilización</a> (2018). Pide albergue temporal y cuidados después de la operación.</li>
+      <li id="n12">Belo, V. y otros, <a href="https://doi.org/10.1371/journal.pone.0187233">«Abundance, survival, recruitment and effectiveness of sterilization of free-roaming dogs»</a>, <i>PLoS ONE</i> (2017). El detalle está en «Lo que muestra la evidencia».</li>
+      <li id="n13">Ministerio del Medio Ambiente, <a href="https://estrategia-aves.mma.gob.cl/wp-content/uploads/2023/03/MMA-2022-Estrategia-Nacional-TRM-y-Conservacion.pdf">estrategia sobre tenencia responsable de mascotas y conservación de la biodiversidad</a> (2022). Menciona los atropellos y las intoxicaciones.</li>
+      <li id="n14">Atero, N. y otros, <a href="https://doi.org/10.1016/j.prevetmed.2024.106185">«An assessment of the owned canine and feline demographics in Chile: registration, sterilization, and unsupervised roaming indicators»</a>, <i>Preventive Veterinary Medicine</i> (2024). Las cifras exactas son 38,7% y 58,8%.</li>
+      <li id="n15">Atero, N. y otros, <a href="https://doi.org/10.1016/j.prevetmed.2024.106185">«An assessment of the owned canine and feline demographics in Chile: registration, sterilization, and unsupervised roaming indicators»</a>, <i>Preventive Veterinary Medicine</i> (2024). Encuesta a 6.333 personas en 36 comunas. En total, el 76% tiene perros o gatos.</li>
+      <li id="n16">Atero, N. y otros, <a href="https://doi.org/10.1016/j.prevetmed.2024.106185">«An assessment of the owned canine and feline demographics in Chile: registration, sterilization, and unsupervised roaming indicators»</a>, <i>Preventive Veterinary Medicine</i> (2024). Se refiere a quienes los consideran un miembro de la familia.</li>
+      <li id="n17">Subsecretaría de Desarrollo Regional y Pontificia Universidad Católica de Chile, <a href="https://proactiva.subdere.gov.cl/bitstream/handle/123456789/610/4.%20Bolet%C3%ADn-T%C3%A9cnico-Estudio-poblaci%C3%B3n-PTRAC.pdf?sequence=10&amp;isAllowed=y">boletín técnico del estudio de población de perros y gatos</a> (2022). Los cálculos exactos son 8.306.650 perros y 4.176.029 gatos con dueño, y 3.461.104 perros y 588.173 gatos vistos en la calle sin supervisión.</li>
+      <li id="n18">Evidencia Vet, <a href="https://evidenciavet.cl/clinica-pequenos-animales/perros-callejeros-chile-dueno-registro-zoonosis/">síntesis de estudios sobre perros callejeros en Chile</a> (4 de noviembre de 2026). Reúne 18 artículos científicos.</li>
+      <li id="n19">Subsecretaría de Desarrollo Regional y Pontificia Universidad Católica de Chile, <a href="https://proactiva.subdere.gov.cl/bitstream/handle/123456789/610/4.%20Bolet%C3%ADn-T%C3%A9cnico-Estudio-poblaci%C3%B3n-PTRAC.pdf?sequence=10&amp;isAllowed=y">boletín técnico del estudio de población de perros y gatos</a> (2022). Los hogares informaron cuántos animales veían en la calle.</li>
+      <li id="n20">Silva-Rodríguez, E. y otros, <a href="https://doi.org/10.1016/j.scitotenv.2023.164324">«On the causes and consequences of the free-roaming dog problem in southern Chile»</a>, <i>Science of the Total Environment</i> (2023). El trabajo de campo se hizo en la Región de Los Ríos. Los porcentajes son 23,1% y 62,3% de las propiedades.</li>
+      <li id="n21">Silva-Rodríguez, E. y otros, <a href="https://doi.org/10.1016/j.scitotenv.2023.164324">«On the causes and consequences of the free-roaming dog problem in southern Chile»</a>, <i>Science of the Total Environment</i> (2023). Se refiere a perros asilvestrados.</li>
+      <li id="n22">Silva-Rodríguez, E. y otros, <a href="https://doi.org/10.1016/j.scitotenv.2023.164324">«On the causes and consequences of the free-roaming dog problem in southern Chile»</a>, <i>Science of the Total Environment</i> (2023). El 63,3% los consideraba un problema.</li>
+      <li id="n23">Atero, N. y otros, <a href="https://doi.org/10.1016/j.prevetmed.2026.107039">«Increasing dog bites in humans: Indoor and outdoor risk factors and spatiotemporal patterns in Chile»</a>, <i>Preventive Veterinary Medicine</i> (2026). Se consultó el resumen.</li>
+      <li id="n24">Evidencia Vet, <a href="https://evidenciavet.cl/clinica-pequenos-animales/perros-callejeros-chile-dueno-registro-zoonosis/">síntesis de estudios sobre perros callejeros en Chile</a> (4 de noviembre de 2026). Comenta el estudio sobre mordeduras.</li>
+      <li id="n25">Ministerio del Medio Ambiente, <a href="https://estrategia-aves.mma.gob.cl/wp-content/uploads/2023/03/MMA-2022-Estrategia-Nacional-TRM-y-Conservacion.pdf">estrategia sobre tenencia responsable de mascotas y conservación de la biodiversidad</a> (2022). Reúne estudios chilenos sobre estas especies.</li>
+      <li id="n26">Cortés, E., Navedo, J. y Silva-Rodríguez, E., <a href="https://doi.org/10.3390/ani11010161">«Widespread presence of domestic dogs on sandy beaches of southern Chile»</a>, <i>Animals</i> (2021). Conteo en 14 playas.</li>
+      <li id="n27">Evidencia Vet, <a href="https://evidenciavet.cl/clinica-pequenos-animales/perros-callejeros-chile-dueno-registro-zoonosis/">síntesis de estudios sobre perros callejeros en Chile</a> (4 de noviembre de 2026). Cita el estudio de Fredes y otros (2026), publicado en <i>Veterinary Parasitology: Regional Studies and Reports</i>.</li>
+      <li id="n28">ChileAtiende, <a href="https://www.chileatiende.gob.cl/fichas/53276">ficha sobre la Ley de Tenencia Responsable de Mascotas y Animales de Compañía</a>.</li>
+      <li id="n29">Atero, N. y otros, <a href="https://doi.org/10.1016/j.prevetmed.2024.106185">«An assessment of the owned canine and feline demographics in Chile: registration, sterilization, and unsupervised roaming indicators»</a>, <i>Preventive Veterinary Medicine</i> (2024). Es lo que declararon las personas encuestadas.</li>
+      <li id="n30">Atero, N. y otros, <a href="https://doi.org/10.1016/j.prevetmed.2024.106185">«An assessment of the owned canine and feline demographics in Chile: registration, sterilization, and unsupervised roaming indicators»</a>, <i>Preventive Veterinary Medicine</i> (2024). Los datos de los otros dos países los recoge el mismo artículo.</li>
+      <li id="n31">Atero, N. y otros, <a href="https://doi.org/10.1016/j.prevetmed.2024.106185">«An assessment of the owned canine and feline demographics in Chile: registration, sterilization, and unsupervised roaming indicators»</a>, <i>Preventive Veterinary Medicine</i> (2024). Está esterilizado el 59,3% de las hembras y el 21,2% de los machos.</li>
+      <li id="n32">Atero, N. y otros, <a href="https://doi.org/10.1016/j.prevetmed.2024.106185">«An assessment of the owned canine and feline demographics in Chile: registration, sterilization, and unsupervised roaming indicators»</a>, <i>Preventive Veterinary Medicine</i> (2024). Las cifras exactas son 65,5% y 38,7%.</li>
+      <li id="n33">Atero, N. y otros, <a href="https://doi.org/10.1016/j.prevetmed.2024.106185">«An assessment of the owned canine and feline demographics in Chile: registration, sterilization, and unsupervised roaming indicators»</a>, <i>Preventive Veterinary Medicine</i> (2024). El artículo cita una revisión del Servicio Nacional del Consumidor.</li>
+      <li id="n34">Crespín, S. y Contreras-Abarca, R., <a href="https://doi.org/10.1007/s13280-024-01984-y">«Urban dog densities reveal environmental inequities in Santiago, Chile»</a>, <i>Ambio</i> (2024). Se consultó el resumen.</li>
+      <li id="n35">Silva-Rodríguez, E. y otros, <a href="https://doi.org/10.1016/j.scitotenv.2023.164324">«On the causes and consequences of the free-roaming dog problem in southern Chile»</a>, <i>Science of the Total Environment</i> (2023). Los barrios se clasificaron según el avalúo de las propiedades. Parte de los casos contados como abandono pueden ser perros que se escaparon.</li>
+      <li id="n36">El Día, <a href="https://www.diarioeldia.cl/noticias/2026/10/01/152610-esterilizaciones-gratuitas-llegaran-a-distintos-sectores-urbanos-y-rurales-de-ovalle">«Esterilizaciones gratuitas llegarán a distintos sectores urbanos y rurales de Ovalle»</a> (1 de octubre de 2026). </li>
+      <li id="n37">Municipalidad de Chonchi, <a href="https://municipalidadchonchi.cl/web/mas-de-mil-mascotas-fueron-esterilizadas-este-2026-en-la-comuna-en-operativos-gratuitos-realizados-por-la-municipalidad-de-chonchi/">nota sobre los operativos de esterilización de 2026</a>.</li>
+      <li id="n38">PressLatam, <a href="https://presslatam.cl/2026/03/valparaiso-inicia-operativos-de-esterilizaciones-gratuitas-para-perros-y-gatos/">«Valparaíso inicia operativos de esterilizaciones gratuitas para perros y gatos»</a> (marzo de 2026).</li>
+      <li id="n39">Atero, N. y otros, <a href="https://doi.org/10.1016/j.prevetmed.2024.106185">«An assessment of the owned canine and feline demographics in Chile: registration, sterilization, and unsupervised roaming indicators»</a>, <i>Preventive Veterinary Medicine</i> (2024). Solo considera a los perros con dueño.</li>
+      <li id="n40">Cadem, <a href="https://insight-chile.cl/storage/2022/05/Informe-Chile-que-Viene-Mar-2022-Mascotas.pdf">informe sobre mascotas de la serie Chile que Viene</a> (marzo de 2022). Encuesta por internet a 2.563 personas.</li>
+      <li id="n41">Cadem, <a href="https://insight-chile.cl/storage/2022/05/Informe-Chile-que-Viene-Mar-2022-Mascotas.pdf">informe sobre mascotas de la serie Chile que Viene</a> (marzo de 2022). El resto de los animales llegó por otras vías.</li>
+      <li id="n42">Fundación Adopta, <a href="https://fundacionadopta.cl/">sitio web</a>. Consultado en diciembre de 2026.</li>
+      <li id="n43">Mirada Animal, <a href="https://www.miradaanimal.cl">sitio web</a>. Consultado en diciembre de 2026.</li>
+      <li id="n44">The Clinic, <a href="https://www.theclinic.cl/2026/10/19/la-historia-de-la-mujer-que-ha-pasado-19-anos-de-su-vida-siendo-hogar-temporal-y-ha-cuidado-a-mas-de-tres-mil-gatos-rescatados/">reportaje sobre un hogar temporal de gatos</a> (19 de octubre de 2026).</li>
+      <li id="n45">Cadem, <a href="https://insight-chile.cl/storage/2022/05/Informe-Chile-que-Viene-Mar-2022-Mascotas.pdf">informe sobre mascotas de la serie Chile que Viene</a> (marzo de 2022). Las respuestas fueron espacio (40%), tiempo (29%) y responsabilidad (26%).</li>
+      <li id="n46">Cadem, <a href="https://insight-chile.cl/storage/2022/05/Informe-Chile-que-Viene-Mar-2022-Mascotas.pdf">informe sobre mascotas de la serie Chile que Viene</a> (marzo de 2022). La categoría del informe es «adoptada, regalada o recogida en la calle».</li>
+      <li id="n47">Clínica Veterinaria Parque Vespucio, <a href="https://vetparquevespucio.cl/joomla/index.php/noticias/tenencia-responsable/que-hacer-si-encuentras-un-perro-o-gato-abandonado-en-chile">«Qué hacer si encuentras un perro o gato abandonado en Chile»</a>.</li>
+      <li id="n48">EncuentraVet, <a href="https://www.encuentravet.cl/consejos/buscar-mascota-por-chip-en-chile-paso-a-paso">«Buscar una mascota por su chip en Chile: paso a paso»</a> (10 de noviembre de 2026). Se basa en la información oficial del registro.</li>
+      <li id="n49">Silva-Rodríguez, E. y otros, <a href="https://doi.org/10.1016/j.scitotenv.2023.164324">«On the causes and consequences of the free-roaming dog problem in southern Chile»</a>, <i>Science of the Total Environment</i> (2023). La cifra exacta es 45,7%.</li>
+      <li id="n50">Municipalidad de Padre Las Casas, <a href="https://padrelascasas.cl/veterinaria/Tenencia%20responsable%20esterilizacion%20%20e%20identificacion%20mascota%202018.pdf">preguntas y respuestas sobre el plan de esterilización</a> (2018). Lo llama «apadrinamiento temporal».</li>
+      <li id="n51">The Clinic, reportaje citado más arriba, y <a href="https://www.miradaanimal.cl">Mirada Animal</a>, que busca hogares temporales para sus perros.</li>
       <li id="n52">Silva-Rodríguez, E. y otros, <a href="https://doi.org/10.1016/j.scitotenv.2023.164324">«On the causes and consequences of the free-roaming dog problem in southern Chile»</a>, <i>Science of the Total Environment</i> (2023). Conteo en 213 tramos y entrevistas en 553 propiedades.</li>
       <li id="n53">Atero, N. y otros, <a href="https://doi.org/10.1016/j.prevetmed.2024.106185">«An assessment of the owned canine and feline demographics in Chile: registration, sterilization, and unsupervised roaming indicators»</a>, <i>Preventive Veterinary Medicine</i> (2024). Plantea que evitar el abandono y que los animales salgan solos podría ser la mejor estrategia.</li>
       <li id="n54">Smith, L. y otros, <a href="https://doi.org/10.3390/ani9121020">«The effectiveness of dog population management: A systematic review»</a>, <i>Animals</i> (2019).</li>
@@ -400,75 +276,10 @@ blockquote footer{font:500 14px/1.45 var(--f-ui); color:var(--gris)}
       <li id="n66">Subsecretaría de Desarrollo Regional y Pontificia Universidad Católica de Chile, <a href="https://proactiva.subdere.gov.cl/bitstream/handle/123456789/610/4.%20Bolet%C3%ADn-T%C3%A9cnico-Estudio-poblaci%C3%B3n-PTRAC.pdf?sequence=10&amp;isAllowed=y">boletín técnico del estudio de población de perros y gatos</a> (2022). Las encuestas se hicieron en diciembre de 2021.</li>
       <li id="n67">Ministerio del Medio Ambiente, <a href="https://estrategia-aves.mma.gob.cl/wp-content/uploads/2023/03/MMA-2022-Estrategia-Nacional-TRM-y-Conservacion.pdf">estrategia sobre tenencia responsable de mascotas y conservación de la biodiversidad</a> (2022). Señala que los gatos han sido escasamente estudiados en Chile.</li>
     </ol>
-  </section>
-</div>
+</details></section>
 </main>
 
-
-<style id="guia-css">
-.guia{position:fixed; z-index:20; font-family:var(--f-ui); opacity:0; pointer-events:none; transition:opacity .2s}
-.guia.ver{opacity:1; pointer-events:auto}
-.guia ol{list-style:none; margin:0; padding:0}
-.guia a{display:flex; gap:10px; align-items:baseline; text-decoration:none; color:var(--gris); font:500 14px/1.3 var(--f-ui); padding:7px 0 7px 14px; border-left:3px solid var(--linea)}
-.guia a b{font:400 16px/1 'Anton',Impact,sans-serif; color:inherit; min-width:.8em}
-.guia a:hover{color:var(--negro)}
-.guia a.activo{color:var(--negro); font-weight:700; border-left-color:var(--coral)}
-.guia a.activo b{color:var(--coral)}
-.guia .g-tit{font:italic 400 15px/1.2 var(--f-texto); color:var(--gris); margin:0 0 10px}
-.guia-fila{display:none}
-@media (min-width:1180px){
-  .guia{top:110px; left:max(24px, calc(50% - 340px - 250px)); width:210px; background:var(--crema); padding:16px 16px 12px; border:1px solid var(--linea)}
-}
-@media (max-width:1179px){
-  .guia{top:var(--guia-top,0px); left:0; right:0; background:var(--crema); border-bottom:1px solid var(--linea); box-shadow:0 2px 10px rgba(0,0,0,.06)}
-  .guia .g-tit{display:none}
-  .cab{padding-top:calc(clamp(48px,7vw,96px) + 52px)}
-  .guia-fila{display:flex; align-items:center; gap:4px; padding:0 8px 0 18px; height:52px}
-  .guia-btn{display:flex; align-items:center; gap:10px; flex:1; min-width:0; background:none; border:0; padding:0; font:700 15px/1.2 var(--f-ui); color:var(--negro); text-align:left; cursor:pointer}
-  .guia-btn b{font:400 20px/1 'Anton',Impact,sans-serif; color:var(--coral)}
-  .guia-btn span{overflow:hidden; text-overflow:ellipsis; white-space:nowrap}
-  .guia-btn i{font-style:normal; color:var(--gris); margin-left:auto; transition:transform .2s}
-  .guia.abierta .guia-btn i{transform:rotate(180deg)}
-  .guia-flecha{flex:none; width:40px; height:40px; border:0; background:none; font:700 20px/1 var(--f-ui); color:var(--negro); cursor:pointer}
-  .guia-flecha:disabled{color:var(--linea); cursor:default}
-  .guia ol{display:none; padding:4px 18px 14px}
-  .guia.abierta ol{display:block}
-}
-.parte{scroll-margin-top:72px}
-@media (prefers-reduced-motion:reduce){.guia{transition:none}}
-</style>
-<script>
-(function(){
-  var links=[].slice.call(document.querySelectorAll('.indice ol a'));
-  if(!links.length) return;
-  var items=links.map(function(a,i){return {id:a.getAttribute('href').slice(1), txt:a.textContent, n:i+1}});
-  var nav=document.createElement('nav'); nav.className='guia'; nav.setAttribute('aria-label','Capítulos de este desafío');
-  nav.innerHTML='<div class="guia-fila"><button class="guia-flecha" data-d="-1" aria-label="Capítulo anterior">‹</button><button class="guia-btn" aria-expanded="false"><b></b><span></span><i>▾</i></button><button class="guia-flecha" data-d="1" aria-label="Capítulo siguiente">›</button></div><p class="g-tit">En este desafío</p><ol>'+
-    items.map(function(it){return '<li><a href="#'+it.id+'"><b>'+it.n+'</b>'+it.txt+'</a></li>'}).join('')+'</ol>';
-  document.body.appendChild(nav);
-  var as=[].slice.call(nav.querySelectorAll('ol a')), btn=nav.querySelector('.guia-btn'), actual=0;
-  function ir(i){var el=document.getElementById(items[i].id); if(el) el.scrollIntoView({behavior: matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'}); nav.classList.remove('abierta'); btn.setAttribute('aria-expanded','false');}
-  as.forEach(function(a,i){a.addEventListener('click',function(e){e.preventDefault(); ir(i);})});
-  btn.addEventListener('click',function(){var ab=nav.classList.toggle('abierta'); btn.setAttribute('aria-expanded',ab)});
-  [].forEach.call(nav.querySelectorAll('.guia-flecha'),function(f){f.addEventListener('click',function(){var j=actual+ +f.dataset.d; if(j>=0&&j<items.length) ir(j);})});
-  var indice=document.querySelector('.indice');
-  function marcar(){
-    var y=innerHeight*0.3, k=0;
-    items.forEach(function(it,i){var el=document.getElementById(it.id); if(el && el.getBoundingClientRect().top<=y) k=i;});
-    actual=k;
-    as.forEach(function(a,i){a.classList.toggle('activo',i===k); if(i===k) a.setAttribute('aria-current','true'); else a.removeAttribute('aria-current');});
-    btn.querySelector('b').textContent=items[k].n; btn.querySelector('span').textContent=items[k].txt;
-    var fl=nav.querySelectorAll('.guia-flecha'); fl[0].disabled=k===0; fl[1].disabled=k===items.length-1;
-    var r=indice.getBoundingClientRect(); var notas=document.getElementById('notas');
-    var fin=notas && notas.getBoundingClientRect().top<innerHeight*0.5;
-    var mg=document.querySelector('.migas'); nav.style.setProperty('--guia-top', (mg ? Math.max(0, Math.round(mg.getBoundingClientRect().bottom)) : 0)+'px');
-    var movil=matchMedia('(max-width:1179px)').matches; /* en móvil la barra se ve desde el inicio */
-    nav.classList.toggle('ver', (movil || r.bottom<0) && !fin);
-    if(!nav.classList.contains('ver')) nav.classList.remove('abierta');
-  }
-  addEventListener('scroll',marcar,{passive:true}); addEventListener('resize',marcar); marcar();
-})();
-</script>
+<script src="../js/desafio.js?v=1"></script>
 <script src="../js/datos/areas.js?v=46"></script>
 <script src="../js/menu.js?v=5" data-base="../"></script>
 </body>

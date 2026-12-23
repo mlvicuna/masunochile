@@ -1,7 +1,7 @@
 /* Minga Social · diseño de los desafíos en dos partes («dos puertas», 23 dic 2026).
    Lo usan las páginas de desafio/ que llevan <main class="dos-puertas">; js/desafio.js abre y cierra las partes.
    --campo y --sobre son el color de la causa y el del texto encima: cada página puede cambiarlos en su <main>. */
-:root{--campo:#F0503A;--sobre:#151515;--coral:#F0503A;--osc:#123F2B;--neg:#151515;--crema:#FBF6EC;--arena:#f3ecdd;--hel:#70B865;--dur:#FFC2A8;--gris:#5b5750;--cifra:#26753A;--lin:#ddd3bf;--ui:Archivo,system-ui,sans-serif;--tx:'Source Serif 4',Georgia,serif;--tit:Anton,Impact,sans-serif;--m:clamp(20px,5vw,72px)}
+:root{--campo:#F0503A;--sobre:#151515;--graf:#F0503A;--coral:#F0503A;--osc:#123F2B;--neg:#151515;--crema:#FBF6EC;--arena:#f3ecdd;--hel:#70B865;--dur:#FFC2A8;--gris:#5b5750;--cifra:#26753A;--lin:#ddd3bf;--ui:Archivo,system-ui,sans-serif;--tx:'Source Serif 4',Georgia,serif;--tit:Anton,Impact,sans-serif;--m:clamp(20px,5vw,72px)}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:76px}
 body{margin:0;background:var(--crema);color:var(--neg);font:400 19px/1.6 var(--tx)}
@@ -35,9 +35,9 @@ sup a{font:700 12px/1 var(--ui);color:var(--cifra);text-decoration:none;padding:
 .ir-txt{display:flex;flex-direction:column;line-height:1.15}
 .ir-txt em{font:italic 400 17px/1.2 var(--tx)}
 .ir-txt b{font:800 19px/1.15 var(--ui)}
-.ir-flecha{display:grid;place-items:center;width:46px;height:46px;border-radius:50%;background:var(--coral);color:var(--neg)}
+.ir-flecha{display:grid;place-items:center;width:46px;height:46px;border-radius:50%;background:var(--flecha,var(--campo));color:var(--flecha-t,var(--sobre))}
 .ir svg{width:20px;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round}
-.tuyo{background:var(--osc);color:#fff}
+.tuyo{background:var(--tuyo,var(--osc));color:var(--tuyo-t,#fff)}
 .tuyo p{margin:0}
 .cabeza{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:end;border-bottom:3px solid var(--neg);padding-bottom:22px;margin-bottom:32px}
 .cabeza h2, .cabeza p{margin:0}
@@ -63,21 +63,23 @@ summary{cursor:pointer}
 .fila.uno{grid-template-columns:1fr 1fr;border:0;padding-top:8px;align-items:center}
 .fila.uno .lee>p:first-child{font-size:clamp(22px,1.9vw,27px);line-height:1.42}
 .grafico{margin:0 0 28px}
-.grafico h3{font:700 18px/1.3 var(--ui);margin:0 0 16px}
-.barras{display:flex;gap:12px;align-items:flex-end}
-.barras div{flex:1;display:flex;flex-direction:column;justify-content:flex-end;height:250px}
-.barras span{flex:none;background:var(--coral);opacity:.42;max-height:180px}
+.grafico h3{font:700 18px/1.3 var(--ui);margin:0 0 14px}
+.barras{display:flex;gap:12px;align-items:flex-start}
+/* --v es el alto de la barra en porcentaje de --alto; el número va encima y el rótulo debajo */
+.barras{--alto:170px}
+.barras div{flex:1;display:grid;grid-template:42px var(--alto) auto/minmax(0,1fr);align-items:end}
+.barras span{grid-area:2/1;height:calc(var(--v)*1%);background:var(--graf);opacity:.42}
 .barras div:last-child span{opacity:1}
-.barras b{color:var(--cifra);font:400 34px/1 var(--tit);margin-bottom:8px}
-.barras i{font:500 15px/1.25 var(--ui);margin-top:8px;color:var(--gris);white-space:nowrap}
+.barras b{grid-area:2/1;margin-bottom:calc(var(--alto)*var(--v)/100 + 7px);color:var(--cifra);font:400 34px/1 var(--tit)}
+.barras i{grid-area:3/1;align-self:start;font:500 15px/1.25 var(--ui);margin-top:8px;color:var(--gris)}
 .grafico small{display:block;font:500 13.5px/1.4 var(--ui);color:var(--gris);margin-top:12px}
 .cien{display:grid;grid-template-columns:repeat(20,1fr);gap:clamp(4px,.6vw,9px)}
 .cien i{aspect-ratio:1;border-radius:50%;border:2px solid #b5a88c}
-.cien .on{border-color:var(--coral);background:var(--coral)}
+.cien .on{border-color:var(--graf);background:var(--graf)}
 .cien-t{font:600 17px/1.4 var(--ui);margin:18px 0 40px}
 .tercio{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-bottom:28px}
 .tercio i{aspect-ratio:1;border-radius:50%;border:3px solid #b5a88c}
-.tercio .on{border-color:var(--coral);background:var(--coral)}
+.tercio .on{border-color:var(--graf);background:var(--graf)}
 .tercio p{grid-column:1/-1;font:700 21px/1.32 var(--ui);margin:10px 0 0}
 .puerta{background:var(--arena);padding:20px 22px;margin:0 0 20px}
 .puerta p{font:500 17px/1.45 var(--ui);margin:0 0 8px}
@@ -146,8 +148,7 @@ body{font-size:18px}
 .trio{margin-top:0;padding:0}
 .poster{min-height:420px}
 .poster .w{padding-bottom:32px}
-.barras div{height:210px}
-.barras span{max-height:145px}
+.barras{--alto:140px}
 }
 [hidden]{display:none!important}
 .puertas{display:grid;grid-template-columns:1fr 1fr;padding-top:48px;scroll-margin-top:0}
@@ -207,3 +208,41 @@ body{font-size:18px}
 /* mientras carga la tipografía, la de reemplazo es más ancha */
 h1,.puertas b,.sigue b{overflow-wrap:anywhere}
 @media(max-width:360px){.puertas{grid-template-columns:1fr}.puertas a+a{border-left:3px solid var(--neg);border-top:0}}
+
+/* el color de cada causa, el mismo de js/datos/areas.js: --campo para el resumen, --graf para los gráficos */
+[data-color=azul]{--campo:#2F6BE0;--sobre:#fff;--graf:#2F6BE0}
+[data-color=lila]{--campo:#B8A4F2;--graf:#8B6FE0}
+[data-color=rosado]{--campo:#F9A8C9;--graf:#E2689A}
+[data-color=durazno]{--campo:#FFC2A8;--graf:#E98A63}
+[data-color=oscuro]{--campo:#123F2B;--sobre:#fff;--graf:#123F2B;--flecha:#FFC2A8;--flecha-t:#151515;--tuyo:#FFC2A8;--tuyo-t:#151515}
+/* en las causas verdes las cifras van en azul para que se distingan */
+[data-color=helecho]{--campo:#70B865;--graf:#4E9A43;--cifra:#2457BD}
+/* capítulos sin cifra o sin gráfico, dos acciones, citas y teléfonos de ayuda */
+.cap summary::after{grid-column:-2;grid-row:1}
+.fila.sola,.cap .fila.sola{grid-template-columns:1fr}
+.fila.uno{align-items:start}
+.circulos.par{grid-template-columns:1fr 1fr}
+.cabeza>div>p+p{margin-top:.8em}
+.lee blockquote,.evc blockquote{margin:24px 0;padding:0 0 0 20px;border-left:3px solid var(--graf)}
+.lee blockquote p,.evc blockquote p{font-style:italic;margin:0 0 8px}
+blockquote footer{font:500 14px/1.45 var(--ui);color:var(--gris)}
+.trio+.ayuda p{border:3px solid var(--graf);padding:20px 24px;margin:0}
+.trio+.ayuda{padding-top:40px}
+.rec>p{padding:0 0 20px;margin:0}
+@media(max-width:700px){.circulos.par{grid-template-columns:1fr}}
+/* las cifras de las barras se achican según el ancho del gráfico y la cantidad de barras */
+.barras{container-type:inline-size}
+.barras b{font-size:clamp(17px,11cqw,34px)}
+.barras:has(:nth-child(4)) b{font-size:clamp(16px,7.4cqw,34px)}
+.barras:has(:nth-child(5)) b{font-size:clamp(14px,5.8cqw,34px)}
+.barras i{hyphens:auto;overflow-wrap:break-word}
+@container (max-width:420px){.barras i{font-size:13px}}
+/* en el teléfono, los números de ayuda van justo después del resumen */
+@media(max-width:700px){
+main:has(>.trio+.ayuda){display:flex;flex-direction:column}
+main:has(>.trio+.ayuda)>*{order:3;width:100%}
+main:has(>.trio+.ayuda)>.poster,main:has(>.trio+.ayuda) .resumen{order:0}
+main:has(>.trio+.ayuda)>.trio{display:contents}
+main>.trio+.ayuda{order:1;padding-top:24px;padding-bottom:24px}
+main:has(>.trio+.ayuda) .tuyo{order:2}
+}

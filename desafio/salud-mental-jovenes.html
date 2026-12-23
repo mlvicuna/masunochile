@@ -7,271 +7,66 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@500;600;700;800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
-<style>
-:root{--coral:#F0503A; --oscuro:#123F2B; --negro:#151515; --crema:#FBF6EC; --lila:#B8A4F2; --helecho:#70B865; --gris:#5b5750; --coral-txt:#B8321D; --linea:#e4dccb;
-  --f-ui:'Archivo',system-ui,sans-serif; --f-texto:'Source Serif 4',Georgia,serif}
-*{box-sizing:border-box}
-body{margin:0; background:var(--crema); color:var(--negro); font:400 20px/1.65 var(--f-texto); -webkit-font-smoothing:antialiased}
-a{color:inherit}
-.barra{display:flex; align-items:center; justify-content:space-between; padding:18px clamp(20px,4vw,48px); border-bottom:1px solid var(--linea)}
-.marca{font:400 24px/1 'Anton',sans-serif; color:var(--coral); letter-spacing:.02em; text-transform:uppercase; text-decoration:none}
-.nav{display:flex; gap:24px; font:600 15px/1 var(--f-ui)}
-.nav a{text-decoration:none}
-.col{max-width:680px; margin:0 auto; padding:0 22px}
-.cab{padding-top:clamp(48px,7vw,96px); padding-bottom:36px}
-.ruta{font:600 14px/1.4 var(--f-ui); color:var(--gris); margin:0 0 22px}
-.ruta a{text-decoration:none; color:var(--oscuro)}
-h1{font:800 clamp(38px,5.2vw,60px)/1.05 var(--f-ui); letter-spacing:-.025em; margin:0 0 26px; text-wrap:balance}
-.ir{margin:4px 0 14px}
-.ir a{display:inline-flex; align-items:center; gap:18px; padding:10px 10px 10px 24px; background:var(--coral); color:var(--negro); border-radius:999px; text-decoration:none; transition:transform .25s cubic-bezier(.16,1,.3,1), background .2s}
-.ir-txt{display:flex; flex-direction:column; line-height:1.15}
-.ir-txt em{font:italic 400 17px/1.15 var(--f-texto)}
-.ir-txt b{font:800 19px/1.15 var(--f-ui); letter-spacing:-.01em}
-.ir-flecha{display:grid; place-items:center; width:46px; height:46px; border-radius:50%; background:var(--negro); color:#fff; flex:none; transition:transform .25s cubic-bezier(.16,1,.3,1)}
-.ir-flecha svg{width:20px; height:20px; fill:none; stroke:currentColor; stroke-width:2.2; stroke-linecap:round; stroke-linejoin:round}
-.ir a:hover{transform:translateY(-2px); background:#F26A55}
-.ir a:hover .ir-flecha{transform:translateY(3px)}
-.ir a:focus-visible{outline:3px solid var(--negro); outline-offset:3px}
-@media (prefers-reduced-motion:reduce){.ir a,.ir-flecha{transition:none}}
-.entrada{font:400 clamp(21px,2vw,24px)/1.5 var(--f-texto); color:#2b2824; margin:0 0 28px}
-.meta{font:500 14px/1.5 var(--f-ui); color:var(--gris); margin:0; padding-top:18px; border-top:1px solid var(--linea)}
-figure.foto{margin:0 auto 12px; max-width:1100px; padding:0 22px}
-figure.foto img{width:100%; aspect-ratio:16/8; object-fit:cover; display:block}
-figure.foto figcaption{font:500 14px/1.5 var(--f-ui); color:var(--gris); margin-top:10px}
-.indice{margin:56px 0 8px; padding:22px 0; border-top:2px solid var(--negro); border-bottom:1px solid var(--linea); font:600 16px/1.5 var(--f-ui)}
-.indice p{margin:0 0 10px; font:italic 400 18px/1.2 var(--f-texto); color:var(--gris)}
-.indice ol{margin:0; padding-left:22px}
-.indice a{text-decoration:none}
-.indice a:hover{text-decoration:underline}
-section.parte{padding-top:64px}
-h2{font:700 clamp(27px,3vw,34px)/1.15 var(--f-ui); letter-spacing:-.02em; margin:0 0 22px; text-wrap:balance}
-h2:has(.n){display:flex; align-items:center; gap:.42em; font-size:clamp(30px,3.6vw,42px); line-height:1.08}
-h2 .n{flex:none; font:400 1.5em/1 'Anton',Impact,sans-serif; color:var(--coral); letter-spacing:0; padding-right:.36em; border-right:3px solid currentColor}
-h3{font:700 21px/1.3 var(--f-ui); letter-spacing:-.01em; margin:40px 0 10px}
-p{margin:0 0 22px}
-sup a{font:700 12px/1 var(--f-ui); color:var(--coral-txt); text-decoration:none; padding:0 1px}
-.grafico{margin:34px 0 34px; padding:24px 0; border-top:1px solid var(--linea); border-bottom:1px solid var(--linea)}
-.grafico h3{font:700 16px/1.35 var(--f-ui); margin:0 0 18px}
-.barras{display:grid; grid-template-columns:repeat(4,1fr); gap:18px; align-items:end; height:210px}
-.barras div{display:flex; flex-direction:column; justify-content:flex-end; height:calc(100% - 78px)}
-.barras span{display:block; flex:none; background:var(--coral); opacity:.45}
-.barras div:last-child span{opacity:1}
-.barras.tres{grid-template-columns:repeat(3,1fr); max-width:560px}
-.barras.dos{grid-template-columns:repeat(2,1fr); max-width:460px}
-.barras b{font:700 26px/1 var(--f-ui); margin-bottom:8px}
-.barras i{font:500 14px/1.25 var(--f-ui); font-style:normal; color:var(--gris); margin-top:8px; height:2.5em; flex:none}
-.grafico small{display:block; font:500 13px/1.45 var(--f-ui); color:var(--gris); margin-top:16px}
-blockquote{margin:40px 0; padding:0 0 0 24px; border-left:3px solid var(--coral)}
-blockquote p{font:400 italic 24px/1.45 var(--f-texto); margin:0 0 12px}
-blockquote footer{font:500 14px/1.45 var(--f-ui); color:var(--gris)}
-.tuyo{background:var(--oscuro); color:#fff; margin-top:72px; padding:clamp(56px,7vw,88px) 0}
-.tuyo h2 .n{color:var(--helecho)}
-.tuyo p{color:#eef2ee}
-.tuyo blockquote{border-left-color:var(--helecho)}
-.tuyo blockquote p{color:#fff}
-.tuyo blockquote footer{color:#fff}
-.tuyo sup a{color:var(--helecho)}
-.preguntas{list-style:none; margin:40px 0 0; padding:0; border-top:1px solid rgba(255,255,255,.2)}
-.preguntas li{font:600 clamp(22px,2.4vw,27px)/1.35 var(--f-ui); letter-spacing:-.01em; padding:22px 0; border-bottom:1px solid rgba(255,255,255,.2)}
-.circulos{margin-top:8px}
-.circulos{position:relative}
-.circulos{--col:64px}
-.circulo{position:relative; display:grid; grid-template-columns:var(--col) 1fr; column-gap:22px; padding:0 0 40px}
-.circulo>*{grid-column:2}
-.circulo::before{content:""; grid-column:1; grid-row:1 / span 9; justify-self:center; align-self:start; margin-top:2px; width:var(--d,16px); height:var(--d,16px); border-radius:50%; border:2px solid var(--coral); background:var(--crema); position:relative; z-index:1}
-.circulo:not(:last-child)::after{content:""; position:absolute; left:calc(var(--col) / 2 - 1px); top:calc(var(--d,16px) + 4px); bottom:0; width:2px; background:var(--linea)}
-.circulo:nth-child(1){--d:14px}.circulo:nth-child(2){--d:22px}.circulo:nth-child(3){--d:30px}.circulo:nth-child(4){--d:38px}.circulo:nth-child(5){--d:46px}.circulo:nth-child(6){--d:54px}.circulo:nth-child(n+7){--d:60px}
-.circulo:last-child::before{background:var(--coral)}
-@media (max-width:600px){.circulos{--col:40px}.circulo{column-gap:12px}.circulo:nth-child(n+4){--d:34px}}
-.circulo .donde{font:italic 400 18px/1.2 var(--f-texto); color:var(--coral-txt); margin:0 0 6px}
-.circulo h3{margin:0 0 10px; font-size:24px}
-.circulo p:last-child{margin-bottom:0}
-.org{display:flex; gap:10px; flex-wrap:wrap; margin-top:16px}
-.org a{font:600 15px/1 var(--f-ui); border:1.5px solid var(--negro); border-radius:999px; padding:10px 16px; text-decoration:none}
-.nosabe{background:#f3ecdd; padding:30px 28px; margin-top:28px}
-.nosabe p:last-child{margin:0}
-.profundizar{margin-top:72px}
-.profundizar h3.sub{font:italic 400 22px/1.2 var(--f-texto); color:var(--negro); margin:44px 0 4px; padding-bottom:10px; border-bottom:1px solid var(--linea)}
-.recurso{padding:24px 0; border-bottom:1px solid var(--linea)}
-.recurso:first-of-type{border-top:2px solid var(--negro)}
-.recurso .tipo{font:600 14px/1.4 var(--f-ui); color:var(--gris); margin:0 0 6px}
-.recurso h3{font:700 20px/1.3 var(--f-ui); letter-spacing:-.01em; margin:0 0 4px}
-.recurso h3 a{text-decoration:none} .recurso h3 a:hover{text-decoration:underline}
-.recurso .autor{font:500 15px/1.4 var(--f-ui); margin:0 0 10px}
-.recurso p.r{font-size:18px; margin:0}
-.orgs{margin-top:20px; display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px}
-.orgs a{display:flex; flex-direction:column; gap:12px; padding:22px 22px 20px; background:#fff; border:1px solid var(--linea); border-top:3px solid var(--oscuro); text-decoration:none; color:inherit; transition:border-color .2s}
-.orgs img{width:48px; height:48px; border-radius:50%; background:#fff; border:1px solid var(--linea); padding:9px; flex:none}
-.orgs a>div{display:flex; flex-direction:column; flex:1}
-.orgs h3{font:700 19px/1.25 var(--f-ui); margin:0 0 6px}
-.orgs p{font-size:17px; line-height:1.45; margin:0 0 14px; flex:1}
-.orgs span{font:600 14px/1 var(--f-ui); color:var(--coral-txt)}
-.orgs a:hover{border-top-color:var(--coral)}
-.orgs a:hover h4{text-decoration:underline}
-.orgs a:focus-visible{outline:3px solid var(--coral); outline-offset:2px}
-@media (max-width:560px){.orgs{grid-template-columns:1fr}}
-.buscar-orgs{display:flex; align-items:center; justify-content:space-between; gap:18px; margin-top:16px; padding:22px 24px; background:var(--oscuro); color:#fff; text-decoration:none}
-.buscar-orgs b{display:block; font:700 20px/1.25 var(--f-ui); margin-bottom:4px}
-.buscar-orgs span{display:block; font:500 16px/1.4 var(--f-ui); color:#d9e6dc}
-.buscar-orgs i{font:700 26px/1 var(--f-ui); font-style:normal; flex:none}
-.buscar-orgs:hover b{text-decoration:underline}
-.buscar-orgs:focus-visible{outline:3px solid var(--coral); outline-offset:2px}
-
-.video{position:relative; aspect-ratio:16/9; background:#000; margin:0 0 16px}
-.video iframe{position:absolute; inset:0; width:100%; height:100%; border:0}
-.recurso.lectura{display:flex; gap:20px; align-items:flex-start}
-.mini{flex:none; width:120px; height:90px; object-fit:cover; border:1px solid var(--linea); background:#fff; display:block}
-.mini.tipo-txt{display:flex; flex-direction:column; justify-content:space-between; padding:10px; font:700 13px/1.2 var(--f-ui); color:#fff; text-decoration:none}
-.mini.tipo-txt small{font:600 11px/1.2 var(--f-ui); opacity:.85}
-@media (max-width:640px){.mini{width:88px; height:68px}}
-.ayuda{font:500 16px/1.5 var(--f-ui); border-top:2px solid var(--negro); padding-top:20px; margin-top:64px}
-.ayuda b{font-weight:700}
-.ayuda p{margin:0 0 8px}
-.notas{font:400 15px/1.55 var(--f-ui); color:#3a3631; margin-top:56px; padding:28px 0 96px; border-top:1px solid var(--linea)}
-.notas h2{font-size:20px; margin-bottom:16px}
-.notas ol{padding-left:22px; margin:0}
-.notas li{margin-bottom:8px}
-@media (max-width:640px){body{font-size:18px} .nav{gap:16px; font-size:14px} .nav .nb{display:none} .barra{flex-wrap:wrap; row-gap:12px} .nav{width:100%; justify-content:space-between} figure.foto{padding:0} figure.foto figcaption{padding:0 22px} .barras{height:180px; margin-bottom:40px}}
-
-.relacionados{margin:56px 0 0; padding:22px 0 18px; border-top:2px solid var(--negro)}
-.relacionados+.indice{margin-top:28px}
-.relacionados p{margin:0 0 10px; font:italic 400 18px/1.2 var(--f-texto); color:var(--gris)}
-.relacionados ul{list-style:none; margin:0; padding:0; columns:2; column-gap:28px}
-.relacionados li{font:600 16px/1.35 var(--f-ui); padding:5px 0; break-inside:avoid}
-.relacionados a{text-decoration:none}
-.relacionados a:hover{text-decoration:underline}
-.relacionados small{font:500 13px/1 var(--f-ui); color:var(--gris)}
-@media (max-width:560px){.relacionados ul{columns:1}}
-.migas{position:sticky; top:0; z-index:40; background:rgba(251,246,236,.95); -webkit-backdrop-filter:blur(10px); backdrop-filter:blur(10px); border-bottom:1px solid var(--linea); padding:11px clamp(20px,4vw,48px)}
-.migas ol{list-style:none; margin:0; padding:0; display:flex; align-items:center; gap:8px; font:600 14px/1.3 var(--f-ui); color:var(--gris); white-space:nowrap; overflow:hidden}
-.migas li{display:flex; align-items:center; gap:8px; min-width:0}
-.migas li:not([aria-current]){flex:none}
-.migas li+li::before{content:"›"; color:var(--coral); font-weight:700}
-.migas a{color:var(--gris); text-decoration:none}
-.migas a:hover{color:var(--negro); text-decoration:underline; text-underline-offset:3px}
-.migas [aria-current]{color:var(--negro); overflow:hidden; text-overflow:ellipsis}
-.migas [aria-current] span{overflow:hidden; text-overflow:ellipsis}
-.circulo{scroll-margin-top:64px}
-.nav a{white-space:nowrap}
-@media (max-width:760px){.nav{overflow-x:auto; scrollbar-width:none; gap:18px}.nav::-webkit-scrollbar{display:none}}
-.puerta{margin:30px 0 34px; padding:20px 22px; background:#f3ecdd; border-left:4px solid var(--coral)}
-.puerta p{font:500 17px/1.5 var(--f-ui); margin:0 0 10px}
-.puerta a{font:700 16px/1.3 var(--f-ui); color:var(--coral-txt); text-underline-offset:3px}
-.puerta a i{font-style:normal}
-.puerta a:hover{color:var(--negro)}
-.puerta a[data-prep] i::after{content:"  En preparación"; font:500 13px/1 var(--f-ui); color:var(--gris)}
-</style>
+<link rel="stylesheet" href="../css/desafio.css?v=4">
 </head>
 <body>
 <header class="barra"><a class="marca" href="../#/">Minga Social</a><nav class="nav"><a href="../#/temas">Causas</a><a href="../que-puedo-hacer.html">¿Qué puedo hacer?</a><a href="../#/noticias">Noticias</a><a href="../organizaciones.html">Organizaciones</a><a href="../#/minga">¿Qué es una minga?</a><a class="nb" href="../#/buscar">Buscar</a></nav></header>
-<nav class="migas" aria-label="Estás en"><ol><li><a href="../#/temas">Causas</a></li><li><a href="../#/area/ninez">Niñez y juventud</a></li><li aria-current="page"><span>Salud mental en niños y jóvenes</span></li></ol></nav>
 
-<main>
-<div class="col cab">
-  <h1>Salud mental en niños y jóvenes</h1>
-  <p class="entrada">Uno de cada cuatro adolescentes chilenos tiene síntomas de ansiedad o depresión, y los jóvenes son hoy los que más se sienten solos en el país. Muchos lo viven en silencio, con una angustia que se confunde con «cosas de la edad», una pelea diaria con su cuerpo o ganas de desaparecer.</p>
-  <p class="entrada">Lo que más los protege está al alcance de cualquiera. Los adolescentes que se sienten cerca de los adultos de su familia y de su colegio tienen, años después, entre la mitad y dos tercios menos riesgo de angustia y de consumo de drogas. Ese adulto puede ser su papá, una tía, un entrenador o el vecino que lo ve pasar cada día. Puedes ser tú.</p>
-  <p class="ir"><a href="#p3"><span class="ir-txt"><em>Esto me importa.</em><b>¿Qué puedo hacer?</b></span><span class="ir-flecha" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 5v14M6 13l6 6 6-6"/></svg></span></a></p>
+<main class="dos-puertas" data-color="azul">
+<div class="poster"><img src="https://images.unsplash.com/photo-1553013605-04db0a7a7cb3?w=1800&q=72&auto=format&fit=crop" style="object-position:50% 30%" alt="Joven pensativa, apoyada en un muro">
+  <div class="w">
+    <nav class="migas" aria-label="Estás en"><ol><li><a href="../#/temas">Causas</a></li><li><a href="../#/area/ninez">Niñez y juventud</a></li><li aria-current="page"><span>Salud mental en niños y jóvenes</span></li></ol></nav>
+    <h1>Salud mental en niños y jóvenes</h1>
+  </div>
 </div>
 
-<figure class="foto"><img src="https://images.unsplash.com/photo-1553013605-04db0a7a7cb3?w=1800&q=72&auto=format&fit=crop" style="object-position:50% 30%" alt="Joven pensativa, apoyada en un muro"><figcaption>Uno de cada cuatro adolescentes chilenos de 14 a 18 años tiene síntomas moderados o severos de ansiedad o depresión.</figcaption></figure>
-
-<div class="col">
-  <nav class="relacionados" aria-label="Desafíos relacionados"><p>Desafíos relacionados</p><ul><li><a href="pantallas.html">Pantallas y redes</a></li><li><a href="riesgos-adolescencia.html">Riesgos en la adolescencia</a></li><li><a href="proyecto-de-vida.html">Proyecto de vida</a></li><li><a href="convivencia-escolar.html">Vida escolar</a></li><li><a href="pobreza-infantil.html">Pobreza infantil</a></li><li><a href="suicidio.html">Suicidio y prevención</a></li><li><a href="estigma.html">Salud mental: hablar y acompañar</a></li><li><a href="trastornos-alimentarios.html">Trastornos alimentarios</a></li></ul></nav>
-  <nav class="indice" aria-label="En este desafío"><p>En este desafío</p><ol>
-    <li><a href="#p1">Lo que está pasando</a></li>
-    <li><a href="#p2">Por qué también es asunto tuyo</a></li>
-    <li><a href="#p3">Cómo hacerse cargo</a></li>
-    <li><a href="#p7">Organizaciones que trabajan en esto</a></li>
-    <li><a href="#p4">Lo que muestra la evidencia</a></li>
-    <li><a href="#p5">Lo que todavía no sabemos</a></li>
-    <li><a href="#p6">Para profundizar</a></li>
-  </ol></nav>
-
-  <section class="parte" id="p1">
-    <h2><span class="n">1</span>Lo que está pasando</h2>
-    <p>La adolescencia siempre ha sido una edad intensa, y casi todos los jóvenes pasan por días malos. Pero en Chile hay muchos que llevan semanas o meses así: con una angustia que no los deja dormir, una tristeza que no se va, la sensación de no encajar en ninguna parte, una pelea diaria con su cuerpo o con la comida. La mayoría de los problemas de salud mental empieza en estos años: cerca de la mitad aparece antes de los 18 y casi dos tercios antes de los 25.<sup><a href="#n1">1</a></sup> Muchas veces nadie se da cuenta a tiempo, porque se confunde con «cosas de la edad» o porque el joven no le cuenta a nadie. Y cuando alguien se da cuenta, la ayuda profesional no siempre está al alcance.</p>
-
-    <h3>Ansiedad y depresión</h3>
-    <p>Uno de cada cuatro adolescentes chilenos de 14 a 18 años tiene síntomas moderados o severos de ansiedad o depresión, y tres de cada cuatro tienen al menos algún síntoma.<sup><a href="#n2">2</a></sup> Entre los jóvenes de 15 a 29 años la cifra es la misma, 26,5%, muy por encima del 15,7% de los adultos de 30 a 59.<sup><a href="#n3">3</a></sup> Entre los adultos jóvenes, la depresión moderada o severa llegó al 23% en 2026, la más alta de todas las edades.<sup><a href="#n4">4</a></sup></p>
-    <div class="grafico" role="img" aria-label="Adolescentes de 14 a 18 años con síntomas moderados o severos de ansiedad o depresión: hombres 19,5%, total 26,5%, mujeres 33,9%">
-      <h3>Adolescentes de 14 a 18 años con síntomas moderados o severos de ansiedad o depresión</h3>
-      <div class="barras tres">
-        <div><b>19,5%</b><span style="height:57.5%"></span><i>Hombres</i></div>
-        <div><b>26,5%</b><span style="height:78.2%"></span><i>Total</i></div>
-        <div><b>33,9%</b><span style="height:100%"></span><i>Mujeres</i></div>
-      </div>
-      <small>Encuesta Longitudinal de Primera Infancia, ronda 2024.<sup><a href="#n2">2</a></sup></small>
+<div class="w trio">
+  <div class="resumen">
+    <p class="entrada">Uno de cada cuatro adolescentes chilenos tiene síntomas de ansiedad o depresión, y los jóvenes son hoy los que más se sienten solos en el país. Muchos lo viven en silencio, con una angustia que se confunde con «cosas de la edad», una pelea diaria con su cuerpo o ganas de desaparecer.</p>
+    <p class="entrada">Lo que más los protege está al alcance de cualquiera. Los adolescentes que se sienten cerca de los adultos de su familia y de su colegio tienen, años después, entre la mitad y dos tercios menos riesgo de angustia y de consumo de drogas. Ese adulto puede ser su papá, una tía, un entrenador o el vecino que lo ve pasar cada día. Puedes ser tú.</p>
+    <p class="ir"><a href="#p3"><span class="ir-txt"><em>Esto me importa.</em><b>¿Qué puedo hacer?</b></span><span class="ir-flecha" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 5v14M6 13l6 6 6-6"/></svg></span></a></p>
+  </div>
+  <section class="parte tuyo" id="p2">
+    <h2>Por qué también es asunto tuyo</h2>
+    <div class="col">
+    <p>Un joven que lo está pasando mal rara vez lo dice. A veces se nota en que deja de salir, en que ya no come con la familia, en que contesta con monosílabos o en un comentario dicho como broma. Quien lo nota no siempre es su papá o su mamá: puede ser una tía, un entrenador, la profesora jefe, el papá de un amigo o una vecina que lo ve pasar todos los días. La angustia, la soledad, la pelea con el propio cuerpo o las ganas de desaparecer crecen en silencio, y se alivian cuando un adulto pregunta y se queda a escuchar. Muchos jóvenes no tienen en su casa a alguien que pueda hacerlo, porque los adultos están agotados, porque no saben cómo o porque ellos mismos lo están pasando mal. Por eso no basta con cuidar a los propios hijos. Cada joven necesita varios adultos atentos a su alrededor, y cualquiera de nosotros puede ser uno de ellos para alguien que no es de su familia.</p>
     </div>
-    <p>Las adolescentes lo pasan peor: tienen casi el doble de síntomas severos que los hombres.<sup><a href="#n2">2</a></sup> Los hombres, en cambio, piden menos ayuda. Cuando tienen un problema, cerca de uno de cada diez adolescentes no se lo cuenta a nadie, y la mayoría recurre primero a su mamá. Menos de uno de cada diez busca a un profesor.<sup><a href="#n2">2</a></sup></p>
-    <p>En Chile, el GES garantiza el tratamiento de la depresión desde los 15 años.<sup><a href="#n5">5</a></sup> De los jóvenes que recibieron un diagnóstico, el 85% llegó a tratarse. Entre los que no se trataron, la falta de dinero fue la segunda razón, después de creer que no lo necesitaban.<sup><a href="#n6">6</a></sup></p>
-    <aside class="puerta"><p>Las preocupaciones de la casa llegan a los hijos, y la ayuda profesional cuesta y queda lejos. Los síntomas no son más frecuentes en los hogares con menos recursos, pero la ayuda sí es más difícil: el 77,9% de los jóvenes de nivel socioeconómico alto cree que podría pagar un psicólogo por un tiempo largo, frente al 44,3% de los de nivel bajo y el 42,1% de los que viven en zonas rurales.<sup><a href="#n6">6</a></sup></p><a href="pobreza-infantil.html" data-desafio="pobreza-infantil">Ver Pobreza infantil <i aria-hidden="true">›</i></a></aside>
-
-    <h3>Soledad</h3>
-    <p>Los jóvenes son hoy los que más se sienten solos en Chile. En 2026, el 28,5% de los menores de 29 años tenía un nivel alto de soledad, frente al 20,9% un año antes.<sup><a href="#n4">4</a></sup><sup><a href="#n7">7</a></sup> La soledad también empieza temprano: entre 2019 y 2024 aumentó en todos los cursos de 1° a 4° básico, y en 1° básico subieron diez puntos los niños que dicen sentirse siempre solos.<sup><a href="#n8">8</a></sup> En el mundo, entre el 17% y el 21% de las personas de 13 a 29 años se siente sola, y la tasa más alta está en la adolescencia.<sup><a href="#n9">9</a></sup></p>
-    <div class="grafico" role="img" aria-label="Personas con un nivel alto de soledad en 2026, por edad: 60 a 69 años 14,2%, 30 a 39 años 27%, menores de 29 años 28,5%">
-      <h3>Personas con un nivel alto de soledad en Chile, por edad</h3>
-      <div class="barras tres">
-        <div><b>14,2%</b><span style="height:49.8%"></span><i>60 a 69 años</i></div>
-        <div><b>27%</b><span style="height:94.7%"></span><i>30 a 39 años</i></div>
-        <div><b>28,5%</b><span style="height:100%"></span><i>Menores de 29</i></div>
-      </div>
-      <small>Termómetro de la Salud Mental ACHS-UC, ronda 12, 2026. Mayores de 18 en zonas urbanas.<sup><a href="#n4">4</a></sup></small>
-    </div>
-    <p>La soledad no es solo una pena: según la Organización Mundial de la Salud, quien se siente solo tiene el doble de probabilidad de deprimirse.<sup><a href="#n9">9</a></sup> Entre los adultos chilenos que se sienten solos, el 40,3% tiene depresión moderada o severa, frente al 9,5% de los que no.<sup><a href="#n4">4</a></sup> Se puede estar solo rodeado de compañeros, y también con cientos de seguidores. Pero no es el tiempo en redes lo que más pesa: una revisión de 59 estudios encontró que la relación entre las horas en redes y la soledad es mínima, y que lo que sí se asocia es el uso problemático, cuando cuesta parar y desplaza todo lo demás.<sup><a href="#n10">10</a></sup></p>
-    <aside class="puerta"><p>Cómo las pantallas tocan el sueño, el ánimo y la vida social de niños y adolescentes.</p><a href="pantallas.html" data-desafio="pantallas">Ver Pantallas y redes <i aria-hidden="true">›</i></a></aside>
-
-    <h3>Imagen corporal e influencers</h3>
-    <p>Lo que peor evalúan de su vida las adolescentes chilenas es la relación consigo mismas: le ponen un 4,8 de 7, frente al 5,4 de los hombres.<sup><a href="#n2">2</a></sup> En un estudio con escolares de Concepción, el 54,9% de las mujeres y el 18,3% de los hombres estaban insatisfechos con su cuerpo, y esa insatisfacción iba de la mano con más síntomas depresivos y menos autoestima.<sup><a href="#n11">11</a></sup></p>
-    <p>Las redes muestran todo el día cuerpos editados, filtros y consejos de dieta. Los experimentos encuentran que ver esas imágenes empeora la imagen corporal de forma moderada, aunque el efecto del uso de redes en la vida real, medido a lo largo del tiempo, es mucho menor.<sup><a href="#n12">12</a></sup> Una investigación de Instagram encontró que una de cada tres adolescentes que ya tenían problemas con su cuerpo decía que la aplicación la hacía sentir peor.<sup><a href="#n13">13</a></sup> Otra, conocida en 2025, encontró que las adolescentes que se sentían mal con su cuerpo veían ahí tres veces más contenido cercano a los trastornos alimentarios.<sup><a href="#n14">14</a></sup></p>
-
-    <h3>Trastornos de la conducta alimentaria</h3>
-    <p>Chile no tiene una cifra nacional de cuántos niños y jóvenes tienen anorexia, bulimia u otros trastornos alimentarios. Los estudios escolares estiman que entre el 7% y el 12% de los adolescentes está en riesgo, sobre todo las mujeres.<sup><a href="#n15">15</a></sup> Un análisis de las hospitalizaciones por anorexia entre 2021 y 2024 encontró que nueve de cada diez eran mujeres y que la tasa más alta estaba entre los 10 y los 14 años, antes de lo que se ve en otros países.<sup><a href="#n16">16</a></sup> En el mundo, uno de cada cinco niños y adolescentes tiene conductas alimentarias de riesgo.<sup><a href="#n17">17</a></sup></p>
-    <p>No son una moda ni una etapa. La anorexia es el trastorno mental con mayor mortalidad: quienes la tienen mueren casi seis veces más que el resto de la población.<sup><a href="#n18">18</a></sup> Las señales suelen aparecer de a poco: evitar comer con otros, irritarse a la hora de la comida, aislarse, estar siempre pendiente del propio cuerpo.<sup><a href="#n19">19</a></sup> Mientras antes se consulta, mejor. En Chile, en 2026, los trastornos alimentarios no estaban en el GES, y hay pocos especialistas.<sup><a href="#n20">20</a></sup><sup><a href="#n21">21</a></sup> Por eso ayuda tanto que alguien acompañe a buscar dónde atenderse.</p>
-
-    <aside class="puerta"><p>Cómo hablar a tiempo con alguien que te preocupa por su relación con la comida, y cómo acompañar el tratamiento.</p><a href="trastornos-alimentarios.html" data-desafio="trastornos-alimentarios">Ver Trastornos alimentarios <i aria-hidden="true">›</i></a></aside>
-
-    <h3>Suicidio y autolesiones</h3>
-    <p>Las hospitalizaciones de menores de 18 años por lesiones que se hicieron a sí mismos pasaron de 1.060 en 2015 a 2.518 en 2025, y ocho de cada diez son mujeres.<sup><a href="#n22">22</a></sup> No se sabe cuánto de ese aumento son más casos y cuánto es que hoy se consulta y se registra más. En 2022, casi uno de cada cuatro jóvenes de 15 a 29 años había pensado varios días en las dos semanas anteriores que estaría mejor muerto o en hacerse daño, y entre los jóvenes no heterosexuales, que con frecuencia sufren rechazo y acoso, la cifra llegó al 40%.<sup><a href="#n23">23</a></sup></p>
-    <p>El suicidio se puede prevenir, y muchas veces hay señales. Las más urgentes son hablar o escribir sobre querer morir o hacerse daño, decir que no hay razones para vivir o que es una carga para otros, despedirse o regalar sus cosas, y las heridas que alguien se hace a sí mismo. Otras son más difíciles de ver: aislarse de los amigos y la familia, dejar lo que le gustaba, cambios en el sueño o el ánimo, más alcohol o drogas.<sup><a href="#n24">24</a></sup> Ante cualquiera de ellas, preguntar directamente ayuda, y guardar bajo llave los medicamentos de la casa es una de las medidas de prevención con mejor respaldo.<sup><a href="#n25">25</a></sup><sup><a href="#n26">26</a></sup> Contar la historia de quien pasó por una crisis, pidió ayuda y salió adelante protege, mientras que difundir los detalles de un caso hace daño.<sup><a href="#n27">27</a></sup></p>
-    <aside class="puerta"><p>Cómo acompañar a alguien en riesgo, qué hacer después de un intento y cómo apoyar a quienes pierden a alguien por suicidio, a cualquier edad.</p><a href="suicidio.html" data-desafio="suicidio">Ver Suicidio y prevención <i aria-hidden="true">›</i></a></aside>
-    <aside class="puerta"><p>Los adultos que rodean a un joven también pueden estar pasándolo mal. Hablarlo a tiempo y saber cómo acompañarlos ayuda a toda la casa.</p><a href="estigma.html" data-desafio="estigma">Ver Salud mental: hablar y acompañar <i aria-hidden="true">›</i></a></aside>
   </section>
 </div>
 
-<section class="parte tuyo" id="p2">
-  <div class="col">
-    <h2><span class="n">2</span>Por qué también es asunto tuyo</h2>
-    <p>Un joven que lo está pasando mal rara vez lo dice. A veces se nota en que deja de salir, en que ya no come con la familia, en que contesta con monosílabos o en un comentario dicho como broma. Quien lo nota no siempre es su papá o su mamá: puede ser una tía, un entrenador, la profesora jefe, el papá de un amigo o una vecina que lo ve pasar todos los días. La angustia, la soledad, la pelea con el propio cuerpo o las ganas de desaparecer crecen en silencio, y se alivian cuando un adulto pregunta y se queda a escuchar. Muchos jóvenes no tienen en su casa a alguien que pueda hacerlo, porque los adultos están agotados, porque no saben cómo o porque ellos mismos lo están pasando mal. Por eso no basta con cuidar a los propios hijos. Cada joven necesita varios adultos atentos a su alrededor, y cualquiera de nosotros puede ser uno de ellos para alguien que no es de su familia.</p>
+<div class="ayuda w">
+    <p><b>Si tú o alguien cercano está en riesgo:</b> línea de prevención del suicidio, *4141, gratis, confidencial, las 24 horas, todos los días.<sup><a href="#n1">1</a></sup> <b>Si alguien está en peligro ahora:</b> no lo dejes solo y llama al SAMU, 131. <b>Para que un niño o joven hable con alguien:</b> Línea Libre, 1515, por teléfono y chat de lunes a viernes; chat de Hablemos de Todo, para jóvenes de 15 a 29 años, en hablemosdetodo.injuv.gob.cl. <b>Para orientación en salud:</b> Salud Responde, 600 360 7777.</p>
   </div>
-</section>
 
-<div class="col">
-  <section class="parte" id="p3">
-    <h2><span class="n">3</span>Cómo hacerse cargo</h2>
-    <p>Acompañar la salud mental de un joven empieza con una pregunta a alguien que tienes cerca. Se vuelve más firme cuando aprendes a reconocer las señales y a saber dónde pedir ayuda, y llega más lejos cuando te comprometes con un joven que no tiene a nadie que le pregunte.</p>
+<nav class="puertas w" aria-label="Las dos partes de este desafío">
+  <a href="#p3"><b>Lo que puedes hacer tú</b><span>Tres acciones y las organizaciones que ya trabajan en esto. 5 minutos de lectura.</span></a>
+  <a href="#p1"><b>El desafío en profundidad</b><span>Lo que está pasando, la evidencia y dónde seguir leyendo. 9 minutos de lectura.</span></a>
+</nav>
+
+<div id="parte1">
+  <section class="parte w" id="p3">
+    <div class="cabeza"><h2>Cómo hacerse cargo</h2><div><p>Acompañar la salud mental de un joven empieza con una pregunta a alguien que tienes cerca. Se vuelve más firme cuando aprendes a reconocer las señales y a saber dónde pedir ayuda, y llega más lejos cuando te comprometes con un joven que no tiene a nadie que le pregunte.</p></div></div>
     <div class="circulos">
       <div class="circulo" id="hacer-1">
         <p class="donde">Con un joven que tengas cerca</p>
         <h3>Preguntarle a un joven que tengas cerca cómo está de verdad, y escucharlo sin juzgar</h3>
-        <p>Puede ser tu hijo, pero también un sobrino, un nieto, un alumno, un jugador de tu equipo o el hijo de una vecina. Lo que protege a un joven es tener adultos con quienes se siente conectado: en un estudio que siguió a casi 15 mil adolescentes hasta la adultez, los que se sentían cercanos a su familia y a su colegio tenían entre 48% y 66% menos riesgo de angustia, ideas suicidas y consumo de drogas años después.<sup><a href="#n28">28</a></sup> Busca un momento tranquilo, mejor si están haciendo algo juntos, como manejar, caminar o cocinar, y pregunta por su vida, no solo por las notas: con quién se junta, qué le preocupa, qué le gustaría que fuera distinto. Escucha más de lo que hablas. No minimices («es la edad», «ya se te va a pasar») ni corras a dar consejos. Si notas que algo cambió, como que duerme mal, se aísla o dejó lo que le gustaba, pregúntale directamente si ha pensado en hacerse daño. Preguntarlo no le instala la idea: los estudios muestran que no aumenta el riesgo y que incluso puede aliviar.<sup><a href="#n25">25</a></sup><sup><a href="#n29">29</a></sup> Si te cuenta algo que lo pone en peligro, no prometas guardar el secreto y acompáñalo a pedir ayuda: al consultorio, que desde los 15 años tiene garantizado el tratamiento de la depresión, o a la línea *4141.<sup><a href="#n5">5</a></sup> Y vuelve a preguntar otro día. Una sola conversación no basta, pero saber que hay un adulto que pregunta cambia mucho.</p>
+        <p>Puede ser tu hijo, pero también un sobrino, un nieto, un alumno, un jugador de tu equipo o el hijo de una vecina. Lo que protege a un joven es tener adultos con quienes se siente conectado: en un estudio que siguió a casi 15 mil adolescentes hasta la adultez, los que se sentían cercanos a su familia y a su colegio tenían entre 48% y 66% menos riesgo de angustia, ideas suicidas y consumo de drogas años después.<sup><a href="#n2">2</a></sup> Busca un momento tranquilo, mejor si están haciendo algo juntos, como manejar, caminar o cocinar, y pregunta por su vida, no solo por las notas: con quién se junta, qué le preocupa, qué le gustaría que fuera distinto. Escucha más de lo que hablas. No minimices («es la edad», «ya se te va a pasar») ni corras a dar consejos. Si notas que algo cambió, como que duerme mal, se aísla o dejó lo que le gustaba, pregúntale directamente si ha pensado en hacerse daño. Preguntarlo no le instala la idea: los estudios muestran que no aumenta el riesgo y que incluso puede aliviar.<sup><a href="#n3">3</a></sup><sup><a href="#n4">4</a></sup> Si te cuenta algo que lo pone en peligro, no prometas guardar el secreto y acompáñalo a pedir ayuda: al consultorio, que desde los 15 años tiene garantizado el tratamiento de la depresión, o a la línea *4141.<sup><a href="#n5">5</a></sup> Y vuelve a preguntar otro día. Una sola conversación no basta, pero saber que hay un adulto que pregunta cambia mucho.</p>
       </div>
       <div class="circulo" id="hacer-2">
         <p class="donde">En unas pocas horas, por tu cuenta o con tu colegio</p>
         <h3>Hacer un curso de primeros auxilios en salud mental para jóvenes, que enseña a reconocer cuándo un joven lo está pasando mal y cómo ayudarlo a buscar apoyo</h3>
-        <p>Así como un curso de primeros auxilios enseña qué hacer ante un accidente, estos cursos enseñan a reconocer las señales de ansiedad, depresión o riesgo suicida, a conversar sin miedo y a saber adónde derivar. Las revisiones de estudios muestran que quienes los hacen saben más, se sienten más seguros y ayudan más que antes.<sup><a href="#n30">30</a></sup><sup><a href="#n31">31</a></sup> Todavía no está probado que eso mejore la salud de los jóvenes que reciben la ayuda, así que el curso no reemplaza a un profesional: sirve para perder el miedo a preguntar y para llegar a tiempo.<sup><a href="#n32">32</a></sup> En Chile hay varias opciones. La Universidad de Chile y el Núcleo Milenio Imhay ofrecen un curso en línea de unas nueve horas sobre el riesgo suicida en adolescentes y jóvenes, pensado para familias, profesores y líderes de grupos.<sup><a href="#n33">33</a></sup> El Ministerio de Salud capacita gratis a profesores, funcionarios y líderes comunitarios como «guardianes» que saben detectar y derivar; se accede a través de los servicios de salud, los municipios o las instituciones.<sup><a href="#n34">34</a></sup> En un ensayo europeo, capacitar solo a los profesores como guardianes no cambió los intentos de suicidio, así que sirve como complemento.<sup><a href="#n35">35</a></sup> Si trabajas con niños o jóvenes, la Fundación José Ignacio ofrece un taller de ocho horas que tu empleador puede financiar con la franquicia Sence.<sup><a href="#n36">36</a></sup> Una buena idea es proponerlo al centro de padres, al club deportivo o a la parroquia, para que varios adultos lo hagan juntos. Ojo: los cursos de primeros auxilios psicológicos enseñan a acompañar en una crisis o una emergencia, que es algo distinto.</p>
+        <p>Así como un curso de primeros auxilios enseña qué hacer ante un accidente, estos cursos enseñan a reconocer las señales de ansiedad, depresión o riesgo suicida, a conversar sin miedo y a saber adónde derivar. Las revisiones de estudios muestran que quienes los hacen saben más, se sienten más seguros y ayudan más que antes.<sup><a href="#n6">6</a></sup><sup><a href="#n7">7</a></sup> Todavía no está probado que eso mejore la salud de los jóvenes que reciben la ayuda, así que el curso no reemplaza a un profesional: sirve para perder el miedo a preguntar y para llegar a tiempo.<sup><a href="#n8">8</a></sup> En Chile hay varias opciones. La Universidad de Chile y el Núcleo Milenio Imhay ofrecen un curso en línea de unas nueve horas sobre el riesgo suicida en adolescentes y jóvenes, pensado para familias, profesores y líderes de grupos.<sup><a href="#n9">9</a></sup> El Ministerio de Salud capacita gratis a profesores, funcionarios y líderes comunitarios como «guardianes» que saben detectar y derivar; se accede a través de los servicios de salud, los municipios o las instituciones.<sup><a href="#n10">10</a></sup> En un ensayo europeo, capacitar solo a los profesores como guardianes no cambió los intentos de suicidio, así que sirve como complemento.<sup><a href="#n11">11</a></sup> Si trabajas con niños o jóvenes, la Fundación José Ignacio ofrece un taller de ocho horas que tu empleador puede financiar con la franquicia Sence.<sup><a href="#n12">12</a></sup> Una buena idea es proponerlo al centro de padres, al club deportivo o a la parroquia, para que varios adultos lo hagan juntos. Ojo: los cursos de primeros auxilios psicológicos enseñan a acompañar en una crisis o una emergencia, que es algo distinto.</p>
       </div>
       <div class="circulo" id="hacer-3">
         <p class="donde">Una vez a la semana, durante un año</p>
         <h3>Ser mentor de un joven durante al menos un año</h3>
-        <p>Un mentor es un adulto que no es de la familia y que se compromete a acompañar a un joven con regularidad: conversar, ayudarlo con el colegio, mostrarle caminos, estar. Las revisiones de decenas de evaluaciones muestran que las mentorías mejoran el ánimo, la conducta, el colegio y las relaciones de los jóvenes, con efectos modestos pero reales, y mayores en quienes tienen más dificultades.<sup><a href="#n37">37</a></sup><sup><a href="#n38">38</a></sup> Lo que más pesa es que la relación dure. En un estudio con más de mil adolescentes, los que tuvieron un mentor por un año o más fueron los que más mejoraron, y los que vieron terminar la relación muy pronto quedaron peor que si no hubieran tenido mentor.<sup><a href="#n39">39</a></sup> Por eso el estándar internacional pide comprometerse por escrito al menos un año y verse en promedio una vez a la semana.<sup><a href="#n40">40</a></sup> Antes de postular, mira tu agenda con honestidad. En Chile hay programas que reciben voluntarios con ese compromiso. Formando Chile acompaña a estudiantes de 3° básico a II medio en grupos pequeños.<sup><a href="#n41">41</a></sup> Sembrar Futuro y Abrázame visitan cada semana a niños y adolescentes que viven en residencias de protección.<sup><a href="#n42">42</a></sup><sup><a href="#n43">43</a></sup> Fundación Portas busca profesionales que guíen a jóvenes que son la primera generación de su familia en la educación superior.<sup><a href="#n44">44</a></sup> Todos piden certificado de antecedentes y no estar en el registro de personas inhabilitadas para trabajar con menores, y la mayoría hace una entrevista y una formación antes de empezar. Lo que más ayuda es que vuelvas cada semana.</p>
+        <p>Un mentor es un adulto que no es de la familia y que se compromete a acompañar a un joven con regularidad: conversar, ayudarlo con el colegio, mostrarle caminos, estar. Las revisiones de decenas de evaluaciones muestran que las mentorías mejoran el ánimo, la conducta, el colegio y las relaciones de los jóvenes, con efectos modestos pero reales, y mayores en quienes tienen más dificultades.<sup><a href="#n13">13</a></sup><sup><a href="#n14">14</a></sup> Lo que más pesa es que la relación dure. En un estudio con más de mil adolescentes, los que tuvieron un mentor por un año o más fueron los que más mejoraron, y los que vieron terminar la relación muy pronto quedaron peor que si no hubieran tenido mentor.<sup><a href="#n15">15</a></sup> Por eso el estándar internacional pide comprometerse por escrito al menos un año y verse en promedio una vez a la semana.<sup><a href="#n16">16</a></sup> Antes de postular, mira tu agenda con honestidad. En Chile hay programas que reciben voluntarios con ese compromiso. Formando Chile acompaña a estudiantes de 3° básico a II medio en grupos pequeños.<sup><a href="#n17">17</a></sup> Sembrar Futuro y Abrázame visitan cada semana a niños y adolescentes que viven en residencias de protección.<sup><a href="#n18">18</a></sup><sup><a href="#n19">19</a></sup> Fundación Portas busca profesionales que guíen a jóvenes que son la primera generación de su familia en la educación superior.<sup><a href="#n20">20</a></sup> Todos piden certificado de antecedentes y no estar en el registro de personas inhabilitadas para trabajar con menores, y la mayoría hace una entrevista y una formación antes de empezar. Lo que más ayuda es que vuelvas cada semana.</p>
       </div>
     </div>
   </section>
 
-  <section class="parte" id="p7">
-    <h2><span class="n">4</span>Organizaciones que trabajan en esto</h2>
-    <p>Hay personas que ya están trabajando en esto. Conoce lo que hacen y, si quieres hacer más, súmate.</p>
+  <section class="parte banda arena" id="p7"><div class="w">
+    <div class="cabeza"><h2>Organizaciones que trabajan en esto</h2><p>Hay personas que ya están trabajando en esto. Conoce lo que hacen y, si quieres hacer más, súmate.</p></div>
     <div class="orgs">
       <a href="https://fundacionjoseignacio.org"><img src="https://www.google.com/s2/favicons?domain=fundacionjoseignacio.org&sz=64" alt=""><div><h3>Fundación José Ignacio</h3><p>Previene el suicidio en niños y jóvenes con talleres para colegios, familias y quienes trabajan con jóvenes.</p><span>fundacionjoseignacio.org</span></div></a>
       <a href="https://fsummer.org"><img src="https://www.google.com/s2/favicons?domain=fsummer.org&sz=64" alt=""><div><h3>Fundación Summer</h3><p>Trabaja en la prevención temprana en salud mental en colegios, universidades y empresas.</p><span>fsummer.org</span></div></a>
@@ -284,104 +79,158 @@ blockquote footer{font:500 14px/1.45 var(--f-ui); color:var(--gris)}
       <a href="https://abrazame.cl/voluntariados"><img src="https://www.google.com/s2/favicons?domain=abrazame.cl&sz=64" alt=""><div><h3>Fundación Abrázame</h3><p>Voluntarios que se comprometen al menos un año a visitar a niños y adolescentes en residencias de protección.</p><span>abrazame.cl</span></div></a>
     </div>
     <a class="buscar-orgs" href="../organizaciones.html?area=ninez&amp;desde=salud-mental-jovenes"><div><b>Busca organizaciones cerca de ti</b><span>Más de 17 mil organizaciones de todo Chile, por región, comuna y causa.</span></div><i aria-hidden="true">›</i></a>
+  </div></section>
+  <a class="sigue" href="#p1"><div class="w"><b>El desafío en profundidad</b><span>Lo que está pasando, la evidencia y dónde seguir leyendo. 9 minutos de lectura.</span></div></a>
+</div>
+
+<div id="parte2">
+  <section class="parte w" id="p1">
+    <h2>Lo que está pasando</h2>
+    <div class="fila uno"><div class="lee">
+    <p>La adolescencia siempre ha sido una edad intensa, y casi todos los jóvenes pasan por días malos. Pero en Chile hay muchos que llevan semanas o meses así: con una angustia que no los deja dormir, una tristeza que no se va, la sensación de no encajar en ninguna parte, una pelea diaria con su cuerpo o con la comida. La mayoría de los problemas de salud mental empieza en estos años: cerca de la mitad aparece antes de los 18 y casi dos tercios antes de los 25.<sup><a href="#n21">21</a></sup> Muchas veces nadie se da cuenta a tiempo, porque se confunde con «cosas de la edad» o porque el joven no le cuenta a nadie. Y cuando alguien se da cuenta, la ayuda profesional no siempre está al alcance.</p>
+    </div><div class="lado"><div class="cien" role="img" aria-label="27 de cada 100"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    <p class="cien-t">El 26,5% de los adolescentes de 14 a 18 años tiene síntomas moderados o severos de ansiedad o depresión.<sup><a href="#n22">22</a></sup></p></div></div>
+    <details class="cap"><summary><h3>Ansiedad y depresión</h3><p>Tres de cada cuatro adolescentes tienen al menos algún síntoma de ansiedad o depresión.</p><b>3 de 4</b></summary>
+      <div class="fila"><div class="lee">
+        <p>Uno de cada cuatro adolescentes chilenos de 14 a 18 años tiene síntomas moderados o severos de ansiedad o depresión, y tres de cada cuatro tienen al menos algún síntoma.<sup><a href="#n23">23</a></sup> Entre los jóvenes de 15 a 29 años la cifra es la misma, 26,5%, muy por encima del 15,7% de los adultos de 30 a 59.<sup><a href="#n22">22</a></sup> Entre los adultos jóvenes, la depresión moderada o severa llegó al 23% en 2026, la más alta de todas las edades.<sup><a href="#n24">24</a></sup></p>
+    
+    <p>Las adolescentes lo pasan peor: tienen casi el doble de síntomas severos que los hombres.<sup><a href="#n23">23</a></sup> Los hombres, en cambio, piden menos ayuda. Cuando tienen un problema, cerca de uno de cada diez adolescentes no se lo cuenta a nadie, y la mayoría recurre primero a su mamá. Menos de uno de cada diez busca a un profesor.<sup><a href="#n23">23</a></sup></p>
+    <p>En Chile, el GES garantiza el tratamiento de la depresión desde los 15 años.<sup><a href="#n5">5</a></sup> De los jóvenes que recibieron un diagnóstico, el 85% llegó a tratarse. Entre los que no se trataron, la falta de dinero fue la segunda razón, después de creer que no lo necesitaban.<sup><a href="#n25">25</a></sup></p>
+      </div><div class="lado"><div class="grafico" role="img" aria-label="Adolescentes de 14 a 18 años con síntomas moderados o severos de ansiedad o depresión: hombres 19,5%, total 26,5%, mujeres 33,9%">
+      <h3>Adolescentes de 14 a 18 años con síntomas moderados o severos de ansiedad o depresión</h3>
+      <div class="barras tres">
+        <div style="--v:57.5"><b>19,5%</b><span></span><i>Hombres</i></div>
+        <div style="--v:78.2"><b>26,5%</b><span></span><i>Total</i></div>
+        <div style="--v:100"><b>33,9%</b><span></span><i>Mujeres</i></div>
+      </div>
+      <small>Encuesta Longitudinal de Primera Infancia, ronda 2024.<sup><a href="#n23">23</a></sup></small>
+    </div>
+        <aside class="puerta"><p>Las preocupaciones de la casa llegan a los hijos, y la ayuda profesional cuesta y queda lejos. Los síntomas no son más frecuentes en los hogares con menos recursos, pero la ayuda sí es más difícil: el 77,9% de los jóvenes de nivel socioeconómico alto cree que podría pagar un psicólogo por un tiempo largo, frente al 44,3% de los de nivel bajo y el 42,1% de los que viven en zonas rurales.<sup><a href="#n25">25</a></sup></p><a href="pobreza-infantil.html" data-desafio="pobreza-infantil">Ver Pobreza infantil <i aria-hidden="true">›</i></a></aside></div></div>
+    </details>
+    <details class="cap"><summary><h3>Soledad</h3><p>En 2026, el 28,5% de los menores de 29 años tenía un nivel alto de soledad.</p><b>28,5%</b></summary>
+      <div class="fila"><div class="lee">
+        <p>Los jóvenes son hoy los que más se sienten solos en Chile. En 2026, el 28,5% de los menores de 29 años tenía un nivel alto de soledad, frente al 20,9% un año antes.<sup><a href="#n24">24</a></sup><sup><a href="#n26">26</a></sup> La soledad también empieza temprano: entre 2019 y 2024 aumentó en todos los cursos de 1° a 4° básico, y en 1° básico subieron diez puntos los niños que dicen sentirse siempre solos.<sup><a href="#n27">27</a></sup> En el mundo, entre el 17% y el 21% de las personas de 13 a 29 años se siente sola, y la tasa más alta está en la adolescencia.<sup><a href="#n28">28</a></sup></p>
+    
+    <p>La soledad no es solo una pena: según la Organización Mundial de la Salud, quien se siente solo tiene el doble de probabilidad de deprimirse.<sup><a href="#n28">28</a></sup> Entre los adultos chilenos que se sienten solos, el 40,3% tiene depresión moderada o severa, frente al 9,5% de los que no.<sup><a href="#n24">24</a></sup> Se puede estar solo rodeado de compañeros, y también con cientos de seguidores. Pero no es el tiempo en redes lo que más pesa: una revisión de 59 estudios encontró que la relación entre las horas en redes y la soledad es mínima, y que lo que sí se asocia es el uso problemático, cuando cuesta parar y desplaza todo lo demás.<sup><a href="#n29">29</a></sup></p>
+      </div><div class="lado"><div class="grafico" role="img" aria-label="Personas con un nivel alto de soledad en 2026, por edad: 60 a 69 años 14,2%, 30 a 39 años 27%, menores de 29 años 28,5%">
+      <h3>Personas con un nivel alto de soledad en Chile, por edad</h3>
+      <div class="barras tres">
+        <div style="--v:49.8"><b>14,2%</b><span></span><i>60 a 69 años</i></div>
+        <div style="--v:94.7"><b>27%</b><span></span><i>30 a 39 años</i></div>
+        <div style="--v:100"><b>28,5%</b><span></span><i>Menores de 29</i></div>
+      </div>
+      <small>Termómetro de la Salud Mental ACHS-UC, ronda 12, 2026. Mayores de 18 en zonas urbanas.<sup><a href="#n24">24</a></sup></small>
+    </div>
+        <aside class="puerta"><p>Cómo las pantallas tocan el sueño, el ánimo y la vida social de niños y adolescentes.</p><a href="pantallas.html" data-desafio="pantallas">Ver Pantallas y redes <i aria-hidden="true">›</i></a></aside></div></div>
+    </details>
+    <details class="cap"><summary><h3>Imagen corporal e influencers</h3><p>Una de cada tres adolescentes que ya tenían problemas con su cuerpo decía que Instagram la hacía sentir peor.</p><b>1 de 3</b></summary>
+      <div class="fila sola"><div class="lee">
+        <p>Lo que peor evalúan de su vida las adolescentes chilenas es la relación consigo mismas: le ponen un 4,8 de 7, frente al 5,4 de los hombres.<sup><a href="#n23">23</a></sup> En un estudio con escolares de Concepción, el 54,9% de las mujeres y el 18,3% de los hombres estaban insatisfechos con su cuerpo, y esa insatisfacción iba de la mano con más síntomas depresivos y menos autoestima.<sup><a href="#n30">30</a></sup></p>
+    <p>Las redes muestran todo el día cuerpos editados, filtros y consejos de dieta. Los experimentos encuentran que ver esas imágenes empeora la imagen corporal de forma moderada, aunque el efecto del uso de redes en la vida real, medido a lo largo del tiempo, es mucho menor.<sup><a href="#n31">31</a></sup> Una investigación de Instagram encontró que una de cada tres adolescentes que ya tenían problemas con su cuerpo decía que la aplicación la hacía sentir peor.<sup><a href="#n32">32</a></sup> Otra, conocida en 2025, encontró que las adolescentes que se sentían mal con su cuerpo veían ahí tres veces más contenido cercano a los trastornos alimentarios.<sup><a href="#n33">33</a></sup></p>
+      </div></div>
+    </details>
+    <details class="cap"><summary><h3>Trastornos de la conducta alimentaria</h3><p>En el mundo, uno de cada cinco niños y adolescentes tiene conductas alimentarias de riesgo.</p><b>1 de 5</b></summary>
+      <div class="fila"><div class="lee">
+        <p>Chile no tiene una cifra nacional de cuántos niños y jóvenes tienen anorexia, bulimia u otros trastornos alimentarios. Los estudios escolares estiman que entre el 7% y el 12% de los adolescentes está en riesgo, sobre todo las mujeres.<sup><a href="#n34">34</a></sup> Un análisis de las hospitalizaciones por anorexia entre 2021 y 2024 encontró que nueve de cada diez eran mujeres y que la tasa más alta estaba entre los 10 y los 14 años, antes de lo que se ve en otros países.<sup><a href="#n35">35</a></sup> En el mundo, uno de cada cinco niños y adolescentes tiene conductas alimentarias de riesgo.<sup><a href="#n36">36</a></sup></p>
+    <p>No son una moda ni una etapa. La anorexia es el trastorno mental con mayor mortalidad: quienes la tienen mueren casi seis veces más que el resto de la población.<sup><a href="#n37">37</a></sup> Las señales suelen aparecer de a poco: evitar comer con otros, irritarse a la hora de la comida, aislarse, estar siempre pendiente del propio cuerpo.<sup><a href="#n38">38</a></sup> Mientras antes se consulta, mejor. En Chile, en 2026, los trastornos alimentarios no estaban en el GES, y hay pocos especialistas.<sup><a href="#n39">39</a></sup><sup><a href="#n40">40</a></sup> Por eso ayuda tanto que alguien acompañe a buscar dónde atenderse.</p>
+      </div><div class="lado"><aside class="puerta"><p>Cómo hablar a tiempo con alguien que te preocupa por su relación con la comida, y cómo acompañar el tratamiento.</p><a href="trastornos-alimentarios.html" data-desafio="trastornos-alimentarios">Ver Trastornos alimentarios <i aria-hidden="true">›</i></a></aside></div></div>
+    </details>
+    <details class="cap"><summary><h3>Suicidio y autolesiones</h3><p>Qué se sabe en Chile sobre las autolesiones y el suicidio en jóvenes.</p></summary>
+      <div class="fila"><div class="lee">
+        <p>Las hospitalizaciones de menores de 18 años por lesiones que se hicieron a sí mismos pasaron de 1.060 en 2015 a 2.518 en 2025, y ocho de cada diez son mujeres.<sup><a href="#n41">41</a></sup> No se sabe cuánto de ese aumento son más casos y cuánto es que hoy se consulta y se registra más. En 2022, casi uno de cada cuatro jóvenes de 15 a 29 años había pensado varios días en las dos semanas anteriores que estaría mejor muerto o en hacerse daño, y entre los jóvenes no heterosexuales, que con frecuencia sufren rechazo y acoso, la cifra llegó al 40%.<sup><a href="#n42">42</a></sup></p>
+    <p>El suicidio se puede prevenir, y muchas veces hay señales. Las más urgentes son hablar o escribir sobre querer morir o hacerse daño, decir que no hay razones para vivir o que es una carga para otros, despedirse o regalar sus cosas, y las heridas que alguien se hace a sí mismo. Otras son más difíciles de ver: aislarse de los amigos y la familia, dejar lo que le gustaba, cambios en el sueño o el ánimo, más alcohol o drogas.<sup><a href="#n43">43</a></sup> Ante cualquiera de ellas, preguntar directamente ayuda, y guardar bajo llave los medicamentos de la casa es una de las medidas de prevención con mejor respaldo.<sup><a href="#n3">3</a></sup><sup><a href="#n44">44</a></sup> Contar la historia de quien pasó por una crisis, pidió ayuda y salió adelante protege, mientras que difundir los detalles de un caso hace daño.<sup><a href="#n45">45</a></sup></p>
+      </div><div class="lado"><aside class="puerta"><p>Cómo acompañar a alguien en riesgo, qué hacer después de un intento y cómo apoyar a quienes pierden a alguien por suicidio, a cualquier edad.</p><a href="suicidio.html" data-desafio="suicidio">Ver Suicidio y prevención <i aria-hidden="true">›</i></a></aside>
+        <aside class="puerta"><p>Los adultos que rodean a un joven también pueden estar pasándolo mal. Hablarlo a tiempo y saber cómo acompañarlos ayuda a toda la casa.</p><a href="estigma.html" data-desafio="estigma">Ver Salud mental: hablar y acompañar <i aria-hidden="true">›</i></a></aside></div></div>
+    </details>
   </section>
 
-  <div class="ayuda">
-    <p><b>Si tú o alguien cercano está en riesgo:</b> línea de prevención del suicidio, *4141, gratis, confidencial, las 24 horas, todos los días.<sup><a href="#n45">45</a></sup> <b>Si alguien está en peligro ahora:</b> no lo dejes solo y llama al SAMU, 131. <b>Para que un niño o joven hable con alguien:</b> Línea Libre, 1515, por teléfono y chat de lunes a viernes; chat de Hablemos de Todo, para jóvenes de 15 a 29 años, en hablemosdetodo.injuv.gob.cl. <b>Para orientación en salud:</b> Salud Responde, 600 360 7777.</p>
-  </div>
-
-  <section class="parte" id="p4">
-    <h2><span class="n">5</span>Lo que muestra la evidencia</h2>
-    <h3>Preguntar no hace daño</h3>
-    <p>Mucha gente teme que preguntarle a alguien si ha pensado en quitarse la vida le dé la idea. La evidencia dice lo contrario. Una revisión de estudios con adultos, adolescentes y personas en riesgo no encontró ningún aumento de las ideas suicidas entre quienes fueron preguntados, y sugiere que hablar puede reducirlas.<sup><a href="#n25">25</a></sup> Un metaanálisis posterior, con ocho ensayos aleatorios, tampoco encontró que preguntar aumentara las autolesiones ni el malestar.<sup><a href="#n29">29</a></sup></p>
-
-    <h3>Los adultos cercanos protegen</h3>
-    <p>Los adolescentes que se sienten conectados con su familia y con su colegio tienen, ya adultos, mucho menos riesgo de angustia emocional, ideas suicidas, violencia y consumo de drogas.<sup><a href="#n28">28</a></sup> En Chile, la depresión es cuatro veces más frecuente entre los adultos que tienen poco apoyo social que entre los que tienen mucho: 43,5% frente a 10,7%.<sup><a href="#n4">4</a></sup> Son estudios que muestran asociaciones, no causas, pero todos apuntan en la misma dirección.</p>
-
-    <h3>Lo que funciona en los colegios</h3>
-    <p>Una revisión de 118 ensayos encontró que los programas escolares de prevención de la ansiedad y la depresión tienen efectos pequeños pero reales, mayores cuando se dirigen a estudiantes que ya tienen síntomas.<sup><a href="#n46">46</a></sup> En el mayor ensayo de prevención del suicidio en colegios, con más de once mil estudiantes de diez países europeos, el programa que trabajaba directamente con los jóvenes redujo a la mitad los intentos de suicidio en un año. En cambio, capacitar a los profesores como guardianes no mostró diferencias.<sup><a href="#n35">35</a></sup> Restringir el acceso a los medios, como los medicamentos, es una de las estrategias de prevención del suicidio con mejor respaldo.<sup><a href="#n26">26</a></sup></p>
-
-    <h3>Contra la soledad</h3>
-    <p>Una revisión de 39 estudios con jóvenes de hasta 25 años encontró que las intervenciones contra la soledad funcionan, con efectos pequeños a moderados. Las que entrenaban habilidades sociales y las que ofrecían apoyo psicológico mostraron los mejores resultados, aunque las diferencias entre tipos no fueron significativas.<sup><a href="#n47">47</a></sup> Pertenecer a un grupo también protege: los adolescentes que hacen deporte organizado tienen menos síntomas de ansiedad y depresión.<sup><a href="#n48">48</a></sup></p>
-
-    <h3>Prevenir los trastornos alimentarios</h3>
-    <p>Las charlas que solo informan sobre los trastornos alimentarios no los previenen. Lo que sí funciona son los grupos breves en que las propias jóvenes cuestionan el ideal de delgadez con conversaciones y ejercicios: en un ensayo con 481 adolescentes, redujeron en 60% el riesgo de desarrollar un trastorno alimentario en los tres años siguientes.<sup><a href="#n49">49</a></sup> Una revisión de quince ensayos confirmó que estos programas y los de vida saludable reducen su aparición.<sup><a href="#n50">50</a></sup></p>
-
-    <h3>Mentorías y cursos para adultos</h3>
-    <p>Los programas de mentoría tienen efectos modestos en el ánimo, la conducta y el colegio, y funcionan mejor cuando el mentor también apoya emocionalmente y aboga por el joven.<sup><a href="#n37">37</a></sup><sup><a href="#n51">51</a></sup> Su punto débil es la duración: las relaciones que se cortan antes de tiempo pueden dejar al joven peor.<sup><a href="#n39">39</a></sup> Los cursos de primeros auxilios en salud mental mejoran lo que las personas saben, su confianza y su disposición a ayudar, pero no se ha demostrado que mejoren la salud de quienes reciben esa ayuda.<sup><a href="#n31">31</a></sup><sup><a href="#n32">32</a></sup></p>
+  <section class="parte w" id="p4">
+    <h2>Lo que muestra la evidencia</h2>
+    <div class="evc">
+      <details><summary><h3>Preguntar no hace daño</h3></summary><p>Mucha gente teme que preguntarle a alguien si ha pensado en quitarse la vida le dé la idea. La evidencia dice lo contrario. Una revisión de estudios con adultos, adolescentes y personas en riesgo no encontró ningún aumento de las ideas suicidas entre quienes fueron preguntados, y sugiere que hablar puede reducirlas.<sup><a href="#n3">3</a></sup> Un metaanálisis posterior, con ocho ensayos aleatorios, tampoco encontró que preguntar aumentara las autolesiones ni el malestar.<sup><a href="#n4">4</a></sup></p></details>
+      <details><summary><h3>Los adultos cercanos protegen</h3></summary><p>Los adolescentes que se sienten conectados con su familia y con su colegio tienen, ya adultos, mucho menos riesgo de angustia emocional, ideas suicidas, violencia y consumo de drogas.<sup><a href="#n2">2</a></sup> En Chile, la depresión es cuatro veces más frecuente entre los adultos que tienen poco apoyo social que entre los que tienen mucho: 43,5% frente a 10,7%.<sup><a href="#n24">24</a></sup> Son estudios que muestran asociaciones, no causas, pero todos apuntan en la misma dirección.</p></details>
+      <details><summary><h3>Lo que funciona en los colegios</h3></summary><p>Una revisión de 118 ensayos encontró que los programas escolares de prevención de la ansiedad y la depresión tienen efectos pequeños pero reales, mayores cuando se dirigen a estudiantes que ya tienen síntomas.<sup><a href="#n46">46</a></sup> En el mayor ensayo de prevención del suicidio en colegios, con más de once mil estudiantes de diez países europeos, el programa que trabajaba directamente con los jóvenes redujo a la mitad los intentos de suicidio en un año. En cambio, capacitar a los profesores como guardianes no mostró diferencias.<sup><a href="#n11">11</a></sup> Restringir el acceso a los medios, como los medicamentos, es una de las estrategias de prevención del suicidio con mejor respaldo.<sup><a href="#n44">44</a></sup></p></details>
+      <details><summary><h3>Contra la soledad</h3></summary><p>Una revisión de 39 estudios con jóvenes de hasta 25 años encontró que las intervenciones contra la soledad funcionan, con efectos pequeños a moderados. Las que entrenaban habilidades sociales y las que ofrecían apoyo psicológico mostraron los mejores resultados, aunque las diferencias entre tipos no fueron significativas.<sup><a href="#n47">47</a></sup> Pertenecer a un grupo también protege: los adolescentes que hacen deporte organizado tienen menos síntomas de ansiedad y depresión.<sup><a href="#n48">48</a></sup></p></details>
+      <details><summary><h3>Prevenir los trastornos alimentarios</h3></summary><p>Las charlas que solo informan sobre los trastornos alimentarios no los previenen. Lo que sí funciona son los grupos breves en que las propias jóvenes cuestionan el ideal de delgadez con conversaciones y ejercicios: en un ensayo con 481 adolescentes, redujeron en 60% el riesgo de desarrollar un trastorno alimentario en los tres años siguientes.<sup><a href="#n49">49</a></sup> Una revisión de quince ensayos confirmó que estos programas y los de vida saludable reducen su aparición.<sup><a href="#n50">50</a></sup></p></details>
+      <details><summary><h3>Mentorías y cursos para adultos</h3></summary><p>Los programas de mentoría tienen efectos modestos en el ánimo, la conducta y el colegio, y funcionan mejor cuando el mentor también apoya emocionalmente y aboga por el joven.<sup><a href="#n13">13</a></sup><sup><a href="#n51">51</a></sup> Su punto débil es la duración: las relaciones que se cortan antes de tiempo pueden dejar al joven peor.<sup><a href="#n15">15</a></sup> Los cursos de primeros auxilios en salud mental mejoran lo que las personas saben, su confianza y su disposición a ayudar, pero no se ha demostrado que mejoren la salud de quienes reciben esa ayuda.<sup><a href="#n7">7</a></sup><sup><a href="#n8">8</a></sup></p></details>
+    </div>
   </section>
 
-  <section class="parte" id="p5">
-    <h2><span class="n">6</span>Lo que todavía no sabemos</h2>
+  <div class="w resto">
+  <section class="parte" id="p5"><details class="cap"><summary><h2>Lo que todavía no sabemos</h2><p>El único estudio nacional que midió con entrevistas clínicas cuántos niños y adolescentes chilenos tienen un trastorno mental es de hace más de una década.</p></summary><div class="cols">
     <p>El único estudio nacional que midió con entrevistas clínicas cuántos niños y adolescentes chilenos tienen un trastorno mental es de hace más de una década.<sup><a href="#n52">52</a></sup> Casi todas las cifras recientes son de jóvenes de 14 años o más, y hay muy pocos datos de niños más chicos, de jóvenes que no están en el colegio o por región. No hay una cifra nacional de trastornos alimentarios, ni una medición periódica de la soledad en niños y adolescentes.</p>
-    <p>Tampoco se sabe si el alza de las hospitalizaciones por autolesiones se debe a más casos o a que hoy se consulta y se registra más.<sup><a href="#n22">22</a></sup> No hay evaluaciones publicadas de la capacitación de guardianes del Ministerio de Salud ni de los programas chilenos de mentoría, y los cursos de primeros auxilios en salud mental todavía se están adaptando y probando en Chile.<sup><a href="#n53">53</a></sup></p>
+    <p>Tampoco se sabe si el alza de las hospitalizaciones por autolesiones se debe a más casos o a que hoy se consulta y se registra más.<sup><a href="#n41">41</a></sup> No hay evaluaciones publicadas de la capacitación de guardianes del Ministerio de Salud ni de los programas chilenos de mentoría, y los cursos de primeros auxilios en salud mental todavía se están adaptando y probando en Chile.<sup><a href="#n53">53</a></sup></p>
     <div class="nosabe"><p>Faltan datos para saber exactamente cuántos niños y jóvenes chilenos lo están pasando mal y qué programas funcionan mejor aquí. Pero lo que se sabe alcanza para actuar: preguntar no hace daño, los adultos cercanos protegen y pedir ayuda a tiempo cambia el camino.</p></div>
-  </section>
-
-  <section class="parte profundizar" id="p6">
-    <h2>Para profundizar</h2>
-    <h3 class="sub">Charlas</h3>
+  </div></details></section>
+  <section class="parte profundizar" id="p6"><details class="cap"><summary><h2>Para profundizar</h2><p>Charlas, libros y guías.</p></summary><div class="rec">
+    <div><h3 class="sub">Charlas</h3><div class="recs">
     <div class="recurso"><div class="video"><iframe src="https://embed.ted.com/talks/lang/es/rita_pierson_every_kid_needs_a_champion" title="Charla TED" loading="lazy" allow="autoplay; fullscreen; encrypted-media" allowfullscreen></iframe></div><p class="tipo">TED · 8 min · subtítulos en español</p><h3><a href="https://www.ted.com/talks/rita_pierson_every_kid_needs_a_champion?language=es">Todo niño necesita un campeón</a></h3><p class="autor">Rita Pierson</p><p class="r">Una profesora con cuarenta años en la sala de clases cuenta, con humor, por qué ningún niño aprende de un adulto que no le cae bien. Es una buena síntesis de por qué importa un adulto que cree en un joven.</p></div>
     <div class="recurso"><div class="video"><iframe src="https://embed.ted.com/talks/lang/es/kevin_briggs_the_bridge_between_suicide_and_life" title="Charla TED" loading="lazy" allow="autoplay; fullscreen; encrypted-media" allowfullscreen></iframe></div><p class="tipo">TED · 14 min · subtítulos en español</p><h3><a href="https://www.ted.com/talks/kevin_briggs_the_bridge_between_suicide_and_life?language=es">El puente entre el suicidio y la vida</a></h3><p class="autor">Kevin Briggs</p><p class="r">Un policía que patrulló por años un puente de San Francisco cuenta cómo conversaba con personas que pensaban quitarse la vida. Su enseñanza es preguntar, escuchar de verdad y no apurar consejos.</p></div>
     <div class="recurso"><div class="video"><iframe src="https://embed.ted.com/talks/lang/es/guy_winch_why_we_all_need_to_practice_emotional_first_aid" title="Charla TED" loading="lazy" allow="autoplay; fullscreen; encrypted-media" allowfullscreen></iframe></div><p class="tipo">TEDx · 17 min · subtítulos en español</p><h3><a href="https://www.ted.com/talks/guy_winch_why_we_all_need_to_practice_emotional_first_aid?language=es">Por qué todos necesitamos practicar primeros auxilios emocionales</a></h3><p class="autor">Guy Winch</p><p class="r">Un psicólogo explica que la soledad y el rechazo duelen como una herida física, y que la soledad nos hace ver rechazo donde no lo hay. Ayuda a entender por qué un joven solo se encierra más y por qué hay que volver a invitarlo.</p></div>
     <div class="recurso"><div class="video"><iframe src="https://embed.ted.com/talks/lang/es/sandra_pineiro_remando_en_la_oscuridad" title="Charla TED" loading="lazy" allow="autoplay; fullscreen; encrypted-media" allowfullscreen></iframe></div><p class="tipo">TEDx · 18 min · en español</p><h3><a href="https://www.ted.com/talks/sandra_pineiro_remando_en_la_oscuridad">Remando en la oscuridad</a></h3><p class="autor">Sandra Piñeiro</p><p class="r">Una remera española de alto rendimiento cuenta cómo vivió la anorexia mientras competía. Muestra lo que siente quien tiene un trastorno alimentario y por qué cuesta tanto verlo desde afuera.</p></div>
-    <h3 class="sub">Libros</h3>
-    <div class="recurso lectura"><span class="mini tipo-txt" style="background:#B8321D">Crítica<small>2021</small></span><div><p class="tipo">Libro · 2021</p><h3>Juntos. El poder de la conexión humana</h3><p class="autor">Vivek H. Murthy</p><p class="r">El ex cirujano general de Estados Unidos explica la soledad como un problema de salud pública y cuenta cómo distintas comunidades volvieron a conectarse.</p></div></div>
-    <div class="recurso lectura"><span class="mini tipo-txt" style="background:#2459C4">Alba<small>2014</small></span><div><p class="tipo">Libro · 2014</p><h3>Tormenta cerebral. El poder y el propósito del cerebro adolescente</h3><p class="autor">Daniel J. Siegel</p><p class="r">Un psiquiatra explica qué pasa en el cerebro entre los 12 y los 24 años y por qué esa intensidad también es una fuerza. Útil para padres y para cualquier adulto que acompaña a jóvenes.</p></div></div>
-    <h3 class="sub">Guías</h3>
-    <div class="recurso lectura"><a class="mini tipo-txt" style="background:#123F2B" href="https://www.minsal.cl/wp-content/uploads/2019/06/2019.05.15_PREVENCION-SUICIDIO-EN-ESTABLECIMIENTOS-EDUCACIONALES-web.pdf">Minsal<small>2019</small></a><div><p class="tipo">Guía · gratuita · 71 páginas</p><h3><a href="https://www.minsal.cl/wp-content/uploads/2019/06/2019.05.15_PREVENCION-SUICIDIO-EN-ESTABLECIMIENTOS-EDUCACIONALES-web.pdf">Recomendaciones para la prevención de la conducta suicida en establecimientos educacionales</a></h3><p class="autor">Ministerio de Salud</p><p class="r">La guía chilena para colegios: mitos, señales de alerta, cómo conversar y derivar, y qué hacer después de un intento en la comunidad. Útil para llevar al centro de padres.</p></div></div>
-    <div class="recurso lectura"><a class="mini tipo-txt" style="background:#2459C4" href="https://diprece.minsal.cl/wp-content/uploads/2025/11/2025.08.29_DESPLEGABLE_Guia-para-la-Comunidad_Conversar-nos-conecta-y-nos-cuida.pdf">Minsal<small>2025</small></a><div><p class="tipo">Guía · gratuita · desplegable</p><h3><a href="https://diprece.minsal.cl/wp-content/uploads/2025/11/2025.08.29_DESPLEGABLE_Guia-para-la-Comunidad_Conversar-nos-conecta-y-nos-cuida.pdf">Conversar nos conecta y nos cuida</a></h3><p class="autor">Ministerio de Salud</p><p class="r">Orientaciones breves para cualquier persona. Parte de una idea simple: prevenir el suicidio no es tarea solo de especialistas, y si alguien habla de morir, hay que preguntarle directamente.</p></div></div>
-    <div class="recurso lectura"><a class="mini tipo-txt" style="background:#151515" href="https://www.mentoring.org/wp-content/uploads/2020/10/FINAL-EEPM_Spanish_12-2019_r36101.pdf">Mentoría</a><div><p class="tipo">Guía · gratuita · en español</p><h3><a href="https://www.mentoring.org/wp-content/uploads/2020/10/FINAL-EEPM_Spanish_12-2019_r36101.pdf">Elementos de la práctica efectiva para la mentoría</a></h3><p class="autor">MENTOR, Estados Unidos</p><p class="r">Escrita para programas, pero útil para quien quiere ser mentor y saber qué esperar: cuánto compromiso se pide, cada cuánto verse y cómo cerrar bien la relación.</p></div></div>
-  </section>
+    </div></div>
+<div><h3 class="sub">Libros</h3><div class="recs">
+    <div class="recurso"><p class="tipo">Libro · 2021</p><h3>Juntos. El poder de la conexión humana</h3><p class="autor">Vivek H. Murthy</p><p class="r">El ex cirujano general de Estados Unidos explica la soledad como un problema de salud pública y cuenta cómo distintas comunidades volvieron a conectarse.</p></div>
+    <div class="recurso"><p class="tipo">Libro · 2014</p><h3>Tormenta cerebral. El poder y el propósito del cerebro adolescente</h3><p class="autor">Daniel J. Siegel</p><p class="r">Un psiquiatra explica qué pasa en el cerebro entre los 12 y los 24 años y por qué esa intensidad también es una fuerza. Útil para padres y para cualquier adulto que acompaña a jóvenes.</p></div>
+    </div></div>
+<div><h3 class="sub">Guías</h3><div class="recs">
+    <div class="recurso"><p class="tipo">Guía · gratuita · 71 páginas</p><h3><a href="https://www.minsal.cl/wp-content/uploads/2019/06/2019.05.15_PREVENCION-SUICIDIO-EN-ESTABLECIMIENTOS-EDUCACIONALES-web.pdf">Recomendaciones para la prevención de la conducta suicida en establecimientos educacionales</a></h3><p class="autor">Ministerio de Salud</p><p class="r">La guía chilena para colegios: mitos, señales de alerta, cómo conversar y derivar, y qué hacer después de un intento en la comunidad. Útil para llevar al centro de padres.</p></div>
+    <div class="recurso"><p class="tipo">Guía · gratuita · desplegable</p><h3><a href="https://diprece.minsal.cl/wp-content/uploads/2025/11/2025.08.29_DESPLEGABLE_Guia-para-la-Comunidad_Conversar-nos-conecta-y-nos-cuida.pdf">Conversar nos conecta y nos cuida</a></h3><p class="autor">Ministerio de Salud</p><p class="r">Orientaciones breves para cualquier persona. Parte de una idea simple: prevenir el suicidio no es tarea solo de especialistas, y si alguien habla de morir, hay que preguntarle directamente.</p></div>
+    <div class="recurso"><p class="tipo">Guía · gratuita · en español</p><h3><a href="https://www.mentoring.org/wp-content/uploads/2020/10/FINAL-EEPM_Spanish_12-2019_r36101.pdf">Elementos de la práctica efectiva para la mentoría</a></h3><p class="autor">MENTOR, Estados Unidos</p><p class="r">Escrita para programas, pero útil para quien quiere ser mentor y saber qué esperar: cuánto compromiso se pide, cada cuánto verse y cómo cerrar bien la relación.</p></div>
+    </div></div>
+  </div></details></section>
+  </div>
+</div>
 
-  <section class="notas" id="notas">
-    <h2>Notas y fuentes</h2>
+<nav class="relacionados w" aria-label="Desafíos relacionados"><p>Desafíos relacionados</p><ul><li><a href="pantallas.html">Pantallas y redes</a></li><li><a href="riesgos-adolescencia.html">Riesgos en la adolescencia</a></li><li><a href="proyecto-de-vida.html">Proyecto de vida</a></li><li><a href="convivencia-escolar.html">Vida escolar</a></li><li><a href="pobreza-infantil.html">Pobreza infantil</a></li><li><a href="suicidio.html">Suicidio y prevención</a></li><li><a href="estigma.html">Salud mental: hablar y acompañar</a></li><li><a href="trastornos-alimentarios.html">Trastornos alimentarios</a></li></ul></nav>
+
+<section class="notas w" id="notas"><details><summary><h2>Notas y fuentes</h2></summary>
     <ol>
-      <li id="n1">Solmi y otros, <a href="https://doi.org/10.1038/s41380-021-01161-7">Age at onset of mental disorders worldwide: large-scale meta-analysis of 192 epidemiological studies</a>, <i>Molecular Psychiatry</i> 27 (2022). El 34,6% de los trastornos empieza antes de los 14 años, el 48,4% antes de los 18 y el 62,5% antes de los 25.</li>
-      <li id="n2">Ministerio de Desarrollo Social y Familia, <a href="https://observatorio.ministeriodesarrollosocial.gob.cl/storage/docs/elpi/2024/Presentacion_de_principales_resultados-ELPI_2024.pdf">Encuesta Longitudinal de Primera Infancia, resultados ronda 2024</a> (noviembre de 2025). Escala PHQ-4.</li>
-      <li id="n3">Instituto Nacional de la Juventud, <a href="https://www.injuv.gob.cl/sites/default/files/informe_ejecutivo_enj_11_sintesis_dn.pdf">11ª Encuesta Nacional de Juventudes 2025, informe ejecutivo</a> (diciembre de 2025).</li>
-      <li id="n4">Bravo y Errázuriz, <a href="https://achs.cl/docs/librariesprovider2/documentos-termometro-salud-mental/presentacion-tsm-2026.pdf">Termómetro de la Salud Mental en Chile ACHS-UC, ronda 12</a> (2026). Mayores de 18 años en zonas urbanas.</li>
+      <li id="n1">Ministerio de Salud, <a href="https://www.minsal.cl/?p=157613">nota del 8 de septiembre de 2026</a> sobre la prevención del suicidio y la línea *4141.</li>
+      <li id="n2">Steiner y otros, <a href="https://doi.org/10.1542/peds.2018-3766">Adolescent connectedness and adult health outcomes</a>, <i>Pediatrics</i> 144(1) (2019). Estudio que siguió a cerca de 14.800 adolescentes de Estados Unidos.</li>
+      <li id="n3">Dazzi, Gribble, Wessely y Fear, <a href="https://doi.org/10.1017/S0033291714001299">Does asking about suicide and related behaviours induce suicidal ideation? What is the evidence?</a>, <i>Psychological Medicine</i> 44(16) (2014).</li>
+      <li id="n4">Polihronis, Cloutier, Kaur, Skinner y Cappelli, <a href="https://doi.org/10.1080/13811118.2020.1793857">What's the harm in asking? A systematic review and meta-analysis on the risks of asking about suicide-related behaviors and self-harm with quality appraisal</a>, <i>Archives of Suicide Research</i> 26(2) (2022).</li>
       <li id="n5">Superintendencia de Salud, <a href="https://www.superdesalud.gob.cl/orientacion-en-salud/depresion-en-personas-de-15-anos-y-mas/">Depresión en personas de 15 años y más</a>.</li>
-      <li id="n6">Instituto Nacional de la Juventud, <a href="https://extranet.injuv.gob.cl/documentos_gestor_recursos/uploads/formatos/c24aaa042cc01e23e7108df8cc9534cc.pdf">11ª Encuesta Nacional de Juventudes 2025</a> (diciembre de 2025), capítulo de salud mental.</li>
-      <li id="n7">Pontificia Universidad Católica de Chile, <a href="https://www.uc.cl/noticias/termometro-de-salud-mental-una-de-cada-cuatro-personas-entre-30-y-39-anos-en-chile-se-siente-sola/">Termómetro de Salud Mental: una de cada cuatro personas entre 30 y 39 años en Chile se siente sola</a> (2025), con los datos de la ronda 11.</li>
-      <li id="n8">Defensoría de la Niñez, <a href="https://observatorio.defensorianinez.cl/wp-content/uploads/2025/04/DESARROLLO-INTEGRAL-2025.pdf">Diagnóstico sobre la situación de derechos de la niñez y adolescencia 2025: desarrollo integral</a> (abril de 2025).</li>
-      <li id="n9">Organización Mundial de la Salud, <a href="https://www.who.int/news/item/30-06-2025-social-connection-linked-to-improved-heath-and-reduced-risk-of-early-death">Social connection linked to improved health and reduced risk of early death</a> (30 de junio de 2025), sobre el informe de la Comisión sobre Conexión Social.</li>
-      <li id="n10">Feng y otros, <a href="https://doi.org/10.1007/s00127-026-03175-4">Exploring the relationship between social media use and loneliness in adolescents and young adults</a>, <i>Social Psychiatry and Psychiatric Epidemiology</i> 61 (2026). 59 estudios con 81.344 jóvenes de 12 a 25 años.</li>
-      <li id="n11">Morán y otros, <a href="https://doi.org/10.32641/andespediatr.v95i1.4779">Insatisfacción corporal, autoestima, sintomatología depresiva y estado nutricional en adolescentes</a>, <i>Andes Pediatrica</i> 95(1) (2024). 397 escolares de 10 a 19 años de Concepción.</li>
-      <li id="n12">de Valle, Gallego-García, Williamson y Wade, <a href="https://doi.org/10.1016/j.bodyim.2021.10.001">Social media, body image, and the question of causation: meta-analyses of experimental and longitudinal evidence</a>, <i>Body Image</i> 39 (2021).</li>
-      <li id="n13">Meta, <a href="https://about.fb.com/news/2021/09/research-teen-well-being-and-instagram/">What our research really says about teen well-being and Instagram</a> (26 de septiembre de 2021). La empresa aclara que el dato se refiere solo a las adolescentes que ya tenían problemas de imagen corporal.</li>
-      <li id="n14">Reuters, reproducido en <i>The Star</i>, <a href="https://www.thestar.com.my/tech/tech-news/2025/10/20/exclusive-instagram-shows-more-eating-disorder-adjacent-content-to-vulnerable-teens-internal-meta-research-shows">Instagram shows more eating disorder adjacent content to vulnerable teens, internal Meta research shows</a> (20 de octubre de 2025).</li>
-      <li id="n15">Pontificia Universidad Católica de Chile, <a href="https://www.uc.cl/noticias/trastornos-alimentarios-aumentaron-un-30-entre-adolescentes-chilenos/">Trastornos alimentarios aumentaron un 30% entre adolescentes chilenos</a>, con la Unidad de Trastornos Alimentarios UC.</li>
-      <li id="n16">Martínez Castillo y otros, <a href="https://doi.org/10.56754/0718-9958.2025.266">Análisis epidemiológico de las hospitalizaciones por anorexia nerviosa en el periodo 2021-2024 en Chile</a>, <i>Revista de Estudiantes de Medicina del Sur</i> 13(2) (2025), con datos del DEIS.</li>
-      <li id="n17">López-Gil y otros, <a href="https://doi.org/10.1001/jamapediatrics.2022.5848">Global proportion of disordered eating in children and adolescents: a systematic review and meta-analysis</a>, <i>JAMA Pediatrics</i> 177(4) (2023). Se mide con un cuestionario de tamizaje, que no equivale a un diagnóstico.</li>
-      <li id="n18">Arcelus, Mitchell, Wales y Nielsen, <a href="https://doi.org/10.1001/archgenpsychiatry.2011.74">Mortality rates in patients with anorexia nervosa and other eating disorders: a meta-analysis of 36 studies</a>, <i>Archives of General Psychiatry</i> 68(7) (2011).</li>
-      <li id="n19">Mental Health First Aid Australia, <a href="https://www.mhfa.com.au/wp-content/uploads/2023/12/MHFA_Eating-Disorders-Guidelines.pdf">Eating Disorders: Mental Health First Aid Guidelines</a> (2023), en inglés.</li>
-      <li id="n20"><i>Chilevisión</i>, <a href="https://www.chilevision.cl/noticias/tendencias/trastornos-alimentarios-en-chile-la-enfermedad-mental-con-mayor-mortalidad-que-aun-no-cuenta-con-cobertura-adecuada">Trastornos alimentarios en Chile: la enfermedad mental con mayor mortalidad que aún no cuenta con cobertura adecuada</a> (12 de mayo de 2026).</li>
-      <li id="n21">Sociedad de Neurología, Psiquiatría y Neurocirugía de Chile, <a href="https://sonepsyn.cl/web/docs/recomendaciones_final.pdf">Recomendaciones para el diagnóstico y tratamiento de los trastornos de la conducta alimentaria en Chile</a>. Señala que faltan profesionales capacitados y servicios adecuados.</li>
-      <li id="n22">Defensoría de la Niñez, <a href="https://observatorio.defensorianinez.cl/wp-content/uploads/2026/05/Diagnostico-2026-Derecho-a-la-Salud.pdf">Diagnóstico sobre la situación de derechos de la niñez y adolescencia 2026: derecho a la salud</a> (mayo de 2026).</li>
-      <li id="n23">Salinas Ulloa y otros, <a href="https://repositorio.cepal.org/server/api/core/bitstreams/d67f2b46-fb59-404e-9e59-a0481b8db737/content">Relación entre la orientación sexual y la salud mental de las personas jóvenes en Chile</a>, <i>Notas de Población</i> 121, CEPAL (2025), con datos de la Encuesta Nacional de Juventudes 2022.</li>
-      <li id="n24">Ministerio de Salud, <a href="https://www.minsal.cl/wp-content/uploads/2019/06/2019.05.15_PREVENCION-SUICIDIO-EN-ESTABLECIMIENTOS-EDUCACIONALES-web.pdf">Recomendaciones para la prevención de la conducta suicida en establecimientos educacionales</a> (2019), señales de alerta.</li>
-      <li id="n25">Dazzi, Gribble, Wessely y Fear, <a href="https://doi.org/10.1017/S0033291714001299">Does asking about suicide and related behaviours induce suicidal ideation? What is the evidence?</a>, <i>Psychological Medicine</i> 44(16) (2014).</li>
-      <li id="n26">Zalsman y otros, <a href="https://doi.org/10.1016/S2215-0366(16)30030-X">Suicide prevention strategies revisited: 10-year systematic review</a>, <i>The Lancet Psychiatry</i> 3(7) (2016).</li>
-      <li id="n27">Niederkrotenthaler y otros, <a href="https://doi.org/10.1192/bjp.bp.109.074633">Role of media reports in completed and prevented suicide: Werther v. Papageno effects</a>, <i>British Journal of Psychiatry</i> 197(3) (2010); Organización Mundial de la Salud, <a href="https://www.who.int/publications/i/item/9789240076846">Preventing suicide: a resource for media professionals</a> (2023).</li>
-      <li id="n28">Steiner y otros, <a href="https://doi.org/10.1542/peds.2018-3766">Adolescent connectedness and adult health outcomes</a>, <i>Pediatrics</i> 144(1) (2019). Estudio que siguió a cerca de 14.800 adolescentes de Estados Unidos.</li>
-      <li id="n29">Polihronis, Cloutier, Kaur, Skinner y Cappelli, <a href="https://doi.org/10.1080/13811118.2020.1793857">What's the harm in asking? A systematic review and meta-analysis on the risks of asking about suicide-related behaviors and self-harm with quality appraisal</a>, <i>Archives of Suicide Research</i> 26(2) (2022).</li>
-      <li id="n30">Hadlaczky, Hökby, Mkrtchian, Carli y Wasserman, <a href="https://doi.org/10.3109/09540261.2014.924910">Mental Health First Aid is an effective public health intervention for improving knowledge, attitudes, and behaviour: a meta-analysis</a>, <i>International Review of Psychiatry</i> 26(4) (2014).</li>
-      <li id="n31">Morgan, Ross y Reavley, <a href="https://doi.org/10.1371/journal.pone.0197102">Systematic review and meta-analysis of Mental Health First Aid training: effects on knowledge, stigma, and helping behaviour</a>, <i>PLoS One</i> 13(5) (2018).</li>
-      <li id="n32">Forthal y otros, <a href="https://doi.org/10.1176/appi.ps.202100027">Mental Health First Aid: a systematic review of trainee behavior and recipient mental health outcomes</a>, <i>Psychiatric Services</i> 73(4) (2022).</li>
-      <li id="n33">Universidad de Chile y Núcleo Milenio Imhay, <a href="https://www.coursera.org/learn/abordaje-del-riesgo-suicida-en-adolescentes-y-jvenes">Abordaje del riesgo suicida en adolescentes y jóvenes</a>, curso en línea en Coursera. El certificado tiene costo y hay ayuda financiera.</li>
-      <li id="n34">Ministerio de Salud, <a href="https://www.minsal.cl/?p=161304">nota del 24 de noviembre de 2026</a> sobre la formación de «gatekeepers» para la prevención del suicidio.</li>
-      <li id="n35">Wasserman y otros, <a href="https://doi.org/10.1016/S0140-6736(14)61213-7">School-based suicide prevention programmes: the SEYLE cluster-randomised, controlled trial</a>, <i>The Lancet</i> 385 (2015).</li>
-      <li id="n36">Fundación José Ignacio, <a href="https://fundacionjoseignacio.org/trabajas-con-ninos-o-jovenes/">¿Trabajas con niños o jóvenes?</a>.</li>
-      <li id="n37">DuBois, Portillo, Rhodes, Silverthorn y Valentine, <a href="https://doi.org/10.1177/1529100611414806">How effective are mentoring programs for youth? A systematic assessment of the evidence</a>, <i>Psychological Science in the Public Interest</i> 12(2) (2011). 73 evaluaciones.</li>
-      <li id="n38">Raposa y otros, <a href="https://doi.org/10.1007/s10964-019-00982-8">The effects of youth mentoring programs: a meta-analysis of outcome studies</a>, <i>Journal of Youth and Adolescence</i> 48(3) (2019). 70 estudios con 25.286 jóvenes.</li>
-      <li id="n39">Grossman y Rhodes, <a href="https://doi.org/10.1023/A:1014680827552">The test of time: predictors and effects of duration in youth mentoring relationships</a>, <i>American Journal of Community Psychology</i> 30(2) (2002). 1.138 adolescentes.</li>
-      <li id="n40">MENTOR, <a href="https://www.mentoring.org/wp-content/uploads/2020/10/FINAL-EEPM_Spanish_12-2019_r36101.pdf">Elementos de la práctica efectiva para la mentoría</a>, 4ª edición en español (2019).</li>
-      <li id="n41">Formando Chile, <a href="https://formandochile.cl/voluntariado1/">Voluntariado de mentorías</a>.</li>
-      <li id="n42">Fundación Sembrar Futuro, <a href="https://sembrarfuturo.cl">programa de tutores</a>. Pide 2 a 3 horas a la semana durante el año.</li>
-      <li id="n43">Fundación Abrázame, <a href="https://abrazame.cl/voluntariados">Voluntariados</a>. Pide un compromiso mínimo de un año y tener 22 años o más.</li>
-      <li id="n44">Fundación Portas, <a href="https://fundacionportas.cl/voluntarios/">Voluntarios</a>. Los mentores deben tener al menos cinco años de experiencia profesional.</li>
-      <li id="n45">Ministerio de Salud, <a href="https://www.minsal.cl/?p=157613">nota del 8 de septiembre de 2026</a> sobre la prevención del suicidio y la línea *4141.</li>
+      <li id="n6">Hadlaczky, Hökby, Mkrtchian, Carli y Wasserman, <a href="https://doi.org/10.3109/09540261.2014.924910">Mental Health First Aid is an effective public health intervention for improving knowledge, attitudes, and behaviour: a meta-analysis</a>, <i>International Review of Psychiatry</i> 26(4) (2014).</li>
+      <li id="n7">Morgan, Ross y Reavley, <a href="https://doi.org/10.1371/journal.pone.0197102">Systematic review and meta-analysis of Mental Health First Aid training: effects on knowledge, stigma, and helping behaviour</a>, <i>PLoS One</i> 13(5) (2018).</li>
+      <li id="n8">Forthal y otros, <a href="https://doi.org/10.1176/appi.ps.202100027">Mental Health First Aid: a systematic review of trainee behavior and recipient mental health outcomes</a>, <i>Psychiatric Services</i> 73(4) (2022).</li>
+      <li id="n9">Universidad de Chile y Núcleo Milenio Imhay, <a href="https://www.coursera.org/learn/abordaje-del-riesgo-suicida-en-adolescentes-y-jvenes">Abordaje del riesgo suicida en adolescentes y jóvenes</a>, curso en línea en Coursera. El certificado tiene costo y hay ayuda financiera.</li>
+      <li id="n10">Ministerio de Salud, <a href="https://www.minsal.cl/?p=161304">nota del 24 de noviembre de 2026</a> sobre la formación de «gatekeepers» para la prevención del suicidio.</li>
+      <li id="n11">Wasserman y otros, <a href="https://doi.org/10.1016/S0140-6736(14)61213-7">School-based suicide prevention programmes: the SEYLE cluster-randomised, controlled trial</a>, <i>The Lancet</i> 385 (2015).</li>
+      <li id="n12">Fundación José Ignacio, <a href="https://fundacionjoseignacio.org/trabajas-con-ninos-o-jovenes/">¿Trabajas con niños o jóvenes?</a>.</li>
+      <li id="n13">DuBois, Portillo, Rhodes, Silverthorn y Valentine, <a href="https://doi.org/10.1177/1529100611414806">How effective are mentoring programs for youth? A systematic assessment of the evidence</a>, <i>Psychological Science in the Public Interest</i> 12(2) (2011). 73 evaluaciones.</li>
+      <li id="n14">Raposa y otros, <a href="https://doi.org/10.1007/s10964-019-00982-8">The effects of youth mentoring programs: a meta-analysis of outcome studies</a>, <i>Journal of Youth and Adolescence</i> 48(3) (2019). 70 estudios con 25.286 jóvenes.</li>
+      <li id="n15">Grossman y Rhodes, <a href="https://doi.org/10.1023/A:1014680827552">The test of time: predictors and effects of duration in youth mentoring relationships</a>, <i>American Journal of Community Psychology</i> 30(2) (2002). 1.138 adolescentes.</li>
+      <li id="n16">MENTOR, <a href="https://www.mentoring.org/wp-content/uploads/2020/10/FINAL-EEPM_Spanish_12-2019_r36101.pdf">Elementos de la práctica efectiva para la mentoría</a>, 4ª edición en español (2019).</li>
+      <li id="n17">Formando Chile, <a href="https://formandochile.cl/voluntariado1/">Voluntariado de mentorías</a>.</li>
+      <li id="n18">Fundación Sembrar Futuro, <a href="https://sembrarfuturo.cl">programa de tutores</a>. Pide 2 a 3 horas a la semana durante el año.</li>
+      <li id="n19">Fundación Abrázame, <a href="https://abrazame.cl/voluntariados">Voluntariados</a>. Pide un compromiso mínimo de un año y tener 22 años o más.</li>
+      <li id="n20">Fundación Portas, <a href="https://fundacionportas.cl/voluntarios/">Voluntarios</a>. Los mentores deben tener al menos cinco años de experiencia profesional.</li>
+      <li id="n21">Solmi y otros, <a href="https://doi.org/10.1038/s41380-021-01161-7">Age at onset of mental disorders worldwide: large-scale meta-analysis of 192 epidemiological studies</a>, <i>Molecular Psychiatry</i> 27 (2022). El 34,6% de los trastornos empieza antes de los 14 años, el 48,4% antes de los 18 y el 62,5% antes de los 25.</li>
+      <li id="n22">Instituto Nacional de la Juventud, <a href="https://www.injuv.gob.cl/sites/default/files/informe_ejecutivo_enj_11_sintesis_dn.pdf">11ª Encuesta Nacional de Juventudes 2025, informe ejecutivo</a> (diciembre de 2025).</li>
+      <li id="n23">Ministerio de Desarrollo Social y Familia, <a href="https://observatorio.ministeriodesarrollosocial.gob.cl/storage/docs/elpi/2024/Presentacion_de_principales_resultados-ELPI_2024.pdf">Encuesta Longitudinal de Primera Infancia, resultados ronda 2024</a> (noviembre de 2025). Escala PHQ-4.</li>
+      <li id="n24">Bravo y Errázuriz, <a href="https://achs.cl/docs/librariesprovider2/documentos-termometro-salud-mental/presentacion-tsm-2026.pdf">Termómetro de la Salud Mental en Chile ACHS-UC, ronda 12</a> (2026). Mayores de 18 años en zonas urbanas.</li>
+      <li id="n25">Instituto Nacional de la Juventud, <a href="https://extranet.injuv.gob.cl/documentos_gestor_recursos/uploads/formatos/c24aaa042cc01e23e7108df8cc9534cc.pdf">11ª Encuesta Nacional de Juventudes 2025</a> (diciembre de 2025), capítulo de salud mental.</li>
+      <li id="n26">Pontificia Universidad Católica de Chile, <a href="https://www.uc.cl/noticias/termometro-de-salud-mental-una-de-cada-cuatro-personas-entre-30-y-39-anos-en-chile-se-siente-sola/">Termómetro de Salud Mental: una de cada cuatro personas entre 30 y 39 años en Chile se siente sola</a> (2025), con los datos de la ronda 11.</li>
+      <li id="n27">Defensoría de la Niñez, <a href="https://observatorio.defensorianinez.cl/wp-content/uploads/2025/04/DESARROLLO-INTEGRAL-2025.pdf">Diagnóstico sobre la situación de derechos de la niñez y adolescencia 2025: desarrollo integral</a> (abril de 2025).</li>
+      <li id="n28">Organización Mundial de la Salud, <a href="https://www.who.int/news/item/30-06-2025-social-connection-linked-to-improved-heath-and-reduced-risk-of-early-death">Social connection linked to improved health and reduced risk of early death</a> (30 de junio de 2025), sobre el informe de la Comisión sobre Conexión Social.</li>
+      <li id="n29">Feng y otros, <a href="https://doi.org/10.1007/s00127-026-03175-4">Exploring the relationship between social media use and loneliness in adolescents and young adults</a>, <i>Social Psychiatry and Psychiatric Epidemiology</i> 61 (2026). 59 estudios con 81.344 jóvenes de 12 a 25 años.</li>
+      <li id="n30">Morán y otros, <a href="https://doi.org/10.32641/andespediatr.v95i1.4779">Insatisfacción corporal, autoestima, sintomatología depresiva y estado nutricional en adolescentes</a>, <i>Andes Pediatrica</i> 95(1) (2024). 397 escolares de 10 a 19 años de Concepción.</li>
+      <li id="n31">de Valle, Gallego-García, Williamson y Wade, <a href="https://doi.org/10.1016/j.bodyim.2021.10.001">Social media, body image, and the question of causation: meta-analyses of experimental and longitudinal evidence</a>, <i>Body Image</i> 39 (2021).</li>
+      <li id="n32">Meta, <a href="https://about.fb.com/news/2021/09/research-teen-well-being-and-instagram/">What our research really says about teen well-being and Instagram</a> (26 de septiembre de 2021). La empresa aclara que el dato se refiere solo a las adolescentes que ya tenían problemas de imagen corporal.</li>
+      <li id="n33">Reuters, reproducido en <i>The Star</i>, <a href="https://www.thestar.com.my/tech/tech-news/2025/10/20/exclusive-instagram-shows-more-eating-disorder-adjacent-content-to-vulnerable-teens-internal-meta-research-shows">Instagram shows more eating disorder adjacent content to vulnerable teens, internal Meta research shows</a> (20 de octubre de 2025).</li>
+      <li id="n34">Pontificia Universidad Católica de Chile, <a href="https://www.uc.cl/noticias/trastornos-alimentarios-aumentaron-un-30-entre-adolescentes-chilenos/">Trastornos alimentarios aumentaron un 30% entre adolescentes chilenos</a>, con la Unidad de Trastornos Alimentarios UC.</li>
+      <li id="n35">Martínez Castillo y otros, <a href="https://doi.org/10.56754/0718-9958.2025.266">Análisis epidemiológico de las hospitalizaciones por anorexia nerviosa en el periodo 2021-2024 en Chile</a>, <i>Revista de Estudiantes de Medicina del Sur</i> 13(2) (2025), con datos del DEIS.</li>
+      <li id="n36">López-Gil y otros, <a href="https://doi.org/10.1001/jamapediatrics.2022.5848">Global proportion of disordered eating in children and adolescents: a systematic review and meta-analysis</a>, <i>JAMA Pediatrics</i> 177(4) (2023). Se mide con un cuestionario de tamizaje, que no equivale a un diagnóstico.</li>
+      <li id="n37">Arcelus, Mitchell, Wales y Nielsen, <a href="https://doi.org/10.1001/archgenpsychiatry.2011.74">Mortality rates in patients with anorexia nervosa and other eating disorders: a meta-analysis of 36 studies</a>, <i>Archives of General Psychiatry</i> 68(7) (2011).</li>
+      <li id="n38">Mental Health First Aid Australia, <a href="https://www.mhfa.com.au/wp-content/uploads/2023/12/MHFA_Eating-Disorders-Guidelines.pdf">Eating Disorders: Mental Health First Aid Guidelines</a> (2023), en inglés.</li>
+      <li id="n39"><i>Chilevisión</i>, <a href="https://www.chilevision.cl/noticias/tendencias/trastornos-alimentarios-en-chile-la-enfermedad-mental-con-mayor-mortalidad-que-aun-no-cuenta-con-cobertura-adecuada">Trastornos alimentarios en Chile: la enfermedad mental con mayor mortalidad que aún no cuenta con cobertura adecuada</a> (12 de mayo de 2026).</li>
+      <li id="n40">Sociedad de Neurología, Psiquiatría y Neurocirugía de Chile, <a href="https://sonepsyn.cl/web/docs/recomendaciones_final.pdf">Recomendaciones para el diagnóstico y tratamiento de los trastornos de la conducta alimentaria en Chile</a>. Señala que faltan profesionales capacitados y servicios adecuados.</li>
+      <li id="n41">Defensoría de la Niñez, <a href="https://observatorio.defensorianinez.cl/wp-content/uploads/2026/05/Diagnostico-2026-Derecho-a-la-Salud.pdf">Diagnóstico sobre la situación de derechos de la niñez y adolescencia 2026: derecho a la salud</a> (mayo de 2026).</li>
+      <li id="n42">Salinas Ulloa y otros, <a href="https://repositorio.cepal.org/server/api/core/bitstreams/d67f2b46-fb59-404e-9e59-a0481b8db737/content">Relación entre la orientación sexual y la salud mental de las personas jóvenes en Chile</a>, <i>Notas de Población</i> 121, CEPAL (2025), con datos de la Encuesta Nacional de Juventudes 2022.</li>
+      <li id="n43">Ministerio de Salud, <a href="https://www.minsal.cl/wp-content/uploads/2019/06/2019.05.15_PREVENCION-SUICIDIO-EN-ESTABLECIMIENTOS-EDUCACIONALES-web.pdf">Recomendaciones para la prevención de la conducta suicida en establecimientos educacionales</a> (2019), señales de alerta.</li>
+      <li id="n44">Zalsman y otros, <a href="https://doi.org/10.1016/S2215-0366(16)30030-X">Suicide prevention strategies revisited: 10-year systematic review</a>, <i>The Lancet Psychiatry</i> 3(7) (2016).</li>
+      <li id="n45">Niederkrotenthaler y otros, <a href="https://doi.org/10.1192/bjp.bp.109.074633">Role of media reports in completed and prevented suicide: Werther v. Papageno effects</a>, <i>British Journal of Psychiatry</i> 197(3) (2010); Organización Mundial de la Salud, <a href="https://www.who.int/publications/i/item/9789240076846">Preventing suicide: a resource for media professionals</a> (2023).</li>
       <li id="n46">Werner-Seidler y otros, <a href="https://doi.org/10.1016/j.cpr.2021.102079">School-based depression and anxiety prevention programs: an updated systematic review and meta-analysis</a>, <i>Clinical Psychology Review</i> 89 (2021).</li>
       <li id="n47">Eccles y Qualter, <a href="https://doi.org/10.1111/camh.12389">Review: Alleviating loneliness in young people – a meta-analysis of interventions</a>, <i>Child and Adolescent Mental Health</i> 26(1) (2021).</li>
       <li id="n48">Panza y otros, <a href="https://doi.org/10.1123/jsep.2019-0235">Adolescent sport participation and symptoms of anxiety and depression: a systematic review and meta-analysis</a>, <i>Journal of Sport and Exercise Psychology</i> 42(3) (2020).</li>
@@ -389,31 +238,12 @@ blockquote footer{font:500 14px/1.45 var(--f-ui); color:var(--gris)}
       <li id="n50">Stice, Onipede y Marti, <a href="https://doi.org/10.1016/j.cpr.2021.102046">A meta-analytic review of trials that tested whether eating disorder prevention programs prevent eating disorder onset</a>, <i>Clinical Psychology Review</i> 87 (2021).</li>
       <li id="n51">Tolan y otros, <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4224303">Mentoring programs to affect delinquency and associated outcomes of youth at risk</a>, <i>Journal of Experimental Criminology</i> 10(2) (2014).</li>
       <li id="n52">Vicente y otros, <a href="https://doi.org/10.1111/j.1469-7610.2012.02566.x">Prevalence of child and adolescent mental disorders in Chile: a community epidemiological study</a>, <i>Journal of Child Psychology and Psychiatry</i> 53(10) (2012).</li>
-      <li id="n53"><a href="https://doi.org/10.1136/bmjopen-2025-105308">Mental Health First Aid training for Chile and Argentina: protocol for a cluster randomised controlled trial</a>, <i>BMJ Open</i> 16(2) (2026).</li>'}).join('')+'</ol>';
-  document.body.appendChild(nav);
-  var as=[].slice.call(nav.querySelectorAll('ol a')), btn=nav.querySelector('.guia-btn'), actual=0;
-  function ir(i){var el=document.getElementById(items[i].id); if(el) el.scrollIntoView({behavior: matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'}); nav.classList.remove('abierta'); btn.setAttribute('aria-expanded','false');}
-  as.forEach(function(a,i){a.addEventListener('click',function(e){e.preventDefault(); ir(i);})});
-  btn.addEventListener('click',function(){var ab=nav.classList.toggle('abierta'); btn.setAttribute('aria-expanded',ab)});
-  [].forEach.call(nav.querySelectorAll('.guia-flecha'),function(f){f.addEventListener('click',function(){var j=actual+ +f.dataset.d; if(j>=0&&j<items.length) ir(j);})});
-  var indice=document.querySelector('.indice');
-  function marcar(){
-    var y=innerHeight*0.3, k=0;
-    items.forEach(function(it,i){var el=document.getElementById(it.id); if(el && el.getBoundingClientRect().top<=y) k=i;});
-    actual=k;
-    as.forEach(function(a,i){a.classList.toggle('activo',i===k); if(i===k) a.setAttribute('aria-current','true'); else a.removeAttribute('aria-current');});
-    btn.querySelector('b').textContent=items[k].n; btn.querySelector('span').textContent=items[k].txt;
-    var fl=nav.querySelectorAll('.guia-flecha'); fl[0].disabled=k===0; fl[1].disabled=k===items.length-1;
-    var r=indice.getBoundingClientRect(); var notas=document.getElementById('notas');
-    var fin=notas && notas.getBoundingClientRect().top<innerHeight*0.5;
-    var mg=document.querySelector('.migas'); nav.style.setProperty('--guia-top', (mg ? Math.max(0, Math.round(mg.getBoundingClientRect().bottom)) : 0)+'px');
-    var movil=matchMedia('(max-width:1179px)').matches; /* en móvil la barra se ve desde el inicio */
-    nav.classList.toggle('ver', (movil || r.bottom<0) && !fin);
-    if(!nav.classList.contains('ver')) nav.classList.remove('abierta');
-  }
-  addEventListener('scroll',marcar,{passive:true}); addEventListener('resize',marcar); marcar();
-})();
-</script>
+      <li id="n53"><a href="https://doi.org/10.1136/bmjopen-2025-105308">Mental Health First Aid training for Chile and Argentina: protocol for a cluster randomised controlled trial</a>, <i>BMJ Open</i> 16(2) (2026).</li>
+    </ol>
+</details></section>
+</main>
+
+<script src="../js/desafio.js?v=1"></script>
 <script src="../js/datos/areas.js?v=46"></script>
 <script src="../js/menu.js?v=5" data-base="../"></script>
 </body>

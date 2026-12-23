@@ -7,268 +7,80 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@500;600;700;800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
-<style>
-:root{--coral:#F0503A; --oscuro:#123F2B; --negro:#151515; --crema:#FBF6EC; --lila:#B8A4F2; --helecho:#70B865; --gris:#5b5750; --coral-txt:#B8321D; --linea:#e4dccb;
-  --f-ui:'Archivo',system-ui,sans-serif; --f-texto:'Source Serif 4',Georgia,serif}
-*{box-sizing:border-box}
-body{margin:0; background:var(--crema); color:var(--negro); font:400 20px/1.65 var(--f-texto); -webkit-font-smoothing:antialiased}
-a{color:inherit}
-.barra{display:flex; align-items:center; justify-content:space-between; padding:18px clamp(20px,4vw,48px); border-bottom:1px solid var(--linea)}
-.marca{font:400 24px/1 'Anton',sans-serif; color:var(--coral); letter-spacing:.02em; text-transform:uppercase; text-decoration:none}
-.nav{display:flex; gap:24px; font:600 15px/1 var(--f-ui)}
-.nav a{text-decoration:none}
-.col{max-width:680px; margin:0 auto; padding:0 22px}
-.cab{padding-top:clamp(48px,7vw,96px); padding-bottom:36px}
-.ruta{font:600 14px/1.4 var(--f-ui); color:var(--gris); margin:0 0 22px}
-.ruta a{text-decoration:none; color:var(--oscuro)}
-h1{font:800 clamp(38px,5.2vw,60px)/1.05 var(--f-ui); letter-spacing:-.025em; margin:0 0 26px; text-wrap:balance}
-.ir{margin:4px 0 14px}
-.ir a{display:inline-flex; align-items:center; gap:18px; padding:10px 10px 10px 24px; background:var(--coral); color:var(--negro); border-radius:999px; text-decoration:none; transition:transform .25s cubic-bezier(.16,1,.3,1), background .2s}
-.ir-txt{display:flex; flex-direction:column; line-height:1.15}
-.ir-txt em{font:italic 400 17px/1.15 var(--f-texto)}
-.ir-txt b{font:800 19px/1.15 var(--f-ui); letter-spacing:-.01em}
-.ir-flecha{display:grid; place-items:center; width:46px; height:46px; border-radius:50%; background:var(--negro); color:#fff; flex:none; transition:transform .25s cubic-bezier(.16,1,.3,1)}
-.ir-flecha svg{width:20px; height:20px; fill:none; stroke:currentColor; stroke-width:2.2; stroke-linecap:round; stroke-linejoin:round}
-.ir a:hover{transform:translateY(-2px); background:#F26A55}
-.ir a:hover .ir-flecha{transform:translateY(3px)}
-.ir a:focus-visible{outline:3px solid var(--negro); outline-offset:3px}
-@media (prefers-reduced-motion:reduce){.ir a,.ir-flecha{transition:none}}
-.entrada{font:400 clamp(21px,2vw,24px)/1.5 var(--f-texto); color:#2b2824; margin:0 0 28px}
-.meta{font:500 14px/1.5 var(--f-ui); color:var(--gris); margin:0; padding-top:18px; border-top:1px solid var(--linea)}
-figure.foto{margin:0 auto 12px; max-width:1100px; padding:0 22px}
-figure.foto img{width:100%; aspect-ratio:16/8; object-fit:cover; display:block}
-figure.foto figcaption{font:500 14px/1.5 var(--f-ui); color:var(--gris); margin-top:10px}
-.indice{margin:56px 0 8px; padding:22px 0; border-top:2px solid var(--negro); border-bottom:1px solid var(--linea); font:600 16px/1.5 var(--f-ui)}
-.indice p{margin:0 0 10px; font:italic 400 18px/1.2 var(--f-texto); color:var(--gris)}
-.indice ol{margin:0; padding-left:22px}
-.indice a{text-decoration:none}
-.indice a:hover{text-decoration:underline}
-section.parte{padding-top:64px}
-h2{font:700 clamp(27px,3vw,34px)/1.15 var(--f-ui); letter-spacing:-.02em; margin:0 0 22px; text-wrap:balance}
-h2:has(.n){display:flex; align-items:center; gap:.42em; font-size:clamp(30px,3.6vw,42px); line-height:1.08}
-h2 .n{flex:none; font:400 1.5em/1 'Anton',Impact,sans-serif; color:var(--coral); letter-spacing:0; padding-right:.36em; border-right:3px solid currentColor}
-h3{font:700 21px/1.3 var(--f-ui); letter-spacing:-.01em; margin:40px 0 10px}
-p{margin:0 0 22px}
-sup a{font:700 12px/1 var(--f-ui); color:var(--coral-txt); text-decoration:none; padding:0 1px}
-.grafico{margin:34px 0 34px; padding:24px 0; border-top:1px solid var(--linea); border-bottom:1px solid var(--linea)}
-.grafico h3{font:700 16px/1.35 var(--f-ui); margin:0 0 18px}
-.barras{display:grid; grid-template-columns:repeat(4,1fr); gap:18px; align-items:end; height:210px}
-.barras div{display:flex; flex-direction:column; justify-content:flex-end; height:calc(100% - 78px)}
-.barras span{display:block; flex:none; background:var(--coral); opacity:.45}
-.barras div:last-child span{opacity:1}
-.barras.tres{grid-template-columns:repeat(3,1fr); max-width:560px}
-.barras.dos{grid-template-columns:repeat(2,1fr); max-width:460px}
-.barras b{font:700 26px/1 var(--f-ui); margin-bottom:8px}
-.barras i{font:500 14px/1.25 var(--f-ui); font-style:normal; color:var(--gris); margin-top:8px; height:2.5em; flex:none}
-.grafico small{display:block; font:500 13px/1.45 var(--f-ui); color:var(--gris); margin-top:16px}
-blockquote{margin:40px 0; padding:0 0 0 24px; border-left:3px solid var(--coral)}
-blockquote p{font:400 italic 24px/1.45 var(--f-texto); margin:0 0 12px}
-blockquote footer{font:500 14px/1.45 var(--f-ui); color:var(--gris)}
-.tuyo{background:var(--oscuro); color:#fff; margin-top:72px; padding:clamp(56px,7vw,88px) 0}
-.tuyo h2 .n{color:var(--helecho)}
-.tuyo p{color:#eef2ee}
-.tuyo blockquote{border-left-color:var(--helecho)}
-.tuyo blockquote p{color:#fff}
-.tuyo blockquote footer{color:#fff}
-.tuyo sup a{color:var(--helecho)}
-.preguntas{list-style:none; margin:40px 0 0; padding:0; border-top:1px solid rgba(255,255,255,.2)}
-.preguntas li{font:600 clamp(22px,2.4vw,27px)/1.35 var(--f-ui); letter-spacing:-.01em; padding:22px 0; border-bottom:1px solid rgba(255,255,255,.2)}
-.circulos{margin-top:8px}
-.circulos{position:relative}
-.circulos{--col:64px}
-.circulo{position:relative; display:grid; grid-template-columns:var(--col) 1fr; column-gap:22px; padding:0 0 40px}
-.circulo>*{grid-column:2}
-.circulo::before{content:""; grid-column:1; grid-row:1 / span 9; justify-self:center; align-self:start; margin-top:2px; width:var(--d,16px); height:var(--d,16px); border-radius:50%; border:2px solid var(--coral); background:var(--crema); position:relative; z-index:1}
-.circulo:not(:last-child)::after{content:""; position:absolute; left:calc(var(--col) / 2 - 1px); top:calc(var(--d,16px) + 4px); bottom:0; width:2px; background:var(--linea)}
-.circulo:nth-child(1){--d:14px}.circulo:nth-child(2){--d:22px}.circulo:nth-child(3){--d:30px}.circulo:nth-child(4){--d:38px}.circulo:nth-child(5){--d:46px}.circulo:nth-child(6){--d:54px}.circulo:nth-child(n+7){--d:60px}
-.circulo:last-child::before{background:var(--coral)}
-@media (max-width:600px){.circulos{--col:40px}.circulo{column-gap:12px}.circulo:nth-child(n+4){--d:34px}}
-.circulo .donde{font:italic 400 18px/1.2 var(--f-texto); color:var(--coral-txt); margin:0 0 6px}
-.circulo h3{margin:0 0 10px; font-size:24px}
-.circulo p:last-child{margin-bottom:0}
-.org{display:flex; gap:10px; flex-wrap:wrap; margin-top:16px}
-.org a{font:600 15px/1 var(--f-ui); border:1.5px solid var(--negro); border-radius:999px; padding:10px 16px; text-decoration:none}
-.nosabe{background:#f3ecdd; padding:30px 28px; margin-top:28px}
-.nosabe p:last-child{margin:0}
-.profundizar{margin-top:72px}
-.profundizar h3.sub{font:italic 400 22px/1.2 var(--f-texto); color:var(--negro); margin:44px 0 4px; padding-bottom:10px; border-bottom:1px solid var(--linea)}
-.recurso{padding:24px 0; border-bottom:1px solid var(--linea)}
-.recurso:first-of-type{border-top:2px solid var(--negro)}
-.recurso .tipo{font:600 14px/1.4 var(--f-ui); color:var(--gris); margin:0 0 6px}
-.recurso h3{font:700 20px/1.3 var(--f-ui); letter-spacing:-.01em; margin:0 0 4px}
-.recurso h3 a{text-decoration:none} .recurso h3 a:hover{text-decoration:underline}
-.recurso .autor{font:500 15px/1.4 var(--f-ui); margin:0 0 10px}
-.recurso p.r{font-size:18px; margin:0}
-.orgs{margin-top:20px; display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px}
-.orgs a{display:flex; flex-direction:column; gap:12px; padding:22px 22px 20px; background:#fff; border:1px solid var(--linea); border-top:3px solid var(--oscuro); text-decoration:none; color:inherit; transition:border-color .2s}
-.orgs img{width:48px; height:48px; border-radius:50%; background:#fff; border:1px solid var(--linea); padding:9px; flex:none}
-.orgs a>div{display:flex; flex-direction:column; flex:1}
-.orgs h3{font:700 19px/1.25 var(--f-ui); margin:0 0 6px}
-.orgs p{font-size:17px; line-height:1.45; margin:0 0 14px; flex:1}
-.orgs span{font:600 14px/1 var(--f-ui); color:var(--coral-txt)}
-.orgs a:hover{border-top-color:var(--coral)}
-.orgs a:hover h4{text-decoration:underline}
-.orgs a:focus-visible{outline:3px solid var(--coral); outline-offset:2px}
-@media (max-width:560px){.orgs{grid-template-columns:1fr}}
-.buscar-orgs{display:flex; align-items:center; justify-content:space-between; gap:18px; margin-top:16px; padding:22px 24px; background:var(--oscuro); color:#fff; text-decoration:none}
-.buscar-orgs b{display:block; font:700 20px/1.25 var(--f-ui); margin-bottom:4px}
-.buscar-orgs span{display:block; font:500 16px/1.4 var(--f-ui); color:#d9e6dc}
-.buscar-orgs i{font:700 26px/1 var(--f-ui); font-style:normal; flex:none}
-.buscar-orgs:hover b{text-decoration:underline}
-.buscar-orgs:focus-visible{outline:3px solid var(--coral); outline-offset:2px}
-
-.video{position:relative; aspect-ratio:16/9; background:#000; margin:0 0 16px}
-.video iframe{position:absolute; inset:0; width:100%; height:100%; border:0}
-.recurso.lectura{display:flex; gap:20px; align-items:flex-start}
-.mini{flex:none; width:120px; height:90px; object-fit:cover; border:1px solid var(--linea); background:#fff; display:block}
-.mini.tipo-txt{display:flex; flex-direction:column; justify-content:space-between; padding:10px; font:700 13px/1.2 var(--f-ui); color:#fff; text-decoration:none}
-.mini.tipo-txt small{font:600 11px/1.2 var(--f-ui); opacity:.85}
-@media (max-width:640px){.mini{width:88px; height:68px}}
-.ayuda{font:500 16px/1.5 var(--f-ui); border-top:2px solid var(--negro); padding-top:20px; margin-top:64px}
-.ayuda b{font-weight:700}
-.ayuda p{margin:0 0 8px}
-.notas{font:400 15px/1.55 var(--f-ui); color:#3a3631; margin-top:56px; padding:28px 0 96px; border-top:1px solid var(--linea)}
-.notas h2{font-size:20px; margin-bottom:16px}
-.notas ol{padding-left:22px; margin:0}
-.notas li{margin-bottom:8px}
-@media (max-width:640px){body{font-size:18px} .nav{gap:16px; font-size:14px} .nav .nb{display:none} .barra{flex-wrap:wrap; row-gap:12px} .nav{width:100%; justify-content:space-between} figure.foto{padding:0} figure.foto figcaption{padding:0 22px} .barras{height:180px; margin-bottom:40px}}
-
-.relacionados{margin:56px 0 0; padding:22px 0 18px; border-top:2px solid var(--negro)}
-.relacionados+.indice{margin-top:28px}
-.relacionados p{margin:0 0 10px; font:italic 400 18px/1.2 var(--f-texto); color:var(--gris)}
-.relacionados ul{list-style:none; margin:0; padding:0; columns:2; column-gap:28px}
-.relacionados li{font:600 16px/1.35 var(--f-ui); padding:5px 0; break-inside:avoid}
-.relacionados a{text-decoration:none}
-.relacionados a:hover{text-decoration:underline}
-.relacionados small{font:500 13px/1 var(--f-ui); color:var(--gris)}
-@media (max-width:560px){.relacionados ul{columns:1}}
-.migas{position:sticky; top:0; z-index:40; background:rgba(251,246,236,.95); -webkit-backdrop-filter:blur(10px); backdrop-filter:blur(10px); border-bottom:1px solid var(--linea); padding:11px clamp(20px,4vw,48px)}
-.migas ol{list-style:none; margin:0; padding:0; display:flex; align-items:center; gap:8px; font:600 14px/1.3 var(--f-ui); color:var(--gris); white-space:nowrap; overflow:hidden}
-.migas li{display:flex; align-items:center; gap:8px; min-width:0}
-.migas li:not([aria-current]){flex:none}
-.migas li+li::before{content:"›"; color:var(--coral); font-weight:700}
-.migas a{color:var(--gris); text-decoration:none}
-.migas a:hover{color:var(--negro); text-decoration:underline; text-underline-offset:3px}
-.migas [aria-current]{color:var(--negro); overflow:hidden; text-overflow:ellipsis}
-.migas [aria-current] span{overflow:hidden; text-overflow:ellipsis}
-.circulo{scroll-margin-top:64px}
-.nav a{white-space:nowrap}
-@media (max-width:760px){.nav{overflow-x:auto; scrollbar-width:none; gap:18px}.nav::-webkit-scrollbar{display:none}}
-.puerta{margin:30px 0 34px; padding:20px 22px; background:#f3ecdd; border-left:4px solid var(--coral)}
-.puerta p{font:500 17px/1.5 var(--f-ui); margin:0 0 10px}
-.puerta a{font:700 16px/1.3 var(--f-ui); color:var(--coral-txt); text-underline-offset:3px}
-.puerta a i{font-style:normal}
-.puerta a:hover{color:var(--negro)}
-.puerta a[data-prep] i::after{content:"  En preparación"; font:500 13px/1 var(--f-ui); color:var(--gris)}
-</style>
+<link rel="stylesheet" href="../css/desafio.css?v=4">
 </head>
 <body>
 <header class="barra"><a class="marca" href="../#/">Minga Social</a><nav class="nav"><a href="../#/temas">Causas</a><a href="../que-puedo-hacer.html">¿Qué puedo hacer?</a><a href="../#/noticias">Noticias</a><a href="../organizaciones.html">Organizaciones</a><a href="../#/minga">¿Qué es una minga?</a><a class="nb" href="../#/buscar">Buscar</a></nav></header>
-<nav class="migas" aria-label="Estás en"><ol><li><a href="../#/temas">Causas</a></li><li><a href="../#/area/salud">Salud y salud mental</a></li><li aria-current="page"><span>Donación de sangre y órganos</span></li></ol></nav>
-<main>
-<div class="col cab">
-  <h1>Donación de sangre y órganos</h1>
-  <p class="entrada">En el pasillo de un hospital, un médico les pregunta a tres hermanos si su padre quería donar sus órganos. Se miran. Nunca lo hablaron. En Chile, cerca de la mitad de las familias termina diciendo que no, mientras más de 2.100 personas esperan un trasplante. Con la sangre pasa algo parecido: seis de cada diez donaciones las hacen parientes y amigos de un paciente, cuando el hospital ya las pidió.</p>
-  <p class="entrada">Una frase dicha a tiempo pesa mucho en ese pasillo. En el Reino Unido, casi nueve de cada diez familias aceptan cuando la persona había dejado claro que quería donar. Si nunca lo dijo, acepta menos de la mitad. Y para donar sangre bastan buena salud y una hora: puede ir la cajera del banco, un estudiante o tu cuñado. Quien la va a recibir todavía no sabe que te necesita.</p>
-  <p class="ir"><a href="#p3"><span class="ir-txt"><em>Esto me importa.</em><b>¿Qué puedo hacer?</b></span><span class="ir-flecha" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 5v14M6 13l6 6 6-6"/></svg></span></a></p>
+
+<main class="dos-puertas" data-color="lila">
+<div class="poster"><img src="https://images.unsplash.com/photo-1578496780896-7081cc23c111?w=1800&q=72&auto=format&fit=crop" style="object-position:50% 35%" alt="Una familia conversa sentada a la mesa">
+  <div class="w">
+    <nav class="migas" aria-label="Estás en"><ol><li><a href="../#/temas">Causas</a></li><li><a href="../#/area/salud">Salud y salud mental</a></li><li aria-current="page"><span>Donación de sangre y órganos</span></li></ol></nav>
+    <h1>Donación de sangre y órganos</h1>
+  </div>
 </div>
-<figure class="foto"><img src="https://images.unsplash.com/photo-1578496780896-7081cc23c111?w=1800&q=72&auto=format&fit=crop" style="object-position:50% 35%" alt="Una familia conversa sentada a la mesa"><figcaption>En Chile, más de 2.100 personas esperan un trasplante. La respuesta de una familia se puede conversar mucho antes, en la mesa.</figcaption></figure>
-<div class="col">
-  <nav class="relacionados" aria-label="Desafíos relacionados"><p>Desafíos relacionados</p><ul><li><a href="duelo.html">Duelo y fin de la vida</a></li><li><a href="ninos-hospitalizados.html">Niños hospitalizados</a></li><li><a href="cuidar-a-quien-cuida.html">Cuidar a quien cuida</a></li><li><a href="redes-de-cuidado.html">Redes de cuidado</a></li><li><a href="soledad.html">Soledad en personas mayores</a></li></ul></nav>
-  <nav class="indice" aria-label="En este desafío"><p>En este desafío</p><ol>
-    <li><a href="#p1">Lo que está pasando</a></li>
-    <li><a href="#p2">Por qué también es asunto tuyo</a></li>
-    <li><a href="#p3">Cómo hacerse cargo</a></li>
-    <li><a href="#p7">Organizaciones que trabajan en esto</a></li>
-    <li><a href="#p4">Lo que muestra la evidencia</a></li>
-    <li><a href="#p5">Lo que todavía no sabemos</a></li>
-    <li><a href="#p6">Para profundizar</a></li>
-  </ol></nav>
-  <section class="parte" id="p1">
-    <h2><span class="n">1</span>Lo que está pasando</h2>
-    <p>Hay tratamientos que dependen de una máquina o de un remedio. Estos dependen de otra persona. Una niña con leucemia necesita plaquetas esta semana. Un hombre en diálisis espera un riñón desde hace años. Una estudiante busca, entre millones de desconocidos, a alguien con células compatibles con las suyas. Nadie puede fabricar lo que necesitan. Alguien se lo tiene que dar.</p>
-    <h3>Donar sangre</h3>
-    <p>En 2025, la red pública de salud recibió 314.972 donaciones de sangre. Fueron más que el año anterior.<sup><a href="#n1">1</a></sup> Equivalen a unas 18 por cada mil personas de Fonasa, y la meta del Ministerio de Salud es llegar a 30 en 2030.<sup><a href="#n2">2</a></sup><sup><a href="#n1">1</a></sup> En los países de ingresos altos, la tasa típica es de 29 por cada mil habitantes; en los más pobres no llega a cinco.<sup><a href="#n3">3</a></sup></p>
-    <p>La diferencia está también en cómo llega esa sangre. El 62% de las donaciones de 2025 fueron de reposición: las hicieron familiares o amigos de un paciente, a pedido del hospital.<sup><a href="#n4">4</a></sup> El 38% restante vino de personas que donaron sin conocer a quien la recibiría. Se las llama donantes altruistas, y eran el 34% en 2023.<sup><a href="#n1">1</a></sup> En 80 países, más del 90% de la sangre viene de donantes voluntarios.<sup><a href="#n3">3</a></sup></p>
-    <p>Esperar a que alguien se enferme tiene un problema práctico: la sangre no se puede juntar una vez y guardar para siempre. Las plaquetas duran tan poco que lo recomendado es que un hospital tenga existencias para dos o tres días.<sup><a href="#n2">2</a></sup> Por eso se necesita gente que done durante todo el año. En 2026, en la Región Metropolitana hacían falta unas 400 donaciones diarias, y llegaban cerca de 250.<sup><a href="#n5">5</a></sup></p>
-    <p>Se puede hacer de otra manera, y ya ocurre en Chile. En la red de Concepción, 85 de cada cien donaciones de 2025 fueron altruistas. En la de Viña del Mar y Quillota fueron siete.<sup><a href="#n1">1</a></sup> En la Casa del Donante del Maule, entre 2018 y 2019, tres de cada cuatro donaciones altruistas eran de personas que ya habían donado antes.<sup><a href="#n6">6</a></sup> Volver importa tanto como empezar: en el país, 54.500 personas donaron por primera vez en 2025 sin que un paciente se lo pidiera.<sup><a href="#n2">2</a></sup> Si la mitad regresara dos veces al año siguiente, serían unas 54 mil donaciones más.</p>
-    <p>¿Pesa la pobreza en esto? Al donar, poco. No se paga nada y la sangre de cualquiera vale igual. El peso aparece del otro lado, cuando es la familia la que tiene que conseguir donantes. Si el enfermo está internado en otra ciudad, además hay que trasladar a quienes quieren ayudar.<sup><a href="#n7">7</a></sup> El Hospital Clínico de la Universidad de Chile reconoce que pedirle donantes al paciente aumenta su angustia.<sup><a href="#n8">8</a></sup> A quien vive lejos, tiene poca familia o no puede faltar al trabajo le cuesta más. Cada persona que dona sin que se lo pidan le quita ese encargo a alguien. No encontramos estudios chilenos que midan esta diferencia.</p>
-    <aside class="puerta"><p>Una familia con un hijo internado necesita sangre y también comida, turnos y compañía.</p><a href="ninos-hospitalizados.html" data-desafio="ninos-hospitalizados">Ver Niños hospitalizados <i aria-hidden="true">›</i></a></aside>
-    <h3>Ser donante de órganos y conversarlo en familia</h3>
-    <p>A fines de 2026, 2.177 personas esperaban un órgano en Chile. Hasta noviembre de ese año se habían hecho 602 trasplantes, la cifra más alta desde el 2000, gracias a 205 donantes.<sup><a href="#n9">9</a></sup> La mayoría de quienes esperan necesita un riñón.<sup><a href="#n10">10</a></sup> Mientras tanto, muchos se conectan a una máquina varias veces por semana. En 2025 había 27.230 personas en hemodiálisis, aunque no todas pueden recibir un trasplante.<sup><a href="#n11">11</a></sup> Ese mismo año, 2.097 personas en promedio esperaban un riñón de un donante fallecido, y 307 lo recibieron. La espera promedio puede llegar a siete años.<sup><a href="#n12">12</a></sup> También se puede donar un riñón en vida, pero la ley lo reserva para familiares y para quienes conviven con el enfermo.<sup><a href="#n13">13</a></sup> Los demás esperan que alguien que muere, y su familia, digan que sí.</p>
-    <p>Por ley, en Chile toda persona mayor de 18 años es donante al morir, a menos que haya dicho lo contrario ante un notario.<sup><a href="#n14">14</a></sup> Mucha gente cree que con eso basta. En la práctica, a la familia siempre se le pregunta, y si se opone, los órganos no se donan, aunque la persona hubiera querido.<sup><a href="#n13">13</a></sup><sup><a href="#n15">15</a></sup></p>
-    <p>Esa pregunta llega en el peor momento de una vida. Según el coordinador nacional de donación, cerca de la mitad de las familias dice que no, porque desconocen lo que quería la persona, nunca conversaron del tema o tienen dudas.<sup><a href="#n16">16</a></sup> Otra cifra, también de 2026, habla de un 59%.<sup><a href="#n12">12</a></sup> No sabemos por qué difieren. Las dos dicen que la conversación falta en muchas casas.</p>
-    <div class="grafico" role="img" aria-label="Familias que aceptaron la donación de órganos en el Reino Unido, 2024-2025: cuando la persona había dicho que quería donar, 87%; cuando no había dejado dicho nada y la ley la suponía donante, 48%">
-      <h3>Familias que aceptaron donar los órganos de su familiar, según lo que él o ella había dicho</h3>
-      <div class="barras dos">
-        <div><b>87%</b><span style="height:100%"></span><i>Dijo que sí</i></div>
-        <div><b>48%</b><span style="height:55.7%"></span><i>No dijo nada</i></div>
-      </div>
-      <small>Reino Unido, abril de 2024 a marzo de 2025. Allá la ley también supone que todo adulto es donante.<sup><a href="#n17">17</a></sup></small>
+
+<div class="w trio">
+  <div class="resumen">
+    <p class="entrada">En el pasillo de un hospital, un médico les pregunta a tres hermanos si su padre quería donar sus órganos. Se miran. Nunca lo hablaron. En Chile, cerca de la mitad de las familias termina diciendo que no, mientras más de 2.100 personas esperan un trasplante. Con la sangre pasa algo parecido: seis de cada diez donaciones las hacen parientes y amigos de un paciente, cuando el hospital ya las pidió.</p>
+    <p class="entrada">Una frase dicha a tiempo pesa mucho en ese pasillo. En el Reino Unido, casi nueve de cada diez familias aceptan cuando la persona había dejado claro que quería donar. Si nunca lo dijo, acepta menos de la mitad. Y para donar sangre bastan buena salud y una hora: puede ir la cajera del banco, un estudiante o tu cuñado. Quien la va a recibir todavía no sabe que te necesita.</p>
+    <p class="ir"><a href="#p3"><span class="ir-txt"><em>Esto me importa.</em><b>¿Qué puedo hacer?</b></span><span class="ir-flecha" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 5v14M6 13l6 6 6-6"/></svg></span></a></p>
+  </div>
+  <section class="parte tuyo" id="p2">
+    <h2>Por qué también es asunto tuyo</h2>
+    <div class="col">
+    <p>Contamos con que habrá sangre el día que la necesitemos. La damos por hecha, como la luz al apretar el interruptor, y pocas veces pensamos en quién se sentó una mañana cualquiera a ponerla ahí. Lo mismo ocurre con un riñón o con las células que un niño espera: detrás hubo una familia que respondió en su peor día, o alguien que contestó el teléfono y dijo que iba. Nadie sabe de qué lado de esa espera va a estar. Quien hoy corre a la oficina puede ser mañana quien busca donantes para su hermana. Callar en la casa lo que uno quiere también tiene consecuencias, porque deja a otros decidiendo a ciegas. El cuerpo sano que tenemos es una suerte que se puede compartir, y buena parte de lo que falta en los hospitales anda caminando por la calle, sin saberlo.</p>
     </div>
-    <p>Allá la mayoría había dejado su «sí» en un registro. En Chile el registro es solo para quienes no quieren donar,<sup><a href="#n18">18</a></sup> así que tu «sí» queda en la memoria de tu familia. No encontramos esa misma comparación aquí. Sí hay un lugar que muestra otro camino. Magallanes tuvo en 2025 una tasa de 36 donantes por millón de habitantes, frente a 11 en el país. Fueron seis donantes para 27 personas, y ninguna familia se negó. El equipo del hospital lo atribuye a años de conversación con la comunidad.<sup><a href="#n19">19</a></sup> Es una región pequeña y sus cifras cambian mucho de un año a otro. A España, que lleva décadas en esto, le va aún mejor: 56 por millón. Más cerca, Uruguay llega a 25, y Argentina, a 17 o 18.<sup><a href="#n20">20</a></sup></p>
-    <p>Hay miedos que se repiten. Uno es que los médicos se esfuercen menos por salvar a un donante. La ley exige que un equipo de médicos certifique la muerte de forma unánime, que uno al menos sea neurólogo o neurocirujano, y que ninguno participe en el trasplante.<sup><a href="#n14">14</a></sup> Otro es que se pague por saltarse la fila. La lista es una sola para todo el país.<sup><a href="#n13">13</a></sup> La donación es gratuita, y sus gastos los cubre el sistema de salud de quien recibe el órgano.<sup><a href="#n14">14</a></sup></p>
-    <aside class="puerta"><p>Hablar de lo que uno quiere para el final de su vida alivia a los que quedan. La donación cabe en la misma conversación.</p><a href="duelo.html" data-desafio="duelo">Ver Duelo y fin de la vida <i aria-hidden="true">›</i></a></aside>
-    <h3>Donar médula</h3>
-    <p>A algunas personas con leucemia u otras enfermedades de la sangre las puede salvar un trasplante de médula, que reemplaza las células enfermas por las de alguien sano. Donante y paciente tienen que ser compatibles, y eso depende de los genes. Entre hermanos ocurre poco: solo entre el 20% y el 25% de los pacientes tiene un hermano compatible.<sup><a href="#n21">21</a></sup> Los demás dependen, muchas veces, de un desconocido.</p>
-    <p>Hasta 2018 Chile no tenía un registro propio para encontrarlo. Ese año llegó la fundación DKMS, y en cinco años se inscribieron casi 170 mil personas.<sup><a href="#n21">21</a></sup> En 2026 eran más de 330 mil.<sup><a href="#n22">22</a></sup> Los trasplantes con un donante sin parentesco se multiplicaron casi por ocho.</p>
-    <p>En esos cinco años, el registro chileno logró 194 donaciones. Cerca de la mitad fue para pacientes del país, y el resto viajó al extranjero.<sup><a href="#n21">21</a></sup> También ocurre al revés: un niño de Rancagua puede recibir las células de alguien que vive a miles de kilómetros y que nunca ha oído hablar de su ciudad.</p>
-    <div class="grafico" role="img" aria-label="Trasplantes de médula con un donante que no es de la familia, en Chile: 16 entre 2016 y 2018; 124 entre 2019 y 2021">
-      <h3>Trasplantes de médula con un donante que no es de la familia, en Chile</h3>
-      <div class="barras dos">
-        <div><b>16</b><span style="height:12.9%"></span><i>2016-2018</i></div>
-        <div><b>124</b><span style="height:100%"></span><i>2019-2021</i></div>
-      </div>
-      <small>Antes y después de que partiera el primer registro de donantes del país. Muchos de los pacientes eran niños.<sup><a href="#n21">21</a></sup></small>
-    </div>
-    <p>Todavía falta. Se calcula que cerca de la mitad de los pacientes chilenos encontraría un donante compatible en esa base mundial.<sup><a href="#n21">21</a></sup> La compatibilidad es más probable entre personas con un origen parecido, y los latinoamericanos son pocos en los registros grandes. En Estados Unidos, una persona de origen europeo tiene un 75% de probabilidad de encontrar un donante ideal; para otros grupos baja hasta 16%.<sup><a href="#n23">23</a></sup> Por eso cada persona que se inscribe en Chile suma posibilidades que hoy escasean.</p>
-    <p>Mucha gente imagina una operación en la columna. En cerca de nueve de cada diez casos se parece más a una donación de sangre larga: la sangre sale por un brazo, una máquina separa las células y el resto vuelve por el otro. Toma entre cuatro y seis horas. En los demás casos se saca médula del hueso de la cadera, en pabellón y con anestesia general.<sup><a href="#n24">24</a></sup></p>
-    <aside class="puerta"><p>Quien acompaña a un enfermo durante meses también se agota, y puede recibir ayuda.</p><a href="cuidar-a-quien-cuida.html" data-desafio="cuidar-a-quien-cuida">Ver Cuidar a quien cuida <i aria-hidden="true">›</i></a></aside>
   </section>
 </div>
-<section class="parte tuyo" id="p2">
-  <div class="col">
-    <h2><span class="n">2</span>Por qué también es asunto tuyo</h2>
-    <p>Contamos con que habrá sangre el día que la necesitemos. La damos por hecha, como la luz al apretar el interruptor, y pocas veces pensamos en quién se sentó una mañana cualquiera a ponerla ahí. Lo mismo ocurre con un riñón o con las células que un niño espera: detrás hubo una familia que respondió en su peor día, o alguien que contestó el teléfono y dijo que iba. Nadie sabe de qué lado de esa espera va a estar. Quien hoy corre a la oficina puede ser mañana quien busca donantes para su hermana. Callar en la casa lo que uno quiere también tiene consecuencias, porque deja a otros decidiendo a ciegas. El cuerpo sano que tenemos es una suerte que se puede compartir, y buena parte de lo que falta en los hospitales anda caminando por la calle, sin saberlo.</p>
-  </div>
-</section>
-<div class="col">
-  <section class="parte" id="p3">
-    <h2><span class="n">3</span>Cómo hacerse cargo</h2>
-    <p>La primera acción toma cinco minutos y se hace en tu casa. La segunda pide una mañana, dos o tres veces al año, por alguien que no conoces. La tercera se hace una sola vez y puede quedar en nada, o convertirse en un llamado que le cambia la vida a otra persona. Ninguna cuesta dinero.</p>
+
+<nav class="puertas w" aria-label="Las dos partes de este desafío">
+  <a href="#p3"><b>Lo que puedes hacer tú</b><span>Tres acciones y las organizaciones que ya trabajan en esto. 5 minutos de lectura.</span></a>
+  <a href="#p1"><b>El desafío en profundidad</b><span>Lo que está pasando, la evidencia y dónde seguir leyendo. 10 minutos de lectura.</span></a>
+</nav>
+
+<div id="parte1">
+  <section class="parte w" id="p3">
+    <div class="cabeza"><h2>Cómo hacerse cargo</h2><div><p>La primera acción toma cinco minutos y se hace en tu casa. La segunda pide una mañana, dos o tres veces al año, por alguien que no conoces. La tercera se hace una sola vez y puede quedar en nada, o convertirse en un llamado que le cambia la vida a otra persona. Ninguna cuesta dinero.</p></div></div>
     <div class="circulos">
       <div class="circulo" id="hacer-1">
         <p class="donde">En tu casa, en una comida cualquiera</p>
         <h3>Decirle a tu familia que quieres ser donante de órganos</h3>
-        <p>En Chile la familia siempre responde, aunque la ley te considere donante.<sup><a href="#n13">13</a></sup> En el Reino Unido, con una ley parecida, acepta el 87% de las familias cuando la persona dejó dicho que quería donar, y el 48% cuando no dijo nada.<sup><a href="#n17">17</a></sup> Estudios en Estados Unidos y España encontraron la misma relación.<sup><a href="#n25">25</a></sup><sup><a href="#n26">26</a></sup> Son asociaciones, porque no se puede sortear quién habla y quién calla.</p>
+        <p>En Chile la familia siempre responde, aunque la ley te considere donante.<sup><a href="#n1">1</a></sup> En el Reino Unido, con una ley parecida, acepta el 87% de las familias cuando la persona dejó dicho que quería donar, y el 48% cuando no dijo nada.<sup><a href="#n2">2</a></sup> Estudios en Estados Unidos y España encontraron la misma relación.<sup><a href="#n3">3</a></sup><sup><a href="#n4">4</a></sup> Son asociaciones, porque no se puede sortear quién habla y quién calla.</p>
+        <details><summary>Cómo hacerlo, paso a paso</summary>
         <p><b>Dilo simple.</b> «Si me pasa algo, quiero donar mis órganos. Si les preguntan, digan que sí.» Puedes partir por una noticia o por alguien que conozcas. Explica por qué, porque es lo que van a recordar.</p>
-        <p><b>Díselo a quien va a decidir.</b> El hospital le pregunta primero a la pareja, después a los hijos mayores de 18 años y luego a los padres.<sup><a href="#n13">13</a></sup> Cuéntaselo a más de uno, para que nadie cargue solo con la respuesta. Un mensaje en el grupo de la familia también queda escrito.</p>
+        <p><b>Díselo a quien va a decidir.</b> El hospital le pregunta primero a la pareja, después a los hijos mayores de 18 años y luego a los padres.<sup><a href="#n1">1</a></sup> Cuéntaselo a más de uno, para que nadie cargue solo con la respuesta. Un mensaje en el grupo de la familia también queda escrito.</p>
         <p><b>Pregunta de vuelta.</b> «¿Y tú qué querrías?» Escucha sin convencer. Si alguien no quiere donar, también sirve saberlo, y se respeta.</p>
-        <p><b>Revisa tu situación.</b> Con tu RUN puedes ver, gratis y en línea, si estás en el Registro Nacional de No Donantes.<sup><a href="#n18">18</a></sup> Si te inscribiste y cambiaste de idea, puedes revocarlo en el Registro Civil cuando quieras.<sup><a href="#n14">14</a></sup></p>
+        <p><b>Revisa tu situación.</b> Con tu RUN puedes ver, gratis y en línea, si estás en el Registro Nacional de No Donantes.<sup><a href="#n5">5</a></sup> Si te inscribiste y cambiaste de idea, puedes revocarlo en el Registro Civil cuando quieras.<sup><a href="#n6">6</a></sup></p>
+        </details>
       </div>
       <div class="circulo" id="hacer-2">
         <p class="donde">En una Casa del Donante o un hospital, dos o tres veces al año</p>
         <h3>Donar sangre con regularidad</h3>
-        <p>De una donación salen glóbulos rojos, plaquetas y plasma, que pueden ir a pacientes distintos.<sup><a href="#n4">4</a></sup> Quienes donan sin que se lo pidan, y vuelven, dan la sangre más segura y la más estable durante el año.<sup><a href="#n3">3</a></sup> En Chile, el 45% de las donaciones altruistas de 2025 fueron de personas que donaban por primera vez.<sup><a href="#n2">2</a></sup> Lo que falta es que regresen.</p>
-        <p><b>Revisa si puedes.</b> Tienes que tener entre 18 y 60 años, pesar más de 50 kilos y sentirte bien. A los 17 se puede con autorización escrita, y entre los 60 y los 70 con la de un médico. Lleva tu cédula, duerme al menos cinco horas y come antes: no se va en ayunas. Con presión alta controlada se puede. Después de un tatuaje o de una nueva pareja sexual hay que esperar seis meses.<sup><a href="#n4">4</a></sup> Responde el cuestionario con sinceridad, porque de eso depende quien recibe la sangre.</p>
-        <p><b>Busca dónde.</b> El Ministerio de Salud publica los lugares y horarios de cada región.<sup><a href="#n27">27</a></sup> Hay casas del donante en Santiago, Valparaíso, Talca, Concepción, Temuco y Puerto Montt, entre otras ciudades, y varias reciben con hora.<sup><a href="#n4">4</a></sup> Se extraen unos 450 mililitros, y todo el proceso no debería pasar de una hora.<sup><a href="#n4">4</a></sup><sup><a href="#n2">2</a></sup></p>
-        <p><b>Deja puesta la próxima.</b> Los hombres pueden volver después de tres meses y las mujeres después de cuatro.<sup><a href="#n4">4</a></sup> Anótalo en el calendario antes de salir: los recordatorios están entre lo que mejor funciona.<sup><a href="#n28">28</a></sup></p>
-        <p><b>Anda con alguien.</b> En Suiza, cuando llamaban a un donante para que fuera, también iba más el donante que vivía en su misma dirección: se contagiaba más del 40% del impulso.<sup><a href="#n29">29</a></sup> Tu invitación cuenta.</p>
-        <p>A una o dos de cada cien personas les viene un mareo u otra molestia, casi siempre leve.<sup><a href="#n5">5</a></sup> Si donas seguido, pregunta por tu hierro, sobre todo si eres mujer: es lo que más baja.<sup><a href="#n30">30</a></sup></p>
+        <p>De una donación salen glóbulos rojos, plaquetas y plasma, que pueden ir a pacientes distintos.<sup><a href="#n7">7</a></sup> Quienes donan sin que se lo pidan, y vuelven, dan la sangre más segura y la más estable durante el año.<sup><a href="#n8">8</a></sup> En Chile, el 45% de las donaciones altruistas de 2025 fueron de personas que donaban por primera vez.<sup><a href="#n9">9</a></sup> Lo que falta es que regresen.</p>
+        <details><summary>Cómo hacerlo, paso a paso</summary>
+        <p><b>Revisa si puedes.</b> Tienes que tener entre 18 y 60 años, pesar más de 50 kilos y sentirte bien. A los 17 se puede con autorización escrita, y entre los 60 y los 70 con la de un médico. Lleva tu cédula, duerme al menos cinco horas y come antes: no se va en ayunas. Con presión alta controlada se puede. Después de un tatuaje o de una nueva pareja sexual hay que esperar seis meses.<sup><a href="#n7">7</a></sup> Responde el cuestionario con sinceridad, porque de eso depende quien recibe la sangre.</p>
+        <p><b>Busca dónde.</b> El Ministerio de Salud publica los lugares y horarios de cada región.<sup><a href="#n10">10</a></sup> Hay casas del donante en Santiago, Valparaíso, Talca, Concepción, Temuco y Puerto Montt, entre otras ciudades, y varias reciben con hora.<sup><a href="#n7">7</a></sup> Se extraen unos 450 mililitros, y todo el proceso no debería pasar de una hora.<sup><a href="#n7">7</a></sup><sup><a href="#n9">9</a></sup></p>
+        <p><b>Deja puesta la próxima.</b> Los hombres pueden volver después de tres meses y las mujeres después de cuatro.<sup><a href="#n7">7</a></sup> Anótalo en el calendario antes de salir: los recordatorios están entre lo que mejor funciona.<sup><a href="#n11">11</a></sup></p>
+        <p><b>Anda con alguien.</b> En Suiza, cuando llamaban a un donante para que fuera, también iba más el donante que vivía en su misma dirección: se contagiaba más del 40% del impulso.<sup><a href="#n12">12</a></sup> Tu invitación cuenta.</p>
+        <p>A una o dos de cada cien personas les viene un mareo u otra molestia, casi siempre leve.<sup><a href="#n13">13</a></sup> Si donas seguido, pregunta por tu hierro, sobre todo si eres mujer: es lo que más baja.<sup><a href="#n14">14</a></sup></p>
+        </details>
       </div>
       <div class="circulo" id="hacer-3">
         <p class="donde">Una vez, y quedas disponible hasta los 61 años</p>
         <h3>Inscribirte como donante de médula</h3>
-        <p>Cuando Chile tuvo su propio registro, los trasplantes con donantes sin parentesco pasaron de 16 en tres años a 124 en los tres siguientes.<sup><a href="#n21">21</a></sup> Lo más probable es que nunca te llamen: resulta compatible cerca de uno de cada mil inscritos.<sup><a href="#n31">31</a></sup> Para esa persona enferma puede ser la única opción.</p>
-        <p><b>Piénsalo antes.</b> En los registros del mundo, entre el 30% y el 50% de los posibles donantes no está disponible cuando aparece un paciente. Los que se retiran suelen tener más dudas y miedos sin resolver.<sup><a href="#n32">32</a></sup> Lee cómo se dona, convérsalo con tu familia e inscríbete si estás dispuesto a decir que sí por cualquiera.</p>
-        <p><b>Inscríbete.</b> Necesitas tener entre 18 y 55 años, vivir en Chile y estar sano, con un índice de masa corporal menor de 40.<sup><a href="#n33">33</a></sup> Llenas un formulario en dkms.cl y te llega un kit con cotonitos. Te los pasas por el interior de la mejilla y los devuelves gratis por correo o Chilexpress. También puedes hacerlo en persona, en las campañas de universidades y empresas.<sup><a href="#n34">34</a></sup> Si te cambias de teléfono, avisa.</p>
-        <p><b>Si te llaman.</b> DKMS paga los exámenes, el viaje y la donación, y se dona en Santiago aunque vivas en otra región.<sup><a href="#n34">34</a></sup> Durante cinco días te ponen un medicamento que hace salir las células a la sangre.<sup><a href="#n24">24</a></sup> Casi todos sienten dolor de huesos esos días, y uno de cada cuatro tiene dolor de cabeza fuerte, náuseas u otra molestia. En un estudio con 2.408 donantes, todos se recuperaron por completo.<sup><a href="#n35">35</a></sup></p>
+        <p>Cuando Chile tuvo su propio registro, los trasplantes con donantes sin parentesco pasaron de 16 en tres años a 124 en los tres siguientes.<sup><a href="#n15">15</a></sup> Lo más probable es que nunca te llamen: resulta compatible cerca de uno de cada mil inscritos.<sup><a href="#n16">16</a></sup> Para esa persona enferma puede ser la única opción.</p>
+        <details><summary>Cómo hacerlo, paso a paso</summary>
+        <p><b>Piénsalo antes.</b> En los registros del mundo, entre el 30% y el 50% de los posibles donantes no está disponible cuando aparece un paciente. Los que se retiran suelen tener más dudas y miedos sin resolver.<sup><a href="#n17">17</a></sup> Lee cómo se dona, convérsalo con tu familia e inscríbete si estás dispuesto a decir que sí por cualquiera.</p>
+        <p><b>Inscríbete.</b> Necesitas tener entre 18 y 55 años, vivir en Chile y estar sano, con un índice de masa corporal menor de 40.<sup><a href="#n18">18</a></sup> Llenas un formulario en dkms.cl y te llega un kit con cotonitos. Te los pasas por el interior de la mejilla y los devuelves gratis por correo o Chilexpress. También puedes hacerlo en persona, en las campañas de universidades y empresas.<sup><a href="#n19">19</a></sup> Si te cambias de teléfono, avisa.</p>
+        <p><b>Si te llaman.</b> DKMS paga los exámenes, el viaje y la donación, y se dona en Santiago aunque vivas en otra región.<sup><a href="#n19">19</a></sup> Durante cinco días te ponen un medicamento que hace salir las células a la sangre.<sup><a href="#n20">20</a></sup> Casi todos sienten dolor de huesos esos días, y uno de cada cuatro tiene dolor de cabeza fuerte, náuseas u otra molestia. En un estudio con 2.408 donantes, todos se recuperaron por completo.<sup><a href="#n21">21</a></sup></p>
+        </details>
       </div>
     </div>
   </section>
-  <section class="parte" id="p7">
-    <h2><span class="n">4</span>Organizaciones que trabajan en esto</h2>
-    <p>Hay personas que ya están trabajando en esto. Conoce lo que hacen y, si quieres hacer más, súmate.</p>
+
+  <section class="parte banda arena" id="p7"><div class="w">
+    <div class="cabeza"><h2>Organizaciones que trabajan en esto</h2><p>Hay personas que ya están trabajando en esto. Conoce lo que hacen y, si quieres hacer más, súmate.</p></div>
     <div class="orgs">
       <a href="https://www.dkms.cl"><img src="https://www.google.com/s2/favicons?domain=dkms.cl&sz=64" alt=""><div><h3>Fundación DKMS Chile</h3><p>Registra donantes de médula en todo el país y los acompaña si los llaman a donar.</p><span>dkms.cl</span></div></a>
       <a href="https://sumaesperanza.cl"><img src="https://www.google.com/s2/favicons?domain=sumaesperanza.cl&sz=64" alt=""><div><h3>Fundación Suma Esperanza</h3><p>Da charlas sobre donación de órganos y acompaña a niños que esperan un trasplante.</p><span>sumaesperanza.cl</span></div></a>
@@ -280,85 +92,145 @@ blockquote footer{font:500 14px/1.45 var(--f-ui); color:var(--gris)}
       <a href="https://www.sociedaddetrasplante.cl"><img src="https://www.google.com/s2/favicons?domain=sociedaddetrasplante.cl&sz=64" alt=""><div><h3>Sociedad Chilena de Trasplante</h3><p>Reúne a los equipos de salud que hacen trasplantes y difunde información sobre donación.</p><span>sociedaddetrasplante.cl</span></div></a>
     </div>
     <a class="buscar-orgs" href="../organizaciones.html?area=salud&amp;desde=donacion"><div><b>Busca organizaciones cerca de ti</b><span>Más de 17 mil organizaciones de todo Chile, por región, comuna y causa.</span></div><i aria-hidden="true">›</i></a>
+  </div></section>
+  <a class="sigue" href="#p1"><div class="w"><b>El desafío en profundidad</b><span>Lo que está pasando, la evidencia y dónde seguir leyendo. 10 minutos de lectura.</span></div></a>
+</div>
+
+<div id="parte2">
+  <section class="parte w" id="p1">
+    <h2>Lo que está pasando</h2>
+    <div class="fila uno"><div class="lee">
+    <p>Hay tratamientos que dependen de una máquina o de un remedio. Estos dependen de otra persona. Una niña con leucemia necesita plaquetas esta semana. Un hombre en diálisis espera un riñón desde hace años. Una estudiante busca, entre millones de desconocidos, a alguien con células compatibles con las suyas. Nadie puede fabricar lo que necesitan. Alguien se lo tiene que dar.</p>
+    </div><div class="lado"><div class="cien" role="img" aria-label="38 de cada 100"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    <p class="cien-t">En 2025, el 38% de las donaciones de sangre vino de personas que no conocían a quien la recibiría.<sup><a href="#n22">22</a></sup></p></div></div>
+    <details class="cap"><summary><h3>Donar sangre</h3><p>El 38% de las donaciones de sangre de 2025 fue altruista. En 2023 era el 34%.</p><b>38%</b></summary>
+      <div class="fila"><div class="lee">
+        <p>En 2025, la red pública de salud recibió 314.972 donaciones de sangre. Fueron más que el año anterior.<sup><a href="#n22">22</a></sup> Equivalen a unas 18 por cada mil personas de Fonasa, y la meta del Ministerio de Salud es llegar a 30 en 2030.<sup><a href="#n9">9</a></sup><sup><a href="#n22">22</a></sup> En los países de ingresos altos, la tasa típica es de 29 por cada mil habitantes; en los más pobres no llega a cinco.<sup><a href="#n8">8</a></sup></p>
+    <p>La diferencia está también en cómo llega esa sangre. El 62% de las donaciones de 2025 fueron de reposición: las hicieron familiares o amigos de un paciente, a pedido del hospital.<sup><a href="#n7">7</a></sup> El 38% restante vino de personas que donaron sin conocer a quien la recibiría. Se las llama donantes altruistas, y eran el 34% en 2023.<sup><a href="#n22">22</a></sup> En 80 países, más del 90% de la sangre viene de donantes voluntarios.<sup><a href="#n8">8</a></sup></p>
+    <p>Esperar a que alguien se enferme tiene un problema práctico: la sangre no se puede juntar una vez y guardar para siempre. Las plaquetas duran tan poco que lo recomendado es que un hospital tenga existencias para dos o tres días.<sup><a href="#n9">9</a></sup> Por eso se necesita gente que done durante todo el año. En 2026, en la Región Metropolitana hacían falta unas 400 donaciones diarias, y llegaban cerca de 250.<sup><a href="#n13">13</a></sup></p>
+    <p>Se puede hacer de otra manera, y ya ocurre en Chile. En la red de Concepción, 85 de cada cien donaciones de 2025 fueron altruistas. En la de Viña del Mar y Quillota fueron siete.<sup><a href="#n22">22</a></sup> En la Casa del Donante del Maule, entre 2018 y 2019, tres de cada cuatro donaciones altruistas eran de personas que ya habían donado antes.<sup><a href="#n23">23</a></sup> Volver importa tanto como empezar: en el país, 54.500 personas donaron por primera vez en 2025 sin que un paciente se lo pidiera.<sup><a href="#n9">9</a></sup> Si la mitad regresara dos veces al año siguiente, serían unas 54 mil donaciones más.</p>
+    <p>¿Pesa la pobreza en esto? Al donar, poco. No se paga nada y la sangre de cualquiera vale igual. El peso aparece del otro lado, cuando es la familia la que tiene que conseguir donantes. Si el enfermo está internado en otra ciudad, además hay que trasladar a quienes quieren ayudar.<sup><a href="#n24">24</a></sup> El Hospital Clínico de la Universidad de Chile reconoce que pedirle donantes al paciente aumenta su angustia.<sup><a href="#n25">25</a></sup> A quien vive lejos, tiene poca familia o no puede faltar al trabajo le cuesta más. Cada persona que dona sin que se lo pidan le quita ese encargo a alguien. No encontramos estudios chilenos que midan esta diferencia.</p>
+      </div><div class="lado"><div class="grafico" role="img" aria-label="Donaciones de sangre altruistas en Chile: 2023, 34%, 2025, 38%"><h3>Donaciones de sangre altruistas en Chile</h3><div class="barras"><div style="--v:89"><b>34%</b><span></span><i>2023</i></div><div style="--v:100"><b>38%</b><span></span><i>2025</i></div></div><small>Ministerio de Salud.<sup><a href="#n22">22</a></sup></small></div>
+        <aside class="puerta"><p>Una familia con un hijo internado necesita sangre y también comida, turnos y compañía.</p><a href="ninos-hospitalizados.html" data-desafio="ninos-hospitalizados">Ver Niños hospitalizados <i aria-hidden="true">›</i></a></aside></div></div>
+    </details>
+    <details class="cap"><summary><h3>Ser donante de órganos y conversarlo en familia</h3><p>Cerca de la mitad de las familias dice que no, muchas veces porque nunca conversaron del tema.</p></summary>
+      <div class="fila"><div class="lee">
+        <p>A fines de 2026, 2.177 personas esperaban un órgano en Chile. Hasta noviembre de ese año se habían hecho 602 trasplantes, la cifra más alta desde el 2000, gracias a 205 donantes.<sup><a href="#n26">26</a></sup> La mayoría de quienes esperan necesita un riñón.<sup><a href="#n27">27</a></sup> Mientras tanto, muchos se conectan a una máquina varias veces por semana. En 2025 había 27.230 personas en hemodiálisis, aunque no todas pueden recibir un trasplante.<sup><a href="#n28">28</a></sup> Ese mismo año, 2.097 personas en promedio esperaban un riñón de un donante fallecido, y 307 lo recibieron. La espera promedio puede llegar a siete años.<sup><a href="#n29">29</a></sup> También se puede donar un riñón en vida, pero la ley lo reserva para familiares y para quienes conviven con el enfermo.<sup><a href="#n1">1</a></sup> Los demás esperan que alguien que muere, y su familia, digan que sí.</p>
+    <p>Por ley, en Chile toda persona mayor de 18 años es donante al morir, a menos que haya dicho lo contrario ante un notario.<sup><a href="#n6">6</a></sup> Mucha gente cree que con eso basta. En la práctica, a la familia siempre se le pregunta, y si se opone, los órganos no se donan, aunque la persona hubiera querido.<sup><a href="#n1">1</a></sup><sup><a href="#n30">30</a></sup></p>
+    <p>Esa pregunta llega en el peor momento de una vida. Según el coordinador nacional de donación, cerca de la mitad de las familias dice que no, porque desconocen lo que quería la persona, nunca conversaron del tema o tienen dudas.<sup><a href="#n31">31</a></sup> Otra cifra, también de 2026, habla de un 59%.<sup><a href="#n29">29</a></sup> No sabemos por qué difieren. Las dos dicen que la conversación falta en muchas casas.</p>
+    
+    <p>Allá la mayoría había dejado su «sí» en un registro. En Chile el registro es solo para quienes no quieren donar,<sup><a href="#n5">5</a></sup> así que tu «sí» queda en la memoria de tu familia. No encontramos esa misma comparación aquí. Sí hay un lugar que muestra otro camino. Magallanes tuvo en 2025 una tasa de 36 donantes por millón de habitantes, frente a 11 en el país. Fueron seis donantes para 27 personas, y ninguna familia se negó. El equipo del hospital lo atribuye a años de conversación con la comunidad.<sup><a href="#n32">32</a></sup> Es una región pequeña y sus cifras cambian mucho de un año a otro. A España, que lleva décadas en esto, le va aún mejor: 56 por millón. Más cerca, Uruguay llega a 25, y Argentina, a 17 o 18.<sup><a href="#n33">33</a></sup></p>
+    <p>Hay miedos que se repiten. Uno es que los médicos se esfuercen menos por salvar a un donante. La ley exige que un equipo de médicos certifique la muerte de forma unánime, que uno al menos sea neurólogo o neurocirujano, y que ninguno participe en el trasplante.<sup><a href="#n6">6</a></sup> Otro es que se pague por saltarse la fila. La lista es una sola para todo el país.<sup><a href="#n1">1</a></sup> La donación es gratuita, y sus gastos los cubre el sistema de salud de quien recibe el órgano.<sup><a href="#n6">6</a></sup></p>
+      </div><div class="lado"><div class="grafico" role="img" aria-label="Familias que aceptaron la donación de órganos en el Reino Unido, 2024-2025: cuando la persona había dicho que quería donar, 87%; cuando no había dejado dicho nada y la ley la suponía donante, 48%">
+      <h3>Familias que aceptaron donar los órganos de su familiar, según lo que él o ella había dicho</h3>
+      <div class="barras dos">
+        <div style="--v:100"><b>87%</b><span></span><i>Dijo que sí</i></div>
+        <div style="--v:55.7"><b>48%</b><span></span><i>No dijo nada</i></div>
+      </div>
+      <small>Reino Unido, abril de 2024 a marzo de 2025. Allá la ley también supone que todo adulto es donante.<sup><a href="#n2">2</a></sup></small>
+    </div>
+        <aside class="puerta"><p>Hablar de lo que uno quiere para el final de su vida alivia a los que quedan. La donación cabe en la misma conversación.</p><a href="duelo.html" data-desafio="duelo">Ver Duelo y fin de la vida <i aria-hidden="true">›</i></a></aside></div></div>
+    </details>
+    <details class="cap"><summary><h3>Donar médula</h3><p>En cerca de nueve de cada diez casos, donar médula se parece a una donación de sangre larga.</p><b>9 de 10</b></summary>
+      <div class="fila"><div class="lee">
+        <p>A algunas personas con leucemia u otras enfermedades de la sangre las puede salvar un trasplante de médula, que reemplaza las células enfermas por las de alguien sano. Donante y paciente tienen que ser compatibles, y eso depende de los genes. Entre hermanos ocurre poco: solo entre el 20% y el 25% de los pacientes tiene un hermano compatible.<sup><a href="#n15">15</a></sup> Los demás dependen, muchas veces, de un desconocido.</p>
+    <p>Hasta 2018 Chile no tenía un registro propio para encontrarlo. Ese año llegó la fundación DKMS, y en cinco años se inscribieron casi 170 mil personas.<sup><a href="#n15">15</a></sup> En 2026 eran más de 330 mil.<sup><a href="#n34">34</a></sup> Los trasplantes con un donante sin parentesco se multiplicaron casi por ocho.</p>
+    <p>En esos cinco años, el registro chileno logró 194 donaciones. Cerca de la mitad fue para pacientes del país, y el resto viajó al extranjero.<sup><a href="#n15">15</a></sup> También ocurre al revés: un niño de Rancagua puede recibir las células de alguien que vive a miles de kilómetros y que nunca ha oído hablar de su ciudad.</p>
+    
+    <p>Todavía falta. Se calcula que cerca de la mitad de los pacientes chilenos encontraría un donante compatible en esa base mundial.<sup><a href="#n15">15</a></sup> La compatibilidad es más probable entre personas con un origen parecido, y los latinoamericanos son pocos en los registros grandes. En Estados Unidos, una persona de origen europeo tiene un 75% de probabilidad de encontrar un donante ideal; para otros grupos baja hasta 16%.<sup><a href="#n35">35</a></sup> Por eso cada persona que se inscribe en Chile suma posibilidades que hoy escasean.</p>
+    <p>Mucha gente imagina una operación en la columna. En cerca de nueve de cada diez casos se parece más a una donación de sangre larga: la sangre sale por un brazo, una máquina separa las células y el resto vuelve por el otro. Toma entre cuatro y seis horas. En los demás casos se saca médula del hueso de la cadera, en pabellón y con anestesia general.<sup><a href="#n20">20</a></sup></p>
+      </div><div class="lado"><div class="grafico" role="img" aria-label="Trasplantes de médula con un donante que no es de la familia, en Chile: 16 entre 2016 y 2018; 124 entre 2019 y 2021">
+      <h3>Trasplantes de médula con un donante que no es de la familia, en Chile</h3>
+      <div class="barras dos">
+        <div style="--v:12.9"><b>16</b><span></span><i>2016-2018</i></div>
+        <div style="--v:100"><b>124</b><span></span><i>2019-2021</i></div>
+      </div>
+      <small>Antes y después de que partiera el primer registro de donantes del país. Muchos de los pacientes eran niños.<sup><a href="#n15">15</a></sup></small>
+    </div>
+        <aside class="puerta"><p>Quien acompaña a un enfermo durante meses también se agota, y puede recibir ayuda.</p><a href="cuidar-a-quien-cuida.html" data-desafio="cuidar-a-quien-cuida">Ver Cuidar a quien cuida <i aria-hidden="true">›</i></a></aside></div></div>
+    </details>
   </section>
-  <section class="parte" id="p4">
-    <h2><span class="n">5</span>Lo que muestra la evidencia</h2>
-    <h3>Una ley no reemplaza la conversación</h3>
-    <p>Cuando en 2010 Chile pasó a considerar donantes a todos los adultos, se esperaba que hubiera más donaciones. En los dos años siguientes hubo menos: de 8,3 donantes por millón, en promedio, se bajó a 6. La negativa de las familias llegó al 50%.<sup><a href="#n36">36</a></sup> Un análisis posterior, que incluyó a Chile y a otros cuatro países, concluyó que ese cambio de ley por sí solo no aumenta las donaciones.<sup><a href="#n37">37</a></sup></p>
-    <h3>Las familias que conocen la respuesta aceptan más</h3>
-    <p>En Estados Unidos, un estudio de 420 casos encontró que donaban más las familias que conocían los deseos de la persona y que habían hablado más del tema.<sup><a href="#n25">25</a></sup> En trece hospitales de España, lo que más se relacionó con la decisión fue lo mismo.<sup><a href="#n26">26</a></sup> También en Australia.<sup><a href="#n38">38</a></sup></p>
-    <p>Saberlo no lo resuelve todo. En los Países Bajos, 24 familiares de personas que no se habían inscrito contaron que casi siempre dijeron que no, incluso algunos que sabían que la persona estaba a favor. Se sentían sobrepasados. La mitad pensó después que donar habría sido posible.<sup><a href="#n39">39</a></sup> El trato del hospital también pesa: explicar bien, dar tiempo y preguntar en privado se asocia con menos negativas.<sup><a href="#n40">40</a></sup></p>
-    <h3>A algunas familias donar les dio un consuelo</h3>
-    <p>Una revisión reunió 34 estudios con 1.035 participantes. Muchos vivieron el proceso con dudas y agotamiento. Varios encontraron en la donación un sentido, y entre quienes se negaron hubo arrepentimiento.<sup><a href="#n41">41</a></sup> En Canadá, 271 familiares pidieron sobre todo más compañía y más noticias después.<sup><a href="#n42">42</a></sup></p>
-    <h3>Un trasplante de riñón alarga y mejora la vida</h3>
-    <p>Una revisión de 110 estudios, con casi dos millones de personas, encontró que en la mayoría los trasplantados vivían más y mejor que quienes seguían en diálisis.<sup><a href="#n43">43</a></sup> Un estudio de Estados Unidos los comparó con pacientes que esperaban en la misma lista. A largo plazo, la mortalidad de los trasplantados era entre 48% y 82% menor.<sup><a href="#n44">44</a></sup></p>
-    <h3>Recordar y pedir de persona a persona funciona</h3>
-    <p>Una revisión de 29 estudios encontró que lo más eficaz para que la gente done sangre es apelar a sus motivos para ayudar y enviarle recordatorios.<sup><a href="#n28">28</a></sup> Entre 6.919 personas que habían donado una vez, volvió el 28% de las que recibieron un llamado y el 13% de las que recibieron un correo. Regalar una polera no cambió nada.<sup><a href="#n45">45</a></sup> En Tailandia, avisar por mensaje «tu sangre ya se usó en un paciente» aumentó casi en un tercio los regresos.<sup><a href="#n46">46</a></sup></p>
-    <p>Hay resultados menos claros. En China, llamar o escribir a donantes que llevaban tiempo sin ir no cambió el total de regresos.<sup><a href="#n47">47</a></sup> Y una revisión de 2026 advierte que muchos de estos estudios son débiles.<sup><a href="#n48">48</a></sup></p>
-    <h3>Donar sangre es seguro</h3>
-    <p>En Italia se registraron 240.596 donaciones seguidas. Hubo reacciones en el 0,28%, la mayoría leves, y graves en 4 de cada cien mil.<sup><a href="#n49">49</a></sup> En Inglaterra, 45 mil donantes participaron en un ensayo para ver qué pasa si se dona más seguido. No empeoró su calidad de vida, pero hubo más cansancio y menos hierro que con los plazos habituales, que son los mismos que usa Chile.<sup><a href="#n30">30</a></sup> El miedo suele ser mayor que el dolor: quienes donaron por primera vez en Suiza esperaban que doliera más de lo que dolió.<sup><a href="#n50">50</a></sup></p>
-    <h3>Donar médula también, con molestias pasajeras</h3>
-    <p>Un seguimiento a 21.643 donantes de Estados Unidos no encontró más cáncer ni enfermedades autoinmunes entre quienes recibieron el medicamento que entre quienes donaron por la cadera.<sup><a href="#n51">51</a></sup> En Japón, a los tres meses los dos grupos estaban igual de bien.<sup><a href="#n52">52</a></sup></p>
+
+  <section class="parte w" id="p4">
+    <h2>Lo que muestra la evidencia</h2>
+    <div class="evc">
+      <details><summary><h3>Una ley no reemplaza la conversación</h3></summary><p>Cuando en 2010 Chile pasó a considerar donantes a todos los adultos, se esperaba que hubiera más donaciones. En los dos años siguientes hubo menos: de 8,3 donantes por millón, en promedio, se bajó a 6. La negativa de las familias llegó al 50%.<sup><a href="#n36">36</a></sup> Un análisis posterior, que incluyó a Chile y a otros cuatro países, concluyó que ese cambio de ley por sí solo no aumenta las donaciones.<sup><a href="#n37">37</a></sup></p></details>
+      <details><summary><h3>Las familias que conocen la respuesta aceptan más</h3></summary><p>En Estados Unidos, un estudio de 420 casos encontró que donaban más las familias que conocían los deseos de la persona y que habían hablado más del tema.<sup><a href="#n3">3</a></sup> En trece hospitales de España, lo que más se relacionó con la decisión fue lo mismo.<sup><a href="#n4">4</a></sup> También en Australia.<sup><a href="#n38">38</a></sup></p>
+    <p>Saberlo no lo resuelve todo. En los Países Bajos, 24 familiares de personas que no se habían inscrito contaron que casi siempre dijeron que no, incluso algunos que sabían que la persona estaba a favor. Se sentían sobrepasados. La mitad pensó después que donar habría sido posible.<sup><a href="#n39">39</a></sup> El trato del hospital también pesa: explicar bien, dar tiempo y preguntar en privado se asocia con menos negativas.<sup><a href="#n40">40</a></sup></p></details>
+      <details><summary><h3>A algunas familias donar les dio un consuelo</h3></summary><p>Una revisión reunió 34 estudios con 1.035 participantes. Muchos vivieron el proceso con dudas y agotamiento. Varios encontraron en la donación un sentido, y entre quienes se negaron hubo arrepentimiento.<sup><a href="#n41">41</a></sup> En Canadá, 271 familiares pidieron sobre todo más compañía y más noticias después.<sup><a href="#n42">42</a></sup></p></details>
+      <details><summary><h3>Un trasplante de riñón alarga y mejora la vida</h3></summary><p>Una revisión de 110 estudios, con casi dos millones de personas, encontró que en la mayoría los trasplantados vivían más y mejor que quienes seguían en diálisis.<sup><a href="#n43">43</a></sup> Un estudio de Estados Unidos los comparó con pacientes que esperaban en la misma lista. A largo plazo, la mortalidad de los trasplantados era entre 48% y 82% menor.<sup><a href="#n44">44</a></sup></p></details>
+      <details><summary><h3>Recordar y pedir de persona a persona funciona</h3></summary><p>Una revisión de 29 estudios encontró que lo más eficaz para que la gente done sangre es apelar a sus motivos para ayudar y enviarle recordatorios.<sup><a href="#n11">11</a></sup> Entre 6.919 personas que habían donado una vez, volvió el 28% de las que recibieron un llamado y el 13% de las que recibieron un correo. Regalar una polera no cambió nada.<sup><a href="#n45">45</a></sup> En Tailandia, avisar por mensaje «tu sangre ya se usó en un paciente» aumentó casi en un tercio los regresos.<sup><a href="#n46">46</a></sup></p>
+    <p>Hay resultados menos claros. En China, llamar o escribir a donantes que llevaban tiempo sin ir no cambió el total de regresos.<sup><a href="#n47">47</a></sup> Y una revisión de 2026 advierte que muchos de estos estudios son débiles.<sup><a href="#n48">48</a></sup></p></details>
+      <details><summary><h3>Donar sangre es seguro</h3></summary><p>En Italia se registraron 240.596 donaciones seguidas. Hubo reacciones en el 0,28%, la mayoría leves, y graves en 4 de cada cien mil.<sup><a href="#n49">49</a></sup> En Inglaterra, 45 mil donantes participaron en un ensayo para ver qué pasa si se dona más seguido. No empeoró su calidad de vida, pero hubo más cansancio y menos hierro que con los plazos habituales, que son los mismos que usa Chile.<sup><a href="#n14">14</a></sup> El miedo suele ser mayor que el dolor: quienes donaron por primera vez en Suiza esperaban que doliera más de lo que dolió.<sup><a href="#n50">50</a></sup></p></details>
+      <details><summary><h3>Donar médula también, con molestias pasajeras</h3></summary><p>Un seguimiento a 21.643 donantes de Estados Unidos no encontró más cáncer ni enfermedades autoinmunes entre quienes recibieron el medicamento que entre quienes donaron por la cadera.<sup><a href="#n51">51</a></sup> En Japón, a los tres meses los dos grupos estaban igual de bien.<sup><a href="#n52">52</a></sup></p></details>
+    </div>
   </section>
-  <section class="parte" id="p5">
-    <h2><span class="n">6</span>Lo que todavía no sabemos</h2>
-    <p>En Chile circulan dos cifras de negativa de las familias, cerca de la mitad y 59%, y no encontramos cómo se calcula cada una.<sup><a href="#n16">16</a></sup><sup><a href="#n12">12</a></sup> Tampoco encontramos un estudio nacional que compare a las familias que conocían los deseos de la persona con las que no. Los datos que usamos vienen de otros países. Investigadores chilenos sostienen que muchos posibles donantes nunca llegan a ser identificados en los hospitales, así que la familia es solo una parte de la historia.<sup><a href="#n53">53</a></sup></p>
+
+  <div class="w resto">
+  <section class="parte" id="p5"><details class="cap"><summary><h2>Lo que todavía no sabemos</h2><p>En Chile circulan dos cifras de negativa de las familias, cerca de la mitad y 59%, y no encontramos cómo se calcula cada una.</p></summary><div class="cols">
+    <p>En Chile circulan dos cifras de negativa de las familias, cerca de la mitad y 59%, y no encontramos cómo se calcula cada una.<sup><a href="#n31">31</a></sup><sup><a href="#n29">29</a></sup> Tampoco encontramos un estudio nacional que compare a las familias que conocían los deseos de la persona con las que no. Los datos que usamos vienen de otros países. Investigadores chilenos sostienen que muchos posibles donantes nunca llegan a ser identificados en los hospitales, así que la familia es solo una parte de la historia.<sup><a href="#n53">53</a></sup></p>
     <p>De la donación de sangre no sabemos cuánto le cuesta a una familia conseguir reemplazos, ni si a algunas les cuesta mucho más que a otras. No hay ensayos hechos aquí sobre qué hace volver a un donante. Y de quienes se inscribieron para donar médula, no encontramos cuántos dicen que no cuando los llaman.</p>
     <div class="nosabe"><p>Lo que se sabe alcanza para empezar. La familia responde siempre, y le resulta más fácil si ya conoce la respuesta. La sangre no se puede fabricar, y donarla es seguro. Desde que hay un registro en Chile, más personas encontraron un donante. Las tres cosas dependen de que alguien sano se decida antes de que haya una urgencia.</p></div>
-  </section>
-  <section class="parte profundizar" id="p6">
-    <h2>Para profundizar</h2>
-    <h3 class="sub">Charlas</h3>
+  </div></details></section>
+  <section class="parte profundizar" id="p6"><details class="cap"><summary><h2>Para profundizar</h2><p>Charlas, libros y guías.</p></summary><div class="rec">
+    <div><h3 class="sub">Charlas</h3><div class="recs">
     <div class="recurso"><div class="video"><iframe src="https://www.youtube.com/embed/27DKvJutDms" title="El amor no se muere, se multiplica" loading="lazy" allow="autoplay; fullscreen; encrypted-media" allowfullscreen></iframe></div><p class="tipo">TEDx · 8 min · en español</p><h3><a href="https://www.youtube.com/watch?v=27DKvJutDms">El amor no se muere, se multiplica</a></h3><p class="autor">Sabrina Critzmann, TEDxVicenteLópez</p><p class="r">Una pediatra argentina cuenta la muerte de su hijo y la decisión de donar sus órganos, que llegaron a seis personas. Responde los miedos más comunes. Es un buen punto de partida para hablarlo en la casa, porque muestra la decisión desde el lado de la familia.</p></div>
     <div class="recurso"><div class="video"><iframe src="https://www.youtube.com/embed/iSliUADbFqE" title="La sangre nos conecta" loading="lazy" allow="autoplay; fullscreen; encrypted-media" allowfullscreen></iframe></div><p class="tipo">TEDx · 18 min · en español</p><h3><a href="https://www.youtube.com/watch?v=iSliUADbFqE">La sangre nos conecta</a></h3><p class="autor">Silvina Kuperman, TEDxRíodelaPlata</p><p class="r">Una charla argentina sobre la sangre y las personas que la donan sin que nadie se lo pida. Sirve si solo has donado cuando un pariente lo necesitó y quieres convertirlo en costumbre.</p></div>
     <div class="recurso"><div class="video"><iframe src="https://www.youtube.com/embed/NxDYBc8MvGQ" title="El mayor acto de generosidad" loading="lazy" allow="autoplay; fullscreen; encrypted-media" allowfullscreen></iframe></div><p class="tipo">TEDx · 15 min · en español</p><h3><a href="https://www.youtube.com/watch?v=NxDYBc8MvGQ">El mayor acto de generosidad</a></h3><p class="autor">Fernando Segura, TEDxMalagueta</p><p class="r">Un médico coordinador de trasplantes explica por qué España tiene más donantes que cualquier otro país. Ayuda a entender qué pasa en el hospital desde que se le pregunta a una familia.</p></div>
     <div class="recurso"><div class="video"><iframe src="https://www.youtube.com/embed/Fd2rc6TZ4Zc" title="Dejar huella en otra vida" loading="lazy" allow="autoplay; fullscreen; encrypted-media" allowfullscreen></iframe></div><p class="tipo">Reportaje · 6 min · chileno</p><h3><a href="https://www.youtube.com/watch?v=Fd2rc6TZ4Zc">Dejar huella en otra vida</a></h3><p class="autor">24 Horas, TVN</p><p class="r">Trata de lo simple que puede ser donar células madre. Es corto y sirve para mandárselo a alguien que tiene entre 18 y 55 años y nunca ha oído de este registro.</p></div>
-    <h3 class="sub">Libros</h3>
-    <div class="recurso lectura"><span class="mini tipo-txt" style="background:#2459C4">Anagrama<small>2015</small></span><div><p class="tipo">Novela · Anagrama, 2015</p><h3>Reparar a los vivos</h3><p class="autor">Maylis de Kerangal</p><p class="r">Un joven muere en un accidente, y la novela sigue a sus padres y a los médicos durante las horas en que hay que decidir.<sup><a href="#n54">54</a></sup> Ayuda a entender lo que se le pide a una familia ese día, y por qué alivia conocer la respuesta.</p></div></div>
-    <div class="recurso lectura"><span class="mini tipo-txt" style="background:#B8321D">Zig-Zag<small>2022</small></span><div><p class="tipo">Libro infantil · chileno · Zig-Zag, 2022</p><h3>Se busca corazón</h3><p class="autor">Gabriela Squadritto, ilustrado por Carlos Denis</p><p class="r">Un corazón que trabajó por años en una fábrica queda cesante. El cuento llegó a escuelas de hospitales de todo el país.<sup><a href="#n55">55</a></sup> Sirve para abrir el tema con niños, sin asustarlos.</p></div></div>
-    <h3 class="sub">Guías</h3>
-    <div class="recurso lectura"><a class="mini tipo-txt" style="background:#123F2B" href="https://www.minsal.cl/wp-content/uploads/2026/02/Cuestionario-Pre-Donacion-2021-rev-04.02.26.docx">Minsal<small>2026</small></a><div><p class="tipo">Cuestionario · gratuito · Chile · Word</p><h3><a href="https://www.minsal.cl/wp-content/uploads/2026/02/Cuestionario-Pre-Donacion-2021-rev-04.02.26.docx">Cuestionario predonación</a></h3><p class="autor">Ministerio de Salud</p><p class="r">Son las preguntas que te harán antes de donar sangre. Si lo lees en tu casa, sabrás si puedes ir ahora o tienes que esperar, y te ahorras un viaje.</p></div></div>
-    <div class="recurso lectura"><a class="mini tipo-txt" style="background:#7A4B00" href="https://assets-us-01.kc-usercontent.com/66393403-fecb-0051-f00a-f1291684c1af/6021f86e-b557-45e7-942f-b7df2aacfaf1/DKMS_Manual_Donante_2023_.pdf">DKMS Chile<small>2023</small></a><div><p class="tipo">Manual · gratuito · Chile · PDF</p><h3><a href="https://assets-us-01.kc-usercontent.com/66393403-fecb-0051-f00a-f1291684c1af/6021f86e-b557-45e7-942f-b7df2aacfaf1/DKMS_Manual_Donante_2023_.pdf">Manual del donante</a></h3><p class="autor">Fundación DKMS Chile</p><p class="r">Explica paso a paso las dos formas de donar médula e incluye ideas para conversarlo con la familia. Léelo antes de inscribirte.</p></div></div>
-    <div class="recurso lectura"><a class="mini tipo-txt" style="background:#5B2A6E" href="https://www.minsal.cl/preguntas-frecuentes-sobre-trasplantes/">Minsal<small>2015</small></a><div><p class="tipo">Preguntas y respuestas · gratuitas · Chile</p><h3><a href="https://www.minsal.cl/preguntas-frecuentes-sobre-trasplantes/">Preguntas frecuentes sobre trasplantes</a></h3><p class="autor">Ministerio de Salud</p><p class="r">Responde quién puede donar, qué órganos sirven y qué se le pregunta a la familia. Tiene algunos años, y las cifras de espera ya cambiaron.</p></div></div>
-  </section>
-  <section class="notas" id="notas">
-    <h2>Notas y fuentes</h2>
+    </div></div>
+<div><h3 class="sub">Libros</h3><div class="recs">
+    <div class="recurso"><p class="tipo">Novela · Anagrama, 2015</p><h3>Reparar a los vivos</h3><p class="autor">Maylis de Kerangal</p><p class="r">Un joven muere en un accidente, y la novela sigue a sus padres y a los médicos durante las horas en que hay que decidir.<sup><a href="#n54">54</a></sup> Ayuda a entender lo que se le pide a una familia ese día, y por qué alivia conocer la respuesta.</p></div>
+    <div class="recurso"><p class="tipo">Libro infantil · chileno · Zig-Zag, 2022</p><h3>Se busca corazón</h3><p class="autor">Gabriela Squadritto, ilustrado por Carlos Denis</p><p class="r">Un corazón que trabajó por años en una fábrica queda cesante. El cuento llegó a escuelas de hospitales de todo el país.<sup><a href="#n55">55</a></sup> Sirve para abrir el tema con niños, sin asustarlos.</p></div>
+    </div></div>
+<div><h3 class="sub">Guías</h3><div class="recs">
+    <div class="recurso"><p class="tipo">Cuestionario · gratuito · Chile · Word</p><h3><a href="https://www.minsal.cl/wp-content/uploads/2026/02/Cuestionario-Pre-Donacion-2021-rev-04.02.26.docx">Cuestionario predonación</a></h3><p class="autor">Ministerio de Salud</p><p class="r">Son las preguntas que te harán antes de donar sangre. Si lo lees en tu casa, sabrás si puedes ir ahora o tienes que esperar, y te ahorras un viaje.</p></div>
+    <div class="recurso"><p class="tipo">Manual · gratuito · Chile · PDF</p><h3><a href="https://assets-us-01.kc-usercontent.com/66393403-fecb-0051-f00a-f1291684c1af/6021f86e-b557-45e7-942f-b7df2aacfaf1/DKMS_Manual_Donante_2023_.pdf">Manual del donante</a></h3><p class="autor">Fundación DKMS Chile</p><p class="r">Explica paso a paso las dos formas de donar médula e incluye ideas para conversarlo con la familia. Léelo antes de inscribirte.</p></div>
+    <div class="recurso"><p class="tipo">Preguntas y respuestas · gratuitas · Chile</p><h3><a href="https://www.minsal.cl/preguntas-frecuentes-sobre-trasplantes/">Preguntas frecuentes sobre trasplantes</a></h3><p class="autor">Ministerio de Salud</p><p class="r">Responde quién puede donar, qué órganos sirven y qué se le pregunta a la familia. Tiene algunos años, y las cifras de espera ya cambiaron.</p></div>
+    </div></div>
+  </div></details></section>
+  </div>
+</div>
+
+<nav class="relacionados w" aria-label="Desafíos relacionados"><p>Desafíos relacionados</p><ul><li><a href="duelo.html">Duelo y fin de la vida</a></li><li><a href="ninos-hospitalizados.html">Niños hospitalizados</a></li><li><a href="cuidar-a-quien-cuida.html">Cuidar a quien cuida</a></li><li><a href="redes-de-cuidado.html">Redes de cuidado</a></li><li><a href="soledad.html">Soledad en personas mayores</a></li></ul></nav>
+
+<section class="notas w" id="notas"><details><summary><h2>Notas y fuentes</h2></summary>
     <ol>
-      <li id="n1">Ministerio de Salud, <a href="https://www.minsal.cl/wp-content/uploads/2026/10/ORD-C21-N%C2%B0631-06.05.26-Remite-informe-de-donacion-de-sangre-2023-2025-merged.pdf">Informe de producción de la red asistencial: donaciones altruistas de sangre por servicio de salud, 2023-2025</a> (2026). 306.887 donaciones en 2024 y 314.972 en 2025. Concepción: 18.739 altruistas y 3.338 de reposición; Viña del Mar, Quillota y Petorca: 777 y 10.304.</li>
-      <li id="n2">Ministerio de Salud, <a href="https://www.minsal.cl/wp-content/uploads/2026/09/31-RPE-Donacion-de-sangre-y-terapia-transfusional.pdf">Donación de sangre y terapia transfusional</a>, documento de planificación N° 31 (2026). 18,4 donaciones por mil, calculadas sobre las personas de Fonasa; 121.088 altruistas, de las que 54.500 fueron de donantes nuevos.</li>
-      <li id="n3">Organización Mundial de la Salud, <a href="https://www.who.int/es/news-room/fact-sheets/detail/blood-safety-and-availability">Disponibilidad y seguridad de la sangre a nivel mundial</a> (revisado en diciembre de 2026). Mediana de 28,9 donaciones por mil habitantes en países de ingresos altos.</li>
-      <li id="n4">Ministerio de Salud, <a href="https://www.minsal.cl/donemos-sangre/">Donemos sangre</a> (revisado en diciembre de 2026). Incluye requisitos, mitos y direcciones.</li>
-      <li id="n5">Universidad de Chile, <a href="https://uchile.cl/noticias/241458/hospital-clinico-u-de-chile-llama-a-reforzar-la-donacion-de-sangre">Hospital Clínico U. de Chile llama a reforzar la donación de sangre</a> (16 de junio de 2026).</li>
-      <li id="n6">M. Vásquez y otros, <a href="https://doi.org/10.35366/114941">«Caracterización de donaciones en la Casa del Donante de Sangre del Maule-Chile 2018-2019»</a>, <i>Revista Mexicana de Medicina Transfusional</i> (2024). 76% de las altruistas eran repetidas.</li>
-      <li id="n7">El Ovallino, <a href="https://www.elovallino.cl/campana-busca-reunir-al-menos-80-donantes-de-sangre-para-joven-atropellada/">nota sobre una campaña de donación de sangre en Ovalle</a> (17 de noviembre de 2026).</li>
-      <li id="n8">Hospital Clínico Universidad de Chile, <a href="https://www.redclinica.cl/plantilla/banco-de-sangre/programa-donacion.aspx">Programa de fomento de la donación altruista de sangre</a> (revisado en diciembre de 2026).</li>
-      <li id="n9">Ministerio de Salud, <a href="https://www.minsal.cl/minsal-reporta-602-trasplantes-en-lo-que-va-del-ano-el-mayor-registro-desde-el-2000/">Minsal reporta 602 trasplantes en lo que va del año, el mayor registro desde el 2000</a> (noviembre de 2026).</li>
-      <li id="n10">Ministerio de Salud, <a href="https://www.minsal.cl/minsal-realiza-llamado-a-ser-campeones-de-la-solidaridad-en-el-marco-del-dia-nacional-del-donante-de-organos-y-tejidos/">nota por el Día Nacional del Donante de Órganos y Tejidos</a> (25 de septiembre de 2026).</li>
-      <li id="n11">Asociación de Dializados y Trasplantados de Chile, <a href="https://asodi.cl/2026/08/14/cuentas-de-dialisis-de-sochinefro-tres-anos-de-datos-sobre-la-realidad-renal-en-chile/">Cuentas de diálisis de Sochinefro: tres años de datos sobre la realidad renal en Chile</a> (14 de agosto de 2026).</li>
-      <li id="n12">24 Horas, <a href="https://www.24horas.cl/tendencias/bienestar/pacientes-esperan-hasta-siete-anos-por-un-trasplante-renal-en-chile">Pacientes esperan hasta siete años por un trasplante renal en Chile</a> (5 de junio de 2026), con datos del Instituto de Salud Pública.</li>
-      <li id="n13">Emol, <a href="https://www.emol.com/noticias/Tendencias/2026/09/27/1212470/donacion-organos-en-chile-claves.html">Día Nacional del Donante de Órganos: las claves para entender cómo funciona la donación</a> (27 de septiembre de 2026), con información del Instituto de Salud Pública.</li>
-      <li id="n14">Biblioteca del Congreso Nacional, <a href="https://www.bcn.cl/leychile/navegar?idNorma=30818">Ley 19.451 sobre trasplante y donación de órganos</a> (texto vigente, revisado en diciembre de 2026). Artículos 2 bis, 3, 11 y 15.</li>
-      <li id="n15">Ministerio de Salud, <a href="https://www.minsal.cl/preguntas-frecuentes-sobre-trasplantes/">Preguntas frecuentes sobre trasplantes</a> (2015).</li>
-      <li id="n16">BioBioChile, <a href="https://www.biobiochile.cl/noticias/nacional/chile/2026/09/25/donacion-de-organos-negativa-familiar-sigue-frenando-casi-la-mitad-de-las-potenciales-donaciones.shtml">Donación de órganos: negativa familiar sigue frenando casi la mitad de las potenciales donaciones</a> (25 de septiembre de 2026). Cita a José Luis Rojas, coordinador nacional.</li>
-      <li id="n17">NHS Blood and Transplant, <a href="https://nhsbtdbe.blob.core.windows.net/umbraco-assets-corp/36770/annual-pda-report-1-april-2024-31-march-2025.pdf">Annual Report on the Potential Donor Audit, 1 April 2024 – 31 March 2025</a> (2025). 86,5% cuando la persona había expresado que quería donar, casi siempre en un registro; 48,2% cuando la ley la suponía donante.</li>
-      <li id="n18">ChileAtiende, <a href="https://www.chileatiende.gob.cl/fichas/3451-consulta-de-inscripcion-en-el-registro-nacional-de-no-donantes">Consulta de inscripción en el Registro Nacional de No Donantes</a> (revisado en diciembre de 2026).</li>
-      <li id="n19">ITV Patagonia, <a href="https://www.itvpatagonia.com/noticias/regional/13-05-2026/magallanes-lidera-nuevamente-la-donacion-de-organos-en-chile-con-historica-tasa-nacional/">Magallanes lidera nuevamente la donación de órganos en Chile</a> (13 de mayo de 2026).</li>
-      <li id="n20">Universidad Católica de Temuco, <a href="https://www.uct.cl/actualidad/noticias/charla-magistral-en-la-uct-revela-los-desafios-que-chile-debe-superar-en-donacion-de-organos/">Charla magistral revela los desafíos que Chile debe superar en donación de órganos</a> (septiembre de 2025).</li>
-      <li id="n21">F. Barriga y otros, <a href="https://doi.org/10.3389/fmed.2023.1236506">«5 years DKMS Chile: approach, results and impact of the first unrelated stem cell donor center in Chile»</a>, <i>Frontiers in Medicine</i> (2023). Varios de los autores trabajan con DKMS.</li>
-      <li id="n22">Pauta, <a href="https://www.pauta.cl/tendencias/2026/05/28/dkms-y-metro-lanzan-edicion-especial-de-la-bip-para-visibilizar-el-cancer-de-sangre.html">DKMS y Metro lanzan tarjeta Bip! especial para concientizar sobre el cáncer de sangre</a> (28 de mayo de 2026).</li>
-      <li id="n23">L. Gragert y otros, <a href="https://doi.org/10.1056/NEJMsa1311707">«HLA Match Likelihoods for Hematopoietic Stem-Cell Grafts in the U.S. Registry»</a>, <i>New England Journal of Medicine</i> (2014).</li>
-      <li id="n24">DKMS Chile, <a href="https://www.dkms.cl/preguntas-frecuentes/como-se-donan-las-celulas-madre-sanguineas">¿Cómo se donan las células madre sanguíneas?</a> (revisado en diciembre de 2026).</li>
-      <li id="n25">L. Siminoff y otros, <a href="https://doi.org/10.1001/jama.286.1.71">«Factors Influencing Families’ Consent for Donation of Solid Organs for Transplantation»</a>, <i>JAMA</i> (2001).</li>
-      <li id="n26">J. M. Martínez y otros, <a href="https://doi.org/10.1016/S0277-9536(00)00345-2">«Organ donation and family decision-making within the Spanish donation system»</a>, <i>Social Science &amp; Medicine</i> (2001). 68 casos.</li>
-      <li id="n27">Ministerio de Salud, <a href="https://www.minsal.cl/dona-sangre/lugares-y-horarios-para-donar-sangre/">Lugares y horarios para donar sangre</a> (revisado en diciembre de 2026).</li>
-      <li id="n28">G. Godin y otros, <a href="https://doi.org/10.1016/j.tmrv.2011.10.001">«Efficacy of Interventions Promoting Blood Donation: A Systematic Review»</a>, <i>Transfusion Medicine Reviews</i> (2012).</li>
-      <li id="n29">A. Bruhin y otros, <a href="https://doi.org/10.1016/j.jhealeco.2019.102244">«Spillovers of prosocial motivation: Evidence from an intervention study on blood donors»</a>, <i>Journal of Health Economics</i> (2020). Entre 41% y 46%.</li>
-      <li id="n30">E. Di Angelantonio y otros, <a href="https://doi.org/10.1016/S0140-6736(17)31928-1">«Efficiency and safety of varying the frequency of whole blood donation (INTERVAL)»</a>, <i>The Lancet</i> (2017). Plazos habituales: 12 semanas en hombres y 16 en mujeres.</li>
-      <li id="n31">Emol, <a href="https://www.emol.com/noticias/Nacional/2026/03/09/1193746/gemelo-genetico-familia-trasplante-celulas.html">nota sobre la búsqueda de un donante de células madre</a> (9 de marzo de 2026), con datos de DKMS.</li>
-      <li id="n32">C. Anthias y otros, <a href="https://doi.org/10.1016/j.bbmt.2019.10.012">«Role of Race/Ethnicity in Donor Decisions about Unrelated Hematopoietic Progenitor Cell Donation»</a>, <i>Biology of Blood and Marrow Transplantation</i> (2020).</li>
-      <li id="n33">DKMS Chile, <a href="https://www.dkms.cl/ser-donante/buscando-la-compatibilidad-perfecta/requisitos-para-registrarte">Requisitos para registrarte</a> (revisado en diciembre de 2026).</li>
-      <li id="n34">DKMS Chile, <a href="https://www.dkms.cl/preguntas-frecuentes">Preguntas frecuentes</a> (revisado en diciembre de 2026).</li>
-      <li id="n35">M. Pulsipher y otros, <a href="https://doi.org/10.1182/blood-2008-08-175323">«Adverse events among 2408 unrelated donors of peripheral blood stem cells»</a>, <i>Blood</i> (2009). El 0,6% tuvo un efecto grave e inesperado.</li>
+      <li id="n1">Emol, <a href="https://www.emol.com/noticias/Tendencias/2026/09/27/1212470/donacion-organos-en-chile-claves.html">Día Nacional del Donante de Órganos: las claves para entender cómo funciona la donación</a> (27 de septiembre de 2026), con información del Instituto de Salud Pública.</li>
+      <li id="n2">NHS Blood and Transplant, <a href="https://nhsbtdbe.blob.core.windows.net/umbraco-assets-corp/36770/annual-pda-report-1-april-2024-31-march-2025.pdf">Annual Report on the Potential Donor Audit, 1 April 2024 – 31 March 2025</a> (2025). 86,5% cuando la persona había expresado que quería donar, casi siempre en un registro; 48,2% cuando la ley la suponía donante.</li>
+      <li id="n3">L. Siminoff y otros, <a href="https://doi.org/10.1001/jama.286.1.71">«Factors Influencing Families’ Consent for Donation of Solid Organs for Transplantation»</a>, <i>JAMA</i> (2001).</li>
+      <li id="n4">J. M. Martínez y otros, <a href="https://doi.org/10.1016/S0277-9536(00)00345-2">«Organ donation and family decision-making within the Spanish donation system»</a>, <i>Social Science &amp; Medicine</i> (2001). 68 casos.</li>
+      <li id="n5">ChileAtiende, <a href="https://www.chileatiende.gob.cl/fichas/3451-consulta-de-inscripcion-en-el-registro-nacional-de-no-donantes">Consulta de inscripción en el Registro Nacional de No Donantes</a> (revisado en diciembre de 2026).</li>
+      <li id="n6">Biblioteca del Congreso Nacional, <a href="https://www.bcn.cl/leychile/navegar?idNorma=30818">Ley 19.451 sobre trasplante y donación de órganos</a> (texto vigente, revisado en diciembre de 2026). Artículos 2 bis, 3, 11 y 15.</li>
+      <li id="n7">Ministerio de Salud, <a href="https://www.minsal.cl/donemos-sangre/">Donemos sangre</a> (revisado en diciembre de 2026). Incluye requisitos, mitos y direcciones.</li>
+      <li id="n8">Organización Mundial de la Salud, <a href="https://www.who.int/es/news-room/fact-sheets/detail/blood-safety-and-availability">Disponibilidad y seguridad de la sangre a nivel mundial</a> (revisado en diciembre de 2026). Mediana de 28,9 donaciones por mil habitantes en países de ingresos altos.</li>
+      <li id="n9">Ministerio de Salud, <a href="https://www.minsal.cl/wp-content/uploads/2026/09/31-RPE-Donacion-de-sangre-y-terapia-transfusional.pdf">Donación de sangre y terapia transfusional</a>, documento de planificación N° 31 (2026). 18,4 donaciones por mil, calculadas sobre las personas de Fonasa; 121.088 altruistas, de las que 54.500 fueron de donantes nuevos.</li>
+      <li id="n10">Ministerio de Salud, <a href="https://www.minsal.cl/dona-sangre/lugares-y-horarios-para-donar-sangre/">Lugares y horarios para donar sangre</a> (revisado en diciembre de 2026).</li>
+      <li id="n11">G. Godin y otros, <a href="https://doi.org/10.1016/j.tmrv.2011.10.001">«Efficacy of Interventions Promoting Blood Donation: A Systematic Review»</a>, <i>Transfusion Medicine Reviews</i> (2012).</li>
+      <li id="n12">A. Bruhin y otros, <a href="https://doi.org/10.1016/j.jhealeco.2019.102244">«Spillovers of prosocial motivation: Evidence from an intervention study on blood donors»</a>, <i>Journal of Health Economics</i> (2020). Entre 41% y 46%.</li>
+      <li id="n13">Universidad de Chile, <a href="https://uchile.cl/noticias/241458/hospital-clinico-u-de-chile-llama-a-reforzar-la-donacion-de-sangre">Hospital Clínico U. de Chile llama a reforzar la donación de sangre</a> (16 de junio de 2026).</li>
+      <li id="n14">E. Di Angelantonio y otros, <a href="https://doi.org/10.1016/S0140-6736(17)31928-1">«Efficiency and safety of varying the frequency of whole blood donation (INTERVAL)»</a>, <i>The Lancet</i> (2017). Plazos habituales: 12 semanas en hombres y 16 en mujeres.</li>
+      <li id="n15">F. Barriga y otros, <a href="https://doi.org/10.3389/fmed.2023.1236506">«5 years DKMS Chile: approach, results and impact of the first unrelated stem cell donor center in Chile»</a>, <i>Frontiers in Medicine</i> (2023). Varios de los autores trabajan con DKMS.</li>
+      <li id="n16">Emol, <a href="https://www.emol.com/noticias/Nacional/2026/03/09/1193746/gemelo-genetico-familia-trasplante-celulas.html">nota sobre la búsqueda de un donante de células madre</a> (9 de marzo de 2026), con datos de DKMS.</li>
+      <li id="n17">C. Anthias y otros, <a href="https://doi.org/10.1016/j.bbmt.2019.10.012">«Role of Race/Ethnicity in Donor Decisions about Unrelated Hematopoietic Progenitor Cell Donation»</a>, <i>Biology of Blood and Marrow Transplantation</i> (2020).</li>
+      <li id="n18">DKMS Chile, <a href="https://www.dkms.cl/ser-donante/buscando-la-compatibilidad-perfecta/requisitos-para-registrarte">Requisitos para registrarte</a> (revisado en diciembre de 2026).</li>
+      <li id="n19">DKMS Chile, <a href="https://www.dkms.cl/preguntas-frecuentes">Preguntas frecuentes</a> (revisado en diciembre de 2026).</li>
+      <li id="n20">DKMS Chile, <a href="https://www.dkms.cl/preguntas-frecuentes/como-se-donan-las-celulas-madre-sanguineas">¿Cómo se donan las células madre sanguíneas?</a> (revisado en diciembre de 2026).</li>
+      <li id="n21">M. Pulsipher y otros, <a href="https://doi.org/10.1182/blood-2008-08-175323">«Adverse events among 2408 unrelated donors of peripheral blood stem cells»</a>, <i>Blood</i> (2009). El 0,6% tuvo un efecto grave e inesperado.</li>
+      <li id="n22">Ministerio de Salud, <a href="https://www.minsal.cl/wp-content/uploads/2026/10/ORD-C21-N%C2%B0631-06.05.26-Remite-informe-de-donacion-de-sangre-2023-2025-merged.pdf">Informe de producción de la red asistencial: donaciones altruistas de sangre por servicio de salud, 2023-2025</a> (2026). 306.887 donaciones en 2024 y 314.972 en 2025. Concepción: 18.739 altruistas y 3.338 de reposición; Viña del Mar, Quillota y Petorca: 777 y 10.304.</li>
+      <li id="n23">M. Vásquez y otros, <a href="https://doi.org/10.35366/114941">«Caracterización de donaciones en la Casa del Donante de Sangre del Maule-Chile 2018-2019»</a>, <i>Revista Mexicana de Medicina Transfusional</i> (2024). 76% de las altruistas eran repetidas.</li>
+      <li id="n24">El Ovallino, <a href="https://www.elovallino.cl/campana-busca-reunir-al-menos-80-donantes-de-sangre-para-joven-atropellada/">nota sobre una campaña de donación de sangre en Ovalle</a> (17 de noviembre de 2026).</li>
+      <li id="n25">Hospital Clínico Universidad de Chile, <a href="https://www.redclinica.cl/plantilla/banco-de-sangre/programa-donacion.aspx">Programa de fomento de la donación altruista de sangre</a> (revisado en diciembre de 2026).</li>
+      <li id="n26">Ministerio de Salud, <a href="https://www.minsal.cl/minsal-reporta-602-trasplantes-en-lo-que-va-del-ano-el-mayor-registro-desde-el-2000/">Minsal reporta 602 trasplantes en lo que va del año, el mayor registro desde el 2000</a> (noviembre de 2026).</li>
+      <li id="n27">Ministerio de Salud, <a href="https://www.minsal.cl/minsal-realiza-llamado-a-ser-campeones-de-la-solidaridad-en-el-marco-del-dia-nacional-del-donante-de-organos-y-tejidos/">nota por el Día Nacional del Donante de Órganos y Tejidos</a> (25 de septiembre de 2026).</li>
+      <li id="n28">Asociación de Dializados y Trasplantados de Chile, <a href="https://asodi.cl/2026/08/14/cuentas-de-dialisis-de-sochinefro-tres-anos-de-datos-sobre-la-realidad-renal-en-chile/">Cuentas de diálisis de Sochinefro: tres años de datos sobre la realidad renal en Chile</a> (14 de agosto de 2026).</li>
+      <li id="n29">24 Horas, <a href="https://www.24horas.cl/tendencias/bienestar/pacientes-esperan-hasta-siete-anos-por-un-trasplante-renal-en-chile">Pacientes esperan hasta siete años por un trasplante renal en Chile</a> (5 de junio de 2026), con datos del Instituto de Salud Pública.</li>
+      <li id="n30">Ministerio de Salud, <a href="https://www.minsal.cl/preguntas-frecuentes-sobre-trasplantes/">Preguntas frecuentes sobre trasplantes</a> (2015).</li>
+      <li id="n31">BioBioChile, <a href="https://www.biobiochile.cl/noticias/nacional/chile/2026/09/25/donacion-de-organos-negativa-familiar-sigue-frenando-casi-la-mitad-de-las-potenciales-donaciones.shtml">Donación de órganos: negativa familiar sigue frenando casi la mitad de las potenciales donaciones</a> (25 de septiembre de 2026). Cita a José Luis Rojas, coordinador nacional.</li>
+      <li id="n32">ITV Patagonia, <a href="https://www.itvpatagonia.com/noticias/regional/13-05-2026/magallanes-lidera-nuevamente-la-donacion-de-organos-en-chile-con-historica-tasa-nacional/">Magallanes lidera nuevamente la donación de órganos en Chile</a> (13 de mayo de 2026).</li>
+      <li id="n33">Universidad Católica de Temuco, <a href="https://www.uct.cl/actualidad/noticias/charla-magistral-en-la-uct-revela-los-desafios-que-chile-debe-superar-en-donacion-de-organos/">Charla magistral revela los desafíos que Chile debe superar en donación de órganos</a> (septiembre de 2025).</li>
+      <li id="n34">Pauta, <a href="https://www.pauta.cl/tendencias/2026/05/28/dkms-y-metro-lanzan-edicion-especial-de-la-bip-para-visibilizar-el-cancer-de-sangre.html">DKMS y Metro lanzan tarjeta Bip! especial para concientizar sobre el cáncer de sangre</a> (28 de mayo de 2026).</li>
+      <li id="n35">L. Gragert y otros, <a href="https://doi.org/10.1056/NEJMsa1311707">«HLA Match Likelihoods for Hematopoietic Stem-Cell Grafts in the U.S. Registry»</a>, <i>New England Journal of Medicine</i> (2014).</li>
       <li id="n36">J. Domínguez y J. L. Rojas, <a href="https://doi.org/10.1016/j.transproceed.2013.01.008">«Presumed Consent Legislation Failed to Improve Organ Donation in Chile»</a>, <i>Transplantation Proceedings</i> (2013). Promedio de 8,31 entre 2000 y 2009, y de 5,95 en 2010 y 2011.</li>
       <li id="n37">M. Dallacker y otros, <a href="https://doi.org/10.1016/j.puhe.2024.08.009">«Opt-out defaults do not increase organ donation rates»</a>, <i>Public Health</i> (2024).</li>
       <li id="n38">C. Marck y otros, <a href="https://doi.org/10.1111/imj.12628">«Factors relating to consent for organ donation: prospective data on potential organ donors»</a>, <i>Internal Medicine Journal</i> (2015). 123 casos.</li>
@@ -380,75 +252,10 @@ blockquote footer{font:500 14px/1.45 var(--f-ui); color:var(--gris)}
       <li id="n54">Casa del Libro, <a href="https://www.casadellibro.com/libro-reparar-a-los-vivos/9788433978097/4722787">ficha de «Reparar a los vivos»</a>.</li>
       <li id="n55">Ministerio de Salud, <a href="https://www.minsal.cl/ministra-yarza-refuerza-llamado-a-la-donacion-de-organos-y-tejidos/">nota sobre la entrega del libro «Se busca corazón» a escuelas hospitalarias</a> (2022).</li>
     </ol>
-  </section>
-</div>
+</details></section>
 </main>
 
-
-<style id="guia-css">
-.guia{position:fixed; z-index:20; font-family:var(--f-ui); opacity:0; pointer-events:none; transition:opacity .2s}
-.guia.ver{opacity:1; pointer-events:auto}
-.guia ol{list-style:none; margin:0; padding:0}
-.guia a{display:flex; gap:10px; align-items:baseline; text-decoration:none; color:var(--gris); font:500 14px/1.3 var(--f-ui); padding:7px 0 7px 14px; border-left:3px solid var(--linea)}
-.guia a b{font:400 16px/1 'Anton',Impact,sans-serif; color:inherit; min-width:.8em}
-.guia a:hover{color:var(--negro)}
-.guia a.activo{color:var(--negro); font-weight:700; border-left-color:var(--coral)}
-.guia a.activo b{color:var(--coral)}
-.guia .g-tit{font:italic 400 15px/1.2 var(--f-texto); color:var(--gris); margin:0 0 10px}
-.guia-fila{display:none}
-@media (min-width:1180px){
-  .guia{top:110px; left:max(24px, calc(50% - 340px - 250px)); width:210px; background:var(--crema); padding:16px 16px 12px; border:1px solid var(--linea)}
-}
-@media (max-width:1179px){
-  .guia{top:var(--guia-top,0px); left:0; right:0; background:var(--crema); border-bottom:1px solid var(--linea); box-shadow:0 2px 10px rgba(0,0,0,.06)}
-  .guia .g-tit{display:none}
-  .cab{padding-top:calc(clamp(48px,7vw,96px) + 52px)}
-  .guia-fila{display:flex; align-items:center; gap:4px; padding:0 8px 0 18px; height:52px}
-  .guia-btn{display:flex; align-items:center; gap:10px; flex:1; min-width:0; background:none; border:0; padding:0; font:700 15px/1.2 var(--f-ui); color:var(--negro); text-align:left; cursor:pointer}
-  .guia-btn b{font:400 20px/1 'Anton',Impact,sans-serif; color:var(--coral)}
-  .guia-btn span{overflow:hidden; text-overflow:ellipsis; white-space:nowrap}
-  .guia-btn i{font-style:normal; color:var(--gris); margin-left:auto; transition:transform .2s}
-  .guia.abierta .guia-btn i{transform:rotate(180deg)}
-  .guia-flecha{flex:none; width:40px; height:40px; border:0; background:none; font:700 20px/1 var(--f-ui); color:var(--negro); cursor:pointer}
-  .guia-flecha:disabled{color:var(--linea); cursor:default}
-  .guia ol{display:none; padding:4px 18px 14px}
-  .guia.abierta ol{display:block}
-}
-.parte{scroll-margin-top:72px}
-@media (prefers-reduced-motion:reduce){.guia{transition:none}}
-</style>
-<script>
-(function(){
-  var links=[].slice.call(document.querySelectorAll('.indice ol a'));
-  if(!links.length) return;
-  var items=links.map(function(a,i){return {id:a.getAttribute('href').slice(1), txt:a.textContent, n:i+1}});
-  var nav=document.createElement('nav'); nav.className='guia'; nav.setAttribute('aria-label','Capítulos de este desafío');
-  nav.innerHTML='<div class="guia-fila"><button class="guia-flecha" data-d="-1" aria-label="Capítulo anterior">‹</button><button class="guia-btn" aria-expanded="false"><b></b><span></span><i>▾</i></button><button class="guia-flecha" data-d="1" aria-label="Capítulo siguiente">›</button></div><p class="g-tit">En este desafío</p><ol>'+
-    items.map(function(it){return '<li><a href="#'+it.id+'"><b>'+it.n+'</b>'+it.txt+'</a></li>'}).join('')+'</ol>';
-  document.body.appendChild(nav);
-  var as=[].slice.call(nav.querySelectorAll('ol a')), btn=nav.querySelector('.guia-btn'), actual=0;
-  function ir(i){var el=document.getElementById(items[i].id); if(el) el.scrollIntoView({behavior: matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'}); nav.classList.remove('abierta'); btn.setAttribute('aria-expanded','false');}
-  as.forEach(function(a,i){a.addEventListener('click',function(e){e.preventDefault(); ir(i);})});
-  btn.addEventListener('click',function(){var ab=nav.classList.toggle('abierta'); btn.setAttribute('aria-expanded',ab)});
-  [].forEach.call(nav.querySelectorAll('.guia-flecha'),function(f){f.addEventListener('click',function(){var j=actual+ +f.dataset.d; if(j>=0&&j<items.length) ir(j);})});
-  var indice=document.querySelector('.indice');
-  function marcar(){
-    var y=innerHeight*0.3, k=0;
-    items.forEach(function(it,i){var el=document.getElementById(it.id); if(el && el.getBoundingClientRect().top<=y) k=i;});
-    actual=k;
-    as.forEach(function(a,i){a.classList.toggle('activo',i===k); if(i===k) a.setAttribute('aria-current','true'); else a.removeAttribute('aria-current');});
-    btn.querySelector('b').textContent=items[k].n; btn.querySelector('span').textContent=items[k].txt;
-    var fl=nav.querySelectorAll('.guia-flecha'); fl[0].disabled=k===0; fl[1].disabled=k===items.length-1;
-    var r=indice.getBoundingClientRect(); var notas=document.getElementById('notas');
-    var fin=notas && notas.getBoundingClientRect().top<innerHeight*0.5;
-    var mg=document.querySelector('.migas'); nav.style.setProperty('--guia-top', (mg ? Math.max(0, Math.round(mg.getBoundingClientRect().bottom)) : 0)+'px');
-    var movil=matchMedia('(max-width:1179px)').matches; /* en móvil la barra se ve desde el inicio */
-    nav.classList.toggle('ver', (movil || r.bottom<0) && !fin);
-    if(!nav.classList.contains('ver')) nav.classList.remove('abierta');
-  }
-  addEventListener('scroll',marcar,{passive:true}); addEventListener('resize',marcar); marcar();
-})();
-</script>
+<script src="../js/desafio.js?v=1"></script>
 <script src="../js/datos/areas.js?v=46"></script>
 <script src="../js/menu.js?v=5" data-base="../"></script>
 </body>

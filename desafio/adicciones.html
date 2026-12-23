@@ -7,268 +7,77 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@500;600;700;800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
-<style>
-:root{--coral:#F0503A; --oscuro:#123F2B; --negro:#151515; --crema:#FBF6EC; --lila:#B8A4F2; --helecho:#70B865; --gris:#5b5750; --coral-txt:#B8321D; --linea:#e4dccb;
-  --f-ui:'Archivo',system-ui,sans-serif; --f-texto:'Source Serif 4',Georgia,serif}
-*{box-sizing:border-box}
-body{margin:0; background:var(--crema); color:var(--negro); font:400 20px/1.65 var(--f-texto); -webkit-font-smoothing:antialiased}
-a{color:inherit}
-.barra{display:flex; align-items:center; justify-content:space-between; padding:18px clamp(20px,4vw,48px); border-bottom:1px solid var(--linea)}
-.marca{font:400 24px/1 'Anton',sans-serif; color:var(--coral); letter-spacing:.02em; text-transform:uppercase; text-decoration:none}
-.nav{display:flex; gap:24px; font:600 15px/1 var(--f-ui)}
-.nav a{text-decoration:none}
-.col{max-width:680px; margin:0 auto; padding:0 22px}
-.cab{padding-top:clamp(48px,7vw,96px); padding-bottom:36px}
-.ruta{font:600 14px/1.4 var(--f-ui); color:var(--gris); margin:0 0 22px}
-.ruta a{text-decoration:none; color:var(--oscuro)}
-h1{font:800 clamp(38px,5.2vw,60px)/1.05 var(--f-ui); letter-spacing:-.025em; margin:0 0 26px; text-wrap:balance}
-.ir{margin:4px 0 14px}
-.ir a{display:inline-flex; align-items:center; gap:18px; padding:10px 10px 10px 24px; background:var(--coral); color:var(--negro); border-radius:999px; text-decoration:none; transition:transform .25s cubic-bezier(.16,1,.3,1), background .2s}
-.ir-txt{display:flex; flex-direction:column; line-height:1.15}
-.ir-txt em{font:italic 400 17px/1.15 var(--f-texto)}
-.ir-txt b{font:800 19px/1.15 var(--f-ui); letter-spacing:-.01em}
-.ir-flecha{display:grid; place-items:center; width:46px; height:46px; border-radius:50%; background:var(--negro); color:#fff; flex:none; transition:transform .25s cubic-bezier(.16,1,.3,1)}
-.ir-flecha svg{width:20px; height:20px; fill:none; stroke:currentColor; stroke-width:2.2; stroke-linecap:round; stroke-linejoin:round}
-.ir a:hover{transform:translateY(-2px); background:#F26A55}
-.ir a:hover .ir-flecha{transform:translateY(3px)}
-.ir a:focus-visible{outline:3px solid var(--negro); outline-offset:3px}
-@media (prefers-reduced-motion:reduce){.ir a,.ir-flecha{transition:none}}
-.entrada{font:400 clamp(21px,2vw,24px)/1.5 var(--f-texto); color:#2b2824; margin:0 0 28px}
-.meta{font:500 14px/1.5 var(--f-ui); color:var(--gris); margin:0; padding-top:18px; border-top:1px solid var(--linea)}
-figure.foto{margin:0 auto 12px; max-width:1100px; padding:0 22px}
-figure.foto img{width:100%; aspect-ratio:16/8; object-fit:cover; display:block}
-figure.foto figcaption{font:500 14px/1.5 var(--f-ui); color:var(--gris); margin-top:10px}
-.indice{margin:56px 0 8px; padding:22px 0; border-top:2px solid var(--negro); border-bottom:1px solid var(--linea); font:600 16px/1.5 var(--f-ui)}
-.indice p{margin:0 0 10px; font:italic 400 18px/1.2 var(--f-texto); color:var(--gris)}
-.indice ol{margin:0; padding-left:22px}
-.indice a{text-decoration:none}
-.indice a:hover{text-decoration:underline}
-section.parte{padding-top:64px}
-h2{font:700 clamp(27px,3vw,34px)/1.15 var(--f-ui); letter-spacing:-.02em; margin:0 0 22px; text-wrap:balance}
-h2:has(.n){display:flex; align-items:center; gap:.42em; font-size:clamp(30px,3.6vw,42px); line-height:1.08}
-h2 .n{flex:none; font:400 1.5em/1 'Anton',Impact,sans-serif; color:var(--coral); letter-spacing:0; padding-right:.36em; border-right:3px solid currentColor}
-h3{font:700 21px/1.3 var(--f-ui); letter-spacing:-.01em; margin:40px 0 10px}
-p{margin:0 0 22px}
-sup a{font:700 12px/1 var(--f-ui); color:var(--coral-txt); text-decoration:none; padding:0 1px}
-.grafico{margin:34px 0 34px; padding:24px 0; border-top:1px solid var(--linea); border-bottom:1px solid var(--linea)}
-.grafico h3{font:700 16px/1.35 var(--f-ui); margin:0 0 18px}
-.barras{display:grid; grid-template-columns:repeat(4,1fr); gap:18px; align-items:end; height:210px}
-.barras div{display:flex; flex-direction:column; justify-content:flex-end; height:calc(100% - 78px)}
-.barras span{display:block; flex:none; background:var(--coral); opacity:.45}
-.barras div:last-child span{opacity:1}
-.barras.tres{grid-template-columns:repeat(3,1fr); max-width:560px}
-.barras.dos{grid-template-columns:repeat(2,1fr); max-width:460px}
-.barras b{font:700 26px/1 var(--f-ui); margin-bottom:8px}
-.barras i{font:500 14px/1.25 var(--f-ui); font-style:normal; color:var(--gris); margin-top:8px; height:2.5em; flex:none}
-.grafico small{display:block; font:500 13px/1.45 var(--f-ui); color:var(--gris); margin-top:16px}
-blockquote{margin:40px 0; padding:0 0 0 24px; border-left:3px solid var(--coral)}
-blockquote p{font:400 italic 24px/1.45 var(--f-texto); margin:0 0 12px}
-blockquote footer{font:500 14px/1.45 var(--f-ui); color:var(--gris)}
-.tuyo{background:var(--oscuro); color:#fff; margin-top:72px; padding:clamp(56px,7vw,88px) 0}
-.tuyo h2 .n{color:var(--helecho)}
-.tuyo p{color:#eef2ee}
-.tuyo blockquote{border-left-color:var(--helecho)}
-.tuyo blockquote p{color:#fff}
-.tuyo blockquote footer{color:#fff}
-.tuyo sup a{color:var(--helecho)}
-.preguntas{list-style:none; margin:40px 0 0; padding:0; border-top:1px solid rgba(255,255,255,.2)}
-.preguntas li{font:600 clamp(22px,2.4vw,27px)/1.35 var(--f-ui); letter-spacing:-.01em; padding:22px 0; border-bottom:1px solid rgba(255,255,255,.2)}
-.circulos{margin-top:8px}
-.circulos{position:relative}
-.circulos{--col:64px}
-.circulo{position:relative; display:grid; grid-template-columns:var(--col) 1fr; column-gap:22px; padding:0 0 40px}
-.circulo>*{grid-column:2}
-.circulo::before{content:""; grid-column:1; grid-row:1 / span 9; justify-self:center; align-self:start; margin-top:2px; width:var(--d,16px); height:var(--d,16px); border-radius:50%; border:2px solid var(--coral); background:var(--crema); position:relative; z-index:1}
-.circulo:not(:last-child)::after{content:""; position:absolute; left:calc(var(--col) / 2 - 1px); top:calc(var(--d,16px) + 4px); bottom:0; width:2px; background:var(--linea)}
-.circulo:nth-child(1){--d:14px}.circulo:nth-child(2){--d:22px}.circulo:nth-child(3){--d:30px}.circulo:nth-child(4){--d:38px}.circulo:nth-child(5){--d:46px}.circulo:nth-child(6){--d:54px}.circulo:nth-child(n+7){--d:60px}
-.circulo:last-child::before{background:var(--coral)}
-@media (max-width:600px){.circulos{--col:40px}.circulo{column-gap:12px}.circulo:nth-child(n+4){--d:34px}}
-.circulo .donde{font:italic 400 18px/1.2 var(--f-texto); color:var(--coral-txt); margin:0 0 6px}
-.circulo h3{margin:0 0 10px; font-size:24px}
-.circulo p:last-child{margin-bottom:0}
-.org{display:flex; gap:10px; flex-wrap:wrap; margin-top:16px}
-.org a{font:600 15px/1 var(--f-ui); border:1.5px solid var(--negro); border-radius:999px; padding:10px 16px; text-decoration:none}
-.nosabe{background:#f3ecdd; padding:30px 28px; margin-top:28px}
-.nosabe p:last-child{margin:0}
-.profundizar{margin-top:72px}
-.profundizar h3.sub{font:italic 400 22px/1.2 var(--f-texto); color:var(--negro); margin:44px 0 4px; padding-bottom:10px; border-bottom:1px solid var(--linea)}
-.recurso{padding:24px 0; border-bottom:1px solid var(--linea)}
-.recurso:first-of-type{border-top:2px solid var(--negro)}
-.recurso .tipo{font:600 14px/1.4 var(--f-ui); color:var(--gris); margin:0 0 6px}
-.recurso h3{font:700 20px/1.3 var(--f-ui); letter-spacing:-.01em; margin:0 0 4px}
-.recurso h3 a{text-decoration:none} .recurso h3 a:hover{text-decoration:underline}
-.recurso .autor{font:500 15px/1.4 var(--f-ui); margin:0 0 10px}
-.recurso p.r{font-size:18px; margin:0}
-.orgs{margin-top:20px; display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px}
-.orgs a{display:flex; flex-direction:column; gap:12px; padding:22px 22px 20px; background:#fff; border:1px solid var(--linea); border-top:3px solid var(--oscuro); text-decoration:none; color:inherit; transition:border-color .2s}
-.orgs img{width:48px; height:48px; border-radius:50%; background:#fff; border:1px solid var(--linea); padding:9px; flex:none}
-.orgs a>div{display:flex; flex-direction:column; flex:1}
-.orgs h3{font:700 19px/1.25 var(--f-ui); margin:0 0 6px}
-.orgs p{font-size:17px; line-height:1.45; margin:0 0 14px; flex:1}
-.orgs span{font:600 14px/1 var(--f-ui); color:var(--coral-txt)}
-.orgs a:hover{border-top-color:var(--coral)}
-.orgs a:hover h4{text-decoration:underline}
-.orgs a:focus-visible{outline:3px solid var(--coral); outline-offset:2px}
-@media (max-width:560px){.orgs{grid-template-columns:1fr}}
-.buscar-orgs{display:flex; align-items:center; justify-content:space-between; gap:18px; margin-top:16px; padding:22px 24px; background:var(--oscuro); color:#fff; text-decoration:none}
-.buscar-orgs b{display:block; font:700 20px/1.25 var(--f-ui); margin-bottom:4px}
-.buscar-orgs span{display:block; font:500 16px/1.4 var(--f-ui); color:#d9e6dc}
-.buscar-orgs i{font:700 26px/1 var(--f-ui); font-style:normal; flex:none}
-.buscar-orgs:hover b{text-decoration:underline}
-.buscar-orgs:focus-visible{outline:3px solid var(--coral); outline-offset:2px}
-
-.video{position:relative; aspect-ratio:16/9; background:#000; margin:0 0 16px}
-.video iframe{position:absolute; inset:0; width:100%; height:100%; border:0}
-.recurso.lectura{display:flex; gap:20px; align-items:flex-start}
-.mini{flex:none; width:120px; height:90px; object-fit:cover; border:1px solid var(--linea); background:#fff; display:block}
-.mini.tipo-txt{display:flex; flex-direction:column; justify-content:space-between; padding:10px; font:700 13px/1.2 var(--f-ui); color:#fff; text-decoration:none}
-.mini.tipo-txt small{font:600 11px/1.2 var(--f-ui); opacity:.85}
-@media (max-width:640px){.mini{width:88px; height:68px}}
-.ayuda{font:500 16px/1.5 var(--f-ui); border-top:2px solid var(--negro); padding-top:20px; margin-top:64px}
-.ayuda b{font-weight:700}
-.ayuda p{margin:0 0 8px}
-.notas{font:400 15px/1.55 var(--f-ui); color:#3a3631; margin-top:56px; padding:28px 0 96px; border-top:1px solid var(--linea)}
-.notas h2{font-size:20px; margin-bottom:16px}
-.notas ol{padding-left:22px; margin:0}
-.notas li{margin-bottom:8px}
-@media (max-width:640px){body{font-size:18px} .nav{gap:16px; font-size:14px} .nav .nb{display:none} .barra{flex-wrap:wrap; row-gap:12px} .nav{width:100%; justify-content:space-between} figure.foto{padding:0} figure.foto figcaption{padding:0 22px} .barras{height:180px; margin-bottom:40px}}
-
-.relacionados{margin:56px 0 0; padding:22px 0 18px; border-top:2px solid var(--negro)}
-.relacionados+.indice{margin-top:28px}
-.relacionados p{margin:0 0 10px; font:italic 400 18px/1.2 var(--f-texto); color:var(--gris)}
-.relacionados ul{list-style:none; margin:0; padding:0; columns:2; column-gap:28px}
-.relacionados li{font:600 16px/1.35 var(--f-ui); padding:5px 0; break-inside:avoid}
-.relacionados a{text-decoration:none}
-.relacionados a:hover{text-decoration:underline}
-.relacionados small{font:500 13px/1 var(--f-ui); color:var(--gris)}
-@media (max-width:560px){.relacionados ul{columns:1}}
-.migas{position:sticky; top:0; z-index:40; background:rgba(251,246,236,.95); -webkit-backdrop-filter:blur(10px); backdrop-filter:blur(10px); border-bottom:1px solid var(--linea); padding:11px clamp(20px,4vw,48px)}
-.migas ol{list-style:none; margin:0; padding:0; display:flex; align-items:center; gap:8px; font:600 14px/1.3 var(--f-ui); color:var(--gris); white-space:nowrap; overflow:hidden}
-.migas li{display:flex; align-items:center; gap:8px; min-width:0}
-.migas li:not([aria-current]){flex:none}
-.migas li+li::before{content:"›"; color:var(--coral); font-weight:700}
-.migas a{color:var(--gris); text-decoration:none}
-.migas a:hover{color:var(--negro); text-decoration:underline; text-underline-offset:3px}
-.migas [aria-current]{color:var(--negro); overflow:hidden; text-overflow:ellipsis}
-.migas [aria-current] span{overflow:hidden; text-overflow:ellipsis}
-.circulo{scroll-margin-top:64px}
-.nav a{white-space:nowrap}
-@media (max-width:760px){.nav{overflow-x:auto; scrollbar-width:none; gap:18px}.nav::-webkit-scrollbar{display:none}}
-.puerta{margin:30px 0 34px; padding:20px 22px; background:#f3ecdd; border-left:4px solid var(--coral)}
-.puerta p{font:500 17px/1.5 var(--f-ui); margin:0 0 10px}
-.puerta a{font:700 16px/1.3 var(--f-ui); color:var(--coral-txt); text-underline-offset:3px}
-.puerta a i{font-style:normal}
-.puerta a:hover{color:var(--negro)}
-.puerta a[data-prep] i::after{content:"  En preparación"; font:500 13px/1 var(--f-ui); color:var(--gris)}
-</style>
+<link rel="stylesheet" href="../css/desafio.css?v=4">
 </head>
 <body>
 <header class="barra"><a class="marca" href="../#/">Minga Social</a><nav class="nav"><a href="../#/temas">Causas</a><a href="../que-puedo-hacer.html">¿Qué puedo hacer?</a><a href="../#/noticias">Noticias</a><a href="../organizaciones.html">Organizaciones</a><a href="../#/minga">¿Qué es una minga?</a><a class="nb" href="../#/buscar">Buscar</a></nav></header>
-<nav class="migas" aria-label="Estás en"><ol><li><a href="../#/temas">Causas</a></li><li><a href="../#/area/salud">Salud y salud mental</a></li><li aria-current="page"><span>Adicciones</span></li></ol></nav>
-<main>
-<div class="col cab">
-  <h1>Adicciones</h1>
-  <p class="entrada">En Chile, unas 650 mil personas tienen un consumo problemático de alcohol u otras drogas, según datos de 2019. Cada año, más de 25 mil reciben tratamiento gratuito en la red pública. A su alrededor hay parejas, madres y hermanos que esconden las llaves del auto, pagan deudas ajenas y ya no saben cómo hablar sin terminar en una pelea.</p>
-  <p class="entrada">Quien consume suele decir que no necesita ayuda, y aun así su familia puede influir. Catorce estudios siguieron a familiares que aprendieron un método para conversar sin confrontar: lograron el doble de veces que con otras ayudas que esa persona empezara un tratamiento. También cuentan el amigo que la acompaña a la primera reunión y el compañero de trabajo que sigue a su lado después. Quizás ya sabes a quién podrías acompañar tú.</p>
-  <p class="ir"><a href="#p3"><span class="ir-txt"><em>Esto me importa.</em><b>¿Qué puedo hacer?</b></span><span class="ir-flecha" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 5v14M6 13l6 6 6-6"/></svg></span></a></p>
-</div>
-<figure class="foto"><img src="https://images.unsplash.com/photo-1654432008892-5cf90d13df6b?w=1800&q=72&auto=format&fit=crop" style="object-position:50% 40%" alt="Dos hombres jóvenes conversan sentados al aire libre"><figcaption>En Chile, unas 650 mil personas tienen un consumo problemático de alcohol u otras drogas. Una conversación tranquila puede ser el comienzo del tratamiento.</figcaption></figure>
-<div class="col">
-  <div class="ayuda">
-    <p><b>Si necesitas orientación, para ti o para alguien cercano:</b> llama al 1412. Es gratis, anónimo y confidencial, las 24 horas, todos los días.<sup><a href="#n1">1</a></sup> <b>Si alguien no despierta, respira mal o tiene convulsiones:</b> ambulancia, 131. <b>Si piensa en quitarse la vida:</b> *4141 desde un celular.<sup><a href="#n2">2</a></sup></p>
+
+<main class="dos-puertas" data-color="lila">
+<div class="poster"><img src="https://images.unsplash.com/photo-1654432008892-5cf90d13df6b?w=1800&q=72&auto=format&fit=crop" style="object-position:50% 40%" alt="Dos hombres jóvenes conversan sentados al aire libre">
+  <div class="w">
+    <nav class="migas" aria-label="Estás en"><ol><li><a href="../#/temas">Causas</a></li><li><a href="../#/area/salud">Salud y salud mental</a></li><li aria-current="page"><span>Adicciones</span></li></ol></nav>
+    <h1>Adicciones</h1>
   </div>
-  <nav class="relacionados" aria-label="Desafíos relacionados"><p>Desafíos relacionados</p><ul><li><a href="riesgos-adolescencia.html">Riesgos en la adolescencia</a></li><li><a href="estigma.html">Salud mental: hablar y acompañar</a></li><li><a href="suicidio.html">Suicidio y prevención</a></li><li><a href="cuidar-a-quien-cuida.html">Cuidar a quien cuida</a></li><li><a href="salud-mental-jovenes.html">Salud mental en niños y jóvenes</a></li><li><a href="seguridad-barrio.html">Seguridad en el barrio</a></li></ul></nav>
-  <nav class="indice" aria-label="En este desafío"><p>En este desafío</p><ol>
-    <li><a href="#p1">Lo que está pasando</a></li>
-    <li><a href="#p2">Por qué también es asunto tuyo</a></li>
-    <li><a href="#p3">Cómo hacerse cargo</a></li>
-    <li><a href="#p7">Organizaciones que trabajan en esto</a></li>
-    <li><a href="#p4">Lo que muestra la evidencia</a></li>
-    <li><a href="#p5">Lo que todavía no sabemos</a></li>
-    <li><a href="#p6">Para profundizar</a></li>
-  </ol></nav>
-  <section class="parte" id="p1">
-    <h2><span class="n">1</span>Lo que está pasando</h2>
-    <p>Marcela lleva cuatro años cubriendo a su marido. Llama a su trabajo para decir que está enfermo, tira las botellas y promete que es la última vez que discute. Un día una amiga le propuso algo distinto: hablar con él un sábado en la mañana, sobrio, y contarle solo lo que había visto esa semana. La primera vez él se paró de la mesa. La tercera preguntó dónde había que ir. La historia es inventada, y se parece a la de muchas casas. Se calcula que en el mundo unos 100 millones de adultos viven afectados por la adicción de un familiar.<sup><a href="#n3">3</a></sup></p>
-    <p>En Chile, unas 650 mil personas de 12 a 64 años tenían un consumo problemático de alcohol u otras drogas en 2019. De ellas, 132 mil decían que necesitaban tratamiento.<sup><a href="#n4">4</a></sup> Un consumo es problemático cuando ya daña la salud, el trabajo, los estudios o las relaciones, o cuando la persona no logra parar.<sup><a href="#n5">5</a></sup> Le ocurre a gente con trabajo y sin él, de todas las edades, y muchas veces lo sabe primero quien vive en la misma casa. Los trastornos por consumo se pueden prevenir y también tratar.<sup><a href="#n5">5</a></sup></p>
-    <h3>Alcohol</h3>
-    <p>La buena noticia es que se toma menos. En 2024, el 34,6% de las personas de 12 a 65 años había bebido en el último mes, la cifra más baja desde que se mide, en 1994.<sup><a href="#n6">6</a></sup> La otra cara es cómo se toma: de quienes bebieron, casi la mitad (47,2%) se embriagó al menos una vez en ese mes, es decir, tomó cinco tragos o más en una ocasión si era hombre, o cuatro o más si era mujer.<sup><a href="#n6">6</a></sup></p>
-    <div class="grafico" role="img" aria-label="Personas de 12 a 65 años que bebieron alcohol en el último mes, Chile: 2014, 48,9%; 2022, 39,2%; 2024, 34,6%">
-      <h3>Personas que bebieron alcohol en el último mes, Chile</h3>
-      <div class="barras tres">
-        <div><b>48,9%</b><span style="height:100%"></span><i>2014</i></div>
-        <div><b>39,2%</b><span style="height:80.2%"></span><i>2022</i></div>
-        <div><b>34,6%</b><span style="height:70.8%"></span><i>2024</i></div>
-      </div>
-      <small>SENDA, Estudio Nacional de Drogas en Población General, personas de 12 a 65 años.<sup><a href="#n6">6</a></sup></small>
+</div>
+
+<div class="w trio">
+  <div class="resumen">
+    <p class="entrada">En Chile, unas 650 mil personas tienen un consumo problemático de alcohol u otras drogas, según datos de 2019. Cada año, más de 25 mil reciben tratamiento gratuito en la red pública. A su alrededor hay parejas, madres y hermanos que esconden las llaves del auto, pagan deudas ajenas y ya no saben cómo hablar sin terminar en una pelea.</p>
+    <p class="entrada">Quien consume suele decir que no necesita ayuda, y aun así su familia puede influir. Catorce estudios siguieron a familiares que aprendieron un método para conversar sin confrontar: lograron el doble de veces que con otras ayudas que esa persona empezara un tratamiento. También cuentan el amigo que la acompaña a la primera reunión y el compañero de trabajo que sigue a su lado después. Quizás ya sabes a quién podrías acompañar tú.</p>
+    <p class="ir"><a href="#p3"><span class="ir-txt"><em>Esto me importa.</em><b>¿Qué puedo hacer?</b></span><span class="ir-flecha" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 5v14M6 13l6 6 6-6"/></svg></span></a></p>
+  </div>
+  <section class="parte tuyo" id="p2">
+    <h2>Por qué también es asunto tuyo</h2>
+    <div class="col">
+    <p>A veces le llenamos el vaso a alguien que ya ha tomado demasiado, o nos reímos de una borrachera que en su casa no tuvo gracia. También hemos celebrado al que ganó una apuesta sin preguntarle cuánto llevaba perdido. Un brindis no causa una adicción, y recuperarse cuesta más rodeado de gente que empuja a volver. Lo que hacemos en los asados, en la oficina y en el grupo de amigos forma parte del lugar donde otro intenta recuperarse. A veces el que lucha es un hijo, a veces un jefe, y muchas veces quien está al lado se lo guarda por vergüenza. Tú puedes ser la persona a quien esa familia le cuenta, la que no pone un apodo, la que mira igual al vecino de la esquina que al gerente. Y como a cualquiera le puede tocar, en su casa o en su propio cuerpo, el trato que damos hoy es también el que vamos a necesitar.</p>
     </div>
-    <p>El alcohol explica cerca de una de cada diez muertes en el país: 9,6% en 2022, frente a 14,6% en 2008. Entre los jóvenes pesan más los accidentes y la violencia; en la edad media, la cirrosis; en los mayores, el corazón.<sup><a href="#n7">7</a></sup> En el mundo causó 2,6 millones de muertes en 2019, y unos 400 millones de personas viven con un trastorno por su consumo.<sup><a href="#n8">8</a></sup> El Ministerio de Salud considera de bajo riesgo no pasar de dos tragos en un día y dejar al menos dos días a la semana sin beber.<sup><a href="#n5">5</a></sup> Y hay algo que pocas familias saben: a quien bebe mucho a diario no hay que pedirle que pare de un día para otro. Dejarlo de golpe puede provocar convulsiones y confusión grave, y necesita control médico.<sup><a href="#n9">9</a></sup></p>
-    <h3>Otras drogas</h3>
-    <p>En 2024, el 10,1% usó marihuana en el último año, el nivel más bajo en más de diez años. La cocaína llegó al 0,8% y la pasta base al 0,3%. A un 16,3% le ofrecieron marihuana en ese año, y a un 4%, cocaína.<sup><a href="#n6">6</a></sup></p>
-    <p>También hay remedios que se usan como droga: en 2024, entre una y dos de cada cien personas tomaron calmantes para el dolor o tranquilizantes sin receta en el último año.<sup><a href="#n6">6</a></sup> Los tranquilizantes tomados por largo tiempo tampoco se dejan de golpe; hay que hacerlo con un médico.<sup><a href="#n10">10</a></sup></p>
-    <p>Son pocas las personas que usan pasta base, pero son muchas entre quienes llegan a tratamiento. De quienes estaban en tratamiento en los centros de SENDA, el 37,7% había llegado por alcohol, el 27,7% por cocaína y el 23,9% por pasta base.<sup><a href="#n11">11</a></sup> Unas seis mil de las personas en tratamiento son mujeres. Para ellas, el miedo a ser juzgadas o no tener con quién dejar a los hijos son motivos frecuentes para postergar la ayuda.<sup><a href="#n12">12</a></sup> Aquí una hermana o una vecina que cuide a los niños los días de control puede ayudar a que el tratamiento empiece.</p>
-    <h3>Apuestas en línea</h3>
-    <p>Ya no hace falta ir a un casino: se apuesta desde la cama, con el teléfono. En una encuesta de 2025 a personas de 12 a 32 años, el 36% había apostado en línea alguna vez, y poco más de la mitad de quienes lo hacían buscaba ganar dinero.<sup><a href="#n13">13</a></sup> En un estudio con adultos de Santiago, el 14,3% había tenido problemas con el juego en algún momento de su vida, y esas personas estaban menos satisfechas con ella.<sup><a href="#n14">14</a></sup> Entre los jóvenes apuestan sobre todo los hombres: el 40% lo hizo en el último año, frente al 13% de las mujeres.<sup><a href="#n13">13</a></sup> En el mundo, el 1,2% de los adultos tiene un trastorno por juego.<sup><a href="#n15">15</a></sup></p>
-    <p>Esta adicción no deja olor ni se nota en la cara. Las señales están en otra parte: pensar todo el día en apostar, gastar más de lo previsto, seguir jugando para recuperar lo perdido, esconderlo, pedir dinero prestado.<sup><a href="#n16">16</a></sup> Por cada persona que apuesta con alto riesgo hay, en promedio, otras seis afectadas, casi siempre alguien que no juega.<sup><a href="#n15">15</a></sup> En Australia y Canadá, los familiares y amigos de quienes tienen problemas con el juego estaban menos satisfechos con su vida que el resto, vivieran o no en la misma casa.<sup><a href="#n17">17</a></sup> Por eso sirve preguntar temprano, cuando la deuda todavía es chica y es más fácil hablarla.</p>
-    <aside class="puerta"><p>El juego problemático se asocia con un riesgo mayor de suicidio. Si alguien perdió mucho y habla de no querer seguir, pregúntale directamente.</p><a href="suicidio.html" data-desafio="suicidio">Ver Suicidio y prevención <i aria-hidden="true">›</i></a></aside>
-    <h3>Acompañar a un familiar</h3>
-    <p>La reacción más común es alternar entre dos caminos: tapar el problema o enfrentarlo a gritos. Los dos desgastan. Existe un tercero, menos conocido. Se llama CRAFT, por su sigla en inglés, y en español se traduce como refuerzo comunitario y entrenamiento familiar. Enseña a la familia a conversar sin pelear, a compartir más cuando la persona está sobria, a dejar de cubrir las consecuencias del consumo y a proponer el tratamiento en un buen momento.<sup><a href="#n10">10</a></sup> Dejar de cubrir no significa castigar. Significa, por ejemplo, no llamar más a su trabajo para inventar una excusa. En una revisión de 14 estudios, con 691 familiares, logró el doble de veces que otras ayudas que la persona entrara a tratamiento.<sup><a href="#n18">18</a></sup></p>
-    <p>También la familia necesita cuidado. En cuatro ensayos, los familiares terminaron con mejor ánimo y mejor salud, sin importar cuál de tres programas de apoyo habían seguido.<sup><a href="#n19">19</a></sup> Si hay golpes o amenazas, lo primero es ponerse a salvo. El 1455 orienta a mujeres que viven violencia, y en una emergencia se llama al 133.<sup><a href="#n20">20</a></sup></p>
-    <aside class="puerta"><p>Vivir pendiente de otra persona agota. Hay formas de repartir la carga y de tomarse un descanso.</p><a href="cuidar-a-quien-cuida.html" data-desafio="cuidar-a-quien-cuida">Ver Cuidar a quien cuida <i aria-hidden="true">›</i></a></aside>
-    <h3>Prevención en adolescentes</h3>
-    <p>Lo que los adultos hacen y permiten en la casa influye en lo que hacen los hijos. El consumo de marihuana de los 12 a los 18 años bajó en 2024.<sup><a href="#n6">6</a></sup> El juego sigue otro camino: los escolares que apuestan parten, en promedio, a los 15 años y medio.<sup><a href="#n13">13</a></sup> Los menores de 20 con un consumo de riesgo bajo o moderado tienen tratamiento garantizado en el GES, sin costo si están en Fonasa, y debe partir a los diez días de confirmado el diagnóstico.<sup><a href="#n21">21</a></sup></p>
-    <aside class="puerta"><p>Reglas claras, saber con quién están y no darles alcohol: lo que pueden hacer los adultos antes de que haya un problema.</p><a href="riesgos-adolescencia.html" data-desafio="riesgos-adolescencia">Ver Riesgos en la adolescencia <i aria-hidden="true">›</i></a></aside>
-    <h3>Cuando hay menos recursos</h3>
-    <p>La red pública atiende gratis a más de 25 mil personas al año, en más de 500 centros.<sup><a href="#n12">12</a></sup> Aun así, muchas personas no llegan a ella. Una evaluación calculó que en 2017 llegaba a tratamiento cerca de una de cada 15 personas adultas con consumo problemático.<sup><a href="#n22">22</a></sup> Quien puede pagar tiene otras alternativas. A la red gratuita se entra por el consultorio y hay que estar en Fonasa.<sup><a href="#n11">11</a></sup> Un vecino que conoce ese camino, y que acompaña a pedir la primera hora, le ahorra vueltas a una familia que ya está cansada.</p>
-    <p>El barrio también cambia las cosas. En 2024, en el 37% de los hogares de menores ingresos alguien había visto tráfico de drogas cerca de su casa en el último mes; en los de mayores ingresos, en el 23,3%. El consumo de alcohol o drogas en la calle, en cambio, se ve casi igual en todas partes: 57,5% y 58,3%.<sup><a href="#n23">23</a></sup> Y el daño no se reparte parejo: entre 2004 y 2009, en las comunas con más ingresos y educación hubo menos riesgo de morir por causas ligadas al alcohol.<sup><a href="#n24">24</a></sup></p>
-    <div class="grafico" role="img" aria-label="Hogares donde alguien vio tráfico de drogas cerca de su casa en el último mes, Chile, 2024: hogares de menores ingresos, 37%; ingresos medios, 36,1%; mayores ingresos, 23,3%">
-      <h3>Hogares donde alguien vio tráfico de drogas cerca de su casa en el último mes, 2024</h3>
-      <div class="barras tres">
-        <div><b>37%</b><span style="height:100%"></span><i>Menores ingresos</i></div>
-        <div><b>36,1%</b><span style="height:97.6%"></span><i>Ingresos medios</i></div>
-        <div><b>23,3%</b><span style="height:63%"></span><i>Mayores ingresos</i></div>
-      </div>
-      <small>Universidad Andrés Bello, con datos de la encuesta Casen 2024. Primer, tercer y quinto grupo de ingresos.<sup><a href="#n23">23</a></sup></small>
-    </div>
-    <aside class="puerta"><p>Una plaza que se usa, vecinos que se conocen: hay cosas que una cuadra puede hacer junta.</p><a href="seguridad-barrio.html" data-desafio="seguridad-barrio">Ver Seguridad en el barrio <i aria-hidden="true">›</i></a></aside>
   </section>
 </div>
-<section class="parte tuyo" id="p2">
-  <div class="col">
-    <h2><span class="n">2</span>Por qué también es asunto tuyo</h2>
-    <p>A veces le llenamos el vaso a alguien que ya ha tomado demasiado, o nos reímos de una borrachera que en su casa no tuvo gracia. También hemos celebrado al que ganó una apuesta sin preguntarle cuánto llevaba perdido. Un brindis no causa una adicción, y recuperarse cuesta más rodeado de gente que empuja a volver. Lo que hacemos en los asados, en la oficina y en el grupo de amigos forma parte del lugar donde otro intenta recuperarse. A veces el que lucha es un hijo, a veces un jefe, y muchas veces quien está al lado se lo guarda por vergüenza. Tú puedes ser la persona a quien esa familia le cuenta, la que no pone un apodo, la que mira igual al vecino de la esquina que al gerente. Y como a cualquiera le puede tocar, en su casa o en su propio cuerpo, el trato que damos hoy es también el que vamos a necesitar.</p>
+
+<div class="ayuda w">
+    <p><b>Si necesitas orientación, para ti o para alguien cercano:</b> llama al 1412. Es gratis, anónimo y confidencial, las 24 horas, todos los días.<sup><a href="#n1">1</a></sup> <b>Si alguien no despierta, respira mal o tiene convulsiones:</b> ambulancia, 131. <b>Si piensa en quitarse la vida:</b> *4141 desde un celular.<sup><a href="#n2">2</a></sup></p>
   </div>
-</section>
-<div class="col">
-  <section class="parte" id="p3">
-    <h2><span class="n">3</span>Cómo hacerse cargo</h2>
-    <p>La primera acción parte en tu propia familia y pide unas semanas de práctica. La segunda es para un compañero o un vecino, y puede tomarte una tarde. La tercera dura más: estar presente mientras alguien se recupera. Ninguna te convierte en terapeuta ni en vigilante. La decisión siempre es de la otra persona. Tu parte es hacer más fácil que la tome y que la sostenga.</p>
+
+<nav class="puertas w" aria-label="Las dos partes de este desafío">
+  <a href="#p3"><b>Lo que puedes hacer tú</b><span>Tres acciones y las organizaciones que ya trabajan en esto. 4 minutos de lectura.</span></a>
+  <a href="#p1"><b>El desafío en profundidad</b><span>Lo que está pasando, la evidencia y dónde seguir leyendo. 10 minutos de lectura.</span></a>
+</nav>
+
+<div id="parte1">
+  <section class="parte w" id="p3">
+    <div class="cabeza"><h2>Cómo hacerse cargo</h2><div><p>La primera acción parte en tu propia familia y pide unas semanas de práctica. La segunda es para un compañero o un vecino, y puede tomarte una tarde. La tercera dura más: estar presente mientras alguien se recupera. Ninguna te convierte en terapeuta ni en vigilante. La decisión siempre es de la otra persona. Tu parte es hacer más fácil que la tome y que la sostenga.</p></div></div>
     <div class="circulos">
       <div class="circulo" id="hacer-1">
         <p class="donde">En tu familia, durante algunas semanas</p>
         <h3>Aprender cómo acercar a un familiar a un tratamiento, con un método para familias como CRAFT</h3>
-        <p>En los estudios reunidos en 2010, cerca de dos tercios de las personas que rechazaban tratarse terminaron aceptando, después de cuatro a seis sesiones con su familia.<sup><a href="#n19">19</a></sup> En Europa, los resultados han sido más modestos: cerca de un tercio.<sup><a href="#n25">25</a></sup><sup><a href="#n26">26</a></sup> Vale la pena intentarlo, sin tomarlo como una promesa.</p>
-        <p>Parte por una guía gratuita en español que explica los pasos (está al final de esta página). Elige un momento tranquilo, en que nadie haya bebido ni consumido. Habla de algo concreto que viste y evita las etiquetas: «Me preocupa cómo estás. El lunes no fuiste a trabajar».<sup><a href="#n10">10</a></sup> Haz planes con esa persona cuando esté sobria y retírate sin pelear cuando no. Ten averiguado dónde pedir hora, para poder decir «vamos el jueves» si acepta.<sup><a href="#n10">10</a></sup> Cuéntale que tú también estás buscando apoyo: en un estudio danés, eso se asoció con más ingresos a tratamiento.<sup><a href="#n27">27</a></sup></p>
-        <p>No encontramos en Chile un curso abierto de CRAFT para familias. Llama al 1412, que también orienta a familiares, y en el consultorio o el centro de tratamiento pregunta si trabajan con la familia y si conocen el método. El programa del Hospital Clínico de la Universidad de Chile, por ejemplo, la incluye desde el comienzo.<sup><a href="#n28">28</a></sup> Si hay violencia en la casa, no lo apliques por tu cuenta: busca primero ayuda para estar a salvo.</p>
+        <p>En los estudios reunidos en 2010, cerca de dos tercios de las personas que rechazaban tratarse terminaron aceptando, después de cuatro a seis sesiones con su familia.<sup><a href="#n3">3</a></sup> En Europa, los resultados han sido más modestos: cerca de un tercio.<sup><a href="#n4">4</a></sup><sup><a href="#n5">5</a></sup> Vale la pena intentarlo, sin tomarlo como una promesa.</p>
+        <details><summary>Cómo hacerlo, paso a paso</summary>
+        <p>Parte por una guía gratuita en español que explica los pasos (está al final de esta página). Elige un momento tranquilo, en que nadie haya bebido ni consumido. Habla de algo concreto que viste y evita las etiquetas: «Me preocupa cómo estás. El lunes no fuiste a trabajar».<sup><a href="#n6">6</a></sup> Haz planes con esa persona cuando esté sobria y retírate sin pelear cuando no. Ten averiguado dónde pedir hora, para poder decir «vamos el jueves» si acepta.<sup><a href="#n6">6</a></sup> Cuéntale que tú también estás buscando apoyo: en un estudio danés, eso se asoció con más ingresos a tratamiento.<sup><a href="#n7">7</a></sup></p>
+        <p>No encontramos en Chile un curso abierto de CRAFT para familias. Llama al 1412, que también orienta a familiares, y en el consultorio o el centro de tratamiento pregunta si trabajan con la familia y si conocen el método. El programa del Hospital Clínico de la Universidad de Chile, por ejemplo, la incluye desde el comienzo.<sup><a href="#n8">8</a></sup> Si hay violencia en la casa, no lo apliques por tu cuenta: busca primero ayuda para estar a salvo.</p>
+        </details>
       </div>
       <div class="circulo" id="hacer-2">
         <p class="donde">Una tarde, con un compañero o un vecino</p>
         <h3>Acompañar a un compañero o un vecino a un grupo de ayuda mutua o a tratamiento</h3>
-        <p>Llegar solo la primera vez cuesta. En un ensayo con 345 personas en tratamiento, a quienes se conectó con un voluntario que ya iba a un grupo les fue mejor que a quienes solo recibieron la información: a los seis meses participaban más y consumían menos.<sup><a href="#n29">29</a></sup></p>
-        <p>Si te cuenta que quiere parar, ofrécete: «Busquemos un grupo y te acompaño». Alcohólicos Anónimos y Narcóticos Anónimos tienen en sus sitios la lista de grupos por zona y reuniones en línea.<sup><a href="#n30">30</a></sup><sup><a href="#n31">31</a></sup> Jugadores Anónimos se reúne en Providencia y por internet, y tiene un teléfono las 24 horas.<sup><a href="#n32">32</a></sup> Son gratuitos. Llama antes y pregunta si puedes entrar con él o si lo esperas afuera. Si prefiere un tratamiento, vayan al consultorio o llamen juntos al 1412. Para el juego presencial existe además la autoexclusión: la persona pide que no la dejen entrar a los casinos. No sirve para las apuestas en línea.<sup><a href="#n33">33</a></sup></p>
+        <p>Llegar solo la primera vez cuesta. En un ensayo con 345 personas en tratamiento, a quienes se conectó con un voluntario que ya iba a un grupo les fue mejor que a quienes solo recibieron la información: a los seis meses participaban más y consumían menos.<sup><a href="#n9">9</a></sup></p>
+        <details><summary>Cómo hacerlo, paso a paso</summary>
+        <p>Si te cuenta que quiere parar, ofrécete: «Busquemos un grupo y te acompaño». Alcohólicos Anónimos y Narcóticos Anónimos tienen en sus sitios la lista de grupos por zona y reuniones en línea.<sup><a href="#n10">10</a></sup><sup><a href="#n11">11</a></sup> Jugadores Anónimos se reúne en Providencia y por internet, y tiene un teléfono las 24 horas.<sup><a href="#n12">12</a></sup> Son gratuitos. Llama antes y pregunta si puedes entrar con él o si lo esperas afuera. Si prefiere un tratamiento, vayan al consultorio o llamen juntos al 1412. Para el juego presencial existe además la autoexclusión: la persona pide que no la dejen entrar a los casinos. No sirve para las apuestas en línea.<sup><a href="#n13">13</a></sup></p>
         <p>Guarda la confidencia. En el trabajo, no comentes con nadie lo que te contó. Si esta vez dice que no, déjale el número y vuelve a ofrecerte otro día.</p>
+        </details>
       </div>
       <div class="circulo" id="hacer-3">
         <p class="donde">Cada semana, mientras dure el tratamiento</p>
         <h3>Acompañar con frecuencia a alguien que conoces que está en tratamiento y, cuando estés con él, no consumir</h3>
-        <p>El grupo de amigos pesa. En un estudio con 655 personas que se trataron por alcohol, quienes tenían menos bebedores fuertes en su círculo, y más gente que las animaba a beber menos, estaban más a menudo sin beber uno y tres años después.<sup><a href="#n34">34</a></sup> Es una asociación, y otros estudios apuntan a lo mismo.<sup><a href="#n35">35</a></sup></p>
+        <p>El grupo de amigos pesa. En un estudio con 655 personas que se trataron por alcohol, quienes tenían menos bebedores fuertes en su círculo, y más gente que las animaba a beber menos, estaban más a menudo sin beber uno y tres años después.<sup><a href="#n14">14</a></sup> Es una asociación, y otros estudios apuntan a lo mismo.<sup><a href="#n15">15</a></sup></p>
+        <details><summary>Cómo hacerlo, paso a paso</summary>
         <p>Propón algo fijo: una caminata los martes, un partido, cocinar el domingo. Mientras estés con él, no bebas ni consumas, y no apuestes si lo suyo es el juego. En los asados, lleva bebidas sin alcohol para todos y avísale a la familia, si él está de acuerdo. Pregúntale qué le sirve y qué no. Si recae, no lo retes ni lo dejes solo: ayúdalo a volver a su centro o a su grupo esa misma semana. Y pídele a otro amigo que se turne contigo, porque así dura más.</p>
+        </details>
       </div>
     </div>
   </section>
-  <section class="parte" id="p7">
-    <h2><span class="n">4</span>Organizaciones que trabajan en esto</h2>
-    <p>Hay personas que ya están trabajando en esto. Conoce lo que hacen y, si quieres hacer más, súmate.</p>
+
+  <section class="parte banda arena" id="p7"><div class="w">
+    <div class="cabeza"><h2>Organizaciones que trabajan en esto</h2><p>Hay personas que ya están trabajando en esto. Conoce lo que hacen y, si quieres hacer más, súmate.</p></div>
     <div class="orgs">
       <a href="https://www.alcoholicosanonimos.cl"><img src="https://www.google.com/s2/favicons?domain=alcoholicosanonimos.cl&sz=64" alt=""><div><h3>Alcohólicos Anónimos de Chile</h3><p>Reúne a personas que quieren dejar de beber en grupos de todo el país y en línea.</p><span>alcoholicosanonimos.cl</span></div></a>
       <a href="https://nachile.cl"><img src="https://www.google.com/s2/favicons?domain=nachile.cl&sz=64" alt=""><div><h3>Narcóticos Anónimos Chile</h3><p>Tiene grupos presenciales y virtuales para quienes quieren dejar las drogas.</p><span>nachile.cl</span></div></a>
@@ -281,86 +90,155 @@ blockquote footer{font:500 14px/1.45 var(--f-ui); color:var(--gris)}
       <a href="https://www.redclinica.cl/plantilla/programas-y-centros/programa-de-adicciones.aspx"><img src="https://www.google.com/s2/favicons?domain=redclinica.cl&sz=64" alt=""><div><h3>Programa de Adicciones, Hospital Clínico de la Universidad de Chile</h3><p>Atiende a personas con adicciones e incluye a la familia en el tratamiento.</p><span>redclinica.cl</span></div></a>
     </div>
     <a class="buscar-orgs" href="../organizaciones.html?area=salud&amp;desde=adicciones"><div><b>Busca organizaciones cerca de ti</b><span>Más de 17 mil organizaciones de todo Chile, por región, comuna y causa.</span></div><i aria-hidden="true">›</i></a>
+  </div></section>
+  <a class="sigue" href="#p1"><div class="w"><b>El desafío en profundidad</b><span>Lo que está pasando, la evidencia y dónde seguir leyendo. 10 minutos de lectura.</span></div></a>
+</div>
+
+<div id="parte2">
+  <section class="parte w" id="p1">
+    <h2>Lo que está pasando</h2>
+    <div class="fila uno"><div class="lee">
+    <p>Marcela lleva cuatro años cubriendo a su marido. Llama a su trabajo para decir que está enfermo, tira las botellas y promete que es la última vez que discute. Un día una amiga le propuso algo distinto: hablar con él un sábado en la mañana, sobrio, y contarle solo lo que había visto esa semana. La primera vez él se paró de la mesa. La tercera preguntó dónde había que ir. La historia es inventada, y se parece a la de muchas casas. Se calcula que en el mundo unos 100 millones de adultos viven afectados por la adicción de un familiar.<sup><a href="#n16">16</a></sup></p>
+    <p>En Chile, unas 650 mil personas de 12 a 64 años tenían un consumo problemático de alcohol u otras drogas en 2019. De ellas, 132 mil decían que necesitaban tratamiento.<sup><a href="#n17">17</a></sup> Un consumo es problemático cuando ya daña la salud, el trabajo, los estudios o las relaciones, o cuando la persona no logra parar.<sup><a href="#n18">18</a></sup> Le ocurre a gente con trabajo y sin él, de todas las edades, y muchas veces lo sabe primero quien vive en la misma casa. Los trastornos por consumo se pueden prevenir y también tratar.<sup><a href="#n18">18</a></sup></p>
+    </div><div class="lado"><div class="cien" role="img" aria-label="47 de cada 100"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    <p class="cien-t">De quienes bebieron alcohol en el último mes, el 47,2% se embriagó al menos una vez.<sup><a href="#n19">19</a></sup></p></div></div>
+    <details class="cap"><summary><h3>Alcohol</h3><p>En 2024, el 34,6% de las personas de 12 a 65 años había bebido en el último mes, la cifra más baja desde que se mide.</p><b>34,6%</b></summary>
+      <div class="fila"><div class="lee">
+        <p>La buena noticia es que se toma menos. En 2024, el 34,6% de las personas de 12 a 65 años había bebido en el último mes, la cifra más baja desde que se mide, en 1994.<sup><a href="#n19">19</a></sup> La otra cara es cómo se toma: de quienes bebieron, casi la mitad (47,2%) se embriagó al menos una vez en ese mes, es decir, tomó cinco tragos o más en una ocasión si era hombre, o cuatro o más si era mujer.<sup><a href="#n19">19</a></sup></p>
+    
+    <p>El alcohol explica cerca de una de cada diez muertes en el país: 9,6% en 2022, frente a 14,6% en 2008. Entre los jóvenes pesan más los accidentes y la violencia; en la edad media, la cirrosis; en los mayores, el corazón.<sup><a href="#n20">20</a></sup> En el mundo causó 2,6 millones de muertes en 2019, y unos 400 millones de personas viven con un trastorno por su consumo.<sup><a href="#n21">21</a></sup> El Ministerio de Salud considera de bajo riesgo no pasar de dos tragos en un día y dejar al menos dos días a la semana sin beber.<sup><a href="#n18">18</a></sup> Y hay algo que pocas familias saben: a quien bebe mucho a diario no hay que pedirle que pare de un día para otro. Dejarlo de golpe puede provocar convulsiones y confusión grave, y necesita control médico.<sup><a href="#n22">22</a></sup></p>
+      </div><div class="lado"><div class="grafico" role="img" aria-label="Personas de 12 a 65 años que bebieron alcohol en el último mes, Chile: 2014, 48,9%; 2022, 39,2%; 2024, 34,6%">
+      <h3>Personas que bebieron alcohol en el último mes, Chile</h3>
+      <div class="barras tres">
+        <div style="--v:100"><b>48,9%</b><span></span><i>2014</i></div>
+        <div style="--v:80.2"><b>39,2%</b><span></span><i>2022</i></div>
+        <div style="--v:70.8"><b>34,6%</b><span></span><i>2024</i></div>
+      </div>
+      <small>SENDA, Estudio Nacional de Drogas en Población General, personas de 12 a 65 años.<sup><a href="#n19">19</a></sup></small>
+    </div></div></div>
+    </details>
+    <details class="cap"><summary><h3>Otras drogas</h3><p>En 2024, el 10,1% usó marihuana en el último año, el nivel más bajo en más de diez años.</p><b>10,1%</b></summary>
+      <div class="fila"><div class="lee">
+        <p>En 2024, el 10,1% usó marihuana en el último año, el nivel más bajo en más de diez años. La cocaína llegó al 0,8% y la pasta base al 0,3%. A un 16,3% le ofrecieron marihuana en ese año, y a un 4%, cocaína.<sup><a href="#n19">19</a></sup></p>
+    <p>También hay remedios que se usan como droga: en 2024, entre una y dos de cada cien personas tomaron calmantes para el dolor o tranquilizantes sin receta en el último año.<sup><a href="#n19">19</a></sup> Los tranquilizantes tomados por largo tiempo tampoco se dejan de golpe; hay que hacerlo con un médico.<sup><a href="#n6">6</a></sup></p>
+    <p>Son pocas las personas que usan pasta base, pero son muchas entre quienes llegan a tratamiento. De quienes estaban en tratamiento en los centros de SENDA, el 37,7% había llegado por alcohol, el 27,7% por cocaína y el 23,9% por pasta base.<sup><a href="#n23">23</a></sup> Unas seis mil de las personas en tratamiento son mujeres. Para ellas, el miedo a ser juzgadas o no tener con quién dejar a los hijos son motivos frecuentes para postergar la ayuda.<sup><a href="#n24">24</a></sup> Aquí una hermana o una vecina que cuide a los niños los días de control puede ayudar a que el tratamiento empiece.</p>
+      </div><div class="lado"><div class="grafico" role="img" aria-label="Personas en tratamiento en los centros de SENDA, según la sustancia: Pasta base, 23,9%, Cocaína, 27,7%, Alcohol, 37,7%"><h3>Personas en tratamiento en los centros de SENDA, según la sustancia</h3><div class="barras"><div style="--v:63"><b>23,9%</b><span></span><i>Pasta base</i></div><div style="--v:73"><b>27,7%</b><span></span><i>Cocaína</i></div><div style="--v:100"><b>37,7%</b><span></span><i>Alcohol</i></div></div><small>24 Horas.<sup><a href="#n23">23</a></sup></small></div></div></div>
+    </details>
+    <details class="cap"><summary><h3>Apuestas en línea</h3><p>El 36% de las personas de 12 a 32 años ha apostado en línea alguna vez.</p><b>36%</b></summary>
+      <div class="fila"><div class="lee">
+        <p>Ya no hace falta ir a un casino: se apuesta desde la cama, con el teléfono. En una encuesta de 2025 a personas de 12 a 32 años, el 36% había apostado en línea alguna vez, y poco más de la mitad de quienes lo hacían buscaba ganar dinero.<sup><a href="#n25">25</a></sup> En un estudio con adultos de Santiago, el 14,3% había tenido problemas con el juego en algún momento de su vida, y esas personas estaban menos satisfechas con ella.<sup><a href="#n26">26</a></sup> Entre los jóvenes apuestan sobre todo los hombres: el 40% lo hizo en el último año, frente al 13% de las mujeres.<sup><a href="#n25">25</a></sup> En el mundo, el 1,2% de los adultos tiene un trastorno por juego.<sup><a href="#n27">27</a></sup></p>
+    <p>Esta adicción no deja olor ni se nota en la cara. Las señales están en otra parte: pensar todo el día en apostar, gastar más de lo previsto, seguir jugando para recuperar lo perdido, esconderlo, pedir dinero prestado.<sup><a href="#n28">28</a></sup> Por cada persona que apuesta con alto riesgo hay, en promedio, otras seis afectadas, casi siempre alguien que no juega.<sup><a href="#n27">27</a></sup> En Australia y Canadá, los familiares y amigos de quienes tienen problemas con el juego estaban menos satisfechos con su vida que el resto, vivieran o no en la misma casa.<sup><a href="#n29">29</a></sup> Por eso sirve preguntar temprano, cuando la deuda todavía es chica y es más fácil hablarla.</p>
+      </div><div class="lado"><div class="grafico" role="img" aria-label="Jóvenes que apostaron en línea en el último año: Mujeres, 13%, Hombres, 40%"><h3>Jóvenes que apostaron en línea en el último año</h3><div class="barras"><div style="--v:32"><b>13%</b><span></span><i>Mujeres</i></div><div style="--v:100"><b>40%</b><span></span><i>Hombres</i></div></div><small>Chócale.<sup><a href="#n25">25</a></sup></small></div>
+        <aside class="puerta"><p>El juego problemático se asocia con un riesgo mayor de suicidio. Si alguien perdió mucho y habla de no querer seguir, pregúntale directamente.</p><a href="suicidio.html" data-desafio="suicidio">Ver Suicidio y prevención <i aria-hidden="true">›</i></a></aside></div></div>
+    </details>
+    <details class="cap"><summary><h3>Acompañar a un familiar</h3><p>Enseñar a la familia a conversar sin pelear logró el doble de entradas a tratamiento que otras ayudas.</p></summary>
+      <div class="fila"><div class="lee">
+        <p>La reacción más común es alternar entre dos caminos: tapar el problema o enfrentarlo a gritos. Los dos desgastan. Existe un tercero, menos conocido. Se llama CRAFT, por su sigla en inglés, y en español se traduce como refuerzo comunitario y entrenamiento familiar. Enseña a la familia a conversar sin pelear, a compartir más cuando la persona está sobria, a dejar de cubrir las consecuencias del consumo y a proponer el tratamiento en un buen momento.<sup><a href="#n6">6</a></sup> Dejar de cubrir no significa castigar. Significa, por ejemplo, no llamar más a su trabajo para inventar una excusa. En una revisión de 14 estudios, con 691 familiares, logró el doble de veces que otras ayudas que la persona entrara a tratamiento.<sup><a href="#n30">30</a></sup></p>
+    <p>También la familia necesita cuidado. En cuatro ensayos, los familiares terminaron con mejor ánimo y mejor salud, sin importar cuál de tres programas de apoyo habían seguido.<sup><a href="#n3">3</a></sup> Si hay golpes o amenazas, lo primero es ponerse a salvo. El 1455 orienta a mujeres que viven violencia, y en una emergencia se llama al 133.<sup><a href="#n31">31</a></sup></p>
+      </div><div class="lado"><aside class="puerta"><p>Vivir pendiente de otra persona agota. Hay formas de repartir la carga y de tomarse un descanso.</p><a href="cuidar-a-quien-cuida.html" data-desafio="cuidar-a-quien-cuida">Ver Cuidar a quien cuida <i aria-hidden="true">›</i></a></aside></div></div>
+    </details>
+    <details class="cap"><summary><h3>Prevención en adolescentes</h3><p>Los escolares que apuestan parten, en promedio, a los 15 años y medio.</p></summary>
+      <div class="fila"><div class="lee">
+        <p>Lo que los adultos hacen y permiten en la casa influye en lo que hacen los hijos. El consumo de marihuana de los 12 a los 18 años bajó en 2024.<sup><a href="#n19">19</a></sup> El juego sigue otro camino: los escolares que apuestan parten, en promedio, a los 15 años y medio.<sup><a href="#n25">25</a></sup> Los menores de 20 con un consumo de riesgo bajo o moderado tienen tratamiento garantizado en el GES, sin costo si están en Fonasa, y debe partir a los diez días de confirmado el diagnóstico.<sup><a href="#n32">32</a></sup></p>
+      </div><div class="lado"><aside class="puerta"><p>Reglas claras, saber con quién están y no darles alcohol: lo que pueden hacer los adultos antes de que haya un problema.</p><a href="riesgos-adolescencia.html" data-desafio="riesgos-adolescencia">Ver Riesgos en la adolescencia <i aria-hidden="true">›</i></a></aside></div></div>
+    </details>
+    <details class="cap"><summary><h3>Cuando hay menos recursos</h3><p>En 2017 llegaba a tratamiento cerca de una de cada 15 personas adultas con consumo problemático.</p><b>1 de 15</b></summary>
+      <div class="fila"><div class="lee">
+        <p>La red pública atiende gratis a más de 25 mil personas al año, en más de 500 centros.<sup><a href="#n24">24</a></sup> Aun así, muchas personas no llegan a ella. Una evaluación calculó que en 2017 llegaba a tratamiento cerca de una de cada 15 personas adultas con consumo problemático.<sup><a href="#n33">33</a></sup> Quien puede pagar tiene otras alternativas. A la red gratuita se entra por el consultorio y hay que estar en Fonasa.<sup><a href="#n23">23</a></sup> Un vecino que conoce ese camino, y que acompaña a pedir la primera hora, le ahorra vueltas a una familia que ya está cansada.</p>
+    <p>El barrio también cambia las cosas. En 2024, en el 37% de los hogares de menores ingresos alguien había visto tráfico de drogas cerca de su casa en el último mes; en los de mayores ingresos, en el 23,3%. El consumo de alcohol o drogas en la calle, en cambio, se ve casi igual en todas partes: 57,5% y 58,3%.<sup><a href="#n34">34</a></sup> Y el daño no se reparte parejo: entre 2004 y 2009, en las comunas con más ingresos y educación hubo menos riesgo de morir por causas ligadas al alcohol.<sup><a href="#n35">35</a></sup></p>
+      </div><div class="lado"><div class="grafico" role="img" aria-label="Hogares donde alguien vio tráfico de drogas cerca de su casa en el último mes, Chile, 2024: hogares de menores ingresos, 37%; ingresos medios, 36,1%; mayores ingresos, 23,3%">
+      <h3>Hogares donde alguien vio tráfico de drogas cerca de su casa en el último mes, 2024</h3>
+      <div class="barras tres">
+        <div style="--v:100"><b>37%</b><span></span><i>Menores ingresos</i></div>
+        <div style="--v:97.6"><b>36,1%</b><span></span><i>Ingresos medios</i></div>
+        <div style="--v:63"><b>23,3%</b><span></span><i>Mayores ingresos</i></div>
+      </div>
+      <small>Universidad Andrés Bello, con datos de la encuesta Casen 2024. Primer, tercer y quinto grupo de ingresos.<sup><a href="#n34">34</a></sup></small>
+    </div>
+        <aside class="puerta"><p>Una plaza que se usa, vecinos que se conocen: hay cosas que una cuadra puede hacer junta.</p><a href="seguridad-barrio.html" data-desafio="seguridad-barrio">Ver Seguridad en el barrio <i aria-hidden="true">›</i></a></aside></div></div>
+    </details>
   </section>
-  <section class="parte" id="p4">
-    <h2><span class="n">5</span>Lo que muestra la evidencia</h2>
-    <h3>La familia puede abrir la puerta del tratamiento</h3>
-    <p>El primer ensayo grande comparó tres ayudas para 130 familiares de personas que bebían y no querían tratarse. Con CRAFT, el 64% logró que empezaran un tratamiento. Con una confrontación de toda la familia, el 30%. Con la preparación para ir a Al-Anon, un grupo para familiares cuyo fin es otro, el 13%.<sup><a href="#n36">36</a></sup> La revisión de 2020 confirmó la ventaja, con mucha variación: los mejores resultados aparecen cuando hay sesiones individuales y de grupo, y los más bajos, cuando la familia solo recibe un libro. Con el juego funcionó menos.<sup><a href="#n18">18</a></sup></p>
-    <p>Los estudios europeos bajan las expectativas. En Dinamarca lo logró el 29% de las familias con terapeuta y el 15% con el libro, una diferencia que pudo ser azar.<sup><a href="#n25">25</a></sup> En Suecia, con padres de jóvenes de 18 a 24 años, dio lo mismo que otra orientación: 33% y 31%.<sup><a href="#n26">26</a></sup> Que alguien oriente a la familia parece ayudar, y puede haber más de un camino.</p>
-    <h3>La mayoría de las familias desiste de la confrontación por sorpresa</h3>
-    <p>En las películas, la familia se reúne y encara a la persona. En el ensayo de 1999, siete de cada diez familias que se prepararon para hacerlo desistieron. Entre las que siguieron adelante, tres de cada cuatro sí lograron que la persona entrara a tratamiento.<sup><a href="#n36">36</a></sup> Conversar en calma es un camino que más familias alcanzan a recorrer.</p>
-    <h3>Los grupos de ayuda mutua sirven con el alcohol</h3>
-    <p>Una revisión Cochrane reunió 27 estudios con 10.565 personas. Las que recibieron un programa bien definido para sumarse a Alcohólicos Anónimos tuvieron un 21% más de probabilidad de seguir sin beber al año que las que recibieron otras terapias.<sup><a href="#n37">37</a></sup> El acompañamiento de personas que ya pasaron por una adicción también muestra buenos resultados, en estudios más débiles.<sup><a href="#n38">38</a></sup></p>
-    <h3>El entorno cambia la recuperación</h3>
-    <p>En un ensayo con 210 personas, un tratamiento que ayudaba a rodearse de gente que apoyaba no beber logró hasta un 20% más de días sin alcohol a los dos años.<sup><a href="#n39">39</a></sup></p>
-    <h3>Tratarse acompañado da mejores resultados</h3>
-    <p>En 16 ensayos con 2.115 personas, incluir a la pareja, la familia o los amigos en el tratamiento redujo el consumo un poco más que tratar a la persona sola: unas tres semanas menos al año. El efecto seguía después de 12 a 18 meses.<sup><a href="#n40">40</a></sup> En Chile, un estudio siguió a 23.979 jóvenes de 18 a 29 años en la red pública. En los programas residenciales, a los seis meses seguía en tratamiento más de la mitad de quienes vivían con su familia o su pareja, y el 41% de quienes vivían solos.<sup><a href="#n41">41</a></sup></p>
-    <h3>El tratamiento funciona, y volver a intentarlo es parte del camino</h3>
-    <p>Las terapias psicológicas tienen un efecto moderado, según un análisis con 2.340 personas. Cerca de un tercio las abandona.<sup><a href="#n42">42</a></sup> En Chile, el 61% de los adultos que salió de los programas públicos en 2023 lo hizo con un logro intermedio o alto, según sus equipos.<sup><a href="#n43">43</a></sup> Las recaídas son tan frecuentes como en el asma o la hipertensión.<sup><a href="#n44">44</a></sup> En Estados Unidos, la mitad de quienes superaron un problema lo logró con dos intentos serios o menos.<sup><a href="#n45">45</a></sup></p>
-    <h3>Mucha gente se recupera</h3>
-    <p>El 9,1% de los adultos de Estados Unidos dice que tuvo un problema con el alcohol o las drogas y ya no lo tiene.<sup><a href="#n46">46</a></sup> En el Reino Unido es el 5%.<sup><a href="#n47">47</a></sup> No encontramos una encuesta igual en Chile.</p>
-    <h3>Conocer historias reales baja los prejuicios</h3>
-    <p>De 13 estudios sobre cómo reducir el estigma, 12 mostraron algún efecto positivo. Entre lo que ayuda está contar historias de personas que salieron adelante.<sup><a href="#n48">48</a></sup></p>
+
+  <section class="parte w" id="p4">
+    <h2>Lo que muestra la evidencia</h2>
+    <div class="evc">
+      <details><summary><h3>La familia puede abrir la puerta del tratamiento</h3></summary><p>El primer ensayo grande comparó tres ayudas para 130 familiares de personas que bebían y no querían tratarse. Con CRAFT, el 64% logró que empezaran un tratamiento. Con una confrontación de toda la familia, el 30%. Con la preparación para ir a Al-Anon, un grupo para familiares cuyo fin es otro, el 13%.<sup><a href="#n36">36</a></sup> La revisión de 2020 confirmó la ventaja, con mucha variación: los mejores resultados aparecen cuando hay sesiones individuales y de grupo, y los más bajos, cuando la familia solo recibe un libro. Con el juego funcionó menos.<sup><a href="#n30">30</a></sup></p>
+    <p>Los estudios europeos bajan las expectativas. En Dinamarca lo logró el 29% de las familias con terapeuta y el 15% con el libro, una diferencia que pudo ser azar.<sup><a href="#n4">4</a></sup> En Suecia, con padres de jóvenes de 18 a 24 años, dio lo mismo que otra orientación: 33% y 31%.<sup><a href="#n5">5</a></sup> Que alguien oriente a la familia parece ayudar, y puede haber más de un camino.</p></details>
+      <details><summary><h3>La mayoría de las familias desiste de la confrontación por sorpresa</h3></summary><p>En las películas, la familia se reúne y encara a la persona. En el ensayo de 1999, siete de cada diez familias que se prepararon para hacerlo desistieron. Entre las que siguieron adelante, tres de cada cuatro sí lograron que la persona entrara a tratamiento.<sup><a href="#n36">36</a></sup> Conversar en calma es un camino que más familias alcanzan a recorrer.</p></details>
+      <details><summary><h3>Los grupos de ayuda mutua sirven con el alcohol</h3></summary><p>Una revisión Cochrane reunió 27 estudios con 10.565 personas. Las que recibieron un programa bien definido para sumarse a Alcohólicos Anónimos tuvieron un 21% más de probabilidad de seguir sin beber al año que las que recibieron otras terapias.<sup><a href="#n37">37</a></sup> El acompañamiento de personas que ya pasaron por una adicción también muestra buenos resultados, en estudios más débiles.<sup><a href="#n38">38</a></sup></p></details>
+      <details><summary><h3>El entorno cambia la recuperación</h3></summary><p>En un ensayo con 210 personas, un tratamiento que ayudaba a rodearse de gente que apoyaba no beber logró hasta un 20% más de días sin alcohol a los dos años.<sup><a href="#n39">39</a></sup></p></details>
+      <details><summary><h3>Tratarse acompañado da mejores resultados</h3></summary><p>En 16 ensayos con 2.115 personas, incluir a la pareja, la familia o los amigos en el tratamiento redujo el consumo un poco más que tratar a la persona sola: unas tres semanas menos al año. El efecto seguía después de 12 a 18 meses.<sup><a href="#n40">40</a></sup> En Chile, un estudio siguió a 23.979 jóvenes de 18 a 29 años en la red pública. En los programas residenciales, a los seis meses seguía en tratamiento más de la mitad de quienes vivían con su familia o su pareja, y el 41% de quienes vivían solos.<sup><a href="#n41">41</a></sup></p></details>
+      <details><summary><h3>El tratamiento funciona, y volver a intentarlo es parte del camino</h3></summary><p>Las terapias psicológicas tienen un efecto moderado, según un análisis con 2.340 personas. Cerca de un tercio las abandona.<sup><a href="#n42">42</a></sup> En Chile, el 61% de los adultos que salió de los programas públicos en 2023 lo hizo con un logro intermedio o alto, según sus equipos.<sup><a href="#n43">43</a></sup> Las recaídas son tan frecuentes como en el asma o la hipertensión.<sup><a href="#n44">44</a></sup> En Estados Unidos, la mitad de quienes superaron un problema lo logró con dos intentos serios o menos.<sup><a href="#n45">45</a></sup></p></details>
+      <details><summary><h3>Mucha gente se recupera</h3></summary><p>El 9,1% de los adultos de Estados Unidos dice que tuvo un problema con el alcohol o las drogas y ya no lo tiene.<sup><a href="#n46">46</a></sup> En el Reino Unido es el 5%.<sup><a href="#n47">47</a></sup> No encontramos una encuesta igual en Chile.</p></details>
+      <details><summary><h3>Conocer historias reales baja los prejuicios</h3></summary><p>De 13 estudios sobre cómo reducir el estigma, 12 mostraron algún efecto positivo. Entre lo que ayuda está contar historias de personas que salieron adelante.<sup><a href="#n48">48</a></sup></p></details>
+    </div>
   </section>
-  <section class="parte" id="p5">
-    <h2><span class="n">6</span>Lo que todavía no sabemos</h2>
-    <p>La cifra de 650 mil personas es de 2019, y la de una de cada 15 que llega a tratamiento es de 2017.<sup><a href="#n4">4</a></sup><sup><a href="#n22">22</a></sup> No encontramos una estimación pública más nueva hecha de la misma forma. Tampoco una fuente independiente que diga cuánto cuesta hoy un tratamiento privado. El vínculo entre ingresos de la comuna y muertes por alcohol se midió hace más de 15 años.<sup><a href="#n24">24</a></sup></p>
-    <p>Sobre las apuestas hay varios estudios que usan métodos distintos y llegan a cifras distintas, y uno de los más citados lo encargó una corporación que reúne a distintos sectores ligados al juego.<sup><a href="#n13">13</a></sup><sup><a href="#n49">49</a></sup> CRAFT no se ha evaluado en Chile, hasta donde pudimos ver. En 2014 uno de sus creadores vino a la Universidad de Chile a formar profesionales en el tratamiento del que nació el método, y no sabemos cuántos centros lo usan hoy.<sup><a href="#n50">50</a></sup> Los estudios sobre no beber delante de alguien en recuperación miran el círculo completo de la persona, y ninguno midió ese gesto por separado.</p>
+
+  <div class="w resto">
+  <section class="parte" id="p5"><details class="cap"><summary><h2>Lo que todavía no sabemos</h2><p>La cifra de 650 mil personas es de 2019, y la de una de cada 15 que llega a tratamiento es de 2017.</p></summary><div class="cols">
+    <p>La cifra de 650 mil personas es de 2019, y la de una de cada 15 que llega a tratamiento es de 2017.<sup><a href="#n17">17</a></sup><sup><a href="#n33">33</a></sup> No encontramos una estimación pública más nueva hecha de la misma forma. Tampoco una fuente independiente que diga cuánto cuesta hoy un tratamiento privado. El vínculo entre ingresos de la comuna y muertes por alcohol se midió hace más de 15 años.<sup><a href="#n35">35</a></sup></p>
+    <p>Sobre las apuestas hay varios estudios que usan métodos distintos y llegan a cifras distintas, y uno de los más citados lo encargó una corporación que reúne a distintos sectores ligados al juego.<sup><a href="#n25">25</a></sup><sup><a href="#n49">49</a></sup> CRAFT no se ha evaluado en Chile, hasta donde pudimos ver. En 2014 uno de sus creadores vino a la Universidad de Chile a formar profesionales en el tratamiento del que nació el método, y no sabemos cuántos centros lo usan hoy.<sup><a href="#n50">50</a></sup> Los estudios sobre no beber delante de alguien en recuperación miran el círculo completo de la persona, y ninguno midió ese gesto por separado.</p>
     <div class="nosabe"><p>Con lo que se sabe se puede partir. El tratamiento ayuda, la familia y los amigos influyen, y conversar con calma da mejores resultados que enfrentar. Para empezar hacen falta un momento tranquilo y un número: 1412.</p></div>
-  </section>
-  <section class="parte profundizar" id="p6">
-    <h2>Para profundizar</h2>
-    <h3 class="sub">Charlas</h3>
+  </div></details></section>
+  <section class="parte profundizar" id="p6"><details class="cap"><summary><h2>Para profundizar</h2><p>Charlas, libros y guías.</p></summary><div class="rec">
+    <div><h3 class="sub">Charlas</h3><div class="recs">
     <div class="recurso"><div class="video"><iframe src="https://embed.ted.com/talks/lang/es/michael_botticelli_addiction_is_a_disease_we_should_treat_it_like_one" title="Charla TED" loading="lazy" allow="autoplay; fullscreen; encrypted-media" allowfullscreen></iframe></div><p class="tipo">TED · 11 min · subtítulos en español</p><h3><a href="https://www.ted.com/talks/michael_botticelli_addiction_is_a_disease_we_should_treat_it_like_one">La adicción es una enfermedad y debemos tratarla como tal</a></h3><p class="autor">Michael Botticelli</p><p class="r">Dirigió la política de drogas de Estados Unidos y él mismo está en recuperación. Cuenta por qué callarlo hace más difícil pedir ayuda. Sirve para revisar las palabras que usamos al hablar de quienes consumen.</p></div>
     <div class="recurso"><div class="video"><iframe src="https://www.youtube.com/embed/z6FoUeSohnk" title="La soledad del adicto. Comprender al otro puede salvarle la vida" loading="lazy" allow="autoplay; fullscreen; encrypted-media" allowfullscreen></iframe></div><p class="tipo">TEDx · en español</p><h3><a href="https://www.youtube.com/watch?v=z6FoUeSohnk">La soledad del adicto. Comprender al otro puede salvarle la vida</a></h3><p class="autor">Laura Vegara, TEDxTorrelodones</p><p class="r">Una charla sobre la soledad de quien vive una adicción. Invita a acercarse a esa persona en vez de apartarla.</p></div>
     <div class="recurso"><div class="video"><iframe src="https://www.youtube.com/embed/N6Tnf0qV8FM" title="Consumo de alcohol, riesgos, adicción y recaídas" loading="lazy" allow="autoplay; fullscreen; encrypted-media" allowfullscreen></iframe></div><p class="tipo">Entrevista · chilena</p><h3><a href="https://www.youtube.com/watch?v=N6Tnf0qV8FM">Consumo de alcohol, riesgos, adicción y recaídas</a></h3><p class="autor">Dr. Carlos Ibáñez, Centro CESA, Universidad de Chile</p><p class="r">Una conversación en radio con un especialista chileno. Sirve para entender qué es una recaída antes de que ocurra.</p></div>
     <div class="recurso"><div class="video"><iframe src="https://www.youtube.com/embed/osdBvDI7K3g" title="Te apuesto a que volvemos a soñar" loading="lazy" allow="autoplay; fullscreen; encrypted-media" allowfullscreen></iframe></div><p class="tipo">TEDx · en español</p><h3><a href="https://www.youtube.com/watch?v=osdBvDI7K3g">Te apuesto a que volvemos a soñar</a></h3><p class="autor">Débora Blanca, TEDxCordoba</p><p class="r">Una psicóloga argentina que se dedica al juego problemático habla de esta adicción. Ayuda a reconocerla en alguien cercano.</p></div>
-    <h3 class="sub">Libros</h3>
-    <div class="recurso lectura"><span class="mini tipo-txt" style="background:#2459C4">Yonki Books<small>2026</small></span><div><p class="tipo">Libro · Yonki Books, 2026</p><h3>Esperanza radical. Una nueva forma de ayudar a tu ser querido a superar su adicción, sin perderte en el camino</h3><p class="autor">Jeffrey Foote, Carrie Wilkens, Nicole Kosanke y Stephanie Higgs</p><p class="r">Está escrito para la familia y propone cambiar la forma de relacionarse con la persona que consume.<sup><a href="#n51">51</a></sup> Sirve para practicar la primera acción de esta página.</p></div></div>
-    <div class="recurso lectura"><span class="mini tipo-txt" style="background:#B8321D">El Ateneo<small>2025</small></span><div><p class="tipo">Libro · El Ateneo, 2025</p><h3>Ludopatía</h3><p class="autor">Débora Blanca</p><p class="r">Una psicóloga especializada explica la adicción al juego, incluida la que ocurre en el teléfono.<sup><a href="#n52">52</a></sup> Orienta a quien sospecha que un hijo, una pareja o un amigo apuesta más de lo que cuenta.</p></div></div>
-    <h3 class="sub">Guías</h3>
+    </div></div>
+<div><h3 class="sub">Libros</h3><div class="recs">
+    <div class="recurso"><p class="tipo">Libro · Yonki Books, 2026</p><h3>Esperanza radical. Una nueva forma de ayudar a tu ser querido a superar su adicción, sin perderte en el camino</h3><p class="autor">Jeffrey Foote, Carrie Wilkens, Nicole Kosanke y Stephanie Higgs</p><p class="r">Está escrito para la familia y propone cambiar la forma de relacionarse con la persona que consume.<sup><a href="#n51">51</a></sup> Sirve para practicar la primera acción de esta página.</p></div>
+    <div class="recurso"><p class="tipo">Libro · El Ateneo, 2025</p><h3>Ludopatía</h3><p class="autor">Débora Blanca</p><p class="r">Una psicóloga especializada explica la adicción al juego, incluida la que ocurre en el teléfono.<sup><a href="#n52">52</a></sup> Orienta a quien sospecha que un hijo, una pareja o un amigo apuesta más de lo que cuenta.</p></div>
+    </div></div>
+<div><h3 class="sub">Guías</h3><div class="recs">
     <p>No encontramos una guía chilena para familias que se pueda descargar gratis. Estas dos están en español y se entienden bien desde aquí. Los teléfonos que aparecen son de otros países: en Chile, usa el 1412 y el 131.</p>
-    <div class="recurso lectura"><a class="mini tipo-txt" style="background:#123F2B" href="https://www.cardioteca.com/salud/tabaco-alcohol-drogas/11277-ayudar-familiar-alcohol-drogas.html">CardioTeca<small>2026</small></a><div><p class="tipo">Guía · gratuita · España · web</p><h3><a href="https://www.cardioteca.com/salud/tabaco-alcohol-drogas/11277-ayudar-familiar-alcohol-drogas.html">Cómo ayudar a un familiar con un problema de alcohol o de drogas</a></h3><p class="autor">CardioTeca</p><p class="r">Explica CRAFT paso a paso, con frases que ayudan y otras que empeoran la conversación. Es el mejor lugar para empezar con la primera acción.</p></div></div>
-    <div class="recurso lectura"><a class="mini tipo-txt" style="background:#7A4B00" href="https://www.gob.mx/cms/uploads/attachment/file/566350/Guia_Que_hacer_Consumo_Alcohol_2019.pdf">Conadic<small>2019</small></a><div><p class="tipo">Folleto · gratuito · México · PDF</p><h3><a href="https://www.gob.mx/cms/uploads/attachment/file/566350/Guia_Que_hacer_Consumo_Alcohol_2019.pdf">¿Qué hacer ante el consumo de alcohol o drogas? Orientación para las familias</a></h3><p class="autor">Comisión Nacional contra las Adicciones, México</p><p class="r">Ayuda a revisar cómo ha reaccionado la familia hasta ahora y qué puede cambiar. Trae respuestas a las preguntas más comunes de los familiares y es corto: se lee en una tarde, solo o con otra persona de la casa.</p></div></div>
-  </section>
-  <section class="notas" id="notas">
-    <h2>Notas y fuentes</h2>
+    <div class="recurso"><p class="tipo">Guía · gratuita · España · web</p><h3><a href="https://www.cardioteca.com/salud/tabaco-alcohol-drogas/11277-ayudar-familiar-alcohol-drogas.html">Cómo ayudar a un familiar con un problema de alcohol o de drogas</a></h3><p class="autor">CardioTeca</p><p class="r">Explica CRAFT paso a paso, con frases que ayudan y otras que empeoran la conversación. Es el mejor lugar para empezar con la primera acción.</p></div>
+    <div class="recurso"><p class="tipo">Folleto · gratuito · México · PDF</p><h3><a href="https://www.gob.mx/cms/uploads/attachment/file/566350/Guia_Que_hacer_Consumo_Alcohol_2019.pdf">¿Qué hacer ante el consumo de alcohol o drogas? Orientación para las familias</a></h3><p class="autor">Comisión Nacional contra las Adicciones, México</p><p class="r">Ayuda a revisar cómo ha reaccionado la familia hasta ahora y qué puede cambiar. Trae respuestas a las preguntas más comunes de los familiares y es corto: se lee en una tarde, solo o con otra persona de la casa.</p></div>
+    </div></div>
+  </div></details></section>
+  </div>
+</div>
+
+<nav class="relacionados w" aria-label="Desafíos relacionados"><p>Desafíos relacionados</p><ul><li><a href="riesgos-adolescencia.html">Riesgos en la adolescencia</a></li><li><a href="estigma.html">Salud mental: hablar y acompañar</a></li><li><a href="suicidio.html">Suicidio y prevención</a></li><li><a href="cuidar-a-quien-cuida.html">Cuidar a quien cuida</a></li><li><a href="salud-mental-jovenes.html">Salud mental en niños y jóvenes</a></li><li><a href="seguridad-barrio.html">Seguridad en el barrio</a></li></ul></nav>
+
+<section class="notas w" id="notas"><details><summary><h2>Notas y fuentes</h2></summary>
     <ol>
       <li id="n1"><i>Radio Agricultura</i>, <a href="https://www.radioagricultura.cl/noticias/nacional/senda-amplia-atencion-del-chat-1412-a-los-fines-de-semana_20250705/">SENDA amplía atención del Chat 1412</a> (5 de julio de 2025). El chat está en senda.gob.cl, todos los días de 8:00 a 20:00.</li>
       <li id="n2">Ministerio de Salud, <a href="https://www.minsal.cl/prevencion-del-suicidio-subsecretaria-alejandra-pizarro-llama-a-identificar-las-senales-y-acompanar-a-quienes-esten-en-riesgo/">nota del 8 de septiembre de 2026</a> sobre la línea *4141.</li>
-      <li id="n3">J. Orford y otros, <a href="https://doi.org/10.1016/j.socscimed.2012.11.036">«Addiction in the family is a major but neglected contributor to the global burden of adult ill-health»</a>, <i>Social Science &amp; Medicine</i> (2012). Los autores dan la cifra como una aproximación.</li>
-      <li id="n4">Hogar de Cristo, <a href="https://www.hogardecristo.cl/consumo-problematico/">Consumo problemático de alcohol y drogas</a>, con datos de SENDA de 2019: 649.160 personas con consumo problemático y 131.943 que manifestaban necesitar tratamiento.</li>
-      <li id="n5">Ministerio de Salud, <a href="https://diprece.minsal.cl/informacion-para-la-comunidad-alcohol-y-otras-drogas/">Cuídate del alcohol y las drogas</a> (2023). Un trago equivale, por ejemplo, a una lata de cerveza o una copa de vino.</li>
-      <li id="n6">SENDA, Observatorio Chileno de Drogas, <a href="https://psiconecta.org/wp-content/uploads/2025/12/ENPG-2024-Prensa.pdf">16° Estudio Nacional de Drogas en Población General 2024, principales resultados</a> (2025). 18.668 personas de 12 a 65 años en 109 comunas.</li>
-      <li id="n7">J. Ruiz-Tagle, F. Román y Á. Castillo-Carniglia, <a href="https://doi.org/10.1016/j.puhip.2026.100798">«Sex and age differences in alcohol-attributable mortality in Chile between 2008 and 2022»</a>, <i>Public Health in Practice</i> (2026). La mayor parte de la baja ocurrió antes de 2012.</li>
-      <li id="n8">Organización Mundial de la Salud, <a href="https://www.who.int/es/news-room/fact-sheets/detail/alcohol">Alcohol</a>, nota descriptiva.</li>
-      <li id="n9">Biblioteca Nacional de Medicina de Estados Unidos, MedlinePlus, <a href="https://medlineplus.gov/spanish/ency/article/000764.htm">Abstinencia alcohólica</a>.</li>
-      <li id="n10">CardioTeca, <a href="https://www.cardioteca.com/salud/tabaco-alcohol-drogas/11277-ayudar-familiar-alcohol-drogas.html">Cómo ayudar a un familiar con un problema de alcohol o de drogas</a> (2026). Reúne los pasos usados en los estudios de CRAFT y recomendaciones del Plan Nacional sobre Drogas de España.</li>
-      <li id="n11"><i>24 Horas</i>, <a href="https://www.24horas.cl/data/alcohol-cocaina-y-pasta-base-las-drogas-mas-tratamientos-chile">Alcohol, cocaína y pasta base: las drogas por las que más personas ingresan a un tratamiento en Chile</a> (18 de junio de 2024), con datos de SENDA.</li>
-      <li id="n12">Ministerio del Interior, <a href="https://interior.gob.cl/noticias/2025/10/29/vicepresidente-elizalde-inaugura-nuevo-centro-de-tratamiento-residencial-para-mujeres-de-senda-ya-son-mas-de-70-en-todo-chile/">nota sobre un nuevo centro de tratamiento para mujeres</a> (29 de octubre de 2025). Incluye el total de personas atendidas y de centros.</li>
-      <li id="n13"><i>Chócale</i>, <a href="https://chocale.cl/2025/10/36-de-los-jovenes-ha-apostado-online-iniciando-en-promedio-a-los-15-anos/">36% de los jóvenes ha apostado en línea</a> (21 de octubre de 2025), sobre un estudio de la Corporación de Juego Responsable. El 53% de quienes juegan en línea apuesta para ganar dinero.</li>
-      <li id="n14">J. C. Oyanedel y otros, <a href="https://doi.org/10.1038/s41598-024-81057-y">«Problem gambling and subjective well-being: results of a study with a representative sample in Santiago (Chile)»</a>, <i>Scientific Reports</i> (2024). 1.032 personas.</li>
-      <li id="n15">Organización Mundial de la Salud, <a href="https://www.who.int/news-room/fact-sheets/detail/gambling">Gambling</a>, nota descriptiva (2024). Cita un estudio sueco sobre riesgo de suicidio.</li>
-      <li id="n16"><i>The Clinic</i>, <a href="https://www.theclinic.cl/2026/12/16/de-ocultar-gastos-a-intentar-recuperar-lo-perdido-experta-explica-como-identificar-si-tienes-una-adiccion-a-las-apuestas/">entrevista a Verónica Pantoja, Universidad Mayor</a> (16 de diciembre de 2026). Una señal sola no confirma un diagnóstico.</li>
-      <li id="n17">C. Tulloch y otros, <a href="https://doi.org/10.1556/2006.2021.00077">«The effect of gambling problems on the subjective wellbeing of gamblers’ family and friends»</a>, <i>Journal of Behavioral Addictions</i> (2021).</li>
-      <li id="n18">M. Archer y otros, <a href="https://doi.org/10.1111/add.14901">«Community reinforcement and family training (CRAFT)»</a>, <i>Addiction</i> (2020). Revisión de 14 estudios. En juego, entre 12,5% y 23% entró a tratamiento.</li>
-      <li id="n19">H. Roozen, R. de Waart y P. van der Kroft, <a href="https://doi.org/10.1111/j.1360-0443.2010.03016.x">«Community reinforcement and family training: an effective option to engage treatment-resistant substance-abusing individuals in treatment»</a>, <i>Addiction</i> (2010). Cuatro ensayos, 264 familiares.</li>
-      <li id="n20">ChileAtiende, <a href="https://www.chileatiende.gob.cl/fichas/11937-fono-de-orientacion-en-violencias-de-genero-1455">Fono de orientación en violencias de género, 1455</a>. Atiende de lunes a domingo, de 8:00 a 00:00 horas.</li>
-      <li id="n21">Superintendencia de Salud, <a href="https://www.superdesalud.gob.cl/orientacion-en-salud/consumo-perjudicial-o-dependencia-de-riesgo-bajo-a-moderado-de-alcohol-y-drogas-en-personas-menores-de-20-anos/">Consumo perjudicial o dependencia de alcohol y drogas en menores de 20 años</a>, problema de salud GES número 53. En isapre se paga el 20%.</li>
-      <li id="n22">Dirección de Presupuestos, <a href="https://www.dipres.gob.cl/597/articles-214466_informe_final.pdf">evaluación de los programas de tratamiento de SENDA</a>, informe final. Entre adolescentes calcula una de cada 50.</li>
-      <li id="n23">V. Abrigo, <a href="https://ipp.unab.cl/wp-content/uploads/2026/01/20260109-IPP-UNAB_Informe-Encuesta-Casen-2024_Seguridad.pdf">Seguridad en los hogares en Chile: evidencia desde la encuesta Casen 2024</a>, Instituto UNAB de Políticas Públicas (2026), tabla 3. Compara el 20% de hogares con menos ingresos con el 20% con más.</li>
-      <li id="n24">Á. Castillo-Carniglia, J. Kaufman y P. Pino, <a href="https://doi.org/10.1016/j.drugalcdep.2014.01.020">«Small area associations between social context and alcohol-attributable mortality in a middle income country»</a>, <i>Drug and Alcohol Dependence</i> (2014). 345 comunas. Compara comunas, no personas.</li>
-      <li id="n25">R. Hellum y otros, <a href="https://doi.org/10.1186/s12889-022-13293-8">«Primary outcome from a cluster-randomized trial of three formats for delivering CRAFT»</a>, <i>BMC Public Health</i> (2022). 249 familiares; el 60% respondió a los tres meses.</li>
-      <li id="n26">O. Siljeholm y otros, <a href="https://doi.org/10.1111/add.16429">«Community Reinforcement and Family Training versus counselling for parents of treatment-refusing young adults»</a>, <i>Addiction</i> (2024). 113 padres y madres.</li>
-      <li id="n27">R. Hellum y otros, <a href="https://doi.org/10.1186/s12889-024-17656-1">«Potential factors affecting the impact of community reinforcement and family training»</a>, <i>BMC Public Health</i> (2024).</li>
-      <li id="n28">Hospital Clínico de la Universidad de Chile, <a href="https://www.redclinica.cl/plantilla/programas-y-centros/programa-de-adicciones.aspx">Programa Universitario de Recuperación de Adicciones</a>.</li>
-      <li id="n29">C. Timko, A. Rubinsky y R. Billow, <a href="https://doi.org/10.1111/j.1360-0443.2006.01391.x">«Intensive referral to 12-Step self-help groups and 6-month substance use disorder outcomes»</a>, <i>Addiction</i> (2006).</li>
-      <li id="n30"><a href="https://www.alcoholicosanonimos.cl">Alcohólicos Anónimos de Chile</a>, directorio de grupos y reuniones en línea.</li>
-      <li id="n31"><a href="https://nachile.cl">Narcóticos Anónimos Chile</a>, grupos presenciales y virtuales, con un teléfono por zona. Fono de ayuda: +56 9 2751 2418.</li>
-      <li id="n32"><a href="https://www.jugadoresanonimoschile.cl">Jugadores Anónimos Chile</a>, horarios de reuniones y línea de ayuda: +56 9 8342 9868.</li>
-      <li id="n33">ChileAtiende, <a href="https://www.chileatiende.gob.cl/fichas/113223-autoexclusion-voluntaria">Autoexclusión voluntaria</a>. Rige para los casinos físicos autorizados; se pide con ClaveÚnica, en un casino o en la Superintendencia de Casinos de Juego.</li>
-      <li id="n34">J. Bond, L. A. Kaskutas y C. Weisner, <a href="https://doi.org/10.15288/jsa.2003.64.579">«The persistent influence of social networks and Alcoholics Anonymous on abstinence»</a>, <i>Journal of Studies on Alcohol</i> (2003).</li>
-      <li id="n35">R. Longabaugh y otros, <a href="https://doi.org/10.15288/jsad.2010.71.837">«Network support as a prognostic indicator of drinking outcomes: the COMBINE study»</a>, <i>Journal of Studies on Alcohol and Drugs</i> (2010). 1.373 personas.</li>
+      <li id="n3">H. Roozen, R. de Waart y P. van der Kroft, <a href="https://doi.org/10.1111/j.1360-0443.2010.03016.x">«Community reinforcement and family training: an effective option to engage treatment-resistant substance-abusing individuals in treatment»</a>, <i>Addiction</i> (2010). Cuatro ensayos, 264 familiares.</li>
+      <li id="n4">R. Hellum y otros, <a href="https://doi.org/10.1186/s12889-022-13293-8">«Primary outcome from a cluster-randomized trial of three formats for delivering CRAFT»</a>, <i>BMC Public Health</i> (2022). 249 familiares; el 60% respondió a los tres meses.</li>
+      <li id="n5">O. Siljeholm y otros, <a href="https://doi.org/10.1111/add.16429">«Community Reinforcement and Family Training versus counselling for parents of treatment-refusing young adults»</a>, <i>Addiction</i> (2024). 113 padres y madres.</li>
+      <li id="n6">CardioTeca, <a href="https://www.cardioteca.com/salud/tabaco-alcohol-drogas/11277-ayudar-familiar-alcohol-drogas.html">Cómo ayudar a un familiar con un problema de alcohol o de drogas</a> (2026). Reúne los pasos usados en los estudios de CRAFT y recomendaciones del Plan Nacional sobre Drogas de España.</li>
+      <li id="n7">R. Hellum y otros, <a href="https://doi.org/10.1186/s12889-024-17656-1">«Potential factors affecting the impact of community reinforcement and family training»</a>, <i>BMC Public Health</i> (2024).</li>
+      <li id="n8">Hospital Clínico de la Universidad de Chile, <a href="https://www.redclinica.cl/plantilla/programas-y-centros/programa-de-adicciones.aspx">Programa Universitario de Recuperación de Adicciones</a>.</li>
+      <li id="n9">C. Timko, A. Rubinsky y R. Billow, <a href="https://doi.org/10.1111/j.1360-0443.2006.01391.x">«Intensive referral to 12-Step self-help groups and 6-month substance use disorder outcomes»</a>, <i>Addiction</i> (2006).</li>
+      <li id="n10"><a href="https://www.alcoholicosanonimos.cl">Alcohólicos Anónimos de Chile</a>, directorio de grupos y reuniones en línea.</li>
+      <li id="n11"><a href="https://nachile.cl">Narcóticos Anónimos Chile</a>, grupos presenciales y virtuales, con un teléfono por zona. Fono de ayuda: +56 9 2751 2418.</li>
+      <li id="n12"><a href="https://www.jugadoresanonimoschile.cl">Jugadores Anónimos Chile</a>, horarios de reuniones y línea de ayuda: +56 9 8342 9868.</li>
+      <li id="n13">ChileAtiende, <a href="https://www.chileatiende.gob.cl/fichas/113223-autoexclusion-voluntaria">Autoexclusión voluntaria</a>. Rige para los casinos físicos autorizados; se pide con ClaveÚnica, en un casino o en la Superintendencia de Casinos de Juego.</li>
+      <li id="n14">J. Bond, L. A. Kaskutas y C. Weisner, <a href="https://doi.org/10.15288/jsa.2003.64.579">«The persistent influence of social networks and Alcoholics Anonymous on abstinence»</a>, <i>Journal of Studies on Alcohol</i> (2003).</li>
+      <li id="n15">R. Longabaugh y otros, <a href="https://doi.org/10.15288/jsad.2010.71.837">«Network support as a prognostic indicator of drinking outcomes: the COMBINE study»</a>, <i>Journal of Studies on Alcohol and Drugs</i> (2010). 1.373 personas.</li>
+      <li id="n16">J. Orford y otros, <a href="https://doi.org/10.1016/j.socscimed.2012.11.036">«Addiction in the family is a major but neglected contributor to the global burden of adult ill-health»</a>, <i>Social Science &amp; Medicine</i> (2012). Los autores dan la cifra como una aproximación.</li>
+      <li id="n17">Hogar de Cristo, <a href="https://www.hogardecristo.cl/consumo-problematico/">Consumo problemático de alcohol y drogas</a>, con datos de SENDA de 2019: 649.160 personas con consumo problemático y 131.943 que manifestaban necesitar tratamiento.</li>
+      <li id="n18">Ministerio de Salud, <a href="https://diprece.minsal.cl/informacion-para-la-comunidad-alcohol-y-otras-drogas/">Cuídate del alcohol y las drogas</a> (2023). Un trago equivale, por ejemplo, a una lata de cerveza o una copa de vino.</li>
+      <li id="n19">SENDA, Observatorio Chileno de Drogas, <a href="https://psiconecta.org/wp-content/uploads/2025/12/ENPG-2024-Prensa.pdf">16° Estudio Nacional de Drogas en Población General 2024, principales resultados</a> (2025). 18.668 personas de 12 a 65 años en 109 comunas.</li>
+      <li id="n20">J. Ruiz-Tagle, F. Román y Á. Castillo-Carniglia, <a href="https://doi.org/10.1016/j.puhip.2026.100798">«Sex and age differences in alcohol-attributable mortality in Chile between 2008 and 2022»</a>, <i>Public Health in Practice</i> (2026). La mayor parte de la baja ocurrió antes de 2012.</li>
+      <li id="n21">Organización Mundial de la Salud, <a href="https://www.who.int/es/news-room/fact-sheets/detail/alcohol">Alcohol</a>, nota descriptiva.</li>
+      <li id="n22">Biblioteca Nacional de Medicina de Estados Unidos, MedlinePlus, <a href="https://medlineplus.gov/spanish/ency/article/000764.htm">Abstinencia alcohólica</a>.</li>
+      <li id="n23"><i>24 Horas</i>, <a href="https://www.24horas.cl/data/alcohol-cocaina-y-pasta-base-las-drogas-mas-tratamientos-chile">Alcohol, cocaína y pasta base: las drogas por las que más personas ingresan a un tratamiento en Chile</a> (18 de junio de 2024), con datos de SENDA.</li>
+      <li id="n24">Ministerio del Interior, <a href="https://interior.gob.cl/noticias/2025/10/29/vicepresidente-elizalde-inaugura-nuevo-centro-de-tratamiento-residencial-para-mujeres-de-senda-ya-son-mas-de-70-en-todo-chile/">nota sobre un nuevo centro de tratamiento para mujeres</a> (29 de octubre de 2025). Incluye el total de personas atendidas y de centros.</li>
+      <li id="n25"><i>Chócale</i>, <a href="https://chocale.cl/2025/10/36-de-los-jovenes-ha-apostado-online-iniciando-en-promedio-a-los-15-anos/">36% de los jóvenes ha apostado en línea</a> (21 de octubre de 2025), sobre un estudio de la Corporación de Juego Responsable. El 53% de quienes juegan en línea apuesta para ganar dinero.</li>
+      <li id="n26">J. C. Oyanedel y otros, <a href="https://doi.org/10.1038/s41598-024-81057-y">«Problem gambling and subjective well-being: results of a study with a representative sample in Santiago (Chile)»</a>, <i>Scientific Reports</i> (2024). 1.032 personas.</li>
+      <li id="n27">Organización Mundial de la Salud, <a href="https://www.who.int/news-room/fact-sheets/detail/gambling">Gambling</a>, nota descriptiva (2024). Cita un estudio sueco sobre riesgo de suicidio.</li>
+      <li id="n28"><i>The Clinic</i>, <a href="https://www.theclinic.cl/2026/12/16/de-ocultar-gastos-a-intentar-recuperar-lo-perdido-experta-explica-como-identificar-si-tienes-una-adiccion-a-las-apuestas/">entrevista a Verónica Pantoja, Universidad Mayor</a> (16 de diciembre de 2026). Una señal sola no confirma un diagnóstico.</li>
+      <li id="n29">C. Tulloch y otros, <a href="https://doi.org/10.1556/2006.2021.00077">«The effect of gambling problems on the subjective wellbeing of gamblers’ family and friends»</a>, <i>Journal of Behavioral Addictions</i> (2021).</li>
+      <li id="n30">M. Archer y otros, <a href="https://doi.org/10.1111/add.14901">«Community reinforcement and family training (CRAFT)»</a>, <i>Addiction</i> (2020). Revisión de 14 estudios. En juego, entre 12,5% y 23% entró a tratamiento.</li>
+      <li id="n31">ChileAtiende, <a href="https://www.chileatiende.gob.cl/fichas/11937-fono-de-orientacion-en-violencias-de-genero-1455">Fono de orientación en violencias de género, 1455</a>. Atiende de lunes a domingo, de 8:00 a 00:00 horas.</li>
+      <li id="n32">Superintendencia de Salud, <a href="https://www.superdesalud.gob.cl/orientacion-en-salud/consumo-perjudicial-o-dependencia-de-riesgo-bajo-a-moderado-de-alcohol-y-drogas-en-personas-menores-de-20-anos/">Consumo perjudicial o dependencia de alcohol y drogas en menores de 20 años</a>, problema de salud GES número 53. En isapre se paga el 20%.</li>
+      <li id="n33">Dirección de Presupuestos, <a href="https://www.dipres.gob.cl/597/articles-214466_informe_final.pdf">evaluación de los programas de tratamiento de SENDA</a>, informe final. Entre adolescentes calcula una de cada 50.</li>
+      <li id="n34">V. Abrigo, <a href="https://ipp.unab.cl/wp-content/uploads/2026/01/20260109-IPP-UNAB_Informe-Encuesta-Casen-2024_Seguridad.pdf">Seguridad en los hogares en Chile: evidencia desde la encuesta Casen 2024</a>, Instituto UNAB de Políticas Públicas (2026), tabla 3. Compara el 20% de hogares con menos ingresos con el 20% con más.</li>
+      <li id="n35">Á. Castillo-Carniglia, J. Kaufman y P. Pino, <a href="https://doi.org/10.1016/j.drugalcdep.2014.01.020">«Small area associations between social context and alcohol-attributable mortality in a middle income country»</a>, <i>Drug and Alcohol Dependence</i> (2014). 345 comunas. Compara comunas, no personas.</li>
       <li id="n36">W. Miller, R. Meyers y J. S. Tonigan, <a href="https://doi.org/10.1037//0022-006x.67.5.688">«Engaging the unmotivated in treatment for alcohol problems»</a>, <i>Journal of Consulting and Clinical Psychology</i> (1999).</li>
       <li id="n37">J. Kelly, K. Humphreys y M. Ferri, <a href="https://doi.org/10.1002/14651858.cd012880.pub2">«Alcoholics Anonymous and other 12-step programs for alcohol use disorder»</a>, <i>Cochrane Database of Systematic Reviews</i> (2020). El resultado a 12 meses viene de dos ensayos con 1.936 personas.</li>
       <li id="n38">E. Bassuk y otros, <a href="https://doi.org/10.1016/j.jsat.2016.01.003">«Peer-delivered recovery support services for addictions in the United States: a systematic review»</a>, <i>Journal of Substance Abuse Treatment</i> (2016). Nueve estudios.</li>
@@ -379,75 +257,10 @@ blockquote footer{font:500 14px/1.45 var(--f-ui); color:var(--gris)}
       <li id="n51">Ficha del libro en <a href="https://www.polifemo.com/libros/esperanza-radical-una-nueva-forma-de-ayudar-a-tu-ser-querido-a-superar-su-adiccion-sin-perderte-en-el-camino/310428/">Libros Polifemo</a>.</li>
       <li id="n52"><a href="https://editorialelateneo.com.ar/descargas/Ludopat%C3%ADa_D%C3%A9bora%20Blanca-1erCAP.pdf">Primer capítulo</a>, gratis en el sitio de la editorial.</li>
     </ol>
-  </section>
-</div>
+</details></section>
 </main>
 
-
-<style id="guia-css">
-.guia{position:fixed; z-index:20; font-family:var(--f-ui); opacity:0; pointer-events:none; transition:opacity .2s}
-.guia.ver{opacity:1; pointer-events:auto}
-.guia ol{list-style:none; margin:0; padding:0}
-.guia a{display:flex; gap:10px; align-items:baseline; text-decoration:none; color:var(--gris); font:500 14px/1.3 var(--f-ui); padding:7px 0 7px 14px; border-left:3px solid var(--linea)}
-.guia a b{font:400 16px/1 'Anton',Impact,sans-serif; color:inherit; min-width:.8em}
-.guia a:hover{color:var(--negro)}
-.guia a.activo{color:var(--negro); font-weight:700; border-left-color:var(--coral)}
-.guia a.activo b{color:var(--coral)}
-.guia .g-tit{font:italic 400 15px/1.2 var(--f-texto); color:var(--gris); margin:0 0 10px}
-.guia-fila{display:none}
-@media (min-width:1180px){
-  .guia{top:110px; left:max(24px, calc(50% - 340px - 250px)); width:210px; background:var(--crema); padding:16px 16px 12px; border:1px solid var(--linea)}
-}
-@media (max-width:1179px){
-  .guia{top:var(--guia-top,0px); left:0; right:0; background:var(--crema); border-bottom:1px solid var(--linea); box-shadow:0 2px 10px rgba(0,0,0,.06)}
-  .guia .g-tit{display:none}
-  .cab{padding-top:calc(clamp(48px,7vw,96px) + 52px)}
-  .guia-fila{display:flex; align-items:center; gap:4px; padding:0 8px 0 18px; height:52px}
-  .guia-btn{display:flex; align-items:center; gap:10px; flex:1; min-width:0; background:none; border:0; padding:0; font:700 15px/1.2 var(--f-ui); color:var(--negro); text-align:left; cursor:pointer}
-  .guia-btn b{font:400 20px/1 'Anton',Impact,sans-serif; color:var(--coral)}
-  .guia-btn span{overflow:hidden; text-overflow:ellipsis; white-space:nowrap}
-  .guia-btn i{font-style:normal; color:var(--gris); margin-left:auto; transition:transform .2s}
-  .guia.abierta .guia-btn i{transform:rotate(180deg)}
-  .guia-flecha{flex:none; width:40px; height:40px; border:0; background:none; font:700 20px/1 var(--f-ui); color:var(--negro); cursor:pointer}
-  .guia-flecha:disabled{color:var(--linea); cursor:default}
-  .guia ol{display:none; padding:4px 18px 14px}
-  .guia.abierta ol{display:block}
-}
-.parte{scroll-margin-top:72px}
-@media (prefers-reduced-motion:reduce){.guia{transition:none}}
-</style>
-<script>
-(function(){
-  var links=[].slice.call(document.querySelectorAll('.indice ol a'));
-  if(!links.length) return;
-  var items=links.map(function(a,i){return {id:a.getAttribute('href').slice(1), txt:a.textContent, n:i+1}});
-  var nav=document.createElement('nav'); nav.className='guia'; nav.setAttribute('aria-label','Capítulos de este desafío');
-  nav.innerHTML='<div class="guia-fila"><button class="guia-flecha" data-d="-1" aria-label="Capítulo anterior">‹</button><button class="guia-btn" aria-expanded="false"><b></b><span></span><i>▾</i></button><button class="guia-flecha" data-d="1" aria-label="Capítulo siguiente">›</button></div><p class="g-tit">En este desafío</p><ol>'+
-    items.map(function(it){return '<li><a href="#'+it.id+'"><b>'+it.n+'</b>'+it.txt+'</a></li>'}).join('')+'</ol>';
-  document.body.appendChild(nav);
-  var as=[].slice.call(nav.querySelectorAll('ol a')), btn=nav.querySelector('.guia-btn'), actual=0;
-  function ir(i){var el=document.getElementById(items[i].id); if(el) el.scrollIntoView({behavior: matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'}); nav.classList.remove('abierta'); btn.setAttribute('aria-expanded','false');}
-  as.forEach(function(a,i){a.addEventListener('click',function(e){e.preventDefault(); ir(i);})});
-  btn.addEventListener('click',function(){var ab=nav.classList.toggle('abierta'); btn.setAttribute('aria-expanded',ab)});
-  [].forEach.call(nav.querySelectorAll('.guia-flecha'),function(f){f.addEventListener('click',function(){var j=actual+ +f.dataset.d; if(j>=0&&j<items.length) ir(j);})});
-  var indice=document.querySelector('.indice');
-  function marcar(){
-    var y=innerHeight*0.3, k=0;
-    items.forEach(function(it,i){var el=document.getElementById(it.id); if(el && el.getBoundingClientRect().top<=y) k=i;});
-    actual=k;
-    as.forEach(function(a,i){a.classList.toggle('activo',i===k); if(i===k) a.setAttribute('aria-current','true'); else a.removeAttribute('aria-current');});
-    btn.querySelector('b').textContent=items[k].n; btn.querySelector('span').textContent=items[k].txt;
-    var fl=nav.querySelectorAll('.guia-flecha'); fl[0].disabled=k===0; fl[1].disabled=k===items.length-1;
-    var r=indice.getBoundingClientRect(); var notas=document.getElementById('notas');
-    var fin=notas && notas.getBoundingClientRect().top<innerHeight*0.5;
-    var mg=document.querySelector('.migas'); nav.style.setProperty('--guia-top', (mg ? Math.max(0, Math.round(mg.getBoundingClientRect().bottom)) : 0)+'px');
-    var movil=matchMedia('(max-width:1179px)').matches; /* en móvil la barra se ve desde el inicio */
-    nav.classList.toggle('ver', (movil || r.bottom<0) && !fin);
-    if(!nav.classList.contains('ver')) nav.classList.remove('abierta');
-  }
-  addEventListener('scroll',marcar,{passive:true}); addEventListener('resize',marcar); marcar();
-})();
-</script>
+<script src="../js/desafio.js?v=1"></script>
 <script src="../js/datos/areas.js?v=46"></script>
 <script src="../js/menu.js?v=5" data-base="../"></script>
 </body>

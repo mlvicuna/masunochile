@@ -7,262 +7,70 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@500;600;700;800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
-<style>
-:root{--coral:#F0503A; --oscuro:#123F2B; --negro:#151515; --crema:#FBF6EC; --lila:#B8A4F2; --helecho:#70B865; --gris:#5b5750; --coral-txt:#B8321D; --linea:#e4dccb;
-  --f-ui:'Archivo',system-ui,sans-serif; --f-texto:'Source Serif 4',Georgia,serif}
-*{box-sizing:border-box}
-body{margin:0; background:var(--crema); color:var(--negro); font:400 20px/1.65 var(--f-texto); -webkit-font-smoothing:antialiased}
-a{color:inherit}
-.barra{display:flex; align-items:center; justify-content:space-between; padding:18px clamp(20px,4vw,48px); border-bottom:1px solid var(--linea)}
-.marca{font:400 24px/1 'Anton',sans-serif; color:var(--coral); letter-spacing:.02em; text-transform:uppercase; text-decoration:none}
-.nav{display:flex; gap:24px; font:600 15px/1 var(--f-ui)}
-.nav a{text-decoration:none}
-.col{max-width:680px; margin:0 auto; padding:0 22px}
-.cab{padding-top:clamp(48px,7vw,96px); padding-bottom:36px}
-.ruta{font:600 14px/1.4 var(--f-ui); color:var(--gris); margin:0 0 22px}
-.ruta a{text-decoration:none; color:var(--oscuro)}
-h1{font:800 clamp(38px,5.2vw,60px)/1.05 var(--f-ui); letter-spacing:-.025em; margin:0 0 26px; text-wrap:balance}
-.ir{margin:4px 0 14px}
-.ir a{display:inline-flex; align-items:center; gap:18px; padding:10px 10px 10px 24px; background:var(--coral); color:var(--negro); border-radius:999px; text-decoration:none; transition:transform .25s cubic-bezier(.16,1,.3,1), background .2s}
-.ir-txt{display:flex; flex-direction:column; line-height:1.15}
-.ir-txt em{font:italic 400 17px/1.15 var(--f-texto)}
-.ir-txt b{font:800 19px/1.15 var(--f-ui); letter-spacing:-.01em}
-.ir-flecha{display:grid; place-items:center; width:46px; height:46px; border-radius:50%; background:var(--negro); color:#fff; flex:none; transition:transform .25s cubic-bezier(.16,1,.3,1)}
-.ir-flecha svg{width:20px; height:20px; fill:none; stroke:currentColor; stroke-width:2.2; stroke-linecap:round; stroke-linejoin:round}
-.ir a:hover{transform:translateY(-2px); background:#F26A55}
-.ir a:hover .ir-flecha{transform:translateY(3px)}
-.ir a:focus-visible{outline:3px solid var(--negro); outline-offset:3px}
-@media (prefers-reduced-motion:reduce){.ir a,.ir-flecha{transition:none}}
-.entrada{font:400 clamp(21px,2vw,24px)/1.5 var(--f-texto); color:#2b2824; margin:0 0 28px}
-.meta{font:500 14px/1.5 var(--f-ui); color:var(--gris); margin:0; padding-top:18px; border-top:1px solid var(--linea)}
-figure.foto{margin:0 auto 12px; max-width:1100px; padding:0 22px}
-figure.foto img{width:100%; aspect-ratio:16/8; object-fit:cover; display:block}
-figure.foto figcaption{font:500 14px/1.5 var(--f-ui); color:var(--gris); margin-top:10px}
-.indice{margin:56px 0 8px; padding:22px 0; border-top:2px solid var(--negro); border-bottom:1px solid var(--linea); font:600 16px/1.5 var(--f-ui)}
-.indice p{margin:0 0 10px; font:italic 400 18px/1.2 var(--f-texto); color:var(--gris)}
-.indice ol{margin:0; padding-left:22px}
-.indice a{text-decoration:none}
-.indice a:hover{text-decoration:underline}
-section.parte{padding-top:64px}
-h2{font:700 clamp(27px,3vw,34px)/1.15 var(--f-ui); letter-spacing:-.02em; margin:0 0 22px; text-wrap:balance}
-h2:has(.n){display:flex; align-items:center; gap:.42em; font-size:clamp(30px,3.6vw,42px); line-height:1.08}
-h2 .n{flex:none; font:400 1.5em/1 'Anton',Impact,sans-serif; color:var(--coral); letter-spacing:0; padding-right:.36em; border-right:3px solid currentColor}
-h3{font:700 21px/1.3 var(--f-ui); letter-spacing:-.01em; margin:40px 0 10px}
-p{margin:0 0 22px}
-sup a{font:700 12px/1 var(--f-ui); color:var(--coral-txt); text-decoration:none; padding:0 1px}
-.grafico{margin:34px 0 34px; padding:24px 0; border-top:1px solid var(--linea); border-bottom:1px solid var(--linea)}
-.grafico h3{font:700 16px/1.35 var(--f-ui); margin:0 0 18px}
-.barras{display:grid; grid-template-columns:repeat(4,1fr); gap:18px; align-items:end; height:210px}
-.barras div{display:flex; flex-direction:column; justify-content:flex-end; height:calc(100% - 78px)}
-.barras span{display:block; flex:none; background:var(--coral); opacity:.45}
-.barras div:last-child span{opacity:1}
-.barras.tres{grid-template-columns:repeat(3,1fr); max-width:560px}
-.barras.dos{grid-template-columns:repeat(2,1fr); max-width:460px}
-.barras b{font:700 26px/1 var(--f-ui); margin-bottom:8px}
-.barras i{font:500 14px/1.25 var(--f-ui); font-style:normal; color:var(--gris); margin-top:8px; height:2.5em; flex:none}
-.grafico small{display:block; font:500 13px/1.45 var(--f-ui); color:var(--gris); margin-top:16px}
-blockquote{margin:40px 0; padding:0 0 0 24px; border-left:3px solid var(--coral)}
-blockquote p{font:400 italic 24px/1.45 var(--f-texto); margin:0 0 12px}
-blockquote footer{font:500 14px/1.45 var(--f-ui); color:var(--gris)}
-.tuyo{background:var(--oscuro); color:#fff; margin-top:72px; padding:clamp(56px,7vw,88px) 0}
-.tuyo h2 .n{color:var(--helecho)}
-.tuyo p{color:#eef2ee}
-.tuyo blockquote{border-left-color:var(--helecho)}
-.tuyo blockquote p{color:#fff}
-.tuyo blockquote footer{color:#fff}
-.tuyo sup a{color:var(--helecho)}
-.preguntas{list-style:none; margin:40px 0 0; padding:0; border-top:1px solid rgba(255,255,255,.2)}
-.preguntas li{font:600 clamp(22px,2.4vw,27px)/1.35 var(--f-ui); letter-spacing:-.01em; padding:22px 0; border-bottom:1px solid rgba(255,255,255,.2)}
-.circulos{margin-top:8px}
-.circulos{position:relative}
-.circulos{--col:64px}
-.circulo{position:relative; display:grid; grid-template-columns:var(--col) 1fr; column-gap:22px; padding:0 0 40px}
-.circulo>*{grid-column:2}
-.circulo::before{content:""; grid-column:1; grid-row:1 / span 9; justify-self:center; align-self:start; margin-top:2px; width:var(--d,16px); height:var(--d,16px); border-radius:50%; border:2px solid var(--coral); background:var(--crema); position:relative; z-index:1}
-.circulo:not(:last-child)::after{content:""; position:absolute; left:calc(var(--col) / 2 - 1px); top:calc(var(--d,16px) + 4px); bottom:0; width:2px; background:var(--linea)}
-.circulo:nth-child(1){--d:14px}.circulo:nth-child(2){--d:22px}.circulo:nth-child(3){--d:30px}.circulo:nth-child(4){--d:38px}.circulo:nth-child(5){--d:46px}.circulo:nth-child(6){--d:54px}.circulo:nth-child(n+7){--d:60px}
-.circulo:last-child::before{background:var(--coral)}
-@media (max-width:600px){.circulos{--col:40px}.circulo{column-gap:12px}.circulo:nth-child(n+4){--d:34px}}
-.circulo .donde{font:italic 400 18px/1.2 var(--f-texto); color:var(--coral-txt); margin:0 0 6px}
-.circulo h3{margin:0 0 10px; font-size:24px}
-.circulo p:last-child{margin-bottom:0}
-.org{display:flex; gap:10px; flex-wrap:wrap; margin-top:16px}
-.org a{font:600 15px/1 var(--f-ui); border:1.5px solid var(--negro); border-radius:999px; padding:10px 16px; text-decoration:none}
-.nosabe{background:#f3ecdd; padding:30px 28px; margin-top:28px}
-.nosabe p:last-child{margin:0}
-.profundizar{margin-top:72px}
-.profundizar h3.sub{font:italic 400 22px/1.2 var(--f-texto); color:var(--negro); margin:44px 0 4px; padding-bottom:10px; border-bottom:1px solid var(--linea)}
-.recurso{padding:24px 0; border-bottom:1px solid var(--linea)}
-.recurso:first-of-type{border-top:2px solid var(--negro)}
-.recurso .tipo{font:600 14px/1.4 var(--f-ui); color:var(--gris); margin:0 0 6px}
-.recurso h3{font:700 20px/1.3 var(--f-ui); letter-spacing:-.01em; margin:0 0 4px}
-.recurso h3 a{text-decoration:none} .recurso h3 a:hover{text-decoration:underline}
-.recurso .autor{font:500 15px/1.4 var(--f-ui); margin:0 0 10px}
-.recurso p.r{font-size:18px; margin:0}
-.orgs{margin-top:20px; display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px}
-.orgs a{display:flex; flex-direction:column; gap:12px; padding:22px 22px 20px; background:#fff; border:1px solid var(--linea); border-top:3px solid var(--oscuro); text-decoration:none; color:inherit; transition:border-color .2s}
-.orgs img{width:48px; height:48px; border-radius:50%; background:#fff; border:1px solid var(--linea); padding:9px; flex:none}
-.orgs a>div{display:flex; flex-direction:column; flex:1}
-.orgs h3{font:700 19px/1.25 var(--f-ui); margin:0 0 6px}
-.orgs p{font-size:17px; line-height:1.45; margin:0 0 14px; flex:1}
-.orgs span{font:600 14px/1 var(--f-ui); color:var(--coral-txt)}
-.orgs a:hover{border-top-color:var(--coral)}
-.orgs a:hover h4{text-decoration:underline}
-.orgs a:focus-visible{outline:3px solid var(--coral); outline-offset:2px}
-@media (max-width:560px){.orgs{grid-template-columns:1fr}}
-.buscar-orgs{display:flex; align-items:center; justify-content:space-between; gap:18px; margin-top:16px; padding:22px 24px; background:var(--oscuro); color:#fff; text-decoration:none}
-.buscar-orgs b{display:block; font:700 20px/1.25 var(--f-ui); margin-bottom:4px}
-.buscar-orgs span{display:block; font:500 16px/1.4 var(--f-ui); color:#d9e6dc}
-.buscar-orgs i{font:700 26px/1 var(--f-ui); font-style:normal; flex:none}
-.buscar-orgs:hover b{text-decoration:underline}
-.buscar-orgs:focus-visible{outline:3px solid var(--coral); outline-offset:2px}
-
-.video{position:relative; aspect-ratio:16/9; background:#000; margin:0 0 16px}
-.video iframe{position:absolute; inset:0; width:100%; height:100%; border:0}
-.recurso.lectura{display:flex; gap:20px; align-items:flex-start}
-.mini{flex:none; width:120px; height:90px; object-fit:cover; border:1px solid var(--linea); background:#fff; display:block}
-.mini.tipo-txt{display:flex; flex-direction:column; justify-content:space-between; padding:10px; font:700 13px/1.2 var(--f-ui); color:#fff; text-decoration:none}
-.mini.tipo-txt small{font:600 11px/1.2 var(--f-ui); opacity:.85}
-@media (max-width:640px){.mini{width:88px; height:68px}}
-.ayuda{font:500 16px/1.5 var(--f-ui); border-top:2px solid var(--negro); padding-top:20px; margin-top:64px}
-.ayuda b{font-weight:700}
-.ayuda p{margin:0 0 8px}
-.notas{font:400 15px/1.55 var(--f-ui); color:#3a3631; margin-top:56px; padding:28px 0 96px; border-top:1px solid var(--linea)}
-.notas h2{font-size:20px; margin-bottom:16px}
-.notas ol{padding-left:22px; margin:0}
-.notas li{margin-bottom:8px}
-@media (max-width:640px){body{font-size:18px} .nav{gap:16px; font-size:14px} .nav .nb{display:none} .barra{flex-wrap:wrap; row-gap:12px} .nav{width:100%; justify-content:space-between} figure.foto{padding:0} figure.foto figcaption{padding:0 22px} .barras{height:180px; margin-bottom:40px}}
-
-.relacionados{margin:56px 0 0; padding:22px 0 18px; border-top:2px solid var(--negro)}
-.relacionados+.indice{margin-top:28px}
-.relacionados p{margin:0 0 10px; font:italic 400 18px/1.2 var(--f-texto); color:var(--gris)}
-.relacionados ul{list-style:none; margin:0; padding:0; columns:2; column-gap:28px}
-.relacionados li{font:600 16px/1.35 var(--f-ui); padding:5px 0; break-inside:avoid}
-.relacionados a{text-decoration:none}
-.relacionados a:hover{text-decoration:underline}
-.relacionados small{font:500 13px/1 var(--f-ui); color:var(--gris)}
-@media (max-width:560px){.relacionados ul{columns:1}}
-.migas{position:sticky; top:0; z-index:40; background:rgba(251,246,236,.95); -webkit-backdrop-filter:blur(10px); backdrop-filter:blur(10px); border-bottom:1px solid var(--linea); padding:11px clamp(20px,4vw,48px)}
-.migas ol{list-style:none; margin:0; padding:0; display:flex; align-items:center; gap:8px; font:600 14px/1.3 var(--f-ui); color:var(--gris); white-space:nowrap; overflow:hidden}
-.migas li{display:flex; align-items:center; gap:8px; min-width:0}
-.migas li:not([aria-current]){flex:none}
-.migas li+li::before{content:"›"; color:var(--coral); font-weight:700}
-.migas a{color:var(--gris); text-decoration:none}
-.migas a:hover{color:var(--negro); text-decoration:underline; text-underline-offset:3px}
-.migas [aria-current]{color:var(--negro); overflow:hidden; text-overflow:ellipsis}
-.migas [aria-current] span{overflow:hidden; text-overflow:ellipsis}
-.circulo{scroll-margin-top:64px}
-.nav a{white-space:nowrap}
-@media (max-width:760px){.nav{overflow-x:auto; scrollbar-width:none; gap:18px}.nav::-webkit-scrollbar{display:none}}
-.puerta{margin:30px 0 34px; padding:20px 22px; background:#f3ecdd; border-left:4px solid var(--coral)}
-.puerta p{font:500 17px/1.5 var(--f-ui); margin:0 0 10px}
-.puerta a{font:700 16px/1.3 var(--f-ui); color:var(--coral-txt); text-underline-offset:3px}
-.puerta a i{font-style:normal}
-.puerta a:hover{color:var(--negro)}
-.puerta a[data-prep] i::after{content:"  En preparación"; font:500 13px/1 var(--f-ui); color:var(--gris)}
-</style>
+<link rel="stylesheet" href="../css/desafio.css?v=4">
 </head>
 <body>
 <header class="barra"><a class="marca" href="../#/">Minga Social</a><nav class="nav"><a href="../#/temas">Causas</a><a href="../que-puedo-hacer.html">¿Qué puedo hacer?</a><a href="../#/noticias">Noticias</a><a href="../organizaciones.html">Organizaciones</a><a href="../#/minga">¿Qué es una minga?</a><a class="nb" href="../#/buscar">Buscar</a></nav></header>
-<nav class="migas" aria-label="Estás en"><ol><li><a href="../#/temas">Causas</a></li><li><a href="../#/area/inclusion">Inclusión</a></li><li aria-current="page"><span>Neurodivergencias</span></li></ol></nav>
-<main>
-<div class="col cab">
-  <h1>Neurodivergencias</h1>
-  <p class="entrada">Un niño de dos años no se da vuelta cuando lo llaman. Su mamá lo nota y pregunta. En Chile, entre la primera preocupación de una familia y el diagnóstico de autismo pasan, en promedio, unos dos años y medio. Después viene el colegio, donde las amistades son de lo que más falta. Y más tarde el trabajo, donde muchos adultos prefieren callar lo que necesitan.</p>
-  <p class="entrada">La mayor diferencia puede venir de quien se sienta al lado. En un estudio hecho en 30 colegios, a los niños autistas les fue mejor con sus compañeros cuando se les enseñó a tres de ellos cómo acercarse que cuando se entrenó solo al niño. Con los adultos pasa algo parecido: lo que más piden en el trabajo es saber las cosas con anticipación. Eso lo puede dar un jefe, una colega o quien organiza la reunión. ¿A quién le vendría bien que se lo preguntaras?</p>
-  <p class="ir"><a href="#p3"><span class="ir-txt"><em>Esto me importa.</em><b>¿Qué puedo hacer?</b></span><span class="ir-flecha" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 5v14M6 13l6 6 6-6"/></svg></span></a></p>
+
+<main class="dos-puertas" data-color="rosado">
+<div class="poster"><img src="https://images.unsplash.com/photo-1796274329616-35605402519d?w=1800&q=72&auto=format&fit=crop" style="object-position:40% 45%" alt="Cuatro estudiantes sentados en sus puestos durante una clase">
+  <div class="w">
+    <nav class="migas" aria-label="Estás en"><ol><li><a href="../#/temas">Causas</a></li><li><a href="../#/area/inclusion">Inclusión</a></li><li aria-current="page"><span>Neurodivergencias</span></li></ol></nav>
+    <h1>Neurodivergencias</h1>
+  </div>
 </div>
-<figure class="foto"><img src="https://images.unsplash.com/photo-1796274329616-35605402519d?w=1800&q=72&auto=format&fit=crop" style="object-position:40% 45%" alt="Cuatro estudiantes sentados en sus puestos durante una clase"><figcaption>En un estudio en 30 colegios, enseñar a tres compañeros cómo acercarse a un niño autista ayudó más que entrenar solo al niño.</figcaption></figure>
-<div class="col">
-  <nav class="relacionados" aria-label="Desafíos relacionados"><p>Desafíos relacionados</p><ul><li><a href="convivencia-escolar.html">Vida escolar</a></li><li><a href="leer-comprender.html">Leer y comprender</a></li><li><a href="trastornos-alimentarios.html">Trastornos alimentarios</a></li><li><a href="cuidar-a-quien-cuida.html">Cuidar a quien cuida</a></li><li><a href="pobreza-infantil.html">Pobreza infantil</a></li><li><a href="salud-mental-jovenes.html">Salud mental en niños y jóvenes</a></li><li><a href="cohesion.html">Tolerancia y diversidad</a></li><li><a href="discapacidad.html">Personas con discapacidad</a></li><li><a href="buen-trato.html">Buen trato en el trabajo</a></li></ul></nav>
-  <nav class="indice" aria-label="En este desafío"><p>En este desafío</p><ol>
-    <li><a href="#p1">Lo que está pasando</a></li>
-    <li><a href="#p2">Por qué también es asunto tuyo</a></li>
-    <li><a href="#p3">Cómo hacerse cargo</a></li>
-    <li><a href="#p7">Organizaciones que trabajan en esto</a></li>
-    <li><a href="#p4">Lo que muestra la evidencia</a></li>
-    <li><a href="#p5">Lo que todavía no sabemos</a></li>
-    <li><a href="#p6">Para profundizar</a></li>
-  </ol></nav>
-  <section class="parte" id="p1">
-    <h2><span class="n">1</span>Lo que está pasando</h2>
-    <p>En casi todos los cursos hay alguien que se tapa los oídos cuando suena el timbre, que lee la misma línea cuatro veces o que no logra quedarse sentado. En casi todas las oficinas hay alguien que escucha mejor cuando no lo obligan a mirar a los ojos. A veces tienen un diagnóstico y a veces no. Durante mucho tiempo se les dijo flojos, mañosos o raros.</p>
 
-    <h3>Qué son el autismo, el TDAH y otros desarrollos distintos</h3>
-    <p>La palabra «neurodivergente» reúne a quienes tienen un cerebro que se desarrolla y procesa la información de otra manera. Incluye el autismo, el trastorno por déficit de atención e hiperactividad (TDAH), la dislexia, la dispraxia, la discalculia y el síndrome de Tourette. Se calcula que son entre el 15% y el 20% de la población mundial.<sup><a href="#n1">1</a></sup></p>
-    <p>El autismo cambia la forma de comunicarse, de relacionarse y de sentir los ruidos, las luces o las texturas. Nadie es autista igual que otro: hay quienes no hablan y necesitan apoyo todos los días, y quienes viven solos y trabajan. El TDAH hace difícil sostener la atención, quedarse quieto o esperar. La dislexia dificulta reconocer las palabras y leer con fluidez. Una misma persona puede tener más de una.<sup><a href="#n1">1</a></sup></p>
-    <p>¿Cuántos son en Chile? Un estudio con los datos de más de tres millones de estudiantes estimó que 1 de cada 76 es autista.<sup><a href="#n2">2</a></sup> Otro, con 272 niños pequeños de dos comunas de Santiago, llegó a 1 de cada 51.<sup><a href="#n3">3</a></sup> El TDAH es más frecuente: cerca del 10% de los niños y adolescentes, según una encuesta en cuatro provincias. En el mundo es alrededor del 7%.<sup><a href="#n4">4</a></sup><sup><a href="#n5">5</a></sup> La dislexia afecta al 7% de los escolares de primaria en el mundo. En Chile no encontramos una cifra propia.<sup><a href="#n6">6</a></sup></p>
-    <aside class="puerta"><p>Leer con dificultad puede tener muchas causas, y leerle a un niño ayuda en todas ellas.</p><a href="leer-comprender.html" data-desafio="leer-comprender">Ver Leer y comprender <i aria-hidden="true">›</i></a></aside>
-
-    <h3>La detección temprana</h3>
-    <p>Las primeras señales de autismo aparecen antes de lo que mucha gente cree. Al año, un niño que no responde a su nombre o casi no mira a los ojos. Al año y medio, que no apunta con el dedo para mostrar algo. A los dos, que no juega a imaginar ni se interesa por otros niños. Perder palabras que ya decía es una señal a cualquier edad.<sup><a href="#n7">7</a></sup> Una sola no basta para saberlo. Es motivo para contarlo en el control de salud, donde existe un cuestionario gratuito para niños de 16 a 30 meses.<sup><a href="#n8">8</a></sup></p>
-    <p>En una encuesta a 291 cuidadores chilenos, la gran mayoría mamás, la primera preocupación llegó en promedio a los dos años y cinco meses. El diagnóstico, a los cuatro años y diez meses. En siete de cada diez casos, el primero en notarlo fue uno de los papás.<sup><a href="#n9">9</a></sup> En Los Ríos, un estudio de 2026 con 160 familias también encontró que el diagnóstico llega cerca de los cinco años.<sup><a href="#n10">10</a></sup></p>
-    <p>A las mujeres suele llegarles más tarde. En un estudio italiano con 61 adultos, tres de cada cuatro recibieron el diagnóstico unos ocho años después de su primera consulta de salud mental, y las mujeres, a mayor edad que los hombres.<sup><a href="#n11">11</a></sup> En el estudio chileno con escolares hay seis niños registrados por cada niña.<sup><a href="#n2">2</a></sup> En la Encuesta Nacional de Calidad de Vida, que preguntó a personas de 15 años y más, esa diferencia no aparece: el 0,7% dijo tener el diagnóstico, unas 115 mil personas.<sup><a href="#n12">12</a></sup></p>
-    <p>Con el TDAH el camino es distinto. En la encuesta chilena, que también encontró igual frecuencia en niñas y niños, poco más de la mitad de quienes lo tenían había recibido alguna atención en el último año. Muchas veces viene junto con ansiedad, sobre todo en las niñas, y eso puede tapar lo demás.<sup><a href="#n4">4</a></sup> Una niña callada que se distrae en la última fila llama menos la atención que un niño que se levanta a cada rato.</p>
-    <aside class="puerta"><p>Los trastornos alimentarios son bastante más frecuentes en personas con TDAH, y entre quienes tienen uno también hay más personas autistas.<sup><a href="#n13">13</a></sup><sup><a href="#n14">14</a></sup></p><a href="trastornos-alimentarios.html" data-desafio="trastornos-alimentarios">Ver Trastornos alimentarios <i aria-hidden="true">›</i></a></aside>
-
-    <h3>En la sala de clases</h3>
-    <p>En 2025, los programas de integración de los colegios atendieron a 473.834 estudiantes, el 13,4% de la matrícula.<sup><a href="#n15">15</a></sup> En 2016 eran el 8,9%.<sup><a href="#n16">16</a></sup> Desde 2023, además, una ley protege a los estudiantes autistas de quedar fuera.<sup><a href="#n17">17</a></sup> Llegar a la sala es un paso grande. Lo que falta es lo que pasa ahí adentro, y sobre todo afuera, en el patio. Un cambio de horario sin aviso, un timbre muy fuerte o un trabajo en grupo en que nadie lo elige pueden arruinarle el día a un niño que ya hizo un esfuerzo grande por llegar.</p>
-    <p>Un estudio de 2026 miró la calidad de vida de 242 estudiantes autistas en colegios regulares de cuatro regiones. Lo mejor evaluado fue lo material y el respeto a sus derechos. Lo más bajo, las amistades, poder decidir por sí mismos y sentirse parte del grupo.<sup><a href="#n18">18</a></sup> En Los Ríos, cuatro de cada diez familias contaron que su hijo había sufrido acoso escolar, y una proporción parecida, que le habían acortado la jornada.<sup><a href="#n10">10</a></sup></p>
-    <p>Los reclamos también suben. Las denuncias relacionadas con autismo que recibe la Superintendencia de Educación pasaron de 723 en 2022 a 1.799 en 2024. Casi la mitad fue por maltrato.<sup><a href="#n19">19</a></sup> Una parte del aumento puede deberse a que hoy hay más niños diagnosticados y familias que saben dónde preguntar.</p>
-    <aside class="puerta"><p>La convivencia, la asistencia y la relación entre las familias y el colegio también pesan en cómo le va a cada niño.</p><a href="convivencia-escolar.html" data-desafio="convivencia-escolar">Ver Vida escolar <i aria-hidden="true">›</i></a></aside>
-
-    <h3>Los adultos neurodivergentes en el trabajo</h3>
-    <p>En el Reino Unido, donde se mide cada año, trabajan unas tres de cada diez personas autistas en edad de hacerlo.<sup><a href="#n20">20</a></sup> En Chile no existe esa cifra. Lo más cercano es una encuesta de 2023 a 64 adultos autistas. No representa a todo el país, pero muestra lo que viven. Entre quienes no contaron su diagnóstico, seis de cada diez callaron por miedo a la discriminación. Y casi ocho de cada diez dijeron que en su trabajo anterior no recibieron ninguna ayuda, ni del empleador ni de los compañeros.<sup><a href="#n21">21</a></sup></p>
-    <p>Les preguntaron qué necesitaban para trabajar bien. Las respuestas más repetidas fueron de organización y de trato.</p>
-    <div class="grafico" role="img" aria-label="Ajustes que necesitan en el trabajo 64 adultos autistas en Chile, 2023: instrucciones claras 78,1%, pausas cortas 79,7% y saber las actividades con anticipación 84,4%">
-      <h3>Lo que más necesitan en el trabajo los adultos autistas, en Chile</h3>
-      <div class="barras"><div><b>78,1%</b><span style="height:93%"></span><i>Tareas claras</i></div><div><b>79,7%</b><span style="height:94%"></span><i>Pausas cortas</i></div><div><b>84,4%</b><span style="height:100%"></span><i>Anticipación</i></div></div>
-      <small>Encuesta a 64 adultos autistas, 2023. Podían elegir varias opciones.<sup><a href="#n21">21</a></sup></small>
+<div class="w trio">
+  <div class="resumen">
+    <p class="entrada">Un niño de dos años no se da vuelta cuando lo llaman. Su mamá lo nota y pregunta. En Chile, entre la primera preocupación de una familia y el diagnóstico de autismo pasan, en promedio, unos dos años y medio. Después viene el colegio, donde las amistades son de lo que más falta. Y más tarde el trabajo, donde muchos adultos prefieren callar lo que necesitan.</p>
+    <p class="entrada">La mayor diferencia puede venir de quien se sienta al lado. En un estudio hecho en 30 colegios, a los niños autistas les fue mejor con sus compañeros cuando se les enseñó a tres de ellos cómo acercarse que cuando se entrenó solo al niño. Con los adultos pasa algo parecido: lo que más piden en el trabajo es saber las cosas con anticipación. Eso lo puede dar un jefe, una colega o quien organiza la reunión. ¿A quién le vendría bien que se lo preguntaras?</p>
+    <p class="ir"><a href="#p3"><span class="ir-txt"><em>Esto me importa.</em><b>¿Qué puedo hacer?</b></span><span class="ir-flecha" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 5v14M6 13l6 6 6-6"/></svg></span></a></p>
+  </div>
+  <section class="parte tuyo" id="p2">
+    <h2>Por qué también es asunto tuyo</h2>
+    <div class="col">
+    <p>El cumpleaños fue el sábado y había una lista de invitados. Alguien preguntó por el niño que siempre está solo en la reja, y otro contestó que a él no le gustan esas cosas. Nadie se lo preguntó. Así empieza muchas veces la soledad de una persona: con una decisión amable que otros toman por ella. Años después es una colega que no fue al almuerzo del equipo, y tampoco se le preguntó. Casi todos tenemos cerca a alguien que entiende el mundo por otro camino, lo sepamos o no. Puede ser tu sobrino, la persona que atiende la caja o tú. Lo que hace difícil su día depende en buena parte de los que estamos alrededor: si avisamos los cambios, si explicamos lo que dimos por obvio, si esperamos un poco más la respuesta. Una mamá que llega agotada a la reunión de apoderados también lo nota. Los lugares donde alguien distinto puede estar tranquilo los hacen las personas que ya están ahí, y tú estás en varios.</p>
     </div>
-    <p>Aun así, más de la mitad nunca había pedido un ajuste.<sup><a href="#n21">21</a></sup> En otro estudio chileno, jóvenes autistas explicaron por qué: temen que pedirlo los haga parecer menos capaces.<sup><a href="#n22">22</a></sup> Con el TDAH en adultos sabemos todavía menos. En una universidad chilena, un 31% de los estudiantes de medicina dio positivo en un cuestionario de sospecha, y solo un 7% tenía un diagnóstico previo.<sup><a href="#n23">23</a></sup></p>
-
-    <h3>Acompañar a las familias</h3>
-    <p>Un diagnóstico cambia la vida de toda la casa. En una segunda encuesta a cuidadores chilenos, en un tercio de los hogares alguien había dejado su trabajo para cuidar, y en casi la mitad alguien había reducido sus horas. Uno de cada cuatro se sentía frustrado muchas veces o siempre al buscar ayuda.<sup><a href="#n24">24</a></sup> La ley permite a los papás salir del trabajo cuando el colegio los llama por una emergencia con su hijo autista. Para usar ese permiso hay que inscribirse antes en la Dirección del Trabajo.<sup><a href="#n25">25</a></sup></p>
-    <p>Aquí pesan los ingresos. El diagnóstico y las terapias cuestan, y son largas. Más de seis de cada diez familias pagan una parte o todo. Los principales obstáculos que nombran son los costos, las listas de espera y que no haya atención cerca.<sup><a href="#n24">24</a></sup> Quienes se atienden en el sistema público llegan menos.</p>
-    <div class="grafico" role="img" aria-label="Personas autistas que nunca han recibido tratamiento, según sus cuidadores, en Chile: 11,9% de quienes se atienden en el sistema privado y 23% de quienes se atienden en el sistema público">
-      <h3>Personas autistas que nunca han recibido un tratamiento, en Chile</h3>
-      <div class="barras"><div><b>11,9%</b><span style="height:52%"></span><i>Privado</i></div><div><b>23%</b><span style="height:100%"></span><i>Público</i></div></div>
-      <small>Según el sistema de salud en que se atienden. Encuesta a cuidadores publicada en 2022.<sup><a href="#n24">24</a></sup></small>
-    </div>
-    <p>También hay niños que nadie ha detectado. El estudio con escolares calcula que unos 26 mil niños y jóvenes autistas de 6 a 18 años no aparecen con ese apoyo en su colegio. El registro es más bajo entre los niños mapuche y los inmigrantes, lo que hace pensar que a ellos se los reconoce menos.<sup><a href="#n2">2</a></sup></p>
-    <aside class="puerta"><p>Cuando los ingresos no alcanzan, pagar un diagnóstico o una terapia es más difícil. La pobreza pesa también en otras partes de la infancia.</p><a href="pobreza-infantil.html" data-desafio="pobreza-infantil">Ver Pobreza infantil <i aria-hidden="true">›</i></a></aside>
-    <aside class="puerta"><p>Detrás de muchas personas que necesitan apoyo hay alguien que cuida, casi siempre una mujer y muchas veces sin relevo.</p><a href="cuidar-a-quien-cuida.html" data-desafio="cuidar-a-quien-cuida">Ver Cuidar a quien cuida <i aria-hidden="true">›</i></a></aside>
   </section>
 </div>
-<section class="parte tuyo" id="p2"><div class="col">
-  <h2><span class="n">2</span>Por qué también es asunto tuyo</h2>
-  <p>El cumpleaños fue el sábado y había una lista de invitados. Alguien preguntó por el niño que siempre está solo en la reja, y otro contestó que a él no le gustan esas cosas. Nadie se lo preguntó. Así empieza muchas veces la soledad de una persona: con una decisión amable que otros toman por ella. Años después es una colega que no fue al almuerzo del equipo, y tampoco se le preguntó. Casi todos tenemos cerca a alguien que entiende el mundo por otro camino, lo sepamos o no. Puede ser tu sobrino, la persona que atiende la caja o tú. Lo que hace difícil su día depende en buena parte de los que estamos alrededor: si avisamos los cambios, si explicamos lo que dimos por obvio, si esperamos un poco más la respuesta. Una mamá que llega agotada a la reunión de apoderados también lo nota. Los lugares donde alguien distinto puede estar tranquilo los hacen las personas que ya están ahí, y tú estás en varios.</p>
-</div></section>
-<div class="col">
-  <section class="parte" id="p3">
-    <h2><span class="n">3</span>Cómo hacerse cargo</h2>
-    <p>Son dos acciones, una para el trabajo y otra para el colegio. La primera la puedes empezar esta semana con una conversación. La segunda necesita a otros apoderados, a un profesor y algunas semanas del año. En ninguna tienes que diagnosticar a nadie ni saber mucho del tema. Hay que preguntar y escuchar la respuesta.</p>
-    <div class="circulos">
+
+<nav class="puertas w" aria-label="Las dos partes de este desafío">
+  <a href="#p3"><b>Lo que puedes hacer tú</b><span>Dos acciones y las organizaciones que ya trabajan en esto. 4 minutos de lectura.</span></a>
+  <a href="#p1"><b>El desafío en profundidad</b><span>Lo que está pasando, la evidencia y dónde seguir leyendo. 10 minutos de lectura.</span></a>
+</nav>
+
+<div id="parte1">
+  <section class="parte w" id="p3">
+    <div class="cabeza"><h2>Cómo hacerse cargo</h2><div><p>Son dos acciones, una para el trabajo y otra para el colegio. La primera la puedes empezar esta semana con una conversación. La segunda necesita a otros apoderados, a un profesor y algunas semanas del año. En ninguna tienes que diagnosticar a nadie ni saber mucho del tema. Hay que preguntar y escuchar la respuesta.</p></div></div>
+    <div class="circulos par">
       <div class="circulo" id="hacer-1">
         <p class="donde">En tu trabajo, desde esta semana</p>
         <h3>Hacer en tu trabajo los ajustes que necesita una persona neurodivergente</h3>
-        <p>Una revisión de diez estudios encontró que los ajustes se relacionan con mantenerse en el trabajo y estar más satisfecho en él, sobre todo cuando se acuerdan con cada persona y hay una buena relación con la jefatura.<sup><a href="#n26">26</a></sup> La mayoría es fácil de hacer: en una encuesta a empleadores de Estados Unidos, seis de cada diez ajustes no tuvieron ningún costo.<sup><a href="#n27">27</a></sup></p>
+        <p>Una revisión de diez estudios encontró que los ajustes se relacionan con mantenerse en el trabajo y estar más satisfecho en él, sobre todo cuando se acuerdan con cada persona y hay una buena relación con la jefatura.<sup><a href="#n1">1</a></sup> La mayoría es fácil de hacer: en una encuesta a empleadores de Estados Unidos, seis de cada diez ajustes no tuvieron ningún costo.<sup><a href="#n2">2</a></sup></p>
+        <details><summary>Cómo hacerlo, paso a paso</summary>
         <p><b>Pregunta.</b> Si alguien de tu equipo te contó que es neurodivergente, dile: «¿Qué te ayuda a trabajar bien y qué te lo hace difícil?». Cada persona necesita cosas distintas.</p>
         <p><b>Empieza por lo que sirve a todos.</b> Manda el tema de la reunión el día antes. Deja las tareas por escrito, con fecha y prioridad. Avisa los cambios apenas los sepas. Di lo que quieres decir, sin indirectas.</p>
-        <p><b>Cuida el lugar.</b> Audífonos para el ruido, un puesto alejado del paso, una luz menos fuerte, pausas cortas. Y que el almuerzo del equipo sea una invitación que se puede rechazar.<sup><a href="#n28">28</a></sup></p>
-        <p><b>Prueba y revisa.</b> Elijan juntos uno o dos cambios y conversen en un mes si funcionaron. Si no eres jefe, puedes hacer varios de estos en las reuniones que organizas y ofrecerte como la persona a quien acudir con dudas. En empresas con gestor de inclusión, esa persona puede ayudar a revisar el puesto.<sup><a href="#n29">29</a></sup> La guía del Instituto de Salud Pública trae más ideas y es gratuita.<sup><a href="#n28">28</a></sup></p>
-        <p><b>Qué cuidar.</b> No le preguntes a alguien si es autista ni lo comentes con otros. Contarlo es decisión suya. Los estudios son pequeños y todavía no dicen qué ajuste sirve más.<sup><a href="#n26">26</a></sup></p>
+        <p><b>Cuida el lugar.</b> Audífonos para el ruido, un puesto alejado del paso, una luz menos fuerte, pausas cortas. Y que el almuerzo del equipo sea una invitación que se puede rechazar.<sup><a href="#n3">3</a></sup></p>
+        <p><b>Prueba y revisa.</b> Elijan juntos uno o dos cambios y conversen en un mes si funcionaron. Si no eres jefe, puedes hacer varios de estos en las reuniones que organizas y ofrecerte como la persona a quien acudir con dudas. En empresas con gestor de inclusión, esa persona puede ayudar a revisar el puesto.<sup><a href="#n4">4</a></sup> La guía del Instituto de Salud Pública trae más ideas y es gratuita.<sup><a href="#n3">3</a></sup></p>
+        <p><b>Qué cuidar.</b> No le preguntes a alguien si es autista ni lo comentes con otros. Contarlo es decisión suya. Los estudios son pequeños y todavía no dicen qué ajuste sirve más.<sup><a href="#n1">1</a></sup></p>
+        </details>
       </div>
       <div class="circulo" id="hacer-2">
         <p class="donde">Con otros apoderados y el colegio, durante un semestre</p>
         <h3>Proponer en el colegio un programa en que los compañeros apoyan a estudiantes autistas</h3>
-        <p>Es la acción con mejor respaldo. En 30 colegios de Estados Unidos, un adulto enseñó a tres compañeros de cada niño autista a invitar, conversar y jugar con quien se queda aparte. Fueron 12 sesiones en seis semanas. Los niños autistas pasaron menos recreos solos y más compañeros los nombraron como amigos. Tres meses después, el cambio seguía.<sup><a href="#n30">30</a></sup><sup><a href="#n31">31</a></sup></p>
-        <p><b>Con quién hablar.</b> Con el profesor jefe y quien coordina el programa de integración (PIE). Si hay más familias interesadas, llévenlo al centro de padres. La norma que aplica la ley de autismo en los colegios pide un plan para cada estudiante, y entre las medidas que propone está el trabajo con sus compañeros para evitar el maltrato.<sup><a href="#n32">32</a></sup></p>
-        <p><b>Qué proponer.</b> Una guía chilena, de la Fundación Apoyo Autismo Chile, lo ordena en tres etapas. Primero, el curso aprende qué es la neurodiversidad. Después, un adulto guía juegos y enseña a relacionarse. Al final, los compañeros apoyan solos, por ejemplo en el patio o al cambiar de sala.<sup><a href="#n33">33</a></sup> Pueden partir con un curso, reunirse una vez a la semana y mirar al terminar quién sigue solo en el recreo.</p>
+        <p>Es la acción con mejor respaldo. En 30 colegios de Estados Unidos, un adulto enseñó a tres compañeros de cada niño autista a invitar, conversar y jugar con quien se queda aparte. Fueron 12 sesiones en seis semanas. Los niños autistas pasaron menos recreos solos y más compañeros los nombraron como amigos. Tres meses después, el cambio seguía.<sup><a href="#n5">5</a></sup><sup><a href="#n6">6</a></sup></p>
+        <details><summary>Cómo hacerlo, paso a paso</summary>
+        <p><b>Con quién hablar.</b> Con el profesor jefe y quien coordina el programa de integración (PIE). Si hay más familias interesadas, llévenlo al centro de padres. La norma que aplica la ley de autismo en los colegios pide un plan para cada estudiante, y entre las medidas que propone está el trabajo con sus compañeros para evitar el maltrato.<sup><a href="#n7">7</a></sup></p>
+        <p><b>Qué proponer.</b> Una guía chilena, de la Fundación Apoyo Autismo Chile, lo ordena en tres etapas. Primero, el curso aprende qué es la neurodiversidad. Después, un adulto guía juegos y enseña a relacionarse. Al final, los compañeros apoyan solos, por ejemplo en el patio o al cambiar de sala.<sup><a href="#n8">8</a></sup> Pueden partir con un curso, reunirse una vez a la semana y mirar al terminar quién sigue solo en el recreo.</p>
         <p><b>En tu casa.</b> Cuéntale a tu hijo que hay niños que se comunican de otra manera, y que se puede invitar una segunda vez aunque la primera no contesten. En el próximo cumpleaños, llama antes a la familia y pregunta qué lo haría más cómodo.</p>
         <p><b>Qué cuidar.</b> Nada parte sin el acuerdo del estudiante y de su familia, y no se habla de su diagnóstico sin permiso. Que ayuden varios compañeros por turnos, para que ninguno cargue solo. El adulto sigue siendo el responsable.</p>
+        </details>
       </div>
     </div>
   </section>
-  <section class="parte" id="p7">
-    <h2><span class="n">4</span>Organizaciones que trabajan en esto</h2>
-    <p>Hay personas que ya están trabajando en esto. Conoce lo que hacen y, si quieres hacer más, súmate.</p>
+
+  <section class="parte banda arena" id="p7"><div class="w">
+    <div class="cabeza"><h2>Organizaciones que trabajan en esto</h2><p>Hay personas que ya están trabajando en esto. Conoce lo que hacen y, si quieres hacer más, súmate.</p></div>
     <div class="orgs">
       <a href="https://www.apoyoautismochileepaa.cl/hazte-socio-o-voluntario/"><img src="https://www.google.com/s2/favicons?domain=apoyoautismochileepaa.cl&sz=64" alt=""><div><h3>Fundación Apoyo Autismo Chile</h3><p>Desde Viña del Mar acompaña a personas autistas de todas las edades y a sus familias, y forma a profesionales. Recibe voluntarios.</p><span>apoyoautismochileepaa.cl</span></div></a>
       <a href="https://fuan.cl/"><img src="https://www.google.com/s2/favicons?domain=fuan.cl&sz=64" alt=""><div><h3>Fundación Unión Autismo y Neurodiversidad</h3><p>Difunde material gratuito para familias, colegios y equipos de salud, y crea espacios de encuentro.</p><span>fuan.cl</span></div></a>
@@ -275,86 +83,147 @@ blockquote footer{font:500 14px/1.45 var(--f-ui); color:var(--gris)}
       <a href="https://disfam.org/chile/"><img src="https://www.google.com/s2/favicons?domain=disfam.org&sz=64" alt=""><div><h3>Disfam Chile</h3><p>Red de familias que informa y orienta sobre la dislexia y otras dificultades para aprender.</p><span>disfam.org</span></div></a>
     </div>
     <a class="buscar-orgs" href="../organizaciones.html?area=inclusion&amp;desde=neurodivergencias"><div><b>Busca organizaciones cerca de ti</b><span>Más de 17 mil organizaciones de todo Chile, por región, comuna y causa.</span></div><i aria-hidden="true">›</i></a>
+  </div></section>
+  <a class="sigue" href="#p1"><div class="w"><b>El desafío en profundidad</b><span>Lo que está pasando, la evidencia y dónde seguir leyendo. 10 minutos de lectura.</span></div></a>
+</div>
+
+<div id="parte2">
+  <section class="parte w" id="p1">
+    <h2>Lo que está pasando</h2>
+    <div class="fila uno"><div class="lee">
+    <p>En casi todos los cursos hay alguien que se tapa los oídos cuando suena el timbre, que lee la misma línea cuatro veces o que no logra quedarse sentado. En casi todas las oficinas hay alguien que escucha mejor cuando no lo obligan a mirar a los ojos. A veces tienen un diagnóstico y a veces no. Durante mucho tiempo se les dijo flojos, mañosos o raros.</p>
+    </div><div class="lado"><div class="cien" role="img" aria-label="13 de cada 100"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    <p class="cien-t">En 2025, el 13,4% de los estudiantes participó en los programas de integración de los colegios.<sup><a href="#n9">9</a></sup></p></div></div>
+    <details class="cap"><summary><h3>Qué son el autismo, el TDAH y otros desarrollos distintos</h3><p>Un estudio con más de tres millones de estudiantes estimó que uno de cada 76 es autista.</p><b>1 de 76</b></summary>
+      <div class="fila"><div class="lee">
+        <p>La palabra «neurodivergente» reúne a quienes tienen un cerebro que se desarrolla y procesa la información de otra manera. Incluye el autismo, el trastorno por déficit de atención e hiperactividad (TDAH), la dislexia, la dispraxia, la discalculia y el síndrome de Tourette. Se calcula que son entre el 15% y el 20% de la población mundial.<sup><a href="#n10">10</a></sup></p>
+    <p>El autismo cambia la forma de comunicarse, de relacionarse y de sentir los ruidos, las luces o las texturas. Nadie es autista igual que otro: hay quienes no hablan y necesitan apoyo todos los días, y quienes viven solos y trabajan. El TDAH hace difícil sostener la atención, quedarse quieto o esperar. La dislexia dificulta reconocer las palabras y leer con fluidez. Una misma persona puede tener más de una.<sup><a href="#n10">10</a></sup></p>
+    <p>¿Cuántos son en Chile? Un estudio con los datos de más de tres millones de estudiantes estimó que 1 de cada 76 es autista.<sup><a href="#n11">11</a></sup> Otro, con 272 niños pequeños de dos comunas de Santiago, llegó a 1 de cada 51.<sup><a href="#n12">12</a></sup> El TDAH es más frecuente: cerca del 10% de los niños y adolescentes, según una encuesta en cuatro provincias. En el mundo es alrededor del 7%.<sup><a href="#n13">13</a></sup><sup><a href="#n14">14</a></sup> La dislexia afecta al 7% de los escolares de primaria en el mundo. En Chile no encontramos una cifra propia.<sup><a href="#n15">15</a></sup></p>
+      </div><div class="lado"><aside class="puerta"><p>Leer con dificultad puede tener muchas causas, y leerle a un niño ayuda en todas ellas.</p><a href="leer-comprender.html" data-desafio="leer-comprender">Ver Leer y comprender <i aria-hidden="true">›</i></a></aside></div></div>
+    </details>
+    <details class="cap"><summary><h3>La detección temprana</h3><p>En siete de cada diez casos, el primero en notarlo fue uno de los papás.</p><b>7 de 10</b></summary>
+      <div class="fila"><div class="lee">
+        <p>Las primeras señales de autismo aparecen antes de lo que mucha gente cree. Al año, un niño que no responde a su nombre o casi no mira a los ojos. Al año y medio, que no apunta con el dedo para mostrar algo. A los dos, que no juega a imaginar ni se interesa por otros niños. Perder palabras que ya decía es una señal a cualquier edad.<sup><a href="#n16">16</a></sup> Una sola no basta para saberlo. Es motivo para contarlo en el control de salud, donde existe un cuestionario gratuito para niños de 16 a 30 meses.<sup><a href="#n17">17</a></sup></p>
+    <p>En una encuesta a 291 cuidadores chilenos, la gran mayoría mamás, la primera preocupación llegó en promedio a los dos años y cinco meses. El diagnóstico, a los cuatro años y diez meses. En siete de cada diez casos, el primero en notarlo fue uno de los papás.<sup><a href="#n18">18</a></sup> En Los Ríos, un estudio de 2026 con 160 familias también encontró que el diagnóstico llega cerca de los cinco años.<sup><a href="#n19">19</a></sup></p>
+    <p>A las mujeres suele llegarles más tarde. En un estudio italiano con 61 adultos, tres de cada cuatro recibieron el diagnóstico unos ocho años después de su primera consulta de salud mental, y las mujeres, a mayor edad que los hombres.<sup><a href="#n20">20</a></sup> En el estudio chileno con escolares hay seis niños registrados por cada niña.<sup><a href="#n11">11</a></sup> En la Encuesta Nacional de Calidad de Vida, que preguntó a personas de 15 años y más, esa diferencia no aparece: el 0,7% dijo tener el diagnóstico, unas 115 mil personas.<sup><a href="#n21">21</a></sup></p>
+    <p>Con el TDAH el camino es distinto. En la encuesta chilena, que también encontró igual frecuencia en niñas y niños, poco más de la mitad de quienes lo tenían había recibido alguna atención en el último año. Muchas veces viene junto con ansiedad, sobre todo en las niñas, y eso puede tapar lo demás.<sup><a href="#n13">13</a></sup> Una niña callada que se distrae en la última fila llama menos la atención que un niño que se levanta a cada rato.</p>
+      </div><div class="lado"><aside class="puerta"><p>Los trastornos alimentarios son bastante más frecuentes en personas con TDAH, y entre quienes tienen uno también hay más personas autistas.<sup><a href="#n22">22</a></sup><sup><a href="#n23">23</a></sup></p><a href="trastornos-alimentarios.html" data-desafio="trastornos-alimentarios">Ver Trastornos alimentarios <i aria-hidden="true">›</i></a></aside></div></div>
+    </details>
+    <details class="cap"><summary><h3>En la sala de clases</h3><p>Los programas de integración atendieron en 2025 al 13,4% de los estudiantes. En 2016 era el 8,9%.</p><b>13,4%</b></summary>
+      <div class="fila"><div class="lee">
+        <p>En 2025, los programas de integración de los colegios atendieron a 473.834 estudiantes, el 13,4% de la matrícula.<sup><a href="#n9">9</a></sup> En 2016 eran el 8,9%.<sup><a href="#n24">24</a></sup> Desde 2023, además, una ley protege a los estudiantes autistas de quedar fuera.<sup><a href="#n25">25</a></sup> Llegar a la sala es un paso grande. Lo que falta es lo que pasa ahí adentro, y sobre todo afuera, en el patio. Un cambio de horario sin aviso, un timbre muy fuerte o un trabajo en grupo en que nadie lo elige pueden arruinarle el día a un niño que ya hizo un esfuerzo grande por llegar.</p>
+    <p>Un estudio de 2026 miró la calidad de vida de 242 estudiantes autistas en colegios regulares de cuatro regiones. Lo mejor evaluado fue lo material y el respeto a sus derechos. Lo más bajo, las amistades, poder decidir por sí mismos y sentirse parte del grupo.<sup><a href="#n26">26</a></sup> En Los Ríos, cuatro de cada diez familias contaron que su hijo había sufrido acoso escolar, y una proporción parecida, que le habían acortado la jornada.<sup><a href="#n19">19</a></sup></p>
+    <p>Los reclamos también suben. Las denuncias relacionadas con autismo que recibe la Superintendencia de Educación pasaron de 723 en 2022 a 1.799 en 2024. Casi la mitad fue por maltrato.<sup><a href="#n27">27</a></sup> Una parte del aumento puede deberse a que hoy hay más niños diagnosticados y familias que saben dónde preguntar.</p>
+      </div><div class="lado"><div class="grafico" role="img" aria-label="Estudiantes en programas de integración: 2016, 8,9%, 2025, 13,4%"><h3>Estudiantes en programas de integración</h3><div class="barras"><div style="--v:66"><b>8,9%</b><span></span><i>2016</i></div><div style="--v:100"><b>13,4%</b><span></span><i>2025</i></div></div><small>The Clinic.<sup><a href="#n24">24</a></sup></small></div>
+        <aside class="puerta"><p>La convivencia, la asistencia y la relación entre las familias y el colegio también pesan en cómo le va a cada niño.</p><a href="convivencia-escolar.html" data-desafio="convivencia-escolar">Ver Vida escolar <i aria-hidden="true">›</i></a></aside></div></div>
+    </details>
+    <details class="cap"><summary><h3>Los adultos neurodivergentes en el trabajo</h3><p>El 84,4% de los adultos autistas de una encuesta necesita saber las actividades con anticipación.</p><b>84,4%</b></summary>
+      <div class="fila"><div class="lee">
+        <p>En el Reino Unido, donde se mide cada año, trabajan unas tres de cada diez personas autistas en edad de hacerlo.<sup><a href="#n28">28</a></sup> En Chile no existe esa cifra. Lo más cercano es una encuesta de 2023 a 64 adultos autistas. No representa a todo el país, pero muestra lo que viven. Entre quienes no contaron su diagnóstico, seis de cada diez callaron por miedo a la discriminación. Y casi ocho de cada diez dijeron que en su trabajo anterior no recibieron ninguna ayuda, ni del empleador ni de los compañeros.<sup><a href="#n29">29</a></sup></p>
+    <p>Les preguntaron qué necesitaban para trabajar bien. Las respuestas más repetidas fueron de organización y de trato.</p>
+    
+    <p>Aun así, más de la mitad nunca había pedido un ajuste.<sup><a href="#n29">29</a></sup> En otro estudio chileno, jóvenes autistas explicaron por qué: temen que pedirlo los haga parecer menos capaces.<sup><a href="#n30">30</a></sup> Con el TDAH en adultos sabemos todavía menos. En una universidad chilena, un 31% de los estudiantes de medicina dio positivo en un cuestionario de sospecha, y solo un 7% tenía un diagnóstico previo.<sup><a href="#n31">31</a></sup></p>
+      </div><div class="lado"><div class="grafico" role="img" aria-label="Ajustes que necesitan en el trabajo 64 adultos autistas en Chile, 2023: instrucciones claras 78,1%, pausas cortas 79,7% y saber las actividades con anticipación 84,4%">
+      <h3>Lo que más necesitan en el trabajo los adultos autistas, en Chile</h3>
+      <div class="barras"><div style="--v:93"><b>78,1%</b><span></span><i>Tareas claras</i></div><div style="--v:94"><b>79,7%</b><span></span><i>Pausas cortas</i></div><div style="--v:100"><b>84,4%</b><span></span><i>Anticipación</i></div></div>
+      <small>Encuesta a 64 adultos autistas, 2023. Podían elegir varias opciones.<sup><a href="#n29">29</a></sup></small>
+    </div></div></div>
+    </details>
+    <details class="cap"><summary><h3>Acompañar a las familias</h3><p>Uno de cada cuatro cuidadores se sentía frustrado muchas veces o siempre al buscar ayuda.</p><b>1 de 4</b></summary>
+      <div class="fila"><div class="lee">
+        <p>Un diagnóstico cambia la vida de toda la casa. En una segunda encuesta a cuidadores chilenos, en un tercio de los hogares alguien había dejado su trabajo para cuidar, y en casi la mitad alguien había reducido sus horas. Uno de cada cuatro se sentía frustrado muchas veces o siempre al buscar ayuda.<sup><a href="#n32">32</a></sup> La ley permite a los papás salir del trabajo cuando el colegio los llama por una emergencia con su hijo autista. Para usar ese permiso hay que inscribirse antes en la Dirección del Trabajo.<sup><a href="#n33">33</a></sup></p>
+    <p>Aquí pesan los ingresos. El diagnóstico y las terapias cuestan, y son largas. Más de seis de cada diez familias pagan una parte o todo. Los principales obstáculos que nombran son los costos, las listas de espera y que no haya atención cerca.<sup><a href="#n32">32</a></sup> Quienes se atienden en el sistema público llegan menos.</p>
+    
+    <p>También hay niños que nadie ha detectado. El estudio con escolares calcula que unos 26 mil niños y jóvenes autistas de 6 a 18 años no aparecen con ese apoyo en su colegio. El registro es más bajo entre los niños mapuche y los inmigrantes, lo que hace pensar que a ellos se los reconoce menos.<sup><a href="#n11">11</a></sup></p>
+      </div><div class="lado"><div class="grafico" role="img" aria-label="Personas autistas que nunca han recibido tratamiento, según sus cuidadores, en Chile: 11,9% de quienes se atienden en el sistema privado y 23% de quienes se atienden en el sistema público">
+      <h3>Personas autistas que nunca han recibido un tratamiento, en Chile</h3>
+      <div class="barras"><div style="--v:52"><b>11,9%</b><span></span><i>Privado</i></div><div style="--v:100"><b>23%</b><span></span><i>Público</i></div></div>
+      <small>Según el sistema de salud en que se atienden. Encuesta a cuidadores publicada en 2022.<sup><a href="#n32">32</a></sup></small>
+    </div>
+        <aside class="puerta"><p>Cuando los ingresos no alcanzan, pagar un diagnóstico o una terapia es más difícil. La pobreza pesa también en otras partes de la infancia.</p><a href="pobreza-infantil.html" data-desafio="pobreza-infantil">Ver Pobreza infantil <i aria-hidden="true">›</i></a></aside>
+        <aside class="puerta"><p>Detrás de muchas personas que necesitan apoyo hay alguien que cuida, casi siempre una mujer y muchas veces sin relevo.</p><a href="cuidar-a-quien-cuida.html" data-desafio="cuidar-a-quien-cuida">Ver Cuidar a quien cuida <i aria-hidden="true">›</i></a></aside></div></div>
+    </details>
   </section>
-  <section class="parte" id="p4">
-    <h2><span class="n">5</span>Lo que muestra la evidencia</h2>
-    <h3>Los compañeros son buena parte del apoyo</h3>
-    <p>El estudio de los 30 colegios comparó a los niños cuyos compañeros recibieron la enseñanza con los que se entrenaron solos, y a los primeros les fue mejor.<sup><a href="#n31">31</a></sup> En la enseñanza media, otro ensayo comparó a 51 estudiantes con discapacidades severas apoyados por compañeros con 48 que tenían solo apoyo de adultos. Los primeros conversaron más con otros, participaron más en clases e hicieron más amigos nuevos. Varias de esas amistades duraban uno o dos semestres después.<sup><a href="#n34">34</a></sup> Una revisión de 28 estudios en salas regulares llega a resultados parecidos y destaca también los apoyos visuales.<sup><a href="#n35">35</a></sup> Eso sí, los estudios que comparan grupos son pocos: una búsqueda encontró cinco.<sup><a href="#n36">36</a></sup></p>
-    <h3>Los niños autistas también quieren amigos</h3>
-    <p>Se suele pensar que prefieren estar solos. En un estudio con sensores en el patio, los niños autistas pasaban tanto tiempo con otros como sus compañeros y se sentían igual de solos. Tenían menos amistades correspondidas. Los que eran más queridos por el grupo se sentían menos solos.<sup><a href="#n37">37</a></sup></p>
-    <h3>El acoso escolar los alcanza más</h3>
-    <p>Al reunir 34 estudios, dos de cada tres estudiantes autistas habían sufrido acoso, bastante más que sus compañeros. Las cifras varían mucho entre países y formas de medir.<sup><a href="#n38">38</a></sup></p>
-    <h3>Los malentendidos van en las dos direcciones</h3>
-    <p>A 254 personas les contaron el caso de un trabajador autista que lo estaba pasando mal. Entendió bien lo que le ocurría la mitad de los participantes autistas y menos de un tercio de los demás.<sup><a href="#n39">39</a></sup> En otro estudio, 102 personas no autistas vieron conversaciones grabadas: entre dos autistas les parecieron tan fluidas como entre dos que no lo son. Las que menos funcionaban eran las mixtas.<sup><a href="#n40">40</a></sup></p>
-    <h3>Esconderse para encajar se asocia a peor salud mental</h3>
-    <p>Muchas personas autistas imitan gestos, ensayan frases o aguantan el ruido para no llamar la atención. Una revisión de 29 estudios encontró que quienes más lo hacen tienen peor salud mental.<sup><a href="#n41">41</a></sup> En una encuesta a 111 adultos, sentirse aceptado iba de la mano con menos síntomas de depresión.<sup><a href="#n42">42</a></sup> Son relaciones, y no prueban que una cosa cause la otra.</p>
-    <h3>Con apoyo, muchos más encuentran trabajo</h3>
-    <p>Un ensayo siguió a 156 jóvenes autistas con altas necesidades de apoyo. Al año de salir del colegio trabajaba el 73% de quienes hicieron una práctica acompañada en una empresa, y el 17% de los demás.<sup><a href="#n43">43</a></sup></p>
-    <h3>Enseñar a los papás a comunicarse ayuda, aunque falta certeza</h3>
-    <p>En un ensayo inglés, los papás aprendieron a seguir las señales de sus hijos de dos a cuatro años. Casi seis años después, esos niños tenían menos dificultades y tomaban más la iniciativa al comunicarse, aunque no hablaban mejor que los demás.<sup><a href="#n44">44</a></sup> Al juntar 30 ensayos, el efecto más claro fue en las conductas difíciles. En lo demás la certeza es baja.<sup><a href="#n45">45</a></sup></p>
-    <h3>En el TDAH, casa y colegio funcionan mejor coordinados</h3>
-    <p>Una libreta diaria en que el profesor anota dos o tres metas y la familia las reconoce en la casa redujo los síntomas en la sala. Fueron siete estudios, con 272 niños, y el efecto fue entre pequeño y mediano.<sup><a href="#n46">46</a></sup> En la sala también sirve enseñar al propio estudiante a organizarse y a revisar su trabajo.<sup><a href="#n47">47</a></sup></p>
-    <h3>Las vacunas no causan autismo</h3>
-    <p>Un seguimiento a 657.461 niños daneses no encontró más autismo entre los vacunados contra el sarampión.<sup><a href="#n48">48</a></sup> Lo que más pesa es la herencia: explica cerca del 80% de las diferencias entre personas, según datos de cinco países.<sup><a href="#n49">49</a></sup> La crianza no lo provoca.</p>
+
+  <section class="parte w" id="p4">
+    <h2>Lo que muestra la evidencia</h2>
+    <div class="evc">
+      <details><summary><h3>Los compañeros son buena parte del apoyo</h3></summary><p>El estudio de los 30 colegios comparó a los niños cuyos compañeros recibieron la enseñanza con los que se entrenaron solos, y a los primeros les fue mejor.<sup><a href="#n6">6</a></sup> En la enseñanza media, otro ensayo comparó a 51 estudiantes con discapacidades severas apoyados por compañeros con 48 que tenían solo apoyo de adultos. Los primeros conversaron más con otros, participaron más en clases e hicieron más amigos nuevos. Varias de esas amistades duraban uno o dos semestres después.<sup><a href="#n34">34</a></sup> Una revisión de 28 estudios en salas regulares llega a resultados parecidos y destaca también los apoyos visuales.<sup><a href="#n35">35</a></sup> Eso sí, los estudios que comparan grupos son pocos: una búsqueda encontró cinco.<sup><a href="#n36">36</a></sup></p></details>
+      <details><summary><h3>Los niños autistas también quieren amigos</h3></summary><p>Se suele pensar que prefieren estar solos. En un estudio con sensores en el patio, los niños autistas pasaban tanto tiempo con otros como sus compañeros y se sentían igual de solos. Tenían menos amistades correspondidas. Los que eran más queridos por el grupo se sentían menos solos.<sup><a href="#n37">37</a></sup></p></details>
+      <details><summary><h3>El acoso escolar los alcanza más</h3></summary><p>Al reunir 34 estudios, dos de cada tres estudiantes autistas habían sufrido acoso, bastante más que sus compañeros. Las cifras varían mucho entre países y formas de medir.<sup><a href="#n38">38</a></sup></p></details>
+      <details><summary><h3>Los malentendidos van en las dos direcciones</h3></summary><p>A 254 personas les contaron el caso de un trabajador autista que lo estaba pasando mal. Entendió bien lo que le ocurría la mitad de los participantes autistas y menos de un tercio de los demás.<sup><a href="#n39">39</a></sup> En otro estudio, 102 personas no autistas vieron conversaciones grabadas: entre dos autistas les parecieron tan fluidas como entre dos que no lo son. Las que menos funcionaban eran las mixtas.<sup><a href="#n40">40</a></sup></p></details>
+      <details><summary><h3>Esconderse para encajar se asocia a peor salud mental</h3></summary><p>Muchas personas autistas imitan gestos, ensayan frases o aguantan el ruido para no llamar la atención. Una revisión de 29 estudios encontró que quienes más lo hacen tienen peor salud mental.<sup><a href="#n41">41</a></sup> En una encuesta a 111 adultos, sentirse aceptado iba de la mano con menos síntomas de depresión.<sup><a href="#n42">42</a></sup> Son relaciones, y no prueban que una cosa cause la otra.</p></details>
+      <details><summary><h3>Con apoyo, muchos más encuentran trabajo</h3></summary><p>Un ensayo siguió a 156 jóvenes autistas con altas necesidades de apoyo. Al año de salir del colegio trabajaba el 73% de quienes hicieron una práctica acompañada en una empresa, y el 17% de los demás.<sup><a href="#n43">43</a></sup></p></details>
+      <details><summary><h3>Enseñar a los papás a comunicarse ayuda, aunque falta certeza</h3></summary><p>En un ensayo inglés, los papás aprendieron a seguir las señales de sus hijos de dos a cuatro años. Casi seis años después, esos niños tenían menos dificultades y tomaban más la iniciativa al comunicarse, aunque no hablaban mejor que los demás.<sup><a href="#n44">44</a></sup> Al juntar 30 ensayos, el efecto más claro fue en las conductas difíciles. En lo demás la certeza es baja.<sup><a href="#n45">45</a></sup></p></details>
+      <details><summary><h3>En el TDAH, casa y colegio funcionan mejor coordinados</h3></summary><p>Una libreta diaria en que el profesor anota dos o tres metas y la familia las reconoce en la casa redujo los síntomas en la sala. Fueron siete estudios, con 272 niños, y el efecto fue entre pequeño y mediano.<sup><a href="#n46">46</a></sup> En la sala también sirve enseñar al propio estudiante a organizarse y a revisar su trabajo.<sup><a href="#n47">47</a></sup></p></details>
+      <details><summary><h3>Las vacunas no causan autismo</h3></summary><p>Un seguimiento a 657.461 niños daneses no encontró más autismo entre los vacunados contra el sarampión.<sup><a href="#n48">48</a></sup> Lo que más pesa es la herencia: explica cerca del 80% de las diferencias entre personas, según datos de cinco países.<sup><a href="#n49">49</a></sup> La crianza no lo provoca.</p></details>
+    </div>
   </section>
-  <section class="parte" id="p5">
-    <h2><span class="n">6</span>Lo que todavía no sabemos</h2>
-    <p>En Chile no hay un registro nacional de personas neurodivergentes. La cifra de 1 en 76 se calculó con los datos clínicos de un servicio de salud de La Araucanía, extendidos al resto del país.<sup><a href="#n2">2</a></sup> Tampoco calzan las cuentas de los colegios: para 2023 circulan dos cifras oficiales de estudiantes autistas en programas de integración, una de 47.551 y otra de más de 63 mil.<sup><a href="#n50">50</a></sup><sup><a href="#n51">51</a></sup></p>
-    <p>Los datos sobre TDAH vienen de una encuesta con más de diez años, y de los adultos casi no hay.<sup><a href="#n4">4</a></sup><sup><a href="#n23">23</a></sup> Las encuestas a cuidadores se respondieron por internet, con familias de más estudios que el promedio, así que la espera de los hogares con menos recursos podría ser mayor.<sup><a href="#n9">9</a></sup></p>
+
+  <div class="w resto">
+  <section class="parte" id="p5"><details class="cap"><summary><h2>Lo que todavía no sabemos</h2><p>En Chile no hay un registro nacional de personas neurodivergentes.</p></summary><div class="cols">
+    <p>En Chile no hay un registro nacional de personas neurodivergentes. La cifra de 1 en 76 se calculó con los datos clínicos de un servicio de salud de La Araucanía, extendidos al resto del país.<sup><a href="#n11">11</a></sup> Tampoco calzan las cuentas de los colegios: para 2023 circulan dos cifras oficiales de estudiantes autistas en programas de integración, una de 47.551 y otra de más de 63 mil.<sup><a href="#n50">50</a></sup><sup><a href="#n51">51</a></sup></p>
+    <p>Los datos sobre TDAH vienen de una encuesta con más de diez años, y de los adultos casi no hay.<sup><a href="#n13">13</a></sup><sup><a href="#n31">31</a></sup> Las encuestas a cuidadores se respondieron por internet, con familias de más estudios que el promedio, así que la espera de los hogares con menos recursos podría ser mayor.<sup><a href="#n18">18</a></sup></p>
     <p>No encontramos evaluaciones publicadas de un programa de apoyo entre compañeros en colegios chilenos. Los mejores estudios son de Estados Unidos y con niños que hablaban y seguían clases regulares. Sobre los ajustes en el trabajo, casi todo se apoya en grupos pequeños.</p>
     <div class="nosabe"><p>Aun así, alcanza para empezar. Avisar con tiempo, escribir las instrucciones y enseñar a un grupo de niños a invitar a otro tiene poco riesgo, y responde a lo que las propias personas autistas dicen que les hace falta.</p></div>
-  </section>
-  <section class="parte profundizar" id="p6">
-    <h2>Para profundizar</h2>
-    <h3 class="sub">Charlas</h3>
+  </div></details></section>
+  <section class="parte profundizar" id="p6"><details class="cap"><summary><h2>Para profundizar</h2><p>Charlas, libros y guías.</p></summary><div class="rec">
+    <div><h3 class="sub">Charlas</h3><div class="recs">
     <div class="recurso"><div class="video"><iframe src="https://embed.ted.com/talks/lang/es/ethan_lisi_what_it_s_really_like_to_have_autism" title="Charla TED" loading="lazy" allow="autoplay; fullscreen; encrypted-media" allowfullscreen></iframe></div><p class="tipo">Charla TED · 10 min · subtítulos en español</p><h3><a href="https://www.ted.com/talks/ethan_lisi_what_it_s_really_like_to_have_autism">Cómo es realmente tener autismo</a></h3><p class="autor">Ethan Lisi</p><p class="r">Un joven autista desarma varias ideas equivocadas y explica por qué algunas personas se mecen o mueven las manos, y qué es disimular. Sirve para entender a un compañero antes de sacar conclusiones.</p></div>
     <div class="recurso"><div class="video"><iframe src="https://embed.ted.com/talks/lang/es/rosie_king_how_autism_freed_me_to_be_myself" title="Charla TED" loading="lazy" allow="autoplay; fullscreen; encrypted-media" allowfullscreen></iframe></div><p class="tipo">Charla TED · 6 min · subtítulos en español</p><h3><a href="https://www.ted.com/talks/rosie_king_how_autism_freed_me_to_be_myself">Cómo el autismo me liberó para ser yo misma</a></h3><p class="autor">Rosie King</p><p class="r">Una joven inglesa autista de 16 años pregunta por qué a todos les preocupa tanto ser normales. Es corta y buena para verla en familia o con un curso.</p></div>
     <div class="recurso"><div class="video"><iframe src="https://www.youtube.com/embed/RBkQD_URQ-M" title="Buscando a Wally. La vida de un adulto con TDAH" loading="lazy" allow="autoplay; fullscreen; encrypted-media" allowfullscreen></iframe></div><p class="tipo">TEDx · 11 min · en español</p><h3><a href="https://www.youtube.com/watch?v=RBkQD_URQ-M">Buscando a Wally. La vida de un adulto con TDAH</a></h3><p class="autor">Elena Benítez, TEDxIgualada</p><p class="r">El TDAH contado por una persona adulta que lo tiene. Ayuda a mirar de otra forma a un colega que llega tarde o pierde las cosas.</p></div>
     <div class="recurso"><div class="video"><iframe src="https://www.youtube.com/embed/6l7dWaPS4lo" title="Qué es la dislexia" loading="lazy" allow="autoplay; fullscreen; encrypted-media" allowfullscreen></iframe></div><p class="tipo">Animación TED-Ed · 5 min · en español</p><h3><a href="https://www.youtube.com/watch?v=6l7dWaPS4lo">Qué es la dislexia</a></h3><p class="autor">Kelli Sandman-Hurley</p><p class="r">Explica con dibujos qué pasa cuando a alguien le cuesta leer. Útil para mostrarla en clases antes de hablar del tema.</p></div>
-    <h3 class="sub">Libros</h3>
-    <div class="recurso lectura"><span class="mini tipo-txt" style="background:#B8321D">Trayecto<small>2025</small></span><div><p class="tipo">Testimonio · Chile · Editorial Trayecto, 2025</p><h3>Perspectiva infinita. Encontrando mi lugar en un mundo único</h3><p class="autor">Andrea Solari Juri, «Autista Literaria»</p><p class="r">Una escritora chilena que recibió su diagnóstico a los 30 años mezcla autobiografía, poesía y reflexión. Ayuda a imaginar lo que vive una persona adulta que todavía no sabe por qué le cuesta encajar.<sup><a href="#n52">52</a></sup></p></div></div>
-    <div class="recurso lectura"><span class="mini tipo-txt" style="background:#1F3A5F">Ariel<small>2026</small></span><div><p class="tipo">Historia · Editorial Ariel, 2026</p><h3>Una tribu propia. El legado del autismo y el futuro de la neurodiversidad</h3><p class="autor">Steve Silberman</p><p class="r">La historia del autismo contada por un periodista, desde los primeros médicos que lo describieron hasta las personas autistas que hoy hablan por sí mismas. Es largo, y muestra de dónde vienen muchas ideas equivocadas.<sup><a href="#n53">53</a></sup></p></div></div>
-    <h3 class="sub">Guías</h3>
-    <div class="recurso lectura"><a class="mini tipo-txt" style="background:#123F2B" href="https://www.senadis.gob.cl/descarga/i/6396/documento">Epaa</a><div><p class="tipo">Guía · gratuita · Chile · PDF</p><h3><a href="https://www.senadis.gob.cl/descarga/i/6396/documento">Guía para la inclusión de personas con la condición del espectro autista en el contexto escolar</a></h3><p class="autor">Fundación Apoyo Autismo Chile, con apoyo de Senadis</p><p class="r">Ideas para la sala, el recreo y los compañeros, con ilustraciones y revisada por personas autistas. Lleva el capítulo 7 a la reunión con el colegio.</p></div></div>
-    <div class="recurso lectura"><a class="mini tipo-txt" style="background:#6B4A12" href="https://www.ispch.cl/wp-content/uploads/2025/12/Guia-Espacios-de-Trabajo-para-personas-neurodivergentes.pdf">ISP</a><div><p class="tipo">Guía · gratuita · Chile · PDF</p><h3><a href="https://www.ispch.cl/wp-content/uploads/2025/12/Guia-Espacios-de-Trabajo-para-personas-neurodivergentes.pdf">Espacios de trabajo inclusivos para personas neurodivergentes</a></h3><p class="autor">Instituto de Salud Pública de Chile</p><p class="r">Explica qué ajustes se pueden hacer en el ruido, la luz, las tareas y el trato. Mándasela a quien ve personas en tu empresa, o úsala para revisar tu propio equipo.</p></div></div>
-    <div class="recurso lectura"><a class="mini tipo-txt" style="background:#4A2545" href="https://diprece.minsal.cl/wp-content/uploads/2025/10/2025.10.07_OT-AUTISMO-Capitulo-2.pdf">Minsal</a><div><p class="tipo">Orientaciones · gratuitas · Chile · PDF</p><h3><a href="https://diprece.minsal.cl/wp-content/uploads/2025/10/2025.10.07_OT-AUTISMO-Capitulo-2.pdf">Detección y evaluación del trastorno del espectro autista en la niñez y adolescencia</a></h3><p class="autor">Ministerio de Salud</p><p class="r">Está escrita para equipos de salud, pero sus tablas de señales por edad se entienden bien. Llévalas al control si algo del desarrollo de un niño te preocupa.</p></div></div>
-  </section>
-  <section class="notas" id="notas">
-    <h2>Notas y fuentes</h2>
+    </div></div>
+<div><h3 class="sub">Libros</h3><div class="recs">
+    <div class="recurso"><p class="tipo">Testimonio · Chile · Editorial Trayecto, 2025</p><h3>Perspectiva infinita. Encontrando mi lugar en un mundo único</h3><p class="autor">Andrea Solari Juri, «Autista Literaria»</p><p class="r">Una escritora chilena que recibió su diagnóstico a los 30 años mezcla autobiografía, poesía y reflexión. Ayuda a imaginar lo que vive una persona adulta que todavía no sabe por qué le cuesta encajar.<sup><a href="#n52">52</a></sup></p></div>
+    <div class="recurso"><p class="tipo">Historia · Editorial Ariel, 2026</p><h3>Una tribu propia. El legado del autismo y el futuro de la neurodiversidad</h3><p class="autor">Steve Silberman</p><p class="r">La historia del autismo contada por un periodista, desde los primeros médicos que lo describieron hasta las personas autistas que hoy hablan por sí mismas. Es largo, y muestra de dónde vienen muchas ideas equivocadas.<sup><a href="#n53">53</a></sup></p></div>
+    </div></div>
+<div><h3 class="sub">Guías</h3><div class="recs">
+    <div class="recurso"><p class="tipo">Guía · gratuita · Chile · PDF</p><h3><a href="https://www.senadis.gob.cl/descarga/i/6396/documento">Guía para la inclusión de personas con la condición del espectro autista en el contexto escolar</a></h3><p class="autor">Fundación Apoyo Autismo Chile, con apoyo de Senadis</p><p class="r">Ideas para la sala, el recreo y los compañeros, con ilustraciones y revisada por personas autistas. Lleva el capítulo 7 a la reunión con el colegio.</p></div>
+    <div class="recurso"><p class="tipo">Guía · gratuita · Chile · PDF</p><h3><a href="https://www.ispch.cl/wp-content/uploads/2025/12/Guia-Espacios-de-Trabajo-para-personas-neurodivergentes.pdf">Espacios de trabajo inclusivos para personas neurodivergentes</a></h3><p class="autor">Instituto de Salud Pública de Chile</p><p class="r">Explica qué ajustes se pueden hacer en el ruido, la luz, las tareas y el trato. Mándasela a quien ve personas en tu empresa, o úsala para revisar tu propio equipo.</p></div>
+    <div class="recurso"><p class="tipo">Orientaciones · gratuitas · Chile · PDF</p><h3><a href="https://diprece.minsal.cl/wp-content/uploads/2025/10/2025.10.07_OT-AUTISMO-Capitulo-2.pdf">Detección y evaluación del trastorno del espectro autista en la niñez y adolescencia</a></h3><p class="autor">Ministerio de Salud</p><p class="r">Está escrita para equipos de salud, pero sus tablas de señales por edad se entienden bien. Llévalas al control si algo del desarrollo de un niño te preocupa.</p></div>
+    </div></div>
+  </div></details></section>
+  </div>
+</div>
+
+<nav class="relacionados w" aria-label="Desafíos relacionados"><p>Desafíos relacionados</p><ul><li><a href="convivencia-escolar.html">Vida escolar</a></li><li><a href="leer-comprender.html">Leer y comprender</a></li><li><a href="trastornos-alimentarios.html">Trastornos alimentarios</a></li><li><a href="cuidar-a-quien-cuida.html">Cuidar a quien cuida</a></li><li><a href="pobreza-infantil.html">Pobreza infantil</a></li><li><a href="salud-mental-jovenes.html">Salud mental en niños y jóvenes</a></li><li><a href="cohesion.html">Tolerancia y diversidad</a></li><li><a href="discapacidad.html">Personas con discapacidad</a></li><li><a href="buen-trato.html">Buen trato en el trabajo</a></li></ul></nav>
+
+<section class="notas w" id="notas"><details><summary><h2>Notas y fuentes</h2></summary>
     <ol>
-      <li id="n1">Instituto de Salud Pública de Chile, <a href="https://www.ispch.cl/wp-content/uploads/2025/12/Guia-Espacios-de-Trabajo-para-personas-neurodivergentes.pdf"><i>Espacios de trabajo inclusivos para personas neurodivergentes</i></a> (diciembre de 2025). Toma la definición y la estimación mundial de estudios internacionales. El término «neurodiversidad» lo acuñó la socióloga Judy Singer en 1998.</li>
-      <li id="n2"><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12417606/">«Bayesian prevalence of autism and unmet special education needs in Chile in a sample of three million school-age children»</a>, <i>Autism</i> (2025). Con 3.056.306 estudiantes de 2021. Estima 40.113 niños y jóvenes autistas de 6 a 18 años, de los que unos 25.900 no reciben ese apoyo en el colegio. La estimación nacional se apoya en datos clínicos de Araucanía Sur.</li>
-      <li id="n3">Yáñez, C. y otros, <a href="https://andespediatrica.cl/index.php/rchped/article/download/2503/3680/28681">estudio de prevalencia del trastorno del espectro autista en dos comunas de Santiago</a>, <i>Andes Pediatrica</i> (2021). Niños de 18 a 30 meses. Por ser pocos, el valor real puede estar entre 0,8% y 4,6%.</li>
-      <li id="n4">De la Barra, F. y otros, <a href="https://doi.org/10.1007/s12402-012-0090-6">«Epidemiology of ADHD in Chilean children and adolescents»</a>, <i>ADHD Attention Deficit and Hyperactivity Disorders</i> (2012). Encuesta a 1.558 niños y adolescentes en cuatro provincias. No encontró diferencias entre hombres y mujeres.</li>
-      <li id="n5">Thomas, R. y otros, <a href="https://doi.org/10.1542/peds.2014-3482">«Prevalence of attention-deficit/hyperactivity disorder: a systematic review and meta-analysis»</a>, <i>Pediatrics</i> (2015). Reúne 175 estudios: 7,2%.</li>
-      <li id="n6">Yang, L. y otros, <a href="https://doi.org/10.3390/brainsci12020240">«Prevalence of developmental dyslexia in primary school children: a systematic review and meta-analysis»</a>, <i>Brain Sciences</i> (2022). 7,1%, con más casos en niños que en niñas.</li>
-      <li id="n7">Ministerio de Salud, <a href="https://diprece.minsal.cl/wp-content/uploads/2025/10/2025.10.07_OT-AUTISMO-Capitulo-2.pdf"><i>Orientaciones técnicas para el abordaje del trastorno del espectro autista</i>, capítulo 2</a> (octubre de 2025). Tablas 8 y 9: señales de alerta de 12 a 24 meses y de 30 a 59 meses.</li>
-      <li id="n8">Ministerio de Salud, <a href="https://diprece.minsal.cl/wp-content/uploads/2025/10/2025.10.07_OT-AUTISMO-Capitulo-2.pdf"><i>Orientaciones técnicas para el abordaje del trastorno del espectro autista</i>, capítulo 2</a> (octubre de 2025). Se llama M-CHAT-R/F y se aplica cuando hay sospecha. Orienta la derivación; no entrega un diagnóstico.</li>
-      <li id="n9">García, R. y otros, <a href="https://andespediatrica.cl/index.php/rchped/article/download/2307/3415/25419">«Encuesta para cuidadores de personas del espectro autista en Chile: primeras preocupaciones, edad del diagnóstico y características clínicas»</a>, <i>Andes Pediatrica</i> (2021). Primera preocupación a los 29,2 meses en promedio y diagnóstico a los 58. La muestra tiene más estudios y vive más en ciudades que el resto del país.</li>
-      <li id="n10"><i>Río en Línea</i>, <a href="https://www.rioenlinea.cl/estudio-uss-ninos-de-los-rios-pierden-tres-anos-clave-de-intervencion-por-demora-en-diagnostico-de-autismo/">«Estudio USS: niños de Los Ríos pierden tres años clave de intervención por demora en diagnóstico de autismo»</a> (2026), sobre un estudio de la Universidad San Sebastián con 160 cuidadores. 39,5% informó reducción de la jornada escolar.</li>
-      <li id="n11">Gesi, C. y otros, <a href="https://doi.org/10.3390/brainsci11070912">«Gender differences in misdiagnosis and delayed diagnosis among adults with autism spectrum disorder with no language or intellectual disability»</a>, <i>Brain Sciences</i> (2021).</li>
-      <li id="n12">Servicio Nacional de la Discapacidad, <a href="https://www.senadis.gob.cl/descarga/i/8156">preguntas frecuentes sobre la Ley de Autismo</a> (2026). Cita la Encuesta Nacional de Calidad de Vida y Salud 2023-2024: 114.816 personas.</li>
-      <li id="n13">Nazar, B. y otros, <a href="https://doi.org/10.1002/eat.22643">«The risk of eating disorders comorbid with attention-deficit/hyperactivity disorder: a systematic review and meta-analysis»</a>, <i>International Journal of Eating Disorders</i> (2016).</li>
-      <li id="n14">Huke, V. y otros, <a href="https://doi.org/10.1002/erv.2244">«Autism spectrum disorders in eating disorder populations: a systematic review»</a>, <i>European Eating Disorders Review</i> (2013). Ocho estudios.</li>
-      <li id="n15"><i>Cooperativa</i>, <a href="https://cooperativa.cl/noticias/pais/educacion/colegios/alumnos-con-necesidades-educativas-especiales-alcanzaron-record-de-473/2026-08-07/092943.html">«Alumnos con necesidades educativas especiales alcanzaron récord de 473 mil»</a> (7 de agosto de 2026), con datos del Centro de Estudios del Mineduc. Incluye autismo, TDAH, dificultades de aprendizaje, trastornos del lenguaje y discapacidades.</li>
-      <li id="n16"><i>The Clinic</i>, <a href="https://www.theclinic.cl/2026/05/18/estudiantes-con-necesidades-especiales-en-el-programa-pie-alcanzan-cifra-record-y-ya-representan-el-13-de-la-matricula-escolar/">«Estudiantes con necesidades especiales en el programa PIE alcanzan cifra récord»</a> (18 de mayo de 2026). 8,85% en 2016 y 13,38% en 2025.</li>
-      <li id="n17"><a href="https://www.bcn.cl/leychile/navegar?idNorma=1190123">Ley 21.545</a>, sobre inclusión, atención integral y protección de los derechos de las personas autistas (10 de marzo de 2023).</li>
-      <li id="n18"><a href="https://www.frontiersin.org/journals/psychiatry/articles/10.3389/fpsyt.2026.1790139/full">Estudio de calidad de vida de estudiantes con autismo en colegios regulares de Chile</a>, <i>Frontiers in Psychiatry</i> (2026). Tarapacá, Coquimbo, Metropolitana y Magallanes. Responden profesionales que conocen al estudiante, no él mismo.</li>
-      <li id="n19">Superintendencia de Educación, <a href="https://educrea.cl/wp-content/uploads/2025/08/Reporte-Supereduc-N.o1-2022-2024.pdf"><i>Reporte Supereduc N° 1: denuncias asociadas a autismo (2022–2024)</i></a> (abril de 2025). 723 en 2022, 1.243 en 2023 y 1.799 en 2024. El 45,7% corresponde a maltrato. Son estimaciones, porque el sistema no tiene una categoría propia para el autismo.</li>
-      <li id="n20">Gobierno del Reino Unido, <a href="https://www.gov.uk/government/publications/the-buckland-review-of-autism-employment-report-and-recommendations/the-buckland-review-of-autism-employment-report-and-recommendations"><i>The Buckland Review of Autism Employment</i></a> (2024). Entre las personas sin discapacidad trabajan ocho de cada diez.</li>
-      <li id="n21">Barra, Bustamante e Ibacache, <a href="https://revistas.udec.cl/index.php/paideia/article/download/19794/17721/50479">«Deserción laboral en Chile»</a>, <i>Paideia</i> 73, Universidad de Concepción (2023). Encuesta a 64 personas. El temor a la discriminación lo nombró el 61,5% de quienes no contaron su diagnóstico; el 78,2% dijo no haber recibido ayuda en su trabajo anterior; el 54,7% no había solicitado ajustes.</li>
-      <li id="n22"><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12437656/">«Accommodations for autistic young adults in employment processes: experiences in Chile»</a>, <i>European Psychiatry</i> (2025). Entrevistas a 12 jóvenes.</li>
-      <li id="n23"><a href="https://preprints.scielo.org/index.php/scielo/preprint/download/18543/38757">Revisión sobre TDAH en personas adultas en Chile</a>, SciELO Preprints. Los pocos estudios que hay son sobre todo con estudiantes universitarios de la zona central.</li>
-      <li id="n24"><a href="https://andespediatrica.cl/index.php/rchped/article/download/3994/3954/0">Encuesta a cuidadores de personas del espectro autista en Chile sobre acceso a servicios</a>, <i>Andes Pediatrica</i> (2022). En el 35,1% de los hogares alguien dejó el trabajo y en el 46,1% redujo sus horas. Obstáculos: costos (36,1%), listas de espera (34,7%) y disponibilidad (26,1%).</li>
-      <li id="n25">Servicio Nacional de la Discapacidad, <a href="https://www.senadis.gob.cl/descarga/i/8156">preguntas frecuentes sobre la Ley de Autismo</a> (2026). Artículo 25 de la Ley 21.545: el tiempo cuenta como trabajado. Hay que avisar a la Dirección del Trabajo.</li>
-      <li id="n26">Heinze, C., <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12805453/">«Workplace accommodations and employment outcomes among employees with autism: a systematic review»</a>, <i>Cureus</i> (2025).</li>
-      <li id="n27">Job Accommodation Network, <a href="https://askjan.org/topics/costs.cfm">encuesta a empleadores sobre ajustes en el trabajo</a>. Considera todo tipo de discapacidades. 61% de los ajustes no tuvo costo.</li>
-      <li id="n28">Instituto de Salud Pública de Chile, <a href="https://www.ispch.cl/wp-content/uploads/2025/12/Guia-Espacios-de-Trabajo-para-personas-neurodivergentes.pdf"><i>Espacios de trabajo inclusivos para personas neurodivergentes</i></a> (diciembre de 2025). Describe ajustes de ruido, iluminación, pausas, claridad de las tareas y apoyo entre compañeros.</li>
-      <li id="n29">Servicio Nacional de la Discapacidad, <a href="https://www.senadis.gob.cl/descarga/i/8156">preguntas frecuentes sobre la Ley de Autismo</a> (2026). Propone que el gestor de inclusión analice el puesto e implemente los ajustes.</li>
-      <li id="n30">Kasari, C. y otros, <a href="https://doi.org/10.1111/j.1469-7610.2011.02493.x">«Making the connection: randomized controlled trial of social skills at school for children with autism spectrum disorders»</a>, <i>Journal of Child Psychology and Psychiatry</i> (2011). 60 niños autistas, sin discapacidad intelectual, en 56 cursos de 30 colegios.</li>
-      <li id="n31">National Institute of Mental Health, <a href="https://www.nimh.nih.gov/news/science-updates/2011/training-peers-improves-social-outcomes-for-some-kids-with-asd">«Training peers improves social outcomes for some kids with ASD»</a> (2011). Explica cómo se eligió y preparó a tres compañeros por cada niño.</li>
-      <li id="n32">Superintendencia de Educación, <a href="https://www.afunpro.cl/sites/default/files/2024-01/Circular-Ley-de-Autismo.pdf">Circular 586, sobre la aplicación de la Ley de Autismo en los colegios</a> (2023). Nombra la «mediación con el grupo de pares para evitar episodios de maltrato entre iguales» entre las medidas de acompañamiento.</li>
-      <li id="n33">Fundación Apoyo Autismo Chile (Epaa), <a href="https://www.senadis.gob.cl/descarga/i/6396/documento"><i>Guía para la inclusión de personas con la condición del espectro autista en el contexto escolar</i></a>, financiada por Senadis (2020), capítulo 7.</li>
+      <li id="n1">Heinze, C., <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12805453/">«Workplace accommodations and employment outcomes among employees with autism: a systematic review»</a>, <i>Cureus</i> (2025).</li>
+      <li id="n2">Job Accommodation Network, <a href="https://askjan.org/topics/costs.cfm">encuesta a empleadores sobre ajustes en el trabajo</a>. Considera todo tipo de discapacidades. 61% de los ajustes no tuvo costo.</li>
+      <li id="n3">Instituto de Salud Pública de Chile, <a href="https://www.ispch.cl/wp-content/uploads/2025/12/Guia-Espacios-de-Trabajo-para-personas-neurodivergentes.pdf"><i>Espacios de trabajo inclusivos para personas neurodivergentes</i></a> (diciembre de 2025). Describe ajustes de ruido, iluminación, pausas, claridad de las tareas y apoyo entre compañeros.</li>
+      <li id="n4">Servicio Nacional de la Discapacidad, <a href="https://www.senadis.gob.cl/descarga/i/8156">preguntas frecuentes sobre la Ley de Autismo</a> (2026). Propone que el gestor de inclusión analice el puesto e implemente los ajustes.</li>
+      <li id="n5">Kasari, C. y otros, <a href="https://doi.org/10.1111/j.1469-7610.2011.02493.x">«Making the connection: randomized controlled trial of social skills at school for children with autism spectrum disorders»</a>, <i>Journal of Child Psychology and Psychiatry</i> (2011). 60 niños autistas, sin discapacidad intelectual, en 56 cursos de 30 colegios.</li>
+      <li id="n6">National Institute of Mental Health, <a href="https://www.nimh.nih.gov/news/science-updates/2011/training-peers-improves-social-outcomes-for-some-kids-with-asd">«Training peers improves social outcomes for some kids with ASD»</a> (2011). Explica cómo se eligió y preparó a tres compañeros por cada niño.</li>
+      <li id="n7">Superintendencia de Educación, <a href="https://www.afunpro.cl/sites/default/files/2024-01/Circular-Ley-de-Autismo.pdf">Circular 586, sobre la aplicación de la Ley de Autismo en los colegios</a> (2023). Nombra la «mediación con el grupo de pares para evitar episodios de maltrato entre iguales» entre las medidas de acompañamiento.</li>
+      <li id="n8">Fundación Apoyo Autismo Chile (Epaa), <a href="https://www.senadis.gob.cl/descarga/i/6396/documento"><i>Guía para la inclusión de personas con la condición del espectro autista en el contexto escolar</i></a>, financiada por Senadis (2020), capítulo 7.</li>
+      <li id="n9"><i>Cooperativa</i>, <a href="https://cooperativa.cl/noticias/pais/educacion/colegios/alumnos-con-necesidades-educativas-especiales-alcanzaron-record-de-473/2026-08-07/092943.html">«Alumnos con necesidades educativas especiales alcanzaron récord de 473 mil»</a> (7 de agosto de 2026), con datos del Centro de Estudios del Mineduc. Incluye autismo, TDAH, dificultades de aprendizaje, trastornos del lenguaje y discapacidades.</li>
+      <li id="n10">Instituto de Salud Pública de Chile, <a href="https://www.ispch.cl/wp-content/uploads/2025/12/Guia-Espacios-de-Trabajo-para-personas-neurodivergentes.pdf"><i>Espacios de trabajo inclusivos para personas neurodivergentes</i></a> (diciembre de 2025). Toma la definición y la estimación mundial de estudios internacionales. El término «neurodiversidad» lo acuñó la socióloga Judy Singer en 1998.</li>
+      <li id="n11"><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12417606/">«Bayesian prevalence of autism and unmet special education needs in Chile in a sample of three million school-age children»</a>, <i>Autism</i> (2025). Con 3.056.306 estudiantes de 2021. Estima 40.113 niños y jóvenes autistas de 6 a 18 años, de los que unos 25.900 no reciben ese apoyo en el colegio. La estimación nacional se apoya en datos clínicos de Araucanía Sur.</li>
+      <li id="n12">Yáñez, C. y otros, <a href="https://andespediatrica.cl/index.php/rchped/article/download/2503/3680/28681">estudio de prevalencia del trastorno del espectro autista en dos comunas de Santiago</a>, <i>Andes Pediatrica</i> (2021). Niños de 18 a 30 meses. Por ser pocos, el valor real puede estar entre 0,8% y 4,6%.</li>
+      <li id="n13">De la Barra, F. y otros, <a href="https://doi.org/10.1007/s12402-012-0090-6">«Epidemiology of ADHD in Chilean children and adolescents»</a>, <i>ADHD Attention Deficit and Hyperactivity Disorders</i> (2012). Encuesta a 1.558 niños y adolescentes en cuatro provincias. No encontró diferencias entre hombres y mujeres.</li>
+      <li id="n14">Thomas, R. y otros, <a href="https://doi.org/10.1542/peds.2014-3482">«Prevalence of attention-deficit/hyperactivity disorder: a systematic review and meta-analysis»</a>, <i>Pediatrics</i> (2015). Reúne 175 estudios: 7,2%.</li>
+      <li id="n15">Yang, L. y otros, <a href="https://doi.org/10.3390/brainsci12020240">«Prevalence of developmental dyslexia in primary school children: a systematic review and meta-analysis»</a>, <i>Brain Sciences</i> (2022). 7,1%, con más casos en niños que en niñas.</li>
+      <li id="n16">Ministerio de Salud, <a href="https://diprece.minsal.cl/wp-content/uploads/2025/10/2025.10.07_OT-AUTISMO-Capitulo-2.pdf"><i>Orientaciones técnicas para el abordaje del trastorno del espectro autista</i>, capítulo 2</a> (octubre de 2025). Tablas 8 y 9: señales de alerta de 12 a 24 meses y de 30 a 59 meses.</li>
+      <li id="n17">Ministerio de Salud, <a href="https://diprece.minsal.cl/wp-content/uploads/2025/10/2025.10.07_OT-AUTISMO-Capitulo-2.pdf"><i>Orientaciones técnicas para el abordaje del trastorno del espectro autista</i>, capítulo 2</a> (octubre de 2025). Se llama M-CHAT-R/F y se aplica cuando hay sospecha. Orienta la derivación; no entrega un diagnóstico.</li>
+      <li id="n18">García, R. y otros, <a href="https://andespediatrica.cl/index.php/rchped/article/download/2307/3415/25419">«Encuesta para cuidadores de personas del espectro autista en Chile: primeras preocupaciones, edad del diagnóstico y características clínicas»</a>, <i>Andes Pediatrica</i> (2021). Primera preocupación a los 29,2 meses en promedio y diagnóstico a los 58. La muestra tiene más estudios y vive más en ciudades que el resto del país.</li>
+      <li id="n19"><i>Río en Línea</i>, <a href="https://www.rioenlinea.cl/estudio-uss-ninos-de-los-rios-pierden-tres-anos-clave-de-intervencion-por-demora-en-diagnostico-de-autismo/">«Estudio USS: niños de Los Ríos pierden tres años clave de intervención por demora en diagnóstico de autismo»</a> (2026), sobre un estudio de la Universidad San Sebastián con 160 cuidadores. 39,5% informó reducción de la jornada escolar.</li>
+      <li id="n20">Gesi, C. y otros, <a href="https://doi.org/10.3390/brainsci11070912">«Gender differences in misdiagnosis and delayed diagnosis among adults with autism spectrum disorder with no language or intellectual disability»</a>, <i>Brain Sciences</i> (2021).</li>
+      <li id="n21">Servicio Nacional de la Discapacidad, <a href="https://www.senadis.gob.cl/descarga/i/8156">preguntas frecuentes sobre la Ley de Autismo</a> (2026). Cita la Encuesta Nacional de Calidad de Vida y Salud 2023-2024: 114.816 personas.</li>
+      <li id="n22">Nazar, B. y otros, <a href="https://doi.org/10.1002/eat.22643">«The risk of eating disorders comorbid with attention-deficit/hyperactivity disorder: a systematic review and meta-analysis»</a>, <i>International Journal of Eating Disorders</i> (2016).</li>
+      <li id="n23">Huke, V. y otros, <a href="https://doi.org/10.1002/erv.2244">«Autism spectrum disorders in eating disorder populations: a systematic review»</a>, <i>European Eating Disorders Review</i> (2013). Ocho estudios.</li>
+      <li id="n24"><i>The Clinic</i>, <a href="https://www.theclinic.cl/2026/05/18/estudiantes-con-necesidades-especiales-en-el-programa-pie-alcanzan-cifra-record-y-ya-representan-el-13-de-la-matricula-escolar/">«Estudiantes con necesidades especiales en el programa PIE alcanzan cifra récord»</a> (18 de mayo de 2026). 8,85% en 2016 y 13,38% en 2025.</li>
+      <li id="n25"><a href="https://www.bcn.cl/leychile/navegar?idNorma=1190123">Ley 21.545</a>, sobre inclusión, atención integral y protección de los derechos de las personas autistas (10 de marzo de 2023).</li>
+      <li id="n26"><a href="https://www.frontiersin.org/journals/psychiatry/articles/10.3389/fpsyt.2026.1790139/full">Estudio de calidad de vida de estudiantes con autismo en colegios regulares de Chile</a>, <i>Frontiers in Psychiatry</i> (2026). Tarapacá, Coquimbo, Metropolitana y Magallanes. Responden profesionales que conocen al estudiante, no él mismo.</li>
+      <li id="n27">Superintendencia de Educación, <a href="https://educrea.cl/wp-content/uploads/2025/08/Reporte-Supereduc-N.o1-2022-2024.pdf"><i>Reporte Supereduc N° 1: denuncias asociadas a autismo (2022–2024)</i></a> (abril de 2025). 723 en 2022, 1.243 en 2023 y 1.799 en 2024. El 45,7% corresponde a maltrato. Son estimaciones, porque el sistema no tiene una categoría propia para el autismo.</li>
+      <li id="n28">Gobierno del Reino Unido, <a href="https://www.gov.uk/government/publications/the-buckland-review-of-autism-employment-report-and-recommendations/the-buckland-review-of-autism-employment-report-and-recommendations"><i>The Buckland Review of Autism Employment</i></a> (2024). Entre las personas sin discapacidad trabajan ocho de cada diez.</li>
+      <li id="n29">Barra, Bustamante e Ibacache, <a href="https://revistas.udec.cl/index.php/paideia/article/download/19794/17721/50479">«Deserción laboral en Chile»</a>, <i>Paideia</i> 73, Universidad de Concepción (2023). Encuesta a 64 personas. El temor a la discriminación lo nombró el 61,5% de quienes no contaron su diagnóstico; el 78,2% dijo no haber recibido ayuda en su trabajo anterior; el 54,7% no había solicitado ajustes.</li>
+      <li id="n30"><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12437656/">«Accommodations for autistic young adults in employment processes: experiences in Chile»</a>, <i>European Psychiatry</i> (2025). Entrevistas a 12 jóvenes.</li>
+      <li id="n31"><a href="https://preprints.scielo.org/index.php/scielo/preprint/download/18543/38757">Revisión sobre TDAH en personas adultas en Chile</a>, SciELO Preprints. Los pocos estudios que hay son sobre todo con estudiantes universitarios de la zona central.</li>
+      <li id="n32"><a href="https://andespediatrica.cl/index.php/rchped/article/download/3994/3954/0">Encuesta a cuidadores de personas del espectro autista en Chile sobre acceso a servicios</a>, <i>Andes Pediatrica</i> (2022). En el 35,1% de los hogares alguien dejó el trabajo y en el 46,1% redujo sus horas. Obstáculos: costos (36,1%), listas de espera (34,7%) y disponibilidad (26,1%).</li>
+      <li id="n33">Servicio Nacional de la Discapacidad, <a href="https://www.senadis.gob.cl/descarga/i/8156">preguntas frecuentes sobre la Ley de Autismo</a> (2026). Artículo 25 de la Ley 21.545: el tiempo cuenta como trabajado. Hay que avisar a la Dirección del Trabajo.</li>
       <li id="n34">Carter, E. y otros, <a href="https://doi.org/10.1177/0014402915598780">«Randomized evaluation of peer support arrangements to support the inclusion of high school students with severe disabilities»</a>, <i>Exceptional Children</i> (2015).</li>
       <li id="n35">Watkins, L. y otros, <a href="https://doi.org/10.1037/bul0000190">«Interventions for students with autism in inclusive settings: a best-evidence synthesis and meta-analysis»</a>, <i>Psychological Bulletin</i> (2019).</li>
       <li id="n36">Chang, Y. y Locke, J., <a href="https://doi.org/10.1016/j.rasd.2016.03.010">«A systematic review of peer-mediated interventions for children with autism spectrum disorder»</a>, <i>Research in Autism Spectrum Disorders</i> (2016). Cinco estudios.</li>
@@ -376,75 +245,10 @@ blockquote footer{font:500 14px/1.45 var(--f-ui); color:var(--gris)}
       <li id="n52">Ficha de la autora en el <a href="https://celva.org/autores/andrea-solari-juri-1993/">catálogo de Celva</a>.</li>
       <li id="n53">Ficha del libro en <a href="https://www.planetadelibros.com/libro-una-tribu-propia/445446">Planeta de Libros</a>. La primera edición en español es de 2016.</li>
     </ol>
-  </section>
-</div>
+</details></section>
 </main>
 
-
-<style id="guia-css">
-.guia{position:fixed; z-index:20; font-family:var(--f-ui); opacity:0; pointer-events:none; transition:opacity .2s}
-.guia.ver{opacity:1; pointer-events:auto}
-.guia ol{list-style:none; margin:0; padding:0}
-.guia a{display:flex; gap:10px; align-items:baseline; text-decoration:none; color:var(--gris); font:500 14px/1.3 var(--f-ui); padding:7px 0 7px 14px; border-left:3px solid var(--linea)}
-.guia a b{font:400 16px/1 'Anton',Impact,sans-serif; color:inherit; min-width:.8em}
-.guia a:hover{color:var(--negro)}
-.guia a.activo{color:var(--negro); font-weight:700; border-left-color:var(--coral)}
-.guia a.activo b{color:var(--coral)}
-.guia .g-tit{font:italic 400 15px/1.2 var(--f-texto); color:var(--gris); margin:0 0 10px}
-.guia-fila{display:none}
-@media (min-width:1180px){
-  .guia{top:110px; left:max(24px, calc(50% - 340px - 250px)); width:210px; background:var(--crema); padding:16px 16px 12px; border:1px solid var(--linea)}
-}
-@media (max-width:1179px){
-  .guia{top:var(--guia-top,0px); left:0; right:0; background:var(--crema); border-bottom:1px solid var(--linea); box-shadow:0 2px 10px rgba(0,0,0,.06)}
-  .guia .g-tit{display:none}
-  .cab{padding-top:calc(clamp(48px,7vw,96px) + 52px)}
-  .guia-fila{display:flex; align-items:center; gap:4px; padding:0 8px 0 18px; height:52px}
-  .guia-btn{display:flex; align-items:center; gap:10px; flex:1; min-width:0; background:none; border:0; padding:0; font:700 15px/1.2 var(--f-ui); color:var(--negro); text-align:left; cursor:pointer}
-  .guia-btn b{font:400 20px/1 'Anton',Impact,sans-serif; color:var(--coral)}
-  .guia-btn span{overflow:hidden; text-overflow:ellipsis; white-space:nowrap}
-  .guia-btn i{font-style:normal; color:var(--gris); margin-left:auto; transition:transform .2s}
-  .guia.abierta .guia-btn i{transform:rotate(180deg)}
-  .guia-flecha{flex:none; width:40px; height:40px; border:0; background:none; font:700 20px/1 var(--f-ui); color:var(--negro); cursor:pointer}
-  .guia-flecha:disabled{color:var(--linea); cursor:default}
-  .guia ol{display:none; padding:4px 18px 14px}
-  .guia.abierta ol{display:block}
-}
-.parte{scroll-margin-top:72px}
-@media (prefers-reduced-motion:reduce){.guia{transition:none}}
-</style>
-<script>
-(function(){
-  var links=[].slice.call(document.querySelectorAll('.indice ol a'));
-  if(!links.length) return;
-  var items=links.map(function(a,i){return {id:a.getAttribute('href').slice(1), txt:a.textContent, n:i+1}});
-  var nav=document.createElement('nav'); nav.className='guia'; nav.setAttribute('aria-label','Capítulos de este desafío');
-  nav.innerHTML='<div class="guia-fila"><button class="guia-flecha" data-d="-1" aria-label="Capítulo anterior">‹</button><button class="guia-btn" aria-expanded="false"><b></b><span></span><i>▾</i></button><button class="guia-flecha" data-d="1" aria-label="Capítulo siguiente">›</button></div><p class="g-tit">En este desafío</p><ol>'+
-    items.map(function(it){return '<li><a href="#'+it.id+'"><b>'+it.n+'</b>'+it.txt+'</a></li>'}).join('')+'</ol>';
-  document.body.appendChild(nav);
-  var as=[].slice.call(nav.querySelectorAll('ol a')), btn=nav.querySelector('.guia-btn'), actual=0;
-  function ir(i){var el=document.getElementById(items[i].id); if(el) el.scrollIntoView({behavior: matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'}); nav.classList.remove('abierta'); btn.setAttribute('aria-expanded','false');}
-  as.forEach(function(a,i){a.addEventListener('click',function(e){e.preventDefault(); ir(i);})});
-  btn.addEventListener('click',function(){var ab=nav.classList.toggle('abierta'); btn.setAttribute('aria-expanded',ab)});
-  [].forEach.call(nav.querySelectorAll('.guia-flecha'),function(f){f.addEventListener('click',function(){var j=actual+ +f.dataset.d; if(j>=0&&j<items.length) ir(j);})});
-  var indice=document.querySelector('.indice');
-  function marcar(){
-    var y=innerHeight*0.3, k=0;
-    items.forEach(function(it,i){var el=document.getElementById(it.id); if(el && el.getBoundingClientRect().top<=y) k=i;});
-    actual=k;
-    as.forEach(function(a,i){a.classList.toggle('activo',i===k); if(i===k) a.setAttribute('aria-current','true'); else a.removeAttribute('aria-current');});
-    btn.querySelector('b').textContent=items[k].n; btn.querySelector('span').textContent=items[k].txt;
-    var fl=nav.querySelectorAll('.guia-flecha'); fl[0].disabled=k===0; fl[1].disabled=k===items.length-1;
-    var r=indice.getBoundingClientRect(); var notas=document.getElementById('notas');
-    var fin=notas && notas.getBoundingClientRect().top<innerHeight*0.5;
-    var mg=document.querySelector('.migas'); nav.style.setProperty('--guia-top', (mg ? Math.max(0, Math.round(mg.getBoundingClientRect().bottom)) : 0)+'px');
-    var movil=matchMedia('(max-width:1179px)').matches; /* en móvil la barra se ve desde el inicio */
-    nav.classList.toggle('ver', (movil || r.bottom<0) && !fin);
-    if(!nav.classList.contains('ver')) nav.classList.remove('abierta');
-  }
-  addEventListener('scroll',marcar,{passive:true}); addEventListener('resize',marcar); marcar();
-})();
-</script>
+<script src="../js/desafio.js?v=1"></script>
 <script src="../js/datos/areas.js?v=46"></script>
 <script src="../js/menu.js?v=5" data-base="../"></script>
 </body>

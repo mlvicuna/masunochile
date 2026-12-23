@@ -7,255 +7,57 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@500;600;700;800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
-<style>
-:root{--coral:#F0503A; --oscuro:#123F2B; --negro:#151515; --crema:#FBF6EC; --lila:#B8A4F2; --helecho:#70B865; --gris:#5b5750; --coral-txt:#B8321D; --linea:#e4dccb;
-  --f-ui:'Archivo',system-ui,sans-serif; --f-texto:'Source Serif 4',Georgia,serif}
-*{box-sizing:border-box}
-body{margin:0; background:var(--crema); color:var(--negro); font:400 20px/1.65 var(--f-texto); -webkit-font-smoothing:antialiased}
-a{color:inherit}
-.barra{display:flex; align-items:center; justify-content:space-between; padding:18px clamp(20px,4vw,48px); border-bottom:1px solid var(--linea)}
-.marca{font:400 24px/1 'Anton',sans-serif; color:var(--coral); letter-spacing:.02em; text-transform:uppercase; text-decoration:none}
-.nav{display:flex; gap:24px; font:600 15px/1 var(--f-ui)}
-.nav a{text-decoration:none}
-.col{max-width:680px; margin:0 auto; padding:0 22px}
-.cab{padding-top:clamp(48px,7vw,96px); padding-bottom:36px}
-.ruta{font:600 14px/1.4 var(--f-ui); color:var(--gris); margin:0 0 22px}
-.ruta a{text-decoration:none; color:var(--oscuro)}
-h1{font:800 clamp(38px,5.2vw,60px)/1.05 var(--f-ui); letter-spacing:-.025em; margin:0 0 26px; text-wrap:balance}
-.ir{margin:4px 0 14px}
-.ir a{display:inline-flex; align-items:center; gap:18px; padding:10px 10px 10px 24px; background:var(--coral); color:var(--negro); border-radius:999px; text-decoration:none; transition:transform .25s cubic-bezier(.16,1,.3,1), background .2s}
-.ir-txt{display:flex; flex-direction:column; line-height:1.15}
-.ir-txt em{font:italic 400 17px/1.15 var(--f-texto)}
-.ir-txt b{font:800 19px/1.15 var(--f-ui); letter-spacing:-.01em}
-.ir-flecha{display:grid; place-items:center; width:46px; height:46px; border-radius:50%; background:var(--negro); color:#fff; flex:none; transition:transform .25s cubic-bezier(.16,1,.3,1)}
-.ir-flecha svg{width:20px; height:20px; fill:none; stroke:currentColor; stroke-width:2.2; stroke-linecap:round; stroke-linejoin:round}
-.ir a:hover{transform:translateY(-2px); background:#F26A55}
-.ir a:hover .ir-flecha{transform:translateY(3px)}
-.ir a:focus-visible{outline:3px solid var(--negro); outline-offset:3px}
-@media (prefers-reduced-motion:reduce){.ir a,.ir-flecha{transition:none}}
-.entrada{font:400 clamp(21px,2vw,24px)/1.5 var(--f-texto); color:#2b2824; margin:0 0 28px}
-.meta{font:500 14px/1.5 var(--f-ui); color:var(--gris); margin:0; padding-top:18px; border-top:1px solid var(--linea)}
-figure.foto{margin:0 auto 12px; max-width:1100px; padding:0 22px}
-figure.foto img{width:100%; aspect-ratio:16/8; object-fit:cover; display:block}
-figure.foto figcaption{font:500 14px/1.5 var(--f-ui); color:var(--gris); margin-top:10px}
-.indice{margin:56px 0 8px; padding:22px 0; border-top:2px solid var(--negro); border-bottom:1px solid var(--linea); font:600 16px/1.5 var(--f-ui)}
-.indice p{margin:0 0 10px; font:italic 400 18px/1.2 var(--f-texto); color:var(--gris)}
-.indice ol{margin:0; padding-left:22px}
-.indice a{text-decoration:none}
-.indice a:hover{text-decoration:underline}
-section.parte{padding-top:64px}
-h2{font:700 clamp(27px,3vw,34px)/1.15 var(--f-ui); letter-spacing:-.02em; margin:0 0 22px; text-wrap:balance}
-h2:has(.n){display:flex; align-items:center; gap:.42em; font-size:clamp(30px,3.6vw,42px); line-height:1.08}
-h2 .n{flex:none; font:400 1.5em/1 'Anton',Impact,sans-serif; color:var(--coral); letter-spacing:0; padding-right:.36em; border-right:3px solid currentColor}
-h3{font:700 21px/1.3 var(--f-ui); letter-spacing:-.01em; margin:40px 0 10px}
-p{margin:0 0 22px}
-sup a{font:700 12px/1 var(--f-ui); color:var(--coral-txt); text-decoration:none; padding:0 1px}
-.grafico{margin:34px 0 34px; padding:24px 0; border-top:1px solid var(--linea); border-bottom:1px solid var(--linea)}
-.grafico h3{font:700 16px/1.35 var(--f-ui); margin:0 0 18px}
-.barras{display:grid; grid-template-columns:repeat(4,1fr); gap:18px; align-items:end; height:210px}
-.barras div{display:flex; flex-direction:column; justify-content:flex-end; height:calc(100% - 78px)}
-.barras span{display:block; flex:none; background:var(--coral); opacity:.45}
-.barras div:last-child span{opacity:1}
-.barras.tres{grid-template-columns:repeat(3,1fr); max-width:560px}
-.barras.dos{grid-template-columns:repeat(2,1fr); max-width:460px}
-.barras b{font:700 26px/1 var(--f-ui); margin-bottom:8px}
-.barras i{font:500 14px/1.25 var(--f-ui); font-style:normal; color:var(--gris); margin-top:8px; height:2.5em; flex:none}
-.grafico small{display:block; font:500 13px/1.45 var(--f-ui); color:var(--gris); margin-top:16px}
-blockquote{margin:40px 0; padding:0 0 0 24px; border-left:3px solid var(--coral)}
-blockquote p{font:400 italic 24px/1.45 var(--f-texto); margin:0 0 12px}
-blockquote footer{font:500 14px/1.45 var(--f-ui); color:var(--gris)}
-.tuyo{background:var(--oscuro); color:#fff; margin-top:72px; padding:clamp(56px,7vw,88px) 0}
-.tuyo h2 .n{color:var(--helecho)}
-.tuyo p{color:#eef2ee}
-.tuyo blockquote{border-left-color:var(--helecho)}
-.tuyo blockquote p{color:#fff}
-.tuyo blockquote footer{color:#fff}
-.tuyo sup a{color:var(--helecho)}
-.preguntas{list-style:none; margin:40px 0 0; padding:0; border-top:1px solid rgba(255,255,255,.2)}
-.preguntas li{font:600 clamp(22px,2.4vw,27px)/1.35 var(--f-ui); letter-spacing:-.01em; padding:22px 0; border-bottom:1px solid rgba(255,255,255,.2)}
-.circulos{margin-top:8px}
-.circulos{position:relative}
-.circulos{--col:64px}
-.circulo{position:relative; display:grid; grid-template-columns:var(--col) 1fr; column-gap:22px; padding:0 0 40px}
-.circulo>*{grid-column:2}
-.circulo::before{content:""; grid-column:1; grid-row:1 / span 9; justify-self:center; align-self:start; margin-top:2px; width:var(--d,16px); height:var(--d,16px); border-radius:50%; border:2px solid var(--coral); background:var(--crema); position:relative; z-index:1}
-.circulo:not(:last-child)::after{content:""; position:absolute; left:calc(var(--col) / 2 - 1px); top:calc(var(--d,16px) + 4px); bottom:0; width:2px; background:var(--linea)}
-.circulo:nth-child(1){--d:14px}.circulo:nth-child(2){--d:22px}.circulo:nth-child(3){--d:30px}.circulo:nth-child(4){--d:38px}.circulo:nth-child(5){--d:46px}.circulo:nth-child(6){--d:54px}.circulo:nth-child(n+7){--d:60px}
-.circulo:last-child::before{background:var(--coral)}
-@media (max-width:600px){.circulos{--col:40px}.circulo{column-gap:12px}.circulo:nth-child(n+4){--d:34px}}
-.circulo .donde{font:italic 400 18px/1.2 var(--f-texto); color:var(--coral-txt); margin:0 0 6px}
-.circulo h3{margin:0 0 10px; font-size:24px}
-.circulo p:last-child{margin-bottom:0}
-.org{display:flex; gap:10px; flex-wrap:wrap; margin-top:16px}
-.org a{font:600 15px/1 var(--f-ui); border:1.5px solid var(--negro); border-radius:999px; padding:10px 16px; text-decoration:none}
-.nosabe{background:#f3ecdd; padding:30px 28px; margin-top:28px}
-.nosabe p:last-child{margin:0}
-.profundizar{margin-top:72px}
-.profundizar h3.sub{font:italic 400 22px/1.2 var(--f-texto); color:var(--negro); margin:44px 0 4px; padding-bottom:10px; border-bottom:1px solid var(--linea)}
-.recurso{padding:24px 0; border-bottom:1px solid var(--linea)}
-.recurso:first-of-type{border-top:2px solid var(--negro)}
-.recurso .tipo{font:600 14px/1.4 var(--f-ui); color:var(--gris); margin:0 0 6px}
-.recurso h3{font:700 20px/1.3 var(--f-ui); letter-spacing:-.01em; margin:0 0 4px}
-.recurso h3 a{text-decoration:none} .recurso h3 a:hover{text-decoration:underline}
-.recurso .autor{font:500 15px/1.4 var(--f-ui); margin:0 0 10px}
-.recurso p.r{font-size:18px; margin:0}
-.orgs{margin-top:20px; display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px}
-.orgs a{display:flex; flex-direction:column; gap:12px; padding:22px 22px 20px; background:#fff; border:1px solid var(--linea); border-top:3px solid var(--oscuro); text-decoration:none; color:inherit; transition:border-color .2s}
-.orgs img{width:48px; height:48px; border-radius:50%; background:#fff; border:1px solid var(--linea); padding:9px; flex:none}
-.orgs a>div{display:flex; flex-direction:column; flex:1}
-.orgs h3{font:700 19px/1.25 var(--f-ui); margin:0 0 6px}
-.orgs p{font-size:17px; line-height:1.45; margin:0 0 14px; flex:1}
-.orgs span{font:600 14px/1 var(--f-ui); color:var(--coral-txt)}
-.orgs a:hover{border-top-color:var(--coral)}
-.orgs a:hover h4{text-decoration:underline}
-.orgs a:focus-visible{outline:3px solid var(--coral); outline-offset:2px}
-@media (max-width:560px){.orgs{grid-template-columns:1fr}}
-.buscar-orgs{display:flex; align-items:center; justify-content:space-between; gap:18px; margin-top:16px; padding:22px 24px; background:var(--oscuro); color:#fff; text-decoration:none}
-.buscar-orgs b{display:block; font:700 20px/1.25 var(--f-ui); margin-bottom:4px}
-.buscar-orgs span{display:block; font:500 16px/1.4 var(--f-ui); color:#d9e6dc}
-.buscar-orgs i{font:700 26px/1 var(--f-ui); font-style:normal; flex:none}
-.buscar-orgs:hover b{text-decoration:underline}
-.buscar-orgs:focus-visible{outline:3px solid var(--coral); outline-offset:2px}
-
-.video{position:relative; aspect-ratio:16/9; background:#000; margin:0 0 16px}
-.video iframe{position:absolute; inset:0; width:100%; height:100%; border:0}
-.recurso.lectura{display:flex; gap:20px; align-items:flex-start}
-.mini{flex:none; width:120px; height:90px; object-fit:cover; border:1px solid var(--linea); background:#fff; display:block}
-.mini.tipo-txt{display:flex; flex-direction:column; justify-content:space-between; padding:10px; font:700 13px/1.2 var(--f-ui); color:#fff; text-decoration:none}
-.mini.tipo-txt small{font:600 11px/1.2 var(--f-ui); opacity:.85}
-@media (max-width:640px){.mini{width:88px; height:68px}}
-.ayuda{font:500 16px/1.5 var(--f-ui); border-top:2px solid var(--negro); padding-top:20px; margin-top:64px}
-.ayuda b{font-weight:700}
-.ayuda p{margin:0 0 8px}
-.notas{font:400 15px/1.55 var(--f-ui); color:#3a3631; margin-top:56px; padding:28px 0 96px; border-top:1px solid var(--linea)}
-.notas h2{font-size:20px; margin-bottom:16px}
-.notas ol{padding-left:22px; margin:0}
-.notas li{margin-bottom:8px}
-@media (max-width:640px){body{font-size:18px} .nav{gap:16px; font-size:14px} .nav .nb{display:none} .barra{flex-wrap:wrap; row-gap:12px} .nav{width:100%; justify-content:space-between} figure.foto{padding:0} figure.foto figcaption{padding:0 22px} .barras{height:180px; margin-bottom:40px}}
-
-.relacionados{margin:56px 0 0; padding:22px 0 18px; border-top:2px solid var(--negro)}
-.relacionados+.indice{margin-top:28px}
-.relacionados p{margin:0 0 10px; font:italic 400 18px/1.2 var(--f-texto); color:var(--gris)}
-.relacionados ul{list-style:none; margin:0; padding:0; columns:2; column-gap:28px}
-.relacionados li{font:600 16px/1.35 var(--f-ui); padding:5px 0; break-inside:avoid}
-.relacionados a{text-decoration:none}
-.relacionados a:hover{text-decoration:underline}
-.relacionados small{font:500 13px/1 var(--f-ui); color:var(--gris)}
-@media (max-width:560px){.relacionados ul{columns:1}}
-.migas{position:sticky; top:0; z-index:40; background:rgba(251,246,236,.95); -webkit-backdrop-filter:blur(10px); backdrop-filter:blur(10px); border-bottom:1px solid var(--linea); padding:11px clamp(20px,4vw,48px)}
-.migas ol{list-style:none; margin:0; padding:0; display:flex; align-items:center; gap:8px; font:600 14px/1.3 var(--f-ui); color:var(--gris); white-space:nowrap; overflow:hidden}
-.migas li{display:flex; align-items:center; gap:8px; min-width:0}
-.migas li:not([aria-current]){flex:none}
-.migas li+li::before{content:"›"; color:var(--coral); font-weight:700}
-.migas a{color:var(--gris); text-decoration:none}
-.migas a:hover{color:var(--negro); text-decoration:underline; text-underline-offset:3px}
-.migas [aria-current]{color:var(--negro); overflow:hidden; text-overflow:ellipsis}
-.migas [aria-current] span{overflow:hidden; text-overflow:ellipsis}
-.circulo{scroll-margin-top:64px}
-.nav a{white-space:nowrap}
-@media (max-width:760px){.nav{overflow-x:auto; scrollbar-width:none; gap:18px}.nav::-webkit-scrollbar{display:none}}
-.puerta{margin:30px 0 34px; padding:20px 22px; background:#f3ecdd; border-left:4px solid var(--coral)}
-.puerta p{font:500 17px/1.5 var(--f-ui); margin:0 0 10px}
-.puerta a{font:700 16px/1.3 var(--f-ui); color:var(--coral-txt); text-underline-offset:3px}
-.puerta a i{font-style:normal}
-.puerta a:hover{color:var(--negro)}
-.puerta a[data-prep] i::after{content:"  En preparación"; font:500 13px/1 var(--f-ui); color:var(--gris)}
-</style>
+<link rel="stylesheet" href="../css/desafio.css?v=4">
 </head>
-
 <body>
 <header class="barra"><a class="marca" href="../#/">Minga Social</a><nav class="nav"><a href="../#/temas">Causas</a><a href="../que-puedo-hacer.html">¿Qué puedo hacer?</a><a href="../#/noticias">Noticias</a><a href="../organizaciones.html">Organizaciones</a><a href="../#/minga">¿Qué es una minga?</a><a class="nb" href="../#/buscar">Buscar</a></nav></header>
-<nav class="migas" aria-label="Estás en"><ol><li><a href="../#/temas">Causas</a></li><li><a href="../#/area/educacion">Educación</a></li><li aria-current="page"><span>Nivelación de estudios</span></li></ol></nav>
-<main>
-<div class="col cab">
-  <h1>Nivelación de estudios</h1>
-  <p class="entrada">Postular a un trabajo que pide cuarto medio, leer un contrato o ayudar a un hijo con la tarea: todo cuesta más con el colegio a medias. En Chile, 4,2 millones de adultos no terminaron la enseñanza media, más de uno de cada cuatro. En los hogares más pobres son casi la mitad. Muchos lo intentan de noche, y más de uno de cada cinco se retira antes de que termine el año.</p>
-  <p class="entrada">Que alguien acompañe desde el lado cambia las cosas. En Inglaterra, un mensaje semanal de ánimo bajó de 25% a 16% la proporción de adultos que dejaban sus clases. En Estados Unidos, ayudar a llenar un formulario hizo que más jóvenes se matricularan; solo informar no cambió nada. Ese empujón puede darlo un compañero de turno, una vecina que ya terminó o el jefe que pregunta cómo va el examen. Todo puede partir con un «te acompaño a inscribirte».</p>
-  <p class="ir"><a href="#p3"><span class="ir-txt"><em>Esto me importa.</em><b>¿Qué puedo hacer?</b></span><span class="ir-flecha" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 5v14M6 13l6 6 6-6"/></svg></span></a></p>
+
+<main class="dos-puertas" data-color="helecho">
+<div class="poster"><img src="https://images.pexels.com/photos/35703821/pexels-photo-35703821.jpeg?auto=compress&cs=tinysrgb&w=1800" style="object-position:50% 40%" alt="Un hombre mayor escribe en un cuaderno en su casa">
+  <div class="w">
+    <nav class="migas" aria-label="Estás en"><ol><li><a href="../#/temas">Causas</a></li><li><a href="../#/area/educacion">Educación</a></li><li aria-current="page"><span>Nivelación de estudios</span></li></ol></nav>
+    <h1>Nivelación de estudios</h1>
+  </div>
 </div>
-<figure class="foto"><img src="https://images.pexels.com/photos/35703821/pexels-photo-35703821.jpeg?auto=compress&cs=tinysrgb&w=1800" style="object-position:50% 40%" alt="Un hombre mayor escribe en un cuaderno en su casa"><figcaption>El 27,2% de los adultos en Chile no terminó la enseñanza media.</figcaption></figure>
-<div class="col">
-  <nav class="relacionados" aria-label="Desafíos relacionados"><p>Desafíos relacionados</p><ul><li><a href="leer-comprender.html">Leer y comprender</a></li><li><a href="brecha-digital.html">Brecha digital</a></li><li><a href="proyecto-de-vida.html">Proyecto de vida</a></li><li><a href="pobreza-infantil.html">Pobreza infantil</a></li><li><a href="empleo.html">Capacitación y empleo</a></li></ul></nav>
-  <nav class="indice" aria-label="En este desafío"><p>En este desafío</p><ol>
-    <li><a href="#p1">Lo que está pasando</a></li>
-    <li><a href="#p2">Por qué también es asunto tuyo</a></li>
-    <li><a href="#p3">Cómo hacerse cargo</a></li>
-    <li><a href="#p7">Organizaciones que trabajan en esto</a></li>
-    <li><a href="#p4">Lo que muestra la evidencia</a></li>
-    <li><a href="#p5">Lo que todavía no sabemos</a></li>
-    <li><a href="#p6">Para profundizar</a></li>
-  </ol></nav>
-  <section class="parte" id="p1">
-    <h2><span class="n">1</span>Lo que está pasando</h2>
-    <p>Un hombre de 44 años lleva once años en la misma bodega. Sabe manejar la grúa horquilla, conoce cada pasillo y enseña a los nuevos. Cuando se abre un puesto de supervisor, el aviso pide enseñanza media completa, y él dejó el liceo en segundo medio para ayudar en la casa. Nadie le pregunta por qué. Esa noche busca en el celular cómo terminar el colegio, encuentra tres páginas con requisitos distintos y lo deja para otro día. Ese otro día puede tardar años en llegar.</p>
-    <p>En Chile, 4,2 millones de personas de 18 años o más no terminaron la enseñanza media (4.263.025): el 27,2% de los adultos, más de uno de cada cuatro.<sup><a href="#n1">1</a></sup> De ellas, 1,5 millones tampoco terminaron la educación básica.<sup><a href="#n1">1</a></sup> El país avanzó mucho: en 2006 casi la mitad de los adultos no había terminado la educación obligatoria, y en 2024 eran menos del 30%.<sup><a href="#n2">2</a></sup> La escolaridad promedio llegó a 12,1 años en el Censo 2024, pero no es igual en todas partes: en Ñuble es de 11,0 años y en la Región Metropolitana, de 12,7.<sup><a href="#n3">3</a></sup></p>
-    <h3>Adultos que vuelven a terminar el colegio</h3>
-    <p>La deuda está sobre todo en los adultos mayores de 45 años. Entre los jóvenes de 18 a 29 años, el 8,7% no terminó la media; entre las personas de 60 años o más, el 57,8%.<sup><a href="#n4">4</a></sup> En el campo es más del doble que en la ciudad: 47,8% frente a 24,6%.<sup><a href="#n5">5</a></sup></p>
-    <div class="grafico" role="img" aria-label="Personas que no terminaron la enseñanza media, según edad, en 2024: de 18 a 29 años, 8,7%; de 30 a 44 años, 12,3%; de 45 a 59 años, 29,8%; de 60 años o más, 57,8%">
-      <h3>Adultos que no terminaron la enseñanza media, según edad</h3>
-      <div class="barras">
-        <div><b>8,7%</b><span style="height:15.1%"></span><i>18 a 29</i></div>
-        <div><b>12,3%</b><span style="height:21.3%"></span><i>30 a 44</i></div>
-        <div><b>29,8%</b><span style="height:51.6%"></span><i>45 a 59</i></div>
-        <div><b>57,8%</b><span style="height:100%"></span><i>60 o más</i></div>
-      </div>
-      <small>Encuesta Casen 2024, Ministerio de Desarrollo Social y Familia. Cálculo propio.<sup><a href="#n4">4</a></sup></small>
+
+<div class="w trio">
+  <div class="resumen">
+    <p class="entrada">Postular a un trabajo que pide cuarto medio, leer un contrato o ayudar a un hijo con la tarea: todo cuesta más con el colegio a medias. En Chile, 4,2 millones de adultos no terminaron la enseñanza media, más de uno de cada cuatro. En los hogares más pobres son casi la mitad. Muchos lo intentan de noche, y más de uno de cada cinco se retira antes de que termine el año.</p>
+    <p class="entrada">Que alguien acompañe desde el lado cambia las cosas. En Inglaterra, un mensaje semanal de ánimo bajó de 25% a 16% la proporción de adultos que dejaban sus clases. En Estados Unidos, ayudar a llenar un formulario hizo que más jóvenes se matricularan; solo informar no cambió nada. Ese empujón puede darlo un compañero de turno, una vecina que ya terminó o el jefe que pregunta cómo va el examen. Todo puede partir con un «te acompaño a inscribirte».</p>
+    <p class="ir"><a href="#p3"><span class="ir-txt"><em>Esto me importa.</em><b>¿Qué puedo hacer?</b></span><span class="ir-flecha" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 5v14M6 13l6 6 6-6"/></svg></span></a></p>
+  </div>
+  <section class="parte tuyo" id="p2">
+    <h2>Por qué también es asunto tuyo</h2>
+    <div class="col">
+    <p>Detrás de cada adulto que no terminó el colegio casi siempre hay una decisión que no fue suya: una casa que necesitaba otro sueldo, una escuela demasiado lejos, un embarazo sin apoyo o alguien que le dijo que estudiar no era para él. Lo que no alcanzó a estudiar lo sigue cargando cada día en el trabajo que no puede pedir y en el contrato que firma sin entender del todo. Volver a clases de noche, cansado, entre hijos y turnos, es una pelea que se gana o se pierde en lo cotidiano, y en lo cotidiano estamos todos: el compañero que sabe cómo funciona la inscripción, la jefa que puede mover un turno, la vecina que ya pasó por eso. Las personas mayores que aprenden a leer muestran que nunca es tarde, pero también que nadie lo hace solo. Que alguien termine el colegio cambia su casa, su barrio y lo que sus hijos creen posible. Eso también nos toca.</p>
     </div>
-    <p>Terminar de adulto es posible, por tres caminos. El primero es la modalidad regular, en liceos con jornada vespertina o en centros de educación de adultos: la básica se puede empezar desde los 15 años, con inscripción entre diciembre y marzo,<sup><a href="#n6">6</a></sup> y la media desde los 17, con dos cursos en un año y 26 horas de clases a la semana.<sup><a href="#n7">7</a></sup> El segundo es la modalidad flexible, desde los 18 años, con clases dos o tres veces por semana, casi siempre después de las siete de la tarde, y una duración promedio de seis meses para la básica y ocho para la media.<sup><a href="#n8">8</a></sup> El tercero son los exámenes libres, que se rinden sin ir a clases y tienen sus propias fechas de inscripción.<sup><a href="#n9">9</a></sup> La inscripción es personal y nadie puede hacerla por otro, hay que sacar al menos un 4,0 en cada asignatura y el ministerio no entrega textos ni ensayos para prepararse.<sup><a href="#n10">10</a></sup></p>
-    <p>Cada vez se matricula menos gente. En 2015 había 142.002 estudiantes en la educación de adultos regular, y en 2026 quedaban 99.792, un 29,7% menos. Los lugares donde estudiar bajaron de 816 a 703.<sup><a href="#n11">11</a></sup> Además, el sistema se llenó de jóvenes: en 2026, el 26,9% de sus estudiantes tenía menos de 18 años.<sup><a href="#n12">12</a></sup> Y es difícil llegar al final. En 2025 se retiró el 21,9% de los estudiantes de la media de adultos y el 25,2% de los de la básica, frente al 1,7% en la media de los jóvenes: más de uno de cada cinco adultos deja las clases antes de que termine el año.<sup><a href="#n13">13</a></sup> En los exámenes libres de ese año se inscribieron 34.673 adultos; el 56,7% de las inscripciones no se presentó a rendir, y de quienes sí rindieron aprobó el 54,3%.<sup><a href="#n14">14</a></sup></p>
-    <p>La pobreza pesa aquí por partida doble. Entre los adultos del 20% de hogares con menos ingresos, el 48,9% no terminó la media, casi la mitad; en el 20% con más ingresos, solo el 4,5%.<sup><a href="#n5">5</a></sup></p>
-    <div class="grafico" role="img" aria-label="Personas de 18 años o más que no terminaron la enseñanza media, en 2024: en el 20% de hogares con menos ingresos, 48,9%; en el 20% de hogares con más ingresos, 4,5%">
-      <h3>Adultos sin enseñanza media completa, según ingresos del hogar</h3>
-      <div class="barras dos">
-        <div><b>48,9%</b><span style="height:100%"></span><i>20% más pobre</i></div>
-        <div><b>4,5%</b><span style="height:9.2%"></span><i>20% más rico</i></div>
-      </div>
-      <small>Encuesta Casen 2024, quintiles de ingreso autónomo. Cálculo propio.<sup><a href="#n5">5</a></sup></small>
-    </div>
-    <p>Lo que más cambia al terminar la media no es tanto el sueldo como el tipo de trabajo. Quien tiene 12 años de estudio gana en promedio un 3,8% más que quien tiene 11, y un 22,8% más que quien tiene 8.<sup><a href="#n15">15</a></sup> Pero la informalidad cae de 44,4% a 28,2% al pasar de media incompleta a media completa: es el salto más grande de toda la escala.<sup><a href="#n16">16</a></sup> También trabaja más gente: el 62,0% de quienes tienen la media completa, frente al 35,2% de quienes no la terminaron, aunque en este último grupo se cuentan adolescentes que todavía estudian.<sup><a href="#n17">17</a></sup> Lo que pasa en la casa también cuenta: en Chile, la escolaridad de la madre se usa como uno de los mejores indicadores de la vulnerabilidad de un estudiante.<sup><a href="#n18">18</a></sup> No hay datos chilenos que muestren qué les pasa a los hijos cuando su madre o su padre termina el colegio de adulto.</p>
-    <aside class="puerta"><p>Cuando un adulto no terminó el colegio, sus hijos suelen crecer con menos ingresos y menos apoyo para estudiar. La pobreza en la infancia tiene sus propias respuestas.</p><a href="pobreza-infantil.html" data-desafio="pobreza-infantil">Ver Pobreza infantil <i aria-hidden="true">›</i></a></aside>
-    <h3>Cómo acompañar a quien vuelve</h3>
-    <p>Volver a estudiar de adulto choca con la vida diaria. Entre los jóvenes de 18 a 25 años que no terminaron el colegio y no estudian, el 33,1% dice que no lo hace porque trabaja o busca trabajo. Entre las mujeres, la razón más común es el embarazo o la maternidad, con el 23,3%. Y el 8,4% dice que no le interesa o que no conoce la manera de terminar.<sup><a href="#n19">19</a></sup> A los mayores de 25 años la encuesta no les pregunta.</p>
-    <p>Por eso acompañar sirve en tres momentos. Antes de empezar, animar y ayudar a encontrar el camino: hay una plataforma gratuita del Servicio Nacional de Capacitación y Empleo, Gradúate, para preparar los exámenes en línea.<sup><a href="#n20">20</a></sup> Durante el año, sostener: un mensaje, una pregunta por cómo va o una tutoría para repasar matemática. Y en el trabajo, dar tiempo. La ley protege a los estudiantes trabajadores, incluidos quienes están en un programa de nivelación, pero solo si tienen entre 18 y 24 años.<sup><a href="#n21">21</a></sup> Para los demás, la vía es acordarlo con el empleador o usar la franquicia tributaria de capacitación, con la que la empresa puede financiar la nivelación de sus trabajadores y hasta tres rendiciones de examen.<sup><a href="#n22">22</a></sup><sup><a href="#n23">23</a></sup> Algunas empresas ya lo hacen. La Fundación CChC ofrece a los trabajadores de la construcción ocho semanas de reforzamiento y la inscripción al examen,<sup><a href="#n24">24</a></sup> y la Universidad de Chile abrió en 2024 un piloto con 25 cupos al año para que sus funcionarios terminen la media.<sup><a href="#n25">25</a></sup></p>
-    <aside class="puerta"><p>Muchos jóvenes dejan el colegio justo cuando tendrían que estar eligiendo qué hacer después. Acompañarlos a tiempo evita que tengan que volver de adultos.</p><a href="proyecto-de-vida.html" data-desafio="proyecto-de-vida">Ver Proyecto de vida <i aria-hidden="true">›</i></a></aside>
-    <h3>Personas mayores que estudian</h3>
-    <p>Las personas mayores son las que más años de estudio tienen pendientes. Según el Censo 2024, el 27,2% de las personas de 60 años o más nunca fue al colegio o no terminó la básica, y entre las de 80 o más la cifra sube al 43,0%.<sup><a href="#n26">26</a></sup> Muchas tuvieron que trabajar de niñas, vivían lejos de una escuela o les dijeron que estudiar no era para ellas.</p>
-    <p>Aun así, 22.832 personas de 60 años o más estaban estudiando en la educación formal en 2024, el 54,8% de ellas mujeres.<sup><a href="#n26">26</a></sup> En 2026 había 3.594 matriculadas en la educación de adultos,<sup><a href="#n12">12</a></sup> y en 2025 hubo 1.086 inscripciones de personas de 60 años o más en los exámenes libres.<sup><a href="#n14">14</a></sup> Algunas iniciativas pensadas para ellas, como Aprende Mayor, que nivelaba la básica en línea con tutores voluntarios, no tienen convocatorias recientes documentadas.<sup><a href="#n27">27</a></sup> Otras veces el esfuerzo es de una sola persona: en Maipú y Padre Hurtado, una profesora de más de 80 años enseña a leer a otras personas mayores como voluntaria.<sup><a href="#n28">28</a></sup></p>
-    <h3>Leer y escribir</h3>
-    <p>Hay adultos que nunca aprendieron a leer. Según la Casen 2024, el 2,5% de las personas de 15 años o más no sabe leer ni escribir, unas 406.569 personas, y entre los de 60 años o más la cifra llega al 6,3%.<sup><a href="#n29">29</a></sup> El Censo 2024 da una alfabetización de 97,8% para los mayores de 15 años y de 93,6% para los de 65 o más.<sup><a href="#n3">3</a></sup> Pero saber leer no es lo mismo que entender lo que se lee: en la encuesta de competencias de adultos de la OCDE de 2023, el 53% de los adultos chilenos quedó en el nivel 1 o menos en lectura, frente al 26% del promedio de los países, con un puntaje de 218 frente a 260.<sup><a href="#n30">30</a></sup> Chile quedó último entre 31 países.<sup><a href="#n31">31</a></sup></p>
-    <p>Para quienes no saben leer, el Ministerio de Educación tiene el Plan Contigo Aprendo, gratuito, en grupos pequeños y en escuelas, sedes vecinales o parroquias.<sup><a href="#n32">32</a></sup><sup><a href="#n33">33</a></sup></p>
-    <aside class="puerta"><p>Leer sin entender es un problema que empieza en la escuela y sigue en la vida adulta: en la letra chica de un contrato, en las indicaciones de un remedio o en un formulario.</p><a href="leer-comprender.html" data-desafio="leer-comprender">Ver Leer y comprender <i aria-hidden="true">›</i></a></aside>
-    <h3>El celular y los trámites</h3>
-    <p>Terminar el colegio hoy también pasa por el celular: la inscripción a los exámenes es en línea, la plataforma para prepararlos se usa con ClaveÚnica y los resultados se revisan en internet.<sup><a href="#n10">10</a></sup><sup><a href="#n20">20</a></sup> Para quien dejó de estudiar hace décadas, eso es otra barrera. Pero también hay ganas: el 41% de las personas mayores quisiera ir a un curso para aprender a usar mejor el celular, aunque solo el 22% ha usado internet para aprender algo.<sup><a href="#n34">34</a></sup></p>
-    <aside class="puerta"><p>Muchas personas mayores que no terminaron el colegio también quedaron atrás con internet. Aprender a usarlo abre la puerta a los trámites y a seguir estudiando.</p><a href="brecha-digital.html" data-desafio="brecha-digital">Ver Brecha digital <i aria-hidden="true">›</i></a></aside>
   </section>
 </div>
-<section class="parte tuyo" id="p2">
-  <div class="col">
-    <h2><span class="n">2</span>Por qué también es asunto tuyo</h2>
-    <p>Detrás de cada adulto que no terminó el colegio casi siempre hay una decisión que no fue suya: una casa que necesitaba otro sueldo, una escuela demasiado lejos, un embarazo sin apoyo o alguien que le dijo que estudiar no era para él. Lo que no alcanzó a estudiar lo sigue cargando cada día en el trabajo que no puede pedir y en el contrato que firma sin entender del todo. Volver a clases de noche, cansado, entre hijos y turnos, es una pelea que se gana o se pierde en lo cotidiano, y en lo cotidiano estamos todos: el compañero que sabe cómo funciona la inscripción, la jefa que puede mover un turno, la vecina que ya pasó por eso. Las personas mayores que aprenden a leer muestran que nunca es tarde, pero también que nadie lo hace solo. Que alguien termine el colegio cambia su casa, su barrio y lo que sus hijos creen posible. Eso también nos toca.</p>
-  </div>
-</section>
-<div class="col">
-  <section class="parte" id="p3">
-    <h2><span class="n">3</span>Cómo hacerse cargo</h2>
-    <p>Lo más cercano es preguntar, sin juzgar, a quien tienes al lado: ¿terminaste el colegio?, ¿te gustaría hacerlo? A partir de ahí hay dos acciones. La primera depende solo de ti: animar a alguien de tu trabajo o de tu barrio a inscribirse y acompañarlo en el proceso. La segunda pide más, porque busca cambiar algo en tu lugar de trabajo para que estudiar y trabajar no se excluyan.</p>
-    <div class="circulos">
+
+<nav class="puertas w" aria-label="Las dos partes de este desafío">
+  <a href="#p3"><b>Lo que puedes hacer tú</b><span>Dos acciones y las organizaciones que ya trabajan en esto. 4 minutos de lectura.</span></a>
+  <a href="#p1"><b>El desafío en profundidad</b><span>Lo que está pasando, la evidencia y dónde seguir leyendo. 12 minutos de lectura.</span></a>
+</nav>
+
+<div id="parte1">
+  <section class="parte w" id="p3">
+    <div class="cabeza"><h2>Cómo hacerse cargo</h2><div><p>Lo más cercano es preguntar, sin juzgar, a quien tienes al lado: ¿terminaste el colegio?, ¿te gustaría hacerlo? A partir de ahí hay dos acciones. La primera depende solo de ti: animar a alguien de tu trabajo o de tu barrio a inscribirse y acompañarlo en el proceso. La segunda pide más, porque busca cambiar algo en tu lugar de trabajo para que estudiar y trabajar no se excluyan.</p></div></div>
+    <div class="circulos par">
       <div class="circulo" id="hacer-1">
         <p class="donde">Con un compañero de trabajo o un vecino</p>
         <h3>Animar a un compañero de trabajo o a un vecino que no terminó el colegio a inscribirse en un programa de nivelación, y acompañarlo en la inscripción</h3>
-        <p>Acompañar el trámite funciona mejor que dar información. En Estados Unidos, ayudar en persona a llenar el formulario de ayuda estudiantil hizo que más jóvenes llegaran a la educación superior, mientras que entregar solo la información no tuvo efecto.<sup><a href="#n35">35</a></sup> Y una vez que la persona empieza, sostenerla también sirve: en Inglaterra, un mensaje semanal de ánimo bajó de 25% a 16% la proporción de adultos que dejaban sus clases de lectura y matemática,<sup><a href="#n36">36</a></sup> y en un colegio de adultos de Estados Unidos los mensajes de un tutor subieron la graduación en 4,9 puntos.<sup><a href="#n37">37</a></sup> En Chile, quienes nivelaron la básica en un programa de fines de los años noventa tuvieron entre 7% y 11% más probabilidad de estar empleados.<sup><a href="#n38">38</a></sup> Para hacerlo, primero pregunta qué le falta y qué le acomoda más: clases presenciales de noche, la modalidad flexible o los exámenes libres. Si trabaja de día, la modalidad flexible o los exámenes libres suelen calzar mejor que la regular, que en la media pide 26 horas de clases a la semana.<sup><a href="#n7">7</a></sup><sup><a href="#n8">8</a></sup> Busquen juntos el lugar más cercano en ChileAtiende o Ayuda Mineduc, y anota las fechas: la inscripción en la modalidad regular es entre diciembre y marzo, y los exámenes libres tienen sus propias fechas.<sup><a href="#n6">6</a></sup><sup><a href="#n9">9</a></sup> La inscripción a los exámenes la tiene que hacer la persona misma, así que tu papel es estar al lado, no hacerlo por ella.<sup><a href="#n10">10</a></sup> Para prepararse está Gradúate, gratuito y en línea.<sup><a href="#n20">20</a></sup> Después, sigue preguntando cada cierto tiempo cómo va. Cuida no presionar ni hacer sentir mal a nadie por no haber terminado: la decisión es suya.</p>
+        <p>Acompañar el trámite funciona mejor que dar información. En Estados Unidos, ayudar en persona a llenar el formulario de ayuda estudiantil hizo que más jóvenes llegaran a la educación superior, mientras que entregar solo la información no tuvo efecto.<sup><a href="#n1">1</a></sup> Y una vez que la persona empieza, sostenerla también sirve: en Inglaterra, un mensaje semanal de ánimo bajó de 25% a 16% la proporción de adultos que dejaban sus clases de lectura y matemática,<sup><a href="#n2">2</a></sup> y en un colegio de adultos de Estados Unidos los mensajes de un tutor subieron la graduación en 4,9 puntos.<sup><a href="#n3">3</a></sup> En Chile, quienes nivelaron la básica en un programa de fines de los años noventa tuvieron entre 7% y 11% más probabilidad de estar empleados.<sup><a href="#n4">4</a></sup> Para hacerlo, primero pregunta qué le falta y qué le acomoda más: clases presenciales de noche, la modalidad flexible o los exámenes libres. Si trabaja de día, la modalidad flexible o los exámenes libres suelen calzar mejor que la regular, que en la media pide 26 horas de clases a la semana.<sup><a href="#n5">5</a></sup><sup><a href="#n6">6</a></sup> Busquen juntos el lugar más cercano en ChileAtiende o Ayuda Mineduc, y anota las fechas: la inscripción en la modalidad regular es entre diciembre y marzo, y los exámenes libres tienen sus propias fechas.<sup><a href="#n7">7</a></sup><sup><a href="#n8">8</a></sup> La inscripción a los exámenes la tiene que hacer la persona misma, así que tu papel es estar al lado, no hacerlo por ella.<sup><a href="#n9">9</a></sup> Para prepararse está Gradúate, gratuito y en línea.<sup><a href="#n10">10</a></sup> Después, sigue preguntando cada cierto tiempo cómo va. Cuida no presionar ni hacer sentir mal a nadie por no haber terminado: la decisión es suya.</p>
       </div>
       <div class="circulo" id="hacer-2">
         <p class="donde">En tu lugar de trabajo</p>
         <h3>Proponer en tu trabajo horarios flexibles para quienes estudian para terminar el colegio</h3>
-        <p>Aquí la evidencia es más débil. Sabemos que el horario es la principal barrera: en Europa, el 39,6% de los adultos que querían estudiar y no pudieron lo atribuye a que no le calzaban los horarios.<sup><a href="#n39">39</a></sup> Pero ningún estudio ha medido si flexibilizar el horario ayuda a terminar el colegio. Lo más cercano muestra que dar tiempo sirve cuando es real: en Finlandia, permisos largos y pagados aumentaron el nivel de estudios,<sup><a href="#n40">40</a></sup> mientras que en Alemania cinco días al año no cambiaron nada.<sup><a href="#n41">41</a></sup> La propuesta, entonces, tiene que ser concreta: que quien estudia pueda salir a tiempo los días de clases, elegir turno o tener libre el día del examen. En Chile, los trabajadores de 18 a 24 años que estudian en un programa de nivelación ya tienen derecho a ajustar su jornada a sus clases;<sup><a href="#n21">21</a></sup> para el resto depende de un acuerdo. Si tu empresa quiere ir más lejos, puede pagar la nivelación con la franquicia tributaria del Servicio Nacional de Capacitación y Empleo,<sup><a href="#n22">22</a></sup> como lo hizo la Universidad de Chile en un piloto.<sup><a href="#n25">25</a></sup> Si tienes gente a cargo, puedes partir por tu propio equipo: pregunta en privado quién quiere terminar y acuerda con esa persona cómo cubrir los días de clases y de examen. Si no, habla con recursos humanos o con el sindicato, pregunta cuántas personas no han terminado el colegio y sugiere partir con un piloto pequeño. Cuida que nadie quede expuesto: no todos quieren que se sepa que no terminaron, y la flexibilidad no debe convertirse en más carga para los compañeros que cubren el turno.</p>
+        <p>Aquí la evidencia es más débil. Sabemos que el horario es la principal barrera: en Europa, el 39,6% de los adultos que querían estudiar y no pudieron lo atribuye a que no le calzaban los horarios.<sup><a href="#n11">11</a></sup> Pero ningún estudio ha medido si flexibilizar el horario ayuda a terminar el colegio. Lo más cercano muestra que dar tiempo sirve cuando es real: en Finlandia, permisos largos y pagados aumentaron el nivel de estudios,<sup><a href="#n12">12</a></sup> mientras que en Alemania cinco días al año no cambiaron nada.<sup><a href="#n13">13</a></sup> La propuesta, entonces, tiene que ser concreta: que quien estudia pueda salir a tiempo los días de clases, elegir turno o tener libre el día del examen. En Chile, los trabajadores de 18 a 24 años que estudian en un programa de nivelación ya tienen derecho a ajustar su jornada a sus clases;<sup><a href="#n14">14</a></sup> para el resto depende de un acuerdo. Si tu empresa quiere ir más lejos, puede pagar la nivelación con la franquicia tributaria del Servicio Nacional de Capacitación y Empleo,<sup><a href="#n15">15</a></sup> como lo hizo la Universidad de Chile en un piloto.<sup><a href="#n16">16</a></sup> Si tienes gente a cargo, puedes partir por tu propio equipo: pregunta en privado quién quiere terminar y acuerda con esa persona cómo cubrir los días de clases y de examen. Si no, habla con recursos humanos o con el sindicato, pregunta cuántas personas no han terminado el colegio y sugiere partir con un piloto pequeño. Cuida que nadie quede expuesto: no todos quieren que se sepa que no terminaron, y la flexibilidad no debe convertirse en más carga para los compañeros que cubren el turno.</p>
       </div>
     </div>
   </section>
-  <section class="parte" id="p7">
-    <h2><span class="n">4</span>Organizaciones que trabajan en esto</h2>
-    <p>Hay personas que ya están trabajando en esto. Conoce lo que hacen y, si quieres hacer más, súmate.</p>
+
+  <section class="parte banda arena" id="p7"><div class="w">
+    <div class="cabeza"><h2>Organizaciones que trabajan en esto</h2><p>Hay personas que ya están trabajando en esto. Conoce lo que hacen y, si quieres hacer más, súmate.</p></div>
     <div class="orgs">
       <a href="https://crecechile.cl/se-voluntario/"><img src="https://www.google.com/s2/favicons?domain=crecechile.cl&sz=64" alt=""><div><h3>CreceChile</h3><p>Hace veinte años ayuda a jóvenes y adultos a terminar el colegio, en línea y con tutorías. Recibe profesionales y estudiantes como voluntarios.</p><span>crecechile.cl</span></div></a>
       <a href="https://www.infocap.cl/nivelacion/"><img src="https://www.google.com/s2/favicons?domain=infocap.cl&sz=64" alt=""><div><h3>Infocap</h3><p>Escuela de oficios con un colegio flexible para jóvenes y adultos, de 7° básico a 4° medio, reconocido por el Ministerio de Educación.</p><span>infocap.cl</span></div></a>
@@ -267,96 +69,162 @@ blockquote footer{font:500 14px/1.45 var(--f-ui); color:var(--gris)}
       <a href="https://adultomayor.uc.cl/"><img src="https://www.google.com/s2/favicons?domain=adultomayor.uc.cl&sz=64" alt=""><div><h3>Programa Adulto Mayor UC</h3><p>Cursos y talleres de educación permanente para personas mayores en la Universidad Católica.</p><span>adultomayor.uc.cl</span></div></a>
     </div>
     <a class="buscar-orgs" href="../organizaciones.html?area=educacion&amp;desde=nivelacion"><div><b>Busca organizaciones cerca de ti</b><span>Más de 17 mil organizaciones de todo Chile, por región, comuna y causa.</span></div><i aria-hidden="true">›</i></a>
+  </div></section>
+  <a class="sigue" href="#p1"><div class="w"><b>El desafío en profundidad</b><span>Lo que está pasando, la evidencia y dónde seguir leyendo. 12 minutos de lectura.</span></div></a>
+</div>
+
+<div id="parte2">
+  <section class="parte w" id="p1">
+    <h2>Lo que está pasando</h2>
+    <div class="fila uno"><div class="lee">
+    <p>Un hombre de 44 años lleva once años en la misma bodega. Sabe manejar la grúa horquilla, conoce cada pasillo y enseña a los nuevos. Cuando se abre un puesto de supervisor, el aviso pide enseñanza media completa, y él dejó el liceo en segundo medio para ayudar en la casa. Nadie le pregunta por qué. Esa noche busca en el celular cómo terminar el colegio, encuentra tres páginas con requisitos distintos y lo deja para otro día. Ese otro día puede tardar años en llegar.</p>
+    <p>En Chile, 4,2 millones de personas de 18 años o más no terminaron la enseñanza media (4.263.025): el 27,2% de los adultos, más de uno de cada cuatro.<sup><a href="#n17">17</a></sup> De ellas, 1,5 millones tampoco terminaron la educación básica.<sup><a href="#n17">17</a></sup> El país avanzó mucho: en 2006 casi la mitad de los adultos no había terminado la educación obligatoria, y en 2024 eran menos del 30%.<sup><a href="#n18">18</a></sup> La escolaridad promedio llegó a 12,1 años en el Censo 2024, pero no es igual en todas partes: en Ñuble es de 11,0 años y en la Región Metropolitana, de 12,7.<sup><a href="#n19">19</a></sup></p>
+    </div><div class="lado"><div class="cien" role="img" aria-label="27 de cada 100"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    <p class="cien-t">El 27,2% de los adultos de Chile no terminó la enseñanza media.<sup><a href="#n17">17</a></sup></p></div></div>
+    <details class="cap"><summary><h3>Adultos que vuelven a terminar el colegio</h3><p>El 57,8% de las personas de 60 años o más no terminó la enseñanza media.</p><b>57,8%</b></summary>
+      <div class="fila"><div class="lee">
+        <p>La deuda está sobre todo en los adultos mayores de 45 años. Entre los jóvenes de 18 a 29 años, el 8,7% no terminó la media; entre las personas de 60 años o más, el 57,8%.<sup><a href="#n20">20</a></sup> En el campo es más del doble que en la ciudad: 47,8% frente a 24,6%.<sup><a href="#n21">21</a></sup></p>
+    
+    <p>Terminar de adulto es posible, por tres caminos. El primero es la modalidad regular, en liceos con jornada vespertina o en centros de educación de adultos: la básica se puede empezar desde los 15 años, con inscripción entre diciembre y marzo,<sup><a href="#n7">7</a></sup> y la media desde los 17, con dos cursos en un año y 26 horas de clases a la semana.<sup><a href="#n5">5</a></sup> El segundo es la modalidad flexible, desde los 18 años, con clases dos o tres veces por semana, casi siempre después de las siete de la tarde, y una duración promedio de seis meses para la básica y ocho para la media.<sup><a href="#n6">6</a></sup> El tercero son los exámenes libres, que se rinden sin ir a clases y tienen sus propias fechas de inscripción.<sup><a href="#n8">8</a></sup> La inscripción es personal y nadie puede hacerla por otro, hay que sacar al menos un 4,0 en cada asignatura y el ministerio no entrega textos ni ensayos para prepararse.<sup><a href="#n9">9</a></sup></p>
+    <p>Cada vez se matricula menos gente. En 2015 había 142.002 estudiantes en la educación de adultos regular, y en 2026 quedaban 99.792, un 29,7% menos. Los lugares donde estudiar bajaron de 816 a 703.<sup><a href="#n22">22</a></sup> Además, el sistema se llenó de jóvenes: en 2026, el 26,9% de sus estudiantes tenía menos de 18 años.<sup><a href="#n23">23</a></sup> Y es difícil llegar al final. En 2025 se retiró el 21,9% de los estudiantes de la media de adultos y el 25,2% de los de la básica, frente al 1,7% en la media de los jóvenes: más de uno de cada cinco adultos deja las clases antes de que termine el año.<sup><a href="#n24">24</a></sup> En los exámenes libres de ese año se inscribieron 34.673 adultos; el 56,7% de las inscripciones no se presentó a rendir, y de quienes sí rindieron aprobó el 54,3%.<sup><a href="#n25">25</a></sup></p>
+    <p>La pobreza pesa aquí por partida doble. Entre los adultos del 20% de hogares con menos ingresos, el 48,9% no terminó la media, casi la mitad; en el 20% con más ingresos, solo el 4,5%.<sup><a href="#n21">21</a></sup></p>
+    
+    <p>Lo que más cambia al terminar la media no es tanto el sueldo como el tipo de trabajo. Quien tiene 12 años de estudio gana en promedio un 3,8% más que quien tiene 11, y un 22,8% más que quien tiene 8.<sup><a href="#n26">26</a></sup> Pero la informalidad cae de 44,4% a 28,2% al pasar de media incompleta a media completa: es el salto más grande de toda la escala.<sup><a href="#n27">27</a></sup> También trabaja más gente: el 62,0% de quienes tienen la media completa, frente al 35,2% de quienes no la terminaron, aunque en este último grupo se cuentan adolescentes que todavía estudian.<sup><a href="#n28">28</a></sup> Lo que pasa en la casa también cuenta: en Chile, la escolaridad de la madre se usa como uno de los mejores indicadores de la vulnerabilidad de un estudiante.<sup><a href="#n29">29</a></sup> No hay datos chilenos que muestren qué les pasa a los hijos cuando su madre o su padre termina el colegio de adulto.</p>
+      </div><div class="lado"><div class="grafico" role="img" aria-label="Personas que no terminaron la enseñanza media, según edad, en 2024: de 18 a 29 años, 8,7%; de 30 a 44 años, 12,3%; de 45 a 59 años, 29,8%; de 60 años o más, 57,8%">
+      <h3>Adultos que no terminaron la enseñanza media, según edad</h3>
+      <div class="barras">
+        <div style="--v:15.1"><b>8,7%</b><span></span><i>18 a 29</i></div>
+        <div style="--v:21.3"><b>12,3%</b><span></span><i>30 a 44</i></div>
+        <div style="--v:51.6"><b>29,8%</b><span></span><i>45 a 59</i></div>
+        <div style="--v:100"><b>57,8%</b><span></span><i>60 o más</i></div>
+      </div>
+      <small>Encuesta Casen 2024, Ministerio de Desarrollo Social y Familia. Cálculo propio.<sup><a href="#n20">20</a></sup></small>
+    </div>
+        <div class="grafico" role="img" aria-label="Personas de 18 años o más que no terminaron la enseñanza media, en 2024: en el 20% de hogares con menos ingresos, 48,9%; en el 20% de hogares con más ingresos, 4,5%">
+      <h3>Adultos sin enseñanza media completa, según ingresos del hogar</h3>
+      <div class="barras dos">
+        <div style="--v:100"><b>48,9%</b><span></span><i>20% más pobre</i></div>
+        <div style="--v:9.2"><b>4,5%</b><span></span><i>20% más rico</i></div>
+      </div>
+      <small>Encuesta Casen 2024, quintiles de ingreso autónomo. Cálculo propio.<sup><a href="#n21">21</a></sup></small>
+    </div>
+        <aside class="puerta"><p>Cuando un adulto no terminó el colegio, sus hijos suelen crecer con menos ingresos y menos apoyo para estudiar. La pobreza en la infancia tiene sus propias respuestas.</p><a href="pobreza-infantil.html" data-desafio="pobreza-infantil">Ver Pobreza infantil <i aria-hidden="true">›</i></a></aside></div></div>
+    </details>
+    <details class="cap"><summary><h3>Cómo acompañar a quien vuelve</h3><p>El 33,1% de los jóvenes que dejaron el colegio no estudia porque trabaja o busca trabajo.</p><b>33,1%</b></summary>
+      <div class="fila"><div class="lee">
+        <p>Volver a estudiar de adulto choca con la vida diaria. Entre los jóvenes de 18 a 25 años que no terminaron el colegio y no estudian, el 33,1% dice que no lo hace porque trabaja o busca trabajo. Entre las mujeres, la razón más común es el embarazo o la maternidad, con el 23,3%. Y el 8,4% dice que no le interesa o que no conoce la manera de terminar.<sup><a href="#n30">30</a></sup> A los mayores de 25 años la encuesta no les pregunta.</p>
+    <p>Por eso acompañar sirve en tres momentos. Antes de empezar, animar y ayudar a encontrar el camino: hay una plataforma gratuita del Servicio Nacional de Capacitación y Empleo, Gradúate, para preparar los exámenes en línea.<sup><a href="#n10">10</a></sup> Durante el año, sostener: un mensaje, una pregunta por cómo va o una tutoría para repasar matemática. Y en el trabajo, dar tiempo. La ley protege a los estudiantes trabajadores, incluidos quienes están en un programa de nivelación, pero solo si tienen entre 18 y 24 años.<sup><a href="#n14">14</a></sup> Para los demás, la vía es acordarlo con el empleador o usar la franquicia tributaria de capacitación, con la que la empresa puede financiar la nivelación de sus trabajadores y hasta tres rendiciones de examen.<sup><a href="#n15">15</a></sup><sup><a href="#n31">31</a></sup> Algunas empresas ya lo hacen. La Fundación CChC ofrece a los trabajadores de la construcción ocho semanas de reforzamiento y la inscripción al examen,<sup><a href="#n32">32</a></sup> y la Universidad de Chile abrió en 2024 un piloto con 25 cupos al año para que sus funcionarios terminen la media.<sup><a href="#n16">16</a></sup></p>
+      </div><div class="lado"><aside class="puerta"><p>Muchos jóvenes dejan el colegio justo cuando tendrían que estar eligiendo qué hacer después. Acompañarlos a tiempo evita que tengan que volver de adultos.</p><a href="proyecto-de-vida.html" data-desafio="proyecto-de-vida">Ver Proyecto de vida <i aria-hidden="true">›</i></a></aside></div></div>
+    </details>
+    <details class="cap"><summary><h3>Personas mayores que estudian</h3><p>En 2024 había 22.832 personas de 60 años o más estudiando, y el 54,8% eran mujeres.</p><b>54,8%</b></summary>
+      <div class="fila sola"><div class="lee">
+        <p>Las personas mayores son las que más años de estudio tienen pendientes. Según el Censo 2024, el 27,2% de las personas de 60 años o más nunca fue al colegio o no terminó la básica, y entre las de 80 o más la cifra sube al 43,0%.<sup><a href="#n33">33</a></sup> Muchas tuvieron que trabajar de niñas, vivían lejos de una escuela o les dijeron que estudiar no era para ellas.</p>
+    <p>Aun así, 22.832 personas de 60 años o más estaban estudiando en la educación formal en 2024, el 54,8% de ellas mujeres.<sup><a href="#n33">33</a></sup> En 2026 había 3.594 matriculadas en la educación de adultos,<sup><a href="#n23">23</a></sup> y en 2025 hubo 1.086 inscripciones de personas de 60 años o más en los exámenes libres.<sup><a href="#n25">25</a></sup> Algunas iniciativas pensadas para ellas, como Aprende Mayor, que nivelaba la básica en línea con tutores voluntarios, no tienen convocatorias recientes documentadas.<sup><a href="#n34">34</a></sup> Otras veces el esfuerzo es de una sola persona: en Maipú y Padre Hurtado, una profesora de más de 80 años enseña a leer a otras personas mayores como voluntaria.<sup><a href="#n35">35</a></sup></p>
+      </div></div>
+    </details>
+    <details class="cap"><summary><h3>Leer y escribir</h3><p>El 2,5% de las personas de 15 años o más no sabe leer ni escribir.</p><b>2,5%</b></summary>
+      <div class="fila"><div class="lee">
+        <p>Hay adultos que nunca aprendieron a leer. Según la Casen 2024, el 2,5% de las personas de 15 años o más no sabe leer ni escribir, unas 406.569 personas, y entre los de 60 años o más la cifra llega al 6,3%.<sup><a href="#n36">36</a></sup> El Censo 2024 da una alfabetización de 97,8% para los mayores de 15 años y de 93,6% para los de 65 o más.<sup><a href="#n19">19</a></sup> Pero saber leer no es lo mismo que entender lo que se lee: en la encuesta de competencias de adultos de la OCDE de 2023, el 53% de los adultos chilenos quedó en el nivel 1 o menos en lectura, frente al 26% del promedio de los países, con un puntaje de 218 frente a 260.<sup><a href="#n37">37</a></sup> Chile quedó último entre 31 países.<sup><a href="#n38">38</a></sup></p>
+    <p>Para quienes no saben leer, el Ministerio de Educación tiene el Plan Contigo Aprendo, gratuito, en grupos pequeños y en escuelas, sedes vecinales o parroquias.<sup><a href="#n39">39</a></sup><sup><a href="#n40">40</a></sup></p>
+      </div><div class="lado"><div class="grafico" role="img" aria-label="Personas que no saben leer ni escribir, 2024: 15 años o más, 2,5%, 60 años o más, 6,3%"><h3>Personas que no saben leer ni escribir, 2024</h3><div class="barras"><div style="--v:40"><b>2,5%</b><span></span><i>15 años o más</i></div><div style="--v:100"><b>6,3%</b><span></span><i>60 años o más</i></div></div><small>Ministerio de Desarrollo Social y Familia.<sup><a href="#n36">36</a></sup></small></div>
+        <aside class="puerta"><p>Leer sin entender es un problema que empieza en la escuela y sigue en la vida adulta: en la letra chica de un contrato, en las indicaciones de un remedio o en un formulario.</p><a href="leer-comprender.html" data-desafio="leer-comprender">Ver Leer y comprender <i aria-hidden="true">›</i></a></aside></div></div>
+    </details>
+    <details class="cap"><summary><h3>El celular y los trámites</h3><p>El 41% de las personas mayores quisiera ir a un curso para aprender a usar mejor el celular.</p><b>41%</b></summary>
+      <div class="fila"><div class="lee">
+        <p>Terminar el colegio hoy también pasa por el celular: la inscripción a los exámenes es en línea, la plataforma para prepararlos se usa con ClaveÚnica y los resultados se revisan en internet.<sup><a href="#n9">9</a></sup><sup><a href="#n10">10</a></sup> Para quien dejó de estudiar hace décadas, eso es otra barrera. Pero también hay ganas: el 41% de las personas mayores quisiera ir a un curso para aprender a usar mejor el celular, aunque solo el 22% ha usado internet para aprender algo.<sup><a href="#n41">41</a></sup></p>
+      </div><div class="lado"><aside class="puerta"><p>Muchas personas mayores que no terminaron el colegio también quedaron atrás con internet. Aprender a usarlo abre la puerta a los trámites y a seguir estudiando.</p><a href="brecha-digital.html" data-desafio="brecha-digital">Ver Brecha digital <i aria-hidden="true">›</i></a></aside></div></div>
+    </details>
   </section>
-  <div class="ayuda">
-    <p><b>Para saber dónde y cuándo inscribirse:</b> Ayuda Mineduc responde en ayudamineduc.cl y en sus oficinas regionales.<sup><a href="#n10">10</a></sup> <b>Si tu empresa quiere financiar la nivelación de sus trabajadores:</b> el Servicio Nacional de Capacitación y Empleo orienta en el 800 80 10 30.<sup><a href="#n22">22</a></sup></p>
-  </div>
-  <section class="parte" id="p4">
-    <h2><span class="n">5</span>Lo que muestra la evidencia</h2>
-    <h3>Acompañar el trámite sirve más que informar</h3>
-    <p>En un ensayo con familias de bajos ingresos en Estados Unidos, a un grupo se le ofreció ayuda en el momento para llenar el formulario de ayuda estudiantil. Entre sus hijos que cursaban el último año del colegio, los que completaron dos años de educación superior pasaron de 28% a 36%. Las familias que solo recibieron información no cambiaron.<sup><a href="#n35">35</a></sup> El estudio es sobre la educación superior, no sobre la nivelación, pero el mecanismo es el mismo: el obstáculo muchas veces es el trámite.</p>
-    <h3>Un mensaje a tiempo sostiene la asistencia</h3>
-    <p>En dos colegios de adultos de Inglaterra, 1.179 personas en cursos de lectura y matemática básica fueron sorteadas para recibir o no mensajes semanales de ánimo. Dejó de asistir el 16% de quienes los recibieron, frente al 25% de los demás, con un costo muy bajo.<sup><a href="#n36">36</a></sup> En un colegio de adultos de Estados Unidos, los mensajes de un tutor subieron la graduación en 4,9 puntos, sobre todo cuando el tutor tenía experiencia y los personalizaba.<sup><a href="#n37">37</a></sup> Este último estudio todavía no tiene revisión de pares.</p>
-    <h3>El acompañamiento personal ayuda más a las mujeres</h3>
-    <p>En Texas, un ensayo con 1.168 estudiantes de bajos ingresos de una carrera técnica asignó a algunos un acompañante que les ayudaba con la vivienda, el transporte, los horarios y los trámites. En las mujeres, quienes obtuvieron su título subieron de 15,7% a 23,1%. La ayuda en dinero sola no tuvo efecto.<sup><a href="#n42">42</a></sup></p>
-    <h3>Terminar el colegio ayuda más a encontrar trabajo que a ganar más</h3>
-    <p>La única evaluación de impacto chilena, de un programa de nivelación de fines de los años noventa, comparó a 750 participantes con 708 personas parecidas. Nivelar la básica subió la probabilidad de estar empleado entre 7% y 11%, sobre todo en mujeres, pero no cambió el sueldo ni la formalidad. Además, el 24,7% de quienes nivelaron la básica siguió con la media, frente al 1,4% de los demás.<sup><a href="#n38">38</a></sup> En Estados Unidos, tener el diploma equivalente subió entre 10% y 19% los ingresos de jóvenes blancos, pero no tuvo un efecto claro en los de otros grupos.<sup><a href="#n43">43</a></sup> En Brasil, quienes terminan la media por la vía de adultos ganan menos que quienes la terminaron a tiempo, aunque ese estudio no los compara con quienes no la terminaron.<sup><a href="#n44">44</a></sup></p>
-    <h3>El certificado solo no basta</h3>
-    <p>En Estados Unidos, quienes obtienen el diploma por examen, sin pasar por clases, ganan casi lo mismo que quienes desertaron cuando se los compara con igual habilidad, y muy pocos terminan una carrera.<sup><a href="#n45">45</a></sup> La lectura es que importa terminar un proceso, con clases, hábitos y gente alrededor, y no solo aprobar una prueba. Es otro argumento para acompañar.</p>
-    <h3>Lo que estudia una madre llega a sus hijos</h3>
-    <p>En un experimento en tres ciudades de Estados Unidos, unos ocho meses más de estudio de madres de bajos ingresos mejoraron la preparación escolar de sus hijos pequeños en 0,21 desviaciones estándar, unas tres preguntas correctas más en una prueba. La evidencia de que el efecto dure es débil.<sup><a href="#n46">46</a></sup> En madres jóvenes con poca escolaridad, sumar años de estudio se asocia con mejores puntajes de lectura de sus hijos de 6 a 12 años, aunque eso es una asociación y no prueba la causa.<sup><a href="#n47">47</a></sup></p>
-    <h3>Aprender de adulto se asocia con más bienestar</h3>
-    <p>En el Reino Unido, una cohorte de unas diez mil personas nacidas en 1958 mostró que quienes tomaron cursos entre los 33 y los 42 años tenían más probabilidad de dejar de fumar, hacer más ejercicio y participar en organizaciones, y su satisfacción con la vida cayó menos.<sup><a href="#n48">48</a></sup> Es una asociación: quien estudia puede ser distinto desde antes. En países en desarrollo, los programas de alfabetización de adultos mejoran la lectura de forma modesta;<sup><a href="#n49">49</a></sup> en Níger, sumar el celular a las clases subió los puntajes entre 0,19 y 0,26 desviaciones estándar.<sup><a href="#n50">50</a></sup></p>
-    <h3>Aprender cosas nuevas cuida la memoria en la vejez</h3>
-    <p>En un ensayo con 221 personas de 60 a 90 años, aprender fotografía digital durante tres meses mejoró su memoria más que socializar o hacer tareas fáciles.<sup><a href="#n51">51</a></sup> En Australia, quienes estudiaron en la universidad entre los 50 y los 79 años mejoraron su manejo del lenguaje durante cuatro años, aunque no su memoria.<sup><a href="#n52">52</a></sup></p>
-    <h3>Dar tiempo para estudiar sirve cuando es real</h3>
-    <p>En Finlandia, permisos de estudio de varios meses con sueldo compensado tuvieron efectos grandes en el nivel de estudios alcanzado.<sup><a href="#n40">40</a></sup> En una región de Alemania, en cambio, el derecho a cinco días pagados al año no aumentó la participación.<sup><a href="#n41">41</a></sup> Y en una gran empresa de Estados Unidos, pagar los estudios aumentó la permanencia de los trabajadores, aunque sobre todo porque atrajo a otro tipo de postulantes.<sup><a href="#n53">53</a></sup></p>
+
+  <section class="parte w" id="p4">
+    <h2>Lo que muestra la evidencia</h2>
+    <div class="evc">
+      <details><summary><h3>Acompañar el trámite sirve más que informar</h3></summary><p>En un ensayo con familias de bajos ingresos en Estados Unidos, a un grupo se le ofreció ayuda en el momento para llenar el formulario de ayuda estudiantil. Entre sus hijos que cursaban el último año del colegio, los que completaron dos años de educación superior pasaron de 28% a 36%. Las familias que solo recibieron información no cambiaron.<sup><a href="#n1">1</a></sup> El estudio es sobre la educación superior, no sobre la nivelación, pero el mecanismo es el mismo: el obstáculo muchas veces es el trámite.</p></details>
+      <details><summary><h3>Un mensaje a tiempo sostiene la asistencia</h3></summary><p>En dos colegios de adultos de Inglaterra, 1.179 personas en cursos de lectura y matemática básica fueron sorteadas para recibir o no mensajes semanales de ánimo. Dejó de asistir el 16% de quienes los recibieron, frente al 25% de los demás, con un costo muy bajo.<sup><a href="#n2">2</a></sup> En un colegio de adultos de Estados Unidos, los mensajes de un tutor subieron la graduación en 4,9 puntos, sobre todo cuando el tutor tenía experiencia y los personalizaba.<sup><a href="#n3">3</a></sup> Este último estudio todavía no tiene revisión de pares.</p></details>
+      <details><summary><h3>El acompañamiento personal ayuda más a las mujeres</h3></summary><p>En Texas, un ensayo con 1.168 estudiantes de bajos ingresos de una carrera técnica asignó a algunos un acompañante que les ayudaba con la vivienda, el transporte, los horarios y los trámites. En las mujeres, quienes obtuvieron su título subieron de 15,7% a 23,1%. La ayuda en dinero sola no tuvo efecto.<sup><a href="#n42">42</a></sup></p></details>
+      <details><summary><h3>Terminar el colegio ayuda más a encontrar trabajo que a ganar más</h3></summary><p>La única evaluación de impacto chilena, de un programa de nivelación de fines de los años noventa, comparó a 750 participantes con 708 personas parecidas. Nivelar la básica subió la probabilidad de estar empleado entre 7% y 11%, sobre todo en mujeres, pero no cambió el sueldo ni la formalidad. Además, el 24,7% de quienes nivelaron la básica siguió con la media, frente al 1,4% de los demás.<sup><a href="#n4">4</a></sup> En Estados Unidos, tener el diploma equivalente subió entre 10% y 19% los ingresos de jóvenes blancos, pero no tuvo un efecto claro en los de otros grupos.<sup><a href="#n43">43</a></sup> En Brasil, quienes terminan la media por la vía de adultos ganan menos que quienes la terminaron a tiempo, aunque ese estudio no los compara con quienes no la terminaron.<sup><a href="#n44">44</a></sup></p></details>
+      <details><summary><h3>El certificado solo no basta</h3></summary><p>En Estados Unidos, quienes obtienen el diploma por examen, sin pasar por clases, ganan casi lo mismo que quienes desertaron cuando se los compara con igual habilidad, y muy pocos terminan una carrera.<sup><a href="#n45">45</a></sup> La lectura es que importa terminar un proceso, con clases, hábitos y gente alrededor, y no solo aprobar una prueba. Es otro argumento para acompañar.</p></details>
+      <details><summary><h3>Lo que estudia una madre llega a sus hijos</h3></summary><p>En un experimento en tres ciudades de Estados Unidos, unos ocho meses más de estudio de madres de bajos ingresos mejoraron la preparación escolar de sus hijos pequeños en 0,21 desviaciones estándar, unas tres preguntas correctas más en una prueba. La evidencia de que el efecto dure es débil.<sup><a href="#n46">46</a></sup> En madres jóvenes con poca escolaridad, sumar años de estudio se asocia con mejores puntajes de lectura de sus hijos de 6 a 12 años, aunque eso es una asociación y no prueba la causa.<sup><a href="#n47">47</a></sup></p></details>
+      <details><summary><h3>Aprender de adulto se asocia con más bienestar</h3></summary><p>En el Reino Unido, una cohorte de unas diez mil personas nacidas en 1958 mostró que quienes tomaron cursos entre los 33 y los 42 años tenían más probabilidad de dejar de fumar, hacer más ejercicio y participar en organizaciones, y su satisfacción con la vida cayó menos.<sup><a href="#n48">48</a></sup> Es una asociación: quien estudia puede ser distinto desde antes. En países en desarrollo, los programas de alfabetización de adultos mejoran la lectura de forma modesta;<sup><a href="#n49">49</a></sup> en Níger, sumar el celular a las clases subió los puntajes entre 0,19 y 0,26 desviaciones estándar.<sup><a href="#n50">50</a></sup></p></details>
+      <details><summary><h3>Aprender cosas nuevas cuida la memoria en la vejez</h3></summary><p>En un ensayo con 221 personas de 60 a 90 años, aprender fotografía digital durante tres meses mejoró su memoria más que socializar o hacer tareas fáciles.<sup><a href="#n51">51</a></sup> En Australia, quienes estudiaron en la universidad entre los 50 y los 79 años mejoraron su manejo del lenguaje durante cuatro años, aunque no su memoria.<sup><a href="#n52">52</a></sup></p></details>
+      <details><summary><h3>Dar tiempo para estudiar sirve cuando es real</h3></summary><p>En Finlandia, permisos de estudio de varios meses con sueldo compensado tuvieron efectos grandes en el nivel de estudios alcanzado.<sup><a href="#n12">12</a></sup> En una región de Alemania, en cambio, el derecho a cinco días pagados al año no aumentó la participación.<sup><a href="#n13">13</a></sup> Y en una gran empresa de Estados Unidos, pagar los estudios aumentó la permanencia de los trabajadores, aunque sobre todo porque atrajo a otro tipo de postulantes.<sup><a href="#n53">53</a></sup></p></details>
+    </div>
   </section>
-  <section class="parte" id="p5">
-    <h2><span class="n">6</span>Lo que todavía no sabemos</h2>
-    <p>No hay datos abiertos sobre cuántas personas estudian en la modalidad flexible ni sobre cuántas la terminan, así que no se puede ver el sistema completo.<sup><a href="#n11">11</a></sup> A los mayores de 25 años nadie les pregunta por qué dejaron el colegio o por qué no vuelven.<sup><a href="#n19">19</a></sup> La única evaluación de impacto chilena de un programa de nivelación es de hace más de veinte años.<sup><a href="#n38">38</a></sup> Tampoco hay datos chilenos sobre qué les pasa a los hijos cuando su madre o su padre termina el colegio de adulto. No encontramos una fuente oficial que diga claramente si rendir los exámenes libres tiene costo. Y ningún estudio ha medido si los horarios flexibles en el trabajo ayudan a terminar el colegio.</p>
+
+  <div class="w resto">
+  <section class="parte" id="p5"><details class="cap"><summary><h2>Lo que todavía no sabemos</h2><p>No hay datos abiertos sobre cuántas personas estudian en la modalidad flexible ni sobre cuántas la terminan, así que no se puede ver el sistema completo.</p></summary><div class="cols">
+    <p>No hay datos abiertos sobre cuántas personas estudian en la modalidad flexible ni sobre cuántas la terminan, así que no se puede ver el sistema completo.<sup><a href="#n22">22</a></sup> A los mayores de 25 años nadie les pregunta por qué dejaron el colegio o por qué no vuelven.<sup><a href="#n30">30</a></sup> La única evaluación de impacto chilena de un programa de nivelación es de hace más de veinte años.<sup><a href="#n4">4</a></sup> Tampoco hay datos chilenos sobre qué les pasa a los hijos cuando su madre o su padre termina el colegio de adulto. No encontramos una fuente oficial que diga claramente si rendir los exámenes libres tiene costo. Y ningún estudio ha medido si los horarios flexibles en el trabajo ayudan a terminar el colegio.</p>
     <div class="nosabe"><p>Faltan datos para saber cuánto ayuda cada programa chileno. Pero lo que se sabe alcanza para actuar: el trámite y los horarios suelen ser obstáculos, y en varios ensayos una ayuda sencilla con la inscripción o un mensaje a tiempo hizo que más personas llegaran o se quedaran. Eso lo puede hacer cualquiera que conozca a alguien que no terminó.</p></div>
-  </section>
-  <section class="parte profundizar" id="p6">
-    <h2>Para profundizar</h2>
-    <h3 class="sub">Charlas</h3>
+  </div></details></section>
+  <section class="parte profundizar" id="p6"><details class="cap"><summary><h2>Para profundizar</h2><p>Charlas, libros y guías.</p></summary><div class="rec">
+    <div><h3 class="sub">Charlas</h3><div class="recs">
     <div class="recurso"><div class="video"><iframe src="https://embed.ted.com/talks/lang/es/curtis_wall_street_carroll_how_i_learned_to_read_and_trade_stocks_in_prison" title="Charla TED" loading="lazy" allow="autoplay; fullscreen; encrypted-media" allowfullscreen></iframe></div><p class="tipo">TEDxSanQuentin · 11 min · subtítulos en español</p><h3><a href="https://www.ted.com/talks/curtis_wall_street_carroll_how_i_learned_to_read_and_trade_stocks_in_prison">Cómo aprendí a leer, e invertir en la bolsa, en la cárcel</a></h3><p class="autor">Curtis «Wall Street» Carroll</p><p class="r">Un hombre que aprendió a leer de adulto, preso, cuenta cómo eso le cambió la vida. Sirve para entender lo que se juega quien vuelve a aprender tarde, y la vergüenza que hay que vencer.</p></div>
     <div class="recurso"><div class="video"><iframe src="https://www.youtube.com/embed/LNKdERet18o" title="Educación de jóvenes y adultos: ¿por qué volver a estudiar?" loading="lazy" allow="autoplay; fullscreen; encrypted-media" allowfullscreen></iframe></div><p class="tipo">Video · 8 min · en español</p><h3><a href="https://www.youtube.com/watch?v=LNKdERet18o">Educación de jóvenes y adultos: ¿por qué volver a estudiar?</a></h3><p class="autor">educarchile</p><p class="r">Jóvenes y adultos chilenos cuentan por qué decidieron terminar el colegio. Sirve para mostrárselo a alguien que lo está pensando y no se decide.</p></div>
     <div class="recurso"><div class="video"><iframe src="https://www.youtube.com/embed/umTqROVe5Ow" title="De vuelta al colegio: adultos mayores terminan sus estudios después de los 65 años" loading="lazy" allow="autoplay; fullscreen; encrypted-media" allowfullscreen></iframe></div><p class="tipo">Reportaje · 7 min · en español</p><h3><a href="https://www.youtube.com/watch?v=umTqROVe5Ow">De vuelta al colegio: adultos mayores terminan sus estudios después de los 65 años</a></h3><p class="autor">CHV Noticias, Chile</p><p class="r">Personas mayores chilenas que vuelven a clases para sacar su cuarto medio. Ayuda a desarmar la idea de que ya es tarde para terminar el colegio.</p></div>
     <div class="recurso"><div class="video"><iframe src="https://embed.ted.com/talks/lang/es/carol_dweck_the_power_of_believing_that_you_can_improve" title="Charla TED" loading="lazy" allow="autoplay; fullscreen; encrypted-media" allowfullscreen></iframe></div><p class="tipo">TEDxNorrkoping · 10 min · subtítulos en español</p><h3><a href="https://www.ted.com/talks/carol_dweck_the_power_of_believing_that_you_can_improve">El poder de creer que se puede mejorar</a></h3><p class="autor">Carol Dweck</p><p class="r">Una psicóloga de Stanford muestra que creer que se puede aprender cambia cómo enfrentamos los errores. Sirve para animar a quien piensa que ya está viejo para estudiar o que «no le da la cabeza».</p></div>
-    <h3 class="sub">Libros</h3>
-    <div class="recurso lectura"><a class="mini tipo-txt" style="background:#B8321D" href="https://www.marcialpons.es/libros/pedagogia-del-oprimido/9788432316210/">Siglo XXI<small>2019</small></a><div><p class="tipo">Libro · Siglo XXI de España, 2019 · en español</p><h3><a href="https://www.marcialpons.es/libros/pedagogia-del-oprimido/9788432316210/">Pedagogía del oprimido</a></h3><p class="autor">Paulo Freire</p><p class="r">El educador brasileño propone enseñar a los adultos partiendo de su propia vida y de sus palabras, y no como si fueran recipientes vacíos. Ayuda a acompañar a alguien sin hacerlo sentir menos por lo que no sabe.</p></div></div>
-    <div class="recurso lectura"><span class="mini tipo-txt" style="background:#2459C4">Oxford<small>2001</small></span><div><p class="tipo">Libro · Oxford University Press México, 2001 · en español</p><h3>Andragogía: el aprendizaje de los adultos</h3><p class="autor">Malcolm Knowles, Elwood Holton y Richard Swanson</p><p class="r">Explica en qué se diferencia aprender de adulto: se necesita saber para qué sirve lo que se estudia y partir de la experiencia propia. Sirve a quien hace tutorías o arma un programa en su empresa.</p></div></div>
-    <h3 class="sub">Guías</h3>
-    <div class="recurso lectura"><a class="mini tipo-txt" style="background:#123F2B" href="https://ayudamineduc.cl/sites/default/files/cartilla_informativa_ve_adultos_2026.pdf">Mineduc<small>2026</small></a><div><p class="tipo">Guía · gratuita · PDF</p><h3><a href="https://ayudamineduc.cl/sites/default/files/cartilla_informativa_ve_adultos_2026.pdf">Cartilla informativa de validación de estudios para adultos</a></h3><p class="autor">Ministerio de Educación</p><p class="r">Explica paso a paso cómo inscribirse en los exámenes libres, qué nota se necesita y cuándo llegan los resultados. Es lo primero que puedes leer junto a quien quiere terminar.</p></div></div>
-    <div class="recurso lectura"><a class="mini tipo-txt" style="background:#2459C4" href="https://oei.int/wp-content/uploads/2011/05/elaprendizajeenadultos.pdf">OEI<small>2011</small></a><div><p class="tipo">Guía · gratuita · PDF</p><h3><a href="https://oei.int/wp-content/uploads/2011/05/elaprendizajeenadultos.pdf">El aprendizaje en personas jóvenes y adultas</a></h3><p class="autor">María Isabel Infante y María Eugenia Letelier, OEI</p><p class="r">Dos educadoras explican, en pocas páginas, cómo aprenden los adultos y qué los hace seguir o abandonar. Útil para quien quiere ser tutor o monitor de alfabetización.</p></div></div>
-    <div class="recurso lectura"><a class="mini tipo-txt" style="background:#B8321D" href="https://oei.int/wp-content/uploads/2011/05/papelfacilitador.pdf">OEI<small>2011</small></a><div><p class="tipo">Guía · gratuita · PDF</p><h3><a href="https://oei.int/wp-content/uploads/2011/05/papelfacilitador.pdf">La función del facilitador y las dificultades del proceso de alfabetización</a></h3><p class="autor">María Isabel Infante y María Eugenia Letelier, OEI</p><p class="r">Describe el papel de quien acompaña a un adulto que aprende a leer y los problemas más comunes del camino. Sirve para preparar a voluntarios antes de su primera clase.</p></div></div>
-  </section>
-  <section class="notas" id="notas">
-    <h2>Notas y fuentes</h2>
-    <ol>
+    </div></div>
+<div><h3 class="sub">Libros</h3><div class="recs">
+    <div class="recurso"><p class="tipo">Libro · Siglo XXI de España, 2019 · en español</p><h3><a href="https://www.marcialpons.es/libros/pedagogia-del-oprimido/9788432316210/">Pedagogía del oprimido</a></h3><p class="autor">Paulo Freire</p><p class="r">El educador brasileño propone enseñar a los adultos partiendo de su propia vida y de sus palabras, y no como si fueran recipientes vacíos. Ayuda a acompañar a alguien sin hacerlo sentir menos por lo que no sabe.</p></div>
+    <div class="recurso"><p class="tipo">Libro · Oxford University Press México, 2001 · en español</p><h3>Andragogía: el aprendizaje de los adultos</h3><p class="autor">Malcolm Knowles, Elwood Holton y Richard Swanson</p><p class="r">Explica en qué se diferencia aprender de adulto: se necesita saber para qué sirve lo que se estudia y partir de la experiencia propia. Sirve a quien hace tutorías o arma un programa en su empresa.</p></div>
+    </div></div>
+<div><h3 class="sub">Guías</h3><div class="recs">
+    <div class="recurso"><p class="tipo">Guía · gratuita · PDF</p><h3><a href="https://ayudamineduc.cl/sites/default/files/cartilla_informativa_ve_adultos_2026.pdf">Cartilla informativa de validación de estudios para adultos</a></h3><p class="autor">Ministerio de Educación</p><p class="r">Explica paso a paso cómo inscribirse en los exámenes libres, qué nota se necesita y cuándo llegan los resultados. Es lo primero que puedes leer junto a quien quiere terminar.</p></div>
+    <div class="recurso"><p class="tipo">Guía · gratuita · PDF</p><h3><a href="https://oei.int/wp-content/uploads/2011/05/elaprendizajeenadultos.pdf">El aprendizaje en personas jóvenes y adultas</a></h3><p class="autor">María Isabel Infante y María Eugenia Letelier, OEI</p><p class="r">Dos educadoras explican, en pocas páginas, cómo aprenden los adultos y qué los hace seguir o abandonar. Útil para quien quiere ser tutor o monitor de alfabetización.</p></div>
+    <div class="recurso"><p class="tipo">Guía · gratuita · PDF</p><h3><a href="https://oei.int/wp-content/uploads/2011/05/papelfacilitador.pdf">La función del facilitador y las dificultades del proceso de alfabetización</a></h3><p class="autor">María Isabel Infante y María Eugenia Letelier, OEI</p><p class="r">Describe el papel de quien acompaña a un adulto que aprende a leer y los problemas más comunes del camino. Sirve para preparar a voluntarios antes de su primera clase.</p></div>
+    </div></div>
+  </div></details></section>
+  </div>
+</div>
 
-      <li id="n1">Ministerio de Desarrollo Social y Familia, <a href="https://observatorio.ministeriodesarrollosocial.gob.cl/storage/docs/casen/2024/Educacion_Casen_2024.xlsx">Resultados en Educación, Casen 2024</a>, tablas en Excel (2026), hoja 13, nivel educacional de las personas de 18 años o más, incluidas las que estudian. Cálculo propio: sin educación formal (1,5%), básica incompleta (8,4%), básica completa (7,4%) y media incompleta (9,9%). Los microdatos de la encuesta dan el mismo total. El informe de la misma encuesta, que excluye a quienes estudian, da un 29,6%.</li>
-      <li id="n2">Ministerio de Desarrollo Social y Familia, <a href="https://observatorio.ministeriodesarrollosocial.gob.cl/storage/docs/casen/2024/Informe_Educacion_Casen_2024.pdf">Serie de Resultados Casen 2024: Situación educacional de la población</a> (agosto de 2026), gráfico 1.</li>
-      <li id="n3">Instituto Nacional de Estadísticas, <a href="https://censo2024.ine.gob.cl/wp-content/uploads/2025/12/sintesis_resultados_censo2024.pdf">Síntesis de resultados Censo 2024</a> (diciembre de 2025): escolaridad promedio de las personas de 18 años o más (figura 27 y tabla 8) y alfabetización de las personas de 15 años o más (tabla 9).</li>
-      <li id="n4">Ministerio de Desarrollo Social y Familia, <a href="https://observatorio.ministeriodesarrollosocial.gob.cl/storage/docs/casen/2024/Educacion_Casen_2024.xlsx">Resultados en Educación, Casen 2024</a>, hoja 16. Cálculo propio con las cuatro categorías bajo la media completa. Son 2.261.173 personas de 60 años o más.</li>
-      <li id="n5">Ministerio de Desarrollo Social y Familia, <a href="https://observatorio.ministeriodesarrollosocial.gob.cl/storage/docs/casen/2024/Educacion_Casen_2024.xlsx">Resultados en Educación, Casen 2024</a>, hojas 14 (zona) y 18 (quintil de ingreso autónomo). Cálculo propio.</li>
-      <li id="n6">ChileAtiende, <a href="https://www.chileatiende.gob.cl/fichas/4626-nivelacion-de-estudios-de-ensenanza-basica-modalidad-regular">Nivelación de estudios de enseñanza básica, modalidad regular</a> (enero de 2026). La inscripción es entre diciembre y marzo.</li>
-      <li id="n7">ChileAtiende, <a href="https://www.chileatiende.gob.cl/fichas/4614-nivelacion-de-estudios-de-ensenanza-media-cientifico-humanista-modalidad-regular">Nivelación de estudios de enseñanza media científico-humanista, modalidad regular</a> (enero de 2026): 26 horas pedagógicas a la semana, de marzo a diciembre. La media técnico-profesional dura tres años.</li>
-      <li id="n8">ChileAtiende, <a href="https://www.chileatiende.gob.cl/fichas/ver/2188">Nivelación de estudios, modalidad flexible</a> (mayo de 2025): duración promedio de seis meses para la básica y ocho para la media. Las entidades ejecutoras pueden ser colegios, institutos, universidades u organismos de capacitación autorizados por cada Secretaría Regional Ministerial de Educación.</li>
-      <li id="n9">ChileAtiende, <a href="https://www.chileatiende.gob.cl/fichas/2230-examenes-libres-para-mayores-de-18-anos">Exámenes libres para mayores de 18 años</a> (julio de 2026). En 2026 hubo dos períodos: inscripción del 6 al 24 de abril y del 1 al 22 de julio. Las fechas de 2027 no se habían publicado al cierre de esta página.</li>
-      <li id="n10">Ministerio de Educación, <a href="https://ayudamineduc.cl/sites/default/files/cartilla_informativa_ve_adultos_2026.pdf">Cartilla informativa de validación de estudios para adultos 2026</a>: «no se permite la inscripción por parte de un tercero»; se aprueba con nota 4,0 o más en todas las asignaturas; el ministerio «no garantiza textos, ni recursos digitales, ni pruebas de ensayo».</li>
-      <li id="n11">Ministerio de Educación, Centro de Estudios, <a href="https://datosabiertos.mineduc.cl/resumen-de-matricula-por-unidad-educativa/">Resumen de matrícula por unidad educativa</a>, años 2015 y 2026, con corte al 30 de abril. Cálculo propio con los códigos de enseñanza de adultos. No incluye la modalidad flexible ni el plan de alfabetización, que no tienen datos abiertos.</li>
-      <li id="n12">Ministerio de Educación, Centro de Estudios, <a href="https://datosabiertos.mineduc.cl/matricula-por-estudiante-2/">Matrícula oficial por estudiante 2026</a>. Cálculo propio con la edad de los 99.792 estudiantes de la modalidad regular de adultos: 26,9% tiene menos de 18 años y 3,6% tiene 60 años o más.</li>
-      <li id="n13">Ministerio de Educación, Centro de Estudios, <a href="https://datosabiertos.mineduc.cl/wp-content/uploads/2026/03/Resumen-Rendimiento-UE-2025.rar">Resumen de rendimiento por unidad educativa 2025</a> (marzo de 2026). Cálculo propio sobre quienes terminaron el año aprobados, reprobados o retirados. Media de adultos: 62,7% aprobó y 15,5% reprobó.</li>
-      <li id="n14">Ministerio de Educación, Centro de Estudios, <a href="https://datosabiertos.mineduc.cl/validacion-de-estudios">Validación de Estudios 2025</a> (septiembre de 2026). Cálculo propio para la modalidad de mayores de 18 años: 38.639 inscripciones de 34.673 personas; aprobó el 68,3% en básica y el 47,2% en media entre quienes rindieron.</li>
-      <li id="n15">Ministerio de Desarrollo Social y Familia, <a href="https://observatorio.ministeriodesarrollosocial.gob.cl/storage/docs/casen/2024/Educacion_Casen_2024.xlsx">Resultados en Educación, Casen 2024</a>, hoja 24: ingreso promedio de la ocupación principal según años de escolaridad. Cálculo propio de las diferencias.</li>
-      <li id="n16">Ministerio de Desarrollo Social y Familia, <a href="https://observatorio.ministeriodesarrollosocial.gob.cl/storage/docs/casen/2024/Resultados_Informalidad_Casen2024.pdf">Informalidad laboral en Chile pre y post pandemia (2017-2024)</a> (junio de 2026), gráfico 8: «la mayor caída al alcanzar la educación media completa (de 44,4% a 28,2%)».</li>
-      <li id="n17">Ministerio de Desarrollo Social y Familia, <a href="https://observatorio.ministeriodesarrollosocial.gob.cl/storage/docs/casen/2024/Trabajo_Casen_2024.xlsx">Trabajo, Casen 2024</a>, tablas en Excel, hoja 32: tasa de ocupación de las personas de 15 años o más según nivel educacional.</li>
-      <li id="n18">Agencia de Calidad de la Educación, <a href="https://archivos.agenciaeducacion.cl/Estudios_variables_agregadas.pdf">Estudio sobre pertinencia del uso de variables agregadas para el ajuste por contexto en el ámbito escolar</a> (junio de 2021).</li>
-      <li id="n19">Ministerio de Desarrollo Social y Familia, <a href="https://observatorio.ministeriodesarrollosocial.gob.cl/storage/docs/casen/2024/casen_2024.RData">microdatos de la Casen 2024</a>, pregunta e5a. Cálculo propio para las personas de 18 a 25 años con menos de 12 años de escolaridad que no estudian (118.944 personas). La encuesta no hace esta pregunta a los mayores de 25.</li>
-      <li id="n20">ChileAtiende, <a href="https://www.chileatiende.gob.cl/fichas/118424-plataforma-graduate">Plataforma Gradúate</a> (febrero de 2026): gratuita, para trabajadores de 18 años o más, con ClaveÚnica. La inscripción a los exámenes se hace aparte, en el Ministerio de Educación.</li>
-      <li id="n21">Dirección del Trabajo, <a href="https://www.dt.gob.cl/legislacion/1624/w3-article-117561.html">Ley 21.165, jornada parcial alternativa para estudiantes trabajadores</a>, que agrega el artículo 40 bis E al Código del Trabajo. Rige para personas de 18 a 24 años que estudian, también «en entidades ejecutoras de programas de nivelación de estudios».</li>
-      <li id="n22">Ayuda Mineduc, <a href="https://www.ayudamineduc.cl/ficha/nivelacion-de-estudios-con-franquicia-tributaria-sence-5">Nivelación de estudios con franquicia tributaria Sence</a>: cubre «todo el proceso educativo y hasta tres rendiciones de evaluación»; básica desde los 15 años y media desde los 18. Sence: 800 80 10 30.</li>
-      <li id="n23">Servicio Nacional de Capacitación y Empleo, <a href="https://sence.gob.cl/sites/default/files/resolucion_1650_del_13-05-2024_aprueba_guia_nivelacion_de_estudios.pdf">Resolución exenta 1650, que aprueba la guía para cursos de nivelación de estudios</a> (mayo de 2024), con el texto del artículo 1 de la Ley 19.518.</li>
-      <li id="n24">Fundación CChC, <a href="https://fundacioncchc.cl/programas/formacion/nivelacion-de-estudios">Programa Nivelación de Estudios</a>, para trabajadores de la construcción de 18 años o más de empresas socias: ocho semanas de reforzamiento y la inscripción al examen.</li>
-      <li id="n25">Universidad de Chile, <a href="https://portaluchile.uchile.cl/dam/jcr:60480425-f30a-4ff6-bfcb-b6fe0fcfcb1f/Piloto%20programa%20transversal%202024%20difundir.pdf">programa piloto 2024-2026 de capacitación para funcionarios</a>: 25 cupos al año de nivelación de enseñanza media, financiados con la franquicia Sence.</li>
-      <li id="n26">Instituto Nacional de Estadísticas y Servicio Nacional del Adulto Mayor, <a href="https://www.ine.gob.cl/docs/default-source/demografia-y-migracion/documentos-de-trabajo/documentos/envejecimiento-y-situaci%C3%B3n-de-las-personas-mayores-seg%C3%BAn-el-censo-2024.pdf">Envejecimiento y situación de las personas mayores en Chile según el Censo 2024</a> (septiembre de 2026), tablas 5 y 6. El 54,8% de las personas mayores que estudian son mujeres.</li>
-      <li id="n27">Fundación Cruzando, <a href="https://fundacioncruzando.org/especial-aprende-mayor/">Aprende Mayor</a>, con el Ministerio de Educación, el Servicio Nacional del Adulto Mayor y Santander. La última versión documentada es la de 2021-2022.</li>
-      <li id="n28">Hogar de Cristo, <a href="https://www.hogardecristo.cl/noticias/alfabetizar-a-sus-pares-la-mision-de-una-profesora-de-87-anos/">«Alfabetizar a sus pares: la misión de una profesora de 87 años»</a> (14 de abril de 2026). Es voluntaria del Servicio Nacional del Adulto Mayor.</li>
-      <li id="n29">Ministerio de Desarrollo Social y Familia, <a href="https://observatorio.ministeriodesarrollosocial.gob.cl/storage/docs/casen/2024/Educacion_Casen_2024.xlsx">Resultados en Educación, Casen 2024</a>, hojas 1 a 4: analfabetismo de las personas de 15 años o más, 2,5%.</li>
-      <li id="n30">Central Statistics Office de Irlanda, <a href="https://www.cso.ie/en/releasesandpublications/ep/p-piaac/programmefortheinternationalassessmentofadultcompetenciespiaac2023/internationalcomparison">PIAAC 2023: International comparison</a> (diciembre de 2024), con los resultados de los 31 países de la Encuesta de Competencias de Adultos de la OCDE. Puntaje en lectura: Chile 218, promedio OCDE 260.</li>
-      <li id="n31"><i>Emol</i>, <a href="https://www.emol.com/noticias/Nacional/2024/12/11/1150987/educacion-ocde-adultos-competencias.html">nota sobre los resultados de Chile en la Encuesta de Competencias de Adultos de la OCDE</a> (11 de diciembre de 2024). Chile quedó último entre 31 países.</li>
-      <li id="n32">Ayuda Mineduc, <a href="https://www.ayudamineduc.cl/ficha/plan-alfabetizacion-contigo-aprendo">Plan Nacional de Alfabetización Contigo Aprendo</a>: para personas de 15 años o más; en 2026, la inscripción fue entre el 15 de marzo y el 15 de mayo.</li>
-      <li id="n33">G5 Noticias, <a href="https://g5noticias.cl/2026/09/09/dia-internacional-de-la-alfabetizacion-mineduc-destaca-avances-del-plan-contigo-aprendo-y-la-educacion-de-personas-adultas/">«Día Internacional de la Alfabetización: Mineduc destaca avances del Plan Contigo Aprendo y la educación de personas adultas»</a> (9 de septiembre de 2026).</li>
-      <li id="n34">Pontificia Universidad Católica y Caja Los Andes, <a href="https://encuestacalidaddevidaenlavejez.uc.cl/wp-content/uploads/2023/08/Cap-4-Acceso-a-TICs-1-1.pdf">Chile y sus mayores. VI Encuesta Nacional Calidad de Vida en la Vejez 2022</a>, capítulo 4, «Acceso a TICs» (2023).</li>
-      <li id="n35">Bettinger, Long, Oreopoulos y Sanbonmatsu, <a href="https://academic.oup.com/qje/article/127/3/1205/1923084">«The role of application assistance and information in college decisions: results from the H&amp;R Block FAFSA experiment»</a>, <i>Quarterly Journal of Economics</i> 127(3) (2012). Ensayo aleatorizado.</li>
-      <li id="n36">Chande y otros, <a href="https://www.bristol.ac.uk/media-library/sites/cmpo/documents/WP14335Web_Version.pdf">«Curbing adult student attrition: evidence from a field experiment»</a>, documento de trabajo CMPO 14/335, Universidad de Bristol (2015). Ensayo aleatorizado con 1.179 adultos en cursos de lectura, escritura y matemática básica.</li>
-      <li id="n37">Ortega, Pellerito y Turner, <a href="https://ideas.repec.org/p/nbr/nberwo/35923.html">«Staying connected: experimental effects of coach-delivered text messages in an adult high school»</a>, documento de trabajo 35923 del National Bureau of Economic Research (2026). Ensayo aleatorizado, aún sin revisión de pares.</li>
-      <li id="n38">Dirección de Presupuestos, <a href="https://www.dipres.gob.cl/597/articles-141020_r_ejecutivo_institucional.pdf">Informe de síntesis: evaluación de impacto del programa Nivelación de Competencias Laborales</a>, FOSIS y Mideplan (c. 2004), con datos de 1999 a 2002. Compara 750 participantes con 708 personas parecidas que no participaron.</li>
-      <li id="n39">Eurostat, <a href="https://ec.europa.eu/eurostat/statistics-explained/index.php/Adult_learning_-_reasons_for_not_participating">Adult learning: reasons for not participating</a> (2024), Encuesta de Educación de Adultos 2022, personas de 25 a 64 años. El costo pesa en el 28,7% y las razones familiares en el 26,0%.</li>
-      <li id="n40">Kauhanen, <a href="https://ideas.repec.org/p/rif/wpaper/56.html">«The effects of an education-leave program on educational attainment and labor-market outcomes»</a>, documento de trabajo ETLA 56 (2018), publicado en <i>Education Economics</i> 29(6) (2021).</li>
-      <li id="n41">Rüter, Martin y Schrader, <a href="https://www.frontiersin.org/articles/10.3389/fpsyg.2019.02977/full">«Educational leave as a time resource for participation in adult learning and education»</a>, <i>Frontiers in Psychology</i> 10 (2020). 7.612 personas, 709 de ellas con derecho al permiso.</li>
+<div class="ayuda w">
+    <p><b>Para saber dónde y cuándo inscribirse:</b> Ayuda Mineduc responde en ayudamineduc.cl y en sus oficinas regionales.<sup><a href="#n9">9</a></sup> <b>Si tu empresa quiere financiar la nivelación de sus trabajadores:</b> el Servicio Nacional de Capacitación y Empleo orienta en el 800 80 10 30.<sup><a href="#n15">15</a></sup></p>
+  </div>
+
+<nav class="relacionados w" aria-label="Desafíos relacionados"><p>Desafíos relacionados</p><ul><li><a href="leer-comprender.html">Leer y comprender</a></li><li><a href="brecha-digital.html">Brecha digital</a></li><li><a href="proyecto-de-vida.html">Proyecto de vida</a></li><li><a href="pobreza-infantil.html">Pobreza infantil</a></li><li><a href="empleo.html">Capacitación y empleo</a></li></ul></nav>
+
+<section class="notas w" id="notas"><details><summary><h2>Notas y fuentes</h2></summary>
+    <ol>
+      <li id="n1">Bettinger, Long, Oreopoulos y Sanbonmatsu, <a href="https://academic.oup.com/qje/article/127/3/1205/1923084">«The role of application assistance and information in college decisions: results from the H&amp;R Block FAFSA experiment»</a>, <i>Quarterly Journal of Economics</i> 127(3) (2012). Ensayo aleatorizado.</li>
+      <li id="n2">Chande y otros, <a href="https://www.bristol.ac.uk/media-library/sites/cmpo/documents/WP14335Web_Version.pdf">«Curbing adult student attrition: evidence from a field experiment»</a>, documento de trabajo CMPO 14/335, Universidad de Bristol (2015). Ensayo aleatorizado con 1.179 adultos en cursos de lectura, escritura y matemática básica.</li>
+      <li id="n3">Ortega, Pellerito y Turner, <a href="https://ideas.repec.org/p/nbr/nberwo/35923.html">«Staying connected: experimental effects of coach-delivered text messages in an adult high school»</a>, documento de trabajo 35923 del National Bureau of Economic Research (2026). Ensayo aleatorizado, aún sin revisión de pares.</li>
+      <li id="n4">Dirección de Presupuestos, <a href="https://www.dipres.gob.cl/597/articles-141020_r_ejecutivo_institucional.pdf">Informe de síntesis: evaluación de impacto del programa Nivelación de Competencias Laborales</a>, FOSIS y Mideplan (c. 2004), con datos de 1999 a 2002. Compara 750 participantes con 708 personas parecidas que no participaron.</li>
+      <li id="n5">ChileAtiende, <a href="https://www.chileatiende.gob.cl/fichas/4614-nivelacion-de-estudios-de-ensenanza-media-cientifico-humanista-modalidad-regular">Nivelación de estudios de enseñanza media científico-humanista, modalidad regular</a> (enero de 2026): 26 horas pedagógicas a la semana, de marzo a diciembre. La media técnico-profesional dura tres años.</li>
+      <li id="n6">ChileAtiende, <a href="https://www.chileatiende.gob.cl/fichas/ver/2188">Nivelación de estudios, modalidad flexible</a> (mayo de 2025): duración promedio de seis meses para la básica y ocho para la media. Las entidades ejecutoras pueden ser colegios, institutos, universidades u organismos de capacitación autorizados por cada Secretaría Regional Ministerial de Educación.</li>
+      <li id="n7">ChileAtiende, <a href="https://www.chileatiende.gob.cl/fichas/4626-nivelacion-de-estudios-de-ensenanza-basica-modalidad-regular">Nivelación de estudios de enseñanza básica, modalidad regular</a> (enero de 2026). La inscripción es entre diciembre y marzo.</li>
+      <li id="n8">ChileAtiende, <a href="https://www.chileatiende.gob.cl/fichas/2230-examenes-libres-para-mayores-de-18-anos">Exámenes libres para mayores de 18 años</a> (julio de 2026). En 2026 hubo dos períodos: inscripción del 6 al 24 de abril y del 1 al 22 de julio. Las fechas de 2027 no se habían publicado al cierre de esta página.</li>
+      <li id="n9">Ministerio de Educación, <a href="https://ayudamineduc.cl/sites/default/files/cartilla_informativa_ve_adultos_2026.pdf">Cartilla informativa de validación de estudios para adultos 2026</a>: «no se permite la inscripción por parte de un tercero»; se aprueba con nota 4,0 o más en todas las asignaturas; el ministerio «no garantiza textos, ni recursos digitales, ni pruebas de ensayo».</li>
+      <li id="n10">ChileAtiende, <a href="https://www.chileatiende.gob.cl/fichas/118424-plataforma-graduate">Plataforma Gradúate</a> (febrero de 2026): gratuita, para trabajadores de 18 años o más, con ClaveÚnica. La inscripción a los exámenes se hace aparte, en el Ministerio de Educación.</li>
+      <li id="n11">Eurostat, <a href="https://ec.europa.eu/eurostat/statistics-explained/index.php/Adult_learning_-_reasons_for_not_participating">Adult learning: reasons for not participating</a> (2024), Encuesta de Educación de Adultos 2022, personas de 25 a 64 años. El costo pesa en el 28,7% y las razones familiares en el 26,0%.</li>
+      <li id="n12">Kauhanen, <a href="https://ideas.repec.org/p/rif/wpaper/56.html">«The effects of an education-leave program on educational attainment and labor-market outcomes»</a>, documento de trabajo ETLA 56 (2018), publicado en <i>Education Economics</i> 29(6) (2021).</li>
+      <li id="n13">Rüter, Martin y Schrader, <a href="https://www.frontiersin.org/articles/10.3389/fpsyg.2019.02977/full">«Educational leave as a time resource for participation in adult learning and education»</a>, <i>Frontiers in Psychology</i> 10 (2020). 7.612 personas, 709 de ellas con derecho al permiso.</li>
+      <li id="n14">Dirección del Trabajo, <a href="https://www.dt.gob.cl/legislacion/1624/w3-article-117561.html">Ley 21.165, jornada parcial alternativa para estudiantes trabajadores</a>, que agrega el artículo 40 bis E al Código del Trabajo. Rige para personas de 18 a 24 años que estudian, también «en entidades ejecutoras de programas de nivelación de estudios».</li>
+      <li id="n15">Ayuda Mineduc, <a href="https://www.ayudamineduc.cl/ficha/nivelacion-de-estudios-con-franquicia-tributaria-sence-5">Nivelación de estudios con franquicia tributaria Sence</a>: cubre «todo el proceso educativo y hasta tres rendiciones de evaluación»; básica desde los 15 años y media desde los 18. Sence: 800 80 10 30.</li>
+      <li id="n16">Universidad de Chile, <a href="https://portaluchile.uchile.cl/dam/jcr:60480425-f30a-4ff6-bfcb-b6fe0fcfcb1f/Piloto%20programa%20transversal%202024%20difundir.pdf">programa piloto 2024-2026 de capacitación para funcionarios</a>: 25 cupos al año de nivelación de enseñanza media, financiados con la franquicia Sence.</li>
+      <li id="n17">Ministerio de Desarrollo Social y Familia, <a href="https://observatorio.ministeriodesarrollosocial.gob.cl/storage/docs/casen/2024/Educacion_Casen_2024.xlsx">Resultados en Educación, Casen 2024</a>, tablas en Excel (2026), hoja 13, nivel educacional de las personas de 18 años o más, incluidas las que estudian. Cálculo propio: sin educación formal (1,5%), básica incompleta (8,4%), básica completa (7,4%) y media incompleta (9,9%). Los microdatos de la encuesta dan el mismo total. El informe de la misma encuesta, que excluye a quienes estudian, da un 29,6%.</li>
+      <li id="n18">Ministerio de Desarrollo Social y Familia, <a href="https://observatorio.ministeriodesarrollosocial.gob.cl/storage/docs/casen/2024/Informe_Educacion_Casen_2024.pdf">Serie de Resultados Casen 2024: Situación educacional de la población</a> (agosto de 2026), gráfico 1.</li>
+      <li id="n19">Instituto Nacional de Estadísticas, <a href="https://censo2024.ine.gob.cl/wp-content/uploads/2025/12/sintesis_resultados_censo2024.pdf">Síntesis de resultados Censo 2024</a> (diciembre de 2025): escolaridad promedio de las personas de 18 años o más (figura 27 y tabla 8) y alfabetización de las personas de 15 años o más (tabla 9).</li>
+      <li id="n20">Ministerio de Desarrollo Social y Familia, <a href="https://observatorio.ministeriodesarrollosocial.gob.cl/storage/docs/casen/2024/Educacion_Casen_2024.xlsx">Resultados en Educación, Casen 2024</a>, hoja 16. Cálculo propio con las cuatro categorías bajo la media completa. Son 2.261.173 personas de 60 años o más.</li>
+      <li id="n21">Ministerio de Desarrollo Social y Familia, <a href="https://observatorio.ministeriodesarrollosocial.gob.cl/storage/docs/casen/2024/Educacion_Casen_2024.xlsx">Resultados en Educación, Casen 2024</a>, hojas 14 (zona) y 18 (quintil de ingreso autónomo). Cálculo propio.</li>
+      <li id="n22">Ministerio de Educación, Centro de Estudios, <a href="https://datosabiertos.mineduc.cl/resumen-de-matricula-por-unidad-educativa/">Resumen de matrícula por unidad educativa</a>, años 2015 y 2026, con corte al 30 de abril. Cálculo propio con los códigos de enseñanza de adultos. No incluye la modalidad flexible ni el plan de alfabetización, que no tienen datos abiertos.</li>
+      <li id="n23">Ministerio de Educación, Centro de Estudios, <a href="https://datosabiertos.mineduc.cl/matricula-por-estudiante-2/">Matrícula oficial por estudiante 2026</a>. Cálculo propio con la edad de los 99.792 estudiantes de la modalidad regular de adultos: 26,9% tiene menos de 18 años y 3,6% tiene 60 años o más.</li>
+      <li id="n24">Ministerio de Educación, Centro de Estudios, <a href="https://datosabiertos.mineduc.cl/wp-content/uploads/2026/03/Resumen-Rendimiento-UE-2025.rar">Resumen de rendimiento por unidad educativa 2025</a> (marzo de 2026). Cálculo propio sobre quienes terminaron el año aprobados, reprobados o retirados. Media de adultos: 62,7% aprobó y 15,5% reprobó.</li>
+      <li id="n25">Ministerio de Educación, Centro de Estudios, <a href="https://datosabiertos.mineduc.cl/validacion-de-estudios">Validación de Estudios 2025</a> (septiembre de 2026). Cálculo propio para la modalidad de mayores de 18 años: 38.639 inscripciones de 34.673 personas; aprobó el 68,3% en básica y el 47,2% en media entre quienes rindieron.</li>
+      <li id="n26">Ministerio de Desarrollo Social y Familia, <a href="https://observatorio.ministeriodesarrollosocial.gob.cl/storage/docs/casen/2024/Educacion_Casen_2024.xlsx">Resultados en Educación, Casen 2024</a>, hoja 24: ingreso promedio de la ocupación principal según años de escolaridad. Cálculo propio de las diferencias.</li>
+      <li id="n27">Ministerio de Desarrollo Social y Familia, <a href="https://observatorio.ministeriodesarrollosocial.gob.cl/storage/docs/casen/2024/Resultados_Informalidad_Casen2024.pdf">Informalidad laboral en Chile pre y post pandemia (2017-2024)</a> (junio de 2026), gráfico 8: «la mayor caída al alcanzar la educación media completa (de 44,4% a 28,2%)».</li>
+      <li id="n28">Ministerio de Desarrollo Social y Familia, <a href="https://observatorio.ministeriodesarrollosocial.gob.cl/storage/docs/casen/2024/Trabajo_Casen_2024.xlsx">Trabajo, Casen 2024</a>, tablas en Excel, hoja 32: tasa de ocupación de las personas de 15 años o más según nivel educacional.</li>
+      <li id="n29">Agencia de Calidad de la Educación, <a href="https://archivos.agenciaeducacion.cl/Estudios_variables_agregadas.pdf">Estudio sobre pertinencia del uso de variables agregadas para el ajuste por contexto en el ámbito escolar</a> (junio de 2021).</li>
+      <li id="n30">Ministerio de Desarrollo Social y Familia, <a href="https://observatorio.ministeriodesarrollosocial.gob.cl/storage/docs/casen/2024/casen_2024.RData">microdatos de la Casen 2024</a>, pregunta e5a. Cálculo propio para las personas de 18 a 25 años con menos de 12 años de escolaridad que no estudian (118.944 personas). La encuesta no hace esta pregunta a los mayores de 25.</li>
+      <li id="n31">Servicio Nacional de Capacitación y Empleo, <a href="https://sence.gob.cl/sites/default/files/resolucion_1650_del_13-05-2024_aprueba_guia_nivelacion_de_estudios.pdf">Resolución exenta 1650, que aprueba la guía para cursos de nivelación de estudios</a> (mayo de 2024), con el texto del artículo 1 de la Ley 19.518.</li>
+      <li id="n32">Fundación CChC, <a href="https://fundacioncchc.cl/programas/formacion/nivelacion-de-estudios">Programa Nivelación de Estudios</a>, para trabajadores de la construcción de 18 años o más de empresas socias: ocho semanas de reforzamiento y la inscripción al examen.</li>
+      <li id="n33">Instituto Nacional de Estadísticas y Servicio Nacional del Adulto Mayor, <a href="https://www.ine.gob.cl/docs/default-source/demografia-y-migracion/documentos-de-trabajo/documentos/envejecimiento-y-situaci%C3%B3n-de-las-personas-mayores-seg%C3%BAn-el-censo-2024.pdf">Envejecimiento y situación de las personas mayores en Chile según el Censo 2024</a> (septiembre de 2026), tablas 5 y 6. El 54,8% de las personas mayores que estudian son mujeres.</li>
+      <li id="n34">Fundación Cruzando, <a href="https://fundacioncruzando.org/especial-aprende-mayor/">Aprende Mayor</a>, con el Ministerio de Educación, el Servicio Nacional del Adulto Mayor y Santander. La última versión documentada es la de 2021-2022.</li>
+      <li id="n35">Hogar de Cristo, <a href="https://www.hogardecristo.cl/noticias/alfabetizar-a-sus-pares-la-mision-de-una-profesora-de-87-anos/">«Alfabetizar a sus pares: la misión de una profesora de 87 años»</a> (14 de abril de 2026). Es voluntaria del Servicio Nacional del Adulto Mayor.</li>
+      <li id="n36">Ministerio de Desarrollo Social y Familia, <a href="https://observatorio.ministeriodesarrollosocial.gob.cl/storage/docs/casen/2024/Educacion_Casen_2024.xlsx">Resultados en Educación, Casen 2024</a>, hojas 1 a 4: analfabetismo de las personas de 15 años o más, 2,5%.</li>
+      <li id="n37">Central Statistics Office de Irlanda, <a href="https://www.cso.ie/en/releasesandpublications/ep/p-piaac/programmefortheinternationalassessmentofadultcompetenciespiaac2023/internationalcomparison">PIAAC 2023: International comparison</a> (diciembre de 2024), con los resultados de los 31 países de la Encuesta de Competencias de Adultos de la OCDE. Puntaje en lectura: Chile 218, promedio OCDE 260.</li>
+      <li id="n38"><i>Emol</i>, <a href="https://www.emol.com/noticias/Nacional/2024/12/11/1150987/educacion-ocde-adultos-competencias.html">nota sobre los resultados de Chile en la Encuesta de Competencias de Adultos de la OCDE</a> (11 de diciembre de 2024). Chile quedó último entre 31 países.</li>
+      <li id="n39">Ayuda Mineduc, <a href="https://www.ayudamineduc.cl/ficha/plan-alfabetizacion-contigo-aprendo">Plan Nacional de Alfabetización Contigo Aprendo</a>: para personas de 15 años o más; en 2026, la inscripción fue entre el 15 de marzo y el 15 de mayo.</li>
+      <li id="n40">G5 Noticias, <a href="https://g5noticias.cl/2026/09/09/dia-internacional-de-la-alfabetizacion-mineduc-destaca-avances-del-plan-contigo-aprendo-y-la-educacion-de-personas-adultas/">«Día Internacional de la Alfabetización: Mineduc destaca avances del Plan Contigo Aprendo y la educación de personas adultas»</a> (9 de septiembre de 2026).</li>
+      <li id="n41">Pontificia Universidad Católica y Caja Los Andes, <a href="https://encuestacalidaddevidaenlavejez.uc.cl/wp-content/uploads/2023/08/Cap-4-Acceso-a-TICs-1-1.pdf">Chile y sus mayores. VI Encuesta Nacional Calidad de Vida en la Vejez 2022</a>, capítulo 4, «Acceso a TICs» (2023).</li>
       <li id="n42">Evans, Kearney, Perry y Sullivan, <a href="https://www.econ.umd.edu/sites/www.econ.umd.edu/files/pubs/STC%20Paper%20and%20Tables%202020.01.23.pdf">«Increasing community college completion rates among low-income students: evidence from a randomized controlled trial evaluation of a case-management intervention»</a>, <i>Journal of Policy Analysis and Management</i> 39(4) (2020). 1.168 estudiantes; en mujeres, títulos técnicos de 15,7% a 23,1% con el programa.</li>
       <li id="n43">Tyler, Murnane y Willett, <a href="https://econpapers.repec.org/RePEc:oup:qjecon:v:115:y:2000:i:2:p:431-468.">«Estimating the labor market signaling value of the GED»</a>, <i>Quarterly Journal of Economics</i> 115(2) (2000).</li>
       <li id="n44">Figueiredo, Silva y dos Santos, <a href="https://brsa.org.br/wp-content/uploads/wpcf7-submissions/41093/When-finishing-school-is-not-equal.pdf">«When "finishing school" is not equal: wage gaps in Brazil between youth and adult education and regular upper secondary education»</a>, ponencia, Universidad Federal de Viçosa (c. 2025), con datos de 2023.</li>
@@ -370,75 +238,10 @@ blockquote footer{font:500 14px/1.45 var(--f-ui); color:var(--gris)}
       <li id="n52">Thow y otros, <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5633863/">«Further education improves cognitive reserve and triggers improvement in selective cognitive functions in older adults: the Tasmanian Healthy Brain Project»</a>, <i>Alzheimer's &amp; Dementia: Diagnosis, Assessment &amp; Disease Monitoring</i> 10 (2018). 359 personas de 50 a 79 años y 100 controles.</li>
       <li id="n53">Manchester, <a href="https://econpapers.repec.org/RePEc:sae:ilrrev:v:65:y:2012:i:4:p:951-974">«General human capital and employee mobility: how tuition reimbursement increases retention through sorting and participation»</a>, <i>ILR Review</i> 65(4) (2012).</li>
     </ol>
-  </section>
-</div>
+</details></section>
 </main>
 
-
-<style id="guia-css">
-.guia{position:fixed; z-index:20; font-family:var(--f-ui); opacity:0; pointer-events:none; transition:opacity .2s}
-.guia.ver{opacity:1; pointer-events:auto}
-.guia ol{list-style:none; margin:0; padding:0}
-.guia a{display:flex; gap:10px; align-items:baseline; text-decoration:none; color:var(--gris); font:500 14px/1.3 var(--f-ui); padding:7px 0 7px 14px; border-left:3px solid var(--linea)}
-.guia a b{font:400 16px/1 'Anton',Impact,sans-serif; color:inherit; min-width:.8em}
-.guia a:hover{color:var(--negro)}
-.guia a.activo{color:var(--negro); font-weight:700; border-left-color:var(--coral)}
-.guia a.activo b{color:var(--coral)}
-.guia .g-tit{font:italic 400 15px/1.2 var(--f-texto); color:var(--gris); margin:0 0 10px}
-.guia-fila{display:none}
-@media (min-width:1180px){
-  .guia{top:110px; left:max(24px, calc(50% - 340px - 250px)); width:210px; background:var(--crema); padding:16px 16px 12px; border:1px solid var(--linea)}
-}
-@media (max-width:1179px){
-  .guia{top:var(--guia-top,0px); left:0; right:0; background:var(--crema); border-bottom:1px solid var(--linea); box-shadow:0 2px 10px rgba(0,0,0,.06)}
-  .guia .g-tit{display:none}
-  .cab{padding-top:calc(clamp(48px,7vw,96px) + 52px)}
-  .guia-fila{display:flex; align-items:center; gap:4px; padding:0 8px 0 18px; height:52px}
-  .guia-btn{display:flex; align-items:center; gap:10px; flex:1; min-width:0; background:none; border:0; padding:0; font:700 15px/1.2 var(--f-ui); color:var(--negro); text-align:left; cursor:pointer}
-  .guia-btn b{font:400 20px/1 'Anton',Impact,sans-serif; color:var(--coral)}
-  .guia-btn span{overflow:hidden; text-overflow:ellipsis; white-space:nowrap}
-  .guia-btn i{font-style:normal; color:var(--gris); margin-left:auto; transition:transform .2s}
-  .guia.abierta .guia-btn i{transform:rotate(180deg)}
-  .guia-flecha{flex:none; width:40px; height:40px; border:0; background:none; font:700 20px/1 var(--f-ui); color:var(--negro); cursor:pointer}
-  .guia-flecha:disabled{color:var(--linea); cursor:default}
-  .guia ol{display:none; padding:4px 18px 14px}
-  .guia.abierta ol{display:block}
-}
-.parte{scroll-margin-top:72px}
-@media (prefers-reduced-motion:reduce){.guia{transition:none}}
-</style>
-<script>
-(function(){
-  var links=[].slice.call(document.querySelectorAll('.indice ol a'));
-  if(!links.length) return;
-  var items=links.map(function(a,i){return {id:a.getAttribute('href').slice(1), txt:a.textContent, n:i+1}});
-  var nav=document.createElement('nav'); nav.className='guia'; nav.setAttribute('aria-label','Capítulos de este desafío');
-  nav.innerHTML='<div class="guia-fila"><button class="guia-flecha" data-d="-1" aria-label="Capítulo anterior">‹</button><button class="guia-btn" aria-expanded="false"><b></b><span></span><i>▾</i></button><button class="guia-flecha" data-d="1" aria-label="Capítulo siguiente">›</button></div><p class="g-tit">En este desafío</p><ol>'+
-    items.map(function(it){return '<li><a href="#'+it.id+'"><b>'+it.n+'</b>'+it.txt+'</a></li>'}).join('')+'</ol>';
-  document.body.appendChild(nav);
-  var as=[].slice.call(nav.querySelectorAll('ol a')), btn=nav.querySelector('.guia-btn'), actual=0;
-  function ir(i){var el=document.getElementById(items[i].id); if(el) el.scrollIntoView({behavior: matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'}); nav.classList.remove('abierta'); btn.setAttribute('aria-expanded','false');}
-  as.forEach(function(a,i){a.addEventListener('click',function(e){e.preventDefault(); ir(i);})});
-  btn.addEventListener('click',function(){var ab=nav.classList.toggle('abierta'); btn.setAttribute('aria-expanded',ab)});
-  [].forEach.call(nav.querySelectorAll('.guia-flecha'),function(f){f.addEventListener('click',function(){var j=actual+ +f.dataset.d; if(j>=0&&j<items.length) ir(j);})});
-  var indice=document.querySelector('.indice');
-  function marcar(){
-    var y=innerHeight*0.3, k=0;
-    items.forEach(function(it,i){var el=document.getElementById(it.id); if(el && el.getBoundingClientRect().top<=y) k=i;});
-    actual=k;
-    as.forEach(function(a,i){a.classList.toggle('activo',i===k); if(i===k) a.setAttribute('aria-current','true'); else a.removeAttribute('aria-current');});
-    btn.querySelector('b').textContent=items[k].n; btn.querySelector('span').textContent=items[k].txt;
-    var fl=nav.querySelectorAll('.guia-flecha'); fl[0].disabled=k===0; fl[1].disabled=k===items.length-1;
-    var r=indice.getBoundingClientRect(); var notas=document.getElementById('notas');
-    var fin=notas && notas.getBoundingClientRect().top<innerHeight*0.5;
-    var mg=document.querySelector('.migas'); nav.style.setProperty('--guia-top', (mg ? Math.max(0, Math.round(mg.getBoundingClientRect().bottom)) : 0)+'px');
-    var movil=matchMedia('(max-width:1179px)').matches; /* en móvil la barra se ve desde el inicio */
-    nav.classList.toggle('ver', (movil || r.bottom<0) && !fin);
-    if(!nav.classList.contains('ver')) nav.classList.remove('abierta');
-  }
-  addEventListener('scroll',marcar,{passive:true}); addEventListener('resize',marcar); marcar();
-})();
-</script>
+<script src="../js/desafio.js?v=1"></script>
 <script src="../js/datos/areas.js?v=46"></script>
 <script src="../js/menu.js?v=5" data-base="../"></script>
 </body>

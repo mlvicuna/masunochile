@@ -7,274 +7,84 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@500;600;700;800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
-<style>
-:root{--coral:#F0503A; --oscuro:#123F2B; --negro:#151515; --crema:#FBF6EC; --lila:#B8A4F2; --helecho:#70B865; --gris:#5b5750; --coral-txt:#B8321D; --linea:#e4dccb;
-  --f-ui:'Archivo',system-ui,sans-serif; --f-texto:'Source Serif 4',Georgia,serif}
-*{box-sizing:border-box}
-body{margin:0; background:var(--crema); color:var(--negro); font:400 20px/1.65 var(--f-texto); -webkit-font-smoothing:antialiased}
-a{color:inherit}
-.barra{display:flex; align-items:center; justify-content:space-between; padding:18px clamp(20px,4vw,48px); border-bottom:1px solid var(--linea)}
-.marca{font:400 24px/1 'Anton',sans-serif; color:var(--coral); letter-spacing:.02em; text-transform:uppercase; text-decoration:none}
-.nav{display:flex; gap:24px; font:600 15px/1 var(--f-ui)}
-.nav a{text-decoration:none}
-.col{max-width:680px; margin:0 auto; padding:0 22px}
-.cab{padding-top:clamp(48px,7vw,96px); padding-bottom:36px}
-.ruta{font:600 14px/1.4 var(--f-ui); color:var(--gris); margin:0 0 22px}
-.ruta a{text-decoration:none; color:var(--oscuro)}
-h1{font:800 clamp(38px,5.2vw,60px)/1.05 var(--f-ui); letter-spacing:-.025em; margin:0 0 26px; text-wrap:balance}
-.ir{margin:4px 0 14px}
-.ir a{display:inline-flex; align-items:center; gap:18px; padding:10px 10px 10px 24px; background:var(--coral); color:var(--negro); border-radius:999px; text-decoration:none; transition:transform .25s cubic-bezier(.16,1,.3,1), background .2s}
-.ir-txt{display:flex; flex-direction:column; line-height:1.15}
-.ir-txt em{font:italic 400 17px/1.15 var(--f-texto)}
-.ir-txt b{font:800 19px/1.15 var(--f-ui); letter-spacing:-.01em}
-.ir-flecha{display:grid; place-items:center; width:46px; height:46px; border-radius:50%; background:var(--negro); color:#fff; flex:none; transition:transform .25s cubic-bezier(.16,1,.3,1)}
-.ir-flecha svg{width:20px; height:20px; fill:none; stroke:currentColor; stroke-width:2.2; stroke-linecap:round; stroke-linejoin:round}
-.ir a:hover{transform:translateY(-2px); background:#F26A55}
-.ir a:hover .ir-flecha{transform:translateY(3px)}
-.ir a:focus-visible{outline:3px solid var(--negro); outline-offset:3px}
-@media (prefers-reduced-motion:reduce){.ir a,.ir-flecha{transition:none}}
-.entrada{font:400 clamp(21px,2vw,24px)/1.5 var(--f-texto); color:#2b2824; margin:0 0 28px}
-.meta{font:500 14px/1.5 var(--f-ui); color:var(--gris); margin:0; padding-top:18px; border-top:1px solid var(--linea)}
-figure.foto{margin:0 auto 12px; max-width:1100px; padding:0 22px}
-figure.foto img{width:100%; aspect-ratio:16/8; object-fit:cover; display:block}
-figure.foto figcaption{font:500 14px/1.5 var(--f-ui); color:var(--gris); margin-top:10px}
-.indice{margin:56px 0 8px; padding:22px 0; border-top:2px solid var(--negro); border-bottom:1px solid var(--linea); font:600 16px/1.5 var(--f-ui)}
-.indice p{margin:0 0 10px; font:italic 400 18px/1.2 var(--f-texto); color:var(--gris)}
-.indice ol{margin:0; padding-left:22px}
-.indice a{text-decoration:none}
-.indice a:hover{text-decoration:underline}
-section.parte{padding-top:64px}
-h2{font:700 clamp(27px,3vw,34px)/1.15 var(--f-ui); letter-spacing:-.02em; margin:0 0 22px; text-wrap:balance}
-h2:has(.n){display:flex; align-items:center; gap:.42em; font-size:clamp(30px,3.6vw,42px); line-height:1.08}
-h2 .n{flex:none; font:400 1.5em/1 'Anton',Impact,sans-serif; color:var(--coral); letter-spacing:0; padding-right:.36em; border-right:3px solid currentColor}
-h3{font:700 21px/1.3 var(--f-ui); letter-spacing:-.01em; margin:40px 0 10px}
-p{margin:0 0 22px}
-sup a{font:700 12px/1 var(--f-ui); color:var(--coral-txt); text-decoration:none; padding:0 1px}
-.grafico{margin:34px 0 34px; padding:24px 0; border-top:1px solid var(--linea); border-bottom:1px solid var(--linea)}
-.grafico h3{font:700 16px/1.35 var(--f-ui); margin:0 0 18px}
-.barras{display:grid; grid-template-columns:repeat(4,1fr); gap:18px; align-items:end; height:210px}
-.barras div{display:flex; flex-direction:column; justify-content:flex-end; height:calc(100% - 78px)}
-.barras span{display:block; flex:none; background:var(--coral); opacity:.45}
-.barras div:last-child span{opacity:1}
-.barras.tres{grid-template-columns:repeat(3,1fr); max-width:560px}
-.barras.dos{grid-template-columns:repeat(2,1fr); max-width:460px}
-.barras b{font:700 26px/1 var(--f-ui); margin-bottom:8px}
-.barras i{font:500 14px/1.25 var(--f-ui); font-style:normal; color:var(--gris); margin-top:8px; height:2.5em; flex:none}
-.grafico small{display:block; font:500 13px/1.45 var(--f-ui); color:var(--gris); margin-top:16px}
-blockquote{margin:40px 0; padding:0 0 0 24px; border-left:3px solid var(--coral)}
-blockquote p{font:400 italic 24px/1.45 var(--f-texto); margin:0 0 12px}
-blockquote footer{font:500 14px/1.45 var(--f-ui); color:var(--gris)}
-.tuyo{background:var(--oscuro); color:#fff; margin-top:72px; padding:clamp(56px,7vw,88px) 0}
-.tuyo h2 .n{color:var(--helecho)}
-.tuyo p{color:#eef2ee}
-.tuyo blockquote{border-left-color:var(--helecho)}
-.tuyo blockquote p{color:#fff}
-.tuyo blockquote footer{color:#fff}
-.tuyo sup a{color:var(--helecho)}
-.preguntas{list-style:none; margin:40px 0 0; padding:0; border-top:1px solid rgba(255,255,255,.2)}
-.preguntas li{font:600 clamp(22px,2.4vw,27px)/1.35 var(--f-ui); letter-spacing:-.01em; padding:22px 0; border-bottom:1px solid rgba(255,255,255,.2)}
-.circulos{margin-top:8px}
-.circulos{position:relative}
-.circulos{--col:64px}
-.circulo{position:relative; display:grid; grid-template-columns:var(--col) 1fr; column-gap:22px; padding:0 0 40px}
-.circulo>*{grid-column:2}
-.circulo::before{content:""; grid-column:1; grid-row:1 / span 9; justify-self:center; align-self:start; margin-top:2px; width:var(--d,16px); height:var(--d,16px); border-radius:50%; border:2px solid var(--coral); background:var(--crema); position:relative; z-index:1}
-.circulo:not(:last-child)::after{content:""; position:absolute; left:calc(var(--col) / 2 - 1px); top:calc(var(--d,16px) + 4px); bottom:0; width:2px; background:var(--linea)}
-.circulo:nth-child(1){--d:14px}.circulo:nth-child(2){--d:22px}.circulo:nth-child(3){--d:30px}.circulo:nth-child(4){--d:38px}.circulo:nth-child(5){--d:46px}.circulo:nth-child(6){--d:54px}.circulo:nth-child(n+7){--d:60px}
-.circulo:last-child::before{background:var(--coral)}
-@media (max-width:600px){.circulos{--col:40px}.circulo{column-gap:12px}.circulo:nth-child(n+4){--d:34px}}
-.circulo .donde{font:italic 400 18px/1.2 var(--f-texto); color:var(--coral-txt); margin:0 0 6px}
-.circulo h3{margin:0 0 10px; font-size:24px}
-.circulo p:last-child{margin-bottom:0}
-.org{display:flex; gap:10px; flex-wrap:wrap; margin-top:16px}
-.org a{font:600 15px/1 var(--f-ui); border:1.5px solid var(--negro); border-radius:999px; padding:10px 16px; text-decoration:none}
-.nosabe{background:#f3ecdd; padding:30px 28px; margin-top:28px}
-.nosabe p:last-child{margin:0}
-.profundizar{margin-top:72px}
-.profundizar h3.sub{font:italic 400 22px/1.2 var(--f-texto); color:var(--negro); margin:44px 0 4px; padding-bottom:10px; border-bottom:1px solid var(--linea)}
-.recurso{padding:24px 0; border-bottom:1px solid var(--linea)}
-.recurso:first-of-type{border-top:2px solid var(--negro)}
-.recurso .tipo{font:600 14px/1.4 var(--f-ui); color:var(--gris); margin:0 0 6px}
-.recurso h3{font:700 20px/1.3 var(--f-ui); letter-spacing:-.01em; margin:0 0 4px}
-.recurso h3 a{text-decoration:none} .recurso h3 a:hover{text-decoration:underline}
-.recurso .autor{font:500 15px/1.4 var(--f-ui); margin:0 0 10px}
-.recurso p.r{font-size:18px; margin:0}
-.orgs{margin-top:20px; display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px}
-.orgs a{display:flex; flex-direction:column; gap:12px; padding:22px 22px 20px; background:#fff; border:1px solid var(--linea); border-top:3px solid var(--oscuro); text-decoration:none; color:inherit; transition:border-color .2s}
-.orgs img{width:48px; height:48px; border-radius:50%; background:#fff; border:1px solid var(--linea); padding:9px; flex:none}
-.orgs a>div{display:flex; flex-direction:column; flex:1}
-.orgs h3{font:700 19px/1.25 var(--f-ui); margin:0 0 6px}
-.orgs p{font-size:17px; line-height:1.45; margin:0 0 14px; flex:1}
-.orgs span{font:600 14px/1 var(--f-ui); color:var(--coral-txt)}
-.orgs a:hover{border-top-color:var(--coral)}
-.orgs a:hover h4{text-decoration:underline}
-.orgs a:focus-visible{outline:3px solid var(--coral); outline-offset:2px}
-@media (max-width:560px){.orgs{grid-template-columns:1fr}}
-.buscar-orgs{display:flex; align-items:center; justify-content:space-between; gap:18px; margin-top:16px; padding:22px 24px; background:var(--oscuro); color:#fff; text-decoration:none}
-.buscar-orgs b{display:block; font:700 20px/1.25 var(--f-ui); margin-bottom:4px}
-.buscar-orgs span{display:block; font:500 16px/1.4 var(--f-ui); color:#d9e6dc}
-.buscar-orgs i{font:700 26px/1 var(--f-ui); font-style:normal; flex:none}
-.buscar-orgs:hover b{text-decoration:underline}
-.buscar-orgs:focus-visible{outline:3px solid var(--coral); outline-offset:2px}
-
-.video{position:relative; aspect-ratio:16/9; background:#000; margin:0 0 16px}
-.video iframe{position:absolute; inset:0; width:100%; height:100%; border:0}
-.recurso.lectura{display:flex; gap:20px; align-items:flex-start}
-.mini{flex:none; width:120px; height:90px; object-fit:cover; border:1px solid var(--linea); background:#fff; display:block}
-.mini.tipo-txt{display:flex; flex-direction:column; justify-content:space-between; padding:10px; font:700 13px/1.2 var(--f-ui); color:#fff; text-decoration:none}
-.mini.tipo-txt small{font:600 11px/1.2 var(--f-ui); opacity:.85}
-@media (max-width:640px){.mini{width:88px; height:68px}}
-.ayuda{font:500 16px/1.5 var(--f-ui); border-top:2px solid var(--negro); padding-top:20px; margin-top:64px}
-.ayuda b{font-weight:700}
-.ayuda p{margin:0 0 8px}
-.notas{font:400 15px/1.55 var(--f-ui); color:#3a3631; margin-top:56px; padding:28px 0 96px; border-top:1px solid var(--linea)}
-.notas h2{font-size:20px; margin-bottom:16px}
-.notas ol{padding-left:22px; margin:0}
-.notas li{margin-bottom:8px}
-@media (max-width:640px){body{font-size:18px} .nav{gap:16px; font-size:14px} .nav .nb{display:none} .barra{flex-wrap:wrap; row-gap:12px} .nav{width:100%; justify-content:space-between} figure.foto{padding:0} figure.foto figcaption{padding:0 22px} .barras{height:180px; margin-bottom:40px}}
-
-.relacionados{margin:56px 0 0; padding:22px 0 18px; border-top:2px solid var(--negro)}
-.relacionados+.indice{margin-top:28px}
-.relacionados p{margin:0 0 10px; font:italic 400 18px/1.2 var(--f-texto); color:var(--gris)}
-.relacionados ul{list-style:none; margin:0; padding:0; columns:2; column-gap:28px}
-.relacionados li{font:600 16px/1.35 var(--f-ui); padding:5px 0; break-inside:avoid}
-.relacionados a{text-decoration:none}
-.relacionados a:hover{text-decoration:underline}
-.relacionados small{font:500 13px/1 var(--f-ui); color:var(--gris)}
-@media (max-width:560px){.relacionados ul{columns:1}}
-.migas{position:sticky; top:0; z-index:40; background:rgba(251,246,236,.95); -webkit-backdrop-filter:blur(10px); backdrop-filter:blur(10px); border-bottom:1px solid var(--linea); padding:11px clamp(20px,4vw,48px)}
-.migas ol{list-style:none; margin:0; padding:0; display:flex; align-items:center; gap:8px; font:600 14px/1.3 var(--f-ui); color:var(--gris); white-space:nowrap; overflow:hidden}
-.migas li{display:flex; align-items:center; gap:8px; min-width:0}
-.migas li:not([aria-current]){flex:none}
-.migas li+li::before{content:"›"; color:var(--coral); font-weight:700}
-.migas a{color:var(--gris); text-decoration:none}
-.migas a:hover{color:var(--negro); text-decoration:underline; text-underline-offset:3px}
-.migas [aria-current]{color:var(--negro); overflow:hidden; text-overflow:ellipsis}
-.migas [aria-current] span{overflow:hidden; text-overflow:ellipsis}
-.circulo{scroll-margin-top:64px}
-.nav a{white-space:nowrap}
-@media (max-width:760px){.nav{overflow-x:auto; scrollbar-width:none; gap:18px}.nav::-webkit-scrollbar{display:none}}
-.puerta{margin:30px 0 34px; padding:20px 22px; background:#f3ecdd; border-left:4px solid var(--coral)}
-.puerta p{font:500 17px/1.5 var(--f-ui); margin:0 0 10px}
-.puerta a{font:700 16px/1.3 var(--f-ui); color:var(--coral-txt); text-underline-offset:3px}
-.puerta a i{font-style:normal}
-.puerta a:hover{color:var(--negro)}
-.puerta a[data-prep] i::after{content:"  En preparación"; font:500 13px/1 var(--f-ui); color:var(--gris)}
-</style>
+<link rel="stylesheet" href="../css/desafio.css?v=4">
 </head>
 <body>
 <header class="barra"><a class="marca" href="../#/">Minga Social</a><nav class="nav"><a href="../#/temas">Causas</a><a href="../que-puedo-hacer.html">¿Qué puedo hacer?</a><a href="../#/noticias">Noticias</a><a href="../organizaciones.html">Organizaciones</a><a href="../#/minga">¿Qué es una minga?</a><a class="nb" href="../#/buscar">Buscar</a></nav></header>
-<nav class="migas" aria-label="Estás en"><ol><li><a href="../#/temas">Causas</a></li><li><a href="../#/area/trabajo">Trabajo</a></li><li aria-current="page"><span>Llegar a fin de mes</span></li></ol></nav>
-<main>
-<div class="col cab">
-  <h1>Llegar a fin de mes</h1>
-  <p class="entrada">En los últimos días del mes, una mamá se sirve menos para que alcance para los niños y dice que no tiene hambre. En uno de cada seis hogares de Chile alguien comió menos, comió peor o se saltó una comida durante el año por falta de recursos. Casi la mitad de los hogares dice que sus ingresos no duran todo el mes. Una de cada cuatro personas adultas tiene pagos atrasados, y a muchas les cuesta contarlo.</p>
-  <p class="entrada">Un plato servido y una cuenta ordenada con alguien al lado cambian las cosas. En Estados Unidos, las personas mayores que recibieron comida preparada en su puerta se sintieron menos solas. En Londres, quienes tuvieron asesoría sobre sus deudas en el consultorio quedaron con menos dificultades económicas. Detrás hay gente común: una vecina que cocina bien, un jubilado con las mañanas libres, la compañera de trabajo que consigue una charla. En más de una cocina solidaria faltan manos para pelar papas.</p>
-  <p class="ir"><a href="#p3"><span class="ir-txt"><em>Esto me importa.</em><b>¿Qué puedo hacer?</b></span><span class="ir-flecha" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 5v14M6 13l6 6 6-6"/></svg></span></a></p>
+
+<main class="dos-puertas" data-color="oscuro">
+<div class="poster"><img src="https://images.unsplash.com/photo-1710092784814-4a6f158913b8?w=1800&q=72&auto=format&fit=crop" style="object-position:50% 0%" alt="Una mujer le entrega un plato de comida a otra, las dos sonríen">
+  <div class="w">
+    <nav class="migas" aria-label="Estás en"><ol><li><a href="../#/temas">Causas</a></li><li><a href="../#/area/trabajo">Trabajo</a></li><li aria-current="page"><span>Llegar a fin de mes</span></li></ol></nav>
+    <h1>Llegar a fin de mes</h1>
+  </div>
 </div>
-<figure class="foto"><img src="https://images.unsplash.com/photo-1710092784814-4a6f158913b8?w=1800&q=72&auto=format&fit=crop" style="object-position:50% 0%" alt="Una mujer le entrega un plato de comida a otra, las dos sonríen"><figcaption>En uno de cada seis hogares de Chile alguien comió menos, comió peor o se saltó una comida durante el año por falta de recursos.</figcaption></figure>
-<div class="col">
-  <nav class="relacionados" aria-label="Desafíos relacionados"><p>Desafíos relacionados</p><ul><li><a href="pobreza-infantil.html">Pobreza infantil</a></li><li><a href="empleo.html">Capacitación y empleo</a></li><li><a href="emprendedores.html">Emprendedores</a></li><li><a href="calle-vivienda.html">Vivienda y situación de calle</a></li><li><a href="soledad.html">Soledad en personas mayores</a></li><li><a href="estigma.html">Salud mental: hablar y acompañar</a></li></ul></nav>
-  <nav class="indice" aria-label="En este desafío"><p>En este desafío</p><ol>
-    <li><a href="#p1">Lo que está pasando</a></li>
-    <li><a href="#p2">Por qué también es asunto tuyo</a></li>
-    <li><a href="#p3">Cómo hacerse cargo</a></li>
-    <li><a href="#p7">Organizaciones que trabajan en esto</a></li>
-    <li><a href="#p4">Lo que muestra la evidencia</a></li>
-    <li><a href="#p5">Lo que todavía no sabemos</a></li>
-    <li><a href="#p6">Para profundizar</a></li>
-  </ol></nav>
-  <section class="parte" id="p1">
-    <h2><span class="n">1</span>Lo que está pasando</h2>
-    <p>Hay familias que hacen bien las cuentas y aun así no les alcanza. En una encuesta de 2025, el 45% de los hogares dijo que sus ingresos no duran hasta fin de mes. El día 20, tres de cada diez ya no tenían con qué seguir.<sup><a href="#n1">1</a></sup> Desde ahí se decide qué cuenta espera, a quién se le pide prestado y qué se deja de comprar en la feria. Casi siempre se decide en silencio.</p>
 
-    <h3>Hogares donde no alcanza la comida</h3>
-    <p>En 2024, en el 16,3% de los hogares alguien comió menos de lo que debía, se saltó una comida o se quedó sin alimentos por falta de recursos.<sup><a href="#n2">2</a></sup> Son más de un millón de hogares. En el 3,5% la situación fue grave: alguien tuvo hambre y no comió, o pasó un día entero sin comer.<sup><a href="#n3">3</a></sup><sup><a href="#n4">4</a></sup> La cifra bajó después de la pandemia, pero todavía es más alta que en 2017.</p>
-    <div class="grafico" role="img" aria-label="Hogares de Chile con inseguridad alimentaria moderada o severa. 2017, 13,1%. 2020, 19,5%. 2024, 16,3%.">
-      <h3>Hogares donde faltó comida suficiente durante el año, por falta de recursos</h3>
-      <div class="barras"><div><b>13,1%</b><span style="height:67%"></span><i>2017</i></div><div><b>19,5%</b><span style="height:100%"></span><i>2020</i></div><div><b>16,3%</b><span style="height:84%"></span><i>2024</i></div></div>
-      <small>Ministerio de Desarrollo Social y Familia, Casen. Inseguridad alimentaria moderada o severa.<sup><a href="#n5">5</a></sup></small>
+<div class="w trio">
+  <div class="resumen">
+    <p class="entrada">En los últimos días del mes, una mamá se sirve menos para que alcance para los niños y dice que no tiene hambre. En uno de cada seis hogares de Chile alguien comió menos, comió peor o se saltó una comida durante el año por falta de recursos. Casi la mitad de los hogares dice que sus ingresos no duran todo el mes. Una de cada cuatro personas adultas tiene pagos atrasados, y a muchas les cuesta contarlo.</p>
+    <p class="entrada">Un plato servido y una cuenta ordenada con alguien al lado cambian las cosas. En Estados Unidos, las personas mayores que recibieron comida preparada en su puerta se sintieron menos solas. En Londres, quienes tuvieron asesoría sobre sus deudas en el consultorio quedaron con menos dificultades económicas. Detrás hay gente común: una vecina que cocina bien, un jubilado con las mañanas libres, la compañera de trabajo que consigue una charla. En más de una cocina solidaria faltan manos para pelar papas.</p>
+    <p class="ir"><a href="#p3"><span class="ir-txt"><em>Esto me importa.</em><b>¿Qué puedo hacer?</b></span><span class="ir-flecha" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 5v14M6 13l6 6 6-6"/></svg></span></a></p>
+  </div>
+  <section class="parte tuyo" id="p2">
+    <h2>Por qué también es asunto tuyo</h2>
+    <div class="col">
+    <p>Puede que hayas almorzado hoy con alguien que no comió anoche. No te lo va a decir. Va a comentar que no tiene hambre, que está cuidándose o que prefiere solo un té. En tu oficina hay quien apaga el teléfono cuando suena un número desconocido, y en tu calle alguien cuenta los días que faltan para el pago. Tú también has tenido un mes difícil, o lo tuvo tu mamá, y quizás recuerdas quién apareció con una bolsa de mercadería sin hacer preguntas. Ese gesto lo puedes devolver. Una mañana tuya ayuda a que en una cocina solidaria alcance para todos los que llegan. Y la forma en que hablas de quienes deben o piden comida también llega a oídos de alguien que todavía no se atreve a pedir ayuda.</p>
     </div>
-    <p>Chile está mejor que el promedio de la región. Según la medición de Naciones Unidas, el 16% de la población vive esta situación, contra el 25% en América Latina y el 28% en el mundo.<sup><a href="#n6">6</a></sup> Aun así, en 2024 la proporción en Chile era más alta que en 2015.<sup><a href="#n7">7</a></sup></p>
-    <p>La falta de comida se concentra en los hogares con menos ingresos. Entre los que están en situación de pobreza le ocurre a uno de cada tres. En los demás, a uno de cada ocho.<sup><a href="#n8">8</a></sup> También pesa quedarse sin trabajo: cuando la persona que encabeza el hogar está desempleada, la cifra llega al 32,6%.<sup><a href="#n9">9</a></sup> Tener un empleo ayuda, pero no lo resuelve siempre. En el 15,2% de los hogares donde esa persona trabaja, la comida también faltó.<sup><a href="#n9">9</a></sup></p>
-    <p>En las casas con menos ingresos, la comida se lleva casi un tercio del gasto. En las de mayores ingresos es el 13%.<sup><a href="#n10">10</a></sup> El arriendo y la luz tienen fecha de pago. El almuerzo, en cambio, se puede achicar sin que nadie llame a cobrar.</p>
-    <p>Uno de cada cinco niños vive en un hogar donde faltó comida.<sup><a href="#n11">11</a></sup> En esos hogares, los niños suelen tener peor salud y más dificultades en el colegio.<sup><a href="#n12">12</a></sup> Entre las personas mayores le ocurre a una de cada seis, y es más frecuente en quienes se sienten solas.<sup><a href="#n13">13</a></sup> El 5,6% de las personas mayores contó que pasó un día entero sin comer por falta de recursos.<sup><a href="#n14">14</a></sup></p>
-    <aside class="puerta"><p>La comida es solo una de las cosas que faltan. También pesan la casa, los estudios y el tiempo de los papás.</p><a href="pobreza-infantil.html" data-desafio="pobreza-infantil">Ver Pobreza infantil <i aria-hidden="true">›</i></a></aside>
-
-    <h3>Comedores, bancos de alimentos y ollas comunes</h3>
-    <p>Todos los días hay gente que cocina para otros. En Viña del Mar, tres mujeres mayores mantenían en plena pandemia un comedor junto al estero Marga Marga, y preparaban 80 raciones de lunes a sábado. Antes tenían más voluntarios, y muchos no volvieron.<sup><a href="#n15">15</a></sup> En Santiago, el comedor de los franciscanos en Recoleta se sostenía en 2019 con alimentos donados por los fieles y un grupo de voluntarios que cocinaba. La comida no siempre alcanzaba para todos los que llegaban.<sup><a href="#n16">16</a></sup> En La Florida, un grupo nacido en 2020 cocina en una sede vecinal y reparte cenas cada noche.<sup><a href="#n17">17</a></sup></p>
-    <p>Los bancos de alimentos trabajan un paso antes. Reciben productos que no se van a vender y que todavía se pueden comer, los ordenan y los entregan a organizaciones sociales. Red de Alimentos rescató más de 100 millones de kilos en quince años y en 2026 llegaba a casi 250 mil personas en 1.800 centros.<sup><a href="#n18">18</a></sup> También tiene cuatro despensas sociales en la Región Metropolitana, donde las personas mayores retiran productos cada semana.<sup><a href="#n19">19</a></sup> En Concepción, otro banco recupera frutas y verduras en la Vega Monumental y va a los huertos de la zona con voluntarios.<sup><a href="#n20">20</a></sup> Esa comida, que iba a terminar en un vertedero, llega a una mesa. También se evita la contaminación que habría producido.<sup><a href="#n18">18</a></sup></p>
-    <p>Las ollas comunes aparecen cuando hace falta y se apagan cuando la situación mejora. Existen en Chile desde hace cerca de un siglo, ligadas a las huelgas y a las crisis económicas.<sup><a href="#n21">21</a></sup> En 2020 volvieron a encenderse en muchos barrios. Un estudio encuestó a 40 ollas de la Región Metropolitana. Cada una llegaba en promedio a 132 familias, entre ellas a 63 personas mayores y 45 niños menores de cinco años.<sup><a href="#n22">22</a></sup> Las sostenía el trabajo de los propios vecinos, sobre todo mujeres. Dos años después, la mitad ya no funcionaba, por falta de recursos y apoyo.<sup><a href="#n23">23</a></sup></p>
-    <p>En invierno vuelven a hacer falta. En O'Higgins, decenas de ollas comunes y comedores parroquiales se organizan cada año desde 2021 para funcionar en esos meses.<sup><a href="#n24">24</a></sup> En la villa Costa del Sol de Rancagua, María Cruz dirige una olla que recibe a unas 200 personas. Contó que a veces sacaban comida de sus propias casas para llevarles un plato a vecinos mayores que viven solos.<sup><a href="#n24">24</a></sup></p>
-    <aside class="puerta"><p>Llevar un plato a la casa de una persona mayor también es una visita, y a veces es la única del día.</p><a href="soledad.html" data-desafio="soledad-mayores">Ver Soledad en personas mayores <i aria-hidden="true">›</i></a></aside>
-
-    <h3>Las deudas</h3>
-    <p>La mitad de los hogares chilenos tiene alguna deuda, y el 39% debe créditos de consumo.<sup><a href="#n25">25</a></sup> Endeudarse puede servir para comprar una casa o estudiar. El problema empieza cuando se usa para lo de todos los días. Para comprar comida hasta fin de mes, el 41% de los encuestados pide crédito con la tarjeta o la línea, y el 36% recibe ayuda de familiares o amigos. Un tercio elige qué cuenta deja sin pagar.<sup><a href="#n26">26</a></sup></p>
-    <p>A fines de 2026, más de cuatro millones de personas tenían pagos atrasados, el 25,6% de los adultos. Tres de cada cuatro llevaban al menos un año así.<sup><a href="#n27">27</a></sup> La edad más afectada es la de 30 a 44 años, cuando muchos están criando: ahí el atraso alcanza al 35%.<sup><a href="#n28">28</a></sup> Y se reparte de manera muy desigual. En el grupo de menores ingresos, casi la mitad tiene pagos atrasados.<sup><a href="#n29">29</a></sup></p>
-    <p>También hay deudas que no figuran en ningún registro: el cuaderno del almacén, el préstamo de una hermana, el prestamista del barrio. Entre las razones para pedir están los tratamientos médicos y pagar otra deuda.<sup><a href="#n30">30</a></sup></p>
-    <p>Una deuda que se siente difícil de manejar también se nota en el ánimo. Entre los trabajadores que la viven así, casi un tercio tiene síntomas de depresión. Entre los que no tienen deudas o pueden con ellas es el 5,9%.<sup><a href="#n31">31</a></sup> También duermen peor. El insomnio es tres veces más frecuente.<sup><a href="#n32">32</a></sup> El dato no dice qué vino primero, porque quien está deprimido también puede atrasarse en sus pagos.</p>
-    <div class="grafico" role="img" aria-label="Trabajadores con síntomas de depresión en Chile, según cómo perciben sus deudas. Sin deudas o con deudas manejables, 5,9%. Las sienten complicadas, 31,5%.">
-      <h3>Trabajadores con síntomas de depresión, según cómo ven sus deudas</h3>
-      <div class="barras"><div><b>5,9%</b><span style="height:19%"></span><i>Manejables</i></div><div><b>31,5%</b><span style="height:100%"></span><i>Complicadas</i></div></div>
-      <small>ACHS y Centro UC de Encuestas, Estudio de Bienestar Laboral. «Manejables» incluye a quienes no tienen deudas.<sup><a href="#n31">31</a></sup></small>
-    </div>
-    <p>Hay salidas, y son menos conocidas que las deudas. Existe un procedimiento gratuito para renegociar, sin abogado. Se hace en la Superintendencia de Insolvencia y Reemprendimiento, la Superir.<sup><a href="#n33">33</a></sup> Entre enero y noviembre de 2026 lo iniciaron 7.938 personas.<sup><a href="#n34">34</a></sup> Es muy poco al lado de los cuatro millones con pagos atrasados, aunque no todos cumplen los requisitos. La gran mayoría de quienes lo usan tiene contrato: el 84,7% son trabajadores dependientes.<sup><a href="#n35">35</a></sup> En las audiencias del primer trimestre de 2026, el 97% llegó a un acuerdo.<sup><a href="#n36">36</a></sup></p>
-    <aside class="puerta"><p>Cuando quien encabeza el hogar está sin trabajo, la falta de comida es el doble de frecuente. Encontrar otro depende también de los contactos.</p><a href="empleo.html" data-desafio="empleo">Ver Capacitación y empleo <i aria-hidden="true">›</i></a></aside>
-
-    <h3>La vergüenza de pedir ayuda</h3>
-    <p>«El hambre da vergüenza, el hambre se vive puertas adentro», dice María José Vergara, de Red de Alimentos.<sup><a href="#n37">37</a></sup> Una familia puede llevar meses comiendo mal sin que lo note el vecino de al lado. Con las deudas pasa algo parecido. En una encuesta a personas endeudadas, el 28,8% no habla de su situación con nadie. Entre quienes sí lo conversan, cuatro de cada diez evitan decir cuánto deben.<sup><a href="#n38">38</a></sup></p>
-    <p>El silencio hace perder tiempo. El 38% esperó un año o más antes de buscar una solución. La razón más nombrada fue no saber que existían alternativas, con 36%. Otros temían perder sus bienes, y un 14% habló directamente de la vergüenza.<sup><a href="#n39">39</a></sup> Las dos cosas se juntan: quien no le cuenta a nadie tampoco se entera de lo que puede hacer.</p>
-    <p>A eso se suma lo que se escucha alrededor. Frases como «no saben administrarse» llegan a oídos de quien está pensando en pedir ayuda. Las investigaciones sobre pobreza muestran que sentirse mal mirado va de la mano con peor salud mental.<sup><a href="#n40">40</a></sup> En el trabajo, un compañero puede pasar meses sin ir al almuerzo del equipo y dar siempre una excusa distinta.</p>
-    <aside class="puerta"><p>Las deudas pueden quitar el sueño y el ánimo. Preguntar cómo está el otro abre una conversación que cuesta empezar.</p><a href="estigma.html" data-desafio="estigma">Ver Salud mental: hablar y acompañar <i aria-hidden="true">›</i></a></aside>
   </section>
 </div>
-<section class="parte tuyo" id="p2">
-  <div class="col">
-    <h2><span class="n">2</span>Por qué también es asunto tuyo</h2>
-    <p>Puede que hayas almorzado hoy con alguien que no comió anoche. No te lo va a decir. Va a comentar que no tiene hambre, que está cuidándose o que prefiere solo un té. En tu oficina hay quien apaga el teléfono cuando suena un número desconocido, y en tu calle alguien cuenta los días que faltan para el pago. Tú también has tenido un mes difícil, o lo tuvo tu mamá, y quizás recuerdas quién apareció con una bolsa de mercadería sin hacer preguntas. Ese gesto lo puedes devolver. Una mañana tuya ayuda a que en una cocina solidaria alcance para todos los que llegan. Y la forma en que hablas de quienes deben o piden comida también llega a oídos de alguien que todavía no se atreve a pedir ayuda.</p>
-  </div>
-</section>
-<div class="col">
-  <section class="parte" id="p3">
-    <h2><span class="n">3</span>Cómo hacerse cargo</h2>
-    <p>Son tres acciones. La primera pide unas horas a la semana y sirve desde el primer día. La segunda agrega un oficio que quizás ya tienes: cocinar. La tercera se hace en tu trabajo y puede llegar a muchos compañeros a la vez, también a los que nunca dirían que tienen un problema.</p>
+
+<nav class="puertas w" aria-label="Las dos partes de este desafío">
+  <a href="#p3"><b>Lo que puedes hacer tú</b><span>Tres acciones y las organizaciones que ya trabajan en esto. 5 minutos de lectura.</span></a>
+  <a href="#p1"><b>El desafío en profundidad</b><span>Lo que está pasando, la evidencia y dónde seguir leyendo. 10 minutos de lectura.</span></a>
+</nav>
+
+<div id="parte1">
+  <section class="parte w" id="p3">
+    <div class="cabeza"><h2>Cómo hacerse cargo</h2><div><p>Son tres acciones. La primera pide unas horas a la semana y sirve desde el primer día. La segunda agrega un oficio que quizás ya tienes: cocinar. La tercera se hace en tu trabajo y puede llegar a muchos compañeros a la vez, también a los que nunca dirían que tienen un problema.</p></div></div>
     <div class="circulos">
       <div class="circulo" id="hacer-1">
         <p class="donde">Una vez a la semana, cerca de tu casa</p>
         <h3>Ser voluntario con regularidad en un comedor o un banco de alimentos</h3>
-        <p>Lo regular importa. En Estados Unidos, un experimento con 626 personas mayores comparó recibir comida todos los días con recibirla una vez por semana. Las que veían a alguien a diario contaron con más frecuencia que eso alivió su soledad.<sup><a href="#n41">41</a></sup> Un comedor que sabe cuántas manos tendrá el martes puede planificar. En la mitad de las ollas de un estudio en Santiago, el trabajo se cortó por falta de recursos y apoyo.<sup><a href="#n23">23</a></sup></p>
+        <p>Lo regular importa. En Estados Unidos, un experimento con 626 personas mayores comparó recibir comida todos los días con recibirla una vez por semana. Las que veían a alguien a diario contaron con más frecuencia que eso alivió su soledad.<sup><a href="#n1">1</a></sup> Un comedor que sabe cuántas manos tendrá el martes puede planificar. En la mitad de las ollas de un estudio en Santiago, el trabajo se cortó por falta de recursos y apoyo.<sup><a href="#n2">2</a></sup></p>
+        <details><summary>Cómo hacerlo, paso a paso</summary>
         <p><b>Elige un día y defiéndelo.</b> Es mejor una mañana fija durante seis meses que diez días seguidos en diciembre. El invierno es cuando más se necesita.</p>
-        <p><b>Busca uno cerca.</b> De quienes no hacen voluntariado, casi la mitad dice que no sabe dónde ni cómo.<sup><a href="#n42">42</a></sup> El Comedor Emilia Gamelin, de las Hermanas de la Providencia, pide al menos una mañana a la semana, en la cocina o atendiendo las mesas.<sup><a href="#n43">43</a></sup> En los bancos de alimentos se ordenan y revisan productos: en Biobío, los voluntarios van también a los huertos.<sup><a href="#n44">44</a></sup> La parroquia o la junta de vecinos suele saber qué olla está funcionando.</p>
+        <p><b>Busca uno cerca.</b> De quienes no hacen voluntariado, casi la mitad dice que no sabe dónde ni cómo.<sup><a href="#n3">3</a></sup> El Comedor Emilia Gamelin, de las Hermanas de la Providencia, pide al menos una mañana a la semana, en la cocina o atendiendo las mesas.<sup><a href="#n4">4</a></sup> En los bancos de alimentos se ordenan y revisan productos: en Biobío, los voluntarios van también a los huertos.<sup><a href="#n5">5</a></sup> La parroquia o la junta de vecinos suele saber qué olla está funcionando.</p>
         <p><b>Pregunta qué falta antes de ofrecer.</b> A veces es alguien que lave las ollas o que tenga auto para ir a la vega.</p>
         <p><b>Aprende los nombres.</b> Saluda, siéntate un rato y conversa. Puede ser la única conversación larga de su día.</p>
         <p>No tomes fotos de quienes van a comer y no preguntes por qué llegaron. Si un día no puedes ir, avisa con tiempo.</p>
+        </details>
       </div>
       <div class="circulo" id="hacer-2">
         <p class="donde">Con amigos o vecinos, una vez al mes o más</p>
         <h3>Cocinar para una organización que reparte platos preparados a quienes lo necesitan</h3>
-        <p>El efecto es directo: esa noche alguien come caliente. En San Carlos, tres amigas partieron en la pandemia con 87 colaciones. Después cocinaban todos los sábados y repartían 240, a veces con la ayuda de otros voluntarios.<sup><a href="#n45">45</a></sup> En El Tabo, Celia Ramírez partió en 2020 con 40 platos para vecinos mayores, y de ahí nació una fundación.<sup><a href="#n46">46</a></sup></p>
-        <p><b>Súmate a una cocina que ya existe.</b> El Cucharón Solidario prepara cenas en La Florida.<sup><a href="#n17">17</a></sup> En Ancud, los almuerzos del Comedor Esperanza se cocinaban en la sede del Hogar de Cristo.<sup><a href="#n47">47</a></sup> Pregunta qué día les falta gente.</p>
+        <p>El efecto es directo: esa noche alguien come caliente. En San Carlos, tres amigas partieron en la pandemia con 87 colaciones. Después cocinaban todos los sábados y repartían 240, a veces con la ayuda de otros voluntarios.<sup><a href="#n6">6</a></sup> En El Tabo, Celia Ramírez partió en 2020 con 40 platos para vecinos mayores, y de ahí nació una fundación.<sup><a href="#n7">7</a></sup></p>
+        <details><summary>Cómo hacerlo, paso a paso</summary>
+        <p><b>Súmate a una cocina que ya existe.</b> El Cucharón Solidario prepara cenas en La Florida.<sup><a href="#n8">8</a></sup> En Ancud, los almuerzos del Comedor Esperanza se cocinaban en la sede del Hogar de Cristo.<sup><a href="#n9">9</a></sup> Pregunta qué día les falta gente.</p>
         <p><b>Forma un turno.</b> Cinco o seis personas pueden hacerse cargo de un sábado al mes. Si alguien falla, otro lo cubre.</p>
-        <p><b>Cocina en el lugar que la organización indique.</b> Ahí hay ollas grandes, agua, refrigerador y alguien que conoce las cantidades. La comida hecha en casa y trasladada se descompone pronto: con calor, en menos de dos horas ya no es segura.<sup><a href="#n48">48</a></sup></p>
-        <p><b>Cuida la higiene.</b> Manos lavadas, pelo cubierto, crudo y cocido por separado, y todo cocido a más de 70 grados.<sup><a href="#n49">49</a></sup> Si estás enfermo, ese día no cocines.</p>
+        <p><b>Cocina en el lugar que la organización indique.</b> Ahí hay ollas grandes, agua, refrigerador y alguien que conoce las cantidades. La comida hecha en casa y trasladada se descompone pronto: con calor, en menos de dos horas ya no es segura.<sup><a href="#n10">10</a></sup></p>
+        <p><b>Cuida la higiene.</b> Manos lavadas, pelo cubierto, crudo y cocido por separado, y todo cocido a más de 70 grados.<sup><a href="#n11">11</a></sup> Si estás enfermo, ese día no cocines.</p>
         <p><b>Prepara lo que servirías en tu mesa.</b> Pregunta también si hay personas con diabetes o que no pueden masticar bien.</p>
+        </details>
       </div>
       <div class="circulo" id="hacer-3">
         <p class="donde">En tu trabajo, dos o tres veces al año</p>
         <h3>Ofrecer en tu trabajo asesoría sobre deudas a los trabajadores</h3>
-        <p>Recibir orientación en un lugar al que uno ya va facilita las cosas. En Londres, la asesoría sobre deudas y beneficios dentro de los consultorios redujo las dificultades económicas de quienes la usaron, y las mujeres mejoraron su salud mental.<sup><a href="#n50">50</a></sup> En empresas la evidencia es más débil: quienes participan en estos programas están mejor, pero no se sabe si es gracias a ellos.<sup><a href="#n51">51</a></sup></p>
+        <p>Recibir orientación en un lugar al que uno ya va facilita las cosas. En Londres, la asesoría sobre deudas y beneficios dentro de los consultorios redujo las dificultades económicas de quienes la usaron, y las mujeres mejoraron su salud mental.<sup><a href="#n12">12</a></sup> En empresas la evidencia es más débil: quienes participan en estos programas están mejor, pero no se sabe si es gracias a ellos.<sup><a href="#n13">13</a></sup></p>
+        <details><summary>Cómo hacerlo, paso a paso</summary>
         <p><b>Habla con quien corresponda.</b> Puede ser recursos humanos, el sindicato o el comité de bienestar. Si tú diriges el equipo, puedes proponerlo mañana.</p>
-        <p><b>Pide la charla a la Superir.</b> Es un servicio público y ya ha ido a empresas. En Rengo habló con más de 60 trabajadores de Agrosuper, que después pudieron consultar uno a uno.<sup><a href="#n52">52</a></sup> En Renca atendió de manera individual a los de una empresa que había pedido ayuda a la municipalidad.<sup><a href="#n53">53</a></sup> También lo hace en línea: a una charla para jardines infantiles se conectaron más de 100 trabajadoras.<sup><a href="#n54">54</a></sup></p>
+        <p><b>Pide la charla a la Superir.</b> Es un servicio público y ya ha ido a empresas. En Rengo habló con más de 60 trabajadores de Agrosuper, que después pudieron consultar uno a uno.<sup><a href="#n14">14</a></sup> En Renca atendió de manera individual a los de una empresa que había pedido ayuda a la municipalidad.<sup><a href="#n15">15</a></sup> También lo hace en línea: a una charla para jardines infantiles se conectaron más de 100 trabajadoras.<sup><a href="#n16">16</a></sup></p>
         <p><b>Invita a todo el equipo.</b> Así nadie queda señalado por asistir. Que sea en horario de trabajo.</p>
         <p><b>Asegura una conversación privada.</b> Una sala aparte y horas que se piden sin pasar por la jefatura. La empresa no debe saber quién fue ni cuánto debe.</p>
-        <p><b>Deja a mano dos datos.</b> El informe de deudas se descarga gratis en ChileAtiende.<sup><a href="#n55">55</a></sup> La renegociación es gratuita y está abierta también a quienes emiten boletas de honorarios.<sup><a href="#n56">56</a></sup></p>
+        <p><b>Deja a mano dos datos.</b> El informe de deudas se descarga gratis en ChileAtiende.<sup><a href="#n17">17</a></sup> La renegociación es gratuita y está abierta también a quienes emiten boletas de honorarios.<sup><a href="#n18">18</a></sup></p>
         <p>Nadie debería ofrecer ahí un crédito. Desconfía de quien cobra por adelantado para «limpiar» deudas.</p>
+        </details>
       </div>
     </div>
   </section>
-  <section class="parte" id="p7">
-    <h2><span class="n">4</span>Organizaciones que trabajan en esto</h2>
-    <p>Hay personas que ya están trabajando en esto. Conoce lo que hacen y, si quieres hacer más, súmate.</p>
+
+  <section class="parte banda arena" id="p7"><div class="w">
+    <div class="cabeza"><h2>Organizaciones que trabajan en esto</h2><p>Hay personas que ya están trabajando en esto. Conoce lo que hacen y, si quieres hacer más, súmate.</p></div>
     <div class="orgs">
       <a href="https://redalimentos.cl/"><img src="https://www.google.com/s2/favicons?domain=redalimentos.cl&sz=64" alt=""><div><h3>Red de Alimentos</h3><p>Banco de alimentos nacional. Rescata productos aptos para el consumo y los entrega a organizaciones sociales y en sus despensas.</p><span>redalimentos.cl</span></div></a>
       <a href="https://biobiosolidario.cl/"><img src="https://www.google.com/s2/favicons?domain=biobiosolidario.cl&sz=64" alt=""><div><h3>Banco de Alimentos Biobío Solidario</h3><p>Recupera frutas, verduras y otros alimentos en Biobío y Ñuble para comedores, hogares y juntas de vecinos.</p><span>biobiosolidario.cl</span></div></a>
@@ -286,104 +96,163 @@ blockquote footer{font:500 14px/1.45 var(--f-ui); color:var(--gris)}
       <a href="https://nuestracalle.org/"><img src="https://www.google.com/s2/favicons?domain=nuestracalle.org&sz=64" alt=""><div><h3>Fundación Nuestra Calle</h3><p>Entrega desayunos y hace rondas semanales para acompañar a personas en situación de calle.</p><span>nuestracalle.org</span></div></a>
     </div>
     <a class="buscar-orgs" href="../organizaciones.html?area=trabajo&amp;desde=fin-de-mes"><div><b>Busca organizaciones cerca de ti</b><span>Más de 17 mil organizaciones de todo Chile, por región, comuna y causa.</span></div><i aria-hidden="true">›</i></a>
+  </div></section>
+  <a class="sigue" href="#p1"><div class="w"><b>El desafío en profundidad</b><span>Lo que está pasando, la evidencia y dónde seguir leyendo. 10 minutos de lectura.</span></div></a>
+</div>
+
+<div id="parte2">
+  <section class="parte w" id="p1">
+    <h2>Lo que está pasando</h2>
+    <div class="fila uno"><div class="lee">
+    <p>Hay familias que hacen bien las cuentas y aun así no les alcanza. En una encuesta de 2025, el 45% de los hogares dijo que sus ingresos no duran hasta fin de mes. El día 20, tres de cada diez ya no tenían con qué seguir.<sup><a href="#n19">19</a></sup> Desde ahí se decide qué cuenta espera, a quién se le pide prestado y qué se deja de comprar en la feria. Casi siempre se decide en silencio.</p>
+    </div><div class="lado"><div class="cien" role="img" aria-label="45 de cada 100"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    <p class="cien-t">El 45% de los hogares dijo que sus ingresos no duran hasta fin de mes.<sup><a href="#n19">19</a></sup></p></div></div>
+    <details class="cap"><summary><h3>Hogares donde no alcanza la comida</h3><p>En 2024, en el 16,3% de los hogares alguien comió menos de lo que debía por falta de recursos.</p><b>16,3%</b></summary>
+      <div class="fila"><div class="lee">
+        <p>En 2024, en el 16,3% de los hogares alguien comió menos de lo que debía, se saltó una comida o se quedó sin alimentos por falta de recursos.<sup><a href="#n20">20</a></sup> Son más de un millón de hogares. En el 3,5% la situación fue grave: alguien tuvo hambre y no comió, o pasó un día entero sin comer.<sup><a href="#n21">21</a></sup><sup><a href="#n22">22</a></sup> La cifra bajó después de la pandemia, pero todavía es más alta que en 2017.</p>
+    
+    <p>Chile está mejor que el promedio de la región. Según la medición de Naciones Unidas, el 16% de la población vive esta situación, contra el 25% en América Latina y el 28% en el mundo.<sup><a href="#n23">23</a></sup> Aun así, en 2024 la proporción en Chile era más alta que en 2015.<sup><a href="#n24">24</a></sup></p>
+    <p>La falta de comida se concentra en los hogares con menos ingresos. Entre los que están en situación de pobreza le ocurre a uno de cada tres. En los demás, a uno de cada ocho.<sup><a href="#n25">25</a></sup> También pesa quedarse sin trabajo: cuando la persona que encabeza el hogar está desempleada, la cifra llega al 32,6%.<sup><a href="#n26">26</a></sup> Tener un empleo ayuda, pero no lo resuelve siempre. En el 15,2% de los hogares donde esa persona trabaja, la comida también faltó.<sup><a href="#n26">26</a></sup></p>
+    <p>En las casas con menos ingresos, la comida se lleva casi un tercio del gasto. En las de mayores ingresos es el 13%.<sup><a href="#n27">27</a></sup> El arriendo y la luz tienen fecha de pago. El almuerzo, en cambio, se puede achicar sin que nadie llame a cobrar.</p>
+    <p>Uno de cada cinco niños vive en un hogar donde faltó comida.<sup><a href="#n28">28</a></sup> En esos hogares, los niños suelen tener peor salud y más dificultades en el colegio.<sup><a href="#n29">29</a></sup> Entre las personas mayores le ocurre a una de cada seis, y es más frecuente en quienes se sienten solas.<sup><a href="#n30">30</a></sup> El 5,6% de las personas mayores contó que pasó un día entero sin comer por falta de recursos.<sup><a href="#n31">31</a></sup></p>
+      </div><div class="lado"><div class="grafico" role="img" aria-label="Hogares de Chile con inseguridad alimentaria moderada o severa. 2017, 13,1%. 2020, 19,5%. 2024, 16,3%.">
+      <h3>Hogares donde faltó comida suficiente durante el año, por falta de recursos</h3>
+      <div class="barras"><div style="--v:67"><b>13,1%</b><span></span><i>2017</i></div><div style="--v:100"><b>19,5%</b><span></span><i>2020</i></div><div style="--v:84"><b>16,3%</b><span></span><i>2024</i></div></div>
+      <small>Ministerio de Desarrollo Social y Familia, Casen. Inseguridad alimentaria moderada o severa.<sup><a href="#n32">32</a></sup></small>
+    </div>
+        <aside class="puerta"><p>La comida es solo una de las cosas que faltan. También pesan la casa, los estudios y el tiempo de los papás.</p><a href="pobreza-infantil.html" data-desafio="pobreza-infantil">Ver Pobreza infantil <i aria-hidden="true">›</i></a></aside></div></div>
+    </details>
+    <details class="cap"><summary><h3>Comedores, bancos de alimentos y ollas comunes</h3><p>En 2020, las ollas comunes volvieron a encenderse en muchos barrios.</p></summary>
+      <div class="fila"><div class="lee">
+        <p>Todos los días hay gente que cocina para otros. En Viña del Mar, tres mujeres mayores mantenían en plena pandemia un comedor junto al estero Marga Marga, y preparaban 80 raciones de lunes a sábado. Antes tenían más voluntarios, y muchos no volvieron.<sup><a href="#n33">33</a></sup> En Santiago, el comedor de los franciscanos en Recoleta se sostenía en 2019 con alimentos donados por los fieles y un grupo de voluntarios que cocinaba. La comida no siempre alcanzaba para todos los que llegaban.<sup><a href="#n34">34</a></sup> En La Florida, un grupo nacido en 2020 cocina en una sede vecinal y reparte cenas cada noche.<sup><a href="#n8">8</a></sup></p>
+    <p>Los bancos de alimentos trabajan un paso antes. Reciben productos que no se van a vender y que todavía se pueden comer, los ordenan y los entregan a organizaciones sociales. Red de Alimentos rescató más de 100 millones de kilos en quince años y en 2026 llegaba a casi 250 mil personas en 1.800 centros.<sup><a href="#n35">35</a></sup> También tiene cuatro despensas sociales en la Región Metropolitana, donde las personas mayores retiran productos cada semana.<sup><a href="#n36">36</a></sup> En Concepción, otro banco recupera frutas y verduras en la Vega Monumental y va a los huertos de la zona con voluntarios.<sup><a href="#n37">37</a></sup> Esa comida, que iba a terminar en un vertedero, llega a una mesa. También se evita la contaminación que habría producido.<sup><a href="#n35">35</a></sup></p>
+    <p>Las ollas comunes aparecen cuando hace falta y se apagan cuando la situación mejora. Existen en Chile desde hace cerca de un siglo, ligadas a las huelgas y a las crisis económicas.<sup><a href="#n38">38</a></sup> En 2020 volvieron a encenderse en muchos barrios. Un estudio encuestó a 40 ollas de la Región Metropolitana. Cada una llegaba en promedio a 132 familias, entre ellas a 63 personas mayores y 45 niños menores de cinco años.<sup><a href="#n39">39</a></sup> Las sostenía el trabajo de los propios vecinos, sobre todo mujeres. Dos años después, la mitad ya no funcionaba, por falta de recursos y apoyo.<sup><a href="#n2">2</a></sup></p>
+    <p>En invierno vuelven a hacer falta. En O'Higgins, decenas de ollas comunes y comedores parroquiales se organizan cada año desde 2021 para funcionar en esos meses.<sup><a href="#n40">40</a></sup> En la villa Costa del Sol de Rancagua, María Cruz dirige una olla que recibe a unas 200 personas. Contó que a veces sacaban comida de sus propias casas para llevarles un plato a vecinos mayores que viven solos.<sup><a href="#n40">40</a></sup></p>
+      </div><div class="lado"><aside class="puerta"><p>Llevar un plato a la casa de una persona mayor también es una visita, y a veces es la única del día.</p><a href="soledad.html" data-desafio="soledad-mayores">Ver Soledad en personas mayores <i aria-hidden="true">›</i></a></aside></div></div>
+    </details>
+    <details class="cap"><summary><h3>Las deudas</h3><p>El 41% compra la comida hasta fin de mes con la tarjeta o la línea de crédito.</p><b>41%</b></summary>
+      <div class="fila"><div class="lee">
+        <p>La mitad de los hogares chilenos tiene alguna deuda, y el 39% debe créditos de consumo.<sup><a href="#n41">41</a></sup> Endeudarse puede servir para comprar una casa o estudiar. El problema empieza cuando se usa para lo de todos los días. Para comprar comida hasta fin de mes, el 41% de los encuestados pide crédito con la tarjeta o la línea, y el 36% recibe ayuda de familiares o amigos. Un tercio elige qué cuenta deja sin pagar.<sup><a href="#n42">42</a></sup></p>
+    <p>A fines de 2026, más de cuatro millones de personas tenían pagos atrasados, el 25,6% de los adultos. Tres de cada cuatro llevaban al menos un año así.<sup><a href="#n43">43</a></sup> La edad más afectada es la de 30 a 44 años, cuando muchos están criando: ahí el atraso alcanza al 35%.<sup><a href="#n44">44</a></sup> Y se reparte de manera muy desigual. En el grupo de menores ingresos, casi la mitad tiene pagos atrasados.<sup><a href="#n45">45</a></sup></p>
+    <p>También hay deudas que no figuran en ningún registro: el cuaderno del almacén, el préstamo de una hermana, el prestamista del barrio. Entre las razones para pedir están los tratamientos médicos y pagar otra deuda.<sup><a href="#n46">46</a></sup></p>
+    <p>Una deuda que se siente difícil de manejar también se nota en el ánimo. Entre los trabajadores que la viven así, casi un tercio tiene síntomas de depresión. Entre los que no tienen deudas o pueden con ellas es el 5,9%.<sup><a href="#n47">47</a></sup> También duermen peor. El insomnio es tres veces más frecuente.<sup><a href="#n48">48</a></sup> El dato no dice qué vino primero, porque quien está deprimido también puede atrasarse en sus pagos.</p>
+    
+    <p>Hay salidas, y son menos conocidas que las deudas. Existe un procedimiento gratuito para renegociar, sin abogado. Se hace en la Superintendencia de Insolvencia y Reemprendimiento, la Superir.<sup><a href="#n49">49</a></sup> Entre enero y noviembre de 2026 lo iniciaron 7.938 personas.<sup><a href="#n50">50</a></sup> Es muy poco al lado de los cuatro millones con pagos atrasados, aunque no todos cumplen los requisitos. La gran mayoría de quienes lo usan tiene contrato: el 84,7% son trabajadores dependientes.<sup><a href="#n51">51</a></sup> En las audiencias del primer trimestre de 2026, el 97% llegó a un acuerdo.<sup><a href="#n52">52</a></sup></p>
+      </div><div class="lado"><div class="grafico" role="img" aria-label="Trabajadores con síntomas de depresión en Chile, según cómo perciben sus deudas. Sin deudas o con deudas manejables, 5,9%. Las sienten complicadas, 31,5%.">
+      <h3>Trabajadores con síntomas de depresión, según cómo ven sus deudas</h3>
+      <div class="barras"><div style="--v:19"><b>5,9%</b><span></span><i>Manejables</i></div><div style="--v:100"><b>31,5%</b><span></span><i>Complicadas</i></div></div>
+      <small>ACHS y Centro UC de Encuestas, Estudio de Bienestar Laboral. «Manejables» incluye a quienes no tienen deudas.<sup><a href="#n47">47</a></sup></small>
+    </div>
+        <aside class="puerta"><p>Cuando quien encabeza el hogar está sin trabajo, la falta de comida es el doble de frecuente. Encontrar otro depende también de los contactos.</p><a href="empleo.html" data-desafio="empleo">Ver Capacitación y empleo <i aria-hidden="true">›</i></a></aside></div></div>
+    </details>
+    <details class="cap"><summary><h3>La vergüenza de pedir ayuda</h3><p>El 28,8% de las personas endeudadas no habla de su situación con nadie.</p><b>28,8%</b></summary>
+      <div class="fila"><div class="lee">
+        <p>«El hambre da vergüenza, el hambre se vive puertas adentro», dice María José Vergara, de Red de Alimentos.<sup><a href="#n53">53</a></sup> Una familia puede llevar meses comiendo mal sin que lo note el vecino de al lado. Con las deudas pasa algo parecido. En una encuesta a personas endeudadas, el 28,8% no habla de su situación con nadie. Entre quienes sí lo conversan, cuatro de cada diez evitan decir cuánto deben.<sup><a href="#n54">54</a></sup></p>
+    <p>El silencio hace perder tiempo. El 38% esperó un año o más antes de buscar una solución. La razón más nombrada fue no saber que existían alternativas, con 36%. Otros temían perder sus bienes, y un 14% habló directamente de la vergüenza.<sup><a href="#n55">55</a></sup> Las dos cosas se juntan: quien no le cuenta a nadie tampoco se entera de lo que puede hacer.</p>
+    <p>A eso se suma lo que se escucha alrededor. Frases como «no saben administrarse» llegan a oídos de quien está pensando en pedir ayuda. Las investigaciones sobre pobreza muestran que sentirse mal mirado va de la mano con peor salud mental.<sup><a href="#n56">56</a></sup> En el trabajo, un compañero puede pasar meses sin ir al almuerzo del equipo y dar siempre una excusa distinta.</p>
+      </div><div class="lado"><aside class="puerta"><p>Las deudas pueden quitar el sueño y el ánimo. Preguntar cómo está el otro abre una conversación que cuesta empezar.</p><a href="estigma.html" data-desafio="estigma">Ver Salud mental: hablar y acompañar <i aria-hidden="true">›</i></a></aside></div></div>
+    </details>
   </section>
-  <section class="parte" id="p4">
-    <h2><span class="n">5</span>Lo que muestra la evidencia</h2>
-    <h3>Una comida entregada en persona también acompaña</h3>
-    <p>En ocho programas de Estados Unidos, 626 personas mayores que esperaban un cupo fueron repartidas al azar. Unas recibieron comida preparada cada día, otras una vez por semana y otras siguieron en la lista. A las quince semanas, las que recibían comida se sentían menos solas. Las que tenían visita diaria lo notaron más que las de una vez por semana.<sup><a href="#n57">57</a></sup></p>
-    <h3>Los bancos de alimentos pueden hacer más que entregar cajas</h3>
-    <p>Una revisión de doce programas en bancos de alimentos encontró mejoras en lo que comían las personas. Sirvió dejar que cada uno eligiera sus productos y enseñar a cocinarlos. Eran programas pequeños, y a la mayoría se le siguió por poco tiempo.<sup><a href="#n58">58</a></sup> Otra revisión, más exigente, reunió 25 experimentos de todo tipo contra la falta de comida. Once mostraron mejoras, y ninguna fórmula funcionó siempre.<sup><a href="#n59">59</a></sup></p>
-    <h3>La falta de comida y el ánimo están relacionados</h3>
-    <p>Al juntar 19 estudios con más de 370 mil personas de diez países, la falta de comida segura apareció asociada a más depresión y más estrés. La relación fue más fuerte después de los 65 años.<sup><a href="#n60">60</a></sup> Son estudios que muestran que las dos cosas van juntas, sin aclarar cuál causa la otra.</p>
-    <h3>Las deudas y la mala salud mental van juntas</h3>
-    <p>Dos revisiones, una con 65 estudios y otra con 33, llegan a lo mismo: quienes tienen deudas que no pueden pagar presentan más depresión y peor salud.<sup><a href="#n61">61</a></sup><sup><a href="#n62">62</a></sup> La mayoría de los estudios no permite saber qué ocurre primero.<sup><a href="#n61">61</a></sup></p>
-    <h3>Cerrar deudas puede bajar la ansiedad</h3>
-    <p>En Singapur, una organización pagó deudas de 196 personas de bajos ingresos. Con la misma ayuda, a algunos se les cerraron más cuentas que a otros. Por cada cuenta menos, bajó la ansiedad y mejoró el resultado en pruebas de atención. El monto pagado importó menos que la cantidad de cuentas cerradas.<sup><a href="#n63">63</a></sup> Para quien ordena sus deudas, terminar con una chica puede ser un buen comienzo.</p>
-    <h3>La asesoría personal sobre deudas ayuda</h3>
-    <p>El estudio de Londres comparó consultorios con asesoría y sin ella. Bajaron las dificultades económicas de quienes la recibieron. El malestar psicológico disminuyó en las mujeres y no se vio un cambio claro en los hombres.<sup><a href="#n64">64</a></sup> En Estados Unidos, un experimento en dos lugares probó una asesoría en que cada persona fijaba sus metas. En uno bajaron las deudas atrasadas. En el otro subieron los ahorros.<sup><a href="#n65">65</a></sup> La educación financiera también ayuda: en 76 experimentos mejoró lo que la gente sabe y, algo menos, lo que hace con su dinero.<sup><a href="#n66">66</a></sup></p>
-    <h3>El trato influye en que alguien acepte ayuda</h3>
-    <p>En un comedor de Estados Unidos, los investigadores pidieron a algunas personas que contaran un momento del que se sintieran orgullosas. Después de esa conversación rindieron mejor en pruebas de razonamiento y se interesaron más en los programas de apoyo que otras personas del mismo comedor.<sup><a href="#n67">67</a></sup> En Escocia e Inglaterra, quienes acudían a un banco de alimentos hablaron de vergüenza y también de gratitud.<sup><a href="#n68">68</a></sup><sup><a href="#n69">69</a></sup> Algunos valoraban que la atención fuera informal y cercana.<sup><a href="#n69">69</a></sup></p>
+
+  <section class="parte w" id="p4">
+    <h2>Lo que muestra la evidencia</h2>
+    <div class="evc">
+      <details><summary><h3>Una comida entregada en persona también acompaña</h3></summary><p>En ocho programas de Estados Unidos, 626 personas mayores que esperaban un cupo fueron repartidas al azar. Unas recibieron comida preparada cada día, otras una vez por semana y otras siguieron en la lista. A las quince semanas, las que recibían comida se sentían menos solas. Las que tenían visita diaria lo notaron más que las de una vez por semana.<sup><a href="#n57">57</a></sup></p></details>
+      <details><summary><h3>Los bancos de alimentos pueden hacer más que entregar cajas</h3></summary><p>Una revisión de doce programas en bancos de alimentos encontró mejoras en lo que comían las personas. Sirvió dejar que cada uno eligiera sus productos y enseñar a cocinarlos. Eran programas pequeños, y a la mayoría se le siguió por poco tiempo.<sup><a href="#n58">58</a></sup> Otra revisión, más exigente, reunió 25 experimentos de todo tipo contra la falta de comida. Once mostraron mejoras, y ninguna fórmula funcionó siempre.<sup><a href="#n59">59</a></sup></p></details>
+      <details><summary><h3>La falta de comida y el ánimo están relacionados</h3></summary><p>Al juntar 19 estudios con más de 370 mil personas de diez países, la falta de comida segura apareció asociada a más depresión y más estrés. La relación fue más fuerte después de los 65 años.<sup><a href="#n60">60</a></sup> Son estudios que muestran que las dos cosas van juntas, sin aclarar cuál causa la otra.</p></details>
+      <details><summary><h3>Las deudas y la mala salud mental van juntas</h3></summary><p>Dos revisiones, una con 65 estudios y otra con 33, llegan a lo mismo: quienes tienen deudas que no pueden pagar presentan más depresión y peor salud.<sup><a href="#n61">61</a></sup><sup><a href="#n62">62</a></sup> La mayoría de los estudios no permite saber qué ocurre primero.<sup><a href="#n61">61</a></sup></p></details>
+      <details><summary><h3>Cerrar deudas puede bajar la ansiedad</h3></summary><p>En Singapur, una organización pagó deudas de 196 personas de bajos ingresos. Con la misma ayuda, a algunos se les cerraron más cuentas que a otros. Por cada cuenta menos, bajó la ansiedad y mejoró el resultado en pruebas de atención. El monto pagado importó menos que la cantidad de cuentas cerradas.<sup><a href="#n63">63</a></sup> Para quien ordena sus deudas, terminar con una chica puede ser un buen comienzo.</p></details>
+      <details><summary><h3>La asesoría personal sobre deudas ayuda</h3></summary><p>El estudio de Londres comparó consultorios con asesoría y sin ella. Bajaron las dificultades económicas de quienes la recibieron. El malestar psicológico disminuyó en las mujeres y no se vio un cambio claro en los hombres.<sup><a href="#n64">64</a></sup> En Estados Unidos, un experimento en dos lugares probó una asesoría en que cada persona fijaba sus metas. En uno bajaron las deudas atrasadas. En el otro subieron los ahorros.<sup><a href="#n65">65</a></sup> La educación financiera también ayuda: en 76 experimentos mejoró lo que la gente sabe y, algo menos, lo que hace con su dinero.<sup><a href="#n66">66</a></sup></p></details>
+      <details><summary><h3>El trato influye en que alguien acepte ayuda</h3></summary><p>En un comedor de Estados Unidos, los investigadores pidieron a algunas personas que contaran un momento del que se sintieran orgullosas. Después de esa conversación rindieron mejor en pruebas de razonamiento y se interesaron más en los programas de apoyo que otras personas del mismo comedor.<sup><a href="#n67">67</a></sup> En Escocia e Inglaterra, quienes acudían a un banco de alimentos hablaron de vergüenza y también de gratitud.<sup><a href="#n68">68</a></sup><sup><a href="#n69">69</a></sup> Algunos valoraban que la atención fuera informal y cercana.<sup><a href="#n69">69</a></sup></p></details>
+    </div>
   </section>
-  <section class="parte" id="p5">
-    <h2><span class="n">6</span>Lo que todavía no sabemos</h2>
-    <p>Nadie sabe cuántas ollas comunes y comedores hay en Chile. No encontramos un registro nacional vigente, y el estudio más completo que leímos reunió 40 ollas de una sola región, en 2022.<sup><a href="#n22">22</a></sup> Sin esa lista cuesta más saber dónde falta gente.</p>
+
+  <div class="w resto">
+  <section class="parte" id="p5"><details class="cap"><summary><h2>Lo que todavía no sabemos</h2><p>Nadie sabe cuántas ollas comunes y comedores hay en Chile.</p></summary><div class="cols">
+    <p>Nadie sabe cuántas ollas comunes y comedores hay en Chile. No encontramos un registro nacional vigente, y el estudio más completo que leímos reunió 40 ollas de una sola región, en 2022.<sup><a href="#n39">39</a></sup> Sin esa lista cuesta más saber dónde falta gente.</p>
     <p>Tampoco encontramos evaluaciones de los comedores ni de los bancos de alimentos chilenos. Sabemos cuántos kilos y platos entregan. No sabemos qué cambia en la vida de quien los recibe. Casi toda la evidencia de esta página viene de Estados Unidos y del Reino Unido.</p>
     <p>De la asesoría sobre deudas en empresas falta lo principal: un experimento que muestre su efecto. Los datos sobre cuánto se calla la gente vienen de una empresa que vende asesoría a deudores, así que hay que leerlos con cuidado.<sup><a href="#n70">70</a></sup> Y las estadísticas de atrasos no incluyen los préstamos informales.</p>
     <div class="nosabe"><p>Aun así, hay base para actuar. Un plato de comida resuelve esa noche, y quien lo lleva también acompaña. Orientar a alguien con sus deudas alivia, y en Chile el trámite es gratuito. Hacen falta personas que estén ahí todas las semanas, y en eso cualquiera puede ayudar.</p></div>
-  </section>
-  <section class="parte profundizar" id="p6">
-    <h2>Para profundizar</h2>
-    <h3 class="sub">Charlas</h3>
+  </div></details></section>
+  <section class="parte profundizar" id="p6"><details class="cap"><summary><h2>Para profundizar</h2><p>Charlas, libros y guías.</p></summary><div class="rec">
+    <div><h3 class="sub">Charlas</h3><div class="recs">
     <div class="recurso"><div class="video"><iframe src="https://www.youtube.com/embed/IkJIHiY496M" title="Ollas comunes. Dispositivo comunitario contra el hambre" loading="lazy" allow="autoplay; fullscreen; encrypted-media" allowfullscreen></iframe></div><p class="tipo">Documental · 11 min · Chile · en español</p><h3><a href="https://www.youtube.com/watch?v=IkJIHiY496M">Ollas comunes. Dispositivo comunitario contra el hambre</a></h3><p class="autor">Rimisp</p><p class="r">Cuatro mujeres de Maipú cuentan cómo empezaron a cocinar para sus vecinos, qué las mantiene y qué les cuesta. Míralo antes de tu primer día en una olla o un comedor, para llegar sabiendo cómo se organiza el trabajo.</p></div>
     <div class="recurso"><div class="video"><iframe src="https://embed.ted.com/talks/lang/es/jasmine_crowe_what_we_re_getting_wrong_in_the_fight_to_end_hunger" title="Charla TED" loading="lazy" allow="autoplay; fullscreen; encrypted-media" allowfullscreen></iframe></div><p class="tipo">Charla TED · 12 min · subtítulos en español</p><h3><a href="https://www.ted.com/talks/jasmine_crowe_what_we_re_getting_wrong_in_the_fight_to_end_hunger">Errores en la lucha para erradicar el hambre</a></h3><p class="autor">Jasmine Crowe</p><p class="r">Fue voluntaria en un banco de alimentos y notó que en las bolsas había productos, pero no una comida. Desde ahí propone otra forma de ayudar. Sirve para preguntarse qué se lleva a la casa la persona que hace la fila.</p></div>
     <div class="recurso"><div class="video"><iframe src="https://embed.ted.com/talks/lang/es/tammy_lally_let_s_get_honest_about_our_money_problems" title="Charla TED" loading="lazy" allow="autoplay; fullscreen; encrypted-media" allowfullscreen></iframe></div><p class="tipo">Charla TED · 12 min · subtítulos en español</p><h3><a href="https://www.ted.com/talks/tammy_lally_let_s_get_honest_about_our_money_problems">Seamos sinceros con nuestros problemas económicos</a></h3><p class="autor">Tammy Lally</p><p class="r">Una asesora financiera habla de la vergüenza de deber y de cómo empezar a conversarlo en familia. Cuenta el suicidio de su hermano, así que elige un buen momento para verla. Ayuda a preparar una conversación sin reproches.</p></div>
     <div class="recurso"><div class="video"><iframe src="https://www.youtube.com/embed/PKoo71d0eA0" title="Red de Alimentos en reportaje de TVN sobre la donación de alimentos" loading="lazy" allow="autoplay; fullscreen; encrypted-media" allowfullscreen></iframe></div><p class="tipo">Reportaje · 9 min · Chile · en español</p><h3><a href="https://www.youtube.com/watch?v=PKoo71d0eA0">Red de Alimentos en reportaje de TVN sobre la donación de alimentos</a></h3><p class="autor">Red de Alimentos</p><p class="r">Muestra el recorrido de un producto que no se vendió hasta la organización que lo recibe. Es de 2020 y todavía sirve para entender qué hace un banco de alimentos antes de inscribirte.</p></div>
-    <h3 class="sub">Libros</h3>
-    <div class="recurso lectura"><a class="mini tipo-txt" style="background:#B8321D" href="https://eurosocial.eu/wp-content/uploads/2020/10/Hambredignidad_web.pdf">LOM<small>2020</small></a><div><p class="tipo">Investigación · LOM, segunda edición, 2020 · en línea</p><h3><a href="https://eurosocial.eu/wp-content/uploads/2020/10/Hambredignidad_web.pdf">Hambre + dignidad = ollas comunes</a></h3><p class="autor">Clarisa Hardy</p><p class="r">Estudio publicado en 1986 sobre las ollas comunes de Santiago, con las voces de quienes las organizaban. Explica cómo nacieron y cómo se organizaba el trabajo diario. Sirve para entender por qué vuelven en cada crisis. Se lee gratis en línea.</p></div></div>
-    <div class="recurso lectura"><a class="mini tipo-txt" style="background:#1F3A5F" href="https://www.marcialpons.es/libros/escasez/9786071631701/">Fondo de Cultura<small>2016</small></a><div><p class="tipo">Ensayo · Fondo de Cultura Económica, 2016</p><h3><a href="https://www.marcialpons.es/libros/escasez/9786071631701/">Escasez. ¿Por qué tener poco significa tanto?</a></h3><p class="autor">Sendhil Mullainathan y Eldar Shafir</p><p class="r">Un economista y un psicólogo muestran cómo la preocupación por lo que falta ocupa la cabeza y hace más difícil decidir. Ayuda a acompañar a alguien con deudas sin juzgarlo. Está agotado en algunas librerías; búscalo en bibliotecas.</p></div></div>
-    <h3 class="sub">Guías</h3>
-    <div class="recurso lectura"><a class="mini tipo-txt" style="background:#123F2B" href="https://www.tenlaclara.cl/estoy-endeudado/renegociar-mi-deuda/">Superir</a><div><p class="tipo">Sitio web · gratuito · Chile</p><h3><a href="https://www.tenlaclara.cl/estoy-endeudado/renegociar-mi-deuda/">Tenla clara: renegociar mi deuda</a></h3><p class="autor">Superintendencia de Insolvencia y Reemprendimiento</p><p class="r">Explica quién puede renegociar, qué papeles se piden y cómo son las audiencias. Léela con la persona que tiene la deuda y marquen juntos lo que falta. La misma institución tiene un <a href="https://www.youtube.com/watch?v=rdAAJu3rpfg">video de siete minutos</a>.</p></div></div>
-    <div class="recurso lectura"><a class="mini tipo-txt" style="background:#6B4A12" href="https://nosnecesitamos.cl/wp-content/uploads/2020/08/Guia-Recomendaciones-para-preparar-alimentos-seguros-en-comedores-comunitarios-de-emergencia-u-ollas-comunes_compressed.pdf">Aquí comemos todas y todos</a><div><p class="tipo">Guía en PDF · gratuita · Chile, 2020</p><h3><a href="https://nosnecesitamos.cl/wp-content/uploads/2020/08/Guia-Recomendaciones-para-preparar-alimentos-seguros-en-comedores-comunitarios-de-emergencia-u-ollas-comunes_compressed.pdf">Recomendaciones para preparar alimentos seguros en comedores comunitarios u ollas comunes</a></h3><p class="autor">Nos Necesitamos</p><p class="r">Trae la higiene de quienes cocinan, del lugar y de los alimentos. Se escribió en la pandemia. Imprímela y pégala en la cocina antes del primer turno.</p></div></div>
-  </section>
-  <section class="notas" id="notas">
-    <h2>Notas y fuentes</h2>
+    </div></div>
+<div><h3 class="sub">Libros</h3><div class="recs">
+    <div class="recurso"><p class="tipo">Investigación · LOM, segunda edición, 2020 · en línea</p><h3><a href="https://eurosocial.eu/wp-content/uploads/2020/10/Hambredignidad_web.pdf">Hambre + dignidad = ollas comunes</a></h3><p class="autor">Clarisa Hardy</p><p class="r">Estudio publicado en 1986 sobre las ollas comunes de Santiago, con las voces de quienes las organizaban. Explica cómo nacieron y cómo se organizaba el trabajo diario. Sirve para entender por qué vuelven en cada crisis. Se lee gratis en línea.</p></div>
+    <div class="recurso"><p class="tipo">Ensayo · Fondo de Cultura Económica, 2016</p><h3><a href="https://www.marcialpons.es/libros/escasez/9786071631701/">Escasez. ¿Por qué tener poco significa tanto?</a></h3><p class="autor">Sendhil Mullainathan y Eldar Shafir</p><p class="r">Un economista y un psicólogo muestran cómo la preocupación por lo que falta ocupa la cabeza y hace más difícil decidir. Ayuda a acompañar a alguien con deudas sin juzgarlo. Está agotado en algunas librerías; búscalo en bibliotecas.</p></div>
+    </div></div>
+<div><h3 class="sub">Guías</h3><div class="recs">
+    <div class="recurso"><p class="tipo">Sitio web · gratuito · Chile</p><h3><a href="https://www.tenlaclara.cl/estoy-endeudado/renegociar-mi-deuda/">Tenla clara: renegociar mi deuda</a></h3><p class="autor">Superintendencia de Insolvencia y Reemprendimiento</p><p class="r">Explica quién puede renegociar, qué papeles se piden y cómo son las audiencias. Léela con la persona que tiene la deuda y marquen juntos lo que falta. La misma institución tiene un <a href="https://www.youtube.com/watch?v=rdAAJu3rpfg">video de siete minutos</a>.</p></div>
+    <div class="recurso"><p class="tipo">Guía en PDF · gratuita · Chile, 2020</p><h3><a href="https://nosnecesitamos.cl/wp-content/uploads/2020/08/Guia-Recomendaciones-para-preparar-alimentos-seguros-en-comedores-comunitarios-de-emergencia-u-ollas-comunes_compressed.pdf">Recomendaciones para preparar alimentos seguros en comedores comunitarios u ollas comunes</a></h3><p class="autor">Nos Necesitamos</p><p class="r">Trae la higiene de quienes cocinan, del lugar y de los alimentos. Se escribió en la pandemia. Imprímela y pégala en la cocina antes del primer turno.</p></div>
+    </div></div>
+  </div></details></section>
+  </div>
+</div>
+
+<nav class="relacionados w" aria-label="Desafíos relacionados"><p>Desafíos relacionados</p><ul><li><a href="pobreza-infantil.html">Pobreza infantil</a></li><li><a href="empleo.html">Capacitación y empleo</a></li><li><a href="emprendedores.html">Emprendedores</a></li><li><a href="calle-vivienda.html">Vivienda y situación de calle</a></li><li><a href="soledad.html">Soledad en personas mayores</a></li><li><a href="estigma.html">Salud mental: hablar y acompañar</a></li></ul></nav>
+
+<section class="notas w" id="notas"><details><summary><h2>Notas y fuentes</h2></summary>
     <ol>
-      <li id="n1">El Desconcierto, <a href="https://eldesconcierto.cl/2025/11/12/estudio-grafica-las-dificultades-economicas-de-los-chilenos-casi-la-mitad-de-los-hogares-no-llega-a-fin-de-mes">Casi la mitad de los hogares no llega a fin de mes</a> (12 de noviembre de 2025). Encuesta de Ipsos a 1.000 personas. Sin ingresos al día 20: 31%.</li>
-      <li id="n2">Ministerio de Desarrollo Social y Familia, <a href="https://observatorio.ministeriodesarrollosocial.gob.cl/storage/docs/casen/2024/Estimaciones_Inseguridad_Alimentaria_Casen_2024.xlsx">estimaciones de inseguridad alimentaria, Casen 2024</a>. Inseguridad alimentaria moderada o severa: 16,3% de 7.143.171 hogares.</li>
-      <li id="n3">Ministerio de Desarrollo Social y Familia, <a href="https://observatorio.ministeriodesarrollosocial.gob.cl/storage/docs/casen/2024/Estimaciones_Inseguridad_Alimentaria_Casen_2024.xlsx">estimaciones de inseguridad alimentaria, Casen 2024</a>. Inseguridad severa: 3,5% de los hogares, igual que en 2022.</li>
-      <li id="n4">Observatorio Niñez, <a href="https://www.observatorioninez.org/temasejes/inseguridad-alimentaria">Inseguridad alimentaria</a>, con datos de Casen 2024. La página define cada nivel: la inseguridad severa es tener hambre y no comer, o pasar un día entero sin comer, por falta de recursos.</li>
-      <li id="n5">Ministerio de Desarrollo Social y Familia, <a href="https://observatorio.ministeriodesarrollosocial.gob.cl/storage/docs/casen/2024/Estimaciones_Inseguridad_Alimentaria_Casen_2024.xlsx">estimaciones de inseguridad alimentaria, Casen 2024</a>. En 2022 fue 18,9%.</li>
-      <li id="n6">Banco Mundial, <a href="https://data.worldbank.org/indicator/SN.ITK.MSFI.ZS?locations=CL-ZJ-1W">inseguridad alimentaria moderada o severa en la población</a>, con datos de la FAO. Año 2024: Chile, 16%; América Latina y el Caribe, 25,2%; mundo, 28,0%. Mide personas, y Casen mide hogares.</li>
-      <li id="n7">Banco Mundial, <a href="https://data.worldbank.org/indicator/SN.ITK.MSFI.ZS?locations=CL">inseguridad alimentaria moderada o severa en Chile</a>, con datos de la FAO. Año 2015: 10,8%.</li>
-      <li id="n8">Ministerio de Desarrollo Social y Familia, <a href="https://observatorio.ministeriodesarrollosocial.gob.cl/storage/docs/casen/2024/Estimaciones_Inseguridad_Alimentaria_Casen_2024.xlsx">estimaciones de inseguridad alimentaria, Casen 2024</a>. Hogares en pobreza, 33,0%; fuera de la pobreza, 12,9%.</li>
-      <li id="n9">Ministerio de Desarrollo Social y Familia, <a href="https://observatorio.ministeriodesarrollosocial.gob.cl/storage/docs/casen/2024/Estimaciones_Inseguridad_Alimentaria_Casen_2024.xlsx">estimaciones de inseguridad alimentaria, Casen 2024</a>. Según la situación de quien encabeza el hogar: desempleado, 32,6%; con empleo, 15,2%; fuera del mercado laboral, 16,9%.</li>
-      <li id="n10">Instituto Nacional de Estadísticas, <a href="https://www.ine.gob.cl/docs/default-source/encuesta-de-presupuestos-familiares/publicaciones-y-anuarios/ix-epf-(octubre-2021---septiembre-2022)/sintesis-de-resultados-ix-epf.pdf">síntesis de la IX Encuesta de Presupuestos Familiares</a> (2021-2022). Capitales regionales. El 20% de hogares con menos ingresos, 31,6%; el 20% con más, 13,3%.</li>
-      <li id="n11">Observatorio Niñez, <a href="https://www.observatorioninez.org/temasejes/inseguridad-alimentaria">Inseguridad alimentaria</a>, con datos de Casen 2024. Inseguridad moderada o severa.</li>
-      <li id="n12">Observatorio Niñez, <a href="https://www.observatorioninez.org/temasejes/inseguridad-alimentaria">Inseguridad alimentaria</a>, con datos de Casen 2024. Resume estudios que muestran asociación con la salud, la asistencia y el rendimiento escolar.</li>
-      <li id="n13">INTA, Universidad de Chile, <a href="https://inta.uchile.cl/dam/jcr:c80b7a79-5fe9-48c8-89e8-303e59be6841/Informe%20Final%20-%20Resultados%20ESSALCAVI%202024.pdf">informe final de la encuesta ESSALCAVI</a> (2024). Personas de 65 años o más. Inseguridad moderada o severa, 15,9%.</li>
-      <li id="n14">INTA, Universidad de Chile, <a href="https://inta.uchile.cl/dam/jcr:c80b7a79-5fe9-48c8-89e8-303e59be6841/Informe%20Final%20-%20Resultados%20ESSALCAVI%202024.pdf">informe final de la encuesta ESSALCAVI</a> (2024). Lo resume también <a href="https://www.cooperativaciencia.cl/salud/2024/11/22/una-de-cada-seis-personas-mayores-sufre-inseguridad-alimentaria-en-chile/">Cooperativa Ciencia</a>.</li>
-      <li id="n15">Hogar de Cristo, <a href="https://www.hogardecristo.cl/noticias/comedor-solidario-puente-cancha-donde-nada-se-niega-y-todo-se-da/">Comedor solidario Puente Cancha</a>. Reportaje hecho durante la pandemia. En 2022 seguía funcionando, según <a href="https://www.elmostrador.cl/braga/2022/12/13/gladys-videla-la-voluntaria-que-lleva-mas-de-20-anos-ayudando-a-personas-en-situacion-de-calle-en-vina-del-mar/">El Mostrador</a>.</li>
-      <li id="n16">Chilevisión, <a href="https://www.chilevision.cl/noticias/reportajes/cronicas/herencia-del-fray-andresito-el-comedor-que-alimenta-diaramente-a-mas-de-150-personas-en-situacion-de-calle">Herencia del Fray Andresito</a> (6 de agosto de 2019).</li>
-      <li id="n17">El Cucharón Solidario, <a href="https://elcucharonsolidario.cl/">quiénes somos</a>. Reparte cenas en La Florida, Peñalolén y La Granja. El sitio tiene teléfono y correo.</li>
-      <li id="n18">El Desconcierto, <a href="https://eldesconcierto.cl/2026/03/19/red-de-alimentos-enfrenta-el-hambre-en-chile-en-15-anos-han-rescatado-y-distribuido-mas-100-millones-de-kilos">Red de Alimentos: en 15 años han rescatado más de 100 millones de kilos</a> (19 de marzo de 2026). Las cifras son de la propia organización, que también calcula las emisiones evitadas.</li>
-      <li id="n19">G5noticias, <a href="https://g5noticias.cl/2026/06/10/espacios-de-solidaridad-red-de-alimentos-abre-nueva-despensa-social-en-la-florida-en-apoyo-de-2-500-adultos-mayores/">Red de Alimentos abre nueva despensa social en La Florida</a> (10 de junio de 2026).</li>
-      <li id="n20">Banco de Alimentos Biobío Solidario, <a href="https://biobiosolidario.cl/como-operamos/">cómo operamos</a>.</li>
-      <li id="n21">Rimisp, <a href="https://www.rimisp.org/wp-content/uploads/2022/10/Documento_en_proceso-Ollas-Comunes-Iniciativas-Respuesta-Comunitaria-Hambre-Santiago-Chile-Contexto-Pandemia-COVID-19.pdf"><i>Ollas comunes: iniciativas de respuesta comunitaria ante el hambre</i></a> (2022). El capítulo histórico distingue las ollas de las huelgas de comienzos del siglo XX, las de los campamentos desde los años cuarenta y las de la crisis de los ochenta.</li>
-      <li id="n22">Rimisp, <a href="https://www.rimisp.org/wp-content/uploads/2022/10/Documento_en_proceso-Ollas-Comunes-Iniciativas-Respuesta-Comunitaria-Hambre-Santiago-Chile-Contexto-Pandemia-COVID-19.pdf"><i>Ollas comunes: iniciativas de respuesta comunitaria ante el hambre</i></a> (2022). De las 40 ollas, 19 estaban activas y 21 inactivas al momento de la encuesta. El 95% contaba con el trabajo de sus integrantes.</li>
-      <li id="n23">El Mostrador, <a href="https://www.elmostrador.cl/braga/2022/08/23/ollas-comunes-dispositivo-comunitario-contra-el-hambre-el-corto-documental-que-relata-el-trabajo-de-cuatro-mujeres-de-maipu/">nota sobre el corto documental y la investigación de Rimisp</a> (23 de agosto de 2022). Todas dijeron que volverían a funcionar si hiciera falta.</li>
-      <li id="n24">San Vicente Comunica, <a href="https://www.sanvicentecomunica.cl/2026/07/durante-este-invierno-gobierno-regional-financiara-56-ollas-comunes-y-comedores-parroquiales-en-11-comunas-de-la-region/">56 ollas comunes y comedores parroquiales en 11 comunas de la región</a> (julio de 2026). Incluye el testimonio de la encargada de la olla.</li>
-      <li id="n25">Banco Central de Chile, <a href="https://retailfinanciero.org/wp-content/uploads/2025/10/Documento-de-Resultados-EFH-2024.pdf"><i>Encuesta Financiera de Hogares 2024, documento de resultados</i></a> (2025). Con alguna deuda, 51,4%; con deuda de consumo, 39,0%; con deuda hipotecaria, 16,5%.</li>
-      <li id="n26">El Desconcierto, <a href="https://eldesconcierto.cl/2025/11/12/estudio-grafica-las-dificultades-economicas-de-los-chilenos-casi-la-mitad-de-los-hogares-no-llega-a-fin-de-mes">Casi la mitad de los hogares no llega a fin de mes</a> (12 de noviembre de 2025). Encuesta de Ipsos a 1.000 personas. Tarjeta o línea de crédito, 41%; ayuda de familiares o amigos, 36%; elegir qué cuenta no pagar, 32%. Se podía responder más de una opción.</li>
-      <li id="n27">G5noticias, <a href="https://g5noticias.cl/2026/12/22/tasa-de-morosidad-se-mantiene-en-256-una-de-cada-cuatro-personas-registra-compromisos-de-pago-pendientes-en-chile/">Tasa de morosidad se mantiene en 25,6%</a> (22 de diciembre de 2026). Informe de la Universidad San Sebastián y Equifax. Son 4.064.030 personas. El 74,5% lleva al menos doce meses seguidos con pagos atrasados.</li>
-      <li id="n28">G5noticias, <a href="https://g5noticias.cl/2026/12/22/tasa-de-morosidad-se-mantiene-en-256-una-de-cada-cuatro-personas-registra-compromisos-de-pago-pendientes-en-chile/">Tasa de morosidad se mantiene en 25,6%</a> (22 de diciembre de 2026). Informe de la Universidad San Sebastián y Equifax. De 30 a 44 años, 35,1%.</li>
-      <li id="n29">G5noticias, <a href="https://g5noticias.cl/2026/12/22/tasa-de-morosidad-se-mantiene-en-256-una-de-cada-cuatro-personas-registra-compromisos-de-pago-pendientes-en-chile/">Tasa de morosidad se mantiene en 25,6%</a> (22 de diciembre de 2026). Informe de la Universidad San Sebastián y Equifax. Grupo socioeconómico E, 46,6%; grupo D, 35,3%.</li>
-      <li id="n30">Banco Central de Chile, <a href="https://retailfinanciero.org/wp-content/uploads/2025/10/Documento-de-Resultados-EFH-2024.pdf"><i>Encuesta Financiera de Hogares 2024, documento de resultados</i></a> (2025). Capítulos sobre otras deudas no hipotecarias y motivos de endeudamiento. Incluyen préstamos de parientes, de prestamistas y el fiado.</li>
-      <li id="n31">G5noticias, <a href="https://g5noticias.cl/2026/10/11/deudas-que-enferman-personas-con-endeudamiento-complicado-tienen-cinco-veces-mas-sintomas-depresivos/">nota sobre el Estudio de Bienestar Laboral de la ACHS y el Centro UC de Encuestas</a> (11 de octubre de 2026). Síntomas depresivos: 31,5% contra 5,9%.</li>
-      <li id="n32">G5noticias, <a href="https://g5noticias.cl/2026/10/11/deudas-que-enferman-personas-con-endeudamiento-complicado-tienen-cinco-veces-mas-sintomas-depresivos/">nota sobre el Estudio de Bienestar Laboral de la ACHS y el Centro UC de Encuestas</a> (11 de octubre de 2026). Insomnio moderado o severo: 20,8% contra 6,6%.</li>
-      <li id="n33">ChileAtiende, <a href="https://www.chileatiende.gob.cl/fichas/37401-renegociacion-de-las-deudas-de-una-persona">Renegociación de las deudas de una persona</a>. Se necesitan dos o más deudas con más de 90 días de atraso que sumen un mínimo fijado por ley.</li>
-      <li id="n34">La Tercera, <a href="https://www.latercera.com/pulso/noticia/personas-en-renegociacion-casi-se-duplican-al-cierre-de-noviembre-y-quiebras-personales-alcanzan-nuevo-maximo/">Personas en renegociación casi se duplican al cierre de noviembre</a> (2026). El alza fue de 92,9%.</li>
-      <li id="n35">Publimetro, <a href="https://www.publimetro.cl/noticias/2026/12/04/renegociaciones-de-deudas-aumentan-124-en-chile-tener-empleo-no-evita-el-sobreendeudamiento/">Tener empleo no evita el sobreendeudamiento</a> (4 de diciembre de 2026). Con datos de la Superir.</li>
-      <li id="n36">Superir, <a href="https://www.superir.gob.cl/las-renegociaciones-de-personas-marcan-maximo-historico-en-el-primer-trimestre-de-2026/">Las renegociaciones de personas marcan máximo histórico en el primer trimestre de 2026</a>.</li>
-      <li id="n37">Radio Agricultura, <a href="https://www.radioagricultura.cl/noticias/nacional/agenda-agricola-red-de-alimentos-advierte-sobre-hambre-en-chile-y-llama-a-mision-pais_20260523/">entrevista a María José Vergara</a> (23 de mayo de 2026). Es gerente de Gestión Social de la organización.</li>
-      <li id="n38">The Clinic, <a href="https://www.theclinic.cl/2026/05/31/la-verguenza-y-el-miedo-al-juicio-social-hacen-que-las-personas-oculten-su-realidad-un-42-de-los-endeudados-prefiere-no-revelar-el-monto-real-de-sus-deudas/">nota sobre la encuesta de DefensaDeudores</a> (31 de mayo de 2026). La hizo una empresa que asesora a deudores. Evitan decir el monto, 42,3%.</li>
-      <li id="n39">The Clinic, <a href="https://www.theclinic.cl/2026/05/31/la-verguenza-y-el-miedo-al-juicio-social-hacen-que-las-personas-oculten-su-realidad-un-42-de-los-endeudados-prefiere-no-revelar-el-monto-real-de-sus-deudas/">nota sobre la encuesta de DefensaDeudores</a> (31 de mayo de 2026). Temor a perder bienes, 17,9%; vergüenza, 14,1%.</li>
-      <li id="n40">Inglis, G. y otros, <a href="https://doi.org/10.1002/casp.2677">«Poverty stigma, mental health, and well-being: a rapid review»</a>, <i>Journal of Community & Applied Social Psychology</i> (2022). Reúne estudios de encuestas y entrevistas. Muestra asociación.</li>
-      <li id="n41">Thomas, K. y otros, <a href="https://doi.org/10.1093/geronb/gbv111">«More than a meal? A randomized control trial comparing the effects of home-delivered meals programs on participants’ feelings of loneliness»</a>, <i>The Journals of Gerontology: Series B</i> (2015).</li>
-      <li id="n42">Fundación Trascender, <a href="https://www.ciperchile.cl/wp-content/uploads/Informe-ENVS-2025-Fundacion-Trascender.pdf"><i>Encuesta Nacional de Voluntariado y Solidaridad 2025</i></a>. No saber dónde ni cómo, 47,2%; no haber tenido tiempo, 44%.</li>
-      <li id="n43">Hermanas de la Providencia, <a href="https://hermanasdelaprovidencia.cl/ayuda-a-nuestro-comedor-madre-emilia-gamelin-para-personas-en-situacion-de-calle/">ayuda a nuestro comedor Madre Emilia Gamelin</a>. Cocina de 9 a 11 y mesas de 11 a 14, de lunes a viernes. Se inscribe por correo.</li>
-      <li id="n44">Banco de Alimentos Biobío Solidario, <a href="https://biobiosolidario.cl/">sitio web</a>.</li>
-      <li id="n45">Hogar de Cristo, <a href="https://www.hogardecristo.cl/noticias/voluntades-que-mueven-historias-de-solidaridad-con-mayuscula/">Voluntades que mueven</a>. La organización se llama A Puro Corazón.</li>
-      <li id="n46">Mujer Impacta, <a href="https://www.mujerimpacta.cl/celia-ramirez-y-su-comedor-solidario-debemos-mirar-mas-alla-de-nuestras-propias-narices/">Celia Ramírez y su comedor solidario</a> (2023). La fundación se llama Tu Vejez con Dignidad y Cariño.</li>
-      <li id="n47">Hogar de Cristo, <a href="https://www.hogardecristo.cl/entrevistas/nelson-alvarado-y-el-comedor-esperanza-el-chef-de-los-pobres/">Nelson Alvarado y el Comedor Esperanza</a>. Antes de ir, pregunta si sigue abierto.</li>
-      <li id="n48">Portal Prensa Salud, <a href="https://portalprensasalud.cl/2026/01/20/los-errores-que-no-podemos-cometer-al-donar-alimentos/">Los errores que no podemos cometer al donar alimentos</a> (20 de enero de 2026). La especialista habla de emergencias con altas temperaturas.</li>
-      <li id="n49">Diario Concepción, <a href="https://www.diarioconcepcion.cl/ciudad/2020/08/26/salud-capacita-a-comedores-sociales-en-seguridad-alimentaria.html">Salud capacita a comedores sociales en seguridad alimentaria</a> (26 de agosto de 2020).</li>
-      <li id="n50">Woodhead, C. y otros, <a href="https://doi.org/10.1192/bjp.bp.117.202713">«Impact of co-located welfare advice in healthcare settings: prospective quasi-experimental controlled study»</a>, <i>British Journal of Psychiatry</i> (2017). Ocho centros con asesoría y nueve sin ella, en el norte de Londres y sus alrededores.</li>
-      <li id="n51">Bousfield, J. y otros, <a href="https://www.rand.org/pubs/research_reports/RRA839-1.html"><i>Workplace financial wellbeing interventions for young workers</i></a>, RAND (2021). Encuestas a trabajadores del Reino Unido y de Asia. Muestra asociación.</li>
-      <li id="n52">Superir, <a href="https://www.superir.gob.cl/colaboradores-de-agrosuper-se-informaron-sobre-procedimiento-para-renegociar-deudas/">Colaboradores de Agrosuper se informaron sobre procedimiento para renegociar deudas</a> (18 de mayo de 2026).</li>
-      <li id="n53">Superir, <a href="https://www.superir.gob.cl/superir-y-municipalidad-de-renca-coordinan-atencion-para-trabajadores-endeudados/">Superir y Municipalidad de Renca coordinan atención para trabajadores endeudados</a> (27 de octubre de 2026).</li>
-      <li id="n54">Superir, <a href="https://www.superir.gob.cl/superir-dicta-charla-a-trabajadoras-de-junji-sobre-como-renegociar-deudas-de-forma-gratuita-y-sin-abogados/">Superir dicta charla a trabajadoras de Junji</a> (29 de septiembre de 2026).</li>
-      <li id="n55">ChileAtiende, <a href="https://www.chileatiende.gob.cl/fichas/2614-informe-de-deudas">Informe de deudas del sistema financiero</a>. Se pide con ClaveÚnica o en una oficina. Incluye solo las instituciones que supervisa la Comisión para el Mercado Financiero.</li>
-      <li id="n56">ChileAtiende, <a href="https://www.chileatiende.gob.cl/fichas/37401-renegociacion-de-las-deudas-de-una-persona">Renegociación de las deudas de una persona</a>. La ficha indica los requisitos y los documentos.</li>
+      <li id="n1">Thomas, K. y otros, <a href="https://doi.org/10.1093/geronb/gbv111">«More than a meal? A randomized control trial comparing the effects of home-delivered meals programs on participants’ feelings of loneliness»</a>, <i>The Journals of Gerontology: Series B</i> (2015).</li>
+      <li id="n2">El Mostrador, <a href="https://www.elmostrador.cl/braga/2022/08/23/ollas-comunes-dispositivo-comunitario-contra-el-hambre-el-corto-documental-que-relata-el-trabajo-de-cuatro-mujeres-de-maipu/">nota sobre el corto documental y la investigación de Rimisp</a> (23 de agosto de 2022). Todas dijeron que volverían a funcionar si hiciera falta.</li>
+      <li id="n3">Fundación Trascender, <a href="https://www.ciperchile.cl/wp-content/uploads/Informe-ENVS-2025-Fundacion-Trascender.pdf"><i>Encuesta Nacional de Voluntariado y Solidaridad 2025</i></a>. No saber dónde ni cómo, 47,2%; no haber tenido tiempo, 44%.</li>
+      <li id="n4">Hermanas de la Providencia, <a href="https://hermanasdelaprovidencia.cl/ayuda-a-nuestro-comedor-madre-emilia-gamelin-para-personas-en-situacion-de-calle/">ayuda a nuestro comedor Madre Emilia Gamelin</a>. Cocina de 9 a 11 y mesas de 11 a 14, de lunes a viernes. Se inscribe por correo.</li>
+      <li id="n5">Banco de Alimentos Biobío Solidario, <a href="https://biobiosolidario.cl/">sitio web</a>.</li>
+      <li id="n6">Hogar de Cristo, <a href="https://www.hogardecristo.cl/noticias/voluntades-que-mueven-historias-de-solidaridad-con-mayuscula/">Voluntades que mueven</a>. La organización se llama A Puro Corazón.</li>
+      <li id="n7">Mujer Impacta, <a href="https://www.mujerimpacta.cl/celia-ramirez-y-su-comedor-solidario-debemos-mirar-mas-alla-de-nuestras-propias-narices/">Celia Ramírez y su comedor solidario</a> (2023). La fundación se llama Tu Vejez con Dignidad y Cariño.</li>
+      <li id="n8">El Cucharón Solidario, <a href="https://elcucharonsolidario.cl/">quiénes somos</a>. Reparte cenas en La Florida, Peñalolén y La Granja. El sitio tiene teléfono y correo.</li>
+      <li id="n9">Hogar de Cristo, <a href="https://www.hogardecristo.cl/entrevistas/nelson-alvarado-y-el-comedor-esperanza-el-chef-de-los-pobres/">Nelson Alvarado y el Comedor Esperanza</a>. Antes de ir, pregunta si sigue abierto.</li>
+      <li id="n10">Portal Prensa Salud, <a href="https://portalprensasalud.cl/2026/01/20/los-errores-que-no-podemos-cometer-al-donar-alimentos/">Los errores que no podemos cometer al donar alimentos</a> (20 de enero de 2026). La especialista habla de emergencias con altas temperaturas.</li>
+      <li id="n11">Diario Concepción, <a href="https://www.diarioconcepcion.cl/ciudad/2020/08/26/salud-capacita-a-comedores-sociales-en-seguridad-alimentaria.html">Salud capacita a comedores sociales en seguridad alimentaria</a> (26 de agosto de 2020).</li>
+      <li id="n12">Woodhead, C. y otros, <a href="https://doi.org/10.1192/bjp.bp.117.202713">«Impact of co-located welfare advice in healthcare settings: prospective quasi-experimental controlled study»</a>, <i>British Journal of Psychiatry</i> (2017). Ocho centros con asesoría y nueve sin ella, en el norte de Londres y sus alrededores.</li>
+      <li id="n13">Bousfield, J. y otros, <a href="https://www.rand.org/pubs/research_reports/RRA839-1.html"><i>Workplace financial wellbeing interventions for young workers</i></a>, RAND (2021). Encuestas a trabajadores del Reino Unido y de Asia. Muestra asociación.</li>
+      <li id="n14">Superir, <a href="https://www.superir.gob.cl/colaboradores-de-agrosuper-se-informaron-sobre-procedimiento-para-renegociar-deudas/">Colaboradores de Agrosuper se informaron sobre procedimiento para renegociar deudas</a> (18 de mayo de 2026).</li>
+      <li id="n15">Superir, <a href="https://www.superir.gob.cl/superir-y-municipalidad-de-renca-coordinan-atencion-para-trabajadores-endeudados/">Superir y Municipalidad de Renca coordinan atención para trabajadores endeudados</a> (27 de octubre de 2026).</li>
+      <li id="n16">Superir, <a href="https://www.superir.gob.cl/superir-dicta-charla-a-trabajadoras-de-junji-sobre-como-renegociar-deudas-de-forma-gratuita-y-sin-abogados/">Superir dicta charla a trabajadoras de Junji</a> (29 de septiembre de 2026).</li>
+      <li id="n17">ChileAtiende, <a href="https://www.chileatiende.gob.cl/fichas/2614-informe-de-deudas">Informe de deudas del sistema financiero</a>. Se pide con ClaveÚnica o en una oficina. Incluye solo las instituciones que supervisa la Comisión para el Mercado Financiero.</li>
+      <li id="n18">ChileAtiende, <a href="https://www.chileatiende.gob.cl/fichas/37401-renegociacion-de-las-deudas-de-una-persona">Renegociación de las deudas de una persona</a>. La ficha indica los requisitos y los documentos.</li>
+      <li id="n19">El Desconcierto, <a href="https://eldesconcierto.cl/2025/11/12/estudio-grafica-las-dificultades-economicas-de-los-chilenos-casi-la-mitad-de-los-hogares-no-llega-a-fin-de-mes">Casi la mitad de los hogares no llega a fin de mes</a> (12 de noviembre de 2025). Encuesta de Ipsos a 1.000 personas. Sin ingresos al día 20: 31%.</li>
+      <li id="n20">Ministerio de Desarrollo Social y Familia, <a href="https://observatorio.ministeriodesarrollosocial.gob.cl/storage/docs/casen/2024/Estimaciones_Inseguridad_Alimentaria_Casen_2024.xlsx">estimaciones de inseguridad alimentaria, Casen 2024</a>. Inseguridad alimentaria moderada o severa: 16,3% de 7.143.171 hogares.</li>
+      <li id="n21">Ministerio de Desarrollo Social y Familia, <a href="https://observatorio.ministeriodesarrollosocial.gob.cl/storage/docs/casen/2024/Estimaciones_Inseguridad_Alimentaria_Casen_2024.xlsx">estimaciones de inseguridad alimentaria, Casen 2024</a>. Inseguridad severa: 3,5% de los hogares, igual que en 2022.</li>
+      <li id="n22">Observatorio Niñez, <a href="https://www.observatorioninez.org/temasejes/inseguridad-alimentaria">Inseguridad alimentaria</a>, con datos de Casen 2024. La página define cada nivel: la inseguridad severa es tener hambre y no comer, o pasar un día entero sin comer, por falta de recursos.</li>
+      <li id="n23">Banco Mundial, <a href="https://data.worldbank.org/indicator/SN.ITK.MSFI.ZS?locations=CL-ZJ-1W">inseguridad alimentaria moderada o severa en la población</a>, con datos de la FAO. Año 2024: Chile, 16%; América Latina y el Caribe, 25,2%; mundo, 28,0%. Mide personas, y Casen mide hogares.</li>
+      <li id="n24">Banco Mundial, <a href="https://data.worldbank.org/indicator/SN.ITK.MSFI.ZS?locations=CL">inseguridad alimentaria moderada o severa en Chile</a>, con datos de la FAO. Año 2015: 10,8%.</li>
+      <li id="n25">Ministerio de Desarrollo Social y Familia, <a href="https://observatorio.ministeriodesarrollosocial.gob.cl/storage/docs/casen/2024/Estimaciones_Inseguridad_Alimentaria_Casen_2024.xlsx">estimaciones de inseguridad alimentaria, Casen 2024</a>. Hogares en pobreza, 33,0%; fuera de la pobreza, 12,9%.</li>
+      <li id="n26">Ministerio de Desarrollo Social y Familia, <a href="https://observatorio.ministeriodesarrollosocial.gob.cl/storage/docs/casen/2024/Estimaciones_Inseguridad_Alimentaria_Casen_2024.xlsx">estimaciones de inseguridad alimentaria, Casen 2024</a>. Según la situación de quien encabeza el hogar: desempleado, 32,6%; con empleo, 15,2%; fuera del mercado laboral, 16,9%.</li>
+      <li id="n27">Instituto Nacional de Estadísticas, <a href="https://www.ine.gob.cl/docs/default-source/encuesta-de-presupuestos-familiares/publicaciones-y-anuarios/ix-epf-(octubre-2021---septiembre-2022)/sintesis-de-resultados-ix-epf.pdf">síntesis de la IX Encuesta de Presupuestos Familiares</a> (2021-2022). Capitales regionales. El 20% de hogares con menos ingresos, 31,6%; el 20% con más, 13,3%.</li>
+      <li id="n28">Observatorio Niñez, <a href="https://www.observatorioninez.org/temasejes/inseguridad-alimentaria">Inseguridad alimentaria</a>, con datos de Casen 2024. Inseguridad moderada o severa.</li>
+      <li id="n29">Observatorio Niñez, <a href="https://www.observatorioninez.org/temasejes/inseguridad-alimentaria">Inseguridad alimentaria</a>, con datos de Casen 2024. Resume estudios que muestran asociación con la salud, la asistencia y el rendimiento escolar.</li>
+      <li id="n30">INTA, Universidad de Chile, <a href="https://inta.uchile.cl/dam/jcr:c80b7a79-5fe9-48c8-89e8-303e59be6841/Informe%20Final%20-%20Resultados%20ESSALCAVI%202024.pdf">informe final de la encuesta ESSALCAVI</a> (2024). Personas de 65 años o más. Inseguridad moderada o severa, 15,9%.</li>
+      <li id="n31">INTA, Universidad de Chile, <a href="https://inta.uchile.cl/dam/jcr:c80b7a79-5fe9-48c8-89e8-303e59be6841/Informe%20Final%20-%20Resultados%20ESSALCAVI%202024.pdf">informe final de la encuesta ESSALCAVI</a> (2024). Lo resume también <a href="https://www.cooperativaciencia.cl/salud/2024/11/22/una-de-cada-seis-personas-mayores-sufre-inseguridad-alimentaria-en-chile/">Cooperativa Ciencia</a>.</li>
+      <li id="n32">Ministerio de Desarrollo Social y Familia, <a href="https://observatorio.ministeriodesarrollosocial.gob.cl/storage/docs/casen/2024/Estimaciones_Inseguridad_Alimentaria_Casen_2024.xlsx">estimaciones de inseguridad alimentaria, Casen 2024</a>. En 2022 fue 18,9%.</li>
+      <li id="n33">Hogar de Cristo, <a href="https://www.hogardecristo.cl/noticias/comedor-solidario-puente-cancha-donde-nada-se-niega-y-todo-se-da/">Comedor solidario Puente Cancha</a>. Reportaje hecho durante la pandemia. En 2022 seguía funcionando, según <a href="https://www.elmostrador.cl/braga/2022/12/13/gladys-videla-la-voluntaria-que-lleva-mas-de-20-anos-ayudando-a-personas-en-situacion-de-calle-en-vina-del-mar/">El Mostrador</a>.</li>
+      <li id="n34">Chilevisión, <a href="https://www.chilevision.cl/noticias/reportajes/cronicas/herencia-del-fray-andresito-el-comedor-que-alimenta-diaramente-a-mas-de-150-personas-en-situacion-de-calle">Herencia del Fray Andresito</a> (6 de agosto de 2019).</li>
+      <li id="n35">El Desconcierto, <a href="https://eldesconcierto.cl/2026/03/19/red-de-alimentos-enfrenta-el-hambre-en-chile-en-15-anos-han-rescatado-y-distribuido-mas-100-millones-de-kilos">Red de Alimentos: en 15 años han rescatado más de 100 millones de kilos</a> (19 de marzo de 2026). Las cifras son de la propia organización, que también calcula las emisiones evitadas.</li>
+      <li id="n36">G5noticias, <a href="https://g5noticias.cl/2026/06/10/espacios-de-solidaridad-red-de-alimentos-abre-nueva-despensa-social-en-la-florida-en-apoyo-de-2-500-adultos-mayores/">Red de Alimentos abre nueva despensa social en La Florida</a> (10 de junio de 2026).</li>
+      <li id="n37">Banco de Alimentos Biobío Solidario, <a href="https://biobiosolidario.cl/como-operamos/">cómo operamos</a>.</li>
+      <li id="n38">Rimisp, <a href="https://www.rimisp.org/wp-content/uploads/2022/10/Documento_en_proceso-Ollas-Comunes-Iniciativas-Respuesta-Comunitaria-Hambre-Santiago-Chile-Contexto-Pandemia-COVID-19.pdf"><i>Ollas comunes: iniciativas de respuesta comunitaria ante el hambre</i></a> (2022). El capítulo histórico distingue las ollas de las huelgas de comienzos del siglo XX, las de los campamentos desde los años cuarenta y las de la crisis de los ochenta.</li>
+      <li id="n39">Rimisp, <a href="https://www.rimisp.org/wp-content/uploads/2022/10/Documento_en_proceso-Ollas-Comunes-Iniciativas-Respuesta-Comunitaria-Hambre-Santiago-Chile-Contexto-Pandemia-COVID-19.pdf"><i>Ollas comunes: iniciativas de respuesta comunitaria ante el hambre</i></a> (2022). De las 40 ollas, 19 estaban activas y 21 inactivas al momento de la encuesta. El 95% contaba con el trabajo de sus integrantes.</li>
+      <li id="n40">San Vicente Comunica, <a href="https://www.sanvicentecomunica.cl/2026/07/durante-este-invierno-gobierno-regional-financiara-56-ollas-comunes-y-comedores-parroquiales-en-11-comunas-de-la-region/">56 ollas comunes y comedores parroquiales en 11 comunas de la región</a> (julio de 2026). Incluye el testimonio de la encargada de la olla.</li>
+      <li id="n41">Banco Central de Chile, <a href="https://retailfinanciero.org/wp-content/uploads/2025/10/Documento-de-Resultados-EFH-2024.pdf"><i>Encuesta Financiera de Hogares 2024, documento de resultados</i></a> (2025). Con alguna deuda, 51,4%; con deuda de consumo, 39,0%; con deuda hipotecaria, 16,5%.</li>
+      <li id="n42">El Desconcierto, <a href="https://eldesconcierto.cl/2025/11/12/estudio-grafica-las-dificultades-economicas-de-los-chilenos-casi-la-mitad-de-los-hogares-no-llega-a-fin-de-mes">Casi la mitad de los hogares no llega a fin de mes</a> (12 de noviembre de 2025). Encuesta de Ipsos a 1.000 personas. Tarjeta o línea de crédito, 41%; ayuda de familiares o amigos, 36%; elegir qué cuenta no pagar, 32%. Se podía responder más de una opción.</li>
+      <li id="n43">G5noticias, <a href="https://g5noticias.cl/2026/12/22/tasa-de-morosidad-se-mantiene-en-256-una-de-cada-cuatro-personas-registra-compromisos-de-pago-pendientes-en-chile/">Tasa de morosidad se mantiene en 25,6%</a> (22 de diciembre de 2026). Informe de la Universidad San Sebastián y Equifax. Son 4.064.030 personas. El 74,5% lleva al menos doce meses seguidos con pagos atrasados.</li>
+      <li id="n44">G5noticias, <a href="https://g5noticias.cl/2026/12/22/tasa-de-morosidad-se-mantiene-en-256-una-de-cada-cuatro-personas-registra-compromisos-de-pago-pendientes-en-chile/">Tasa de morosidad se mantiene en 25,6%</a> (22 de diciembre de 2026). Informe de la Universidad San Sebastián y Equifax. De 30 a 44 años, 35,1%.</li>
+      <li id="n45">G5noticias, <a href="https://g5noticias.cl/2026/12/22/tasa-de-morosidad-se-mantiene-en-256-una-de-cada-cuatro-personas-registra-compromisos-de-pago-pendientes-en-chile/">Tasa de morosidad se mantiene en 25,6%</a> (22 de diciembre de 2026). Informe de la Universidad San Sebastián y Equifax. Grupo socioeconómico E, 46,6%; grupo D, 35,3%.</li>
+      <li id="n46">Banco Central de Chile, <a href="https://retailfinanciero.org/wp-content/uploads/2025/10/Documento-de-Resultados-EFH-2024.pdf"><i>Encuesta Financiera de Hogares 2024, documento de resultados</i></a> (2025). Capítulos sobre otras deudas no hipotecarias y motivos de endeudamiento. Incluyen préstamos de parientes, de prestamistas y el fiado.</li>
+      <li id="n47">G5noticias, <a href="https://g5noticias.cl/2026/10/11/deudas-que-enferman-personas-con-endeudamiento-complicado-tienen-cinco-veces-mas-sintomas-depresivos/">nota sobre el Estudio de Bienestar Laboral de la ACHS y el Centro UC de Encuestas</a> (11 de octubre de 2026). Síntomas depresivos: 31,5% contra 5,9%.</li>
+      <li id="n48">G5noticias, <a href="https://g5noticias.cl/2026/10/11/deudas-que-enferman-personas-con-endeudamiento-complicado-tienen-cinco-veces-mas-sintomas-depresivos/">nota sobre el Estudio de Bienestar Laboral de la ACHS y el Centro UC de Encuestas</a> (11 de octubre de 2026). Insomnio moderado o severo: 20,8% contra 6,6%.</li>
+      <li id="n49">ChileAtiende, <a href="https://www.chileatiende.gob.cl/fichas/37401-renegociacion-de-las-deudas-de-una-persona">Renegociación de las deudas de una persona</a>. Se necesitan dos o más deudas con más de 90 días de atraso que sumen un mínimo fijado por ley.</li>
+      <li id="n50">La Tercera, <a href="https://www.latercera.com/pulso/noticia/personas-en-renegociacion-casi-se-duplican-al-cierre-de-noviembre-y-quiebras-personales-alcanzan-nuevo-maximo/">Personas en renegociación casi se duplican al cierre de noviembre</a> (2026). El alza fue de 92,9%.</li>
+      <li id="n51">Publimetro, <a href="https://www.publimetro.cl/noticias/2026/12/04/renegociaciones-de-deudas-aumentan-124-en-chile-tener-empleo-no-evita-el-sobreendeudamiento/">Tener empleo no evita el sobreendeudamiento</a> (4 de diciembre de 2026). Con datos de la Superir.</li>
+      <li id="n52">Superir, <a href="https://www.superir.gob.cl/las-renegociaciones-de-personas-marcan-maximo-historico-en-el-primer-trimestre-de-2026/">Las renegociaciones de personas marcan máximo histórico en el primer trimestre de 2026</a>.</li>
+      <li id="n53">Radio Agricultura, <a href="https://www.radioagricultura.cl/noticias/nacional/agenda-agricola-red-de-alimentos-advierte-sobre-hambre-en-chile-y-llama-a-mision-pais_20260523/">entrevista a María José Vergara</a> (23 de mayo de 2026). Es gerente de Gestión Social de la organización.</li>
+      <li id="n54">The Clinic, <a href="https://www.theclinic.cl/2026/05/31/la-verguenza-y-el-miedo-al-juicio-social-hacen-que-las-personas-oculten-su-realidad-un-42-de-los-endeudados-prefiere-no-revelar-el-monto-real-de-sus-deudas/">nota sobre la encuesta de DefensaDeudores</a> (31 de mayo de 2026). La hizo una empresa que asesora a deudores. Evitan decir el monto, 42,3%.</li>
+      <li id="n55">The Clinic, <a href="https://www.theclinic.cl/2026/05/31/la-verguenza-y-el-miedo-al-juicio-social-hacen-que-las-personas-oculten-su-realidad-un-42-de-los-endeudados-prefiere-no-revelar-el-monto-real-de-sus-deudas/">nota sobre la encuesta de DefensaDeudores</a> (31 de mayo de 2026). Temor a perder bienes, 17,9%; vergüenza, 14,1%.</li>
+      <li id="n56">Inglis, G. y otros, <a href="https://doi.org/10.1002/casp.2677">«Poverty stigma, mental health, and well-being: a rapid review»</a>, <i>Journal of Community & Applied Social Psychology</i> (2022). Reúne estudios de encuestas y entrevistas. Muestra asociación.</li>
       <li id="n57">Thomas, K. y otros, <a href="https://doi.org/10.1093/geronb/gbv111">«More than a meal?»</a> (2015). Los participantes estaban en lista de espera. Se midió al inicio y a las quince semanas.</li>
       <li id="n58">An, R. y otros, <a href="https://doi.org/10.1017/S1368980019000144">«A systematic review of food pantry-based interventions in the USA»</a>, <i>Public Health Nutrition</i> (2019). Catorce artículos sobre doce programas.</li>
       <li id="n59">Williams Sites, K. y Zhang, L., <a href="https://doi.org/10.1093/nutrit/nuag002">«Addressing food insecurity in the United States: a systematic review of interventions from randomized controlled trials»</a>, <i>Nutrition Reviews</i> (2026).</li>
@@ -399,75 +268,10 @@ blockquote footer{font:500 14px/1.45 var(--f-ui); color:var(--gris)}
       <li id="n69">Wainwright, D. y otros, <a href="https://doi.org/10.1332/204080518X15428930047072">«Why do people use food banks? A qualitative study of food bank users in an English city»</a>, <i>Voluntary Sector Review</i> (2018). Entrevistas a 25 personas en Bristol.</li>
       <li id="n70">The Clinic, <a href="https://www.theclinic.cl/2026/05/31/la-verguenza-y-el-miedo-al-juicio-social-hacen-que-las-personas-oculten-su-realidad-un-42-de-los-endeudados-prefiere-no-revelar-el-monto-real-de-sus-deudas/">nota sobre la encuesta de DefensaDeudores</a> (31 de mayo de 2026). DefensaDeudores es una empresa que cobra por asesorar.</li>
     </ol>
-  </section>
-</div>
+</details></section>
 </main>
 
-
-<style id="guia-css">
-.guia{position:fixed; z-index:20; font-family:var(--f-ui); opacity:0; pointer-events:none; transition:opacity .2s}
-.guia.ver{opacity:1; pointer-events:auto}
-.guia ol{list-style:none; margin:0; padding:0}
-.guia a{display:flex; gap:10px; align-items:baseline; text-decoration:none; color:var(--gris); font:500 14px/1.3 var(--f-ui); padding:7px 0 7px 14px; border-left:3px solid var(--linea)}
-.guia a b{font:400 16px/1 'Anton',Impact,sans-serif; color:inherit; min-width:.8em}
-.guia a:hover{color:var(--negro)}
-.guia a.activo{color:var(--negro); font-weight:700; border-left-color:var(--coral)}
-.guia a.activo b{color:var(--coral)}
-.guia .g-tit{font:italic 400 15px/1.2 var(--f-texto); color:var(--gris); margin:0 0 10px}
-.guia-fila{display:none}
-@media (min-width:1180px){
-  .guia{top:110px; left:max(24px, calc(50% - 340px - 250px)); width:210px; background:var(--crema); padding:16px 16px 12px; border:1px solid var(--linea)}
-}
-@media (max-width:1179px){
-  .guia{top:var(--guia-top,0px); left:0; right:0; background:var(--crema); border-bottom:1px solid var(--linea); box-shadow:0 2px 10px rgba(0,0,0,.06)}
-  .guia .g-tit{display:none}
-  .cab{padding-top:calc(clamp(48px,7vw,96px) + 52px)}
-  .guia-fila{display:flex; align-items:center; gap:4px; padding:0 8px 0 18px; height:52px}
-  .guia-btn{display:flex; align-items:center; gap:10px; flex:1; min-width:0; background:none; border:0; padding:0; font:700 15px/1.2 var(--f-ui); color:var(--negro); text-align:left; cursor:pointer}
-  .guia-btn b{font:400 20px/1 'Anton',Impact,sans-serif; color:var(--coral)}
-  .guia-btn span{overflow:hidden; text-overflow:ellipsis; white-space:nowrap}
-  .guia-btn i{font-style:normal; color:var(--gris); margin-left:auto; transition:transform .2s}
-  .guia.abierta .guia-btn i{transform:rotate(180deg)}
-  .guia-flecha{flex:none; width:40px; height:40px; border:0; background:none; font:700 20px/1 var(--f-ui); color:var(--negro); cursor:pointer}
-  .guia-flecha:disabled{color:var(--linea); cursor:default}
-  .guia ol{display:none; padding:4px 18px 14px}
-  .guia.abierta ol{display:block}
-}
-.parte{scroll-margin-top:72px}
-@media (prefers-reduced-motion:reduce){.guia{transition:none}}
-</style>
-<script>
-(function(){
-  var links=[].slice.call(document.querySelectorAll('.indice ol a'));
-  if(!links.length) return;
-  var items=links.map(function(a,i){return {id:a.getAttribute('href').slice(1), txt:a.textContent, n:i+1}});
-  var nav=document.createElement('nav'); nav.className='guia'; nav.setAttribute('aria-label','Capítulos de este desafío');
-  nav.innerHTML='<div class="guia-fila"><button class="guia-flecha" data-d="-1" aria-label="Capítulo anterior">‹</button><button class="guia-btn" aria-expanded="false"><b></b><span></span><i>▾</i></button><button class="guia-flecha" data-d="1" aria-label="Capítulo siguiente">›</button></div><p class="g-tit">En este desafío</p><ol>'+
-    items.map(function(it){return '<li><a href="#'+it.id+'"><b>'+it.n+'</b>'+it.txt+'</a></li>'}).join('')+'</ol>';
-  document.body.appendChild(nav);
-  var as=[].slice.call(nav.querySelectorAll('ol a')), btn=nav.querySelector('.guia-btn'), actual=0;
-  function ir(i){var el=document.getElementById(items[i].id); if(el) el.scrollIntoView({behavior: matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'}); nav.classList.remove('abierta'); btn.setAttribute('aria-expanded','false');}
-  as.forEach(function(a,i){a.addEventListener('click',function(e){e.preventDefault(); ir(i);})});
-  btn.addEventListener('click',function(){var ab=nav.classList.toggle('abierta'); btn.setAttribute('aria-expanded',ab)});
-  [].forEach.call(nav.querySelectorAll('.guia-flecha'),function(f){f.addEventListener('click',function(){var j=actual+ +f.dataset.d; if(j>=0&&j<items.length) ir(j);})});
-  var indice=document.querySelector('.indice');
-  function marcar(){
-    var y=innerHeight*0.3, k=0;
-    items.forEach(function(it,i){var el=document.getElementById(it.id); if(el && el.getBoundingClientRect().top<=y) k=i;});
-    actual=k;
-    as.forEach(function(a,i){a.classList.toggle('activo',i===k); if(i===k) a.setAttribute('aria-current','true'); else a.removeAttribute('aria-current');});
-    btn.querySelector('b').textContent=items[k].n; btn.querySelector('span').textContent=items[k].txt;
-    var fl=nav.querySelectorAll('.guia-flecha'); fl[0].disabled=k===0; fl[1].disabled=k===items.length-1;
-    var r=indice.getBoundingClientRect(); var notas=document.getElementById('notas');
-    var fin=notas && notas.getBoundingClientRect().top<innerHeight*0.5;
-    var mg=document.querySelector('.migas'); nav.style.setProperty('--guia-top', (mg ? Math.max(0, Math.round(mg.getBoundingClientRect().bottom)) : 0)+'px');
-    var movil=matchMedia('(max-width:1179px)').matches; /* en móvil la barra se ve desde el inicio */
-    nav.classList.toggle('ver', (movil || r.bottom<0) && !fin);
-    if(!nav.classList.contains('ver')) nav.classList.remove('abierta');
-  }
-  addEventListener('scroll',marcar,{passive:true}); addEventListener('resize',marcar); marcar();
-})();
-</script>
+<script src="../js/desafio.js?v=1"></script>
 <script src="../js/datos/areas.js?v=46"></script>
 <script src="../js/menu.js?v=5" data-base="../"></script>
 </body>

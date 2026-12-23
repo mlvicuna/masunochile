@@ -7,265 +7,62 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@500;600;700;800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
-<style>
-:root{--coral:#F0503A; --oscuro:#123F2B; --negro:#151515; --crema:#FBF6EC; --lila:#B8A4F2; --helecho:#70B865; --gris:#5b5750; --coral-txt:#B8321D; --linea:#e4dccb;
-  --f-ui:'Archivo',system-ui,sans-serif; --f-texto:'Source Serif 4',Georgia,serif}
-*{box-sizing:border-box}
-body{margin:0; background:var(--crema); color:var(--negro); font:400 20px/1.65 var(--f-texto); -webkit-font-smoothing:antialiased}
-a{color:inherit}
-.barra{display:flex; align-items:center; justify-content:space-between; padding:18px clamp(20px,4vw,48px); border-bottom:1px solid var(--linea)}
-.marca{font:400 24px/1 'Anton',sans-serif; color:var(--coral); letter-spacing:.02em; text-transform:uppercase; text-decoration:none}
-.nav{display:flex; gap:24px; font:600 15px/1 var(--f-ui)}
-.nav a{text-decoration:none}
-.col{max-width:680px; margin:0 auto; padding:0 22px}
-.cab{padding-top:clamp(48px,7vw,96px); padding-bottom:36px}
-.ruta{font:600 14px/1.4 var(--f-ui); color:var(--gris); margin:0 0 22px}
-.ruta a{text-decoration:none; color:var(--oscuro)}
-h1{font:800 clamp(38px,5.2vw,60px)/1.05 var(--f-ui); letter-spacing:-.025em; margin:0 0 26px; text-wrap:balance}
-.ir{margin:4px 0 14px}
-.ir a{display:inline-flex; align-items:center; gap:18px; padding:10px 10px 10px 24px; background:var(--coral); color:var(--negro); border-radius:999px; text-decoration:none; transition:transform .25s cubic-bezier(.16,1,.3,1), background .2s}
-.ir-txt{display:flex; flex-direction:column; line-height:1.15}
-.ir-txt em{font:italic 400 17px/1.15 var(--f-texto)}
-.ir-txt b{font:800 19px/1.15 var(--f-ui); letter-spacing:-.01em}
-.ir-flecha{display:grid; place-items:center; width:46px; height:46px; border-radius:50%; background:var(--negro); color:#fff; flex:none; transition:transform .25s cubic-bezier(.16,1,.3,1)}
-.ir-flecha svg{width:20px; height:20px; fill:none; stroke:currentColor; stroke-width:2.2; stroke-linecap:round; stroke-linejoin:round}
-.ir a:hover{transform:translateY(-2px); background:#F26A55}
-.ir a:hover .ir-flecha{transform:translateY(3px)}
-.ir a:focus-visible{outline:3px solid var(--negro); outline-offset:3px}
-@media (prefers-reduced-motion:reduce){.ir a,.ir-flecha{transition:none}}
-.entrada{font:400 clamp(21px,2vw,24px)/1.5 var(--f-texto); color:#2b2824; margin:0 0 28px}
-.meta{font:500 14px/1.5 var(--f-ui); color:var(--gris); margin:0; padding-top:18px; border-top:1px solid var(--linea)}
-figure.foto{margin:0 auto 12px; max-width:1100px; padding:0 22px}
-figure.foto img{width:100%; aspect-ratio:16/8; object-fit:cover; display:block}
-figure.foto figcaption{font:500 14px/1.5 var(--f-ui); color:var(--gris); margin-top:10px}
-.indice{margin:56px 0 8px; padding:22px 0; border-top:2px solid var(--negro); border-bottom:1px solid var(--linea); font:600 16px/1.5 var(--f-ui)}
-.indice p{margin:0 0 10px; font:italic 400 18px/1.2 var(--f-texto); color:var(--gris)}
-.indice ol{margin:0; padding-left:22px}
-.indice a{text-decoration:none}
-.indice a:hover{text-decoration:underline}
-section.parte{padding-top:64px}
-h2{font:700 clamp(27px,3vw,34px)/1.15 var(--f-ui); letter-spacing:-.02em; margin:0 0 22px; text-wrap:balance}
-h2:has(.n){display:flex; align-items:center; gap:.42em; font-size:clamp(30px,3.6vw,42px); line-height:1.08}
-h2 .n{flex:none; font:400 1.5em/1 'Anton',Impact,sans-serif; color:var(--coral); letter-spacing:0; padding-right:.36em; border-right:3px solid currentColor}
-h3{font:700 21px/1.3 var(--f-ui); letter-spacing:-.01em; margin:40px 0 10px}
-p{margin:0 0 22px}
-sup a{font:700 12px/1 var(--f-ui); color:var(--coral-txt); text-decoration:none; padding:0 1px}
-.grafico{margin:34px 0 34px; padding:24px 0; border-top:1px solid var(--linea); border-bottom:1px solid var(--linea)}
-.grafico h3{font:700 16px/1.35 var(--f-ui); margin:0 0 18px}
-.barras{display:grid; grid-template-columns:repeat(4,1fr); gap:18px; align-items:end; height:210px}
-.barras div{display:flex; flex-direction:column; justify-content:flex-end; height:calc(100% - 78px)}
-.barras span{display:block; flex:none; background:var(--coral); opacity:.45}
-.barras div:last-child span{opacity:1}
-.barras.tres{grid-template-columns:repeat(3,1fr); max-width:560px}
-.barras.dos{grid-template-columns:repeat(2,1fr); max-width:460px}
-.barras b{font:700 26px/1 var(--f-ui); margin-bottom:8px}
-.barras i{font:500 14px/1.25 var(--f-ui); font-style:normal; color:var(--gris); margin-top:8px; height:2.5em; flex:none}
-.grafico small{display:block; font:500 13px/1.45 var(--f-ui); color:var(--gris); margin-top:16px}
-blockquote{margin:40px 0; padding:0 0 0 24px; border-left:3px solid var(--coral)}
-blockquote p{font:400 italic 24px/1.45 var(--f-texto); margin:0 0 12px}
-blockquote footer{font:500 14px/1.45 var(--f-ui); color:var(--gris)}
-.tuyo{background:var(--oscuro); color:#fff; margin-top:72px; padding:clamp(56px,7vw,88px) 0}
-.tuyo h2 .n{color:var(--helecho)}
-.tuyo p{color:#eef2ee}
-.tuyo blockquote{border-left-color:var(--helecho)}
-.tuyo blockquote p{color:#fff}
-.tuyo blockquote footer{color:#fff}
-.tuyo sup a{color:var(--helecho)}
-.preguntas{list-style:none; margin:40px 0 0; padding:0; border-top:1px solid rgba(255,255,255,.2)}
-.preguntas li{font:600 clamp(22px,2.4vw,27px)/1.35 var(--f-ui); letter-spacing:-.01em; padding:22px 0; border-bottom:1px solid rgba(255,255,255,.2)}
-.circulos{margin-top:8px}
-.circulos{position:relative}
-.circulos{--col:64px}
-.circulo{position:relative; display:grid; grid-template-columns:var(--col) 1fr; column-gap:22px; padding:0 0 40px}
-.circulo>*{grid-column:2}
-.circulo::before{content:""; grid-column:1; grid-row:1 / span 9; justify-self:center; align-self:start; margin-top:2px; width:var(--d,16px); height:var(--d,16px); border-radius:50%; border:2px solid var(--coral); background:var(--crema); position:relative; z-index:1}
-.circulo:not(:last-child)::after{content:""; position:absolute; left:calc(var(--col) / 2 - 1px); top:calc(var(--d,16px) + 4px); bottom:0; width:2px; background:var(--linea)}
-.circulo:nth-child(1){--d:14px}.circulo:nth-child(2){--d:22px}.circulo:nth-child(3){--d:30px}.circulo:nth-child(4){--d:38px}.circulo:nth-child(5){--d:46px}.circulo:nth-child(6){--d:54px}.circulo:nth-child(n+7){--d:60px}
-.circulo:last-child::before{background:var(--coral)}
-@media (max-width:600px){.circulos{--col:40px}.circulo{column-gap:12px}.circulo:nth-child(n+4){--d:34px}}
-.circulo .donde{font:italic 400 18px/1.2 var(--f-texto); color:var(--coral-txt); margin:0 0 6px}
-.circulo h3{margin:0 0 10px; font-size:24px}
-.circulo p:last-child{margin-bottom:0}
-.org{display:flex; gap:10px; flex-wrap:wrap; margin-top:16px}
-.org a{font:600 15px/1 var(--f-ui); border:1.5px solid var(--negro); border-radius:999px; padding:10px 16px; text-decoration:none}
-.nosabe{background:#f3ecdd; padding:30px 28px; margin-top:28px}
-.nosabe p:last-child{margin:0}
-.profundizar{margin-top:72px}
-.profundizar h3.sub{font:italic 400 22px/1.2 var(--f-texto); color:var(--negro); margin:44px 0 4px; padding-bottom:10px; border-bottom:1px solid var(--linea)}
-.recurso{padding:24px 0; border-bottom:1px solid var(--linea)}
-.recurso:first-of-type{border-top:2px solid var(--negro)}
-.recurso .tipo{font:600 14px/1.4 var(--f-ui); color:var(--gris); margin:0 0 6px}
-.recurso h3{font:700 20px/1.3 var(--f-ui); letter-spacing:-.01em; margin:0 0 4px}
-.recurso h3 a{text-decoration:none} .recurso h3 a:hover{text-decoration:underline}
-.recurso .autor{font:500 15px/1.4 var(--f-ui); margin:0 0 10px}
-.recurso p.r{font-size:18px; margin:0}
-.orgs{margin-top:20px; display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px}
-.orgs a{display:flex; flex-direction:column; gap:12px; padding:22px 22px 20px; background:#fff; border:1px solid var(--linea); border-top:3px solid var(--oscuro); text-decoration:none; color:inherit; transition:border-color .2s}
-.orgs img{width:48px; height:48px; border-radius:50%; background:#fff; border:1px solid var(--linea); padding:9px; flex:none}
-.orgs a>div{display:flex; flex-direction:column; flex:1}
-.orgs h3{font:700 19px/1.25 var(--f-ui); margin:0 0 6px}
-.orgs p{font-size:17px; line-height:1.45; margin:0 0 14px; flex:1}
-.orgs span{font:600 14px/1 var(--f-ui); color:var(--coral-txt)}
-.orgs a:hover{border-top-color:var(--coral)}
-.orgs a:hover h4{text-decoration:underline}
-.orgs a:focus-visible{outline:3px solid var(--coral); outline-offset:2px}
-@media (max-width:560px){.orgs{grid-template-columns:1fr}}
-.buscar-orgs{display:flex; align-items:center; justify-content:space-between; gap:18px; margin-top:16px; padding:22px 24px; background:var(--oscuro); color:#fff; text-decoration:none}
-.buscar-orgs b{display:block; font:700 20px/1.25 var(--f-ui); margin-bottom:4px}
-.buscar-orgs span{display:block; font:500 16px/1.4 var(--f-ui); color:#d9e6dc}
-.buscar-orgs i{font:700 26px/1 var(--f-ui); font-style:normal; flex:none}
-.buscar-orgs:hover b{text-decoration:underline}
-.buscar-orgs:focus-visible{outline:3px solid var(--coral); outline-offset:2px}
-
-.video{position:relative; aspect-ratio:16/9; background:#000; margin:0 0 16px}
-.video iframe{position:absolute; inset:0; width:100%; height:100%; border:0}
-.recurso.lectura{display:flex; gap:20px; align-items:flex-start}
-.mini{flex:none; width:120px; height:90px; object-fit:cover; border:1px solid var(--linea); background:#fff; display:block}
-.mini.tipo-txt{display:flex; flex-direction:column; justify-content:space-between; padding:10px; font:700 13px/1.2 var(--f-ui); color:#fff; text-decoration:none}
-.mini.tipo-txt small{font:600 11px/1.2 var(--f-ui); opacity:.85}
-@media (max-width:640px){.mini{width:88px; height:68px}}
-.ayuda{font:500 16px/1.5 var(--f-ui); border-top:2px solid var(--negro); padding-top:20px; margin-top:64px}
-.ayuda b{font-weight:700}
-.ayuda p{margin:0 0 8px}
-.notas{font:400 15px/1.55 var(--f-ui); color:#3a3631; margin-top:56px; padding:28px 0 96px; border-top:1px solid var(--linea)}
-.notas h2{font-size:20px; margin-bottom:16px}
-.notas ol{padding-left:22px; margin:0}
-.notas li{margin-bottom:8px}
-@media (max-width:640px){body{font-size:18px} .nav{gap:16px; font-size:14px} .nav .nb{display:none} .barra{flex-wrap:wrap; row-gap:12px} .nav{width:100%; justify-content:space-between} figure.foto{padding:0} figure.foto figcaption{padding:0 22px} .barras{height:180px; margin-bottom:40px}}
-
-.relacionados{margin:56px 0 0; padding:22px 0 18px; border-top:2px solid var(--negro)}
-.relacionados+.indice{margin-top:28px}
-.relacionados p{margin:0 0 10px; font:italic 400 18px/1.2 var(--f-texto); color:var(--gris)}
-.relacionados ul{list-style:none; margin:0; padding:0; columns:2; column-gap:28px}
-.relacionados li{font:600 16px/1.35 var(--f-ui); padding:5px 0; break-inside:avoid}
-.relacionados a{text-decoration:none}
-.relacionados a:hover{text-decoration:underline}
-.relacionados small{font:500 13px/1 var(--f-ui); color:var(--gris)}
-@media (max-width:560px){.relacionados ul{columns:1}}
-.migas{position:sticky; top:0; z-index:40; background:rgba(251,246,236,.95); -webkit-backdrop-filter:blur(10px); backdrop-filter:blur(10px); border-bottom:1px solid var(--linea); padding:11px clamp(20px,4vw,48px)}
-.migas ol{list-style:none; margin:0; padding:0; display:flex; align-items:center; gap:8px; font:600 14px/1.3 var(--f-ui); color:var(--gris); white-space:nowrap; overflow:hidden}
-.migas li{display:flex; align-items:center; gap:8px; min-width:0}
-.migas li:not([aria-current]){flex:none}
-.migas li+li::before{content:"›"; color:var(--coral); font-weight:700}
-.migas a{color:var(--gris); text-decoration:none}
-.migas a:hover{color:var(--negro); text-decoration:underline; text-underline-offset:3px}
-.migas [aria-current]{color:var(--negro); overflow:hidden; text-overflow:ellipsis}
-.migas [aria-current] span{overflow:hidden; text-overflow:ellipsis}
-.circulo{scroll-margin-top:64px}
-.nav a{white-space:nowrap}
-@media (max-width:760px){.nav{overflow-x:auto; scrollbar-width:none; gap:18px}.nav::-webkit-scrollbar{display:none}}
-.puerta{margin:30px 0 34px; padding:20px 22px; background:#f3ecdd; border-left:4px solid var(--coral)}
-.puerta p{font:500 17px/1.5 var(--f-ui); margin:0 0 10px}
-.puerta a{font:700 16px/1.3 var(--f-ui); color:var(--coral-txt); text-underline-offset:3px}
-.puerta a i{font-style:normal}
-.puerta a:hover{color:var(--negro)}
-.puerta a[data-prep] i::after{content:"  En preparación"; font:500 13px/1 var(--f-ui); color:var(--gris)}
-</style>
+<link rel="stylesheet" href="../css/desafio.css?v=4">
 </head>
-
 <body>
 <header class="barra"><a class="marca" href="../#/">Minga Social</a><nav class="nav"><a href="../#/temas">Causas</a><a href="../que-puedo-hacer.html">¿Qué puedo hacer?</a><a href="../#/noticias">Noticias</a><a href="../organizaciones.html">Organizaciones</a><a href="../#/minga">¿Qué es una minga?</a><a class="nb" href="../#/buscar">Buscar</a></nav></header>
-<nav class="migas" aria-label="Estás en"><ol><li><a href="../#/temas">Causas</a></li><li><a href="../#/area/educacion">Educación</a></li><li aria-current="page"><span>Leer y comprender</span></li></ol></nav>
-<main>
-<div class="col cab">
-  <h1>Leer y comprender</h1>
-  <p class="entrada">Un niño lee la página en voz alta sin equivocarse y, al terminar, no sabe contar qué pasó. En Chile, 27 de cada 100 niños de cuarto básico quedan en el nivel más bajo de lectura del Simce, y en segundo medio son casi la mitad. Y no se queda en el colegio: el 53% de los adultos chilenos tiene dificultades para entender un texto que pasa de unas pocas líneas, la proporción más alta entre los 31 países evaluados.</p>
-  <p class="entrada">Para ayudar no hace falta ser profesor. Leer seguido con un niño pequeño, conversando sobre el cuento, mejora su lenguaje, la base para entender lo que leerá después. Y en Chile, los niños de cuarto básico que tuvieron unos meses de tutoría con un voluntario dejaron menos el colegio en los años siguientes. Ese adulto puede ser su mamá, un abuelo, la vecina o alguien de tu trabajo. Puede empezar con un cuento esta noche, y otro mañana.</p>
-  <p class="ir"><a href="#p3"><span class="ir-txt"><em>Esto me importa.</em><b>¿Qué puedo hacer?</b></span><span class="ir-flecha" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 5v14M6 13l6 6 6-6"/></svg></span></a></p>
+
+<main class="dos-puertas" data-color="helecho">
+<div class="poster"><img src="https://images.unsplash.com/photo-1786293424429-c181dea1d5f3?w=1800&q=72&auto=format&fit=crop" style="object-position:50% 45%" alt="Una mujer mayor le muestra un libro ilustrado a un grupo de niños">
+  <div class="w">
+    <nav class="migas" aria-label="Estás en"><ol><li><a href="../#/temas">Causas</a></li><li><a href="../#/area/educacion">Educación</a></li><li aria-current="page"><span>Leer y comprender</span></li></ol></nav>
+    <h1>Leer y comprender</h1>
+  </div>
 </div>
-<figure class="foto"><img src="https://images.unsplash.com/photo-1786293424429-c181dea1d5f3?w=1800&q=72&auto=format&fit=crop" style="object-position:50% 45%" alt="Una mujer mayor le muestra un libro ilustrado a un grupo de niños"><figcaption>27 de cada 100 niños de cuarto básico quedan en el nivel más bajo de lectura del Simce.</figcaption></figure>
-<div class="col">
-  <nav class="relacionados" aria-label="Desafíos relacionados"><p>Desafíos relacionados</p><ul><li><a href="primera-infancia.html">Primera infancia y crianza</a></li><li><a href="convivencia-escolar.html">Vida escolar</a></li><li><a href="nivelacion.html">Nivelación de estudios</a></li><li><a href="pantallas.html">Pantallas y redes</a></li><li><a href="pobreza-infantil.html">Pobreza infantil</a></li><li><a href="neurodivergencias.html">Neurodivergencias</a></li></ul></nav>
-  <nav class="indice" aria-label="En este desafío"><p>En este desafío</p><ol>
-    <li><a href="#p1">Lo que está pasando</a></li>
-    <li><a href="#p2">Por qué también es asunto tuyo</a></li>
-    <li><a href="#p3">Cómo hacerse cargo</a></li>
-    <li><a href="#p7">Organizaciones que trabajan en esto</a></li>
-    <li><a href="#p4">Lo que muestra la evidencia</a></li>
-    <li><a href="#p5">Lo que todavía no sabemos</a></li>
-    <li><a href="#p6">Para profundizar</a></li>
-  </ol></nav>
-  <section class="parte" id="p1">
-    <h2><span class="n">1</span>Lo que está pasando</h2>
-    <p>Una niña de tercero básico lee en voz alta el cuento que le dio la profesora. No se salta ninguna palabra, hace las pausas en los puntos y termina rápido. Cuando la profesora le pregunta por qué el zorro se escondió, se queda callada y vuelve a mirar la página. Leyó todo, pero no entendió. Años después, la misma escena se repite con un contrato de arriendo, las indicaciones de un remedio o un correo del trabajo. Leer es dos cosas a la vez: reconocer las palabras y entender lo que dicen. Si falta una de las dos, no hay lectura.<sup><a href="#n1">1</a></sup></p>
-    <h3>Niños que leen pero no entienden lo que leen</h3>
-    <p>En el Simce de 2025, los niños de cuarto básico sacaron 276 puntos en lectura, casi lo mismo que el año anterior. El 27,0%, es decir, 27 de cada 100 niños, quedó en el nivel Insuficiente y menos de la mitad, el 47,5%, alcanzó el nivel Adecuado.<sup><a href="#n2">2</a></sup> En los cursos mayores la proporción sube: en octavo básico, el 42,3% queda en el nivel Insuficiente,<sup><a href="#n3">3</a></sup> y en segundo medio, el 48,0%, casi la mitad. Solo el 22,4% de los estudiantes de segundo medio alcanza el nivel Adecuado.<sup><a href="#n4">4</a></sup></p>
-    <div class="grafico" role="img" aria-label="Estudiantes en nivel Insuficiente en el Simce de lectura de 2025: cuarto básico, 27,0%; octavo básico, 42,3%; segundo medio, 48,0%">
-      <h3>Estudiantes en el nivel más bajo de lectura del Simce, 2025</h3>
-      <div class="barras">
-        <div><b>27,0%</b><span style="height:56.3%"></span><i>4° básico</i></div>
-        <div><b>42,3%</b><span style="height:88.1%"></span><i>8° básico</i></div>
-        <div><b>48,0%</b><span style="height:100%"></span><i>II medio</i></div>
-      </div>
-      <small>Agencia de Calidad de la Educación, resultados Simce 2025.<sup><a href="#n2">2</a></sup></small>
+
+<div class="w trio">
+  <div class="resumen">
+    <p class="entrada">Un niño lee la página en voz alta sin equivocarse y, al terminar, no sabe contar qué pasó. En Chile, 27 de cada 100 niños de cuarto básico quedan en el nivel más bajo de lectura del Simce, y en segundo medio son casi la mitad. Y no se queda en el colegio: el 53% de los adultos chilenos tiene dificultades para entender un texto que pasa de unas pocas líneas, la proporción más alta entre los 31 países evaluados.</p>
+    <p class="entrada">Para ayudar no hace falta ser profesor. Leer seguido con un niño pequeño, conversando sobre el cuento, mejora su lenguaje, la base para entender lo que leerá después. Y en Chile, los niños de cuarto básico que tuvieron unos meses de tutoría con un voluntario dejaron menos el colegio en los años siguientes. Ese adulto puede ser su mamá, un abuelo, la vecina o alguien de tu trabajo. Puede empezar con un cuento esta noche, y otro mañana.</p>
+    <p class="ir"><a href="#p3"><span class="ir-txt"><em>Esto me importa.</em><b>¿Qué puedo hacer?</b></span><span class="ir-flecha" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 5v14M6 13l6 6 6-6"/></svg></span></a></p>
+  </div>
+  <section class="parte tuyo" id="p2">
+    <h2>Por qué también es asunto tuyo</h2>
+    <div class="col">
+    <p>Un niño que lee sin entender no está fallando solo: nadie le mostró, a tiempo, que una historia se conversa, que una palabra nueva se pregunta y que un texto difícil se puede leer dos veces. Cuando crece, esa falta la paga en el colegio que deja, en el contrato que firma sin entender y en la receta que no sabe leer a su propio hijo. Y nos alcanza a todos, porque es alguien de nuestra familia, de nuestro trabajo o de nuestra calle. Lo que más ayuda ocurre en espacios comunes: el cuento antes de dormir que puede leer una abuela o un tío, la hora a la semana que un vecino le dedica a un niño que no logra leer, la biblioteca del barrio que solo vive si alguien la usa, el celular que un adulto deja a un lado para leer junto a otro. Nada de eso exige ser profesor.</p>
     </div>
-    <p>El problema se ve desde el principio. En una medición de 2023 en la Región Metropolitana, el 60% de los niños de segundo básico entendía lo que leía peor de lo esperado para fines de primero básico.<sup><a href="#n5">5</a></sup> En un estudio en escuelas públicas de Santiago, casi uno de cada cinco niños de segundo a sexto básico leía bien las palabras, pero entendía poco: es exactamente el niño que lee y no comprende.<sup><a href="#n6">6</a></sup> Desde 2026 existe una prueba nacional de fluidez y comprensión lectora en segundo básico.<sup><a href="#n7">7</a></sup></p>
-    <p>En la prueba internacional PISA de 2025, los estudiantes chilenos de 15 años sacaron 436 puntos en lectura, 12 menos que en 2022. El promedio de los países de la OCDE fue de 463. Chile tuvo el puntaje más alto de América Latina, pero la lectura cayó en casi todo el mundo, y la OCDE advierte que cada vez más jóvenes leen rápido y mal, y se pierden en los textos largos.<sup><a href="#n8">8</a></sup></p>
-    <p>La distancia entre colegios ricos y pobres se achicó en la básica. En cuarto básico, los colegios del grupo socioeconómico alto sacan 302 puntos y los del bajo, 259: una diferencia de 43 puntos, cuando en 2002 era de 76. La brecha bajó porque mejoraron los colegios más pobres. En segundo medio la historia es otra: la diferencia es de 60 puntos y se achicó porque cayeron los colegios de más recursos, mientras los más pobres siguen en 228 puntos, igual que en 2001.<sup><a href="#n4">4</a></sup> En la Región Metropolitana, el 73% de los niños de segundo básico de menos recursos lee peor de lo esperado, frente al 29% de los de más recursos.<sup><a href="#n5">5</a></sup></p>
-    <aside class="puerta"><p>Un niño que no entiende lo que lee se aburre, se frustra y se va quedando atrás en todas las materias. La vida escolar tiene sus propias respuestas.</p><a href="convivencia-escolar.html" data-desafio="convivencia-escolar">Ver Vida escolar <i aria-hidden="true">›</i></a></aside>
-    <h3>Adultos que no comprenden lo que leen</h3>
-    <p>En la encuesta de competencias de adultos de la OCDE de 2023, Chile sacó 218 puntos en comprensión lectora, frente a 260 del promedio de los países, y quedó último entre 31.<sup><a href="#n9">9</a></sup> El 53% de los adultos chilenos quedó en el nivel 1 o menos, frente al 26% del promedio, la proporción más alta de los países evaluados:<sup><a href="#n9">9</a></sup> entienden textos cortos y simples, pero se pierden cuando hay que relacionar ideas o comparar información. Uno de cada cuatro, el 25%, ni siquiera llega al nivel 1, y solo el 2% alcanza los niveles más altos.<sup><a href="#n10">10</a></sup> Entre 2015 y 2023 no hubo ningún cambio significativo.<sup><a href="#n11">11</a></sup></p>
-    <p>El problema no es solo de quienes estudiaron poco. Los chilenos con título universitario sacan en promedio 249 puntos, menos que el promedio de los adultos de los países de la OCDE que solo terminaron la enseñanza media, que es de 250.<sup><a href="#n11">11</a></sup></p>
-    <p>Tampoco se lee mucho. Según la encuesta nacional de comportamiento lector de 2024, el 34,8% de las personas de 15 años o más no leyó ningún libro en el último año.<sup><a href="#n12">12</a></sup> Entre quienes no leen, el 21,6% dice que no le gusta y el 12,9%, que no tiene tiempo. Solo el 0,7% dice que los libros son caros.<sup><a href="#n12">12</a></sup> Y la lectura propia va de la mano con la educación: lee al menos una vez a la semana el 52,8% de los adultos que solo tienen educación básica y el 89,6% de los que tienen educación superior.<sup><a href="#n13">13</a></sup></p>
-    <aside class="puerta"><p>Muchos adultos que tienen dificultades para leer no terminaron el colegio. Volver a estudiar de adulto es posible.</p><a href="nivelacion.html" data-desafio="nivelacion">Ver Nivelación de estudios <i aria-hidden="true">›</i></a></aside>
-    <h3>Leerles a los niños desde guaguas</h3>
-    <p>Entender lo que se lee empieza mucho antes de aprender las letras. El vocabulario y la capacidad de seguir una historia que un niño tiene a los cuatro años anticipan cómo comprenderá lo que lea años después.<sup><a href="#n14">14</a></sup> Y una de las formas más simples de darle ese lenguaje es leerle.</p>
-    <p>En 2024, en el 48,6% de los hogares urbanos con niños menores de 15 años alguien les leía en voz alta todos los días o varias veces a la semana; en el 24,9% no les leía nunca.<sup><a href="#n15">15</a></sup> En los hogares con niños de 0 a 4 años, les leía seguido el 57,8%.<sup><a href="#n16">16</a></sup> El Estado entrega libros: el programa Chile Crece Más regala un libro en los controles de salud y recomienda leer un cuento cada día.<sup><a href="#n17">17</a></sup></p>
-    <p>Aquí es donde más pesa la pobreza. En los hogares de nivel socioeconómico bajo, el 43,4% tiene menos de diez libros, frente al 12,0% en los de nivel alto.<sup><a href="#n16">16</a></sup> La lectura con los niños también es menos frecuente: en los hogares con niños de 0 a 4 años, les lee seguido el 49,6% de los de nivel bajo y el 72,2% de los de nivel alto. Pero eso también quiere decir que la mitad de las familias con menos recursos sí lee con sus hijos pequeños.<sup><a href="#n16">16</a></sup> La diferencia más grande la marca la educación de los adultos de la casa: les lee seguido el 39,9% de los hogares donde quien responde tiene solo educación básica, y el 65,6% de aquellos donde tiene educación superior.<sup><a href="#n16">16</a></sup></p>
-    <div class="grafico" role="img" aria-label="Hogares con menos de diez libros, en 2024, según su nivel socioeconómico: nivel bajo, 43,4%; nivel medio, 31,6%; nivel alto, 12,0%">
-      <h3>Hogares con menos de diez libros, según nivel socioeconómico</h3>
-      <div class="barras">
-        <div><b>43,4%</b><span style="height:100%"></span><i>Bajo</i></div>
-        <div><b>31,6%</b><span style="height:72.8%"></span><i>Medio</i></div>
-        <div><b>12,0%</b><span style="height:27.6%"></span><i>Alto</i></div>
-      </div>
-      <small>Encuesta Nacional de Participación Cultural y Comportamiento Lector 2024, zonas urbanas. Cálculo propio.<sup><a href="#n16">16</a></sup></small>
-    </div>
-    <aside class="puerta"><p>Leerle a un niño pequeño es parte de una crianza que también necesita juego, conversación y adultos tranquilos.</p><a href="primera-infancia.html" data-desafio="primera-infancia">Ver Primera infancia y crianza <i aria-hidden="true">›</i></a></aside>
-    <aside class="puerta"><p>En las casas con menos recursos hay menos libros y menos tiempo libre. La pobreza en la infancia tiene sus propias respuestas.</p><a href="pobreza-infantil.html" data-desafio="pobreza-infantil">Ver Pobreza infantil <i aria-hidden="true">›</i></a></aside>
-    <h3>Tutores y voluntarios de lectura</h3>
-    <p>Después de la pandemia, el Ministerio de Educación lanzó un Plan Nacional de Tutorías para que voluntarios y estudiantes de pedagogía reforzaran la lectura de niños de segundo a cuarto básico.<sup><a href="#n18">18</a></sup> En 2023 llegó a 21.129 alumnos, el 0,6% de la matrícula.<sup><a href="#n19">19</a></sup> Letra Libre ha conectado a 8.627 niños de 250 escuelas con tutores voluntarios que les enseñan a leer en línea, uno a uno.<sup><a href="#n20">20</a></sup> Conectado Aprendo forma cada año más de 2.500 parejas de tutor y alumno.<sup><a href="#n21">21</a></sup> Y Leer es Poderoso acompaña a niños durante el verano, con tutores que en algunas comunas son personas mayores.<sup><a href="#n22">22</a></sup></p>
-    <p>La idea no es nueva en Chile. En 2010, universitarios voluntarios del programa Servicio País hicieron tutorías de lectura en escuelas de Santiago y del Biobío, y su efecto se midió con un sorteo, como en un ensayo clínico.<sup><a href="#n23">23</a></sup></p>
-    <h3>Bibliotecas, clubes y lectura en el barrio</h3>
-    <p>Chile tiene 688 bibliotecas públicas, bibliomóviles y puntos de préstamo, presentes en 338 de las 346 comunas.<sup><a href="#n24">24</a></sup> Pero solo el 20,8% de las personas de 15 años o más fue a una biblioteca en el último año.<sup><a href="#n13">13</a></sup> También aquí hay diferencia: fue el 16,6% de las personas de nivel socioeconómico bajo y el 31,0% de las de nivel alto.<sup><a href="#n16">16</a></sup> Las bibliotecas públicas tenían 387.449 socios activos en 2024; apenas el 0,5% eran niños de 0 a 4 años.<sup><a href="#n24">24</a></sup> Para ellos existen las guaguatecas, espacios con cuentos, música y juegos para bebés y sus cuidadores: en 2025 se abrieron 44 nuevas.<sup><a href="#n25">25</a></sup></p>
-    <p>En las bibliotecas funcionan más de 270 clubes de lectura gratuitos, a los que van unas 2.700 personas cada año.<sup><a href="#n26">26</a></sup> Hay un curso gratuito en línea, de 30 horas, para aprender a dirigir uno, y ya lo han hecho más de 3.000 personas.<sup><a href="#n27">27</a></sup> Y la Biblioteca Pública Digital presta gratis más de 80.000 libros con el RUT: en 2024 hizo 439.752 préstamos.<sup><a href="#n28">28</a></sup><sup><a href="#n15">15</a></sup></p>
-    <h3>Pantallas y lectura</h3>
-    <p>Cada vez se leen más libros en pantalla. En 2024, el 42,9% de quienes leen libros lo hacía en formato digital, aunque el 81,8% seguía leyendo en papel.<sup><a href="#n12">12</a></sup> Entre 2017 y 2024, los lectores que leían solo en papel bajaron de 73,3% a 55,7%.<sup><a href="#n29">29</a></sup></p>
-    <p>En los adolescentes, la pantalla compite con la lectura. El 54,0% de los jóvenes de 14 a 18 años pasa tres horas o más al día en redes sociales y aplicaciones, y solo el 9,1% lee libros, revistas o cómics en un dispositivo durante ese tiempo.<sup><a href="#n30">30</a></sup> En PISA 2025, más del 40% de los estudiantes chilenos dijo que sus compañeros se distraen con aparatos digitales en la mayoría de las clases, frente al 28% en la OCDE.<sup><a href="#n8">8</a></sup></p>
-    <aside class="puerta"><p>Las pantallas no solo le quitan tiempo a la lectura: también cambian cómo leemos. Hay maneras de poner reglas en la casa sin pelear.</p><a href="pantallas.html" data-desafio="pantallas">Ver Pantallas y redes <i aria-hidden="true">›</i></a></aside>
   </section>
 </div>
-<section class="parte tuyo" id="p2">
-  <div class="col">
-    <h2><span class="n">2</span>Por qué también es asunto tuyo</h2>
-    <p>Un niño que lee sin entender no está fallando solo: nadie le mostró, a tiempo, que una historia se conversa, que una palabra nueva se pregunta y que un texto difícil se puede leer dos veces. Cuando crece, esa falta la paga en el colegio que deja, en el contrato que firma sin entender y en la receta que no sabe leer a su propio hijo. Y nos alcanza a todos, porque es alguien de nuestra familia, de nuestro trabajo o de nuestra calle. Lo que más ayuda ocurre en espacios comunes: el cuento antes de dormir que puede leer una abuela o un tío, la hora a la semana que un vecino le dedica a un niño que no logra leer, la biblioteca del barrio que solo vive si alguien la usa, el celular que un adulto deja a un lado para leer junto a otro. Nada de eso exige ser profesor.</p>
-  </div>
-</section>
-<div class="col">
-  <section class="parte" id="p3">
-    <h2><span class="n">3</span>Cómo hacerse cargo</h2>
-    <p>Lo más cercano está en tu casa: leer con los niños que tienes a tu cargo. Después viene salir de ella, y dedicar una hora o dos a la semana a ayudar a un niño que no logra leer. Lo que más compromiso pide es organizar a otros, en tu trabajo o en tu barrio, para que esa ayuda llegue a más niños y dure lo suficiente.</p>
+
+<nav class="puertas w" aria-label="Las dos partes de este desafío">
+  <a href="#p3"><b>Lo que puedes hacer tú</b><span>Tres acciones y las organizaciones que ya trabajan en esto. 5 minutos de lectura.</span></a>
+  <a href="#p1"><b>El desafío en profundidad</b><span>Lo que está pasando, la evidencia y dónde seguir leyendo. 12 minutos de lectura.</span></a>
+</nav>
+
+<div id="parte1">
+  <section class="parte w" id="p3">
+    <div class="cabeza"><h2>Cómo hacerse cargo</h2><div><p>Lo más cercano está en tu casa: leer con los niños que tienes a tu cargo. Después viene salir de ella, y dedicar una hora o dos a la semana a ayudar a un niño que no logra leer. Lo que más compromiso pide es organizar a otros, en tu trabajo o en tu barrio, para que esa ayuda llegue a más niños y dure lo suficiente.</p></div></div>
     <div class="circulos">
       <div class="circulo" id="hacer-1">
         <p class="donde">En tu casa, cada día</p>
         <h3>Leerles a tus hijos en voz alta cada día, conversando sobre el cuento</h3>
-        <p>Es la acción con mejor respaldo. Un metaanálisis de 19 ensayos con niños de uno a seis años encontró que enseñar a los padres a compartir libros mejora el lenguaje que los niños usan para expresarse, con un efecto que en educación se considera mediano. Ese efecto no cambió según la escolaridad de los padres, pero fue mínimo cuando se leía poco.<sup><a href="#n31">31</a></sup> Lo que importa es la costumbre, más que la técnica: frente a familias que ya leían con ganas, las técnicas especiales agregaron casi nada.<sup><a href="#n32">32</a></sup> Cómo hacerlo: diez o quince minutos al día, a la misma hora; deja que el niño elija el libro, aunque sea el mismo de siempre; detente para preguntar «¿qué crees que va a pasar?» o «¿por qué está triste?», y deja que él cuente con sus palabras. No hace falta leer bien ni tener muchos libros: el control de salud del programa Chile Crece Más entrega libros gratis,<sup><a href="#n17">17</a></sup> las guaguatecas de las bibliotecas públicas prestan cuentos para bebés<sup><a href="#n25">25</a></sup> y la Biblioteca Pública Digital tiene miles de libros infantiles.<sup><a href="#n28">28</a></sup> Qué cuidar: un libro en una pantalla, sin un adulto al lado, no reemplaza a un adulto leyendo un libro de papel con el niño.<sup><a href="#n33">33</a></sup> Y si no eres el papá o la mamá, igual cuentas: la tía, el abuelo o la vecina que lee con un niño hacen lo mismo.</p>
+        <p>Es la acción con mejor respaldo. Un metaanálisis de 19 ensayos con niños de uno a seis años encontró que enseñar a los padres a compartir libros mejora el lenguaje que los niños usan para expresarse, con un efecto que en educación se considera mediano. Ese efecto no cambió según la escolaridad de los padres, pero fue mínimo cuando se leía poco.<sup><a href="#n1">1</a></sup> Lo que importa es la costumbre, más que la técnica: frente a familias que ya leían con ganas, las técnicas especiales agregaron casi nada.<sup><a href="#n2">2</a></sup> Cómo hacerlo: diez o quince minutos al día, a la misma hora; deja que el niño elija el libro, aunque sea el mismo de siempre; detente para preguntar «¿qué crees que va a pasar?» o «¿por qué está triste?», y deja que él cuente con sus palabras. No hace falta leer bien ni tener muchos libros: el control de salud del programa Chile Crece Más entrega libros gratis,<sup><a href="#n3">3</a></sup> las guaguatecas de las bibliotecas públicas prestan cuentos para bebés<sup><a href="#n4">4</a></sup> y la Biblioteca Pública Digital tiene miles de libros infantiles.<sup><a href="#n5">5</a></sup> Qué cuidar: un libro en una pantalla, sin un adulto al lado, no reemplaza a un adulto leyendo un libro de papel con el niño.<sup><a href="#n6">6</a></sup> Y si no eres el papá o la mamá, igual cuentas: la tía, el abuelo o la vecina que lee con un niño hacen lo mismo.</p>
       </div>
       <div class="circulo" id="hacer-2">
         <p class="donde">Dos o más veces a la semana, durante todo el año escolar</p>
         <h3>Ser tutor de lectura voluntario cada semana</h3>
-        <p>En Chile hay un ensayo con 6.129 alumnos de cuarto básico de 85 escuelas. Los niños de las escuelas sorteadas tuvieron tutorías de lectura con universitarios voluntarios durante tres meses. Su comprensión lectora mejoró poco en lo inmediato, pero en 2017, siete años después, habían dejado menos el colegio y más de ellos terminaron la básica sin repetir. El efecto fue mayor en los niños con más riesgo de desertar, y en los que dijeron llevarse mejor con su tutor.<sup><a href="#n23">23</a></sup> La evidencia internacional confirma que los tutores voluntarios ayudan, con un efecto más modesto que el de los profesores, y advierte algo importante: con una o dos sesiones a la semana el efecto no es claro, y es mayor con cuatro o cinco y en los programas de más de veinte semanas.<sup><a href="#n34">34</a></sup> Cómo hacerlo: Letra Libre busca adultos que enseñen a leer en línea a un niño de primero a tercero básico, una hora a la semana repartida en una o dos sesiones;<sup><a href="#n35">35</a></sup> Conectado Aprendo ofrece tutorías en línea de dos horas a la semana durante dos meses;<sup><a href="#n21">21</a></sup> y Leer es Poderoso recibe tutores, también personas mayores, para el verano.<sup><a href="#n22">22</a></sup> Las fundaciones piden el certificado de antecedentes y el de inhabilidades para trabajar con niños, y te capacitan.<sup><a href="#n35">35</a></sup> Qué cuidar: no lo dejes a medias, porque en Chile los niños que valoraron mejor la relación con su tutor tuvieron mejores resultados. Si puedes, elige al menos dos sesiones semanales y quédate con el mismo niño todo el período.</p>
+        <p>En Chile hay un ensayo con 6.129 alumnos de cuarto básico de 85 escuelas. Los niños de las escuelas sorteadas tuvieron tutorías de lectura con universitarios voluntarios durante tres meses. Su comprensión lectora mejoró poco en lo inmediato, pero en 2017, siete años después, habían dejado menos el colegio y más de ellos terminaron la básica sin repetir. El efecto fue mayor en los niños con más riesgo de desertar, y en los que dijeron llevarse mejor con su tutor.<sup><a href="#n7">7</a></sup> La evidencia internacional confirma que los tutores voluntarios ayudan, con un efecto más modesto que el de los profesores, y advierte algo importante: con una o dos sesiones a la semana el efecto no es claro, y es mayor con cuatro o cinco y en los programas de más de veinte semanas.<sup><a href="#n8">8</a></sup> Cómo hacerlo: Letra Libre busca adultos que enseñen a leer en línea a un niño de primero a tercero básico, una hora a la semana repartida en una o dos sesiones;<sup><a href="#n9">9</a></sup> Conectado Aprendo ofrece tutorías en línea de dos horas a la semana durante dos meses;<sup><a href="#n10">10</a></sup> y Leer es Poderoso recibe tutores, también personas mayores, para el verano.<sup><a href="#n11">11</a></sup> Las fundaciones piden el certificado de antecedentes y el de inhabilidades para trabajar con niños, y te capacitan.<sup><a href="#n9">9</a></sup> Qué cuidar: no lo dejes a medias, porque en Chile los niños que valoraron mejor la relación con su tutor tuvieron mejores resultados. Si puedes, elige al menos dos sesiones semanales y quédate con el mismo niño todo el período.</p>
       </div>
       <div class="circulo" id="hacer-3">
         <p class="donde">Con tu trabajo, tu junta de vecinos o tu comunidad</p>
         <h3>Organizar con tu trabajo o tu comunidad un programa de tutores de lectura</h3>
-        <p>Aquí la evidencia es más débil. Hay ensayos de programas organizados con voluntarios que funcionaron, pero solo cuando tenían material preparado, un coordinador y tutores estables.<sup><a href="#n36">36</a></sup> En Irlanda del Norte, voluntarios de empresas que leían con niños una vez a la semana no lograron ningún efecto; cuando pasaron a dos veces por semana, los niños leyeron con más fluidez, aunque no entendieron mejor.<sup><a href="#n37">37</a></sup><sup><a href="#n38">38</a></sup> Cómo hacerlo: en vez de inventar un programa, súmate como grupo a uno que ya tenga método. Letra Libre trabaja con empresas, para que grupos de voluntarios hagan tutorías en línea dos veces a la semana durante tres meses.<sup><a href="#n39">39</a></sup> Busca a alguien que coordine, y organiza turnos para que cada niño tenga dos sesiones a la semana con las mismas personas. En una junta de vecinos o una parroquia, la biblioteca pública de la comuna puede ayudar, y el curso gratuito para dirigir clubes de lectura sirve para empezar.<sup><a href="#n27">27</a></sup> Qué cuidar: un tutor que cambia cada mes rompe el vínculo, y un «el 90% mejoró» sin grupo de comparación no demuestra nada. Pide a la escuela que mida cómo leen los niños al inicio y al final.</p>
+        <p>Aquí la evidencia es más débil. Hay ensayos de programas organizados con voluntarios que funcionaron, pero solo cuando tenían material preparado, un coordinador y tutores estables.<sup><a href="#n12">12</a></sup> En Irlanda del Norte, voluntarios de empresas que leían con niños una vez a la semana no lograron ningún efecto; cuando pasaron a dos veces por semana, los niños leyeron con más fluidez, aunque no entendieron mejor.<sup><a href="#n13">13</a></sup><sup><a href="#n14">14</a></sup> Cómo hacerlo: en vez de inventar un programa, súmate como grupo a uno que ya tenga método. Letra Libre trabaja con empresas, para que grupos de voluntarios hagan tutorías en línea dos veces a la semana durante tres meses.<sup><a href="#n15">15</a></sup> Busca a alguien que coordine, y organiza turnos para que cada niño tenga dos sesiones a la semana con las mismas personas. En una junta de vecinos o una parroquia, la biblioteca pública de la comuna puede ayudar, y el curso gratuito para dirigir clubes de lectura sirve para empezar.<sup><a href="#n16">16</a></sup> Qué cuidar: un tutor que cambia cada mes rompe el vínculo, y un «el 90% mejoró» sin grupo de comparación no demuestra nada. Pide a la escuela que mida cómo leen los niños al inicio y al final.</p>
       </div>
     </div>
   </section>
-  <section class="parte" id="p7">
-    <h2><span class="n">4</span>Organizaciones que trabajan en esto</h2>
-    <p>Hay personas que ya están trabajando en esto. Conoce lo que hacen y, si quieres hacer más, súmate.</p>
+
+  <section class="parte banda arena" id="p7"><div class="w">
+    <div class="cabeza"><h2>Organizaciones que trabajan en esto</h2><p>Hay personas que ya están trabajando en esto. Conoce lo que hacen y, si quieres hacer más, súmate.</p></div>
     <div class="orgs">
       <a href="https://www.letralibre.cl/tutores-letra-libre"><img src="https://www.google.com/s2/favicons?domain=letralibre.cl&sz=64" alt=""><div><h3>Fundación Letra Libre</h3><p>Tutores voluntarios enseñan a leer, en línea y uno a uno, a niños de primero a tercero básico de escuelas vulnerables. También trabaja con empresas.</p><span>letralibre.cl</span></div></a>
       <a href="https://www.conectadoaprendo.cl/tutores"><img src="https://www.google.com/s2/favicons?domain=conectadoaprendo.cl&sz=64" alt=""><div><h3>Conectado Aprendo</h3><p>Tutorías en línea de lenguaje o matemática para alumnos de primero a octavo básico de colegios públicos, con material listo para el tutor.</p><span>conectadoaprendo.cl</span></div></a>
@@ -277,181 +74,190 @@ blockquote footer{font:500 14px/1.45 var(--f-ui); color:var(--gris)}
       <a href="https://www.ayudamineduc.cl/ficha/plan-alfabetizacion-contigo-aprendo"><img src="https://www.google.com/s2/favicons?domain=ayudamineduc.cl&sz=64" alt=""><div><h3>Plan Contigo Aprendo</h3><p>Clases gratuitas del Ministerio de Educación para adultos que no saben leer o escribir, en grupos pequeños. Busca monitores.</p><span>ayudamineduc.cl</span></div></a>
     </div>
     <a class="buscar-orgs" href="../organizaciones.html?area=educacion&amp;desde=leer-comprender"><div><b>Busca organizaciones cerca de ti</b><span>Más de 17 mil organizaciones de todo Chile, por región, comuna y causa.</span></div><i aria-hidden="true">›</i></a>
+  </div></section>
+  <a class="sigue" href="#p1"><div class="w"><b>El desafío en profundidad</b><span>Lo que está pasando, la evidencia y dónde seguir leyendo. 12 minutos de lectura.</span></div></a>
+</div>
+
+<div id="parte2">
+  <section class="parte w" id="p1">
+    <h2>Lo que está pasando</h2>
+    <div class="fila uno"><div class="lee">
+    <p>Una niña de tercero básico lee en voz alta el cuento que le dio la profesora. No se salta ninguna palabra, hace las pausas en los puntos y termina rápido. Cuando la profesora le pregunta por qué el zorro se escondió, se queda callada y vuelve a mirar la página. Leyó todo, pero no entendió. Años después, la misma escena se repite con un contrato de arriendo, las indicaciones de un remedio o un correo del trabajo. Leer es dos cosas a la vez: reconocer las palabras y entender lo que dicen. Si falta una de las dos, no hay lectura.<sup><a href="#n17">17</a></sup></p>
+    </div><div class="lado"><div class="cien" role="img" aria-label="53 de cada 100"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    <p class="cien-t">El 53% de los adultos chilenos quedó en el nivel 1 o menos en lectura.<sup><a href="#n18">18</a></sup></p></div></div>
+    <details class="cap"><summary><h3>Niños que leen pero no entienden lo que leen</h3><p>El 47,5% de los niños de cuarto básico alcanzó el nivel Adecuado en lectura.</p><b>47,5%</b></summary>
+      <div class="fila"><div class="lee">
+        <p>En el Simce de 2025, los niños de cuarto básico sacaron 276 puntos en lectura, casi lo mismo que el año anterior. El 27,0%, es decir, 27 de cada 100 niños, quedó en el nivel Insuficiente y menos de la mitad, el 47,5%, alcanzó el nivel Adecuado.<sup><a href="#n19">19</a></sup> En los cursos mayores la proporción sube: en octavo básico, el 42,3% queda en el nivel Insuficiente,<sup><a href="#n20">20</a></sup> y en segundo medio, el 48,0%, casi la mitad. Solo el 22,4% de los estudiantes de segundo medio alcanza el nivel Adecuado.<sup><a href="#n21">21</a></sup></p>
+    
+    <p>El problema se ve desde el principio. En una medición de 2023 en la Región Metropolitana, el 60% de los niños de segundo básico entendía lo que leía peor de lo esperado para fines de primero básico.<sup><a href="#n22">22</a></sup> En un estudio en escuelas públicas de Santiago, casi uno de cada cinco niños de segundo a sexto básico leía bien las palabras, pero entendía poco: es exactamente el niño que lee y no comprende.<sup><a href="#n23">23</a></sup> Desde 2026 existe una prueba nacional de fluidez y comprensión lectora en segundo básico.<sup><a href="#n24">24</a></sup></p>
+    <p>En la prueba internacional PISA de 2025, los estudiantes chilenos de 15 años sacaron 436 puntos en lectura, 12 menos que en 2022. El promedio de los países de la OCDE fue de 463. Chile tuvo el puntaje más alto de América Latina, pero la lectura cayó en casi todo el mundo, y la OCDE advierte que cada vez más jóvenes leen rápido y mal, y se pierden en los textos largos.<sup><a href="#n25">25</a></sup></p>
+    <p>La distancia entre colegios ricos y pobres se achicó en la básica. En cuarto básico, los colegios del grupo socioeconómico alto sacan 302 puntos y los del bajo, 259: una diferencia de 43 puntos, cuando en 2002 era de 76. La brecha bajó porque mejoraron los colegios más pobres. En segundo medio la historia es otra: la diferencia es de 60 puntos y se achicó porque cayeron los colegios de más recursos, mientras los más pobres siguen en 228 puntos, igual que en 2001.<sup><a href="#n21">21</a></sup> En la Región Metropolitana, el 73% de los niños de segundo básico de menos recursos lee peor de lo esperado, frente al 29% de los de más recursos.<sup><a href="#n22">22</a></sup></p>
+      </div><div class="lado"><div class="grafico" role="img" aria-label="Estudiantes en nivel Insuficiente en el Simce de lectura de 2025: cuarto básico, 27,0%; octavo básico, 42,3%; segundo medio, 48,0%">
+      <h3>Estudiantes en el nivel más bajo de lectura del Simce, 2025</h3>
+      <div class="barras">
+        <div style="--v:56.3"><b>27,0%</b><span></span><i>4° básico</i></div>
+        <div style="--v:88.1"><b>42,3%</b><span></span><i>8° básico</i></div>
+        <div style="--v:100"><b>48,0%</b><span></span><i>II medio</i></div>
+      </div>
+      <small>Agencia de Calidad de la Educación, resultados Simce 2025.<sup><a href="#n19">19</a></sup></small>
+    </div>
+        <aside class="puerta"><p>Un niño que no entiende lo que lee se aburre, se frustra y se va quedando atrás en todas las materias. La vida escolar tiene sus propias respuestas.</p><a href="convivencia-escolar.html" data-desafio="convivencia-escolar">Ver Vida escolar <i aria-hidden="true">›</i></a></aside></div></div>
+    </details>
+    <details class="cap"><summary><h3>Adultos que no comprenden lo que leen</h3><p>El 25% de los adultos ni siquiera llega al primer nivel de lectura.</p><b>25%</b></summary>
+      <div class="fila"><div class="lee">
+        <p>En la encuesta de competencias de adultos de la OCDE de 2023, Chile sacó 218 puntos en comprensión lectora, frente a 260 del promedio de los países, y quedó último entre 31.<sup><a href="#n18">18</a></sup> El 53% de los adultos chilenos quedó en el nivel 1 o menos, frente al 26% del promedio, la proporción más alta de los países evaluados:<sup><a href="#n18">18</a></sup> entienden textos cortos y simples, pero se pierden cuando hay que relacionar ideas o comparar información. Uno de cada cuatro, el 25%, ni siquiera llega al nivel 1, y solo el 2% alcanza los niveles más altos.<sup><a href="#n26">26</a></sup> Entre 2015 y 2023 no hubo ningún cambio significativo.<sup><a href="#n27">27</a></sup></p>
+    <p>El problema no es solo de quienes estudiaron poco. Los chilenos con título universitario sacan en promedio 249 puntos, menos que el promedio de los adultos de los países de la OCDE que solo terminaron la enseñanza media, que es de 250.<sup><a href="#n27">27</a></sup></p>
+    <p>Tampoco se lee mucho. Según la encuesta nacional de comportamiento lector de 2024, el 34,8% de las personas de 15 años o más no leyó ningún libro en el último año.<sup><a href="#n28">28</a></sup> Entre quienes no leen, el 21,6% dice que no le gusta y el 12,9%, que no tiene tiempo. Solo el 0,7% dice que los libros son caros.<sup><a href="#n28">28</a></sup> Y la lectura propia va de la mano con la educación: lee al menos una vez a la semana el 52,8% de los adultos que solo tienen educación básica y el 89,6% de los que tienen educación superior.<sup><a href="#n29">29</a></sup></p>
+      </div><div class="lado"><div class="grafico" role="img" aria-label="Adultos que leen al menos una vez a la semana, según su educación: Básica, 52,8%, Superior, 89,6%"><h3>Adultos que leen al menos una vez a la semana, según su educación</h3><div class="barras"><div style="--v:59"><b>52,8%</b><span></span><i>Básica</i></div><div style="--v:100"><b>89,6%</b><span></span><i>Superior</i></div></div><small>Ministerio de las Culturas, las Artes y el Patrimonio e Instituto Nacional de Estadísticas.<sup><a href="#n29">29</a></sup></small></div>
+        <aside class="puerta"><p>Muchos adultos que tienen dificultades para leer no terminaron el colegio. Volver a estudiar de adulto es posible.</p><a href="nivelacion.html" data-desafio="nivelacion">Ver Nivelación de estudios <i aria-hidden="true">›</i></a></aside></div></div>
+    </details>
+    <details class="cap"><summary><h3>Leerles a los niños desde guaguas</h3><p>En el 48,6% de los hogares urbanos con niños alguien les lee en voz alta varias veces a la semana.</p><b>48,6%</b></summary>
+      <div class="fila"><div class="lee">
+        <p>Entender lo que se lee empieza mucho antes de aprender las letras. El vocabulario y la capacidad de seguir una historia que un niño tiene a los cuatro años anticipan cómo comprenderá lo que lea años después.<sup><a href="#n30">30</a></sup> Y una de las formas más simples de darle ese lenguaje es leerle.</p>
+    <p>En 2024, en el 48,6% de los hogares urbanos con niños menores de 15 años alguien les leía en voz alta todos los días o varias veces a la semana; en el 24,9% no les leía nunca.<sup><a href="#n31">31</a></sup> En los hogares con niños de 0 a 4 años, les leía seguido el 57,8%.<sup><a href="#n32">32</a></sup> El Estado entrega libros: el programa Chile Crece Más regala un libro en los controles de salud y recomienda leer un cuento cada día.<sup><a href="#n3">3</a></sup></p>
+    <p>Aquí es donde más pesa la pobreza. En los hogares de nivel socioeconómico bajo, el 43,4% tiene menos de diez libros, frente al 12,0% en los de nivel alto.<sup><a href="#n32">32</a></sup> La lectura con los niños también es menos frecuente: en los hogares con niños de 0 a 4 años, les lee seguido el 49,6% de los de nivel bajo y el 72,2% de los de nivel alto. Pero eso también quiere decir que la mitad de las familias con menos recursos sí lee con sus hijos pequeños.<sup><a href="#n32">32</a></sup> La diferencia más grande la marca la educación de los adultos de la casa: les lee seguido el 39,9% de los hogares donde quien responde tiene solo educación básica, y el 65,6% de aquellos donde tiene educación superior.<sup><a href="#n32">32</a></sup></p>
+      </div><div class="lado"><div class="grafico" role="img" aria-label="Hogares con menos de diez libros, en 2024, según su nivel socioeconómico: nivel bajo, 43,4%; nivel medio, 31,6%; nivel alto, 12,0%">
+      <h3>Hogares con menos de diez libros, según nivel socioeconómico</h3>
+      <div class="barras">
+        <div style="--v:100"><b>43,4%</b><span></span><i>Bajo</i></div>
+        <div style="--v:72.8"><b>31,6%</b><span></span><i>Medio</i></div>
+        <div style="--v:27.6"><b>12,0%</b><span></span><i>Alto</i></div>
+      </div>
+      <small>Encuesta Nacional de Participación Cultural y Comportamiento Lector 2024, zonas urbanas. Cálculo propio.<sup><a href="#n32">32</a></sup></small>
+    </div>
+        <aside class="puerta"><p>Leerle a un niño pequeño es parte de una crianza que también necesita juego, conversación y adultos tranquilos.</p><a href="primera-infancia.html" data-desafio="primera-infancia">Ver Primera infancia y crianza <i aria-hidden="true">›</i></a></aside>
+        <aside class="puerta"><p>En las casas con menos recursos hay menos libros y menos tiempo libre. La pobreza en la infancia tiene sus propias respuestas.</p><a href="pobreza-infantil.html" data-desafio="pobreza-infantil">Ver Pobreza infantil <i aria-hidden="true">›</i></a></aside></div></div>
+    </details>
+    <details class="cap"><summary><h3>Tutores y voluntarios de lectura</h3><p>Letra Libre ha conectado a 8.627 niños con tutores voluntarios que les enseñan a leer, uno a uno.</p></summary>
+      <div class="fila sola"><div class="lee">
+        <p>Después de la pandemia, el Ministerio de Educación lanzó un Plan Nacional de Tutorías para que voluntarios y estudiantes de pedagogía reforzaran la lectura de niños de segundo a cuarto básico.<sup><a href="#n33">33</a></sup> En 2023 llegó a 21.129 alumnos, el 0,6% de la matrícula.<sup><a href="#n34">34</a></sup> Letra Libre ha conectado a 8.627 niños de 250 escuelas con tutores voluntarios que les enseñan a leer en línea, uno a uno.<sup><a href="#n35">35</a></sup> Conectado Aprendo forma cada año más de 2.500 parejas de tutor y alumno.<sup><a href="#n10">10</a></sup> Y Leer es Poderoso acompaña a niños durante el verano, con tutores que en algunas comunas son personas mayores.<sup><a href="#n11">11</a></sup></p>
+    <p>La idea no es nueva en Chile. En 2010, universitarios voluntarios del programa Servicio País hicieron tutorías de lectura en escuelas de Santiago y del Biobío, y su efecto se midió con un sorteo, como en un ensayo clínico.<sup><a href="#n7">7</a></sup></p>
+      </div></div>
+    </details>
+    <details class="cap"><summary><h3>Bibliotecas, clubes y lectura en el barrio</h3><p>Solo el 20,8% de las personas de 15 años o más fue a una biblioteca en el último año.</p><b>20,8%</b></summary>
+      <div class="fila"><div class="lee">
+        <p>Chile tiene 688 bibliotecas públicas, bibliomóviles y puntos de préstamo, presentes en 338 de las 346 comunas.<sup><a href="#n36">36</a></sup> Pero solo el 20,8% de las personas de 15 años o más fue a una biblioteca en el último año.<sup><a href="#n29">29</a></sup> También aquí hay diferencia: fue el 16,6% de las personas de nivel socioeconómico bajo y el 31,0% de las de nivel alto.<sup><a href="#n32">32</a></sup> Las bibliotecas públicas tenían 387.449 socios activos en 2024; apenas el 0,5% eran niños de 0 a 4 años.<sup><a href="#n36">36</a></sup> Para ellos existen las guaguatecas, espacios con cuentos, música y juegos para bebés y sus cuidadores: en 2025 se abrieron 44 nuevas.<sup><a href="#n4">4</a></sup></p>
+    <p>En las bibliotecas funcionan más de 270 clubes de lectura gratuitos, a los que van unas 2.700 personas cada año.<sup><a href="#n37">37</a></sup> Hay un curso gratuito en línea, de 30 horas, para aprender a dirigir uno, y ya lo han hecho más de 3.000 personas.<sup><a href="#n16">16</a></sup> Y la Biblioteca Pública Digital presta gratis más de 80.000 libros con el RUT: en 2024 hizo 439.752 préstamos.<sup><a href="#n5">5</a></sup><sup><a href="#n31">31</a></sup></p>
+      </div><div class="lado"><div class="grafico" role="img" aria-label="Personas que fueron a una biblioteca en el último año: Nivel bajo, 16,6%, Nivel alto, 31,0%"><h3>Personas que fueron a una biblioteca en el último año</h3><div class="barras"><div style="--v:54"><b>16,6%</b><span></span><i>Nivel bajo</i></div><div style="--v:100"><b>31,0%</b><span></span><i>Nivel alto</i></div></div><small>Ministerio de las Culturas, las Artes y el Patrimonio e Instituto Nacional de Estadísticas.<sup><a href="#n32">32</a></sup></small></div></div></div>
+    </details>
+    <details class="cap"><summary><h3>Pantallas y lectura</h3><p>El 81,8% de quienes leen libros sigue leyendo en papel.</p><b>81,8%</b></summary>
+      <div class="fila"><div class="lee">
+        <p>Cada vez se leen más libros en pantalla. En 2024, el 42,9% de quienes leen libros lo hacía en formato digital, aunque el 81,8% seguía leyendo en papel.<sup><a href="#n28">28</a></sup> Entre 2017 y 2024, los lectores que leían solo en papel bajaron de 73,3% a 55,7%.<sup><a href="#n38">38</a></sup></p>
+    <p>En los adolescentes, la pantalla compite con la lectura. El 54,0% de los jóvenes de 14 a 18 años pasa tres horas o más al día en redes sociales y aplicaciones, y solo el 9,1% lee libros, revistas o cómics en un dispositivo durante ese tiempo.<sup><a href="#n39">39</a></sup> En PISA 2025, más del 40% de los estudiantes chilenos dijo que sus compañeros se distraen con aparatos digitales en la mayoría de las clases, frente al 28% en la OCDE.<sup><a href="#n25">25</a></sup></p>
+      </div><div class="lado"><div class="grafico" role="img" aria-label="Lectores que leen solo en papel: 2017, 73,3%, 2024, 55,7%"><h3>Lectores que leen solo en papel</h3><div class="barras"><div style="--v:100"><b>73,3%</b><span></span><i>2017</i></div><div style="--v:76"><b>55,7%</b><span></span><i>2024</i></div></div><small>Universidad del Desarrollo.<sup><a href="#n38">38</a></sup></small></div>
+        <aside class="puerta"><p>Las pantallas no solo le quitan tiempo a la lectura: también cambian cómo leemos. Hay maneras de poner reglas en la casa sin pelear.</p><a href="pantallas.html" data-desafio="pantallas">Ver Pantallas y redes <i aria-hidden="true">›</i></a></aside></div></div>
+    </details>
   </section>
-  <div class="ayuda">
-    <p><b>Si un adulto quiere aprender a leer:</b> el Plan Contigo Aprendo es gratuito, y la inscripción se abre entre marzo y mayo en ayudamineduc.cl.<sup><a href="#n40">40</a></sup> <b>Para encontrar la biblioteca pública más cercana:</b> el buscador está en bibliotecaspublicas.gob.cl.<sup><a href="#n24">24</a></sup></p>
-  </div>
-  <section class="parte" id="p4">
-    <h2><span class="n">5</span>Lo que muestra la evidencia</h2>
-    <h3>Comprender se construye hablando</h3>
-    <p>Una revisión de 64 estudios que siguieron a niños desde el preescolar encontró que su lenguaje oral, es decir, su vocabulario y su capacidad de entender lo que escuchan, predice directamente cómo comprenderán lo que lean años después, y que su peso crece con la edad.<sup><a href="#n14">14</a></sup> Por eso conversar con un niño pequeño ya es preparar su lectura. Es una asociación, no un experimento.</p>
-    <h3>Leer con un niño pequeño mejora su lenguaje</h3>
-    <p>En 19 ensayos con 2.594 niños de uno a seis años, enseñar a los adultos a compartir libros mejoró el lenguaje con que los niños se expresan en 0,41 desviaciones estándar y el lenguaje que comprenden en 0,26. El efecto no dependió de la escolaridad de los cuidadores, pero desapareció casi del todo cuando se leía poco.<sup><a href="#n31">31</a></sup> En familias de bajos ingresos, los programas de lectura en familia tienen efectos grandes al terminar, que se achican con el tiempo.<sup><a href="#n41">41</a></sup></p>
-    <h3>La costumbre importa más que la técnica</h3>
-    <p>Un metaanálisis de 2019 encontró que, comparado con niños a quienes no se les lee, leer con ellos mejora su lenguaje, aunque menos de lo que se creía. Pero frente a familias que ya leían, las técnicas especiales de lectura no agregaron nada.<sup><a href="#n32">32</a></sup> Un ensayo posterior lo confirmó: cambiar la forma de leer no mejoró el lenguaje de niños de dos y tres años más que leer como siempre.<sup><a href="#n42">42</a></sup> Hacer preguntas sobre el cuento sí suma vocabulario en niños de dos y tres años, menos en los de cuatro y cinco.<sup><a href="#n43">43</a></sup></p>
-    <h3>Un tutor voluntario ayuda, si va seguido</h3>
-    <p>Una revisión de 96 ensayos encontró que las tutorías mejoran el aprendizaje en 0,37 desviaciones estándar en promedio. Con voluntarios, el efecto es menor, de 0,21. Con una o dos sesiones a la semana no fue significativo; con cuatro o cinco, llegó a 0,60, y los programas de más de veinte semanas lograron más que los cortos.<sup><a href="#n34">34</a></sup> La versión publicada en 2024 confirma que las tutorías rinden más con al menos tres sesiones semanales.<sup><a href="#n44">44</a></sup> Otra revisión, solo de ensayos con voluntarios, encontró más efecto en reconocer palabras y leer con fluidez que en comprender.<sup><a href="#n45">45</a></sup></p>
-    <h3>En Chile, unos meses de tutoría se notaron años después</h3>
-    <p>En 2010, 85 escuelas de bajos ingresos fueron sorteadas: en 45 de ellas, universitarios voluntarios con un día de capacitación hicieron tutorías de lectura a niños de cuarto básico en grupos de cinco o seis. Cada niño fue en promedio a 7,9 de las 15 sesiones. Al terminar, su comprensión lectora subió solo 0,11 desviaciones estándar. Pero en 2017, la deserción era 1,8 puntos porcentuales menor, 3,7 puntos en los niños con más riesgo, y 4,5 puntos más de ellos habían terminado la básica a tiempo.<sup><a href="#n23">23</a></sup> Los niños que valoraban mejor la relación con su tutor tuvieron mejores resultados.<sup><a href="#n46">46</a></sup> El estudio aún no se publica en una revista científica.</p>
-    <h3>Un programa necesita estructura y continuidad</h3>
-    <p>En Estados Unidos, un programa con voluntarios de la comunidad, material estructurado y un coordinador en cada escuela mejoró la comprensión de 1.265 niños en 0,10 desviaciones estándar, unos dos meses más de avance. Su mayor problema fue la rotación: cada niño tuvo en promedio 2,5 tutores en el año.<sup><a href="#n36">36</a></sup> Con personas mayores como tutoras, y al menos 35 sesiones, otro programa logró efectos parecidos en comprensión.<sup><a href="#n47">47</a></sup> Con voluntarios de empresas una vez a la semana, el efecto fue nulo.<sup><a href="#n37">37</a></sup></p>
-    <h3>Regalar libros cambia lo que pasa en la casa</h3>
-    <p>Una revisión de 44 estudios sobre programas que regalan libros a familias encontró que mejoran el ambiente lector del hogar y el interés de los niños por leer, aunque muchos de esos estudios no son experimentos.<sup><a href="#n48">48</a></sup> En niños de bajos ingresos, los programas de lectura en verano mejoraron la comprensión en 0,20 desviaciones estándar.<sup><a href="#n49">49</a></sup></p>
-    <h3>En pantalla se entiende menos un texto informativo</h3>
-    <p>Dos metaanálisis de experimentos encontraron que un texto informativo se entiende mejor en papel que en pantalla, aunque no un cuento.<sup><a href="#n50">50</a></sup><sup><a href="#n51">51</a></sup> La diferencia crece cuando hay que deslizar el texto hacia abajo.<sup><a href="#n52">52</a></sup> En niños pequeños, un adulto que lee un libro de papel con ellos ayuda más que las animaciones de un libro digital.<sup><a href="#n33">33</a></sup></p>
-    <h3>Con los adultos, sabemos poco</h3>
-    <p>Hay muy pocos ensayos rigurosos sobre cómo enseñar a leer mejor a los adultos, y sus resultados son mixtos.<sup><a href="#n53">53</a></sup> En países en desarrollo, los programas de alfabetización de adultos suelen tener efectos limitados y mucha deserción.<sup><a href="#n54">54</a></sup></p>
+
+  <section class="parte w" id="p4">
+    <h2>Lo que muestra la evidencia</h2>
+    <div class="evc">
+      <details><summary><h3>Comprender se construye hablando</h3></summary><p>Una revisión de 64 estudios que siguieron a niños desde el preescolar encontró que su lenguaje oral, es decir, su vocabulario y su capacidad de entender lo que escuchan, predice directamente cómo comprenderán lo que lean años después, y que su peso crece con la edad.<sup><a href="#n30">30</a></sup> Por eso conversar con un niño pequeño ya es preparar su lectura. Es una asociación, no un experimento.</p></details>
+      <details><summary><h3>Leer con un niño pequeño mejora su lenguaje</h3></summary><p>En 19 ensayos con 2.594 niños de uno a seis años, enseñar a los adultos a compartir libros mejoró el lenguaje con que los niños se expresan en 0,41 desviaciones estándar y el lenguaje que comprenden en 0,26. El efecto no dependió de la escolaridad de los cuidadores, pero desapareció casi del todo cuando se leía poco.<sup><a href="#n1">1</a></sup> En familias de bajos ingresos, los programas de lectura en familia tienen efectos grandes al terminar, que se achican con el tiempo.<sup><a href="#n40">40</a></sup></p></details>
+      <details><summary><h3>La costumbre importa más que la técnica</h3></summary><p>Un metaanálisis de 2019 encontró que, comparado con niños a quienes no se les lee, leer con ellos mejora su lenguaje, aunque menos de lo que se creía. Pero frente a familias que ya leían, las técnicas especiales de lectura no agregaron nada.<sup><a href="#n2">2</a></sup> Un ensayo posterior lo confirmó: cambiar la forma de leer no mejoró el lenguaje de niños de dos y tres años más que leer como siempre.<sup><a href="#n41">41</a></sup> Hacer preguntas sobre el cuento sí suma vocabulario en niños de dos y tres años, menos en los de cuatro y cinco.<sup><a href="#n42">42</a></sup></p></details>
+      <details><summary><h3>Un tutor voluntario ayuda, si va seguido</h3></summary><p>Una revisión de 96 ensayos encontró que las tutorías mejoran el aprendizaje en 0,37 desviaciones estándar en promedio. Con voluntarios, el efecto es menor, de 0,21. Con una o dos sesiones a la semana no fue significativo; con cuatro o cinco, llegó a 0,60, y los programas de más de veinte semanas lograron más que los cortos.<sup><a href="#n8">8</a></sup> La versión publicada en 2024 confirma que las tutorías rinden más con al menos tres sesiones semanales.<sup><a href="#n43">43</a></sup> Otra revisión, solo de ensayos con voluntarios, encontró más efecto en reconocer palabras y leer con fluidez que en comprender.<sup><a href="#n44">44</a></sup></p></details>
+      <details><summary><h3>En Chile, unos meses de tutoría se notaron años después</h3></summary><p>En 2010, 85 escuelas de bajos ingresos fueron sorteadas: en 45 de ellas, universitarios voluntarios con un día de capacitación hicieron tutorías de lectura a niños de cuarto básico en grupos de cinco o seis. Cada niño fue en promedio a 7,9 de las 15 sesiones. Al terminar, su comprensión lectora subió solo 0,11 desviaciones estándar. Pero en 2017, la deserción era 1,8 puntos porcentuales menor, 3,7 puntos en los niños con más riesgo, y 4,5 puntos más de ellos habían terminado la básica a tiempo.<sup><a href="#n7">7</a></sup> Los niños que valoraban mejor la relación con su tutor tuvieron mejores resultados.<sup><a href="#n45">45</a></sup> El estudio aún no se publica en una revista científica.</p></details>
+      <details><summary><h3>Un programa necesita estructura y continuidad</h3></summary><p>En Estados Unidos, un programa con voluntarios de la comunidad, material estructurado y un coordinador en cada escuela mejoró la comprensión de 1.265 niños en 0,10 desviaciones estándar, unos dos meses más de avance. Su mayor problema fue la rotación: cada niño tuvo en promedio 2,5 tutores en el año.<sup><a href="#n12">12</a></sup> Con personas mayores como tutoras, y al menos 35 sesiones, otro programa logró efectos parecidos en comprensión.<sup><a href="#n46">46</a></sup> Con voluntarios de empresas una vez a la semana, el efecto fue nulo.<sup><a href="#n13">13</a></sup></p></details>
+      <details><summary><h3>Regalar libros cambia lo que pasa en la casa</h3></summary><p>Una revisión de 44 estudios sobre programas que regalan libros a familias encontró que mejoran el ambiente lector del hogar y el interés de los niños por leer, aunque muchos de esos estudios no son experimentos.<sup><a href="#n47">47</a></sup> En niños de bajos ingresos, los programas de lectura en verano mejoraron la comprensión en 0,20 desviaciones estándar.<sup><a href="#n48">48</a></sup></p></details>
+      <details><summary><h3>En pantalla se entiende menos un texto informativo</h3></summary><p>Dos metaanálisis de experimentos encontraron que un texto informativo se entiende mejor en papel que en pantalla, aunque no un cuento.<sup><a href="#n49">49</a></sup><sup><a href="#n50">50</a></sup> La diferencia crece cuando hay que deslizar el texto hacia abajo.<sup><a href="#n51">51</a></sup> En niños pequeños, un adulto que lee un libro de papel con ellos ayuda más que las animaciones de un libro digital.<sup><a href="#n6">6</a></sup></p></details>
+      <details><summary><h3>Con los adultos, sabemos poco</h3></summary><p>Hay muy pocos ensayos rigurosos sobre cómo enseñar a leer mejor a los adultos, y sus resultados son mixtos.<sup><a href="#n52">52</a></sup> En países en desarrollo, los programas de alfabetización de adultos suelen tener efectos limitados y mucha deserción.<sup><a href="#n53">53</a></sup></p></details>
+    </div>
   </section>
-  <section class="parte" id="p5">
-    <h2><span class="n">6</span>Lo que todavía no sabemos</h2>
-    <p>De cómo leen los niños de primero y segundo básico hay poca historia: el diagnóstico que hacen los colegios no se publica a nivel nacional, y la prueba nacional de fluidez y comprensión de segundo básico se aplicó por primera vez en 2026.<sup><a href="#n7">7</a></sup> La comparación con América Latina en básica tiene un vacío de varios años, porque Chile no rindió la prueba regional de la UNESCO de 2019 y la siguiente fue la de 2025.<sup><a href="#n55">55</a></sup><sup><a href="#n56">56</a></sup> Desde 2017 no hay una encuesta nacional que mida cuánto se les lee a las guaguas, y no hay datos nacionales sobre el uso de pantallas en niños menores de 14 años.<sup><a href="#n30">30</a></sup> Las cifras sobre lectura con los niños según el nivel socioeconómico que usa esta página son un cálculo propio, solo de zonas urbanas.<sup><a href="#n16">16</a></sup> Ni el Plan Nacional de Tutorías ni las principales fundaciones de tutoría tienen evaluaciones de impacto con grupo de comparación publicadas.<sup><a href="#n19">19</a></sup> Y sobre los adultos que leen sin entender sabemos mucho del problema, pero casi nada de qué programas funcionan.<sup><a href="#n53">53</a></sup></p>
+
+  <div class="w resto">
+  <section class="parte" id="p5"><details class="cap"><summary><h2>Lo que todavía no sabemos</h2><p>De cómo leen los niños de primero y segundo básico hay poca historia: el diagnóstico que hacen los colegios no se publica a nivel nacional, y la prueba nacional de fluidez y comprensión de segundo básico se aplicó por primera vez en 2026.</p></summary><div class="cols">
+    <p>De cómo leen los niños de primero y segundo básico hay poca historia: el diagnóstico que hacen los colegios no se publica a nivel nacional, y la prueba nacional de fluidez y comprensión de segundo básico se aplicó por primera vez en 2026.<sup><a href="#n24">24</a></sup> La comparación con América Latina en básica tiene un vacío de varios años, porque Chile no rindió la prueba regional de la UNESCO de 2019 y la siguiente fue la de 2025.<sup><a href="#n54">54</a></sup><sup><a href="#n55">55</a></sup> Desde 2017 no hay una encuesta nacional que mida cuánto se les lee a las guaguas, y no hay datos nacionales sobre el uso de pantallas en niños menores de 14 años.<sup><a href="#n39">39</a></sup> Las cifras sobre lectura con los niños según el nivel socioeconómico que usa esta página son un cálculo propio, solo de zonas urbanas.<sup><a href="#n32">32</a></sup> Ni el Plan Nacional de Tutorías ni las principales fundaciones de tutoría tienen evaluaciones de impacto con grupo de comparación publicadas.<sup><a href="#n34">34</a></sup> Y sobre los adultos que leen sin entender sabemos mucho del problema, pero casi nada de qué programas funcionan.<sup><a href="#n52">52</a></sup></p>
     <div class="nosabe"><p>Faltan datos para saber cuánto ayuda cada programa chileno. Pero lo que se sabe alcanza para actuar: leer seguido con un niño pequeño mejora su lenguaje en familias de todos los niveles, y en Chile unos meses de tutoría con un voluntario dejaron huella años después. Las dos cosas las puede hacer una persona común, sin ser profesor.</p></div>
-  </section>
-  <section class="parte profundizar" id="p6">
-    <h2>Para profundizar</h2>
-    <h3 class="sub">Charlas</h3>
+  </div></details></section>
+  <section class="parte profundizar" id="p6"><details class="cap"><summary><h2>Para profundizar</h2><p>Charlas, libros y guías.</p></summary><div class="rec">
+    <div><h3 class="sub">Charlas</h3><div class="recs">
     <div class="recurso"><div class="video"><iframe src="https://embed.ted.com/talks/lang/es/marieliza_reyes_caal_como_la_lectura_expande_la_mente_de_los_ninos" title="Charla TED" loading="lazy" allow="autoplay; fullscreen; encrypted-media" allowfullscreen></iframe></div><p class="tipo">TEDxUFM · 4 min · en español</p><h3><a href="https://www.ted.com/talks/marieliza_reyes_caal_como_la_lectura_expande_la_mente_de_los_ninos">Cómo la lectura expande la mente de los niños</a></h3><p class="autor">Marieliza Reyes Caal</p><p class="r">Una guatemalteca cuenta, en menos de cuatro minutos, qué cambia en un niño cuando alguien le lee. Sirve para convencer a una familia de que vale la pena empezar hoy, aunque en la casa haya pocos libros y poco tiempo.</p></div>
     <div class="recurso"><div class="video"><iframe src="https://embed.ted.com/talks/lang/es/alvin_irby_how_to_inspire_every_child_to_be_a_lifelong_reader" title="Charla TED" loading="lazy" allow="autoplay; fullscreen; encrypted-media" allowfullscreen></iframe></div><p class="tipo">TED Residency · 7 min · subtítulos en español</p><h3><a href="https://www.ted.com/talks/alvin_irby_how_to_inspire_every_child_to_be_a_lifelong_reader">Cómo inspirar a cada niño a ser un lector de por vida</a></h3><p class="autor">Alvin Irby</p><p class="r">Un profesor explica por qué muchos niños no quieren leer y cómo cambia eso cuando eligen libros que hablan de su vida. Da ideas concretas para tutores y familias que se topan con un niño que dice que leer es aburrido.</p></div>
     <div class="recurso"><div class="video"><iframe src="https://embed.ted.com/talks/lang/es/mac_barnett_why_a_good_book_is_a_secret_door" title="Charla TED" loading="lazy" allow="autoplay; fullscreen; encrypted-media" allowfullscreen></iframe></div><p class="tipo">TEDxSonomaCounty · 17 min · subtítulos en español</p><h3><a href="https://www.ted.com/talks/mac_barnett_why_a_good_book_is_a_secret_door">Por qué un buen libro es una puerta secreta</a></h3><p class="autor">Mac Barnett</p><p class="r">Un autor de libros infantiles muestra cómo los niños se meten en una historia y la hacen suya. Ayuda a leer en voz alta con más juego y menos lección, que es lo que hace que un niño pida otro cuento.</p></div>
     <div class="recurso"><div class="video"><iframe src="https://www.youtube.com/embed/odj_T9chDDk" title="La lectura compartida con un niño" loading="lazy" allow="autoplay; fullscreen; encrypted-media" allowfullscreen></iframe></div><p class="tipo">Video · 6 min · en español</p><h3><a href="https://www.youtube.com/watch?v=odj_T9chDDk">La lectura compartida con un niño</a></h3><p class="autor">Universidad de Deusto, España</p><p class="r">Explica cómo leer junto a un niño: qué preguntarle, cómo dejarlo participar y por qué importa la conversación más que leer de corrido. Es corto y se puede ver antes de la primera lectura.</p></div>
-    <h3 class="sub">Libros</h3>
-    <div class="recurso lectura"><a class="mini tipo-txt" style="background:#B8321D" href="https://www.planetadelibros.com/libro-lector-vuelve-a-casa/309193">Deusto<small>2020</small></a><div><p class="tipo">Libro · Deusto, 2020 · en español</p><h3><a href="https://www.planetadelibros.com/libro-lector-vuelve-a-casa/309193">Lector, vuelve a casa</a></h3><p class="autor">Maryanne Wolf</p><p class="r">Una neurocientífica explica cómo la lectura en pantallas está cambiando nuestra forma de leer y entender. Da consejos para criar niños que lean en papel y en digital sin perder la lectura profunda.</p></div></div>
-    <div class="recurso lectura"><a class="mini tipo-txt" style="background:#2459C4" href="https://www.marcialpons.es/libros/leer-el-mundo/9789877190786/">FCE<small>2015</small></a><div><p class="tipo">Libro · Fondo de Cultura Económica, 2015 · en español</p><h3><a href="https://www.marcialpons.es/libros/leer-el-mundo/9789877190786/">Leer el mundo</a></h3><p class="autor">Michèle Petit</p><p class="r">Una antropóloga recorre experiencias de mediadores de lectura en barrios pobres de América Latina. Sirve a quien quiere armar un club o leer con niños de su comunidad.</p></div></div>
-    <h3 class="sub">Guías</h3>
-    <div class="recurso lectura"><a class="mini tipo-txt" style="background:#123F2B" href="https://www.bibliotecaspublicas.gob.cl/sites/www.bibliotecaspublicas.gob.cl/files/2026-06/libro_orientaciones_guaguatecas_2026_digital.pdf">SNBP<small>2026</small></a><div><p class="tipo">Guía · gratuita · PDF</p><h3><a href="https://www.bibliotecaspublicas.gob.cl/sites/www.bibliotecaspublicas.gob.cl/files/2026-06/libro_orientaciones_guaguatecas_2026_digital.pdf">La biblioteca pública desde la cuna</a></h3><p class="autor">Sistema Nacional de Bibliotecas Públicas</p><p class="r">Orientaciones para leer, cantar y jugar con niños de cero a cuatro años. Útil para familias y para quien quiera leer a guaguas en una biblioteca o un jardín.</p></div></div>
-    <div class="recurso lectura"><a class="mini tipo-txt" style="background:#B8321D" href="https://www.bibliotecaspublicas.gob.cl/sites/www.bibliotecaspublicas.gob.cl/files/2026-02/orientaciones-clubes-lectura%202025.pdf">SNBP<small>2025</small></a><div><p class="tipo">Guía · gratuita · PDF</p><h3><a href="https://www.bibliotecaspublicas.gob.cl/sites/www.bibliotecaspublicas.gob.cl/files/2026-02/orientaciones-clubes-lectura%202025.pdf">Orientaciones para mediar y gestionar clubes de lectura</a></h3><p class="autor">Sistema Nacional de Bibliotecas Públicas</p><p class="r">Explica cómo formar un club de lectura, elegir los libros y conducir la conversación. Sirve para empezar uno en el trabajo o en la junta de vecinos.</p></div></div>
-    <div class="recurso lectura"><a class="mini tipo-txt" style="background:#2459C4" href="https://www.fundacionlafuente.cl/2022/wp-content/uploads/2018/08/Cuentacuentos-l%C3%BAdicos-Manual.pdf">La Fuente<small>2018</small></a><div><p class="tipo">Guía · gratuita · PDF</p><h3><a href="https://www.fundacionlafuente.cl/2022/wp-content/uploads/2018/08/Cuentacuentos-l%C3%BAdicos-Manual.pdf">Cuentacuentos lúdicos</a></h3><p class="autor">Fundación La Fuente</p><p class="r">Una sesión de cuentacuentos paso a paso, en cinco páginas. Lista para un voluntario que va a leer por primera vez a un grupo de niños en un jardín, una biblioteca o una sede vecinal.</p></div></div>
-  </section>
-  <section class="notas" id="notas">
-    <h2>Notas y fuentes</h2>
-    <ol>
-
-      <li id="n1">Philip Gough y William Tunmer, <a href="https://doi.org/10.1177/074193258600700104">Decoding, Reading, and Reading Disability</a>, <i>Remedial and Special Education</i>, 7(1) (1986). Propone que comprender lo que se lee es el producto de decodificar las palabras y comprender el lenguaje.</li>
-      <li id="n2">Agencia de Calidad de la Educación, <a href="https://s3.us-east-1.amazonaws.com/archivos.agenciaeducacion.cl/Entrega+Resultados+Simce+e+IDPS+2025.pdf">Entrega de Resultados Educativos 2025</a> (marzo de 2026). Lectura en cuarto básico: 276 puntos en 2025 y 278 en 2024; 27,0% Insuficiente, 25,6% Elemental y 47,5% Adecuado.</li>
-      <li id="n3">Agencia de Calidad de la Educación, <a href="https://s3.us-east-1.amazonaws.com/archivos.agenciaeducacion.cl/Entrega+Resultados+Simce+e+IDPS+2025.pdf">Entrega de Resultados Educativos 2025</a> (marzo de 2026). Lectura en octavo básico: 238 puntos; 42,3% Insuficiente, 38,8% Elemental y 18,9% Adecuado.</li>
-      <li id="n4">Agencia de Calidad de la Educación, <a href="https://s3.us-east-1.amazonaws.com/archivos.agenciaeducacion.cl/Entrega+Resultados+Simce+e+IDPS+2025.pdf">Entrega de Resultados Educativos 2025</a> (marzo de 2026). Lectura en segundo medio: 250 puntos; 48,0% Insuficiente y 22,4% Adecuado. Brechas por grupo socioeconómico: cuarto básico, 302 frente a 259 (76 puntos en 2002); segundo medio, 288 frente a 228 (228 también en 2001).</li>
-      <li id="n5">Universidad de Chile, <a href="https://uchile.cl/noticias/213473/60-de-estudiantes-de-2-basico-registran-baja-comprension-lectora">60% de estudiantes de 2° básico registran baja comprensión lectora</a> (enero de 2024), sobre el estudio de la Red Por Un Chile que Lee con 1.153 estudiantes de la Región Metropolitana en el primer semestre de 2023.</li>
-      <li id="n6">Universidad de Chile, <a href="https://uchile.cl/noticias/244837/65-de-los-estudiantes-de-3-basico-presenta-dificultades-lectoras">65% de los estudiantes de 3° básico presenta dificultades lectoras</a> (septiembre de 2026), sobre el estudio de M. Silva, E. Jéldrez y K. Cain. El 19% leía bien las palabras, pero tenía bajos resultados en comprensión. La nota no informa el tamaño de la muestra.</li>
-      <li id="n7">Radio Agricultura, <a href="https://www.radioagricultura.cl/noticias/nacional/chile-evaluara-por-primera-vez-la-comprension-y-fluidez-lectora-en-2-basico-conoce-que-es-impulso-lector_20261116/">Chile evaluará por primera vez la comprensión y fluidez lectora en 2° básico: conoce qué es Impulso Lector</a> (noviembre de 2026). Se aplicó entre el 16 de noviembre y el 4 de diciembre de 2026 a más de 278 mil estudiantes.</li>
-      <li id="n8">OCDE, <a href="https://hm.ee/sites/default/files/documents/2026-09/PISA2025%20Insights%20and%20interpretations_FINAL_v2.pdf">PISA 2025: Insights and Interpretations</a> (septiembre de 2026). Chile, 436 puntos en lectura; promedio OCDE, 463. Capítulo «Reading in reverse» sobre la caída de la lectura y la distracción digital en clases.</li>
-      <li id="n9">Central Statistics Office de Irlanda, <a href="https://www.cso.ie/en/releasesandpublications/ep/p-piaac/programmefortheinternationalassessmentofadultcompetenciespiaac2023/internationalcomparison">PIAAC 2023: International comparison</a> (diciembre de 2024), tablas 3.1 y 3.4, con los resultados de la encuesta de competencias de adultos de la OCDE.</li>
-      <li id="n10">Instituto Nacional de Evaluación Educativa de España, <a href="https://www.educacionfpydeportes.gob.es/inee/gl/dam/jcr:77806291-3e72-42b4-8655-a61dea07e8ae/r7-1.pdf">R7.1 Competencia en lectura</a>, Sistema estatal de indicadores de la educación (2025), gráfico 1. Chile: bajo nivel 1, 25%; nivel 1, 28%; niveles 4 y 5, 2%.</li>
-      <li id="n11">Ministerio de Educación, Formación Profesional y Deportes de España, <a href="https://www.libreria.educacion.gob.es/ebook/185665/free_download">PIAAC 2023. Informe español</a> (2024), figuras 2.7, 3.1 y 3.2. Chile: 249 puntos con educación terciaria; promedio OCDE con educación media completa, 250. Cambio en lectura entre 2015 y 2023: -2 puntos, no significativo.</li>
-      <li id="n12">Ministerio de las Culturas, las Artes y el Patrimonio e Instituto Nacional de Estadísticas, <a href="https://www.cultura.gob.cl/participacioncultural/wp-content/uploads/sites/15/2025/08/cuadros_estadisticos_indicadores_especificos-enpccl_2024.xlsx">Encuesta Nacional de Participación Cultural y Comportamiento Lector 2024: indicadores específicos</a> (agosto de 2025), cuadros 52, 53, 63 y 78. Personas de 15 años o más en zonas urbanas.</li>
-      <li id="n13">Ministerio de las Culturas, las Artes y el Patrimonio e Instituto Nacional de Estadísticas, <a href="https://www.cultura.gob.cl/participacioncultural/wp-content/uploads/sites/15/2025/08/cuadros-estadisticos-indicadores-principales-enpc-2024.xlsx">Encuesta Nacional de Participación Cultural y Comportamiento Lector 2024: indicadores principales</a> (agosto de 2025), cuadros 113 y 148. Lectura de al menos 15 minutos, diaria o semanal.</li>
-      <li id="n14">Hanne Hjetland y otros, <a href="https://doi.org/10.4073/csr.2017.14">Preschool predictors of later reading comprehension ability: a systematic review</a>, <i>Campbell Systematic Reviews</i>, 13(1) (2017). Revisión de 64 estudios longitudinales.</li>
-      <li id="n15">Ministerio de las Culturas, las Artes y el Patrimonio e Instituto Nacional de Estadísticas, <a href="https://www.cultura.gob.cl/participacioncultural/wp-content/uploads/sites/15/2025/08/presentacion-resultados-enpccl-2024.pdf">Presentación de resultados de la Encuesta Nacional de Participación Cultural y Comportamiento Lector 2024</a> (agosto de 2025). Lectura en voz alta a niños menores de 14 años en el último mes: diariamente 20,7%, varias veces a la semana 27,9%, nunca 24,9%. Préstamos de la Biblioteca Pública Digital: 439.752 en 2024.</li>
-      <li id="n16">Ministerio de las Culturas, las Artes y el Patrimonio e Instituto Nacional de Estadísticas, <a href="https://www.cultura.gob.cl/participacioncultural/resultados-enpccl-2024/">microdatos de la Encuesta Nacional de Participación Cultural y Comportamiento Lector 2024</a> (agosto de 2025). Cálculo propio con el factor de expansión de hogares, sin intervalos de confianza; el total nacional reproduce el cuadro oficial. Nivel socioeconómico y educación de la persona encuestada, que no siempre es la madre o el padre. Solo zonas urbanas.</li>
-      <li id="n17">Chile Crece Más, <a href="https://www.crececontigo.gob.cl/tema/primeros-pasos-en-el-mundo-de-la-lectura/">Primeros pasos en el mundo de la lectura</a>, y el libro <a href="https://www.crececontigo.gob.cl/wp-content/uploads/2026/12/Descubriendo-Juntos_2026.pdf">Descubriendo Juntos 2026</a>, que se entrega en el control de salud.</li>
-      <li id="n18">Pontificia Universidad Católica de Chile, <a href="https://www.uc.cl/noticias/lanzan-convocatoria-de-tutorias-para-fortalecer-habilidades-de-lectura-y-escritura-en-escolares/">Lanzan convocatoria de tutorías para fortalecer habilidades de lectura y escritura en escolares</a> (2023).</li>
-      <li id="n19">Acción Educar, <a href="https://accioneducar.cl/wp-content/uploads/2024/06/Estado-de-la-reactivacion-educativa.pdf">Reactivación educativa: ¿en qué estamos?</a> (junio de 2024). El Plan Nacional de Tutorías llegó en 2023 a 21.129 estudiantes, el 0,6% de la matrícula. No se encontró una evaluación de impacto del plan.</li>
-      <li id="n20">Fundación Letra Libre, <a href="https://www.letralibre.cl/nuestro-impacto">Nuestro impacto</a> (consultado en diciembre de 2026): 8.627 estudiantes, 250 establecimientos, 117 comunas y 16 regiones.</li>
-      <li id="n21">Fundación Conectado Aprendo, <a href="https://www.conectadoaprendo.cl/tutores">Tutores</a> (consultado en diciembre de 2026): tutorías en línea de dos horas a la semana durante dos meses; más de 2.500 duplas al año.</li>
-      <li id="n22">G5 Noticias, <a href="https://g5noticias.cl/2026/12/14/leer-es-poderoso-inicia-nueva-edicion-para-acompanar-la-lectura-de-los-ninos-durante-el-verano/">Leer es Poderoso inicia nueva edición para acompañar la lectura de los niños durante el verano</a> (diciembre de 2026). Programa de la <a href="https://www.familiasprimero.cl/leer-es-poderoso">Fundación Familias Primero</a>.</li>
-      <li id="n23">Verónica Cabezas, José Ignacio Cuesta y Francisco Gallego, <a href="https://www.economia.uc.cl/docs/doctra/dt-565.pdf">Does Short-Term School Tutoring have Medium-Term Effects? Experimental Evidence from Chile</a>, Documento de Trabajo 565, Instituto de Economía UC (2021). Ensayo en 85 escuelas con 6.129 estudiantes; deserción a 2017: -1,76 puntos porcentuales (-3,73 en estudiantes de alto riesgo); terminar la básica a tiempo: +4,53 puntos.</li>
-      <li id="n24">Sistema Nacional de Bibliotecas Públicas, <a href="https://www.bibliotecaspublicas.gob.cl/sites/www.bibliotecaspublicas.gob.cl/files/2025-04/InformeGestionSNBP2024_final%20%281%29.pdf">Informe de Gestión 2024</a> (abril de 2025), tablas 1 y 28. Buscador de bibliotecas: <a href="https://www.bibliotecaspublicas.gob.cl/donde-esta-mi-biblioteca-publica">bibliotecaspublicas.gob.cl</a>.</li>
-      <li id="n25">Sistema Nacional de Bibliotecas Públicas, <a href="https://www.bibliotecaspublicas.gob.cl/red-de-guaguatecas">Red de guaguatecas</a> (consultado en diciembre de 2026). El proyecto de 2025 creó 44 espacios bibliotecarios para la primera infancia.</li>
-      <li id="n26">Sistema Nacional de Bibliotecas Públicas, <a href="https://www.bibliotecaspublicas.gob.cl/sites/www.bibliotecaspublicas.gob.cl/files/2026-02/orientaciones-clubes-lectura%202025.pdf">Orientaciones para mediar y gestionar clubes de lectura</a> (noviembre de 2025): unas 2.700 personas en más de 270 clubes. Ver también <a href="https://www.bibliotecaspublicas.gob.cl/clubes-de-lectura">Clubes de lectura</a>.</li>
-      <li id="n27">Sistema Nacional de Bibliotecas Públicas, <a href="https://www.bibliotecaspublicas.gob.cl/clubes-de-lectura-en-bibliotecas-publicas/curso-practico-para-conduccion-de-clubes-de-lectura">Curso práctico para la conducción de clubes de lectura</a>: 30 horas, en línea y gratuito; más de 3.000 personas formadas.</li>
-      <li id="n28">Sistema Nacional de Bibliotecas Públicas, <a href="https://www.bibliotecaspublicas.gob.cl/biblioteca-publica-digital">Biblioteca Pública Digital</a>: más de 80.000 libros, préstamo de 14 días con RUT o pasaporte.</li>
-      <li id="n29">Universidad del Desarrollo, <a href="https://educacion.udd.cl/files/2026/06/policy-brief_comportamiento-lector-en-chile-2017_2024_cimaudd.pdf">Más lectura, misma cantidad de libros: el desafío lector de Chile entre 2017 y 2024</a> (junio de 2026). Las encuestas de 2017 y 2024 no tienen exactamente el mismo diseño.</li>
-      <li id="n30">Ministerio de Desarrollo Social y Familia, <a href="https://observatorio.ministeriodesarrollosocial.gob.cl/storage/docs/elpi/2024/Resultados_Transversales-ELPI.pdf">Encuesta Longitudinal de Primera Infancia: resultados de la ronda 2024</a> (noviembre de 2025). La cohorte tiene hoy entre 14 y 18 años; la ronda no trae datos de lectura a niños pequeños.</li>
-      <li id="n31">Natasha Dowdall y otros, <a href="https://doi.org/10.1111/cdev.13225">Shared Picture Book Reading Interventions for Child Language Development: A Systematic Review and Meta-Analysis</a>, <i>Child Development</i>, 91(2) (2020). 19 ensayos y 2.594 niños.</li>
-      <li id="n32">Claire Noble y otros, <a href="https://doi.org/10.1016/j.edurev.2019.100290">The impact of shared book reading on children's language skills: A meta-analysis</a>, <i>Educational Research Review</i>, 28 (2019). Efecto promedio g = 0,19; frente a un grupo de comparación que también leía, g = 0,03.</li>
-      <li id="n33">Maria Furenes, Natalia Kucirkova y Adriana Bus, <a href="https://doi.org/10.3102/0034654321998074">A Comparison of Children's Reading on Paper Versus Screen: A Meta-Analysis</a>, <i>Review of Educational Research</i>, 91(4) (2021).</li>
-      <li id="n34">Andre Nickow, Philip Oreopoulos y Vincent Quan, <a href="https://edworkingpapers.com/sites/default/files/ai20-267.pdf">The Impressive Effects of Tutoring on PreK-12 Learning: A Systematic Review and Meta-Analysis of the Experimental Evidence</a>, NBER Working Paper 27476 (2020), tabla 3A. Voluntarios: 0,21 desviaciones estándar; con una o dos sesiones semanales, 0,14 (no significativo); con cuatro o cinco, 0,60; más de 20 semanas, 0,26.</li>
-      <li id="n35">Fundación Letra Libre, <a href="https://www.letralibre.cl/tutores-letra-libre">Tutores Letra Libre</a> (consultado en diciembre de 2026). Requisitos: mayoría de edad, certificado de antecedentes, certificado de inhabilidades para trabajar con menores, entrevista y capacitación en línea.</li>
-      <li id="n36">Robin Jacob y otros, <a href="https://static1.squarespace.com/static/583b86882e69cfc61c6c26dc/t/595a36d24402439a88194a47/1499084499015/RP_JREE.pdf">Leveraging Volunteers: An Experimental Evaluation of a Tutoring Program for Struggling Readers</a>, <i>Journal of Research on Educational Effectiveness</i>, 9 (2016). Evaluación de Reading Partners con 1.265 estudiantes.</li>
-      <li id="n37">Sarah Miller y Paul Connolly, <a href="https://doi.org/10.3102/0162373712452628">A Randomized Controlled Trial Evaluation of Time to Read, a Volunteer Tutoring Program for 8- to 9-Year-Olds</a>, <i>Educational Evaluation and Policy Analysis</i>, 35(1) (2013). Una sesión de 30 minutos a la semana, 734 niños.</li>
-      <li id="n38">Sarah Miller, Paul Connolly y Lisa Maguire, <a href="https://doi.org/10.1177/1476718X11407989">The effects of a volunteer mentoring programme on reading outcomes among eight- to nine-year-old children</a>, <i>Journal of Early Childhood Research</i>, 10(2) (2012). Dos sesiones a la semana: fluidez d = 0,14 y sin efecto en comprensión.</li>
-      <li id="n39">Banco de Chile, <a href="https://sitiospublicos.bancochile.cl/nuestro-banco/es/prensa/noticias/detalle/banco-de-chile-y-fundacion-letra-libre-sellan-alianza-para-que-mil-ninos-vulnerables-aprendan-a-leer-y-escribir">Banco de Chile y Fundación Letra Libre sellan alianza para que mil niños vulnerables aprendan a leer y escribir</a> (marzo de 2025).</li>
-      <li id="n40">Ministerio de Educación, <a href="https://www.ayudamineduc.cl/ficha/plan-alfabetizacion-contigo-aprendo">Plan de Alfabetización Contigo Aprendo</a>: para personas de 15 años o más; grupos de 6 a 10 personas; inscripción entre el 15 de marzo y el 15 de mayo.</li>
-      <li id="n41">Shahzada Fikrat-Wevers, Roel van Steensel y Lidia Arends, <a href="https://doi.org/10.3102/0034654321998075">Effects of Family Literacy Programs on the Emergent Literacy Skills of Children From Low-SES Families: A Meta-Analysis</a>, <i>Review of Educational Research</i>, 91(4) (2021). Efecto inmediato d = 0,50; en el seguimiento, d = 0,16.</li>
-      <li id="n42">Claire Noble y otros, <a href="https://doi.org/10.1044/2020_JSLHR-19-00288">The Impact of Interactive Shared Book Reading on Children's Language Skills: A Randomized Controlled Trial</a>, <i>Journal of Speech, Language, and Hearing Research</i>, 63(6) (2020).</li>
-      <li id="n43">Suzanne Mol y otros, <a href="https://doi.org/10.1080/10409280701838603">Added Value of Dialogic Parent–Child Book Readings: A Meta-Analysis</a>, <i>Early Education and Development</i>, 19(1) (2008).</li>
-      <li id="n44">Andre Nickow, Philip Oreopoulos y Vincent Quan, <a href="https://doi.org/10.3102/00028312231208687">The Promise of Tutoring for PreK–12 Learning</a>, <i>American Educational Research Journal</i>, 61(1) (2024).</li>
-      <li id="n45">Gary Ritter y otros, <a href="https://doi.org/10.3102/0034654308325690">The Effectiveness of Volunteer Tutoring Programs for Elementary and Middle School Students: A Meta-Analysis</a>, <i>Review of Educational Research</i>, 79(1) (2009). Solo ensayos aleatorios.</li>
-      <li id="n46">J-PAL, <a href="https://www.povertyactionlab.org/es/evaluation/los-efectos-educativos-de-mediano-plazo-de-tutorias-de-corta-duracion-en-chile?lang=es">Los efectos educativos de mediano plazo de tutorías de corta duración en Chile</a>. Comprensión lectora: +0,11 desviaciones estándar; los estudiantes que evaluaron mejor la relación con su tutor tuvieron mejores resultados.</li>
-      <li id="n47">Yung Soo Lee y otros, <a href="https://doi.org/10.1177/0013124510381262">The Effect of the Experience Corps Program on Student Reading Outcomes</a>, <i>Education and Urban Society</i>, 44(1) (2012). Ensayo con 883 estudiantes de primero a tercero básico.</li>
-      <li id="n48">Marloes de Bondt, Ingrid Willenberg y Adriana Bus, <a href="https://doi.org/10.3102/0034654320922140">Do Book Giveaway Programs Promote the Home Literacy Environment and Children's Literacy-Related Behavior and Skills?</a>, <i>Review of Educational Research</i>, 90(3) (2020). Ambiente lector del hogar: d = 0,31.</li>
-      <li id="n49">James Kim y David Quinn, <a href="https://edpolicyinca.org/sites/default/files/2023-11/kim-quinn-2013-the-effects-of-summer-reading-on-low-income-children-s-literacy-achievement-from-kindergarten-to-grade-8.pdf">The Effects of Summer Reading on Low-Income Children's Literacy Achievement From Kindergarten to Grade 8</a>, <i>Review of Educational Research</i>, 83(3) (2013). En muestras de bajos ingresos, comprensión total d = 0,20.</li>
-      <li id="n50">Pablo Delgado y otros, <a href="https://doi.org/10.1016/j.edurev.2018.09.003">Don't throw away your printed books: A meta-analysis on the effects of reading media on reading comprehension</a>, <i>Educational Research Review</i>, 25 (2018).</li>
-      <li id="n51">Virginia Clinton, <a href="https://doi.org/10.1111/1467-9817.12269">Reading from paper compared to screens: A systematic review and meta-analysis</a>, <i>Journal of Research in Reading</i>, 42(2) (2019). Textos expositivos: g = -0,32; narrativos: g = -0,04.</li>
-      <li id="n52">Virginia Clinton-Lisell y Cara Litzinger, <a href="https://doi.org/10.1007/s10639-025-13843-8">Decoding digital reading: a network meta-analysis of comprehension across devices</a>, <i>Education and Information Technologies</i>, 31(6) (2026).</li>
-      <li id="n53">Carole Torgerson, Jill Porthouse y Greg Brooks, <a href="https://doi.org/10.1111/j.1467-9817.2005.00256.x">A systematic review of controlled trials evaluating interventions in adult literacy and numeracy</a>, <i>Journal of Research in Reading</i>, 28(2) (2005).</li>
-      <li id="n54">Niels-Hugo Blunch, <a href="https://doi.org/10.15185/izawol.374">Adult literacy programs in developing countries</a>, <i>IZA World of Labor</i>, 374 (2017).</li>
-      <li id="n55">Administración Nacional de Educación Pública de Uruguay, <a href="https://www.anep.edu.uy/sites/default/files/images/2021/noticias/noviembre/211130/ERCE2019_ppt_UY.pdf">ERCE 2019: presentación de resultados</a> (noviembre de 2021): «Chile y Bolivia, por el contexto sociopolítico de 2019, no pudieron realizar la aplicación».</li>
-      <li id="n56">Agencia de Calidad de la Educación, <a href="https://s3.us-east-1.amazonaws.com/archivos.agenciaeducacion.cl/Erce+2025+Informacion+Clave.pdf">ERCE 2025: información clave</a> (2025). Se aplicó entre septiembre y octubre de 2025.</li>
-    </ol>
-  </section>
+    </div></div>
+<div><h3 class="sub">Libros</h3><div class="recs">
+    <div class="recurso"><p class="tipo">Libro · Deusto, 2020 · en español</p><h3><a href="https://www.planetadelibros.com/libro-lector-vuelve-a-casa/309193">Lector, vuelve a casa</a></h3><p class="autor">Maryanne Wolf</p><p class="r">Una neurocientífica explica cómo la lectura en pantallas está cambiando nuestra forma de leer y entender. Da consejos para criar niños que lean en papel y en digital sin perder la lectura profunda.</p></div>
+    <div class="recurso"><p class="tipo">Libro · Fondo de Cultura Económica, 2015 · en español</p><h3><a href="https://www.marcialpons.es/libros/leer-el-mundo/9789877190786/">Leer el mundo</a></h3><p class="autor">Michèle Petit</p><p class="r">Una antropóloga recorre experiencias de mediadores de lectura en barrios pobres de América Latina. Sirve a quien quiere armar un club o leer con niños de su comunidad.</p></div>
+    </div></div>
+<div><h3 class="sub">Guías</h3><div class="recs">
+    <div class="recurso"><p class="tipo">Guía · gratuita · PDF</p><h3><a href="https://www.bibliotecaspublicas.gob.cl/sites/www.bibliotecaspublicas.gob.cl/files/2026-06/libro_orientaciones_guaguatecas_2026_digital.pdf">La biblioteca pública desde la cuna</a></h3><p class="autor">Sistema Nacional de Bibliotecas Públicas</p><p class="r">Orientaciones para leer, cantar y jugar con niños de cero a cuatro años. Útil para familias y para quien quiera leer a guaguas en una biblioteca o un jardín.</p></div>
+    <div class="recurso"><p class="tipo">Guía · gratuita · PDF</p><h3><a href="https://www.bibliotecaspublicas.gob.cl/sites/www.bibliotecaspublicas.gob.cl/files/2026-02/orientaciones-clubes-lectura%202025.pdf">Orientaciones para mediar y gestionar clubes de lectura</a></h3><p class="autor">Sistema Nacional de Bibliotecas Públicas</p><p class="r">Explica cómo formar un club de lectura, elegir los libros y conducir la conversación. Sirve para empezar uno en el trabajo o en la junta de vecinos.</p></div>
+    <div class="recurso"><p class="tipo">Guía · gratuita · PDF</p><h3><a href="https://www.fundacionlafuente.cl/2022/wp-content/uploads/2018/08/Cuentacuentos-l%C3%BAdicos-Manual.pdf">Cuentacuentos lúdicos</a></h3><p class="autor">Fundación La Fuente</p><p class="r">Una sesión de cuentacuentos paso a paso, en cinco páginas. Lista para un voluntario que va a leer por primera vez a un grupo de niños en un jardín, una biblioteca o una sede vecinal.</p></div>
+    </div></div>
+  </div></details></section>
+  </div>
 </div>
+
+<div class="ayuda w">
+    <p><b>Si un adulto quiere aprender a leer:</b> el Plan Contigo Aprendo es gratuito, y la inscripción se abre entre marzo y mayo en ayudamineduc.cl.<sup><a href="#n56">56</a></sup> <b>Para encontrar la biblioteca pública más cercana:</b> el buscador está en bibliotecaspublicas.gob.cl.<sup><a href="#n36">36</a></sup></p>
+  </div>
+
+<nav class="relacionados w" aria-label="Desafíos relacionados"><p>Desafíos relacionados</p><ul><li><a href="primera-infancia.html">Primera infancia y crianza</a></li><li><a href="convivencia-escolar.html">Vida escolar</a></li><li><a href="nivelacion.html">Nivelación de estudios</a></li><li><a href="pantallas.html">Pantallas y redes</a></li><li><a href="pobreza-infantil.html">Pobreza infantil</a></li><li><a href="neurodivergencias.html">Neurodivergencias</a></li></ul></nav>
+
+<section class="notas w" id="notas"><details><summary><h2>Notas y fuentes</h2></summary>
+    <ol>
+      <li id="n1">Natasha Dowdall y otros, <a href="https://doi.org/10.1111/cdev.13225">Shared Picture Book Reading Interventions for Child Language Development: A Systematic Review and Meta-Analysis</a>, <i>Child Development</i>, 91(2) (2020). 19 ensayos y 2.594 niños.</li>
+      <li id="n2">Claire Noble y otros, <a href="https://doi.org/10.1016/j.edurev.2019.100290">The impact of shared book reading on children's language skills: A meta-analysis</a>, <i>Educational Research Review</i>, 28 (2019). Efecto promedio g = 0,19; frente a un grupo de comparación que también leía, g = 0,03.</li>
+      <li id="n3">Chile Crece Más, <a href="https://www.crececontigo.gob.cl/tema/primeros-pasos-en-el-mundo-de-la-lectura/">Primeros pasos en el mundo de la lectura</a>, y el libro <a href="https://www.crececontigo.gob.cl/wp-content/uploads/2026/12/Descubriendo-Juntos_2026.pdf">Descubriendo Juntos 2026</a>, que se entrega en el control de salud.</li>
+      <li id="n4">Sistema Nacional de Bibliotecas Públicas, <a href="https://www.bibliotecaspublicas.gob.cl/red-de-guaguatecas">Red de guaguatecas</a> (consultado en diciembre de 2026). El proyecto de 2025 creó 44 espacios bibliotecarios para la primera infancia.</li>
+      <li id="n5">Sistema Nacional de Bibliotecas Públicas, <a href="https://www.bibliotecaspublicas.gob.cl/biblioteca-publica-digital">Biblioteca Pública Digital</a>: más de 80.000 libros, préstamo de 14 días con RUT o pasaporte.</li>
+      <li id="n6">Maria Furenes, Natalia Kucirkova y Adriana Bus, <a href="https://doi.org/10.3102/0034654321998074">A Comparison of Children's Reading on Paper Versus Screen: A Meta-Analysis</a>, <i>Review of Educational Research</i>, 91(4) (2021).</li>
+      <li id="n7">Verónica Cabezas, José Ignacio Cuesta y Francisco Gallego, <a href="https://www.economia.uc.cl/docs/doctra/dt-565.pdf">Does Short-Term School Tutoring have Medium-Term Effects? Experimental Evidence from Chile</a>, Documento de Trabajo 565, Instituto de Economía UC (2021). Ensayo en 85 escuelas con 6.129 estudiantes; deserción a 2017: -1,76 puntos porcentuales (-3,73 en estudiantes de alto riesgo); terminar la básica a tiempo: +4,53 puntos.</li>
+      <li id="n8">Andre Nickow, Philip Oreopoulos y Vincent Quan, <a href="https://edworkingpapers.com/sites/default/files/ai20-267.pdf">The Impressive Effects of Tutoring on PreK-12 Learning: A Systematic Review and Meta-Analysis of the Experimental Evidence</a>, NBER Working Paper 27476 (2020), tabla 3A. Voluntarios: 0,21 desviaciones estándar; con una o dos sesiones semanales, 0,14 (no significativo); con cuatro o cinco, 0,60; más de 20 semanas, 0,26.</li>
+      <li id="n9">Fundación Letra Libre, <a href="https://www.letralibre.cl/tutores-letra-libre">Tutores Letra Libre</a> (consultado en diciembre de 2026). Requisitos: mayoría de edad, certificado de antecedentes, certificado de inhabilidades para trabajar con menores, entrevista y capacitación en línea.</li>
+      <li id="n10">Fundación Conectado Aprendo, <a href="https://www.conectadoaprendo.cl/tutores">Tutores</a> (consultado en diciembre de 2026): tutorías en línea de dos horas a la semana durante dos meses; más de 2.500 duplas al año.</li>
+      <li id="n11">G5 Noticias, <a href="https://g5noticias.cl/2026/12/14/leer-es-poderoso-inicia-nueva-edicion-para-acompanar-la-lectura-de-los-ninos-durante-el-verano/">Leer es Poderoso inicia nueva edición para acompañar la lectura de los niños durante el verano</a> (diciembre de 2026). Programa de la <a href="https://www.familiasprimero.cl/leer-es-poderoso">Fundación Familias Primero</a>.</li>
+      <li id="n12">Robin Jacob y otros, <a href="https://static1.squarespace.com/static/583b86882e69cfc61c6c26dc/t/595a36d24402439a88194a47/1499084499015/RP_JREE.pdf">Leveraging Volunteers: An Experimental Evaluation of a Tutoring Program for Struggling Readers</a>, <i>Journal of Research on Educational Effectiveness</i>, 9 (2016). Evaluación de Reading Partners con 1.265 estudiantes.</li>
+      <li id="n13">Sarah Miller y Paul Connolly, <a href="https://doi.org/10.3102/0162373712452628">A Randomized Controlled Trial Evaluation of Time to Read, a Volunteer Tutoring Program for 8- to 9-Year-Olds</a>, <i>Educational Evaluation and Policy Analysis</i>, 35(1) (2013). Una sesión de 30 minutos a la semana, 734 niños.</li>
+      <li id="n14">Sarah Miller, Paul Connolly y Lisa Maguire, <a href="https://doi.org/10.1177/1476718X11407989">The effects of a volunteer mentoring programme on reading outcomes among eight- to nine-year-old children</a>, <i>Journal of Early Childhood Research</i>, 10(2) (2012). Dos sesiones a la semana: fluidez d = 0,14 y sin efecto en comprensión.</li>
+      <li id="n15">Banco de Chile, <a href="https://sitiospublicos.bancochile.cl/nuestro-banco/es/prensa/noticias/detalle/banco-de-chile-y-fundacion-letra-libre-sellan-alianza-para-que-mil-ninos-vulnerables-aprendan-a-leer-y-escribir">Banco de Chile y Fundación Letra Libre sellan alianza para que mil niños vulnerables aprendan a leer y escribir</a> (marzo de 2025).</li>
+      <li id="n16">Sistema Nacional de Bibliotecas Públicas, <a href="https://www.bibliotecaspublicas.gob.cl/clubes-de-lectura-en-bibliotecas-publicas/curso-practico-para-conduccion-de-clubes-de-lectura">Curso práctico para la conducción de clubes de lectura</a>: 30 horas, en línea y gratuito; más de 3.000 personas formadas.</li>
+      <li id="n17">Philip Gough y William Tunmer, <a href="https://doi.org/10.1177/074193258600700104">Decoding, Reading, and Reading Disability</a>, <i>Remedial and Special Education</i>, 7(1) (1986). Propone que comprender lo que se lee es el producto de decodificar las palabras y comprender el lenguaje.</li>
+      <li id="n18">Central Statistics Office de Irlanda, <a href="https://www.cso.ie/en/releasesandpublications/ep/p-piaac/programmefortheinternationalassessmentofadultcompetenciespiaac2023/internationalcomparison">PIAAC 2023: International comparison</a> (diciembre de 2024), tablas 3.1 y 3.4, con los resultados de la encuesta de competencias de adultos de la OCDE.</li>
+      <li id="n19">Agencia de Calidad de la Educación, <a href="https://s3.us-east-1.amazonaws.com/archivos.agenciaeducacion.cl/Entrega+Resultados+Simce+e+IDPS+2025.pdf">Entrega de Resultados Educativos 2025</a> (marzo de 2026). Lectura en cuarto básico: 276 puntos en 2025 y 278 en 2024; 27,0% Insuficiente, 25,6% Elemental y 47,5% Adecuado.</li>
+      <li id="n20">Agencia de Calidad de la Educación, <a href="https://s3.us-east-1.amazonaws.com/archivos.agenciaeducacion.cl/Entrega+Resultados+Simce+e+IDPS+2025.pdf">Entrega de Resultados Educativos 2025</a> (marzo de 2026). Lectura en octavo básico: 238 puntos; 42,3% Insuficiente, 38,8% Elemental y 18,9% Adecuado.</li>
+      <li id="n21">Agencia de Calidad de la Educación, <a href="https://s3.us-east-1.amazonaws.com/archivos.agenciaeducacion.cl/Entrega+Resultados+Simce+e+IDPS+2025.pdf">Entrega de Resultados Educativos 2025</a> (marzo de 2026). Lectura en segundo medio: 250 puntos; 48,0% Insuficiente y 22,4% Adecuado. Brechas por grupo socioeconómico: cuarto básico, 302 frente a 259 (76 puntos en 2002); segundo medio, 288 frente a 228 (228 también en 2001).</li>
+      <li id="n22">Universidad de Chile, <a href="https://uchile.cl/noticias/213473/60-de-estudiantes-de-2-basico-registran-baja-comprension-lectora">60% de estudiantes de 2° básico registran baja comprensión lectora</a> (enero de 2024), sobre el estudio de la Red Por Un Chile que Lee con 1.153 estudiantes de la Región Metropolitana en el primer semestre de 2023.</li>
+      <li id="n23">Universidad de Chile, <a href="https://uchile.cl/noticias/244837/65-de-los-estudiantes-de-3-basico-presenta-dificultades-lectoras">65% de los estudiantes de 3° básico presenta dificultades lectoras</a> (septiembre de 2026), sobre el estudio de M. Silva, E. Jéldrez y K. Cain. El 19% leía bien las palabras, pero tenía bajos resultados en comprensión. La nota no informa el tamaño de la muestra.</li>
+      <li id="n24">Radio Agricultura, <a href="https://www.radioagricultura.cl/noticias/nacional/chile-evaluara-por-primera-vez-la-comprension-y-fluidez-lectora-en-2-basico-conoce-que-es-impulso-lector_20261116/">Chile evaluará por primera vez la comprensión y fluidez lectora en 2° básico: conoce qué es Impulso Lector</a> (noviembre de 2026). Se aplicó entre el 16 de noviembre y el 4 de diciembre de 2026 a más de 278 mil estudiantes.</li>
+      <li id="n25">OCDE, <a href="https://hm.ee/sites/default/files/documents/2026-09/PISA2025%20Insights%20and%20interpretations_FINAL_v2.pdf">PISA 2025: Insights and Interpretations</a> (septiembre de 2026). Chile, 436 puntos en lectura; promedio OCDE, 463. Capítulo «Reading in reverse» sobre la caída de la lectura y la distracción digital en clases.</li>
+      <li id="n26">Instituto Nacional de Evaluación Educativa de España, <a href="https://www.educacionfpydeportes.gob.es/inee/gl/dam/jcr:77806291-3e72-42b4-8655-a61dea07e8ae/r7-1.pdf">R7.1 Competencia en lectura</a>, Sistema estatal de indicadores de la educación (2025), gráfico 1. Chile: bajo nivel 1, 25%; nivel 1, 28%; niveles 4 y 5, 2%.</li>
+      <li id="n27">Ministerio de Educación, Formación Profesional y Deportes de España, <a href="https://www.libreria.educacion.gob.es/ebook/185665/free_download">PIAAC 2023. Informe español</a> (2024), figuras 2.7, 3.1 y 3.2. Chile: 249 puntos con educación terciaria; promedio OCDE con educación media completa, 250. Cambio en lectura entre 2015 y 2023: -2 puntos, no significativo.</li>
+      <li id="n28">Ministerio de las Culturas, las Artes y el Patrimonio e Instituto Nacional de Estadísticas, <a href="https://www.cultura.gob.cl/participacioncultural/wp-content/uploads/sites/15/2025/08/cuadros_estadisticos_indicadores_especificos-enpccl_2024.xlsx">Encuesta Nacional de Participación Cultural y Comportamiento Lector 2024: indicadores específicos</a> (agosto de 2025), cuadros 52, 53, 63 y 78. Personas de 15 años o más en zonas urbanas.</li>
+      <li id="n29">Ministerio de las Culturas, las Artes y el Patrimonio e Instituto Nacional de Estadísticas, <a href="https://www.cultura.gob.cl/participacioncultural/wp-content/uploads/sites/15/2025/08/cuadros-estadisticos-indicadores-principales-enpc-2024.xlsx">Encuesta Nacional de Participación Cultural y Comportamiento Lector 2024: indicadores principales</a> (agosto de 2025), cuadros 113 y 148. Lectura de al menos 15 minutos, diaria o semanal.</li>
+      <li id="n30">Hanne Hjetland y otros, <a href="https://doi.org/10.4073/csr.2017.14">Preschool predictors of later reading comprehension ability: a systematic review</a>, <i>Campbell Systematic Reviews</i>, 13(1) (2017). Revisión de 64 estudios longitudinales.</li>
+      <li id="n31">Ministerio de las Culturas, las Artes y el Patrimonio e Instituto Nacional de Estadísticas, <a href="https://www.cultura.gob.cl/participacioncultural/wp-content/uploads/sites/15/2025/08/presentacion-resultados-enpccl-2024.pdf">Presentación de resultados de la Encuesta Nacional de Participación Cultural y Comportamiento Lector 2024</a> (agosto de 2025). Lectura en voz alta a niños menores de 14 años en el último mes: diariamente 20,7%, varias veces a la semana 27,9%, nunca 24,9%. Préstamos de la Biblioteca Pública Digital: 439.752 en 2024.</li>
+      <li id="n32">Ministerio de las Culturas, las Artes y el Patrimonio e Instituto Nacional de Estadísticas, <a href="https://www.cultura.gob.cl/participacioncultural/resultados-enpccl-2024/">microdatos de la Encuesta Nacional de Participación Cultural y Comportamiento Lector 2024</a> (agosto de 2025). Cálculo propio con el factor de expansión de hogares, sin intervalos de confianza; el total nacional reproduce el cuadro oficial. Nivel socioeconómico y educación de la persona encuestada, que no siempre es la madre o el padre. Solo zonas urbanas.</li>
+      <li id="n33">Pontificia Universidad Católica de Chile, <a href="https://www.uc.cl/noticias/lanzan-convocatoria-de-tutorias-para-fortalecer-habilidades-de-lectura-y-escritura-en-escolares/">Lanzan convocatoria de tutorías para fortalecer habilidades de lectura y escritura en escolares</a> (2023).</li>
+      <li id="n34">Acción Educar, <a href="https://accioneducar.cl/wp-content/uploads/2024/06/Estado-de-la-reactivacion-educativa.pdf">Reactivación educativa: ¿en qué estamos?</a> (junio de 2024). El Plan Nacional de Tutorías llegó en 2023 a 21.129 estudiantes, el 0,6% de la matrícula. No se encontró una evaluación de impacto del plan.</li>
+      <li id="n35">Fundación Letra Libre, <a href="https://www.letralibre.cl/nuestro-impacto">Nuestro impacto</a> (consultado en diciembre de 2026): 8.627 estudiantes, 250 establecimientos, 117 comunas y 16 regiones.</li>
+      <li id="n36">Sistema Nacional de Bibliotecas Públicas, <a href="https://www.bibliotecaspublicas.gob.cl/sites/www.bibliotecaspublicas.gob.cl/files/2025-04/InformeGestionSNBP2024_final%20%281%29.pdf">Informe de Gestión 2024</a> (abril de 2025), tablas 1 y 28. Buscador de bibliotecas: <a href="https://www.bibliotecaspublicas.gob.cl/donde-esta-mi-biblioteca-publica">bibliotecaspublicas.gob.cl</a>.</li>
+      <li id="n37">Sistema Nacional de Bibliotecas Públicas, <a href="https://www.bibliotecaspublicas.gob.cl/sites/www.bibliotecaspublicas.gob.cl/files/2026-02/orientaciones-clubes-lectura%202025.pdf">Orientaciones para mediar y gestionar clubes de lectura</a> (noviembre de 2025): unas 2.700 personas en más de 270 clubes. Ver también <a href="https://www.bibliotecaspublicas.gob.cl/clubes-de-lectura">Clubes de lectura</a>.</li>
+      <li id="n38">Universidad del Desarrollo, <a href="https://educacion.udd.cl/files/2026/06/policy-brief_comportamiento-lector-en-chile-2017_2024_cimaudd.pdf">Más lectura, misma cantidad de libros: el desafío lector de Chile entre 2017 y 2024</a> (junio de 2026). Las encuestas de 2017 y 2024 no tienen exactamente el mismo diseño.</li>
+      <li id="n39">Ministerio de Desarrollo Social y Familia, <a href="https://observatorio.ministeriodesarrollosocial.gob.cl/storage/docs/elpi/2024/Resultados_Transversales-ELPI.pdf">Encuesta Longitudinal de Primera Infancia: resultados de la ronda 2024</a> (noviembre de 2025). La cohorte tiene hoy entre 14 y 18 años; la ronda no trae datos de lectura a niños pequeños.</li>
+      <li id="n40">Shahzada Fikrat-Wevers, Roel van Steensel y Lidia Arends, <a href="https://doi.org/10.3102/0034654321998075">Effects of Family Literacy Programs on the Emergent Literacy Skills of Children From Low-SES Families: A Meta-Analysis</a>, <i>Review of Educational Research</i>, 91(4) (2021). Efecto inmediato d = 0,50; en el seguimiento, d = 0,16.</li>
+      <li id="n41">Claire Noble y otros, <a href="https://doi.org/10.1044/2020_JSLHR-19-00288">The Impact of Interactive Shared Book Reading on Children's Language Skills: A Randomized Controlled Trial</a>, <i>Journal of Speech, Language, and Hearing Research</i>, 63(6) (2020).</li>
+      <li id="n42">Suzanne Mol y otros, <a href="https://doi.org/10.1080/10409280701838603">Added Value of Dialogic Parent–Child Book Readings: A Meta-Analysis</a>, <i>Early Education and Development</i>, 19(1) (2008).</li>
+      <li id="n43">Andre Nickow, Philip Oreopoulos y Vincent Quan, <a href="https://doi.org/10.3102/00028312231208687">The Promise of Tutoring for PreK–12 Learning</a>, <i>American Educational Research Journal</i>, 61(1) (2024).</li>
+      <li id="n44">Gary Ritter y otros, <a href="https://doi.org/10.3102/0034654308325690">The Effectiveness of Volunteer Tutoring Programs for Elementary and Middle School Students: A Meta-Analysis</a>, <i>Review of Educational Research</i>, 79(1) (2009). Solo ensayos aleatorios.</li>
+      <li id="n45">J-PAL, <a href="https://www.povertyactionlab.org/es/evaluation/los-efectos-educativos-de-mediano-plazo-de-tutorias-de-corta-duracion-en-chile?lang=es">Los efectos educativos de mediano plazo de tutorías de corta duración en Chile</a>. Comprensión lectora: +0,11 desviaciones estándar; los estudiantes que evaluaron mejor la relación con su tutor tuvieron mejores resultados.</li>
+      <li id="n46">Yung Soo Lee y otros, <a href="https://doi.org/10.1177/0013124510381262">The Effect of the Experience Corps Program on Student Reading Outcomes</a>, <i>Education and Urban Society</i>, 44(1) (2012). Ensayo con 883 estudiantes de primero a tercero básico.</li>
+      <li id="n47">Marloes de Bondt, Ingrid Willenberg y Adriana Bus, <a href="https://doi.org/10.3102/0034654320922140">Do Book Giveaway Programs Promote the Home Literacy Environment and Children's Literacy-Related Behavior and Skills?</a>, <i>Review of Educational Research</i>, 90(3) (2020). Ambiente lector del hogar: d = 0,31.</li>
+      <li id="n48">James Kim y David Quinn, <a href="https://edpolicyinca.org/sites/default/files/2023-11/kim-quinn-2013-the-effects-of-summer-reading-on-low-income-children-s-literacy-achievement-from-kindergarten-to-grade-8.pdf">The Effects of Summer Reading on Low-Income Children's Literacy Achievement From Kindergarten to Grade 8</a>, <i>Review of Educational Research</i>, 83(3) (2013). En muestras de bajos ingresos, comprensión total d = 0,20.</li>
+      <li id="n49">Pablo Delgado y otros, <a href="https://doi.org/10.1016/j.edurev.2018.09.003">Don't throw away your printed books: A meta-analysis on the effects of reading media on reading comprehension</a>, <i>Educational Research Review</i>, 25 (2018).</li>
+      <li id="n50">Virginia Clinton, <a href="https://doi.org/10.1111/1467-9817.12269">Reading from paper compared to screens: A systematic review and meta-analysis</a>, <i>Journal of Research in Reading</i>, 42(2) (2019). Textos expositivos: g = -0,32; narrativos: g = -0,04.</li>
+      <li id="n51">Virginia Clinton-Lisell y Cara Litzinger, <a href="https://doi.org/10.1007/s10639-025-13843-8">Decoding digital reading: a network meta-analysis of comprehension across devices</a>, <i>Education and Information Technologies</i>, 31(6) (2026).</li>
+      <li id="n52">Carole Torgerson, Jill Porthouse y Greg Brooks, <a href="https://doi.org/10.1111/j.1467-9817.2005.00256.x">A systematic review of controlled trials evaluating interventions in adult literacy and numeracy</a>, <i>Journal of Research in Reading</i>, 28(2) (2005).</li>
+      <li id="n53">Niels-Hugo Blunch, <a href="https://doi.org/10.15185/izawol.374">Adult literacy programs in developing countries</a>, <i>IZA World of Labor</i>, 374 (2017).</li>
+      <li id="n54">Administración Nacional de Educación Pública de Uruguay, <a href="https://www.anep.edu.uy/sites/default/files/images/2021/noticias/noviembre/211130/ERCE2019_ppt_UY.pdf">ERCE 2019: presentación de resultados</a> (noviembre de 2021): «Chile y Bolivia, por el contexto sociopolítico de 2019, no pudieron realizar la aplicación».</li>
+      <li id="n55">Agencia de Calidad de la Educación, <a href="https://s3.us-east-1.amazonaws.com/archivos.agenciaeducacion.cl/Erce+2025+Informacion+Clave.pdf">ERCE 2025: información clave</a> (2025). Se aplicó entre septiembre y octubre de 2025.</li>
+      <li id="n56">Ministerio de Educación, <a href="https://www.ayudamineduc.cl/ficha/plan-alfabetizacion-contigo-aprendo">Plan de Alfabetización Contigo Aprendo</a>: para personas de 15 años o más; grupos de 6 a 10 personas; inscripción entre el 15 de marzo y el 15 de mayo.</li>
+    </ol>
+</details></section>
 </main>
 
-
-<style id="guia-css">
-.guia{position:fixed; z-index:20; font-family:var(--f-ui); opacity:0; pointer-events:none; transition:opacity .2s}
-.guia.ver{opacity:1; pointer-events:auto}
-.guia ol{list-style:none; margin:0; padding:0}
-.guia a{display:flex; gap:10px; align-items:baseline; text-decoration:none; color:var(--gris); font:500 14px/1.3 var(--f-ui); padding:7px 0 7px 14px; border-left:3px solid var(--linea)}
-.guia a b{font:400 16px/1 'Anton',Impact,sans-serif; color:inherit; min-width:.8em}
-.guia a:hover{color:var(--negro)}
-.guia a.activo{color:var(--negro); font-weight:700; border-left-color:var(--coral)}
-.guia a.activo b{color:var(--coral)}
-.guia .g-tit{font:italic 400 15px/1.2 var(--f-texto); color:var(--gris); margin:0 0 10px}
-.guia-fila{display:none}
-@media (min-width:1180px){
-  .guia{top:110px; left:max(24px, calc(50% - 340px - 250px)); width:210px; background:var(--crema); padding:16px 16px 12px; border:1px solid var(--linea)}
-}
-@media (max-width:1179px){
-  .guia{top:var(--guia-top,0px); left:0; right:0; background:var(--crema); border-bottom:1px solid var(--linea); box-shadow:0 2px 10px rgba(0,0,0,.06)}
-  .guia .g-tit{display:none}
-  .cab{padding-top:calc(clamp(48px,7vw,96px) + 52px)}
-  .guia-fila{display:flex; align-items:center; gap:4px; padding:0 8px 0 18px; height:52px}
-  .guia-btn{display:flex; align-items:center; gap:10px; flex:1; min-width:0; background:none; border:0; padding:0; font:700 15px/1.2 var(--f-ui); color:var(--negro); text-align:left; cursor:pointer}
-  .guia-btn b{font:400 20px/1 'Anton',Impact,sans-serif; color:var(--coral)}
-  .guia-btn span{overflow:hidden; text-overflow:ellipsis; white-space:nowrap}
-  .guia-btn i{font-style:normal; color:var(--gris); margin-left:auto; transition:transform .2s}
-  .guia.abierta .guia-btn i{transform:rotate(180deg)}
-  .guia-flecha{flex:none; width:40px; height:40px; border:0; background:none; font:700 20px/1 var(--f-ui); color:var(--negro); cursor:pointer}
-  .guia-flecha:disabled{color:var(--linea); cursor:default}
-  .guia ol{display:none; padding:4px 18px 14px}
-  .guia.abierta ol{display:block}
-}
-.parte{scroll-margin-top:72px}
-@media (prefers-reduced-motion:reduce){.guia{transition:none}}
-</style>
-<script>
-(function(){
-  var links=[].slice.call(document.querySelectorAll('.indice ol a'));
-  if(!links.length) return;
-  var items=links.map(function(a,i){return {id:a.getAttribute('href').slice(1), txt:a.textContent, n:i+1}});
-  var nav=document.createElement('nav'); nav.className='guia'; nav.setAttribute('aria-label','Capítulos de este desafío');
-  nav.innerHTML='<div class="guia-fila"><button class="guia-flecha" data-d="-1" aria-label="Capítulo anterior">‹</button><button class="guia-btn" aria-expanded="false"><b></b><span></span><i>▾</i></button><button class="guia-flecha" data-d="1" aria-label="Capítulo siguiente">›</button></div><p class="g-tit">En este desafío</p><ol>'+
-    items.map(function(it){return '<li><a href="#'+it.id+'"><b>'+it.n+'</b>'+it.txt+'</a></li>'}).join('')+'</ol>';
-  document.body.appendChild(nav);
-  var as=[].slice.call(nav.querySelectorAll('ol a')), btn=nav.querySelector('.guia-btn'), actual=0;
-  function ir(i){var el=document.getElementById(items[i].id); if(el) el.scrollIntoView({behavior: matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'}); nav.classList.remove('abierta'); btn.setAttribute('aria-expanded','false');}
-  as.forEach(function(a,i){a.addEventListener('click',function(e){e.preventDefault(); ir(i);})});
-  btn.addEventListener('click',function(){var ab=nav.classList.toggle('abierta'); btn.setAttribute('aria-expanded',ab)});
-  [].forEach.call(nav.querySelectorAll('.guia-flecha'),function(f){f.addEventListener('click',function(){var j=actual+ +f.dataset.d; if(j>=0&&j<items.length) ir(j);})});
-  var indice=document.querySelector('.indice');
-  function marcar(){
-    var y=innerHeight*0.3, k=0;
-    items.forEach(function(it,i){var el=document.getElementById(it.id); if(el && el.getBoundingClientRect().top<=y) k=i;});
-    actual=k;
-    as.forEach(function(a,i){a.classList.toggle('activo',i===k); if(i===k) a.setAttribute('aria-current','true'); else a.removeAttribute('aria-current');});
-    btn.querySelector('b').textContent=items[k].n; btn.querySelector('span').textContent=items[k].txt;
-    var fl=nav.querySelectorAll('.guia-flecha'); fl[0].disabled=k===0; fl[1].disabled=k===items.length-1;
-    var r=indice.getBoundingClientRect(); var notas=document.getElementById('notas');
-    var fin=notas && notas.getBoundingClientRect().top<innerHeight*0.5;
-    var mg=document.querySelector('.migas'); nav.style.setProperty('--guia-top', (mg ? Math.max(0, Math.round(mg.getBoundingClientRect().bottom)) : 0)+'px');
-    var movil=matchMedia('(max-width:1179px)').matches; /* en móvil la barra se ve desde el inicio */
-    nav.classList.toggle('ver', (movil || r.bottom<0) && !fin);
-    if(!nav.classList.contains('ver')) nav.classList.remove('abierta');
-  }
-  addEventListener('scroll',marcar,{passive:true}); addEventListener('resize',marcar); marcar();
-})();
-</script>
+<script src="../js/desafio.js?v=1"></script>
 <script src="../js/datos/areas.js?v=46"></script>
 <script src="../js/menu.js?v=5" data-base="../"></script>
 </body>

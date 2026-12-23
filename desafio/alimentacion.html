@@ -7,279 +7,83 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@500;600;700;800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
-<style>
-:root{--coral:#F0503A; --oscuro:#123F2B; --negro:#151515; --crema:#FBF6EC; --lila:#B8A4F2; --helecho:#70B865; --gris:#5b5750; --coral-txt:#B8321D; --linea:#e4dccb;
-  --f-ui:'Archivo',system-ui,sans-serif; --f-texto:'Source Serif 4',Georgia,serif}
-*{box-sizing:border-box}
-body{margin:0; background:var(--crema); color:var(--negro); font:400 20px/1.65 var(--f-texto); -webkit-font-smoothing:antialiased}
-a{color:inherit}
-.barra{display:flex; align-items:center; justify-content:space-between; padding:18px clamp(20px,4vw,48px); border-bottom:1px solid var(--linea)}
-.marca{font:400 24px/1 'Anton',sans-serif; color:var(--coral); letter-spacing:.02em; text-transform:uppercase; text-decoration:none}
-.nav{display:flex; gap:24px; font:600 15px/1 var(--f-ui)}
-.nav a{text-decoration:none}
-.col{max-width:680px; margin:0 auto; padding:0 22px}
-.cab{padding-top:clamp(48px,7vw,96px); padding-bottom:36px}
-.ruta{font:600 14px/1.4 var(--f-ui); color:var(--gris); margin:0 0 22px}
-.ruta a{text-decoration:none; color:var(--oscuro)}
-h1{font:800 clamp(38px,5.2vw,60px)/1.05 var(--f-ui); letter-spacing:-.025em; margin:0 0 26px; text-wrap:balance}
-.ir{margin:4px 0 14px}
-.ir a{display:inline-flex; align-items:center; gap:18px; padding:10px 10px 10px 24px; background:var(--coral); color:var(--negro); border-radius:999px; text-decoration:none; transition:transform .25s cubic-bezier(.16,1,.3,1), background .2s}
-.ir-txt{display:flex; flex-direction:column; line-height:1.15}
-.ir-txt em{font:italic 400 17px/1.15 var(--f-texto)}
-.ir-txt b{font:800 19px/1.15 var(--f-ui); letter-spacing:-.01em}
-.ir-flecha{display:grid; place-items:center; width:46px; height:46px; border-radius:50%; background:var(--negro); color:#fff; flex:none; transition:transform .25s cubic-bezier(.16,1,.3,1)}
-.ir-flecha svg{width:20px; height:20px; fill:none; stroke:currentColor; stroke-width:2.2; stroke-linecap:round; stroke-linejoin:round}
-.ir a:hover{transform:translateY(-2px); background:#F26A55}
-.ir a:hover .ir-flecha{transform:translateY(3px)}
-.ir a:focus-visible{outline:3px solid var(--negro); outline-offset:3px}
-@media (prefers-reduced-motion:reduce){.ir a,.ir-flecha{transition:none}}
-.entrada{font:400 clamp(21px,2vw,24px)/1.5 var(--f-texto); color:#2b2824; margin:0 0 28px}
-.meta{font:500 14px/1.5 var(--f-ui); color:var(--gris); margin:0; padding-top:18px; border-top:1px solid var(--linea)}
-figure.foto{margin:0 auto 12px; max-width:1100px; padding:0 22px}
-figure.foto img{width:100%; aspect-ratio:16/8; object-fit:cover; display:block}
-figure.foto figcaption{font:500 14px/1.5 var(--f-ui); color:var(--gris); margin-top:10px}
-.indice{margin:56px 0 8px; padding:22px 0; border-top:2px solid var(--negro); border-bottom:1px solid var(--linea); font:600 16px/1.5 var(--f-ui)}
-.indice p{margin:0 0 10px; font:italic 400 18px/1.2 var(--f-texto); color:var(--gris)}
-.indice ol{margin:0; padding-left:22px}
-.indice a{text-decoration:none}
-.indice a:hover{text-decoration:underline}
-section.parte{padding-top:64px}
-h2{font:700 clamp(27px,3vw,34px)/1.15 var(--f-ui); letter-spacing:-.02em; margin:0 0 22px; text-wrap:balance}
-h2:has(.n){display:flex; align-items:center; gap:.42em; font-size:clamp(30px,3.6vw,42px); line-height:1.08}
-h2 .n{flex:none; font:400 1.5em/1 'Anton',Impact,sans-serif; color:var(--coral); letter-spacing:0; padding-right:.36em; border-right:3px solid currentColor}
-h3{font:700 21px/1.3 var(--f-ui); letter-spacing:-.01em; margin:40px 0 10px}
-p{margin:0 0 22px}
-sup a{font:700 12px/1 var(--f-ui); color:var(--coral-txt); text-decoration:none; padding:0 1px}
-.grafico{margin:34px 0 34px; padding:24px 0; border-top:1px solid var(--linea); border-bottom:1px solid var(--linea)}
-.grafico h3{font:700 16px/1.35 var(--f-ui); margin:0 0 18px}
-.barras{display:grid; grid-template-columns:repeat(4,1fr); gap:18px; align-items:end; height:210px}
-.barras div{display:flex; flex-direction:column; justify-content:flex-end; height:calc(100% - 78px)}
-.barras span{display:block; flex:none; background:var(--coral); opacity:.45}
-.barras div:last-child span{opacity:1}
-.barras.tres{grid-template-columns:repeat(3,1fr); max-width:560px}
-.barras.dos{grid-template-columns:repeat(2,1fr); max-width:460px}
-.barras b{font:700 26px/1 var(--f-ui); margin-bottom:8px}
-.barras i{font:500 14px/1.25 var(--f-ui); font-style:normal; color:var(--gris); margin-top:8px; height:2.5em; flex:none}
-.grafico small{display:block; font:500 13px/1.45 var(--f-ui); color:var(--gris); margin-top:16px}
-blockquote{margin:40px 0; padding:0 0 0 24px; border-left:3px solid var(--coral)}
-blockquote p{font:400 italic 24px/1.45 var(--f-texto); margin:0 0 12px}
-blockquote footer{font:500 14px/1.45 var(--f-ui); color:var(--gris)}
-.tuyo{background:var(--oscuro); color:#fff; margin-top:72px; padding:clamp(56px,7vw,88px) 0}
-.tuyo h2 .n{color:var(--helecho)}
-.tuyo p{color:#eef2ee}
-.tuyo blockquote{border-left-color:var(--helecho)}
-.tuyo blockquote p{color:#fff}
-.tuyo blockquote footer{color:#fff}
-.tuyo sup a{color:var(--helecho)}
-.preguntas{list-style:none; margin:40px 0 0; padding:0; border-top:1px solid rgba(255,255,255,.2)}
-.preguntas li{font:600 clamp(22px,2.4vw,27px)/1.35 var(--f-ui); letter-spacing:-.01em; padding:22px 0; border-bottom:1px solid rgba(255,255,255,.2)}
-.circulos{margin-top:8px}
-.circulos{position:relative}
-.circulos{--col:64px}
-.circulo{position:relative; display:grid; grid-template-columns:var(--col) 1fr; column-gap:22px; padding:0 0 40px}
-.circulo>*{grid-column:2}
-.circulo::before{content:""; grid-column:1; grid-row:1 / span 9; justify-self:center; align-self:start; margin-top:2px; width:var(--d,16px); height:var(--d,16px); border-radius:50%; border:2px solid var(--coral); background:var(--crema); position:relative; z-index:1}
-.circulo:not(:last-child)::after{content:""; position:absolute; left:calc(var(--col) / 2 - 1px); top:calc(var(--d,16px) + 4px); bottom:0; width:2px; background:var(--linea)}
-.circulo:nth-child(1){--d:14px}.circulo:nth-child(2){--d:22px}.circulo:nth-child(3){--d:30px}.circulo:nth-child(4){--d:38px}.circulo:nth-child(5){--d:46px}.circulo:nth-child(6){--d:54px}.circulo:nth-child(n+7){--d:60px}
-.circulo:last-child::before{background:var(--coral)}
-@media (max-width:600px){.circulos{--col:40px}.circulo{column-gap:12px}.circulo:nth-child(n+4){--d:34px}}
-.circulo .donde{font:italic 400 18px/1.2 var(--f-texto); color:var(--coral-txt); margin:0 0 6px}
-.circulo h3{margin:0 0 10px; font-size:24px}
-.circulo p:last-child{margin-bottom:0}
-.org{display:flex; gap:10px; flex-wrap:wrap; margin-top:16px}
-.org a{font:600 15px/1 var(--f-ui); border:1.5px solid var(--negro); border-radius:999px; padding:10px 16px; text-decoration:none}
-.nosabe{background:#f3ecdd; padding:30px 28px; margin-top:28px}
-.nosabe p:last-child{margin:0}
-.profundizar{margin-top:72px}
-.profundizar h3.sub{font:italic 400 22px/1.2 var(--f-texto); color:var(--negro); margin:44px 0 4px; padding-bottom:10px; border-bottom:1px solid var(--linea)}
-.recurso{padding:24px 0; border-bottom:1px solid var(--linea)}
-.recurso:first-of-type{border-top:2px solid var(--negro)}
-.recurso .tipo{font:600 14px/1.4 var(--f-ui); color:var(--gris); margin:0 0 6px}
-.recurso h3{font:700 20px/1.3 var(--f-ui); letter-spacing:-.01em; margin:0 0 4px}
-.recurso h3 a{text-decoration:none} .recurso h3 a:hover{text-decoration:underline}
-.recurso .autor{font:500 15px/1.4 var(--f-ui); margin:0 0 10px}
-.recurso p.r{font-size:18px; margin:0}
-.orgs{margin-top:20px; display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px}
-.orgs a{display:flex; flex-direction:column; gap:12px; padding:22px 22px 20px; background:#fff; border:1px solid var(--linea); border-top:3px solid var(--oscuro); text-decoration:none; color:inherit; transition:border-color .2s}
-.orgs img{width:48px; height:48px; border-radius:50%; background:#fff; border:1px solid var(--linea); padding:9px; flex:none}
-.orgs a>div{display:flex; flex-direction:column; flex:1}
-.orgs h3{font:700 19px/1.25 var(--f-ui); margin:0 0 6px}
-.orgs p{font-size:17px; line-height:1.45; margin:0 0 14px; flex:1}
-.orgs span{font:600 14px/1 var(--f-ui); color:var(--coral-txt)}
-.orgs a:hover{border-top-color:var(--coral)}
-.orgs a:hover h4{text-decoration:underline}
-.orgs a:focus-visible{outline:3px solid var(--coral); outline-offset:2px}
-@media (max-width:560px){.orgs{grid-template-columns:1fr}}
-.buscar-orgs{display:flex; align-items:center; justify-content:space-between; gap:18px; margin-top:16px; padding:22px 24px; background:var(--oscuro); color:#fff; text-decoration:none}
-.buscar-orgs b{display:block; font:700 20px/1.25 var(--f-ui); margin-bottom:4px}
-.buscar-orgs span{display:block; font:500 16px/1.4 var(--f-ui); color:#d9e6dc}
-.buscar-orgs i{font:700 26px/1 var(--f-ui); font-style:normal; flex:none}
-.buscar-orgs:hover b{text-decoration:underline}
-.buscar-orgs:focus-visible{outline:3px solid var(--coral); outline-offset:2px}
-
-.video{position:relative; aspect-ratio:16/9; background:#000; margin:0 0 16px}
-.video iframe{position:absolute; inset:0; width:100%; height:100%; border:0}
-.recurso.lectura{display:flex; gap:20px; align-items:flex-start}
-.mini{flex:none; width:120px; height:90px; object-fit:cover; border:1px solid var(--linea); background:#fff; display:block}
-.mini.tipo-txt{display:flex; flex-direction:column; justify-content:space-between; padding:10px; font:700 13px/1.2 var(--f-ui); color:#fff; text-decoration:none}
-.mini.tipo-txt small{font:600 11px/1.2 var(--f-ui); opacity:.85}
-@media (max-width:640px){.mini{width:88px; height:68px}}
-.ayuda{font:500 16px/1.5 var(--f-ui); border-top:2px solid var(--negro); padding-top:20px; margin-top:64px}
-.ayuda b{font-weight:700}
-.ayuda p{margin:0 0 8px}
-.notas{font:400 15px/1.55 var(--f-ui); color:#3a3631; margin-top:56px; padding:28px 0 96px; border-top:1px solid var(--linea)}
-.notas h2{font-size:20px; margin-bottom:16px}
-.notas ol{padding-left:22px; margin:0}
-.notas li{margin-bottom:8px}
-@media (max-width:640px){body{font-size:18px} .nav{gap:16px; font-size:14px} .nav .nb{display:none} .barra{flex-wrap:wrap; row-gap:12px} .nav{width:100%; justify-content:space-between} figure.foto{padding:0} figure.foto figcaption{padding:0 22px} .barras{height:180px; margin-bottom:40px}}
-
-.relacionados{margin:56px 0 0; padding:22px 0 18px; border-top:2px solid var(--negro)}
-.relacionados+.indice{margin-top:28px}
-.relacionados p{margin:0 0 10px; font:italic 400 18px/1.2 var(--f-texto); color:var(--gris)}
-.relacionados ul{list-style:none; margin:0; padding:0; columns:2; column-gap:28px}
-.relacionados li{font:600 16px/1.35 var(--f-ui); padding:5px 0; break-inside:avoid}
-.relacionados a{text-decoration:none}
-.relacionados a:hover{text-decoration:underline}
-.relacionados small{font:500 13px/1 var(--f-ui); color:var(--gris)}
-@media (max-width:560px){.relacionados ul{columns:1}}
-.migas{position:sticky; top:0; z-index:40; background:rgba(251,246,236,.95); -webkit-backdrop-filter:blur(10px); backdrop-filter:blur(10px); border-bottom:1px solid var(--linea); padding:11px clamp(20px,4vw,48px)}
-.migas ol{list-style:none; margin:0; padding:0; display:flex; align-items:center; gap:8px; font:600 14px/1.3 var(--f-ui); color:var(--gris); white-space:nowrap; overflow:hidden}
-.migas li{display:flex; align-items:center; gap:8px; min-width:0}
-.migas li:not([aria-current]){flex:none}
-.migas li+li::before{content:"›"; color:var(--coral); font-weight:700}
-.migas a{color:var(--gris); text-decoration:none}
-.migas a:hover{color:var(--negro); text-decoration:underline; text-underline-offset:3px}
-.migas [aria-current]{color:var(--negro); overflow:hidden; text-overflow:ellipsis}
-.migas [aria-current] span{overflow:hidden; text-overflow:ellipsis}
-.circulo{scroll-margin-top:64px}
-.nav a{white-space:nowrap}
-@media (max-width:760px){.nav{overflow-x:auto; scrollbar-width:none; gap:18px}.nav::-webkit-scrollbar{display:none}}
-.puerta{margin:30px 0 34px; padding:20px 22px; background:#f3ecdd; border-left:4px solid var(--coral)}
-.puerta p{font:500 17px/1.5 var(--f-ui); margin:0 0 10px}
-.puerta a{font:700 16px/1.3 var(--f-ui); color:var(--coral-txt); text-underline-offset:3px}
-.puerta a i{font-style:normal}
-.puerta a:hover{color:var(--negro)}
-.puerta a[data-prep] i::after{content:"  En preparación"; font:500 13px/1 var(--f-ui); color:var(--gris)}
-</style>
+<link rel="stylesheet" href="../css/desafio.css?v=4">
 </head>
 <body>
 <header class="barra"><a class="marca" href="../#/">Minga Social</a><nav class="nav"><a href="../#/temas">Causas</a><a href="../que-puedo-hacer.html">¿Qué puedo hacer?</a><a href="../#/noticias">Noticias</a><a href="../organizaciones.html">Organizaciones</a><a href="../#/minga">¿Qué es una minga?</a><a class="nb" href="../#/buscar">Buscar</a></nav></header>
-<nav class="migas" aria-label="Estás en"><ol><li><a href="../#/temas">Causas</a></li><li><a href="../#/area/salud">Salud y salud mental</a></li><li aria-current="page"><span>Alimentación y actividad física</span></li></ol></nav>
-<main>
-<div class="col cab">
-  <h1>Alimentación y actividad física</h1>
-  <p class="entrada">Una mujer se pone las zapatillas, mira por la ventana y se las vuelve a sacar. La plaza queda cerca, pero está oscureciendo y no tiene con quién ir. En Chile, ocho de cada diez adultos tienen una plaza, una cancha u otro lugar para moverse a media hora o menos de su casa, y casi la mitad no lo usa. Comer bien también se ha puesto difícil: más de siete millones de personas no pueden pagar una alimentación saludable.</p>
-  <p class="entrada">Con una hora fija y alguien esperando en la esquina, salir es más fácil. Quienes entran a un grupo de caminata se mueven más, y en los estudios terminan con la presión más baja y mejor ánimo. Resulta parecido si el grupo lo guía un profesional o un vecino. Puede partir con la señora del almacén, un compañero de oficina o el apoderado que vuelve a pie. La plaza ya está ahí. Falta que alguien diga a qué hora.</p>
-  <p class="ir"><a href="#p3"><span class="ir-txt"><em>Esto me importa.</em><b>¿Qué puedo hacer?</b></span><span class="ir-flecha" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 5v14M6 13l6 6 6-6"/></svg></span></a></p>
+
+<main class="dos-puertas" data-color="lila">
+<div class="poster"><img src="https://images.unsplash.com/photo-1782218950117-e47d3b455938?w=1800&q=72&auto=format&fit=crop" style="object-position:50% 72%" alt="Un grupo de vecinos, visto de espaldas, camina con sus perros por el sendero de un parque de barrio">
+  <div class="w">
+    <nav class="migas" aria-label="Estás en"><ol><li><a href="../#/temas">Causas</a></li><li><a href="../#/area/salud">Salud y salud mental</a></li><li aria-current="page"><span>Alimentación y actividad física</span></li></ol></nav>
+    <h1>Alimentación y actividad física</h1>
+  </div>
 </div>
-<figure class="foto"><img src="https://images.unsplash.com/photo-1782218950117-e47d3b455938?w=1800&q=72&auto=format&fit=crop" style="object-position:50% 72%" alt="Un grupo de vecinos, visto de espaldas, camina con sus perros por el sendero de un parque de barrio"><figcaption>En Chile, ocho de cada diez adultos tienen un lugar para moverse a media hora o menos de su casa. Casi la mitad no lo usa.</figcaption></figure>
-<div class="col">
-  <nav class="relacionados" aria-label="Desafíos relacionados"><p>Desafíos relacionados</p><ul><li><a href="pobreza-infantil.html">Pobreza infantil</a></li><li><a href="primera-infancia.html">Primera infancia y crianza</a></li><li><a href="soledad.html">Soledad en personas mayores</a></li><li><a href="convivencia-escolar.html">Vida escolar</a></li><li><a href="redes-de-cuidado.html">Redes de cuidado</a></li><li><a href="trastornos-alimentarios.html">Trastornos alimentarios</a></li><li><a href="agua-residuos.html">Agua y residuos</a></li></ul></nav>
-  <nav class="indice" aria-label="En este desafío"><p>En este desafío</p><ol>
-    <li><a href="#p1">Lo que está pasando</a></li>
-    <li><a href="#p2">Por qué también es asunto tuyo</a></li>
-    <li><a href="#p3">Cómo hacerse cargo</a></li>
-    <li><a href="#p7">Organizaciones que trabajan en esto</a></li>
-    <li><a href="#p4">Lo que muestra la evidencia</a></li>
-    <li><a href="#p5">Lo que todavía no sabemos</a></li>
-    <li><a href="#p6">Para profundizar</a></li>
-  </ol></nav>
-  <section class="parte" id="p1">
-    <h2><span class="n">1</span>Lo que está pasando</h2>
-    <p>Son las ocho de la noche. Alguien llega del trabajo después de una hora y media de micro, y tiene cuarenta minutos para que todos coman. Hay pan, hay té, hay un paquete de algo que se calienta rápido. Mañana será parecido. Casi todos sabemos que comer verduras y caminar hace bien. Lo difícil es que quepa en el día, en el presupuesto y en el barrio que a cada uno le tocó.</p>
-    <p>Esta página habla de la comida y del movimiento como lo que son: cosas que hacemos con otros. El peso de una persona depende de muchas causas, y aquí no vas a encontrar consejos para juzgar el de nadie.</p>
-    <h3>Comer bien en la casa</h3>
-    <p>En Chile casi no hay hambre extrema, y al mismo tiempo comer bien se aleja. Según el informe de Naciones Unidas de 2026, el 36,8% de la población, unos 7,3 millones de personas, no puede pagar una alimentación saludable. Es una proporción mayor que la de Brasil, Paraguay, Ecuador y Perú.<sup><a href="#n1">1</a></sup> Otra cifra del mismo informe muestra a quienes tuvieron que bajar la calidad o la cantidad de lo que comían por falta de recursos: pasaron de 10,8% a 16% en menos de diez años.<sup><a href="#n1">1</a></sup></p>
-    <p>El golpe es más fuerte donde falta el dinero. En 2022, cuatro de cada diez hogares en situación de pobreza tenían problemas para asegurar su comida, el doble que en el total del país. En las casas con niños era más frecuente que en las casas sin ellos.<sup><a href="#n2">2</a></sup> Cuando hay que estirar la compra, lo que llena y dura le gana a la fruta.</p>
-    <aside class="puerta"><p>Cuando el dinero no alcanza, también cambia lo que los niños encuentran en el plato.</p><a href="pobreza-infantil.html" data-desafio="pobreza-infantil">Ver Pobreza infantil <i aria-hidden="true">›</i></a></aside>
-    <p>Aun así, el problema cruza todas las casas. En la Encuesta Nacional de Salud de 2016-2017, solo el 15% de las personas comía las cinco porciones diarias de frutas y verduras que se recomiendan.<sup><a href="#n3">3</a></sup> Un estudio de las compras de los hogares calculó que cada persona toma en promedio 7,1 litros de bebidas azucaradas al mes, y que en las casas de menores ingresos se comen menos frutas y verduras.<sup><a href="#n4">4</a></sup> Entre niños preescolares de Santiago, casi la mitad de la energía del día venía de productos ultraprocesados, como galletas, cereales dulces o embutidos.<sup><a href="#n5">5</a></sup></p>
-    <p>Las Guías Alimentarias para Chile lo dicen en frases que caben en la puerta del refrigerador: comprar alimentos frescos en la feria, ponerle verduras y frutas a todo, comer legumbres, tomar agua. Dos de los diez mensajes hablan de los demás. Uno pide compartir las tareas de la cocina. El otro, comer acompañado cuando se pueda y sin pantallas.<sup><a href="#n6">6</a></sup> En muchas casas todo eso recae en una sola persona, que compra, cocina y lava. Repartirlo es una forma de que comer bien deje de depender de cuánta energía le queda a ella.</p>
-    <aside class="puerta"><p>Los gustos se forman temprano, probando muchas veces y mirando comer a los grandes.</p><a href="primera-infancia.html" data-desafio="primera-infancia">Ver Primera infancia y crianza <i aria-hidden="true">›</i></a></aside>
-    <h3>Sobrepeso en niños y adultos</h3>
-    <p>En 2025, Junaeb pesó y midió a cerca de 730 mil estudiantes de colegios con subvención. Poco más de la mitad, el 51,7%, tenía sobrepeso u obesidad. En quinto básico eran tres de cada cinco.<sup><a href="#n7">7</a></sup> Lo que más ha crecido es la obesidad: en 2009 la tenía el 15,9% de los estudiantes medidos y en 2025, el 25,2%. El punto más alto fue 2021, después de meses de encierro.<sup><a href="#n7">7</a></sup></p>
-    <div class="grafico" role="img" aria-label="Estudiantes con obesidad en Chile, según las mediciones de Junaeb: 15,9% en 2009; 20,8% en 2017; 25,2% en 2025">
-      <h3>Estudiantes con obesidad, en Chile</h3>
-      <div class="barras">
-        <div><b>15,9%</b><span style="height:63.1%"></span><i>2009</i></div>
-        <div><b>20,8%</b><span style="height:82.5%"></span><i>2017</i></div>
-        <div><b>25,2%</b><span style="height:100%"></span><i>2025</i></div>
-      </div>
-      <small>Incluye obesidad severa. Colegios con subvención, sin los niños de hasta 60 meses.<sup><a href="#n7">7</a></sup></small>
+
+<div class="w trio">
+  <div class="resumen">
+    <p class="entrada">Una mujer se pone las zapatillas, mira por la ventana y se las vuelve a sacar. La plaza queda cerca, pero está oscureciendo y no tiene con quién ir. En Chile, ocho de cada diez adultos tienen una plaza, una cancha u otro lugar para moverse a media hora o menos de su casa, y casi la mitad no lo usa. Comer bien también se ha puesto difícil: más de siete millones de personas no pueden pagar una alimentación saludable.</p>
+    <p class="entrada">Con una hora fija y alguien esperando en la esquina, salir es más fácil. Quienes entran a un grupo de caminata se mueven más, y en los estudios terminan con la presión más baja y mejor ánimo. Resulta parecido si el grupo lo guía un profesional o un vecino. Puede partir con la señora del almacén, un compañero de oficina o el apoderado que vuelve a pie. La plaza ya está ahí. Falta que alguien diga a qué hora.</p>
+    <p class="ir"><a href="#p3"><span class="ir-txt"><em>Esto me importa.</em><b>¿Qué puedo hacer?</b></span><span class="ir-flecha" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 5v14M6 13l6 6 6-6"/></svg></span></a></p>
+  </div>
+  <section class="parte tuyo" id="p2">
+    <h2>Por qué también es asunto tuyo</h2>
+    <div class="col">
+    <p>Parece que comer y moverse fueran decisiones privadas, de cada uno con su plato y su voluntad. Mira de nuevo. Alguien te enseñó a comer lentejas. Alguien te invitó por primera vez a una cancha, o se rio de cómo corrías y no volviste. En tu mesa, los niños miran lo que haces mucho más de lo que escuchan lo que dices. Lo que comentas del cuerpo de otra persona se queda con ella después de que tú lo olvidaste. Y una plaza con gente caminando le da confianza a quien iba a pasar de largo, tal como una plaza vacía se la quita. Nadie decide tan solo como cree, y eso te incluye por los dos lados: otros influyen en ti y tú influyes en ellos todos los días, en la oficina, en la fila de la feria y a la salida del colegio. Ya eres parte del ambiente en que vive tu vecino. Puedes elegir qué parte.</p>
     </div>
-    <p>Pasa en todos los sectores. Entre los estudiantes de familias con menos recursos la cifra es de 53,2% y entre los de familias con más, de 50,8%.<sup><a href="#n7">7</a></sup> La diferencia existe y es chica. En los adultos, la obesidad llegó a 40,5% en 2024, la más alta de Sudamérica; el promedio mundial es de 16,2%.<sup><a href="#n1">1</a></sup></p>
-    <p>Un exceso de peso sostenido se relaciona con diabetes, hipertensión y problemas del corazón. Importa, y por eso mismo importa cómo se habla de él. Una revisión de 40 estudios encontró que los niños y jóvenes que reciben burlas o rechazo por su peso tienen peor salud mental.<sup><a href="#n8">8</a></sup> Investigadoras chilenas cuentan que ya a los ocho o nueve años hay niños con miedo a engordar o con culpa después de comer.<sup><a href="#n9">9</a></sup> Un comentario en el almuerzo del domingo, dicho con cariño, puede quedarse años.</p>
-    <p>También vale la pena saber que nada de esto está escrito. Un niño con obesidad tiene más riesgo de tenerla de adulto, pero siete de cada diez adultos con obesidad no la tuvieron cuando chicos.<sup><a href="#n10">10</a></sup> Los hábitos de una casa entera cuentan más que vigilar el plato de uno solo.</p>
-    <aside class="puerta"><p>Las burlas por el cuerpo casi siempre tienen testigos, y lo que hagan los testigos cambia la historia.</p><a href="convivencia-escolar.html" data-desafio="convivencia-escolar">Ver Vida escolar <i aria-hidden="true">›</i></a></aside>
-    <aside class="puerta"><p>Si te preocupa la relación de alguien con la comida o con su cuerpo, hay una página para eso.</p><a href="trastornos-alimentarios.html" data-desafio="trastornos-alimentarios">Ver Trastornos alimentarios <i aria-hidden="true">›</i></a></aside>
-    <h3>Moverse y hacer deporte</h3>
-    <p>La Encuesta Nacional de Actividad Física y Deporte de 2024 trae una buena noticia. En el tiempo libre, los adultos que no se mueven casi nada bajaron de 66,2% a 26,8% en seis años. La mayoría hace algo, aunque menos de lo recomendado. Los que alcanzan lo suficiente en su tiempo libre son apenas uno de cada seis.<sup><a href="#n11">11</a></sup></p>
-    <div class="grafico" role="img" aria-label="Actividad física de los adultos en su tiempo libre, Chile 2024: 16,6% alcanza lo recomendado; 56,6% hace algo, pero menos de lo recomendado; 26,8% es inactivo">
-      <h3>Cuánto se mueven los adultos en su tiempo libre</h3>
-      <div class="barras">
-        <div><b>16,6%</b><span style="height:29.3%"></span><i>Lo suficiente</i></div>
-        <div><b>56,6%</b><span style="height:100%"></span><i>Algo</i></div>
-        <div><b>26,8%</b><span style="height:47.3%"></span><i>Casi nada</i></div>
-      </div>
-      <small>Según las recomendaciones de la Organización Mundial de la Salud. Chile, 2024.<sup><a href="#n11">11</a></sup></small>
-    </div>
-    <p>En los niños y adolescentes, uno de cada cuatro cumple con una hora diaria de movimiento, sumando el colegio, los traslados y el tiempo libre.<sup><a href="#n11">11</a></sup> Solo el 35% de los niños de un estudio en escuelas básicas llegaba al colegio a pie o en bicicleta, y eran más en las familias de menos recursos.<sup><a href="#n12">12</a></sup></p>
-    <p>¿Qué frena a los adultos? Ellos nombran primero la falta de tiempo y después la falta de ganas.<sup><a href="#n11">11</a></sup> El lugar suele estar. Ocho de cada diez tienen una plaza, una cancha u otro espacio a media hora o menos de su casa, y casi la mitad no lo usa. Al preguntarles por qué, aparecen tres razones: que está mal cuidado, que no tienen quién los acompañe y que hay delincuencia.<sup><a href="#n11">11</a></sup> La segunda la puede resolver cualquier vecino.</p>
-    <p>Las otras dos pesan más en unos barrios que en otros. En 2024, el 12,5% de los hogares de menores ingresos decía ver siempre balaceras o venta de drogas en su barrio. En los de mayores ingresos era el 4,7%.<sup><a href="#n13">13</a></sup> En Santiago, un estudio publicado en 2018 sobre las áreas verdes que la gente tiene a su alcance encontró 1,5 metros cuadrados por habitante en Puente Alto y 7,4 en Vitacura.<sup><a href="#n14">14</a></sup> Aun con esa desventaja, la encuesta no encontró diferencias claras entre grupos socioeconómicos en cuánto se mueve la gente.<sup><a href="#n11">11</a></sup></p>
-    <p>Para las personas mayores también cuentan el barrio y la compañía. La Universidad de Chile caminó con 40 personas mayores por sus barrios de Santiago. Pedían bancas para descansar y árboles.<sup><a href="#n15">15</a></sup> Una fundación que organiza caminatas para mayores recoge frases como la de Anita: «Me reencontré con muchas personas después de enviudar».<sup><a href="#n16">16</a></sup></p>
-    <aside class="puerta"><p>Para mucha gente mayor, la caminata del martes es también la conversación de la semana.</p><a href="soledad.html" data-desafio="soledad-mayores">Ver Soledad en personas mayores <i aria-hidden="true">›</i></a></aside>
-    <h3>El almacén, la feria y el colegio</h3>
-    <p>Lo que comemos se parece a lo que tenemos a mano. Un estudio ubicó más de 48 mil locales de comida en Santiago, Valparaíso y Concepción, y vio que abundan los de comida lista para llevar y escasean los de frutas y verduras.<sup><a href="#n17">17</a></sup> Eso solo no explica lo que come cada persona: el mismo estudio no encontró una relación clara con el consumo.<sup><a href="#n17">17</a></sup> Otro, en Santiago, halló más enfermedades del corazón entre las personas mayores de las zonas donde cuesta conseguir alimentos frescos.<sup><a href="#n18">18</a></sup></p>
-    <p>Chile tiene a su favor la feria. Hay 1.455 ferias libres, un 31% más que en 2016.<sup><a href="#n19">19</a></sup> Casi todas las personas que atienden un puesto, el 97%, dicen que sus clientes viven en la misma comuna.<sup><a href="#n20">20</a></sup> La fruta y la verdura suelen salir bastante más baratas que en el supermercado,<sup><a href="#n21">21</a></sup> y cuando varios vecinos compran juntos un cajón, rinde todavía más. Llevarle la bolsa a alguien que ya no puede cargarla también es una forma de que en esa casa se coma mejor.</p>
-    <p>El colegio es el otro lugar donde se come y se corre todos los días. Sin embargo, casi ocho de cada diez niños y adolescentes no alcanza ahí a moverse una hora al día al menos tres días por semana.<sup><a href="#n11">11</a></sup> Junaeb les propone a las escuelas cinco acuerdos fáciles de recordar: agua siempre, una fruta o verdura al día, menos sellos, menos pantallas y más actividad física.<sup><a href="#n22">22</a></sup> Los apoderados de un curso pueden partir por algo simple: ponerse de acuerdo en qué mandan de colación.</p>
-    <p>Y en varios patios está apareciendo un huerto. En Renca, un colegio con más de 300 estudiantes convirtió en huerta un terreno donde había escombros.<sup><a href="#n23">23</a></sup> Una sola fundación ha levantado más de 110 huertas en diez años, en barrios, colegios y juntas de vecinos.<sup><a href="#n24">24</a></sup> Lo difícil es que duren. En diciembre terminan las clases, nadie queda a cargo de regar y en marzo hay que empezar de nuevo.<sup><a href="#n25">25</a></sup> Un vecino con una manguera puede hacer que eso no pase.</p>
   </section>
 </div>
-<section class="parte tuyo" id="p2">
-  <div class="col">
-    <h2><span class="n">2</span>Por qué también es asunto tuyo</h2>
-    <p>Parece que comer y moverse fueran decisiones privadas, de cada uno con su plato y su voluntad. Mira de nuevo. Alguien te enseñó a comer lentejas. Alguien te invitó por primera vez a una cancha, o se rio de cómo corrías y no volviste. En tu mesa, los niños miran lo que haces mucho más de lo que escuchan lo que dices. Lo que comentas del cuerpo de otra persona se queda con ella después de que tú lo olvidaste. Y una plaza con gente caminando le da confianza a quien iba a pasar de largo, tal como una plaza vacía se la quita. Nadie decide tan solo como cree, y eso te incluye por los dos lados: otros influyen en ti y tú influyes en ellos todos los días, en la oficina, en la fila de la feria y a la salida del colegio. Ya eres parte del ambiente en que vive tu vecino. Puedes elegir qué parte.</p>
-  </div>
-</section>
-<div class="col">
-  <section class="parte" id="p3">
-    <h2><span class="n">3</span>Cómo hacerse cargo</h2>
-    <p>Los tres pasos se hacen con otros. El primero pide presentarse a una hora. El segundo, ser quien pone esa hora. El tercero es un proyecto de un año con el colegio que tienes cerca, aunque no tengas hijos ahí.</p>
+
+<nav class="puertas w" aria-label="Las dos partes de este desafío">
+  <a href="#p3"><b>Lo que puedes hacer tú</b><span>Tres acciones y las organizaciones que ya trabajan en esto. 4 minutos de lectura.</span></a>
+  <a href="#p1"><b>El desafío en profundidad</b><span>Lo que está pasando, la evidencia y dónde seguir leyendo. 11 minutos de lectura.</span></a>
+</nav>
+
+<div id="parte1">
+  <section class="parte w" id="p3">
+    <div class="cabeza"><h2>Cómo hacerse cargo</h2><div><p>Los tres pasos se hacen con otros. El primero pide presentarse a una hora. El segundo, ser quien pone esa hora. El tercero es un proyecto de un año con el colegio que tienes cerca, aunque no tengas hijos ahí.</p></div></div>
     <div class="circulos">
       <div class="circulo" id="hacer-1">
         <p class="donde">Una o dos veces a la semana, cerca de tu casa o de tu trabajo</p>
         <h3>Sumarte a un grupo de caminata en tu barrio o tu trabajo</h3>
-        <p>Una revisión de 42 estudios siguió a personas que entraron a un grupo de caminata. Al terminar tenían la presión más baja, menos síntomas de depresión y más resistencia. Pocos se retiraron.<sup><a href="#n26">26</a></sup> Y tu presencia les sirve a los demás: un grupo existe mientras haya alguien que llegue.</p>
-        <p><b>Busca uno que ya funcione.</b> Pregunta en la junta de vecinos, el consultorio, la oficina de deportes de tu municipalidad o el club de personas mayores. El Instituto Nacional de Deportes tiene talleres gratuitos junto a municipios y juntas de vecinos.<sup><a href="#n27">27</a></sup></p>
-        <p><b>Si tienes más de 60, o alguien cercano los tiene.</b> Fundación Caminatas mantiene 44 comunidades de caminantes en seis regiones.<sup><a href="#n28">28</a></sup> En octubre, Camina 60+, de la Universidad Católica, ha reunido a cerca de dos mil personas en recorridos de hasta 5 kilómetros.<sup><a href="#n29">29</a></sup></p>
+        <p>Una revisión de 42 estudios siguió a personas que entraron a un grupo de caminata. Al terminar tenían la presión más baja, menos síntomas de depresión y más resistencia. Pocos se retiraron.<sup><a href="#n1">1</a></sup> Y tu presencia les sirve a los demás: un grupo existe mientras haya alguien que llegue.</p>
+        <details><summary>Cómo hacerlo, paso a paso</summary>
+        <p><b>Busca uno que ya funcione.</b> Pregunta en la junta de vecinos, el consultorio, la oficina de deportes de tu municipalidad o el club de personas mayores. El Instituto Nacional de Deportes tiene talleres gratuitos junto a municipios y juntas de vecinos.<sup><a href="#n2">2</a></sup></p>
+        <p><b>Si tienes más de 60, o alguien cercano los tiene.</b> Fundación Caminatas mantiene 44 comunidades de caminantes en seis regiones.<sup><a href="#n3">3</a></sup> En octubre, Camina 60+, de la Universidad Católica, ha reunido a cerca de dos mil personas en recorridos de hasta 5 kilómetros.<sup><a href="#n4">4</a></sup></p>
         <p><b>En el trabajo.</b> Propón que una reunión de dos personas sea caminando, o una vuelta fija después de almuerzo.</p>
         <p><b>Lleva a alguien.</b> Piensa en quién te ha dicho que quiere moverse y no se anima. Pásalo a buscar la primera vez.</p>
         <p><b>Qué cuidar.</b> Si tienes una enfermedad del corazón, dolor en el pecho o llevas mucho tiempo sin moverte, consúltalo antes en tu consultorio. Parte con lo que puedas.</p>
+        </details>
       </div>
       <div class="circulo" id="hacer-2">
         <p class="donde">Un día fijo a la semana, durante tres meses para empezar</p>
         <h3>Organizar un grupo de caminata</h3>
-        <p>No necesitas ser profesor de educación física. Al comparar 19 estudios, los grupos guiados por profesionales y los guiados por personas comunes tuvieron resultados parecidos.<sup><a href="#n30">30</a></sup> En Chile, once grupos de unas 20 personas mayores, formados en talleres en 2023, siguieron caminando con un voluntario del barrio a la cabeza.<sup><a href="#n16">16</a></sup></p>
+        <p>No necesitas ser profesor de educación física. Al comparar 19 estudios, los grupos guiados por profesionales y los guiados por personas comunes tuvieron resultados parecidos.<sup><a href="#n5">5</a></sup> En Chile, once grupos de unas 20 personas mayores, formados en talleres en 2023, siguieron caminando con un voluntario del barrio a la cabeza.<sup><a href="#n6">6</a></sup></p>
+        <details><summary>Cómo hacerlo, paso a paso</summary>
         <p><b>Parte con tres personas.</b> Elige un día, una hora con luz y un punto de encuentro que todos conozcan. Avísalo en el chat de la cuadra, en el almacén y en la sede.</p>
-        <p><b>Prepara la ruta.</b> Camínala antes. Busca veredas anchas y parejas, un baño, sombra y bancas. Santiago Sin Prisa usa esos criterios y tiene rutas ya trazadas en al menos doce comunas de la capital.<sup><a href="#n31">31</a></sup></p>
-        <p><b>Sube de a poco.</b> El taller chileno parte con 20 minutos y llega a una hora en unas doce semanas. Tiene un grupo de WhatsApp con un mensaje a la semana.<sup><a href="#n16">16</a></sup></p>
+        <p><b>Prepara la ruta.</b> Camínala antes. Busca veredas anchas y parejas, un baño, sombra y bancas. Santiago Sin Prisa usa esos criterios y tiene rutas ya trazadas en al menos doce comunas de la capital.<sup><a href="#n7">7</a></sup></p>
+        <p><b>Sube de a poco.</b> El taller chileno parte con 20 minutos y llega a una hora en unas doce semanas. Tiene un grupo de WhatsApp con un mensaje a la semana.<sup><a href="#n6">6</a></sup></p>
         <p><b>Cuida que nadie quede atrás.</b> El paso lo pone quien camina más lento. Si alguien falta dos veces, llámalo. Habla de la ruta, del barrio, de la vida; del peso de los demás, no.</p>
         <p><b>Qué cuidar.</b> Crucen en las esquinas con semáforo, lleven agua y suspendan con calor extremo o mala calidad del aire. Dejen a una segunda persona encargada, para que el grupo siga cuando tú no puedas.</p>
+        </details>
       </div>
       <div class="circulo" id="hacer-3">
         <p class="donde">Con el colegio más cercano, durante un año escolar y su verano</p>
         <h3>Proponer un huerto en el colegio del barrio</h3>
-        <p>En 16 escuelas de Texas, los niños que tuvieron un huerto y clases de cocina durante un año escolar comieron más verduras que los demás. El aumento fue modesto y su peso no cambió.<sup><a href="#n32">32</a></sup> Sirve para que un niño conozca la acelga antes de rechazarla, y para que los adultos de un barrio se junten a hacer algo.</p>
-        <p><b>Conversa primero.</b> Pide hora con la dirección y el centro de padres. Busca a un profesor que lo quiera usar en sus clases, porque los huertos con más lecciones resultaron mejor.<sup><a href="#n33">33</a></sup></p>
-        <p><b>Empieza chico.</b> Dos cajones con lechuga, acelga y hierbas bastan. El INTA y Junaeb publicaron una guía gratuita para que los docentes enseñen con el huerto.<sup><a href="#n34">34</a></sup></p>
-        <p><b>Pide ayuda.</b> Fundación Huertas Comunitarias acompaña a colegios en el diseño, la capacitación y la mantención.<sup><a href="#n35">35</a></sup> Corporación Cultiva diseña huertos para comunidades educativas.<sup><a href="#n36">36</a></sup> En La Araucanía, el Programa Huerta Escuela de la Universidad Católica une a profesores con huerteros de la zona.<sup><a href="#n37">37</a></sup></p>
-        <p><b>Resuelve enero antes de sembrar.</b> Haz una lista de turnos de riego para las vacaciones y anótate en la primera semana. Apoyarse demasiado en unos pocos voluntarios es una de las razones por las que los huertos se pierden.<sup><a href="#n38">38</a></sup></p>
+        <p>En 16 escuelas de Texas, los niños que tuvieron un huerto y clases de cocina durante un año escolar comieron más verduras que los demás. El aumento fue modesto y su peso no cambió.<sup><a href="#n8">8</a></sup> Sirve para que un niño conozca la acelga antes de rechazarla, y para que los adultos de un barrio se junten a hacer algo.</p>
+        <details><summary>Cómo hacerlo, paso a paso</summary>
+        <p><b>Conversa primero.</b> Pide hora con la dirección y el centro de padres. Busca a un profesor que lo quiera usar en sus clases, porque los huertos con más lecciones resultaron mejor.<sup><a href="#n9">9</a></sup></p>
+        <p><b>Empieza chico.</b> Dos cajones con lechuga, acelga y hierbas bastan. El INTA y Junaeb publicaron una guía gratuita para que los docentes enseñen con el huerto.<sup><a href="#n10">10</a></sup></p>
+        <p><b>Pide ayuda.</b> Fundación Huertas Comunitarias acompaña a colegios en el diseño, la capacitación y la mantención.<sup><a href="#n11">11</a></sup> Corporación Cultiva diseña huertos para comunidades educativas.<sup><a href="#n12">12</a></sup> En La Araucanía, el Programa Huerta Escuela de la Universidad Católica une a profesores con huerteros de la zona.<sup><a href="#n13">13</a></sup></p>
+        <p><b>Resuelve enero antes de sembrar.</b> Haz una lista de turnos de riego para las vacaciones y anótate en la primera semana. Apoyarse demasiado en unos pocos voluntarios es una de las razones por las que los huertos se pierden.<sup><a href="#n14">14</a></sup></p>
         <p><b>Qué cuidar.</b> Trabaja siempre junto a un profesor y con autorización del colegio. Pregunta por alergias antes de probar lo cosechado.</p>
+        </details>
       </div>
     </div>
   </section>
-  <section class="parte" id="p7">
-    <h2><span class="n">4</span>Organizaciones que trabajan en esto</h2>
-    <p>Hay personas que ya están trabajando en esto. Conoce lo que hacen y, si quieres hacer más, súmate.</p>
+
+  <section class="parte banda arena" id="p7"><div class="w">
+    <div class="cabeza"><h2>Organizaciones que trabajan en esto</h2><p>Hay personas que ya están trabajando en esto. Conoce lo que hacen y, si quieres hacer más, súmate.</p></div>
     <div class="orgs">
       <a href="https://caminatas.cl"><img src="https://www.google.com/s2/favicons?domain=caminatas.cl&sz=64" alt=""><div><h3>Fundación Caminatas</h3><p>Forma grupos de caminata urbana para personas mayores y traza rutas seguras en los barrios.</p><span>caminatas.cl</span></div></a>
       <a href="https://camina60mas.uc.cl"><img src="https://www.google.com/s2/favicons?domain=camina60mas.uc.cl&sz=64" alt=""><div><h3>Camina 60+</h3><p>Programa de la Universidad Católica con una gran caminata en octubre y talleres para personas mayores.</p><span>camina60mas.uc.cl</span></div></a>
@@ -292,87 +96,158 @@ blockquote footer{font:500 14px/1.45 var(--f-ui); color:var(--gris)}
       <a href="https://inta.uchile.cl"><img src="https://www.google.com/s2/favicons?domain=inta.uchile.cl&sz=64" alt=""><div><h3>INTA, Universidad de Chile</h3><p>Investiga la alimentación en Chile y publica guías para familias y escuelas.</p><span>inta.uchile.cl</span></div></a>
     </div>
     <a class="buscar-orgs" href="../organizaciones.html?area=salud&amp;desde=alimentacion"><div><b>Busca organizaciones cerca de ti</b><span>Más de 17 mil organizaciones de todo Chile, por región, comuna y causa.</span></div><i aria-hidden="true">›</i></a>
+  </div></section>
+  <a class="sigue" href="#p1"><div class="w"><b>El desafío en profundidad</b><span>Lo que está pasando, la evidencia y dónde seguir leyendo. 11 minutos de lectura.</span></div></a>
+</div>
+
+<div id="parte2">
+  <section class="parte w" id="p1">
+    <h2>Lo que está pasando</h2>
+    <div class="fila uno"><div class="lee">
+    <p>Son las ocho de la noche. Alguien llega del trabajo después de una hora y media de micro, y tiene cuarenta minutos para que todos coman. Hay pan, hay té, hay un paquete de algo que se calienta rápido. Mañana será parecido. Casi todos sabemos que comer verduras y caminar hace bien. Lo difícil es que quepa en el día, en el presupuesto y en el barrio que a cada uno le tocó.</p>
+    <p>Esta página habla de la comida y del movimiento como lo que son: cosas que hacemos con otros. El peso de una persona depende de muchas causas, y aquí no vas a encontrar consejos para juzgar el de nadie.</p>
+    </div><div class="lado"><div class="cien" role="img" aria-label="37 de cada 100"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    <p class="cien-t">El 36,8% de la población no puede pagar una alimentación saludable, según Naciones Unidas.<sup><a href="#n15">15</a></sup></p></div></div>
+    <details class="cap"><summary><h3>Comer bien en la casa</h3><p>Solo el 15% de las personas comía las cinco porciones diarias de frutas y verduras que se recomiendan.</p><b>15%</b></summary>
+      <div class="fila"><div class="lee">
+        <p>En Chile casi no hay hambre extrema, y al mismo tiempo comer bien se aleja. Según el informe de Naciones Unidas de 2026, el 36,8% de la población, unos 7,3 millones de personas, no puede pagar una alimentación saludable. Es una proporción mayor que la de Brasil, Paraguay, Ecuador y Perú.<sup><a href="#n15">15</a></sup> Otra cifra del mismo informe muestra a quienes tuvieron que bajar la calidad o la cantidad de lo que comían por falta de recursos: pasaron de 10,8% a 16% en menos de diez años.<sup><a href="#n15">15</a></sup></p>
+    <p>El golpe es más fuerte donde falta el dinero. En 2022, cuatro de cada diez hogares en situación de pobreza tenían problemas para asegurar su comida, el doble que en el total del país. En las casas con niños era más frecuente que en las casas sin ellos.<sup><a href="#n16">16</a></sup> Cuando hay que estirar la compra, lo que llena y dura le gana a la fruta.</p>
+    
+    <p>Aun así, el problema cruza todas las casas. En la Encuesta Nacional de Salud de 2016-2017, solo el 15% de las personas comía las cinco porciones diarias de frutas y verduras que se recomiendan.<sup><a href="#n17">17</a></sup> Un estudio de las compras de los hogares calculó que cada persona toma en promedio 7,1 litros de bebidas azucaradas al mes, y que en las casas de menores ingresos se comen menos frutas y verduras.<sup><a href="#n18">18</a></sup> Entre niños preescolares de Santiago, casi la mitad de la energía del día venía de productos ultraprocesados, como galletas, cereales dulces o embutidos.<sup><a href="#n19">19</a></sup></p>
+    <p>Las Guías Alimentarias para Chile lo dicen en frases que caben en la puerta del refrigerador: comprar alimentos frescos en la feria, ponerle verduras y frutas a todo, comer legumbres, tomar agua. Dos de los diez mensajes hablan de los demás. Uno pide compartir las tareas de la cocina. El otro, comer acompañado cuando se pueda y sin pantallas.<sup><a href="#n20">20</a></sup> En muchas casas todo eso recae en una sola persona, que compra, cocina y lava. Repartirlo es una forma de que comer bien deje de depender de cuánta energía le queda a ella.</p>
+      </div><div class="lado"><aside class="puerta"><p>Cuando el dinero no alcanza, también cambia lo que los niños encuentran en el plato.</p><a href="pobreza-infantil.html" data-desafio="pobreza-infantil">Ver Pobreza infantil <i aria-hidden="true">›</i></a></aside>
+        <aside class="puerta"><p>Los gustos se forman temprano, probando muchas veces y mirando comer a los grandes.</p><a href="primera-infancia.html" data-desafio="primera-infancia">Ver Primera infancia y crianza <i aria-hidden="true">›</i></a></aside></div></div>
+    </details>
+    <details class="cap"><summary><h3>Sobrepeso en niños y adultos</h3><p>Poco más de la mitad de los estudiantes que midió Junaeb tenía sobrepeso u obesidad.</p><b>51,7%</b></summary>
+      <div class="fila"><div class="lee">
+        <p>En 2025, Junaeb pesó y midió a cerca de 730 mil estudiantes de colegios con subvención. Poco más de la mitad, el 51,7%, tenía sobrepeso u obesidad. En quinto básico eran tres de cada cinco.<sup><a href="#n21">21</a></sup> Lo que más ha crecido es la obesidad: en 2009 la tenía el 15,9% de los estudiantes medidos y en 2025, el 25,2%. El punto más alto fue 2021, después de meses de encierro.<sup><a href="#n21">21</a></sup></p>
+    
+    <p>Pasa en todos los sectores. Entre los estudiantes de familias con menos recursos la cifra es de 53,2% y entre los de familias con más, de 50,8%.<sup><a href="#n21">21</a></sup> La diferencia existe y es chica. En los adultos, la obesidad llegó a 40,5% en 2024, la más alta de Sudamérica; el promedio mundial es de 16,2%.<sup><a href="#n15">15</a></sup></p>
+    <p>Un exceso de peso sostenido se relaciona con diabetes, hipertensión y problemas del corazón. Importa, y por eso mismo importa cómo se habla de él. Una revisión de 40 estudios encontró que los niños y jóvenes que reciben burlas o rechazo por su peso tienen peor salud mental.<sup><a href="#n22">22</a></sup> Investigadoras chilenas cuentan que ya a los ocho o nueve años hay niños con miedo a engordar o con culpa después de comer.<sup><a href="#n23">23</a></sup> Un comentario en el almuerzo del domingo, dicho con cariño, puede quedarse años.</p>
+    <p>También vale la pena saber que nada de esto está escrito. Un niño con obesidad tiene más riesgo de tenerla de adulto, pero siete de cada diez adultos con obesidad no la tuvieron cuando chicos.<sup><a href="#n24">24</a></sup> Los hábitos de una casa entera cuentan más que vigilar el plato de uno solo.</p>
+      </div><div class="lado"><div class="grafico" role="img" aria-label="Estudiantes con obesidad en Chile, según las mediciones de Junaeb: 15,9% en 2009; 20,8% en 2017; 25,2% en 2025">
+      <h3>Estudiantes con obesidad, en Chile</h3>
+      <div class="barras">
+        <div style="--v:63.1"><b>15,9%</b><span></span><i>2009</i></div>
+        <div style="--v:82.5"><b>20,8%</b><span></span><i>2017</i></div>
+        <div style="--v:100"><b>25,2%</b><span></span><i>2025</i></div>
+      </div>
+      <small>Incluye obesidad severa. Colegios con subvención, sin los niños de hasta 60 meses.<sup><a href="#n21">21</a></sup></small>
+    </div>
+        <aside class="puerta"><p>Las burlas por el cuerpo casi siempre tienen testigos, y lo que hagan los testigos cambia la historia.</p><a href="convivencia-escolar.html" data-desafio="convivencia-escolar">Ver Vida escolar <i aria-hidden="true">›</i></a></aside>
+        <aside class="puerta"><p>Si te preocupa la relación de alguien con la comida o con su cuerpo, hay una página para eso.</p><a href="trastornos-alimentarios.html" data-desafio="trastornos-alimentarios">Ver Trastornos alimentarios <i aria-hidden="true">›</i></a></aside></div></div>
+    </details>
+    <details class="cap"><summary><h3>Moverse y hacer deporte</h3><p>Uno de cada cuatro niños y adolescentes se mueve una hora al día.</p><b>1 de 4</b></summary>
+      <div class="fila"><div class="lee">
+        <p>La Encuesta Nacional de Actividad Física y Deporte de 2024 trae una buena noticia. En el tiempo libre, los adultos que no se mueven casi nada bajaron de 66,2% a 26,8% en seis años. La mayoría hace algo, aunque menos de lo recomendado. Los que alcanzan lo suficiente en su tiempo libre son apenas uno de cada seis.<sup><a href="#n25">25</a></sup></p>
+    
+    <p>En los niños y adolescentes, uno de cada cuatro cumple con una hora diaria de movimiento, sumando el colegio, los traslados y el tiempo libre.<sup><a href="#n25">25</a></sup> Solo el 35% de los niños de un estudio en escuelas básicas llegaba al colegio a pie o en bicicleta, y eran más en las familias de menos recursos.<sup><a href="#n26">26</a></sup></p>
+    <p>¿Qué frena a los adultos? Ellos nombran primero la falta de tiempo y después la falta de ganas.<sup><a href="#n25">25</a></sup> El lugar suele estar. Ocho de cada diez tienen una plaza, una cancha u otro espacio a media hora o menos de su casa, y casi la mitad no lo usa. Al preguntarles por qué, aparecen tres razones: que está mal cuidado, que no tienen quién los acompañe y que hay delincuencia.<sup><a href="#n25">25</a></sup> La segunda la puede resolver cualquier vecino.</p>
+    <p>Las otras dos pesan más en unos barrios que en otros. En 2024, el 12,5% de los hogares de menores ingresos decía ver siempre balaceras o venta de drogas en su barrio. En los de mayores ingresos era el 4,7%.<sup><a href="#n27">27</a></sup> En Santiago, un estudio publicado en 2018 sobre las áreas verdes que la gente tiene a su alcance encontró 1,5 metros cuadrados por habitante en Puente Alto y 7,4 en Vitacura.<sup><a href="#n28">28</a></sup> Aun con esa desventaja, la encuesta no encontró diferencias claras entre grupos socioeconómicos en cuánto se mueve la gente.<sup><a href="#n25">25</a></sup></p>
+    <p>Para las personas mayores también cuentan el barrio y la compañía. La Universidad de Chile caminó con 40 personas mayores por sus barrios de Santiago. Pedían bancas para descansar y árboles.<sup><a href="#n29">29</a></sup> Una fundación que organiza caminatas para mayores recoge frases como la de Anita: «Me reencontré con muchas personas después de enviudar».<sup><a href="#n6">6</a></sup></p>
+      </div><div class="lado"><div class="grafico" role="img" aria-label="Actividad física de los adultos en su tiempo libre, Chile 2024: 16,6% alcanza lo recomendado; 56,6% hace algo, pero menos de lo recomendado; 26,8% es inactivo">
+      <h3>Cuánto se mueven los adultos en su tiempo libre</h3>
+      <div class="barras">
+        <div style="--v:29.3"><b>16,6%</b><span></span><i>Lo suficiente</i></div>
+        <div style="--v:100"><b>56,6%</b><span></span><i>Algo</i></div>
+        <div style="--v:47.3"><b>26,8%</b><span></span><i>Casi nada</i></div>
+      </div>
+      <small>Según las recomendaciones de la Organización Mundial de la Salud. Chile, 2024.<sup><a href="#n25">25</a></sup></small>
+    </div>
+        <aside class="puerta"><p>Para mucha gente mayor, la caminata del martes es también la conversación de la semana.</p><a href="soledad.html" data-desafio="soledad-mayores">Ver Soledad en personas mayores <i aria-hidden="true">›</i></a></aside></div></div>
+    </details>
+    <details class="cap"><summary><h3>El almacén, la feria y el colegio</h3><p>El 97% de quienes atienden un puesto de feria dice que sus clientes viven en la misma comuna.</p><b>97%</b></summary>
+      <div class="fila sola"><div class="lee">
+        <p>Lo que comemos se parece a lo que tenemos a mano. Un estudio ubicó más de 48 mil locales de comida en Santiago, Valparaíso y Concepción, y vio que abundan los de comida lista para llevar y escasean los de frutas y verduras.<sup><a href="#n30">30</a></sup> Eso solo no explica lo que come cada persona: el mismo estudio no encontró una relación clara con el consumo.<sup><a href="#n30">30</a></sup> Otro, en Santiago, halló más enfermedades del corazón entre las personas mayores de las zonas donde cuesta conseguir alimentos frescos.<sup><a href="#n31">31</a></sup></p>
+    <p>Chile tiene a su favor la feria. Hay 1.455 ferias libres, un 31% más que en 2016.<sup><a href="#n32">32</a></sup> Casi todas las personas que atienden un puesto, el 97%, dicen que sus clientes viven en la misma comuna.<sup><a href="#n33">33</a></sup> La fruta y la verdura suelen salir bastante más baratas que en el supermercado,<sup><a href="#n34">34</a></sup> y cuando varios vecinos compran juntos un cajón, rinde todavía más. Llevarle la bolsa a alguien que ya no puede cargarla también es una forma de que en esa casa se coma mejor.</p>
+    <p>El colegio es el otro lugar donde se come y se corre todos los días. Sin embargo, casi ocho de cada diez niños y adolescentes no alcanza ahí a moverse una hora al día al menos tres días por semana.<sup><a href="#n25">25</a></sup> Junaeb les propone a las escuelas cinco acuerdos fáciles de recordar: agua siempre, una fruta o verdura al día, menos sellos, menos pantallas y más actividad física.<sup><a href="#n35">35</a></sup> Los apoderados de un curso pueden partir por algo simple: ponerse de acuerdo en qué mandan de colación.</p>
+    <p>Y en varios patios está apareciendo un huerto. En Renca, un colegio con más de 300 estudiantes convirtió en huerta un terreno donde había escombros.<sup><a href="#n36">36</a></sup> Una sola fundación ha levantado más de 110 huertas en diez años, en barrios, colegios y juntas de vecinos.<sup><a href="#n37">37</a></sup> Lo difícil es que duren. En diciembre terminan las clases, nadie queda a cargo de regar y en marzo hay que empezar de nuevo.<sup><a href="#n38">38</a></sup> Un vecino con una manguera puede hacer que eso no pase.</p>
+      </div></div>
+    </details>
   </section>
-  <section class="parte" id="p4">
-    <h2><span class="n">5</span>Lo que muestra la evidencia</h2>
-    <h3>Caminar en grupo se asocia con mejor salud</h3>
-    <p>La revisión más citada juntó 42 estudios con 1.843 personas. Después de un tiempo en un grupo de caminata, la presión máxima había bajado en promedio 3,7 puntos y la mínima, 3,1. También bajaron la grasa corporal y los síntomas de depresión, y en seis minutos caminaban casi 80 metros más. Los autores no encontraron daños importantes.<sup><a href="#n26">26</a></sup> La mayoría de esos estudios comparó a las mismas personas antes y después, así que una parte del cambio puede tener otras causas.</p>
-    <h3>Un vecino puede guiar igual que un profesional</h3>
-    <p>Otra revisión, con 19 estudios y 4.572 participantes, encontró que los grupos de caminata aumentan la actividad física, con un efecto mediano. El efecto fue mayor en las personas mayores y en los estudios que siguieron a la gente por más de seis meses. No hubo diferencias entre los guiados por profesionales y los guiados por personas sin esa formación. Los estudios de menor calidad mostraban efectos más grandes, por lo que el efecto real puede ser algo menor.<sup><a href="#n30">30</a></sup></p>
-    <h3>Los primeros pasos son los que más rinden</h3>
-    <p>Un análisis de 57 estudios comparó a quienes caminan 7.000 pasos diarios con quienes caminan 2.000. Los primeros tenían un 47% menos riesgo de morir en el período estudiado, 38% menos de demencia y 22% menos de síntomas depresivos. Varios de los beneficios crecían rápido hasta los 5.000 o 7.000 pasos y después seguían más lento.<sup><a href="#n39">39</a></sup> Es una asociación: quien está más sano también camina más. Sirve para soltar la meta de los 10.000, que desanima a tantos.</p>
-    <h3>La compañía y la calle influyen</h3>
-    <p>En adolescentes mujeres, el apoyo de la familia y los amigos se asocia con moverse más, aunque el efecto es pequeño.<sup><a href="#n40">40</a></sup> En adultos, la mayoría de los estudios encuentra que cuentan tanto el lugar como las personas que hay en él, aunque los resultados no son parejos.<sup><a href="#n41">41</a></sup> En Chile, las mujeres que perciben un tránsito más seguro en su barrio se mueven más minutos a la semana; en los hombres no se vio esa relación.<sup><a href="#n42">42</a></sup> Las actividades al aire libre en grupo, como caminar o cultivar, también se relacionan con menos ansiedad y mejor ánimo; las que duran entre 8 y 12 semanas se ven prometedoras.<sup><a href="#n43">43</a></sup></p>
-    <h3>Comer juntos va de la mano con comer mejor</h3>
-    <p>En 57 estudios con más de 200 mil personas, los niños que comían más seguido en familia tenían una alimentación algo mejor. La relación es pequeña y no prueba que una cosa cause la otra.<sup><a href="#n44">44</a></sup> Importa cómo es esa comida. Se asocian con mejor alimentación apagar la televisión, que los adultos coman lo que quieren que coman los niños, un ambiente agradable, que los niños ayuden a cocinar y tomarse más tiempo.<sup><a href="#n45">45</a></sup> Una revisión de 41 revisiones llega a algo parecido, y advierte que los programas para fomentar estas comidas han tenido resultados mixtos.<sup><a href="#n46">46</a></sup></p>
-    <h3>Los niños comen lo que ven y lo que alcanzan</h3>
-    <p>Entre los 6 y los 12 años, lo que más se relaciona con comer frutas y verduras es que estén a mano en la casa y que los papás las coman.<sup><a href="#n47">47</a></sup> Cocinar también ayuda. En Estados Unidos, los adultos de casas donde se cocinaba casi todas las noches consumían menos azúcar y menos grasa, quisieran o no bajar de peso.<sup><a href="#n48">48</a></sup> Los programas dirigidos a familias completas pueden mejorar la alimentación, aunque los buenos estudios son pocos.<sup><a href="#n49">49</a></sup></p>
-    <h3>Un huerto acerca las verduras y no cambia el peso</h3>
-    <p>En el ensayo de Texas, con 3.135 niños, el grupo con huerto aumentó su consumo de verduras en casi media porción al día. El otro grupo casi no cambió. No hubo efecto en la fruta, las bebidas ni el peso.<sup><a href="#n32">32</a></sup> En otras 46 escuelas de barrios de bajos ingresos, los niños con huerto comieron un poco más de frutas y verduras en el colegio,<sup><a href="#n33">33</a></sup> y en sus casas había más verduras disponibles.<sup><a href="#n50">50</a></sup> Una revisión de 40 trabajos dice que las pruebas en general son limitadas, y que muchos huertos se caen por falta de fondos o por apoyarse demasiado en voluntarios.<sup><a href="#n38">38</a></sup> En adultos, cultivar se asocia con menos depresión y ansiedad y con más satisfacción con la vida.<sup><a href="#n51">51</a></sup></p>
+
+  <section class="parte w" id="p4">
+    <h2>Lo que muestra la evidencia</h2>
+    <div class="evc">
+      <details><summary><h3>Caminar en grupo se asocia con mejor salud</h3></summary><p>La revisión más citada juntó 42 estudios con 1.843 personas. Después de un tiempo en un grupo de caminata, la presión máxima había bajado en promedio 3,7 puntos y la mínima, 3,1. También bajaron la grasa corporal y los síntomas de depresión, y en seis minutos caminaban casi 80 metros más. Los autores no encontraron daños importantes.<sup><a href="#n1">1</a></sup> La mayoría de esos estudios comparó a las mismas personas antes y después, así que una parte del cambio puede tener otras causas.</p></details>
+      <details><summary><h3>Un vecino puede guiar igual que un profesional</h3></summary><p>Otra revisión, con 19 estudios y 4.572 participantes, encontró que los grupos de caminata aumentan la actividad física, con un efecto mediano. El efecto fue mayor en las personas mayores y en los estudios que siguieron a la gente por más de seis meses. No hubo diferencias entre los guiados por profesionales y los guiados por personas sin esa formación. Los estudios de menor calidad mostraban efectos más grandes, por lo que el efecto real puede ser algo menor.<sup><a href="#n5">5</a></sup></p></details>
+      <details><summary><h3>Los primeros pasos son los que más rinden</h3></summary><p>Un análisis de 57 estudios comparó a quienes caminan 7.000 pasos diarios con quienes caminan 2.000. Los primeros tenían un 47% menos riesgo de morir en el período estudiado, 38% menos de demencia y 22% menos de síntomas depresivos. Varios de los beneficios crecían rápido hasta los 5.000 o 7.000 pasos y después seguían más lento.<sup><a href="#n39">39</a></sup> Es una asociación: quien está más sano también camina más. Sirve para soltar la meta de los 10.000, que desanima a tantos.</p></details>
+      <details><summary><h3>La compañía y la calle influyen</h3></summary><p>En adolescentes mujeres, el apoyo de la familia y los amigos se asocia con moverse más, aunque el efecto es pequeño.<sup><a href="#n40">40</a></sup> En adultos, la mayoría de los estudios encuentra que cuentan tanto el lugar como las personas que hay en él, aunque los resultados no son parejos.<sup><a href="#n41">41</a></sup> En Chile, las mujeres que perciben un tránsito más seguro en su barrio se mueven más minutos a la semana; en los hombres no se vio esa relación.<sup><a href="#n42">42</a></sup> Las actividades al aire libre en grupo, como caminar o cultivar, también se relacionan con menos ansiedad y mejor ánimo; las que duran entre 8 y 12 semanas se ven prometedoras.<sup><a href="#n43">43</a></sup></p></details>
+      <details><summary><h3>Comer juntos va de la mano con comer mejor</h3></summary><p>En 57 estudios con más de 200 mil personas, los niños que comían más seguido en familia tenían una alimentación algo mejor. La relación es pequeña y no prueba que una cosa cause la otra.<sup><a href="#n44">44</a></sup> Importa cómo es esa comida. Se asocian con mejor alimentación apagar la televisión, que los adultos coman lo que quieren que coman los niños, un ambiente agradable, que los niños ayuden a cocinar y tomarse más tiempo.<sup><a href="#n45">45</a></sup> Una revisión de 41 revisiones llega a algo parecido, y advierte que los programas para fomentar estas comidas han tenido resultados mixtos.<sup><a href="#n46">46</a></sup></p></details>
+      <details><summary><h3>Los niños comen lo que ven y lo que alcanzan</h3></summary><p>Entre los 6 y los 12 años, lo que más se relaciona con comer frutas y verduras es que estén a mano en la casa y que los papás las coman.<sup><a href="#n47">47</a></sup> Cocinar también ayuda. En Estados Unidos, los adultos de casas donde se cocinaba casi todas las noches consumían menos azúcar y menos grasa, quisieran o no bajar de peso.<sup><a href="#n48">48</a></sup> Los programas dirigidos a familias completas pueden mejorar la alimentación, aunque los buenos estudios son pocos.<sup><a href="#n49">49</a></sup></p></details>
+      <details><summary><h3>Un huerto acerca las verduras y no cambia el peso</h3></summary><p>En el ensayo de Texas, con 3.135 niños, el grupo con huerto aumentó su consumo de verduras en casi media porción al día. El otro grupo casi no cambió. No hubo efecto en la fruta, las bebidas ni el peso.<sup><a href="#n8">8</a></sup> En otras 46 escuelas de barrios de bajos ingresos, los niños con huerto comieron un poco más de frutas y verduras en el colegio,<sup><a href="#n9">9</a></sup> y en sus casas había más verduras disponibles.<sup><a href="#n50">50</a></sup> Una revisión de 40 trabajos dice que las pruebas en general son limitadas, y que muchos huertos se caen por falta de fondos o por apoyarse demasiado en voluntarios.<sup><a href="#n14">14</a></sup> En adultos, cultivar se asocia con menos depresión y ansiedad y con más satisfacción con la vida.<sup><a href="#n51">51</a></sup></p></details>
+    </div>
   </section>
-  <section class="parte" id="p5">
-    <h2><span class="n">6</span>Lo que todavía no sabemos</h2>
+
+  <div class="w resto">
+  <section class="parte" id="p5"><details class="cap"><summary><h2>Lo que todavía no sabemos</h2><p>La última Encuesta Nacional de Salud que encontramos publicada es de 2016-2017, y la de consumo de alimentos es todavía más antigua.</p></summary><div class="cols">
     <p>La última Encuesta Nacional de Salud que encontramos publicada es de 2016-2017, y la de consumo de alimentos es todavía más antigua. No sabemos con precisión qué se come hoy en las casas. Las mediciones de Junaeb cubren colegios con subvención, por lo que dejan fuera a los particulares pagados.</p>
     <p>La encuesta de actividad física se basa en lo que cada persona recuerda. Entre 2018 y 2024 el grupo de inactivos cayó tanto que una parte podría deberse a cambios en la forma de medir. Tampoco hay un registro de los grupos de caminata del país, ni encontramos un estudio chileno que los compare con personas que no participan. Los resultados de los talleres para mayores los entrega la misma organización que los realiza.</p>
     <p>De los huertos escolares chilenos sabemos cuántos se inauguran. No encontramos cuántos siguen vivos tres años después ni si los niños comen más verduras gracias a ellos.</p>
     <div class="nosabe"><p>Aun así, lo que se sabe alcanza para actuar. Caminar hace bien, hacerlo con otros ayuda a sostenerlo, y muchas personas dicen que les falta con quién. Un grupo de tres vecinos responde a eso esta misma semana, sin esperar ninguna encuesta nueva.</p></div>
-  </section>
-  <section class="parte profundizar" id="p6">
-    <h2>Para profundizar</h2>
-    <h3 class="sub">Charlas</h3>
+  </div></details></section>
+  <section class="parte profundizar" id="p6"><details class="cap"><summary><h2>Para profundizar</h2><p>Charlas, libros y guías.</p></summary><div class="rec">
+    <div><h3 class="sub">Charlas</h3><div class="recs">
     <div class="recurso"><div class="video"><iframe src="https://www.youtube.com/embed/iL_qbqM8q_M" title="Rutas caminables para personas mayores" loading="lazy" allow="autoplay; fullscreen; encrypted-media" allowfullscreen></iframe></div><p class="tipo">Video · 10 min · chileno</p><h3><a href="https://www.youtube.com/watch?v=iL_qbqM8q_M">Rutas caminables para personas mayores</a></h3><p class="autor">Corporación Ciudades</p><p class="r">Conversación sobre las rutas pensadas para que las personas mayores caminen tranquilas por su barrio. Las rutas consideran las veredas, los baños y los lugares para descansar. Sirve antes de elegir por dónde va a pasar tu grupo, y también si nunca has caminado una cuadra pensando en alguien de ochenta años.</p></div>
     <div class="recurso"><div class="video"><iframe src="https://embed.ted.com/talks/lang/es/nilofer_merchant_got_a_meeting_take_a_walk" title="Charla TED" loading="lazy" allow="autoplay; fullscreen; encrypted-media" allowfullscreen></iframe></div><p class="tipo">TED · 3 min · subtítulos en español</p><h3><a href="https://www.ted.com/talks/nilofer_merchant_got_a_meeting_take_a_walk">¿Tienes una reunión? Sal a caminar</a></h3><p class="autor">Nilofer Merchant</p><p class="r">Pasamos buena parte del día sentados sin notarlo. Ella cuenta cómo cambió las reuniones en una silla por reuniones caminando, y lo que eso hizo con sus conversaciones. Mándasela a la persona de tu trabajo con la que te juntas todas las semanas.</p></div>
     <div class="recurso"><div class="video"><iframe src="https://embed.ted.com/talks/lang/es/stephen_ritz_a_teacher_growing_green_in_the_south_bronx" title="Charla TED" loading="lazy" allow="autoplay; fullscreen; encrypted-media" allowfullscreen></iframe></div><p class="tipo">TED · 14 min · subtítulos en español</p><h3><a href="https://www.ted.com/talks/stephen_ritz_a_teacher_growing_green_in_the_south_bronx">Un profesor que cultiva en el Bronx</a></h3><p class="autor">Stephen Ritz</p><p class="r">Un profesor de Nueva York cultiva verduras con sus alumnos dentro del colegio, en uno de los barrios con menos recursos de la ciudad. Contagia entusiasmo. Muéstrala en la reunión donde vas a proponer el huerto.</p></div>
     <div class="recurso"><div class="video"><iframe src="https://www.youtube.com/embed/vQWw7mPpDeE" title="Cocinar casero es más que alimentarse" loading="lazy" allow="autoplay; fullscreen; encrypted-media" allowfullscreen></iframe></div><p class="tipo">TEDx · 12 min · en español</p><h3><a href="https://www.youtube.com/watch?v=vQWw7mPpDeE">Cocinar casero es más que alimentarse</a></h3><p class="autor">Leticia Cicero, TEDxSanJosedeMayo</p><p class="r">Una charla uruguaya sobre la comida hecha en casa y todo lo que se comparte alrededor de una olla. Da ganas de invitar a alguien a cocinar contigo.</p></div>
-    <h3 class="sub">Libros</h3>
-    <div class="recurso lectura"><span class="mini tipo-txt" style="background:#B8321D">Anagrama<small>2020</small></span><div><p class="tipo">Ensayo · Anagrama, 2020</p><h3>Elogio del caminar</h3><p class="autor">Shane O’Mara</p><p class="r">Un neurocientífico irlandés explica qué le hace caminar al cuerpo y al cerebro.<sup><a href="#n52">52</a></sup> Se entiende sin saber de ciencia. Sirve para convencer a quien cree que caminar es muy poco ejercicio.</p></div></div>
-    <div class="recurso lectura"><span class="mini tipo-txt" style="background:#2459C4">Debate<small>2012</small></span><div><p class="tipo">Libro breve · Debate, 2012</p><h3>Saber comer</h3><p class="autor">Michael Pollan</p><p class="r">Son 64 reglas cortas, que se resumen en comer comida de verdad, sin exagerar y sobre todo vegetales.<sup><a href="#n53">53</a></sup> Se lee en una tarde. Elige dos reglas con tu familia y pruébenlas un mes.</p></div></div>
-    <h3 class="sub">Guías</h3>
-    <div class="recurso lectura"><a class="mini tipo-txt" style="background:#123F2B" href="https://www.minsal.cl/wp-content/uploads/2026/03/folleto_guias_alim.pdf">Minsal<small>2026</small></a><div><p class="tipo">Folleto · gratuito · Chile · PDF</p><h3><a href="https://www.minsal.cl/wp-content/uploads/2026/03/folleto_guias_alim.pdf">Guías Alimentarias para Chile</a></h3><p class="autor">Ministerio de Salud</p><p class="r">Los diez mensajes, con ejemplos simples. Pégalo en la cocina o llévalo impreso a la reunión de apoderados para acordar las colaciones.</p></div></div>
-    <div class="recurso lectura"><a class="mini tipo-txt" style="background:#7A4B00" href="https://www.minsal.cl/wp-content/uploads/2024/01/Planificador-Semanal.pdf">Minsal<small>Menú</small></a><div><p class="tipo">Planificador · gratuito · Chile · PDF</p><h3><a href="https://www.minsal.cl/wp-content/uploads/2024/01/Planificador-Semanal.pdf">Planificador de menú semanal</a></h3><p class="autor">Ministerio de Salud</p><p class="r">Una hoja para decidir la semana antes de ir a la feria, con preparaciones fáciles. Llénala con los demás y repartan quién cocina cada día.</p></div></div>
-    <div class="recurso lectura"><a class="mini tipo-txt" style="background:#5B2A6E" href="https://repositorio.uchile.cl/handle/2250/191780">INTA<small>2017</small></a><div><p class="tipo">Guía para docentes · gratuita · Chile · PDF</p><h3><a href="https://repositorio.uchile.cl/handle/2250/191780">Escuela huerto</a></h3><p class="autor">INTA, Universidad de Chile, y Junaeb</p><p class="r">Orientaciones didácticas para que un docente use el huerto como sala de clases. Son 111 páginas, así que nadie tiene que inventar todo desde cero. Llévasela al profesor que podría hacerse cargo contigo.</p></div></div>
-  </section>
-  <section class="notas" id="notas">
-    <h2>Notas y fuentes</h2>
+    </div></div>
+<div><h3 class="sub">Libros</h3><div class="recs">
+    <div class="recurso"><p class="tipo">Ensayo · Anagrama, 2020</p><h3>Elogio del caminar</h3><p class="autor">Shane O’Mara</p><p class="r">Un neurocientífico irlandés explica qué le hace caminar al cuerpo y al cerebro.<sup><a href="#n52">52</a></sup> Se entiende sin saber de ciencia. Sirve para convencer a quien cree que caminar es muy poco ejercicio.</p></div>
+    <div class="recurso"><p class="tipo">Libro breve · Debate, 2012</p><h3>Saber comer</h3><p class="autor">Michael Pollan</p><p class="r">Son 64 reglas cortas, que se resumen en comer comida de verdad, sin exagerar y sobre todo vegetales.<sup><a href="#n53">53</a></sup> Se lee en una tarde. Elige dos reglas con tu familia y pruébenlas un mes.</p></div>
+    </div></div>
+<div><h3 class="sub">Guías</h3><div class="recs">
+    <div class="recurso"><p class="tipo">Folleto · gratuito · Chile · PDF</p><h3><a href="https://www.minsal.cl/wp-content/uploads/2026/03/folleto_guias_alim.pdf">Guías Alimentarias para Chile</a></h3><p class="autor">Ministerio de Salud</p><p class="r">Los diez mensajes, con ejemplos simples. Pégalo en la cocina o llévalo impreso a la reunión de apoderados para acordar las colaciones.</p></div>
+    <div class="recurso"><p class="tipo">Planificador · gratuito · Chile · PDF</p><h3><a href="https://www.minsal.cl/wp-content/uploads/2024/01/Planificador-Semanal.pdf">Planificador de menú semanal</a></h3><p class="autor">Ministerio de Salud</p><p class="r">Una hoja para decidir la semana antes de ir a la feria, con preparaciones fáciles. Llénala con los demás y repartan quién cocina cada día.</p></div>
+    <div class="recurso"><p class="tipo">Guía para docentes · gratuita · Chile · PDF</p><h3><a href="https://repositorio.uchile.cl/handle/2250/191780">Escuela huerto</a></h3><p class="autor">INTA, Universidad de Chile, y Junaeb</p><p class="r">Orientaciones didácticas para que un docente use el huerto como sala de clases. Son 111 páginas, así que nadie tiene que inventar todo desde cero. Llévasela al profesor que podría hacerse cargo contigo.</p></div>
+    </div></div>
+  </div></details></section>
+  </div>
+</div>
+
+<nav class="relacionados w" aria-label="Desafíos relacionados"><p>Desafíos relacionados</p><ul><li><a href="pobreza-infantil.html">Pobreza infantil</a></li><li><a href="primera-infancia.html">Primera infancia y crianza</a></li><li><a href="soledad.html">Soledad en personas mayores</a></li><li><a href="convivencia-escolar.html">Vida escolar</a></li><li><a href="redes-de-cuidado.html">Redes de cuidado</a></li><li><a href="trastornos-alimentarios.html">Trastornos alimentarios</a></li><li><a href="agua-residuos.html">Agua y residuos</a></li></ul></nav>
+
+<section class="notas w" id="notas"><details><summary><h2>Notas y fuentes</h2></summary>
     <ol>
-      <li id="n1">CIPER, <a href="https://www.ciperchile.cl/2026/08/04/chile-ya-no-pasa-hambre-pero-cada-vez-mas-chilenos-no-pueden-comer-bien/">«Chile ya no pasa hambre, pero cada vez más chilenos no pueden comer bien»</a> (4 de agosto de 2026). Columna que resume los datos de Chile en el informe de la FAO y otras agencias de Naciones Unidas de 2026. Los períodos comparados son 2014-2016 y 2023-2025. La cifra de 36,8% la publicó también <a href="https://www.emol.com/noticias/Internacional/2026/07/21/1206251/inseguridad-alimentaria-global-chile-sudamerica.html">Emol</a> (21 de julio de 2026).</li>
-      <li id="n2">Observatorio Social, Ministerio de Desarrollo Social y Familia, <a href="https://observatorio.ministeriodesarrollosocial.gob.cl/storage/docs/casen/2022/Resultados_Inseguridad_Alimentaria_Casen_2022_dic2024.pdf">Resultados de inseguridad alimentaria, Casen 2022</a> (2024). Inseguridad moderada o severa: 41,3% de los hogares en pobreza y 18,9% del total. Con niños y adolescentes, 21,7%; sin ellos, 17,1%.</li>
-      <li id="n3">Ministerio de Salud, <a href="https://extranet.who.int/fctcapps/sites/default/files/2023-04/chile_2018_annex-3_national_health_survey_2016-2017.pdf">Encuesta Nacional de Salud 2016-2017, primeros resultados</a> (2017). Personas de 15 años o más.</li>
-      <li id="n4">Emol, <a href="https://www.emol.com/noticias/Tendencias/2021/01/13/1009248/Elige-Vivir-Sano-radiografia-alimentaria.html">nota sobre la «radiografía alimentaria» de Elige Vivir Sano</a> (13 de enero de 2021). Se basa en lo que compran los hogares.</li>
-      <li id="n5">C. Araya y otros, <a href="https://doi.org/10.3389/fnut.2021.601526">«Ultra-Processed Food Consumption Among Chilean Preschoolers Is Associated With Diets Promoting Non-communicable Diseases»</a>, <i>Frontiers in Nutrition</i> (2021). 960 niños; 49% de la energía.</li>
-      <li id="n6">Ministerio de Salud, <a href="https://www.minsal.cl/wp-content/uploads/2026/03/folleto_guias_alim.pdf">Guías Alimentarias para Chile, folleto</a> (2026).</li>
-      <li id="n7">Junaeb, <a href="https://www.sochob.cl/web1/wp-content/uploads/2026/03/Informe-Ejecutivo-Mapa-Nutricional-2025.pdf">Informe ejecutivo Mapa Nutricional 2025</a> (2026). 729.896 estudiantes de prekínder, kínder, primero y quinto básico y primero medio. Por nivel de ingresos se compara el 40% de mayor vulnerabilidad con el tramo de 91 a 100%. La serie desde 2009 omite a los niños de 60 meses o menos.</li>
-      <li id="n8">J. L. Warnick y otros, <a href="https://doi.org/10.1093/jpepsy/jsab110">«Weight Stigma and Mental Health in Youth: A Systematic Review and Meta-Analysis»</a>, <i>Journal of Pediatric Psychology</i> (2021). Es una asociación de tamaño moderado.</li>
-      <li id="n9">El Mostrador, <a href="https://www.elmostrador.cl/agenda-pais/ninez/2025/11/05/ninez-y-obesidad-mirar-mas-alla-del-peso/">«Niñez y obesidad: mirar más allá del peso»</a> (5 de noviembre de 2025). Columna del equipo CECA de la Universidad Adolfo Ibáñez, a partir de relatos de cuidadores.</li>
-      <li id="n10">M. Simmonds y otros, <a href="https://doi.org/10.1111/obr.12334">«Predicting adult obesity from childhood obesity: a systematic review and meta-analysis»</a>, <i>Obesity Reviews</i> (2015). 15 estudios, 200.777 personas. El riesgo de un niño con obesidad es unas cinco veces mayor.</li>
-      <li id="n11">Ministerio del Deporte, <a href="https://www.malaespinacheck.cl/wp-content/uploads/2025/09/21783_informe_ejecutivo_encuesta_nacional_de_actividad_f_sica_y_deporte_2024.pdf">Informe ejecutivo, Encuesta Nacional de Actividad Física y Deporte 2024</a> (2025). 12.803 personas. El 83,2% de los adultos tiene espacios a 30 minutos o menos y el 44% no los usa. El 26,4% de los niños y adolescentes cumple lo recomendado; en el contexto escolar, el 78,4% es inactivo.</li>
-      <li id="n12">E. Guzmán-Muñoz y otros, <a href="https://doi.org/10.1111/josh.70174">«Prevalence of School Active Commuting and Associated Factors in Chilean Children»</a>, <i>Journal of School Health</i> (2026). 1.137 niños de 5 a 10 años.</li>
-      <li id="n13">Instituto UNAB de Políticas Públicas, <a href="https://ipp.unab.cl/wp-content/uploads/2026/01/20260109-IPP-UNAB_Informe-Encuesta-Casen-2024_Seguridad.pdf">Informe Encuesta Casen 2024: seguridad</a> (enero de 2026). Compara el 20% de los hogares con menos ingresos y el 20% con más.</li>
-      <li id="n14">La Tercera, <a href="https://www.latercera.com/masdeco/verde-para-todos/">«Verde para todos»</a> (26 de octubre de 2018). Datos de la Mesa de Áreas Verdes de la Universidad Católica. El promedio del Gran Santiago es 3,7.</li>
-      <li id="n15">Universidad de Chile, <a href="https://uchile.cl/noticias/184998/investigacion-aborda-beneficios-de-las-caminatas-en-personas-mayores">«Investigación aborda los beneficios de las caminatas en las personas mayores»</a> (revisado en diciembre de 2026).</li>
-      <li id="n16">F. Palma, <a href="https://www.uandes.cl/wp-content/uploads/2024/10/Experiencia-Grupos-de-Caminata-Paso-a-Paso-.-Francisca-Palma-ok.-comprimido.pdf">Caminatas Paso a Paso: experiencia de clubes de caminata urbana para personas mayores</a>, presentación en la Universidad de los Andes (2024).</li>
-      <li id="n17">L. de Oliveira Cardoso y otros, <a href="https://doi.org/10.18332/popmed/165642">«Is the community food environment in Chile associated with fruit and vegetables consumption?»</a>, <i>Population Medicine</i> (2023). 48.410 locales y 1.292 personas.</li>
-      <li id="n18">L. Landaeta-Díaz y otros, <a href="https://doi.org/10.3390/app14177575">«Urban Food Deserts and Cardiovascular Health»</a>, <i>Applied Sciences</i> (2024). Es una correlación entre zonas y no prueba causa.</li>
-      <li id="n19">Emol, <a href="https://www.emol.com/noticias/Economia/2025/11/24/1184081/zoom-ferias-libres.html">«Zoom a las ferias libres en Chile»</a> (24 de noviembre de 2025). Catastro Nacional de Ferias Libres 2025, de Sercotec. En 2016 eran 1.114.</li>
-      <li id="n20">FAO, <a href="https://www.fao.org/3/cc6198es/cc6198es.pdf">Estudio situacional de las ferias libres en Chile</a> (2023).</li>
-      <li id="n21">Pauta, <a href="https://www.pauta.cl/tendencias/2022/05/13/es-cierto-que-las-frutas-y-verduras-son-mas-baratas-en-las-ferias-libres.html">«¿Es cierto que las frutas y verduras son más baratas en las ferias libres?»</a> (13 de mayo de 2022). Odepa detectó diferencias de hasta 60%.</li>
-      <li id="n22">G5noticias, <a href="https://g5noticias.cl/2026/03/03/vuelta-a-clases-junaeb-presento-guia-de-colaciones-saludables-y-sello-cinco-acuerdos-para-fomentar-habitos-sanos/">«Vuelta a clases: Junaeb presentó guía de colaciones saludables y selló cinco acuerdos»</a> (3 de marzo de 2026).</li>
-      <li id="n23">CNN Chile, <a href="https://www.cnnchile.com/negocios/renca-cultiva-futuro-asi-comenzo-una-huerta-escolar-como-parte-del-programa-global-ciudades-mas-saludables/">«Renca cultiva futuro»</a>. Nota sobre la huerta del Colegio Manuel Bulnes Prieto, financiada en parte por una empresa.</li>
-      <li id="n24">El Desconcierto, <a href="https://eldesconcierto.cl/hoja-ruta/diez-anos-huertas-comunitarias-110-proyectos-y-casi-400000-kilos-alimentos-cosechados-n5462049">«Diez años de Huertas Comunitarias: 110 proyectos y casi 400.000 kilos de alimentos cosechados»</a> (7 de septiembre de 2026).</li>
-      <li id="n25">El Desconcierto, <a href="https://eldesconcierto.cl/opinion/el-huerto-escolar-infraestructura-viva-que-la-burocracia-deja-morir-n5464906">«El huerto escolar: infraestructura viva»</a> (diciembre de 2026). Columna de Fundación La Milpa.</li>
-      <li id="n26">S. Hanson y A. Jones, <a href="https://doi.org/10.1136/bjsports-2014-094157">«Is there evidence that walking groups have health benefits? A systematic review and meta-analysis»</a>, <i>British Journal of Sports Medicine</i> (2015).</li>
-      <li id="n27">Instituto Nacional de Deportes, <a href="https://ind.cl/chile-se-mueve/">Chile se Mueve</a> (revisado en diciembre de 2026).</li>
-      <li id="n28">Fundación Caminatas, <a href="https://caminatas.cl/">página principal</a> (revisado en diciembre de 2026).</li>
-      <li id="n29">Universidad Católica, <a href="https://www.uc.cl/noticias/camina-60-recorre-el-pais-este-1-de-octubre-y-suma-monitores-voluntarios/">«Camina 60+ recorre el país este 1 de octubre y suma monitores voluntarios»</a> (2022) y <a href="https://www.uc.cl/noticias/camina-60-reune-a-2000-caminantes-por-el-mes-de-las-personas-mayores/">«Camina 60+ reúne a 2000 caminantes»</a>.</li>
-      <li id="n30">A. Kassavou, A. Turner y D. French, <a href="https://doi.org/10.1186/1479-5868-10-18">«Do interventions to promote walking in groups increase physical activity? A meta-analysis»</a>, <i>International Journal of Behavioral Nutrition and Physical Activity</i> (2013).</li>
-      <li id="n31">Fundación Caminatas y Corporación Ciudades, <a href="https://caminatas.cl/santiago-sin-prisa/">Santiago Sin Prisa</a> (revisado en diciembre de 2026). Doce rutas en doce comunas en 2024 y otras nuevas en 2026.</li>
-      <li id="n32">J. N. Davis y otros, <a href="https://doi.org/10.1186/s12966-021-01087-x">«School-based gardening, cooking and nutrition intervention increased vegetable intake but did not reduce BMI: Texas sprouts»</a>, <i>International Journal of Behavioral Nutrition and Physical Activity</i> (2021). Ensayo en 16 escuelas; aumento de 0,48 porciones al día frente a 0,04.</li>
-      <li id="n33">N. M. Wells y otros, <a href="https://doi.org/10.1016/j.pmedr.2022.102053">«The effects of school gardens on fruit and vegetable consumption at school»</a>, <i>Preventive Medicine Reports</i> (2022).</li>
-      <li id="n34">INTA, Universidad de Chile, y Junaeb, <a href="https://repositorio.uchile.cl/handle/2250/191780">Un espacio de encuentro con la naturaleza y la enseñanza: escuela huerto</a> (2017). 111 páginas, acceso abierto.</li>
-      <li id="n35">Fundación Huertas Comunitarias, <a href="https://huertascomunitarias.cl/">página principal</a> (revisado en diciembre de 2026).</li>
-      <li id="n36">Corporación Cultiva, <a href="https://www.cultiva.cl/">página principal</a> (revisado en diciembre de 2026).</li>
-      <li id="n37">Centro UC de Desarrollo Local, <a href="https://centrodesarrollolocal.uc.cl/wp-content/uploads/2026/03/PHE-Bases-2026.pdf">Programa Huerta Escuela, bases 2026</a> (2026).</li>
-      <li id="n38">H. Ohly y otros, <a href="https://doi.org/10.1186/s12889-016-2941-0">«A systematic review of the health and well-being impacts of school gardening»</a>, <i>BMC Public Health</i> (2016).</li>
+      <li id="n1">S. Hanson y A. Jones, <a href="https://doi.org/10.1136/bjsports-2014-094157">«Is there evidence that walking groups have health benefits? A systematic review and meta-analysis»</a>, <i>British Journal of Sports Medicine</i> (2015).</li>
+      <li id="n2">Instituto Nacional de Deportes, <a href="https://ind.cl/chile-se-mueve/">Chile se Mueve</a> (revisado en diciembre de 2026).</li>
+      <li id="n3">Fundación Caminatas, <a href="https://caminatas.cl/">página principal</a> (revisado en diciembre de 2026).</li>
+      <li id="n4">Universidad Católica, <a href="https://www.uc.cl/noticias/camina-60-recorre-el-pais-este-1-de-octubre-y-suma-monitores-voluntarios/">«Camina 60+ recorre el país este 1 de octubre y suma monitores voluntarios»</a> (2022) y <a href="https://www.uc.cl/noticias/camina-60-reune-a-2000-caminantes-por-el-mes-de-las-personas-mayores/">«Camina 60+ reúne a 2000 caminantes»</a>.</li>
+      <li id="n5">A. Kassavou, A. Turner y D. French, <a href="https://doi.org/10.1186/1479-5868-10-18">«Do interventions to promote walking in groups increase physical activity? A meta-analysis»</a>, <i>International Journal of Behavioral Nutrition and Physical Activity</i> (2013).</li>
+      <li id="n6">F. Palma, <a href="https://www.uandes.cl/wp-content/uploads/2024/10/Experiencia-Grupos-de-Caminata-Paso-a-Paso-.-Francisca-Palma-ok.-comprimido.pdf">Caminatas Paso a Paso: experiencia de clubes de caminata urbana para personas mayores</a>, presentación en la Universidad de los Andes (2024).</li>
+      <li id="n7">Fundación Caminatas y Corporación Ciudades, <a href="https://caminatas.cl/santiago-sin-prisa/">Santiago Sin Prisa</a> (revisado en diciembre de 2026). Doce rutas en doce comunas en 2024 y otras nuevas en 2026.</li>
+      <li id="n8">J. N. Davis y otros, <a href="https://doi.org/10.1186/s12966-021-01087-x">«School-based gardening, cooking and nutrition intervention increased vegetable intake but did not reduce BMI: Texas sprouts»</a>, <i>International Journal of Behavioral Nutrition and Physical Activity</i> (2021). Ensayo en 16 escuelas; aumento de 0,48 porciones al día frente a 0,04.</li>
+      <li id="n9">N. M. Wells y otros, <a href="https://doi.org/10.1016/j.pmedr.2022.102053">«The effects of school gardens on fruit and vegetable consumption at school»</a>, <i>Preventive Medicine Reports</i> (2022).</li>
+      <li id="n10">INTA, Universidad de Chile, y Junaeb, <a href="https://repositorio.uchile.cl/handle/2250/191780">Un espacio de encuentro con la naturaleza y la enseñanza: escuela huerto</a> (2017). 111 páginas, acceso abierto.</li>
+      <li id="n11">Fundación Huertas Comunitarias, <a href="https://huertascomunitarias.cl/">página principal</a> (revisado en diciembre de 2026).</li>
+      <li id="n12">Corporación Cultiva, <a href="https://www.cultiva.cl/">página principal</a> (revisado en diciembre de 2026).</li>
+      <li id="n13">Centro UC de Desarrollo Local, <a href="https://centrodesarrollolocal.uc.cl/wp-content/uploads/2026/03/PHE-Bases-2026.pdf">Programa Huerta Escuela, bases 2026</a> (2026).</li>
+      <li id="n14">H. Ohly y otros, <a href="https://doi.org/10.1186/s12889-016-2941-0">«A systematic review of the health and well-being impacts of school gardening»</a>, <i>BMC Public Health</i> (2016).</li>
+      <li id="n15">CIPER, <a href="https://www.ciperchile.cl/2026/08/04/chile-ya-no-pasa-hambre-pero-cada-vez-mas-chilenos-no-pueden-comer-bien/">«Chile ya no pasa hambre, pero cada vez más chilenos no pueden comer bien»</a> (4 de agosto de 2026). Columna que resume los datos de Chile en el informe de la FAO y otras agencias de Naciones Unidas de 2026. Los períodos comparados son 2014-2016 y 2023-2025. La cifra de 36,8% la publicó también <a href="https://www.emol.com/noticias/Internacional/2026/07/21/1206251/inseguridad-alimentaria-global-chile-sudamerica.html">Emol</a> (21 de julio de 2026).</li>
+      <li id="n16">Observatorio Social, Ministerio de Desarrollo Social y Familia, <a href="https://observatorio.ministeriodesarrollosocial.gob.cl/storage/docs/casen/2022/Resultados_Inseguridad_Alimentaria_Casen_2022_dic2024.pdf">Resultados de inseguridad alimentaria, Casen 2022</a> (2024). Inseguridad moderada o severa: 41,3% de los hogares en pobreza y 18,9% del total. Con niños y adolescentes, 21,7%; sin ellos, 17,1%.</li>
+      <li id="n17">Ministerio de Salud, <a href="https://extranet.who.int/fctcapps/sites/default/files/2023-04/chile_2018_annex-3_national_health_survey_2016-2017.pdf">Encuesta Nacional de Salud 2016-2017, primeros resultados</a> (2017). Personas de 15 años o más.</li>
+      <li id="n18">Emol, <a href="https://www.emol.com/noticias/Tendencias/2021/01/13/1009248/Elige-Vivir-Sano-radiografia-alimentaria.html">nota sobre la «radiografía alimentaria» de Elige Vivir Sano</a> (13 de enero de 2021). Se basa en lo que compran los hogares.</li>
+      <li id="n19">C. Araya y otros, <a href="https://doi.org/10.3389/fnut.2021.601526">«Ultra-Processed Food Consumption Among Chilean Preschoolers Is Associated With Diets Promoting Non-communicable Diseases»</a>, <i>Frontiers in Nutrition</i> (2021). 960 niños; 49% de la energía.</li>
+      <li id="n20">Ministerio de Salud, <a href="https://www.minsal.cl/wp-content/uploads/2026/03/folleto_guias_alim.pdf">Guías Alimentarias para Chile, folleto</a> (2026).</li>
+      <li id="n21">Junaeb, <a href="https://www.sochob.cl/web1/wp-content/uploads/2026/03/Informe-Ejecutivo-Mapa-Nutricional-2025.pdf">Informe ejecutivo Mapa Nutricional 2025</a> (2026). 729.896 estudiantes de prekínder, kínder, primero y quinto básico y primero medio. Por nivel de ingresos se compara el 40% de mayor vulnerabilidad con el tramo de 91 a 100%. La serie desde 2009 omite a los niños de 60 meses o menos.</li>
+      <li id="n22">J. L. Warnick y otros, <a href="https://doi.org/10.1093/jpepsy/jsab110">«Weight Stigma and Mental Health in Youth: A Systematic Review and Meta-Analysis»</a>, <i>Journal of Pediatric Psychology</i> (2021). Es una asociación de tamaño moderado.</li>
+      <li id="n23">El Mostrador, <a href="https://www.elmostrador.cl/agenda-pais/ninez/2025/11/05/ninez-y-obesidad-mirar-mas-alla-del-peso/">«Niñez y obesidad: mirar más allá del peso»</a> (5 de noviembre de 2025). Columna del equipo CECA de la Universidad Adolfo Ibáñez, a partir de relatos de cuidadores.</li>
+      <li id="n24">M. Simmonds y otros, <a href="https://doi.org/10.1111/obr.12334">«Predicting adult obesity from childhood obesity: a systematic review and meta-analysis»</a>, <i>Obesity Reviews</i> (2015). 15 estudios, 200.777 personas. El riesgo de un niño con obesidad es unas cinco veces mayor.</li>
+      <li id="n25">Ministerio del Deporte, <a href="https://www.malaespinacheck.cl/wp-content/uploads/2025/09/21783_informe_ejecutivo_encuesta_nacional_de_actividad_f_sica_y_deporte_2024.pdf">Informe ejecutivo, Encuesta Nacional de Actividad Física y Deporte 2024</a> (2025). 12.803 personas. El 83,2% de los adultos tiene espacios a 30 minutos o menos y el 44% no los usa. El 26,4% de los niños y adolescentes cumple lo recomendado; en el contexto escolar, el 78,4% es inactivo.</li>
+      <li id="n26">E. Guzmán-Muñoz y otros, <a href="https://doi.org/10.1111/josh.70174">«Prevalence of School Active Commuting and Associated Factors in Chilean Children»</a>, <i>Journal of School Health</i> (2026). 1.137 niños de 5 a 10 años.</li>
+      <li id="n27">Instituto UNAB de Políticas Públicas, <a href="https://ipp.unab.cl/wp-content/uploads/2026/01/20260109-IPP-UNAB_Informe-Encuesta-Casen-2024_Seguridad.pdf">Informe Encuesta Casen 2024: seguridad</a> (enero de 2026). Compara el 20% de los hogares con menos ingresos y el 20% con más.</li>
+      <li id="n28">La Tercera, <a href="https://www.latercera.com/masdeco/verde-para-todos/">«Verde para todos»</a> (26 de octubre de 2018). Datos de la Mesa de Áreas Verdes de la Universidad Católica. El promedio del Gran Santiago es 3,7.</li>
+      <li id="n29">Universidad de Chile, <a href="https://uchile.cl/noticias/184998/investigacion-aborda-beneficios-de-las-caminatas-en-personas-mayores">«Investigación aborda los beneficios de las caminatas en las personas mayores»</a> (revisado en diciembre de 2026).</li>
+      <li id="n30">L. de Oliveira Cardoso y otros, <a href="https://doi.org/10.18332/popmed/165642">«Is the community food environment in Chile associated with fruit and vegetables consumption?»</a>, <i>Population Medicine</i> (2023). 48.410 locales y 1.292 personas.</li>
+      <li id="n31">L. Landaeta-Díaz y otros, <a href="https://doi.org/10.3390/app14177575">«Urban Food Deserts and Cardiovascular Health»</a>, <i>Applied Sciences</i> (2024). Es una correlación entre zonas y no prueba causa.</li>
+      <li id="n32">Emol, <a href="https://www.emol.com/noticias/Economia/2025/11/24/1184081/zoom-ferias-libres.html">«Zoom a las ferias libres en Chile»</a> (24 de noviembre de 2025). Catastro Nacional de Ferias Libres 2025, de Sercotec. En 2016 eran 1.114.</li>
+      <li id="n33">FAO, <a href="https://www.fao.org/3/cc6198es/cc6198es.pdf">Estudio situacional de las ferias libres en Chile</a> (2023).</li>
+      <li id="n34">Pauta, <a href="https://www.pauta.cl/tendencias/2022/05/13/es-cierto-que-las-frutas-y-verduras-son-mas-baratas-en-las-ferias-libres.html">«¿Es cierto que las frutas y verduras son más baratas en las ferias libres?»</a> (13 de mayo de 2022). Odepa detectó diferencias de hasta 60%.</li>
+      <li id="n35">G5noticias, <a href="https://g5noticias.cl/2026/03/03/vuelta-a-clases-junaeb-presento-guia-de-colaciones-saludables-y-sello-cinco-acuerdos-para-fomentar-habitos-sanos/">«Vuelta a clases: Junaeb presentó guía de colaciones saludables y selló cinco acuerdos»</a> (3 de marzo de 2026).</li>
+      <li id="n36">CNN Chile, <a href="https://www.cnnchile.com/negocios/renca-cultiva-futuro-asi-comenzo-una-huerta-escolar-como-parte-del-programa-global-ciudades-mas-saludables/">«Renca cultiva futuro»</a>. Nota sobre la huerta del Colegio Manuel Bulnes Prieto, financiada en parte por una empresa.</li>
+      <li id="n37">El Desconcierto, <a href="https://eldesconcierto.cl/hoja-ruta/diez-anos-huertas-comunitarias-110-proyectos-y-casi-400000-kilos-alimentos-cosechados-n5462049">«Diez años de Huertas Comunitarias: 110 proyectos y casi 400.000 kilos de alimentos cosechados»</a> (7 de septiembre de 2026).</li>
+      <li id="n38">El Desconcierto, <a href="https://eldesconcierto.cl/opinion/el-huerto-escolar-infraestructura-viva-que-la-burocracia-deja-morir-n5464906">«El huerto escolar: infraestructura viva»</a> (diciembre de 2026). Columna de Fundación La Milpa.</li>
       <li id="n39">D. Ding y otros, <a href="https://doi.org/10.1016/S2468-2667(25)00164-1">«Daily steps and health outcomes in adults»</a>, <i>The Lancet Public Health</i> (2025).</li>
       <li id="n40">Y. Laird y otros, <a href="https://doi.org/10.1186/s12966-016-0405-7">«The role of social support on physical activity behaviour in adolescent girls»</a>, <i>International Journal of Behavioral Nutrition and Physical Activity</i> (2016).</li>
       <li id="n41">A. Sawyer y otros, <a href="https://doi.org/10.1016/j.ssmph.2017.05.008">«Simultaneous evaluation of physical and social environmental correlates of physical activity in adults»</a>, <i>SSM – Population Health</i> (2017). 46 estudios.</li>
@@ -389,75 +264,10 @@ blockquote footer{font:500 14px/1.45 var(--f-ui); color:var(--gris)}
       <li id="n52">S. O’Mara, <a href="https://www.marcialpons.es/libros/elogio-del-caminar/9788433964588/">Elogio del caminar</a>, Anagrama (2020).</li>
       <li id="n53">M. Pollan, <a href="https://www.lecturalia.com/libro/73613/saber-comer">Saber comer: 64 reglas básicas para aprender a comer bien</a>, Debate (2012).</li>
     </ol>
-  </section>
-</div>
+</details></section>
 </main>
 
-
-<style id="guia-css">
-.guia{position:fixed; z-index:20; font-family:var(--f-ui); opacity:0; pointer-events:none; transition:opacity .2s}
-.guia.ver{opacity:1; pointer-events:auto}
-.guia ol{list-style:none; margin:0; padding:0}
-.guia a{display:flex; gap:10px; align-items:baseline; text-decoration:none; color:var(--gris); font:500 14px/1.3 var(--f-ui); padding:7px 0 7px 14px; border-left:3px solid var(--linea)}
-.guia a b{font:400 16px/1 'Anton',Impact,sans-serif; color:inherit; min-width:.8em}
-.guia a:hover{color:var(--negro)}
-.guia a.activo{color:var(--negro); font-weight:700; border-left-color:var(--coral)}
-.guia a.activo b{color:var(--coral)}
-.guia .g-tit{font:italic 400 15px/1.2 var(--f-texto); color:var(--gris); margin:0 0 10px}
-.guia-fila{display:none}
-@media (min-width:1180px){
-  .guia{top:110px; left:max(24px, calc(50% - 340px - 250px)); width:210px; background:var(--crema); padding:16px 16px 12px; border:1px solid var(--linea)}
-}
-@media (max-width:1179px){
-  .guia{top:var(--guia-top,0px); left:0; right:0; background:var(--crema); border-bottom:1px solid var(--linea); box-shadow:0 2px 10px rgba(0,0,0,.06)}
-  .guia .g-tit{display:none}
-  .cab{padding-top:calc(clamp(48px,7vw,96px) + 52px)}
-  .guia-fila{display:flex; align-items:center; gap:4px; padding:0 8px 0 18px; height:52px}
-  .guia-btn{display:flex; align-items:center; gap:10px; flex:1; min-width:0; background:none; border:0; padding:0; font:700 15px/1.2 var(--f-ui); color:var(--negro); text-align:left; cursor:pointer}
-  .guia-btn b{font:400 20px/1 'Anton',Impact,sans-serif; color:var(--coral)}
-  .guia-btn span{overflow:hidden; text-overflow:ellipsis; white-space:nowrap}
-  .guia-btn i{font-style:normal; color:var(--gris); margin-left:auto; transition:transform .2s}
-  .guia.abierta .guia-btn i{transform:rotate(180deg)}
-  .guia-flecha{flex:none; width:40px; height:40px; border:0; background:none; font:700 20px/1 var(--f-ui); color:var(--negro); cursor:pointer}
-  .guia-flecha:disabled{color:var(--linea); cursor:default}
-  .guia ol{display:none; padding:4px 18px 14px}
-  .guia.abierta ol{display:block}
-}
-.parte{scroll-margin-top:72px}
-@media (prefers-reduced-motion:reduce){.guia{transition:none}}
-</style>
-<script>
-(function(){
-  var links=[].slice.call(document.querySelectorAll('.indice ol a'));
-  if(!links.length) return;
-  var items=links.map(function(a,i){return {id:a.getAttribute('href').slice(1), txt:a.textContent, n:i+1}});
-  var nav=document.createElement('nav'); nav.className='guia'; nav.setAttribute('aria-label','Capítulos de este desafío');
-  nav.innerHTML='<div class="guia-fila"><button class="guia-flecha" data-d="-1" aria-label="Capítulo anterior">‹</button><button class="guia-btn" aria-expanded="false"><b></b><span></span><i>▾</i></button><button class="guia-flecha" data-d="1" aria-label="Capítulo siguiente">›</button></div><p class="g-tit">En este desafío</p><ol>'+
-    items.map(function(it){return '<li><a href="#'+it.id+'"><b>'+it.n+'</b>'+it.txt+'</a></li>'}).join('')+'</ol>';
-  document.body.appendChild(nav);
-  var as=[].slice.call(nav.querySelectorAll('ol a')), btn=nav.querySelector('.guia-btn'), actual=0;
-  function ir(i){var el=document.getElementById(items[i].id); if(el) el.scrollIntoView({behavior: matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'}); nav.classList.remove('abierta'); btn.setAttribute('aria-expanded','false');}
-  as.forEach(function(a,i){a.addEventListener('click',function(e){e.preventDefault(); ir(i);})});
-  btn.addEventListener('click',function(){var ab=nav.classList.toggle('abierta'); btn.setAttribute('aria-expanded',ab)});
-  [].forEach.call(nav.querySelectorAll('.guia-flecha'),function(f){f.addEventListener('click',function(){var j=actual+ +f.dataset.d; if(j>=0&&j<items.length) ir(j);})});
-  var indice=document.querySelector('.indice');
-  function marcar(){
-    var y=innerHeight*0.3, k=0;
-    items.forEach(function(it,i){var el=document.getElementById(it.id); if(el && el.getBoundingClientRect().top<=y) k=i;});
-    actual=k;
-    as.forEach(function(a,i){a.classList.toggle('activo',i===k); if(i===k) a.setAttribute('aria-current','true'); else a.removeAttribute('aria-current');});
-    btn.querySelector('b').textContent=items[k].n; btn.querySelector('span').textContent=items[k].txt;
-    var fl=nav.querySelectorAll('.guia-flecha'); fl[0].disabled=k===0; fl[1].disabled=k===items.length-1;
-    var r=indice.getBoundingClientRect(); var notas=document.getElementById('notas');
-    var fin=notas && notas.getBoundingClientRect().top<innerHeight*0.5;
-    var mg=document.querySelector('.migas'); nav.style.setProperty('--guia-top', (mg ? Math.max(0, Math.round(mg.getBoundingClientRect().bottom)) : 0)+'px');
-    var movil=matchMedia('(max-width:1179px)').matches; /* en móvil la barra se ve desde el inicio */
-    nav.classList.toggle('ver', (movil || r.bottom<0) && !fin);
-    if(!nav.classList.contains('ver')) nav.classList.remove('abierta');
-  }
-  addEventListener('scroll',marcar,{passive:true}); addEventListener('resize',marcar); marcar();
-})();
-</script>
+<script src="../js/desafio.js?v=1"></script>
 <script src="../js/datos/areas.js?v=46"></script>
 <script src="../js/menu.js?v=5" data-base="../"></script>
 </body>

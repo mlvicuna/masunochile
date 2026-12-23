@@ -7,276 +7,76 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@500;600;700;800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
-<style>
-:root{--coral:#F0503A; --oscuro:#123F2B; --negro:#151515; --crema:#FBF6EC; --lila:#B8A4F2; --helecho:#70B865; --gris:#5b5750; --coral-txt:#B8321D; --linea:#e4dccb;
-  --f-ui:'Archivo',system-ui,sans-serif; --f-texto:'Source Serif 4',Georgia,serif}
-*{box-sizing:border-box}
-body{margin:0; background:var(--crema); color:var(--negro); font:400 20px/1.65 var(--f-texto); -webkit-font-smoothing:antialiased}
-a{color:inherit}
-.barra{display:flex; align-items:center; justify-content:space-between; padding:18px clamp(20px,4vw,48px); border-bottom:1px solid var(--linea)}
-.marca{font:400 24px/1 'Anton',sans-serif; color:var(--coral); letter-spacing:.02em; text-transform:uppercase; text-decoration:none}
-.nav{display:flex; gap:24px; font:600 15px/1 var(--f-ui)}
-.nav a{text-decoration:none}
-.col{max-width:680px; margin:0 auto; padding:0 22px}
-.cab{padding-top:clamp(48px,7vw,96px); padding-bottom:36px}
-.ruta{font:600 14px/1.4 var(--f-ui); color:var(--gris); margin:0 0 22px}
-.ruta a{text-decoration:none; color:var(--oscuro)}
-h1{font:800 clamp(38px,5.2vw,60px)/1.05 var(--f-ui); letter-spacing:-.025em; margin:0 0 26px; text-wrap:balance}
-.ir{margin:4px 0 14px}
-.ir a{display:inline-flex; align-items:center; gap:18px; padding:10px 10px 10px 24px; background:var(--coral); color:var(--negro); border-radius:999px; text-decoration:none; transition:transform .25s cubic-bezier(.16,1,.3,1), background .2s}
-.ir-txt{display:flex; flex-direction:column; line-height:1.15}
-.ir-txt em{font:italic 400 17px/1.15 var(--f-texto)}
-.ir-txt b{font:800 19px/1.15 var(--f-ui); letter-spacing:-.01em}
-.ir-flecha{display:grid; place-items:center; width:46px; height:46px; border-radius:50%; background:var(--negro); color:#fff; flex:none; transition:transform .25s cubic-bezier(.16,1,.3,1)}
-.ir-flecha svg{width:20px; height:20px; fill:none; stroke:currentColor; stroke-width:2.2; stroke-linecap:round; stroke-linejoin:round}
-.ir a:hover{transform:translateY(-2px); background:#F26A55}
-.ir a:hover .ir-flecha{transform:translateY(3px)}
-.ir a:focus-visible{outline:3px solid var(--negro); outline-offset:3px}
-@media (prefers-reduced-motion:reduce){.ir a,.ir-flecha{transition:none}}
-.entrada{font:400 clamp(21px,2vw,24px)/1.5 var(--f-texto); color:#2b2824; margin:0 0 28px}
-.meta{font:500 14px/1.5 var(--f-ui); color:var(--gris); margin:0; padding-top:18px; border-top:1px solid var(--linea)}
-figure.foto{margin:0 auto 12px; max-width:1100px; padding:0 22px}
-figure.foto img{width:100%; aspect-ratio:16/8; object-fit:cover; display:block}
-figure.foto figcaption{font:500 14px/1.5 var(--f-ui); color:var(--gris); margin-top:10px}
-.indice{margin:56px 0 8px; padding:22px 0; border-top:2px solid var(--negro); border-bottom:1px solid var(--linea); font:600 16px/1.5 var(--f-ui)}
-.indice p{margin:0 0 10px; font:italic 400 18px/1.2 var(--f-texto); color:var(--gris)}
-.indice ol{margin:0; padding-left:22px}
-.indice a{text-decoration:none}
-.indice a:hover{text-decoration:underline}
-section.parte{padding-top:64px}
-h2{font:700 clamp(27px,3vw,34px)/1.15 var(--f-ui); letter-spacing:-.02em; margin:0 0 22px; text-wrap:balance}
-h2:has(.n){display:flex; align-items:center; gap:.42em; font-size:clamp(30px,3.6vw,42px); line-height:1.08}
-h2 .n{flex:none; font:400 1.5em/1 'Anton',Impact,sans-serif; color:var(--coral); letter-spacing:0; padding-right:.36em; border-right:3px solid currentColor}
-h3{font:700 21px/1.3 var(--f-ui); letter-spacing:-.01em; margin:40px 0 10px}
-p{margin:0 0 22px}
-sup a{font:700 12px/1 var(--f-ui); color:var(--coral-txt); text-decoration:none; padding:0 1px}
-.grafico{margin:34px 0 34px; padding:24px 0; border-top:1px solid var(--linea); border-bottom:1px solid var(--linea)}
-.grafico h3{font:700 16px/1.35 var(--f-ui); margin:0 0 18px}
-.barras{display:grid; grid-template-columns:repeat(4,1fr); gap:18px; align-items:end; height:210px}
-.barras div{display:flex; flex-direction:column; justify-content:flex-end; height:calc(100% - 78px)}
-.barras span{display:block; flex:none; background:var(--coral); opacity:.45}
-.barras div:last-child span{opacity:1}
-.barras.tres{grid-template-columns:repeat(3,1fr); max-width:560px}
-.barras.dos{grid-template-columns:repeat(2,1fr); max-width:460px}
-.barras b{font:700 26px/1 var(--f-ui); margin-bottom:8px}
-.barras i{font:500 14px/1.25 var(--f-ui); font-style:normal; color:var(--gris); margin-top:8px; height:2.5em; flex:none}
-.grafico small{display:block; font:500 13px/1.45 var(--f-ui); color:var(--gris); margin-top:16px}
-blockquote{margin:40px 0; padding:0 0 0 24px; border-left:3px solid var(--coral)}
-blockquote p{font:400 italic 24px/1.45 var(--f-texto); margin:0 0 12px}
-blockquote footer{font:500 14px/1.45 var(--f-ui); color:var(--gris)}
-.tuyo{background:var(--oscuro); color:#fff; margin-top:72px; padding:clamp(56px,7vw,88px) 0}
-.tuyo h2 .n{color:var(--helecho)}
-.tuyo p{color:#eef2ee}
-.tuyo blockquote{border-left-color:var(--helecho)}
-.tuyo blockquote p{color:#fff}
-.tuyo blockquote footer{color:#fff}
-.tuyo sup a{color:var(--helecho)}
-.preguntas{list-style:none; margin:40px 0 0; padding:0; border-top:1px solid rgba(255,255,255,.2)}
-.preguntas li{font:600 clamp(22px,2.4vw,27px)/1.35 var(--f-ui); letter-spacing:-.01em; padding:22px 0; border-bottom:1px solid rgba(255,255,255,.2)}
-.circulos{margin-top:8px}
-.circulos{position:relative}
-.circulos{--col:64px}
-.circulo{position:relative; display:grid; grid-template-columns:var(--col) 1fr; column-gap:22px; padding:0 0 40px}
-.circulo>*{grid-column:2}
-.circulo::before{content:""; grid-column:1; grid-row:1 / span 9; justify-self:center; align-self:start; margin-top:2px; width:var(--d,16px); height:var(--d,16px); border-radius:50%; border:2px solid var(--coral); background:var(--crema); position:relative; z-index:1}
-.circulo:not(:last-child)::after{content:""; position:absolute; left:calc(var(--col) / 2 - 1px); top:calc(var(--d,16px) + 4px); bottom:0; width:2px; background:var(--linea)}
-.circulo:nth-child(1){--d:14px}.circulo:nth-child(2){--d:22px}.circulo:nth-child(3){--d:30px}.circulo:nth-child(4){--d:38px}.circulo:nth-child(5){--d:46px}.circulo:nth-child(6){--d:54px}.circulo:nth-child(n+7){--d:60px}
-.circulo:last-child::before{background:var(--coral)}
-@media (max-width:600px){.circulos{--col:40px}.circulo{column-gap:12px}.circulo:nth-child(n+4){--d:34px}}
-.circulo .donde{font:italic 400 18px/1.2 var(--f-texto); color:var(--coral-txt); margin:0 0 6px}
-.circulo h3{margin:0 0 10px; font-size:24px}
-.circulo p:last-child{margin-bottom:0}
-.org{display:flex; gap:10px; flex-wrap:wrap; margin-top:16px}
-.org a{font:600 15px/1 var(--f-ui); border:1.5px solid var(--negro); border-radius:999px; padding:10px 16px; text-decoration:none}
-.nosabe{background:#f3ecdd; padding:30px 28px; margin-top:28px}
-.nosabe p:last-child{margin:0}
-.profundizar{margin-top:72px}
-.profundizar h3.sub{font:italic 400 22px/1.2 var(--f-texto); color:var(--negro); margin:44px 0 4px; padding-bottom:10px; border-bottom:1px solid var(--linea)}
-.recurso{padding:24px 0; border-bottom:1px solid var(--linea)}
-.recurso:first-of-type{border-top:2px solid var(--negro)}
-.recurso .tipo{font:600 14px/1.4 var(--f-ui); color:var(--gris); margin:0 0 6px}
-.recurso h3{font:700 20px/1.3 var(--f-ui); letter-spacing:-.01em; margin:0 0 4px}
-.recurso h3 a{text-decoration:none} .recurso h3 a:hover{text-decoration:underline}
-.recurso .autor{font:500 15px/1.4 var(--f-ui); margin:0 0 10px}
-.recurso p.r{font-size:18px; margin:0}
-.orgs{margin-top:20px; display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px}
-.orgs a{display:flex; flex-direction:column; gap:12px; padding:22px 22px 20px; background:#fff; border:1px solid var(--linea); border-top:3px solid var(--oscuro); text-decoration:none; color:inherit; transition:border-color .2s}
-.orgs img{width:48px; height:48px; border-radius:50%; background:#fff; border:1px solid var(--linea); padding:9px; flex:none}
-.orgs a>div{display:flex; flex-direction:column; flex:1}
-.orgs h3{font:700 19px/1.25 var(--f-ui); margin:0 0 6px}
-.orgs p{font-size:17px; line-height:1.45; margin:0 0 14px; flex:1}
-.orgs span{font:600 14px/1 var(--f-ui); color:var(--coral-txt)}
-.orgs a:hover{border-top-color:var(--coral)}
-.orgs a:hover h4{text-decoration:underline}
-.orgs a:focus-visible{outline:3px solid var(--coral); outline-offset:2px}
-@media (max-width:560px){.orgs{grid-template-columns:1fr}}
-.buscar-orgs{display:flex; align-items:center; justify-content:space-between; gap:18px; margin-top:16px; padding:22px 24px; background:var(--oscuro); color:#fff; text-decoration:none}
-.buscar-orgs b{display:block; font:700 20px/1.25 var(--f-ui); margin-bottom:4px}
-.buscar-orgs span{display:block; font:500 16px/1.4 var(--f-ui); color:#d9e6dc}
-.buscar-orgs i{font:700 26px/1 var(--f-ui); font-style:normal; flex:none}
-.buscar-orgs:hover b{text-decoration:underline}
-.buscar-orgs:focus-visible{outline:3px solid var(--coral); outline-offset:2px}
-
-.video{position:relative; aspect-ratio:16/9; background:#000; margin:0 0 16px}
-.video iframe{position:absolute; inset:0; width:100%; height:100%; border:0}
-.recurso.lectura{display:flex; gap:20px; align-items:flex-start}
-.mini{flex:none; width:120px; height:90px; object-fit:cover; border:1px solid var(--linea); background:#fff; display:block}
-.mini.tipo-txt{display:flex; flex-direction:column; justify-content:space-between; padding:10px; font:700 13px/1.2 var(--f-ui); color:#fff; text-decoration:none}
-.mini.tipo-txt small{font:600 11px/1.2 var(--f-ui); opacity:.85}
-@media (max-width:640px){.mini{width:88px; height:68px}}
-.ayuda{font:500 16px/1.5 var(--f-ui); border-top:2px solid var(--negro); padding-top:20px; margin-top:64px}
-.ayuda b{font-weight:700}
-.ayuda p{margin:0 0 8px}
-.notas{font:400 15px/1.55 var(--f-ui); color:#3a3631; margin-top:56px; padding:28px 0 96px; border-top:1px solid var(--linea)}
-.notas h2{font-size:20px; margin-bottom:16px}
-.notas ol{padding-left:22px; margin:0}
-.notas li{margin-bottom:8px}
-@media (max-width:640px){body{font-size:18px} .nav{gap:16px; font-size:14px} .nav .nb{display:none} .barra{flex-wrap:wrap; row-gap:12px} .nav{width:100%; justify-content:space-between} figure.foto{padding:0} figure.foto figcaption{padding:0 22px} .barras{height:180px; margin-bottom:40px}}
-
-.relacionados{margin:56px 0 0; padding:22px 0 18px; border-top:2px solid var(--negro)}
-.relacionados+.indice{margin-top:28px}
-.relacionados p{margin:0 0 10px; font:italic 400 18px/1.2 var(--f-texto); color:var(--gris)}
-.relacionados ul{list-style:none; margin:0; padding:0; columns:2; column-gap:28px}
-.relacionados li{font:600 16px/1.35 var(--f-ui); padding:5px 0; break-inside:avoid}
-.relacionados a{text-decoration:none}
-.relacionados a:hover{text-decoration:underline}
-.relacionados small{font:500 13px/1 var(--f-ui); color:var(--gris)}
-@media (max-width:560px){.relacionados ul{columns:1}}
-.migas{position:sticky; top:0; z-index:40; background:rgba(251,246,236,.95); -webkit-backdrop-filter:blur(10px); backdrop-filter:blur(10px); border-bottom:1px solid var(--linea); padding:11px clamp(20px,4vw,48px)}
-.migas ol{list-style:none; margin:0; padding:0; display:flex; align-items:center; gap:8px; font:600 14px/1.3 var(--f-ui); color:var(--gris); white-space:nowrap; overflow:hidden}
-.migas li{display:flex; align-items:center; gap:8px; min-width:0}
-.migas li:not([aria-current]){flex:none}
-.migas li+li::before{content:"›"; color:var(--coral); font-weight:700}
-.migas a{color:var(--gris); text-decoration:none}
-.migas a:hover{color:var(--negro); text-decoration:underline; text-underline-offset:3px}
-.migas [aria-current]{color:var(--negro); overflow:hidden; text-overflow:ellipsis}
-.migas [aria-current] span{overflow:hidden; text-overflow:ellipsis}
-.circulo{scroll-margin-top:64px}
-.nav a{white-space:nowrap}
-@media (max-width:760px){.nav{overflow-x:auto; scrollbar-width:none; gap:18px}.nav::-webkit-scrollbar{display:none}}
-.puerta{margin:30px 0 34px; padding:20px 22px; background:#f3ecdd; border-left:4px solid var(--coral)}
-.puerta p{font:500 17px/1.5 var(--f-ui); margin:0 0 10px}
-.puerta a{font:700 16px/1.3 var(--f-ui); color:var(--coral-txt); text-underline-offset:3px}
-.puerta a i{font-style:normal}
-.puerta a:hover{color:var(--negro)}
-.puerta a[data-prep] i::after{content:"  En preparación"; font:500 13px/1 var(--f-ui); color:var(--gris)}
-</style>
+<link rel="stylesheet" href="../css/desafio.css?v=4">
 </head>
 <body>
 <header class="barra"><a class="marca" href="../#/">Minga Social</a><nav class="nav"><a href="../#/temas">Causas</a><a href="../que-puedo-hacer.html">¿Qué puedo hacer?</a><a href="../#/noticias">Noticias</a><a href="../organizaciones.html">Organizaciones</a><a href="../#/minga">¿Qué es una minga?</a><a class="nb" href="../#/buscar">Buscar</a></nav></header>
-<nav class="migas" aria-label="Estás en"><ol><li><a href="../#/temas">Causas</a></li><li><a href="../#/area/inclusion">Inclusión</a></li><li aria-current="page"><span>Pueblos indígenas</span></li></ol></nav>
-<main>
-<div class="col cab">
-  <h1>Pueblos indígenas</h1>
-  <p class="entrada">Más de 2,1 millones de personas en Chile son parte de un pueblo originario. Son el 11,5% de la población y casi ocho de cada diez viven en ciudades: la enfermera del consultorio, un compañero de oficina, la mejor amiga de tu hija. Solo una de cada cinco habla o entiende una lengua originaria. Hay personas mayores que recuerdan haber sido castigadas en el colegio por hablar la suya. Algunas familias dejaron de enseñarla para que sus hijos no pasaran por lo mismo.</p>
-  <p class="entrada">Lo que viene se juega en conversaciones corrientes. Una revisión de experimentos encontró que las personas a quienes les corrigen un estereotipo lo repiten menos después. Puede hacerlo una colega en el almuerzo, un cuñado en el asado o la mamá que va manejando mientras los niños escuchan atrás. Tú ya dices palabras en mapuzugun y en quechua todos los días. ¿Sabes cuáles son?</p>
-  <p class="ir"><a href="#p3"><span class="ir-txt"><em>Esto me importa.</em><b>¿Qué puedo hacer?</b></span><span class="ir-flecha" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 5v14M6 13l6 6 6-6"/></svg></span></a></p>
+
+<main class="dos-puertas" data-color="rosado">
+<div class="poster"><img src="https://images.unsplash.com/photo-1578314874366-1975eac6e32a?w=1800&q=72&auto=format&fit=crop" style="object-position:50% 50%" alt="Manos tejiendo a telar una tela de colores">
+  <div class="w">
+    <nav class="migas" aria-label="Estás en"><ol><li><a href="../#/temas">Causas</a></li><li><a href="../#/area/inclusion">Inclusión</a></li><li aria-current="page"><span>Pueblos indígenas</span></li></ol></nav>
+    <h1>Pueblos indígenas</h1>
+  </div>
 </div>
-<figure class="foto"><img src="https://images.unsplash.com/photo-1578314874366-1975eac6e32a?w=1800&q=72&auto=format&fit=crop" style="object-position:50% 50%" alt="Manos tejiendo a telar una tela de colores"><figcaption>Más de 2,1 millones de personas en Chile son parte de un pueblo originario.</figcaption></figure>
-<div class="col">
-  <nav class="relacionados" aria-label="Desafíos relacionados"><p>Desafíos relacionados</p><ul><li><a href="cohesion.html">Tolerancia y diversidad</a></li><li><a href="migrantes.html">Migrantes</a></li><li><a href="convivencia-escolar.html">Vida escolar</a></li><li><a href="pobreza-infantil.html">Pobreza infantil</a></li><li><a href="leer-comprender.html">Leer y comprender</a></li></ul></nav>
-  <nav class="indice" aria-label="En este desafío"><p>En este desafío</p><ol>
-    <li><a href="#p1">Lo que está pasando</a></li>
-    <li><a href="#p2">Por qué también es asunto tuyo</a></li>
-    <li><a href="#p3">Cómo hacerse cargo</a></li>
-    <li><a href="#p7">Organizaciones que trabajan en esto</a></li>
-    <li><a href="#p4">Lo que muestra la evidencia</a></li>
-    <li><a href="#p5">Lo que todavía no sabemos</a></li>
-    <li><a href="#p6">Para profundizar</a></li>
-  </ol></nav>
 
-  <section class="parte" id="p1">
-    <h2><span class="n">1</span>Lo que está pasando</h2>
-    <p>Una joven mapuche nacida en Santiago estudia de noche el idioma que su abuela hablaba en el sur. Un niño aymara explica en su curso por qué su familia se levanta antes del amanecer un día de junio. Un hombre deletrea su apellido por tercera vez en la semana. Son escenas comunes en un país donde conviven muchos pueblos, y donde varios de ellos siguen siendo poco conocidos por sus propios vecinos.</p>
-
-    <h3>Conocer las culturas y las lenguas</h3>
-    <p>El censo de 2024 contó a 2.105.863 personas que son parte de un pueblo originario, el 11,5% de la población. El más numeroso es el pueblo Mapuche, con 1,6 millones. Lo siguen el Aymara, con cerca de 179 mil, y el Diaguita, con 153 mil.<sup><a href="#n1">1</a></sup> También están los pueblos Rapa Nui, Lickanantay, Quechua, Colla, Chango, Kawésqar, Yagán y Selk’nam.<sup><a href="#n2">2</a></sup></p>
-    <p>Es común imaginar a estas personas solo en el campo, y la mayoría vive en la ciudad: casi ocho de cada diez en 2022.<sup><a href="#n3">3</a></sup> En la Región Metropolitana son más de 545 mil.<sup><a href="#n4">4</a></sup> En otras regiones pesan más dentro de la población, como en Arica y Parinacota y en La Araucanía, donde son más de un tercio de los habitantes.<sup><a href="#n1">1</a></sup> Y nueve de cada diez personas mapuche que viven en la capital nunca habían vivido en una comunidad tradicional, según un estudio de 2018.<sup><a href="#n5">5</a></sup> Se puede ser mapuche y santiaguino, y lo mismo pasa con la identidad chilena: el 73% de las personas mapuche se identifica también con ella.<sup><a href="#n6">6</a></sup></p>
-    <p>Lo que se ha ido perdiendo es el idioma. Una de cada cinco personas de estos pueblos habla o entiende una lengua originaria.<sup><a href="#n7">7</a></sup> La distancia entre un pueblo y otro es grande.</p>
-    <div class="grafico" role="img" aria-label="Personas que hablan o entienden una lengua originaria, según pueblo, en el censo de 2024: Rapa Nui 58,9%, Quechua 57,5%, Aymara 31,2% y Mapuche 20,0%.">
-      <h3>Hablan o entienden una lengua originaria</h3>
-      <div class="barras">
-        <div><b>59%</b><span style="height:100%"></span><i>Rapa Nui</i></div>
-        <div><b>58%</b><span style="height:97.6%"></span><i>Quechua</i></div>
-        <div><b>31%</b><span style="height:53%"></span><i>Aymara</i></div>
-        <div><b>20%</b><span style="height:34%"></span><i>Mapuche</i></div>
-      </div>
-      <small>Porcentaje de las personas de 5 años o más de cada pueblo. Instituto Nacional de Estadísticas, censo de 2024.<sup><a href="#n8">8</a></sup></small>
+<div class="w trio">
+  <div class="resumen">
+    <p class="entrada">Más de 2,1 millones de personas en Chile son parte de un pueblo originario. Son el 11,5% de la población y casi ocho de cada diez viven en ciudades: la enfermera del consultorio, un compañero de oficina, la mejor amiga de tu hija. Solo una de cada cinco habla o entiende una lengua originaria. Hay personas mayores que recuerdan haber sido castigadas en el colegio por hablar la suya. Algunas familias dejaron de enseñarla para que sus hijos no pasaran por lo mismo.</p>
+    <p class="entrada">Lo que viene se juega en conversaciones corrientes. Una revisión de experimentos encontró que las personas a quienes les corrigen un estereotipo lo repiten menos después. Puede hacerlo una colega en el almuerzo, un cuñado en el asado o la mamá que va manejando mientras los niños escuchan atrás. Tú ya dices palabras en mapuzugun y en quechua todos los días. ¿Sabes cuáles son?</p>
+    <p class="ir"><a href="#p3"><span class="ir-txt"><em>Esto me importa.</em><b>¿Qué puedo hacer?</b></span><span class="ir-flecha" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 5v14M6 13l6 6 6-6"/></svg></span></a></p>
+  </div>
+  <section class="parte tuyo" id="p2">
+    <h2>Por qué también es asunto tuyo</h2>
+    <div class="col">
+    <p>Vives en un lugar que alguien nombró antes que tú. El cerro que ves desde la ventana, el río que cruzas en micro y la comuna que escribes en los formularios guardan palabras de personas cuyos nietos toman la misma micro. Quizás trabajas con uno de ellos y nunca te ha contado de dónde viene su apellido, porque alguna vez lo contó y alguien se rio. Casi todos hemos estado en una mesa así, y nos hemos reído por costumbre o nos hemos quedado en silencio. Lo que se dice en un almuerzo lo escuchan también los niños, y al día siguiente lo llevan al patio del colegio. Ahí una niña decide si cuenta que su abuela habla otro idioma o si mejor se lo guarda. Cuando lo cuenta y los demás preguntan con interés, el curso entero sabe algo que ayer no sabía. Una lengua sigue viva mientras haya quien quiera escucharla, y ese interés también puede venir de ti.</p>
     </div>
-    <p>Le pasa a otros países. En Australia, el 9,5% de las personas indígenas dijo en 2021 que habla en su casa una lengua originaria, con una pregunta algo distinta a la chilena.<sup><a href="#n9">9</a></sup></p>
-    <p>Las lenguas se transmiten sobre todo en la casa, y ahí la cadena se está cortando. En una encuesta de 2022 en cuatro regiones del sur, el 83,5% de las personas mapuche que saben el idioma habla habitualmente en español con los niños pequeños.<sup><a href="#n10">10</a></sup> También hay señales en la otra dirección. En Chile se usan hoy seis lenguas originarias y una séptima, el ckunza, está en plena recuperación en San Pedro de Atacama.<sup><a href="#n11">11</a></sup> Y 108.643 personas que no son de ningún pueblo originario hablan o entienden alguna de estas lenguas.<sup><a href="#n7">7</a></sup></p>
-    <p>Todos sabemos un poco sin darnos cuenta. «Guata» y «cahuín» vienen del mapuzugun, el idioma mapuche, que también se escribe mapudungun. «Guagua», «palta» y «cancha» suelen atribuirse al quechua. Curicó quiere decir «agua negra» y Pichilemu, «bosque pequeño».<sup><a href="#n12">12</a></sup> Lo que casi nadie conoce es lo que esos idiomas permiten decir. En mapuzugun hay una palabra para «nosotros dos» y otra para «nosotros» cuando son más. Un abuelo paterno y su nieta se tratan con el mismo nombre, «lhaku», cada uno al otro.<sup><a href="#n13">13</a></sup> Son detalles que un nieto pierde cuando el idioma no llega hasta él.</p>
-
-    <h3>El trato cotidiano</h3>
-    <p>La mayoría de las personas mapuche no reporta discriminación en las situaciones por las que se les pregunta. En esa encuesta del sur, más de siete de cada diez dijeron que ni ellas ni su familia habían vivido «nada de discriminación» por ser mapuche al buscar trabajo, en los sueldos o al hacer un trámite.<sup><a href="#n14">14</a></sup> Queda un grupo que sí la ha vivido, y no es pequeño: cerca de 17% al buscar trabajo y 21% en los sueldos.<sup><a href="#n15">15</a></sup> En otro estudio, de 2016, el 14% de quienes tienen la piel más oscura contó malos tratos por su apellido o su apariencia, o un mal servicio.<sup><a href="#n16">16</a></sup></p>
-    <p>En la misma encuesta, el 72% de las personas mapuche dijo sentirse plenamente integrado a Chile. Entre quienes no son mapuche fue el 81%.<sup><a href="#n17">17</a></sup> Los dos números son altos. La encuesta no dice de dónde viene la diferencia, pero en una entrevista, una fila o una broma siempre hay alguien que puede hacerlo distinto.</p>
-    <p>El maltrato suele llegar en frases que quien las dice olvida pronto. Cuando se preguntó a 39 adultos mapuche de Temuco cómo creían que los veían los demás, aparecieron diez rasgos y ninguno era bueno. Entre ellos estaban «flojo», «ignorante» y «conflictivo».<sup><a href="#n18">18</a></sup> Un diminutivo dicho con cariño, «mapuchito», también les pareció ofensivo.<sup><a href="#n18">18</a></sup> Hay estereotipos más amables que igual borran a las personas, como hablar de ellas solo en pasado o llamarlas «los últimos» de su pueblo.<sup><a href="#n19">19</a></sup></p>
-    <p>Muchas personas lo intuyen. En una encuesta de la Universidad de Talca a 404 personas, siete de cada diez dijeron que un apellido mapuche puede perjudicar al buscar empleo o un ascenso.<sup><a href="#n20">20</a></sup> Es una opinión sobre lo que ocurre, no una medición, y aun así dice bastante del ambiente en que alguien presenta su currículum.</p>
-    <aside class="puerta"><p>Los prejuicios por el origen, la edad o la forma de pensar se parecen entre sí, y también lo que ayuda a desarmarlos.</p><a href="cohesion.html" data-desafio="cohesion">Ver Tolerancia y diversidad <i aria-hidden="true">›</i></a></aside>
-    <p>A esto se suma la falta de recursos. En 2024 vivía en pobreza por ingresos el 24,0% de las personas indígenas y el 16,5% del resto. La diferencia se ha ido acortando: en 2009 era de unos 15 puntos y en 2024 fue de 7,5.<sup><a href="#n21">21</a></sup> Al mirar también la educación, la salud, el trabajo y la vivienda, el resultado se repite, con 23,8% y 17,0%.<sup><a href="#n22">22</a></sup> Ninguno de los datos que revisamos permite decir cuánto de esa distancia se debe al trato. Las dos cosas existen, y es probable que a algunas familias les toquen juntas.</p>
-    <div class="grafico" role="img" aria-label="Personas indígenas en situación de pobreza por ingresos en Chile: 52,0% en 2009, 33,7% en 2015, 26,9% en 2022 y 24,0% en 2024. En 2024, entre las personas no indígenas era 16,5%.">
-      <h3>Personas indígenas en pobreza por ingresos</h3>
-      <div class="barras">
-        <div><b>52%</b><span style="height:100%"></span><i>2009</i></div>
-        <div><b>34%</b><span style="height:64.8%"></span><i>2015</i></div>
-        <div><b>27%</b><span style="height:51.7%"></span><i>2022</i></div>
-        <div><b>24%</b><span style="height:46.2%"></span><i>2024</i></div>
-      </div>
-      <small>En 2024, entre las personas no indígenas fue 16,5%. Ministerio de Desarrollo Social y Familia, encuesta Casen, con la medición vigente.<sup><a href="#n21">21</a></sup></small>
-    </div>
-    <aside class="puerta"><p>Crecer con lo justo deja huellas en la salud y en los estudios, y un adulto constante puede ayudar a compensarlas.</p><a href="pobreza-infantil.html" data-desafio="pobreza-infantil">Ver Pobreza infantil <i aria-hidden="true">›</i></a></aside>
-
-    <h3>Niños indígenas en el colegio</h3>
-    <p>Una de cada cinco personas indígenas tiene menos de 15 años.<sup><a href="#n1">1</a></sup> Para muchos de sus abuelos, el colegio fue el lugar donde se dejaba de hablar el idioma de la casa. Un estudio publicado en 2025 reunió los recuerdos de 25 educadores y hablantes mapuche. Contaron castigos por hablar mapuzugun, como arrodillarse sobre piedrecillas o porotos, y burlas de los compañeros. Después, padres y abuelos evitaron enseñarlo para ahorrarles ese trato a los niños.<sup><a href="#n23">23</a></sup> Son relatos de un grupo pequeño, y ayudan a entender por qué tantas familias tienen hoy un abuelo que habla y un nieto que no.</p>
-    <p>Hoy el problema tiene otra forma. Entre 1.404 alumnos de 10 a 13 años de Temuco, los niños mapuche percibían más violencia física y verbal que sus compañeros.<sup><a href="#n24">24</a></sup> En escuelas rurales de la costa de La Araucanía, un estudio de 2026 encontró formas de discriminación poco visibles y niños que sienten vergüenza de ser mapuche.<sup><a href="#n25">25</a></sup></p>
-    <aside class="puerta"><p>Cuando un curso se burla de un apellido, lo que hagan los demás compañeros y los adultos pesa mucho.</p><a href="convivencia-escolar.html" data-desafio="convivencia-escolar">Ver Vida escolar <i aria-hidden="true">›</i></a></aside>
-    <p>En las pruebas también hay distancia. En 2023, el 34,9% de los alumnos indígenas de cuarto básico alcanzó un nivel adecuado en lectura, frente al 43,8% del resto.<sup><a href="#n26">26</a></sup> Un análisis de los resultados escolares mostró que la brecha es acotada y que se explica en gran parte por la situación económica de las familias.<sup><a href="#n27">27</a></sup> Entre los niños y adolescentes indígenas, el 35,6% tiene carencias en dos o más aspectos básicos de su vida, como la educación, la salud o la vivienda. Entre los demás es el 26,6%.<sup><a href="#n28">28</a></sup></p>
-    <aside class="puerta"><p>Leer en voz alta con un niño, también cuentos de su propio pueblo, es una forma sencilla de acompañarlo.</p><a href="leer-comprender.html" data-desafio="leer-comprender">Ver Leer y comprender <i aria-hidden="true">›</i></a></aside>
-    <p>El colegio puede ser hoy el lugar donde el idioma vuelve. Desde 2021 existe la asignatura Lengua y Cultura de los Pueblos Originarios Ancestrales, que las familias eligen al matricular. Partió en primero y segundo básico, y al año siguiente se sumaron los cursos de tercero a sexto. A comienzos de 2025, más de la mitad de los 3.088 colegios que cumplen los requisitos ya la había incorporado.<sup><a href="#n29">29</a></sup> La enseñan muchas veces educadores tradicionales, personas reconocidas por su comunidad que entran a la sala con el idioma y sus historias. En un país donde pocos aprendieron en la casa, esa hora de clases puede ser la primera vez que un niño escucha en público la lengua de su abuela.</p>
   </section>
 </div>
 
-<section class="parte tuyo" id="p2">
-  <div class="col">
-    <h2><span class="n">2</span>Por qué también es asunto tuyo</h2>
-    <p>Vives en un lugar que alguien nombró antes que tú. El cerro que ves desde la ventana, el río que cruzas en micro y la comuna que escribes en los formularios guardan palabras de personas cuyos nietos toman la misma micro. Quizás trabajas con uno de ellos y nunca te ha contado de dónde viene su apellido, porque alguna vez lo contó y alguien se rio. Casi todos hemos estado en una mesa así, y nos hemos reído por costumbre o nos hemos quedado en silencio. Lo que se dice en un almuerzo lo escuchan también los niños, y al día siguiente lo llevan al patio del colegio. Ahí una niña decide si cuenta que su abuela habla otro idioma o si mejor se lo guarda. Cuando lo cuenta y los demás preguntan con interés, el curso entero sabe algo que ayer no sabía. Una lengua sigue viva mientras haya quien quiera escucharla, y ese interés también puede venir de ti.</p>
-  </div>
-</section>
+<nav class="puertas w" aria-label="Las dos partes de este desafío">
+  <a href="#p3"><b>Lo que puedes hacer tú</b><span>Tres acciones y las organizaciones que ya trabajan en esto. 5 minutos de lectura.</span></a>
+  <a href="#p1"><b>El desafío en profundidad</b><span>Lo que está pasando, la evidencia y dónde seguir leyendo. 10 minutos de lectura.</span></a>
+</nav>
 
-<div class="col">
-  <section class="parte" id="p3">
-    <h2><span class="n">3</span>Cómo hacerse cargo</h2>
-    <p>Las tres acciones van de lo que puedes hacer solo a lo que se hace con otros. Primero, aprender algo, que se puede empezar esta noche. Después, usar lo que sabes cuando alguien repite un estereotipo. Y por último, salir a encontrarte con las personas de las que has leído.</p>
+<div id="parte1">
+  <section class="parte w" id="p3">
+    <div class="cabeza"><h2>Cómo hacerse cargo</h2><div><p>Las tres acciones van de lo que puedes hacer solo a lo que se hace con otros. Primero, aprender algo, que se puede empezar esta noche. Después, usar lo que sabes cuando alguien repite un estereotipo. Y por último, salir a encontrarte con las personas de las que has leído.</p></div></div>
     <div class="circulos">
       <div class="circulo" id="hacer-1">
         <p class="donde">En tu casa, diez minutos al día</p>
         <h3>Conocer más de su cultura: su historia, sus fiestas y algunas palabras de su lengua</h3>
-        <p>Cuando se preguntó a personas mapuche del sur qué es lo más importante para mantener su cultura, las dos respuestas más frecuentes fueron conocer la historia de su pueblo y hablar la lengua.<sup><a href="#n30">30</a></sup> Es algo que cualquiera puede acompañar. Y sirve para acercarse: en un experimento en Estados Unidos, personas que participaron por gusto en una actividad de la cultura mexicana, junto a alguien de ese origen, mostraron después menos prejuicio.<sup><a href="#n31">31</a></sup> Aprender por tu cuenta no es lo mismo, así que tómalo como una preparación para el tercer paso.</p>
-        <p><b>Por dónde empezar.</b> Averigua qué pueblo vivía o vive donde tú vives y qué significa el nombre de tu comuna. Aprende a saludar: en mapuzugun se dice «mari mari».<sup><a href="#n13">13</a></sup> Kimeltuwe tiene videos gratuitos, de menos de cinco minutos, para aprender a saludar y a presentarse.<sup><a href="#n32">32</a></sup> El sitio de la Subdirección Nacional de Pueblos Originarios presenta seis lenguas, cada una con su propia página.<sup><a href="#n33">33</a></sup> Con niños, la serie Pichintún muestra en capítulos cortos la vida de niños de distintos pueblos. Está más abajo.</p>
-        <p><b>Qué cuidar.</b> Cada pueblo tiene su idioma, su historia y sus fiestas, y conviven opiniones distintas dentro de cada uno. Llámalos por su nombre: Rapa Nui y no «pascuenses», por ejemplo.<sup><a href="#n34">34</a></sup> Tampoco le pidas a un compañero que hable por todo su pueblo.</p>
+        <p>Cuando se preguntó a personas mapuche del sur qué es lo más importante para mantener su cultura, las dos respuestas más frecuentes fueron conocer la historia de su pueblo y hablar la lengua.<sup><a href="#n1">1</a></sup> Es algo que cualquiera puede acompañar. Y sirve para acercarse: en un experimento en Estados Unidos, personas que participaron por gusto en una actividad de la cultura mexicana, junto a alguien de ese origen, mostraron después menos prejuicio.<sup><a href="#n2">2</a></sup> Aprender por tu cuenta no es lo mismo, así que tómalo como una preparación para el tercer paso.</p>
+        <details><summary>Cómo hacerlo, paso a paso</summary>
+        <p><b>Por dónde empezar.</b> Averigua qué pueblo vivía o vive donde tú vives y qué significa el nombre de tu comuna. Aprende a saludar: en mapuzugun se dice «mari mari».<sup><a href="#n3">3</a></sup> Kimeltuwe tiene videos gratuitos, de menos de cinco minutos, para aprender a saludar y a presentarse.<sup><a href="#n4">4</a></sup> El sitio de la Subdirección Nacional de Pueblos Originarios presenta seis lenguas, cada una con su propia página.<sup><a href="#n5">5</a></sup> Con niños, la serie Pichintún muestra en capítulos cortos la vida de niños de distintos pueblos. Está más abajo.</p>
+        <p><b>Qué cuidar.</b> Cada pueblo tiene su idioma, su historia y sus fiestas, y conviven opiniones distintas dentro de cada uno. Llámalos por su nombre: Rapa Nui y no «pascuenses», por ejemplo.<sup><a href="#n6">6</a></sup> Tampoco le pidas a un compañero que hable por todo su pueblo.</p>
+        </details>
       </div>
       <div class="circulo" id="hacer-2">
         <p class="donde">En el trabajo, en la mesa o en un chat</p>
         <h3>No repetir estereotipos sobre los pueblos indígenas y corregirlos con respeto cuando aparecen en tu trabajo o tu grupo</h3>
-        <p>Es la acción con mejor respaldo de las tres. Una revisión que reunió 91 comparaciones encontró que, cuando a alguien le hacen ver que usó un estereotipo, después lo usa menos.<sup><a href="#n35">35</a></sup> En unos experimentos de 2006 funcionó sin importar quién hiciera el comentario ni si era amable o duro. La versión dura, eso sí, dejó peor impresión de quien hablaba.<sup><a href="#n36">36</a></sup> Casi todos se hicieron en laboratorio y miden lo que pasa poco después, así que sirven como orientación.</p>
+        <p>Es la acción con mejor respaldo de las tres. Una revisión que reunió 91 comparaciones encontró que, cuando a alguien le hacen ver que usó un estereotipo, después lo usa menos.<sup><a href="#n7">7</a></sup> En unos experimentos de 2006 funcionó sin importar quién hiciera el comentario ni si era amable o duro. La versión dura, eso sí, dejó peor impresión de quien hablaba.<sup><a href="#n8">8</a></sup> Casi todos se hicieron en laboratorio y miden lo que pasa poco después, así que sirven como orientación.</p>
+        <details><summary>Cómo hacerlo, paso a paso</summary>
         <p><b>Cómo decirlo.</b> Con pocas palabras y sin discurso. Puedes preguntar: «¿Por qué lo dices?». Puedes contar algo que sabes: «Mi jefa es mapuche y es la primera en llegar». O puedes decir cómo te cae: «A mí ese chiste no me gusta». Si hay más gente, basta con que se note que no todos están de acuerdo. En un chat, muchas veces funciona mejor escribirle a la persona en privado.</p>
         <p><b>Empieza por ti.</b> Revisa las frases que dices sin pensar, los apodos y las imitaciones de acento. Pregunta cómo se pronuncia un apellido y apréndelo. Si en el colegio de tus hijos hay un acto con disfraces, propón invitar a una familia o a un educador tradicional que cuente qué significa esa ropa.</p>
         <p><b>Qué cuidar.</b> Habla de la frase y no de la persona. No expongas a un compañero indígena preguntándole delante de todos si se ofendió. Acércate después y pregúntale cómo está.</p>
+        </details>
       </div>
       <div class="circulo" id="hacer-3">
         <p class="donde">Una o dos veces al año, y ojalá más</p>
         <h3>Participar en actividades y encuentros con comunidades indígenas de tu ciudad</h3>
-        <p>Conocer a alguien enseña cosas que no están en un libro. En general, las personas que tienen trato con otro grupo muestran menos prejuicios hacia él.<sup><a href="#n37">37</a></sup> En Chile se vio también desde el otro lado: entre personas mapuche, el contacto con quienes no lo son se asoció a conocerlos más y a sentir menos incomodidad.<sup><a href="#n38">38</a></sup></p>
-        <p><b>Cuándo ir.</b> En junio, varios pueblos celebran el regreso del sol. Es el We Tripantu para los mapuche y el Machaq Mara para los aymara. Hay ceremonias y actividades en Santiago, Arica, Cariquima y Rapa Nui,<sup><a href="#n39">39</a></sup> y la Municipalidad de Putre ha invitado a pasar la noche en Parinacota, con transporte desde Arica.<sup><a href="#n40">40</a></sup> En mayo, el Día del Patrimonio tiene actividades en todo el país.<sup><a href="#n41">41</a></sup> En Santiago, la Escuela de Idiomas Indígenas ha ofrecido cursos de lengua, telar, cocina y palin, abiertos a personas que no son indígenas.<sup><a href="#n42">42</a></sup></p>
+        <p>Conocer a alguien enseña cosas que no están en un libro. En general, las personas que tienen trato con otro grupo muestran menos prejuicios hacia él.<sup><a href="#n9">9</a></sup> En Chile se vio también desde el otro lado: entre personas mapuche, el contacto con quienes no lo son se asoció a conocerlos más y a sentir menos incomodidad.<sup><a href="#n10">10</a></sup></p>
+        <details><summary>Cómo hacerlo, paso a paso</summary>
+        <p><b>Cuándo ir.</b> En junio, varios pueblos celebran el regreso del sol. Es el We Tripantu para los mapuche y el Machaq Mara para los aymara. Hay ceremonias y actividades en Santiago, Arica, Cariquima y Rapa Nui,<sup><a href="#n11">11</a></sup> y la Municipalidad de Putre ha invitado a pasar la noche en Parinacota, con transporte desde Arica.<sup><a href="#n12">12</a></sup> En mayo, el Día del Patrimonio tiene actividades en todo el país.<sup><a href="#n13">13</a></sup> En Santiago, la Escuela de Idiomas Indígenas ha ofrecido cursos de lengua, telar, cocina y palin, abiertos a personas que no son indígenas.<sup><a href="#n14">14</a></sup></p>
         <p><b>Cómo encontrar algo cerca.</b> Pregunta en tu municipalidad si hay una oficina de pueblos originarios o una asociación indígena en la comuna. Los museos de la sección que sigue también publican su cartelera. Anda con alguien: tu familia, un vecino o gente del trabajo.</p>
         <p><b>Qué cuidar.</b> Algunas ceremonias son privadas. Pregunta si la actividad está abierta y si se pueden sacar fotos. Llega a la hora, sigue lo que hacen los demás y quédate a conversar. Volver al año siguiente vale más que ir a muchas cosas una sola vez.</p>
+        </details>
       </div>
     </div>
   </section>
 
-  <section class="parte" id="p7">
-    <h2><span class="n">4</span>Organizaciones que trabajan en esto</h2>
-    <p>Hay personas que ya están trabajando en esto. Conoce lo que hacen y, si quieres hacer más, súmate.</p>
+  <section class="parte banda arena" id="p7"><div class="w">
+    <div class="cabeza"><h2>Organizaciones que trabajan en esto</h2><p>Hay personas que ya están trabajando en esto. Conoce lo que hacen y, si quieres hacer más, súmate.</p></div>
     <div class="orgs">
       <a href="https://cholchol.org"><img src="https://www.google.com/s2/favicons?domain=cholchol.org&sz=64" alt=""><div><h3>Fundación Chol-Chol</h3><p>Trabaja con artesanas mapuche de La Araucanía en capacitación, comercio justo y transmisión del oficio, y recibe voluntarios.</p><span>cholchol.org</span></div></a>
       <a href="https://tokirapanui.org"><img src="https://www.google.com/s2/favicons?domain=tokirapanui.org&sz=64" alt=""><div><h3>ONG Toki Rapa Nui</h3><p>Da clases gratuitas de música clásica y de tradiciones rapa nui a más de 120 niños y jóvenes de la isla.</p><span>tokirapanui.org</span></div></a>
@@ -289,96 +89,159 @@ blockquote footer{font:500 14px/1.45 var(--f-ui); color:var(--gris)}
       <a href="https://www.pueblosoriginarios.gob.cl"><img src="https://www.google.com/s2/favicons?domain=pueblosoriginarios.gob.cl&sz=64" alt=""><div><h3>Subdirección Nacional de Pueblos Originarios</h3><p>Publica guías y materiales de las lenguas y culturas de cada pueblo.</p><span>pueblosoriginarios.gob.cl</span></div></a>
     </div>
     <a class="buscar-orgs" href="../organizaciones.html?area=inclusion&amp;desde=indigenas"><div><b>Busca organizaciones cerca de ti</b><span>Más de 17 mil organizaciones de todo Chile, por región, comuna y causa.</span></div><i aria-hidden="true">›</i></a>
+  </div></section>
+  <a class="sigue" href="#p1"><div class="w"><b>El desafío en profundidad</b><span>Lo que está pasando, la evidencia y dónde seguir leyendo. 10 minutos de lectura.</span></div></a>
+</div>
+
+<div id="parte2">
+  <section class="parte w" id="p1">
+    <h2>Lo que está pasando</h2>
+    <div class="fila uno"><div class="lee">
+    <p>Una joven mapuche nacida en Santiago estudia de noche el idioma que su abuela hablaba en el sur. Un niño aymara explica en su curso por qué su familia se levanta antes del amanecer un día de junio. Un hombre deletrea su apellido por tercera vez en la semana. Son escenas comunes en un país donde conviven muchos pueblos, y donde varios de ellos siguen siendo poco conocidos por sus propios vecinos.</p>
+    </div><div class="lado"><div class="cien" role="img" aria-label="73 de cada 100"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    <p class="cien-t">El 73% de las personas mapuche se identifica también con la identidad chilena.<sup><a href="#n15">15</a></sup></p></div></div>
+    <details class="cap"><summary><h3>Conocer las culturas y las lenguas</h3><p>El 11,5% de la población es parte de un pueblo originario, según el censo de 2024.</p><b>11,5%</b></summary>
+      <div class="fila"><div class="lee">
+        <p>El censo de 2024 contó a 2.105.863 personas que son parte de un pueblo originario, el 11,5% de la población. El más numeroso es el pueblo Mapuche, con 1,6 millones. Lo siguen el Aymara, con cerca de 179 mil, y el Diaguita, con 153 mil.<sup><a href="#n16">16</a></sup> También están los pueblos Rapa Nui, Lickanantay, Quechua, Colla, Chango, Kawésqar, Yagán y Selk’nam.<sup><a href="#n17">17</a></sup></p>
+    <p>Es común imaginar a estas personas solo en el campo, y la mayoría vive en la ciudad: casi ocho de cada diez en 2022.<sup><a href="#n18">18</a></sup> En la Región Metropolitana son más de 545 mil.<sup><a href="#n19">19</a></sup> En otras regiones pesan más dentro de la población, como en Arica y Parinacota y en La Araucanía, donde son más de un tercio de los habitantes.<sup><a href="#n16">16</a></sup> Y nueve de cada diez personas mapuche que viven en la capital nunca habían vivido en una comunidad tradicional, según un estudio de 2018.<sup><a href="#n20">20</a></sup> Se puede ser mapuche y santiaguino, y lo mismo pasa con la identidad chilena: el 73% de las personas mapuche se identifica también con ella.<sup><a href="#n15">15</a></sup></p>
+    <p>Lo que se ha ido perdiendo es el idioma. Una de cada cinco personas de estos pueblos habla o entiende una lengua originaria.<sup><a href="#n21">21</a></sup> La distancia entre un pueblo y otro es grande.</p>
+    
+    <p>Le pasa a otros países. En Australia, el 9,5% de las personas indígenas dijo en 2021 que habla en su casa una lengua originaria, con una pregunta algo distinta a la chilena.<sup><a href="#n22">22</a></sup></p>
+    <p>Las lenguas se transmiten sobre todo en la casa, y ahí la cadena se está cortando. En una encuesta de 2022 en cuatro regiones del sur, el 83,5% de las personas mapuche que saben el idioma habla habitualmente en español con los niños pequeños.<sup><a href="#n23">23</a></sup> También hay señales en la otra dirección. En Chile se usan hoy seis lenguas originarias y una séptima, el ckunza, está en plena recuperación en San Pedro de Atacama.<sup><a href="#n24">24</a></sup> Y 108.643 personas que no son de ningún pueblo originario hablan o entienden alguna de estas lenguas.<sup><a href="#n21">21</a></sup></p>
+    <p>Todos sabemos un poco sin darnos cuenta. «Guata» y «cahuín» vienen del mapuzugun, el idioma mapuche, que también se escribe mapudungun. «Guagua», «palta» y «cancha» suelen atribuirse al quechua. Curicó quiere decir «agua negra» y Pichilemu, «bosque pequeño».<sup><a href="#n25">25</a></sup> Lo que casi nadie conoce es lo que esos idiomas permiten decir. En mapuzugun hay una palabra para «nosotros dos» y otra para «nosotros» cuando son más. Un abuelo paterno y su nieta se tratan con el mismo nombre, «lhaku», cada uno al otro.<sup><a href="#n3">3</a></sup> Son detalles que un nieto pierde cuando el idioma no llega hasta él.</p>
+      </div><div class="lado"><div class="grafico" role="img" aria-label="Personas que hablan o entienden una lengua originaria, según pueblo, en el censo de 2024: Rapa Nui 58,9%, Quechua 57,5%, Aymara 31,2% y Mapuche 20,0%.">
+      <h3>Hablan o entienden una lengua originaria</h3>
+      <div class="barras">
+        <div style="--v:100"><b>59%</b><span></span><i>Rapa Nui</i></div>
+        <div style="--v:97.6"><b>58%</b><span></span><i>Quechua</i></div>
+        <div style="--v:53"><b>31%</b><span></span><i>Aymara</i></div>
+        <div style="--v:34"><b>20%</b><span></span><i>Mapuche</i></div>
+      </div>
+      <small>Porcentaje de las personas de 5 años o más de cada pueblo. Instituto Nacional de Estadísticas, censo de 2024.<sup><a href="#n26">26</a></sup></small>
+    </div></div></div>
+    </details>
+    <details class="cap"><summary><h3>El trato cotidiano</h3><p>El 72% de las personas mapuche dijo sentirse plenamente integrado a Chile.</p><b>72%</b></summary>
+      <div class="fila"><div class="lee">
+        <p>La mayoría de las personas mapuche no reporta discriminación en las situaciones por las que se les pregunta. En esa encuesta del sur, más de siete de cada diez dijeron que ni ellas ni su familia habían vivido «nada de discriminación» por ser mapuche al buscar trabajo, en los sueldos o al hacer un trámite.<sup><a href="#n27">27</a></sup> Queda un grupo que sí la ha vivido, y no es pequeño: cerca de 17% al buscar trabajo y 21% en los sueldos.<sup><a href="#n28">28</a></sup> En otro estudio, de 2016, el 14% de quienes tienen la piel más oscura contó malos tratos por su apellido o su apariencia, o un mal servicio.<sup><a href="#n29">29</a></sup></p>
+    <p>En la misma encuesta, el 72% de las personas mapuche dijo sentirse plenamente integrado a Chile. Entre quienes no son mapuche fue el 81%.<sup><a href="#n30">30</a></sup> Los dos números son altos. La encuesta no dice de dónde viene la diferencia, pero en una entrevista, una fila o una broma siempre hay alguien que puede hacerlo distinto.</p>
+    <p>El maltrato suele llegar en frases que quien las dice olvida pronto. Cuando se preguntó a 39 adultos mapuche de Temuco cómo creían que los veían los demás, aparecieron diez rasgos y ninguno era bueno. Entre ellos estaban «flojo», «ignorante» y «conflictivo».<sup><a href="#n31">31</a></sup> Un diminutivo dicho con cariño, «mapuchito», también les pareció ofensivo.<sup><a href="#n31">31</a></sup> Hay estereotipos más amables que igual borran a las personas, como hablar de ellas solo en pasado o llamarlas «los últimos» de su pueblo.<sup><a href="#n32">32</a></sup></p>
+    <p>Muchas personas lo intuyen. En una encuesta de la Universidad de Talca a 404 personas, siete de cada diez dijeron que un apellido mapuche puede perjudicar al buscar empleo o un ascenso.<sup><a href="#n33">33</a></sup> Es una opinión sobre lo que ocurre, no una medición, y aun así dice bastante del ambiente en que alguien presenta su currículum.</p>
+    
+    <p>A esto se suma la falta de recursos. En 2024 vivía en pobreza por ingresos el 24,0% de las personas indígenas y el 16,5% del resto. La diferencia se ha ido acortando: en 2009 era de unos 15 puntos y en 2024 fue de 7,5.<sup><a href="#n34">34</a></sup> Al mirar también la educación, la salud, el trabajo y la vivienda, el resultado se repite, con 23,8% y 17,0%.<sup><a href="#n35">35</a></sup> Ninguno de los datos que revisamos permite decir cuánto de esa distancia se debe al trato. Las dos cosas existen, y es probable que a algunas familias les toquen juntas.</p>
+      </div><div class="lado"><div class="grafico" role="img" aria-label="Personas indígenas en situación de pobreza por ingresos en Chile: 52,0% en 2009, 33,7% en 2015, 26,9% en 2022 y 24,0% en 2024. En 2024, entre las personas no indígenas era 16,5%.">
+      <h3>Personas indígenas en pobreza por ingresos</h3>
+      <div class="barras">
+        <div style="--v:100"><b>52%</b><span></span><i>2009</i></div>
+        <div style="--v:64.8"><b>34%</b><span></span><i>2015</i></div>
+        <div style="--v:51.7"><b>27%</b><span></span><i>2022</i></div>
+        <div style="--v:46.2"><b>24%</b><span></span><i>2024</i></div>
+      </div>
+      <small>En 2024, entre las personas no indígenas fue 16,5%. Ministerio de Desarrollo Social y Familia, encuesta Casen, con la medición vigente.<sup><a href="#n34">34</a></sup></small>
+    </div>
+        <aside class="puerta"><p>Los prejuicios por el origen, la edad o la forma de pensar se parecen entre sí, y también lo que ayuda a desarmarlos.</p><a href="cohesion.html" data-desafio="cohesion">Ver Tolerancia y diversidad <i aria-hidden="true">›</i></a></aside>
+        <aside class="puerta"><p>Crecer con lo justo deja huellas en la salud y en los estudios, y un adulto constante puede ayudar a compensarlas.</p><a href="pobreza-infantil.html" data-desafio="pobreza-infantil">Ver Pobreza infantil <i aria-hidden="true">›</i></a></aside></div></div>
+    </details>
+    <details class="cap"><summary><h3>Niños indígenas en el colegio</h3><p>El 34,9% de los alumnos indígenas de cuarto básico alcanzó un nivel adecuado en lectura.</p><b>34,9%</b></summary>
+      <div class="fila"><div class="lee">
+        <p>Una de cada cinco personas indígenas tiene menos de 15 años.<sup><a href="#n16">16</a></sup> Para muchos de sus abuelos, el colegio fue el lugar donde se dejaba de hablar el idioma de la casa. Un estudio publicado en 2025 reunió los recuerdos de 25 educadores y hablantes mapuche. Contaron castigos por hablar mapuzugun, como arrodillarse sobre piedrecillas o porotos, y burlas de los compañeros. Después, padres y abuelos evitaron enseñarlo para ahorrarles ese trato a los niños.<sup><a href="#n36">36</a></sup> Son relatos de un grupo pequeño, y ayudan a entender por qué tantas familias tienen hoy un abuelo que habla y un nieto que no.</p>
+    <p>Hoy el problema tiene otra forma. Entre 1.404 alumnos de 10 a 13 años de Temuco, los niños mapuche percibían más violencia física y verbal que sus compañeros.<sup><a href="#n37">37</a></sup> En escuelas rurales de la costa de La Araucanía, un estudio de 2026 encontró formas de discriminación poco visibles y niños que sienten vergüenza de ser mapuche.<sup><a href="#n38">38</a></sup></p>
+    
+    <p>En las pruebas también hay distancia. En 2023, el 34,9% de los alumnos indígenas de cuarto básico alcanzó un nivel adecuado en lectura, frente al 43,8% del resto.<sup><a href="#n39">39</a></sup> Un análisis de los resultados escolares mostró que la brecha es acotada y que se explica en gran parte por la situación económica de las familias.<sup><a href="#n40">40</a></sup> Entre los niños y adolescentes indígenas, el 35,6% tiene carencias en dos o más aspectos básicos de su vida, como la educación, la salud o la vivienda. Entre los demás es el 26,6%.<sup><a href="#n41">41</a></sup></p>
+    
+    <p>El colegio puede ser hoy el lugar donde el idioma vuelve. Desde 2021 existe la asignatura Lengua y Cultura de los Pueblos Originarios Ancestrales, que las familias eligen al matricular. Partió en primero y segundo básico, y al año siguiente se sumaron los cursos de tercero a sexto. A comienzos de 2025, más de la mitad de los 3.088 colegios que cumplen los requisitos ya la había incorporado.<sup><a href="#n42">42</a></sup> La enseñan muchas veces educadores tradicionales, personas reconocidas por su comunidad que entran a la sala con el idioma y sus historias. En un país donde pocos aprendieron en la casa, esa hora de clases puede ser la primera vez que un niño escucha en público la lengua de su abuela.</p>
+      </div><div class="lado"><div class="grafico" role="img" aria-label="Alumnos de cuarto básico con nivel adecuado en lectura, 2023: No indígenas, 43,8%, Indígenas, 34,9%"><h3>Alumnos de cuarto básico con nivel adecuado en lectura, 2023</h3><div class="barras"><div style="--v:100"><b>43,8%</b><span></span><i>No indígenas</i></div><div style="--v:80"><b>34,9%</b><span></span><i>Indígenas</i></div></div><small>UNICEF Chile.<sup><a href="#n39">39</a></sup></small></div>
+        <aside class="puerta"><p>Cuando un curso se burla de un apellido, lo que hagan los demás compañeros y los adultos pesa mucho.</p><a href="convivencia-escolar.html" data-desafio="convivencia-escolar">Ver Vida escolar <i aria-hidden="true">›</i></a></aside>
+        <aside class="puerta"><p>Leer en voz alta con un niño, también cuentos de su propio pueblo, es una forma sencilla de acompañarlo.</p><a href="leer-comprender.html" data-desafio="leer-comprender">Ver Leer y comprender <i aria-hidden="true">›</i></a></aside></div></div>
+    </details>
   </section>
 
-  <section class="parte" id="p4">
-    <h2><span class="n">5</span>Lo que muestra la evidencia</h2>
-    <h3>Corregir un estereotipo hace que se repita menos</h3>
-    <p>La revisión de 91 comparaciones encontró un efecto de tamaño mediano. Cambia sobre todo lo que se dice y se hace, porque en otras medidas del prejuicio no hubo un efecto claro. La mayoría de los participantes eran jóvenes blancos de Estados Unidos.<sup><a href="#n35">35</a></sup> En un experimento de 2006, quienes recibieron la corrección sí declararon después actitudes menos prejuiciosas.<sup><a href="#n36">36</a></sup> Otra revisión, sobre personas que presencian un trato racista, concluye que intervenir puede ayudar tanto a quien lo recibe como a cambiar lo que el grupo considera normal.<sup><a href="#n43">43</a></sup></p>
-    <h3>Hacer algo juntos acerca más que mirar</h3>
-    <p>En el experimento sobre la cultura mexicana, la clave fue que la persona participara por gusto y con alguien de esa cultura. Seis meses después seguía el interés por relacionarse con personas de ese origen.<sup><a href="#n31">31</a></sup></p>
-    <h3>El contacto va de la mano con menos prejuicio</h3>
-    <p>Lo muestra una revisión de 515 estudios.<sup><a href="#n37">37</a></sup> Los más exigentes, con grupos formados al azar, son muchos menos: una revisión encontró 27, con resultados en general favorables y más débiles cuando se trata de prejuicios por el origen.<sup><a href="#n44">44</a></sup> Al mirar solo programas aplicados fuera del laboratorio, el efecto también aparece y se mantiene un tiempo.<sup><a href="#n45">45</a></sup> Y ayuda saber que un amigo tiene amigos de otro grupo.<sup><a href="#n46">46</a></sup></p>
-    <h3>Las caricaturas también pesan</h3>
-    <p>En Estados Unidos se estudió qué pasa cuando los estudiantes indígenas ven las imágenes con que suelen representarlos, como las mascotas deportivas o Pocahontas. Aunque las asociaban a cosas buenas, después de verlas su autoestima era más baja y se imaginaban menos logros en el futuro.<sup><a href="#n47">47</a></sup> Una revisión posterior llegó a conclusiones parecidas.<sup><a href="#n48">48</a></sup></p>
-    <h3>Sentirse orgulloso del propio origen acompaña a los jóvenes</h3>
-    <p>En 46 estudios con adolescentes de distintos orígenes, los que tenían una imagen positiva de su grupo mostraban mejor autoestima y menos síntomas depresivos.<sup><a href="#n49">49</a></sup> Un programa escolar que los ayuda a explorar su historia familiar logró, en un ensayo pequeño, que se interesaran más por ella.<sup><a href="#n50">50</a></sup> La discriminación va en la dirección contraria. En 379 estudios con más de 156 mil adolescentes, se asocia a peor ánimo y peores resultados escolares.<sup><a href="#n51">51</a></sup></p>
-    <h3>Una clase sobre la historia de cada pueblo puede mejorar la asistencia</h3>
-    <p>En San Francisco, alumnos con notas bajas fueron asignados a un curso sobre la historia de distintos grupos del país. Su asistencia subió 21 puntos,<sup><a href="#n52">52</a></sup> y años después más de ellos habían terminado la enseñanza media.<sup><a href="#n53">53</a></sup> Es un solo programa, con profesores bien preparados. En Chile, un estudio con 725 estudiantes de Cautín asoció un buen vínculo con el profesor y el respeto entre compañeros con estar más comprometido con el colegio.<sup><a href="#n54">54</a></sup></p>
-    <h3>Usar la propia lengua se asocia a mejor salud</h3>
-    <p>De 262 trabajos revisados en cuatro países de habla inglesa, el 78% de las investigaciones originales encontró solo relaciones favorables entre la lengua y la salud.<sup><a href="#n55">55</a></sup> Otra revisión, más amplia en idiomas, contó 62% de resultados positivos y 21% negativos, estos últimos a menudo con explicaciones particulares.<sup><a href="#n56">56</a></sup> Casi todo es asociación: las comunidades que conservan su idioma pueden tener además otras fortalezas.</p>
-    <h3>El maltrato se asocia con dejar un tratamiento</h3>
-    <p>Entre 85 pacientes mapuche con diabetes, todos con alguna mala experiencia de atención, quienes la atribuían a su origen interrumpían más el tratamiento.<sup><a href="#n57">57</a></sup> En otro estudio chileno, 50 adultos mapuche contaron que la discriminación les dejó rabia, vergüenza y sensación de impotencia. Algunos dijeron también que los unió más a su comunidad.<sup><a href="#n58">58</a></sup></p>
+  <section class="parte w" id="p4">
+    <h2>Lo que muestra la evidencia</h2>
+    <div class="evc">
+      <details><summary><h3>Corregir un estereotipo hace que se repita menos</h3></summary><p>La revisión de 91 comparaciones encontró un efecto de tamaño mediano. Cambia sobre todo lo que se dice y se hace, porque en otras medidas del prejuicio no hubo un efecto claro. La mayoría de los participantes eran jóvenes blancos de Estados Unidos.<sup><a href="#n7">7</a></sup> En un experimento de 2006, quienes recibieron la corrección sí declararon después actitudes menos prejuiciosas.<sup><a href="#n8">8</a></sup> Otra revisión, sobre personas que presencian un trato racista, concluye que intervenir puede ayudar tanto a quien lo recibe como a cambiar lo que el grupo considera normal.<sup><a href="#n43">43</a></sup></p></details>
+      <details><summary><h3>Hacer algo juntos acerca más que mirar</h3></summary><p>En el experimento sobre la cultura mexicana, la clave fue que la persona participara por gusto y con alguien de esa cultura. Seis meses después seguía el interés por relacionarse con personas de ese origen.<sup><a href="#n2">2</a></sup></p></details>
+      <details><summary><h3>El contacto va de la mano con menos prejuicio</h3></summary><p>Lo muestra una revisión de 515 estudios.<sup><a href="#n9">9</a></sup> Los más exigentes, con grupos formados al azar, son muchos menos: una revisión encontró 27, con resultados en general favorables y más débiles cuando se trata de prejuicios por el origen.<sup><a href="#n44">44</a></sup> Al mirar solo programas aplicados fuera del laboratorio, el efecto también aparece y se mantiene un tiempo.<sup><a href="#n45">45</a></sup> Y ayuda saber que un amigo tiene amigos de otro grupo.<sup><a href="#n46">46</a></sup></p></details>
+      <details><summary><h3>Las caricaturas también pesan</h3></summary><p>En Estados Unidos se estudió qué pasa cuando los estudiantes indígenas ven las imágenes con que suelen representarlos, como las mascotas deportivas o Pocahontas. Aunque las asociaban a cosas buenas, después de verlas su autoestima era más baja y se imaginaban menos logros en el futuro.<sup><a href="#n47">47</a></sup> Una revisión posterior llegó a conclusiones parecidas.<sup><a href="#n48">48</a></sup></p></details>
+      <details><summary><h3>Sentirse orgulloso del propio origen acompaña a los jóvenes</h3></summary><p>En 46 estudios con adolescentes de distintos orígenes, los que tenían una imagen positiva de su grupo mostraban mejor autoestima y menos síntomas depresivos.<sup><a href="#n49">49</a></sup> Un programa escolar que los ayuda a explorar su historia familiar logró, en un ensayo pequeño, que se interesaran más por ella.<sup><a href="#n50">50</a></sup> La discriminación va en la dirección contraria. En 379 estudios con más de 156 mil adolescentes, se asocia a peor ánimo y peores resultados escolares.<sup><a href="#n51">51</a></sup></p></details>
+      <details><summary><h3>Una clase sobre la historia de cada pueblo puede mejorar la asistencia</h3></summary><p>En San Francisco, alumnos con notas bajas fueron asignados a un curso sobre la historia de distintos grupos del país. Su asistencia subió 21 puntos,<sup><a href="#n52">52</a></sup> y años después más de ellos habían terminado la enseñanza media.<sup><a href="#n53">53</a></sup> Es un solo programa, con profesores bien preparados. En Chile, un estudio con 725 estudiantes de Cautín asoció un buen vínculo con el profesor y el respeto entre compañeros con estar más comprometido con el colegio.<sup><a href="#n54">54</a></sup></p></details>
+      <details><summary><h3>Usar la propia lengua se asocia a mejor salud</h3></summary><p>De 262 trabajos revisados en cuatro países de habla inglesa, el 78% de las investigaciones originales encontró solo relaciones favorables entre la lengua y la salud.<sup><a href="#n55">55</a></sup> Otra revisión, más amplia en idiomas, contó 62% de resultados positivos y 21% negativos, estos últimos a menudo con explicaciones particulares.<sup><a href="#n56">56</a></sup> Casi todo es asociación: las comunidades que conservan su idioma pueden tener además otras fortalezas.</p></details>
+      <details><summary><h3>El maltrato se asocia con dejar un tratamiento</h3></summary><p>Entre 85 pacientes mapuche con diabetes, todos con alguna mala experiencia de atención, quienes la atribuían a su origen interrumpían más el tratamiento.<sup><a href="#n57">57</a></sup> En otro estudio chileno, 50 adultos mapuche contaron que la discriminación les dejó rabia, vergüenza y sensación de impotencia. Algunos dijeron también que los unió más a su comunidad.<sup><a href="#n58">58</a></sup></p></details>
+    </div>
   </section>
 
-  <section class="parte" id="p5">
-    <h2><span class="n">6</span>Lo que todavía no sabemos</h2>
+  <div class="w resto">
+  <section class="parte" id="p5"><details class="cap"><summary><h2>Lo que todavía no sabemos</h2><p>Casi todo lo que se ha medido en Chile sobre el trato se refiere al pueblo Mapuche, y muchas veces solo al sur.</p></summary><div class="cols">
     <p>Casi todo lo que se ha medido en Chile sobre el trato se refiere al pueblo Mapuche, y muchas veces solo al sur. Sabemos bastante menos de lo que viven las personas aymara, diaguitas o rapa nui, y casi nada de los pueblos más pequeños.</p>
     <p>No encontramos una evaluación chilena que mida qué cambia en las personas que toman un curso de lengua o asisten a una celebración. Tampoco una que compare a los niños que tienen la asignatura de lengua y cultura con los que no la tienen. Los experimentos sobre corregir estereotipos vienen de otros países y tratan de otros grupos.</p>
-    <p>Hay además preguntas abiertas en los datos. Las encuestas recogen lo que cada persona percibe y está dispuesta a contar, y algunas tienen varios años. El número de personas que se reconocen como indígenas cambia de un censo a otro: en 2017 era el 12,8% y en 2024, el 11,5%.<sup><a href="#n1">1</a></sup> Y no sabemos qué parte de la pobreza se explica por el trato, por el lugar donde se vive o por los años de estudio.</p>
+    <p>Hay además preguntas abiertas en los datos. Las encuestas recogen lo que cada persona percibe y está dispuesta a contar, y algunas tienen varios años. El número de personas que se reconocen como indígenas cambia de un censo a otro: en 2017 era el 12,8% y en 2024, el 11,5%.<sup><a href="#n16">16</a></sup> Y no sabemos qué parte de la pobreza se explica por el trato, por el lugar donde se vive o por los años de estudio.</p>
     <div class="nosabe"><p>Aun así, lo que se sabe alcanza para actuar. Corregir un comentario tiene respaldo, conocer a otros se asocia a menos prejuicio y aprender a saludar en otra lengua no le hace daño a nadie. Son gestos que puedes empezar esta semana.</p></div>
-  </section>
-
-  <section class="parte profundizar" id="p6">
-    <h2>Para profundizar</h2>
-    <h3 class="sub">Charlas</h3>
+  </div></details></section>
+  <section class="parte profundizar" id="p6"><details class="cap"><summary><h2>Para profundizar</h2><p>Charlas, libros y guías.</p></summary><div class="rec">
+    <div><h3 class="sub">Charlas</h3><div class="recs">
     <div class="recurso"><div class="video"><iframe src="https://www.youtube.com/embed/s30loU3eBP4" title="Una mujer tejedora en la cultura mapuche" loading="lazy" allow="autoplay; fullscreen; encrypted-media" allowfullscreen></iframe></div><p class="tipo">TEDxUniversidadINACAP · 12 min · en español</p><h3><a href="https://www.youtube.com/watch?v=s30loU3eBP4">Una mujer tejedora en la cultura mapuche</a></h3><p class="autor">Anita Paillamil</p><p class="r">Una maestra tejedora mapuche habla de su oficio y del lugar que ocupa el telar en su cultura. Es una charla chilena, contada por quien lo vive. Sirve para mirar una manta o una faja con otros ojos y preguntar por su historia a quien la hizo.</p></div>
     <div class="recurso"><div class="video"><iframe src="https://www.youtube.com/embed/LVOV9v-dP5Q" title="Las lenguas indígenas, ¿orgullo o discriminación?" loading="lazy" allow="autoplay; fullscreen; encrypted-media" allowfullscreen></iframe></div><p class="tipo">TEDxJardínDeLosPalacios · 9 min · en español</p><h3><a href="https://www.youtube.com/watch?v=LVOV9v-dP5Q">Las lenguas indígenas, ¿orgullo o discriminación?</a></h3><p class="autor">Nadia López</p><p class="r">La poeta mixteca, de México, habla de lo que significa crecer con una lengua originaria. Muchas de sus preguntas valen también para Chile. Sirve para conversar en familia sobre el idioma que hablaban los abuelos.</p></div>
     <div class="recurso"><div class="video"><iframe src="https://www.youtube.com/embed/bKgIoFzbrKg" title="Natalia, una niña mapuche" loading="lazy" allow="autoplay; fullscreen; encrypted-media" allowfullscreen></iframe></div><p class="tipo">CNTV Infantil · 7 min · en español</p><h3><a href="https://www.youtube.com/watch?v=bKgIoFzbrKg">Natalia, una niña mapuche</a></h3><p class="autor">Serie Pichintún</p><p class="r">Un capítulo de la serie chilena que muestra la vida de niños de distintos pueblos, contada por ellos mismos. Hay otros con niños aymara y rapa nui. Sirve para verlo en la casa o en el curso y aprender juntos un par de palabras.</p></div>
     <div class="recurso"><div class="video"><iframe src="https://www.youtube.com/embed/mv7gtNFTuEs" title="¿Qué es el We Tripantu?" loading="lazy" allow="autoplay; fullscreen; encrypted-media" allowfullscreen></iframe></div><p class="tipo">Kimeltuwe · 2 min</p><h3><a href="https://www.youtube.com/watch?v=mv7gtNFTuEs">¿Qué es el We Tripantu?</a></h3><p class="autor">Kimeltuwe</p><p class="r">Un video breve de un proyecto dedicado a enseñar mapuzugun con dibujos. Explica la celebración mapuche de junio. Sirve para saber a qué vas antes de aceptar una invitación.</p></div>
-    <h3 class="sub">Libros</h3>
-    <div class="recurso lectura"><span class="mini tipo-txt" style="background:#B8321D">Liberalia<small>2022</small></span><div><p class="tipo">Memorias · Liberalia, 2022</p><h3>Cristina Calderón. Memorias de mi abuela yagán</h3><p class="autor">Cristina Zárraga</p><p class="r">Una nieta vivió cerca de una década junto a su abuela en el extremo sur, aprendió el idioma y registró sus historias.<sup><a href="#n59">59</a></sup> Permite conocer al pueblo Yagán por la voz de una mujer concreta, y anima a preguntarles a los abuelos propios.</p></div></div>
-    <div class="recurso lectura"><span class="mini tipo-txt" style="background:#123F2B">Catalonia<small>2025</small></span><div><p class="tipo">Investigación · Catalonia, 2025</p><h3>(Re)configuraciones interculturales</h3><p class="autor">Centro de Estudios Interculturales e Indígenas</p><p class="r">Reúne lo que respondieron personas indígenas y no indígenas en cuatro encuestas, entre 2016 y 2023.<sup><a href="#n60">60</a></sup> Es una lectura más exigente. Sirve para ver cómo cambian con los años la identidad y la confianza entre unos y otros.</p></div></div>
-    <h3 class="sub">Guías</h3>
-    <div class="recurso lectura"><a class="mini tipo-txt" style="background:#123F2B" href="https://www.pueblosoriginarios.gob.cl/sites/www.pueblosoriginarios.gob.cl/files/2024-02/SUBPO-Recomendaciones_digital.pdf">Patrimonio<small>2023</small></a><div><p class="tipo">Guía · gratuita · Chile · PDF</p><h3><a href="https://www.pueblosoriginarios.gob.cl/sites/www.pueblosoriginarios.gob.cl/files/2024-02/SUBPO-Recomendaciones_digital.pdf">Recomendaciones para nombrar y escribir sobre pueblos indígenas</a></h3><p class="autor">Subdirección Nacional de Pueblos Originarios</p><p class="r">En pocas páginas explica qué nombres usar, cuáles evitar y por qué. Sirve para salir de la duda antes de escribir un correo, preparar un acto o corregir una tarea.</p></div></div>
-    <div class="recurso lectura"><a class="mini tipo-txt" style="background:#B8321D" href="https://www.patrimoniocultural.gob.cl/sites/www.patrimoniocultural.gob.cl/files/images/articles-95857_archivo_04.pdf">Lenguas<small>Guía</small></a><div><p class="tipo">Guía · gratuita · Chile · PDF</p><h3><a href="https://www.patrimoniocultural.gob.cl/sites/www.patrimoniocultural.gob.cl/files/images/articles-95857_archivo_04.pdf">Lenguas indígenas presentes en Chile</a></h3><p class="autor">Subdirección Nacional de Pueblos Originarios</p><p class="r">Presenta las seis lenguas en uso y la que se está recuperando. Sirve para saber cuál se habla en tu zona y para llevarla a una reunión de curso.</p></div></div>
-    <div class="recurso lectura"><a class="mini tipo-txt" style="background:#123F2B" href="https://www.pueblosoriginarios.gob.cl/sites/www.pueblosoriginarios.gob.cl/files/2022-02/Mapuzugun%20may%20ta%20tutelu.pdf">Fichas<small>PDF</small></a><div><p class="tipo">Fichas ilustradas · gratuitas · Chile · PDF</p><h3><a href="https://www.pueblosoriginarios.gob.cl/sites/www.pueblosoriginarios.gob.cl/files/2022-02/Mapuzugun%20may%20ta%20tutelu.pdf">Mapuzugun may ta tutelu</a></h3><p class="autor">Subdirección Nacional de Pueblos Originarios</p><p class="r">El título quiere decir «el mapuzugun es genial». Son diez curiosidades del idioma, cada una en una página con dibujos. Sirve para compartir una por semana en el curso, en la oficina o en el chat familiar.</p></div></div>
-  </section>
-  <section class="notas" id="notas">
-    <h2>Notas y fuentes</h2>
+    </div></div>
+<div><h3 class="sub">Libros</h3><div class="recs">
+    <div class="recurso"><p class="tipo">Memorias · Liberalia, 2022</p><h3>Cristina Calderón. Memorias de mi abuela yagán</h3><p class="autor">Cristina Zárraga</p><p class="r">Una nieta vivió cerca de una década junto a su abuela en el extremo sur, aprendió el idioma y registró sus historias.<sup><a href="#n59">59</a></sup> Permite conocer al pueblo Yagán por la voz de una mujer concreta, y anima a preguntarles a los abuelos propios.</p></div>
+    <div class="recurso"><p class="tipo">Investigación · Catalonia, 2025</p><h3>(Re)configuraciones interculturales</h3><p class="autor">Centro de Estudios Interculturales e Indígenas</p><p class="r">Reúne lo que respondieron personas indígenas y no indígenas en cuatro encuestas, entre 2016 y 2023.<sup><a href="#n60">60</a></sup> Es una lectura más exigente. Sirve para ver cómo cambian con los años la identidad y la confianza entre unos y otros.</p></div>
+    </div></div>
+<div><h3 class="sub">Guías</h3><div class="recs">
+    <div class="recurso"><p class="tipo">Guía · gratuita · Chile · PDF</p><h3><a href="https://www.pueblosoriginarios.gob.cl/sites/www.pueblosoriginarios.gob.cl/files/2024-02/SUBPO-Recomendaciones_digital.pdf">Recomendaciones para nombrar y escribir sobre pueblos indígenas</a></h3><p class="autor">Subdirección Nacional de Pueblos Originarios</p><p class="r">En pocas páginas explica qué nombres usar, cuáles evitar y por qué. Sirve para salir de la duda antes de escribir un correo, preparar un acto o corregir una tarea.</p></div>
+    <div class="recurso"><p class="tipo">Guía · gratuita · Chile · PDF</p><h3><a href="https://www.patrimoniocultural.gob.cl/sites/www.patrimoniocultural.gob.cl/files/images/articles-95857_archivo_04.pdf">Lenguas indígenas presentes en Chile</a></h3><p class="autor">Subdirección Nacional de Pueblos Originarios</p><p class="r">Presenta las seis lenguas en uso y la que se está recuperando. Sirve para saber cuál se habla en tu zona y para llevarla a una reunión de curso.</p></div>
+    <div class="recurso"><p class="tipo">Fichas ilustradas · gratuitas · Chile · PDF</p><h3><a href="https://www.pueblosoriginarios.gob.cl/sites/www.pueblosoriginarios.gob.cl/files/2022-02/Mapuzugun%20may%20ta%20tutelu.pdf">Mapuzugun may ta tutelu</a></h3><p class="autor">Subdirección Nacional de Pueblos Originarios</p><p class="r">El título quiere decir «el mapuzugun es genial». Son diez curiosidades del idioma, cada una en una página con dibujos. Sirve para compartir una por semana en el curso, en la oficina o en el chat familiar.</p></div>
+    </div></div>
+  </div></details></section>
+  </div>
+</div>
+
+<nav class="relacionados w" aria-label="Desafíos relacionados"><p>Desafíos relacionados</p><ul><li><a href="cohesion.html">Tolerancia y diversidad</a></li><li><a href="migrantes.html">Migrantes</a></li><li><a href="convivencia-escolar.html">Vida escolar</a></li><li><a href="pobreza-infantil.html">Pobreza infantil</a></li><li><a href="leer-comprender.html">Leer y comprender</a></li></ul></nav>
+
+<section class="notas w" id="notas"><details><summary><h2>Notas y fuentes</h2></summary>
     <ol>
-      <li id="n1">Instituto Nacional de Estadísticas, <a href="https://www.ine.gob.cl/sala-de-prensa/prensa/general/noticia/2025/06/30/censo-2024-aumenta-la-escolaridad-a-12-1-a%C3%B1os-superando-el-umbral-de-educaci%C3%B3n-obligatoria-en-chile">resultados del censo de 2024</a> (2025). En 2017 eran 2.185.792 personas, el 12,8%.</li>
-      <li id="n2">Instituto Nacional de Estadísticas, <a href="https://censo2024.ine.gob.cl/wp-content/uploads/2025/12/Reporte_segunda_etapa_participacion_intercultural_CPV2024.pdf">«Participación intercultural. Censo 2024»</a> (2025). El censo pregunta por once pueblos.</li>
-      <li id="n3">Ministerio de Desarrollo Social y Familia, <a href="https://observatorio.ministeriodesarrollosocial.gob.cl/storage/docs/casen/2022/Resultados_Pueblos_Indigenas_Casen_2022.pdf">«Resultados pueblos indígenas. Casen 2022»</a>. El 78,6% vive en zonas urbanas.</li>
-      <li id="n4">Instituto Nacional de Estadísticas, <a href="https://censo2024.ine.gob.cl/wp-content/uploads/2025/12/Reporte_segunda_etapa_participacion_intercultural_CPV2024.pdf">«Participación intercultural. Censo 2024»</a> (2025). Son 545.700 personas, el 7,4% de los habitantes de la región.</li>
-      <li id="n5">Centro de Estudios Interculturales e Indígenas, <a href="https://www.ciir.cl/wp-content/uploads/pdf/Reporte-ELRI-Ola2-Agosto-2019.pdf">«Estudio Longitudinal de Relaciones Interculturales, segunda ola»</a> (2019), con datos de 2018. Es el 91%, frente al 57% en el sur.</li>
-      <li id="n6">Pontificia Universidad Católica de Chile, <a href="https://www.uc.cl/noticias/uno-de-cada-cinco-chilenos-no-indigenas-se-identifica-con-causas-de-pueblos-originarios/">nota sobre la primera ola del estudio de relaciones interculturales</a>, con datos de 2016.</li>
-      <li id="n7">Instituto Nacional de Estadísticas, <a href="https://censo2024.ine.gob.cl/wp-content/uploads/2025/12/Reporte_segunda_etapa_participacion_intercultural_CPV2024.pdf">«Participación intercultural. Censo 2024»</a> (2025). Son 401.747 de 2.003.197 personas de 5 años o más, el 20,1%. Entre quienes no son de un pueblo originario, el 0,7%.</li>
-      <li id="n8">Instituto Nacional de Estadísticas, <a href="https://censo2024.ine.gob.cl/wp-content/uploads/2025/12/Reporte_segunda_etapa_participacion_intercultural_CPV2024.pdf">«Participación intercultural. Censo 2024»</a> (2025). Los porcentajes más bajos son los de los pueblos Diaguita, Chango y Colla, todos bajo el 5%.</li>
-      <li id="n9">Australian Bureau of Statistics, <a href="https://www.abs.gov.au/statistics/people/aboriginal-and-torres-strait-islander-peoples/language-statistics-aboriginal-and-torres-strait-islander-peoples/latest-release">«Language statistics for Aboriginal and Torres Strait Islander peoples»</a>, censo de 2021.</li>
-      <li id="n10">Centro de Estudios Públicos, <a href="https://static.cepchile.cl/uploads/cepchile/2022/08/Cuestionario-CEP-87.pdf">Encuesta CEP 87</a> (2022), a 1.374 personas mapuche y 1.541 no mapuche de Biobío, La Araucanía, Los Ríos y Los Lagos. Pregunta a quienes hablan o entienden la lengua. El 11,5% la usa habitualmente con los niños.</li>
-      <li id="n11">Subdirección Nacional de Pueblos Originarios, <a href="https://www.patrimoniocultural.gob.cl/sites/www.patrimoniocultural.gob.cl/files/images/articles-95857_archivo_04.pdf">«Guía Lenguas indígenas presentes en Chile»</a>. Las seis son aymara, quechua, rapa nui, kawésqar, yagán y mapuzugun.</li>
-      <li id="n12">Marca Chile, <a href="https://www.marcachile.cl/palabras-con-raiz-las-lenguas-originarias-que-aun-viven-en-el-habla-chilena/">«Palabras con raíz: las lenguas originarias que aún viven en el habla chilena»</a> (2025). En el caso de «guagua», otras fuentes señalan el aymara.</li>
-      <li id="n13">Subdirección Nacional de Pueblos Originarios, <a href="https://www.pueblosoriginarios.gob.cl/sites/www.pueblosoriginarios.gob.cl/files/2022-02/Mapuzugun%20may%20ta%20tutelu.pdf">«Mapuzugun may ta tutelu»</a> («El mapuzugun es genial»). Diez fichas breves e ilustradas.</li>
-      <li id="n14">Centro de Estudios Públicos, <a href="https://static.cepchile.cl/uploads/cepchile/2022/08/Cuestionario-CEP-87.pdf">Encuesta CEP 87</a> (2022), a 1.374 personas mapuche y 1.541 no mapuche de Biobío, La Araucanía, Los Ríos y Los Lagos. Respondió «nada de discriminación» el 76,6% al buscar trabajo, el 73,1% en los sueldos y el 77,9% al hacer un trámite en la municipalidad o en una oficina pública.</li>
-      <li id="n15">Centro de Estudios Públicos, <a href="https://static.cepchile.cl/uploads/cepchile/2022/08/Cuestionario-CEP-87.pdf">Encuesta CEP 87</a> (2022), a 1.374 personas mapuche y 1.541 no mapuche de Biobío, La Araucanía, Los Ríos y Los Lagos. Suma de quienes marcaron de 2 a 5 en una escala de 1 a 5. El resto no supo o no respondió.</li>
-      <li id="n16">Pontificia Universidad Católica de Chile, <a href="https://www.uc.cl/noticias/uno-de-cada-cinco-chilenos-no-indigenas-se-identifica-con-causas-de-pueblos-originarios/">nota sobre la primera ola del estudio de relaciones interculturales</a>, con datos de 2016.</li>
-      <li id="n17">Centro de Estudios Públicos, <a href="https://static.cepchile.cl/uploads/cepchile/2022/08/Cuestionario-CEP-87.pdf">Encuesta CEP 87</a> (2022), a 1.374 personas mapuche y 1.541 no mapuche de Biobío, La Araucanía, Los Ríos y Los Lagos. Son 72% y 81,1%.</li>
-      <li id="n18">Saiz, J., Merino, M. y Quilaqueo, D., <a href="https://www.scielo.org.ar/scielo.php?script=sci_arttext&amp;pid=S1668-70272009000100002">«Meta-estereotipos sobre los indígenas mapuches de Chile»</a>, <i>Interdisciplinaria</i> (2009). Muestra intencional de 39 adultos de Temuco.</li>
-      <li id="n19">Subdirección Nacional de Pueblos Originarios, <a href="https://www.pueblosoriginarios.gob.cl/sites/www.pueblosoriginarios.gob.cl/files/2024-02/SUBPO-Recomendaciones_digital.pdf">«Recomendaciones para nombrar y escribir sobre pueblos indígenas y tribal afrodescendiente chileno»</a>, tercera edición (2023). Trata las expresiones que hablan de los pueblos en pasado o de sus «últimos» miembros.</li>
-      <li id="n20">Montes, C., <a href="https://www.latercera.com/que-pasa/noticia/discriminacion-los-mapuches-estudio-dice-70-la-poblacion-los-encuentra-poco-atractivos-33-no-votaria/413041/">nota sobre el estudio de prejuicio y discriminación de la Universidad de Talca</a>, <i>La Tercera</i> (2018). Lo respondió el 70,7%.</li>
-      <li id="n21">Ministerio de Desarrollo Social y Familia, <a href="https://observatorio.ministeriodesarrollosocial.gob.cl/storage/docs/casen/2024/Resultados_Pobreza_Ingresos_Casen_2024.pdf">«Resultados pobreza por ingresos. Casen 2024»</a> (2026). En 2009 eran 52,0% y 36,6%.</li>
-      <li id="n22">Ministerio de Desarrollo Social y Familia, <a href="https://observatorio.ministeriodesarrollosocial.gob.cl/storage/docs/casen/2024/Resultados_pobreza_multidimensional_Casen_2024.pdf">«Resultados pobreza multidimensional. Casen 2024»</a> (2026).</li>
-      <li id="n23">Sanhueza, S. y otros, <a href="https://doi.org/10.3389/fpsyg.2024.1485569">«Institutionalized violence in schools and language displacement: the voices of Mapuche speakers and elders»</a>, <i>Frontiers in Psychology</i> (2025). Grupos de conversación con 11 educadores tradicionales y 14 hablantes.</li>
-      <li id="n24">Muñoz-Troncoso, F. y otros, <a href="https://doi.org/10.3390/ijerph20010024">«Perception of school violence: indicators of normalization in Mapuche and non-Mapuche students»</a>, <i>International Journal of Environmental Research and Public Health</i> (2022).</li>
-      <li id="n25">Bravo-Villa, N. y Mansilla-Sepúlveda, J., <a href="https://doi.org/10.17163/alt.v21n1.2026.02">«Exclusion and humiliation: educational situations of discrimination in Mapuche schools»</a>, <i>Alteridad</i> (2026). Entrevistas en escuelas con alumnos lafkenche.</li>
-      <li id="n26">UNICEF Chile, <a href="https://www.unicef.org/chile/media/13176/file/SITAN%202025.pdf">«Análisis de la situación de la niñez y adolescencia en Chile, SITAN 2025»</a>, tabla 24. Participaron 17.828 alumnos indígenas. En matemáticas, 16,6% y 24,4%.</li>
-      <li id="n27">Canales, A. y Webb, A., <a href="https://doi.org/10.1086/696957">«Educational achievement of indigenous students in Chile: school composition and peer effects»</a>, <i>Comparative Education Review</i> (2018).</li>
-      <li id="n28">UNICEF Chile, <a href="https://www.unicef.org/chile/media/13176/file/SITAN%202025.pdf">«Análisis de la situación de la niñez y adolescencia en Chile, SITAN 2025»</a>, con datos de la encuesta Casen 2022.</li>
-      <li id="n29"><a href="https://www.latribuna.cl/educacion/2025/02/06/como-se-implementara-la-asignatura-de-lengua-y-cultura-de-pueblos-originarios-en-la-provincia-de-biobio.html">«Cómo se implementará la asignatura de Lengua y Cultura de Pueblos Originarios en la provincia de Biobío»</a>, <i>La Tribuna</i> (2025), con datos del Ministerio de Educación.</li>
-      <li id="n30">Centro de Estudios Públicos, <a href="https://static.cepchile.cl/uploads/cepchile/2022/08/Cuestionario-CEP-87.pdf">Encuesta CEP 87</a> (2022), a 1.374 personas mapuche y 1.541 no mapuche de Biobío, La Araucanía, Los Ríos y Los Lagos. Conocer la historia, 34,8%; hablar la lengua, 31,4%. Se podían elegir dos respuestas.</li>
-      <li id="n31">Brannon, T. y Walton, G., <a href="https://doi.org/10.1177/0956797613481607">«Enacting cultural interests: how intergroup contact reduces prejudice by sparking interest in an out-group’s culture»</a>, <i>Psychological Science</i> (2013). Midió el prejuicio implícito.</li>
-      <li id="n32">Kimeltuwe, <a href="https://www.youtube.com/watch?v=6imb-nFxieE">«Cómo presentarse en mapuzugun»</a> y <a href="https://www.youtube.com/watch?v=w9Ec4lnHPuc">«Saludar en mapudungun»</a>.</li>
-      <li id="n33">Subdirección Nacional de Pueblos Originarios, <a href="https://www.pueblosoriginarios.gob.cl/lenguas-indigenas-en-chile">«Lenguas indígenas en Chile»</a>.</li>
-      <li id="n34">Subdirección Nacional de Pueblos Originarios, <a href="https://www.pueblosoriginarios.gob.cl/sites/www.pueblosoriginarios.gob.cl/files/2024-02/SUBPO-Recomendaciones_digital.pdf">«Recomendaciones para nombrar y escribir sobre pueblos indígenas y tribal afrodescendiente chileno»</a>, tercera edición (2023). Explica qué nombre prefiere cada pueblo.</li>
-      <li id="n35">Wood, C. y otros, <a href="https://doi.org/10.1037/bul0000466">«Does confronting prejudice reduce intergroup bias? A meta-analytic review»</a>, <i>Psychological Bulletin</i> (2025). Metaanálisis de 91 comparaciones, con un efecto de 0,54.</li>
-      <li id="n36">Czopp, A., Monteith, M. y Mark, A., <a href="https://doi.org/10.1037/0022-3514.90.5.784">«Standing up for a change: reducing bias through interpersonal confrontation»</a>, <i>Journal of Personality and Social Psychology</i> (2006). Tres experimentos.</li>
-      <li id="n37">Pettigrew, T. y Tropp, L., <a href="https://doi.org/10.1037/0022-3514.90.5.751">«A meta-analytic test of intergroup contact theory»</a>, <i>Journal of Personality and Social Psychology</i> (2006). Revisión de 515 estudios con 713 muestras.</li>
-      <li id="n38">Zagefka, H. y otros, <a href="https://doi.org/10.1002/ijop.12229">«To know you is to love you: effects of intergroup contact and knowledge on intergroup anxiety and prejudice among indigenous Chileans»</a>, <i>International Journal of Psychology</i> (2015). Dos encuestas a personas mapuche, con 573 y 198 participantes.</li>
-      <li id="n39">Retamal, F., <a href="https://www.latercera.com/culto/noticia/we-tripantu-el-significado-del-mal-llamado-ano-nuevo-mapuche-y-su-celebracion-en-el-pais/">«We Tripantu, el significado del mal llamado “año nuevo mapuche” y su celebración en el país»</a>, <i>La Tercera</i> (2026).</li>
-      <li id="n40"><a href="https://www.elmorrocotudo.cl/noticia/sociedad/machaq-mara-5534-putre-invita-recibir-el-nuevo-sol-con-traslado-gratis">«Machaq Mara 5534: Putre invita a recibir el Nuevo Sol con traslado gratis»</a>, <i>El Morrocotudo</i> (2026).</li>
-      <li id="n41">Ministerio de las Culturas, las Artes y el Patrimonio, <a href="https://www.cultura.gob.cl/agendacultural/dia-del-patrimonio-2026-marca-record-historico-mas-de-4-mil-actividades-en-el-100-de-las-comunas-del-pais/">«Día del Patrimonio 2026 marca récord histórico»</a> (2026). Fueron más de 4 mil actividades, el 30 y 31 de mayo.</li>
-      <li id="n42">Ministerio de las Culturas, las Artes y el Patrimonio, <a href="https://www.cultura.gob.cl/actualidad/ministra-de-las-culturas-encabeza-inauguracion-de-la-vii-escuela-de-idiomas-indigenas/">«Ministra de las Culturas encabeza inauguración de la VII Escuela de Idiomas Indígenas»</a> (2022). Antes de ir, revisa si hay una versión abierta.</li>
+      <li id="n1">Centro de Estudios Públicos, <a href="https://static.cepchile.cl/uploads/cepchile/2022/08/Cuestionario-CEP-87.pdf">Encuesta CEP 87</a> (2022), a 1.374 personas mapuche y 1.541 no mapuche de Biobío, La Araucanía, Los Ríos y Los Lagos. Conocer la historia, 34,8%; hablar la lengua, 31,4%. Se podían elegir dos respuestas.</li>
+      <li id="n2">Brannon, T. y Walton, G., <a href="https://doi.org/10.1177/0956797613481607">«Enacting cultural interests: how intergroup contact reduces prejudice by sparking interest in an out-group’s culture»</a>, <i>Psychological Science</i> (2013). Midió el prejuicio implícito.</li>
+      <li id="n3">Subdirección Nacional de Pueblos Originarios, <a href="https://www.pueblosoriginarios.gob.cl/sites/www.pueblosoriginarios.gob.cl/files/2022-02/Mapuzugun%20may%20ta%20tutelu.pdf">«Mapuzugun may ta tutelu»</a> («El mapuzugun es genial»). Diez fichas breves e ilustradas.</li>
+      <li id="n4">Kimeltuwe, <a href="https://www.youtube.com/watch?v=6imb-nFxieE">«Cómo presentarse en mapuzugun»</a> y <a href="https://www.youtube.com/watch?v=w9Ec4lnHPuc">«Saludar en mapudungun»</a>.</li>
+      <li id="n5">Subdirección Nacional de Pueblos Originarios, <a href="https://www.pueblosoriginarios.gob.cl/lenguas-indigenas-en-chile">«Lenguas indígenas en Chile»</a>.</li>
+      <li id="n6">Subdirección Nacional de Pueblos Originarios, <a href="https://www.pueblosoriginarios.gob.cl/sites/www.pueblosoriginarios.gob.cl/files/2024-02/SUBPO-Recomendaciones_digital.pdf">«Recomendaciones para nombrar y escribir sobre pueblos indígenas y tribal afrodescendiente chileno»</a>, tercera edición (2023). Explica qué nombre prefiere cada pueblo.</li>
+      <li id="n7">Wood, C. y otros, <a href="https://doi.org/10.1037/bul0000466">«Does confronting prejudice reduce intergroup bias? A meta-analytic review»</a>, <i>Psychological Bulletin</i> (2025). Metaanálisis de 91 comparaciones, con un efecto de 0,54.</li>
+      <li id="n8">Czopp, A., Monteith, M. y Mark, A., <a href="https://doi.org/10.1037/0022-3514.90.5.784">«Standing up for a change: reducing bias through interpersonal confrontation»</a>, <i>Journal of Personality and Social Psychology</i> (2006). Tres experimentos.</li>
+      <li id="n9">Pettigrew, T. y Tropp, L., <a href="https://doi.org/10.1037/0022-3514.90.5.751">«A meta-analytic test of intergroup contact theory»</a>, <i>Journal of Personality and Social Psychology</i> (2006). Revisión de 515 estudios con 713 muestras.</li>
+      <li id="n10">Zagefka, H. y otros, <a href="https://doi.org/10.1002/ijop.12229">«To know you is to love you: effects of intergroup contact and knowledge on intergroup anxiety and prejudice among indigenous Chileans»</a>, <i>International Journal of Psychology</i> (2015). Dos encuestas a personas mapuche, con 573 y 198 participantes.</li>
+      <li id="n11">Retamal, F., <a href="https://www.latercera.com/culto/noticia/we-tripantu-el-significado-del-mal-llamado-ano-nuevo-mapuche-y-su-celebracion-en-el-pais/">«We Tripantu, el significado del mal llamado “año nuevo mapuche” y su celebración en el país»</a>, <i>La Tercera</i> (2026).</li>
+      <li id="n12"><a href="https://www.elmorrocotudo.cl/noticia/sociedad/machaq-mara-5534-putre-invita-recibir-el-nuevo-sol-con-traslado-gratis">«Machaq Mara 5534: Putre invita a recibir el Nuevo Sol con traslado gratis»</a>, <i>El Morrocotudo</i> (2026).</li>
+      <li id="n13">Ministerio de las Culturas, las Artes y el Patrimonio, <a href="https://www.cultura.gob.cl/agendacultural/dia-del-patrimonio-2026-marca-record-historico-mas-de-4-mil-actividades-en-el-100-de-las-comunas-del-pais/">«Día del Patrimonio 2026 marca récord histórico»</a> (2026). Fueron más de 4 mil actividades, el 30 y 31 de mayo.</li>
+      <li id="n14">Ministerio de las Culturas, las Artes y el Patrimonio, <a href="https://www.cultura.gob.cl/actualidad/ministra-de-las-culturas-encabeza-inauguracion-de-la-vii-escuela-de-idiomas-indigenas/">«Ministra de las Culturas encabeza inauguración de la VII Escuela de Idiomas Indígenas»</a> (2022). Antes de ir, revisa si hay una versión abierta.</li>
+      <li id="n15">Pontificia Universidad Católica de Chile, <a href="https://www.uc.cl/noticias/uno-de-cada-cinco-chilenos-no-indigenas-se-identifica-con-causas-de-pueblos-originarios/">nota sobre la primera ola del estudio de relaciones interculturales</a>, con datos de 2016.</li>
+      <li id="n16">Instituto Nacional de Estadísticas, <a href="https://www.ine.gob.cl/sala-de-prensa/prensa/general/noticia/2025/06/30/censo-2024-aumenta-la-escolaridad-a-12-1-a%C3%B1os-superando-el-umbral-de-educaci%C3%B3n-obligatoria-en-chile">resultados del censo de 2024</a> (2025). En 2017 eran 2.185.792 personas, el 12,8%.</li>
+      <li id="n17">Instituto Nacional de Estadísticas, <a href="https://censo2024.ine.gob.cl/wp-content/uploads/2025/12/Reporte_segunda_etapa_participacion_intercultural_CPV2024.pdf">«Participación intercultural. Censo 2024»</a> (2025). El censo pregunta por once pueblos.</li>
+      <li id="n18">Ministerio de Desarrollo Social y Familia, <a href="https://observatorio.ministeriodesarrollosocial.gob.cl/storage/docs/casen/2022/Resultados_Pueblos_Indigenas_Casen_2022.pdf">«Resultados pueblos indígenas. Casen 2022»</a>. El 78,6% vive en zonas urbanas.</li>
+      <li id="n19">Instituto Nacional de Estadísticas, <a href="https://censo2024.ine.gob.cl/wp-content/uploads/2025/12/Reporte_segunda_etapa_participacion_intercultural_CPV2024.pdf">«Participación intercultural. Censo 2024»</a> (2025). Son 545.700 personas, el 7,4% de los habitantes de la región.</li>
+      <li id="n20">Centro de Estudios Interculturales e Indígenas, <a href="https://www.ciir.cl/wp-content/uploads/pdf/Reporte-ELRI-Ola2-Agosto-2019.pdf">«Estudio Longitudinal de Relaciones Interculturales, segunda ola»</a> (2019), con datos de 2018. Es el 91%, frente al 57% en el sur.</li>
+      <li id="n21">Instituto Nacional de Estadísticas, <a href="https://censo2024.ine.gob.cl/wp-content/uploads/2025/12/Reporte_segunda_etapa_participacion_intercultural_CPV2024.pdf">«Participación intercultural. Censo 2024»</a> (2025). Son 401.747 de 2.003.197 personas de 5 años o más, el 20,1%. Entre quienes no son de un pueblo originario, el 0,7%.</li>
+      <li id="n22">Australian Bureau of Statistics, <a href="https://www.abs.gov.au/statistics/people/aboriginal-and-torres-strait-islander-peoples/language-statistics-aboriginal-and-torres-strait-islander-peoples/latest-release">«Language statistics for Aboriginal and Torres Strait Islander peoples»</a>, censo de 2021.</li>
+      <li id="n23">Centro de Estudios Públicos, <a href="https://static.cepchile.cl/uploads/cepchile/2022/08/Cuestionario-CEP-87.pdf">Encuesta CEP 87</a> (2022), a 1.374 personas mapuche y 1.541 no mapuche de Biobío, La Araucanía, Los Ríos y Los Lagos. Pregunta a quienes hablan o entienden la lengua. El 11,5% la usa habitualmente con los niños.</li>
+      <li id="n24">Subdirección Nacional de Pueblos Originarios, <a href="https://www.patrimoniocultural.gob.cl/sites/www.patrimoniocultural.gob.cl/files/images/articles-95857_archivo_04.pdf">«Guía Lenguas indígenas presentes en Chile»</a>. Las seis son aymara, quechua, rapa nui, kawésqar, yagán y mapuzugun.</li>
+      <li id="n25">Marca Chile, <a href="https://www.marcachile.cl/palabras-con-raiz-las-lenguas-originarias-que-aun-viven-en-el-habla-chilena/">«Palabras con raíz: las lenguas originarias que aún viven en el habla chilena»</a> (2025). En el caso de «guagua», otras fuentes señalan el aymara.</li>
+      <li id="n26">Instituto Nacional de Estadísticas, <a href="https://censo2024.ine.gob.cl/wp-content/uploads/2025/12/Reporte_segunda_etapa_participacion_intercultural_CPV2024.pdf">«Participación intercultural. Censo 2024»</a> (2025). Los porcentajes más bajos son los de los pueblos Diaguita, Chango y Colla, todos bajo el 5%.</li>
+      <li id="n27">Centro de Estudios Públicos, <a href="https://static.cepchile.cl/uploads/cepchile/2022/08/Cuestionario-CEP-87.pdf">Encuesta CEP 87</a> (2022), a 1.374 personas mapuche y 1.541 no mapuche de Biobío, La Araucanía, Los Ríos y Los Lagos. Respondió «nada de discriminación» el 76,6% al buscar trabajo, el 73,1% en los sueldos y el 77,9% al hacer un trámite en la municipalidad o en una oficina pública.</li>
+      <li id="n28">Centro de Estudios Públicos, <a href="https://static.cepchile.cl/uploads/cepchile/2022/08/Cuestionario-CEP-87.pdf">Encuesta CEP 87</a> (2022), a 1.374 personas mapuche y 1.541 no mapuche de Biobío, La Araucanía, Los Ríos y Los Lagos. Suma de quienes marcaron de 2 a 5 en una escala de 1 a 5. El resto no supo o no respondió.</li>
+      <li id="n29">Pontificia Universidad Católica de Chile, <a href="https://www.uc.cl/noticias/uno-de-cada-cinco-chilenos-no-indigenas-se-identifica-con-causas-de-pueblos-originarios/">nota sobre la primera ola del estudio de relaciones interculturales</a>, con datos de 2016.</li>
+      <li id="n30">Centro de Estudios Públicos, <a href="https://static.cepchile.cl/uploads/cepchile/2022/08/Cuestionario-CEP-87.pdf">Encuesta CEP 87</a> (2022), a 1.374 personas mapuche y 1.541 no mapuche de Biobío, La Araucanía, Los Ríos y Los Lagos. Son 72% y 81,1%.</li>
+      <li id="n31">Saiz, J., Merino, M. y Quilaqueo, D., <a href="https://www.scielo.org.ar/scielo.php?script=sci_arttext&amp;pid=S1668-70272009000100002">«Meta-estereotipos sobre los indígenas mapuches de Chile»</a>, <i>Interdisciplinaria</i> (2009). Muestra intencional de 39 adultos de Temuco.</li>
+      <li id="n32">Subdirección Nacional de Pueblos Originarios, <a href="https://www.pueblosoriginarios.gob.cl/sites/www.pueblosoriginarios.gob.cl/files/2024-02/SUBPO-Recomendaciones_digital.pdf">«Recomendaciones para nombrar y escribir sobre pueblos indígenas y tribal afrodescendiente chileno»</a>, tercera edición (2023). Trata las expresiones que hablan de los pueblos en pasado o de sus «últimos» miembros.</li>
+      <li id="n33">Montes, C., <a href="https://www.latercera.com/que-pasa/noticia/discriminacion-los-mapuches-estudio-dice-70-la-poblacion-los-encuentra-poco-atractivos-33-no-votaria/413041/">nota sobre el estudio de prejuicio y discriminación de la Universidad de Talca</a>, <i>La Tercera</i> (2018). Lo respondió el 70,7%.</li>
+      <li id="n34">Ministerio de Desarrollo Social y Familia, <a href="https://observatorio.ministeriodesarrollosocial.gob.cl/storage/docs/casen/2024/Resultados_Pobreza_Ingresos_Casen_2024.pdf">«Resultados pobreza por ingresos. Casen 2024»</a> (2026). En 2009 eran 52,0% y 36,6%.</li>
+      <li id="n35">Ministerio de Desarrollo Social y Familia, <a href="https://observatorio.ministeriodesarrollosocial.gob.cl/storage/docs/casen/2024/Resultados_pobreza_multidimensional_Casen_2024.pdf">«Resultados pobreza multidimensional. Casen 2024»</a> (2026).</li>
+      <li id="n36">Sanhueza, S. y otros, <a href="https://doi.org/10.3389/fpsyg.2024.1485569">«Institutionalized violence in schools and language displacement: the voices of Mapuche speakers and elders»</a>, <i>Frontiers in Psychology</i> (2025). Grupos de conversación con 11 educadores tradicionales y 14 hablantes.</li>
+      <li id="n37">Muñoz-Troncoso, F. y otros, <a href="https://doi.org/10.3390/ijerph20010024">«Perception of school violence: indicators of normalization in Mapuche and non-Mapuche students»</a>, <i>International Journal of Environmental Research and Public Health</i> (2022).</li>
+      <li id="n38">Bravo-Villa, N. y Mansilla-Sepúlveda, J., <a href="https://doi.org/10.17163/alt.v21n1.2026.02">«Exclusion and humiliation: educational situations of discrimination in Mapuche schools»</a>, <i>Alteridad</i> (2026). Entrevistas en escuelas con alumnos lafkenche.</li>
+      <li id="n39">UNICEF Chile, <a href="https://www.unicef.org/chile/media/13176/file/SITAN%202025.pdf">«Análisis de la situación de la niñez y adolescencia en Chile, SITAN 2025»</a>, tabla 24. Participaron 17.828 alumnos indígenas. En matemáticas, 16,6% y 24,4%.</li>
+      <li id="n40">Canales, A. y Webb, A., <a href="https://doi.org/10.1086/696957">«Educational achievement of indigenous students in Chile: school composition and peer effects»</a>, <i>Comparative Education Review</i> (2018).</li>
+      <li id="n41">UNICEF Chile, <a href="https://www.unicef.org/chile/media/13176/file/SITAN%202025.pdf">«Análisis de la situación de la niñez y adolescencia en Chile, SITAN 2025»</a>, con datos de la encuesta Casen 2022.</li>
+      <li id="n42"><a href="https://www.latribuna.cl/educacion/2025/02/06/como-se-implementara-la-asignatura-de-lengua-y-cultura-de-pueblos-originarios-en-la-provincia-de-biobio.html">«Cómo se implementará la asignatura de Lengua y Cultura de Pueblos Originarios en la provincia de Biobío»</a>, <i>La Tribuna</i> (2025), con datos del Ministerio de Educación.</li>
       <li id="n43">Nelson, J., Dunn, K. y Paradies, Y., <a href="https://doi.org/10.1111/j.1530-2415.2011.01274.x">«Bystander anti-racism: a review of the literature»</a>, <i>Analyses of Social Issues and Public Policy</i> (2011).</li>
       <li id="n44">Paluck, E., Green, S. y Green, D., <a href="https://doi.org/10.1017/bpp.2018.25">«The contact hypothesis re-evaluated»</a>, <i>Behavioural Public Policy</i> (2018). Revisión de 27 estudios con asignación al azar y medición posterior.</li>
       <li id="n45">Lemmer, G. y Wagner, U., <a href="https://doi.org/10.1002/ejsp.2079">«Can we really reduce ethnic prejudice outside the lab?»</a>, <i>European Journal of Social Psychology</i> (2015). Metaanálisis con 11.371 participantes y 123 comparaciones.</li>
@@ -398,75 +261,10 @@ blockquote footer{font:500 14px/1.45 var(--f-ui); color:var(--gris)}
       <li id="n59"><a href="https://eldesconcierto.cl/2023/02/18/cristina-zarraga-escritora-yagan-nuestro-idioma-sigue-vivo">«Cristina Zárraga, escritora yagán: “Nuestro idioma sigue vivo”»</a>, <i>El Desconcierto</i> (2023). La primera edición es de 2016.</li>
       <li id="n60">Catalonia, <a href="https://www.catalonia.cl/libros/reconfiguraciones-interculturales/">ficha de «(Re)configuraciones interculturales»</a>.</li>
     </ol>
-  </section>
-</div>
+</details></section>
 </main>
 
-
-<style id="guia-css">
-.guia{position:fixed; z-index:20; font-family:var(--f-ui); opacity:0; pointer-events:none; transition:opacity .2s}
-.guia.ver{opacity:1; pointer-events:auto}
-.guia ol{list-style:none; margin:0; padding:0}
-.guia a{display:flex; gap:10px; align-items:baseline; text-decoration:none; color:var(--gris); font:500 14px/1.3 var(--f-ui); padding:7px 0 7px 14px; border-left:3px solid var(--linea)}
-.guia a b{font:400 16px/1 'Anton',Impact,sans-serif; color:inherit; min-width:.8em}
-.guia a:hover{color:var(--negro)}
-.guia a.activo{color:var(--negro); font-weight:700; border-left-color:var(--coral)}
-.guia a.activo b{color:var(--coral)}
-.guia .g-tit{font:italic 400 15px/1.2 var(--f-texto); color:var(--gris); margin:0 0 10px}
-.guia-fila{display:none}
-@media (min-width:1180px){
-  .guia{top:110px; left:max(24px, calc(50% - 340px - 250px)); width:210px; background:var(--crema); padding:16px 16px 12px; border:1px solid var(--linea)}
-}
-@media (max-width:1179px){
-  .guia{top:var(--guia-top,0px); left:0; right:0; background:var(--crema); border-bottom:1px solid var(--linea); box-shadow:0 2px 10px rgba(0,0,0,.06)}
-  .guia .g-tit{display:none}
-  .cab{padding-top:calc(clamp(48px,7vw,96px) + 52px)}
-  .guia-fila{display:flex; align-items:center; gap:4px; padding:0 8px 0 18px; height:52px}
-  .guia-btn{display:flex; align-items:center; gap:10px; flex:1; min-width:0; background:none; border:0; padding:0; font:700 15px/1.2 var(--f-ui); color:var(--negro); text-align:left; cursor:pointer}
-  .guia-btn b{font:400 20px/1 'Anton',Impact,sans-serif; color:var(--coral)}
-  .guia-btn span{overflow:hidden; text-overflow:ellipsis; white-space:nowrap}
-  .guia-btn i{font-style:normal; color:var(--gris); margin-left:auto; transition:transform .2s}
-  .guia.abierta .guia-btn i{transform:rotate(180deg)}
-  .guia-flecha{flex:none; width:40px; height:40px; border:0; background:none; font:700 20px/1 var(--f-ui); color:var(--negro); cursor:pointer}
-  .guia-flecha:disabled{color:var(--linea); cursor:default}
-  .guia ol{display:none; padding:4px 18px 14px}
-  .guia.abierta ol{display:block}
-}
-.parte{scroll-margin-top:72px}
-@media (prefers-reduced-motion:reduce){.guia{transition:none}}
-</style>
-<script>
-(function(){
-  var links=[].slice.call(document.querySelectorAll('.indice ol a'));
-  if(!links.length) return;
-  var items=links.map(function(a,i){return {id:a.getAttribute('href').slice(1), txt:a.textContent, n:i+1}});
-  var nav=document.createElement('nav'); nav.className='guia'; nav.setAttribute('aria-label','Capítulos de este desafío');
-  nav.innerHTML='<div class="guia-fila"><button class="guia-flecha" data-d="-1" aria-label="Capítulo anterior">‹</button><button class="guia-btn" aria-expanded="false"><b></b><span></span><i>▾</i></button><button class="guia-flecha" data-d="1" aria-label="Capítulo siguiente">›</button></div><p class="g-tit">En este desafío</p><ol>'+
-    items.map(function(it){return '<li><a href="#'+it.id+'"><b>'+it.n+'</b>'+it.txt+'</a></li>'}).join('')+'</ol>';
-  document.body.appendChild(nav);
-  var as=[].slice.call(nav.querySelectorAll('ol a')), btn=nav.querySelector('.guia-btn'), actual=0;
-  function ir(i){var el=document.getElementById(items[i].id); if(el) el.scrollIntoView({behavior: matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'}); nav.classList.remove('abierta'); btn.setAttribute('aria-expanded','false');}
-  as.forEach(function(a,i){a.addEventListener('click',function(e){e.preventDefault(); ir(i);})});
-  btn.addEventListener('click',function(){var ab=nav.classList.toggle('abierta'); btn.setAttribute('aria-expanded',ab)});
-  [].forEach.call(nav.querySelectorAll('.guia-flecha'),function(f){f.addEventListener('click',function(){var j=actual+ +f.dataset.d; if(j>=0&&j<items.length) ir(j);})});
-  var indice=document.querySelector('.indice');
-  function marcar(){
-    var y=innerHeight*0.3, k=0;
-    items.forEach(function(it,i){var el=document.getElementById(it.id); if(el && el.getBoundingClientRect().top<=y) k=i;});
-    actual=k;
-    as.forEach(function(a,i){a.classList.toggle('activo',i===k); if(i===k) a.setAttribute('aria-current','true'); else a.removeAttribute('aria-current');});
-    btn.querySelector('b').textContent=items[k].n; btn.querySelector('span').textContent=items[k].txt;
-    var fl=nav.querySelectorAll('.guia-flecha'); fl[0].disabled=k===0; fl[1].disabled=k===items.length-1;
-    var r=indice.getBoundingClientRect(); var notas=document.getElementById('notas');
-    var fin=notas && notas.getBoundingClientRect().top<innerHeight*0.5;
-    var mg=document.querySelector('.migas'); nav.style.setProperty('--guia-top', (mg ? Math.max(0, Math.round(mg.getBoundingClientRect().bottom)) : 0)+'px');
-    var movil=matchMedia('(max-width:1179px)').matches; /* en móvil la barra se ve desde el inicio */
-    nav.classList.toggle('ver', (movil || r.bottom<0) && !fin);
-    if(!nav.classList.contains('ver')) nav.classList.remove('abierta');
-  }
-  addEventListener('scroll',marcar,{passive:true}); addEventListener('resize',marcar); marcar();
-})();
-</script>
+<script src="../js/desafio.js?v=1"></script>
 <script src="../js/datos/areas.js?v=46"></script>
 <script src="../js/menu.js?v=5" data-base="../"></script>
 </body>

@@ -7,273 +7,82 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@500;600;700;800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
-<style>
-:root{--coral:#F0503A; --oscuro:#123F2B; --negro:#151515; --crema:#FBF6EC; --lila:#B8A4F2; --helecho:#70B865; --gris:#5b5750; --coral-txt:#B8321D; --linea:#e4dccb;
-  --f-ui:'Archivo',system-ui,sans-serif; --f-texto:'Source Serif 4',Georgia,serif}
-*{box-sizing:border-box}
-body{margin:0; background:var(--crema); color:var(--negro); font:400 20px/1.65 var(--f-texto); -webkit-font-smoothing:antialiased}
-a{color:inherit}
-.barra{display:flex; align-items:center; justify-content:space-between; padding:18px clamp(20px,4vw,48px); border-bottom:1px solid var(--linea)}
-.marca{font:400 24px/1 'Anton',sans-serif; color:var(--coral); letter-spacing:.02em; text-transform:uppercase; text-decoration:none}
-.nav{display:flex; gap:24px; font:600 15px/1 var(--f-ui)}
-.nav a{text-decoration:none}
-.col{max-width:680px; margin:0 auto; padding:0 22px}
-.cab{padding-top:clamp(48px,7vw,96px); padding-bottom:36px}
-.ruta{font:600 14px/1.4 var(--f-ui); color:var(--gris); margin:0 0 22px}
-.ruta a{text-decoration:none; color:var(--oscuro)}
-h1{font:800 clamp(38px,5.2vw,60px)/1.05 var(--f-ui); letter-spacing:-.025em; margin:0 0 26px; text-wrap:balance}
-.ir{margin:4px 0 14px}
-.ir a{display:inline-flex; align-items:center; gap:18px; padding:10px 10px 10px 24px; background:var(--coral); color:var(--negro); border-radius:999px; text-decoration:none; transition:transform .25s cubic-bezier(.16,1,.3,1), background .2s}
-.ir-txt{display:flex; flex-direction:column; line-height:1.15}
-.ir-txt em{font:italic 400 17px/1.15 var(--f-texto)}
-.ir-txt b{font:800 19px/1.15 var(--f-ui); letter-spacing:-.01em}
-.ir-flecha{display:grid; place-items:center; width:46px; height:46px; border-radius:50%; background:var(--negro); color:#fff; flex:none; transition:transform .25s cubic-bezier(.16,1,.3,1)}
-.ir-flecha svg{width:20px; height:20px; fill:none; stroke:currentColor; stroke-width:2.2; stroke-linecap:round; stroke-linejoin:round}
-.ir a:hover{transform:translateY(-2px); background:#F26A55}
-.ir a:hover .ir-flecha{transform:translateY(3px)}
-.ir a:focus-visible{outline:3px solid var(--negro); outline-offset:3px}
-@media (prefers-reduced-motion:reduce){.ir a,.ir-flecha{transition:none}}
-.entrada{font:400 clamp(21px,2vw,24px)/1.5 var(--f-texto); color:#2b2824; margin:0 0 28px}
-.meta{font:500 14px/1.5 var(--f-ui); color:var(--gris); margin:0; padding-top:18px; border-top:1px solid var(--linea)}
-figure.foto{margin:0 auto 12px; max-width:1100px; padding:0 22px}
-figure.foto img{width:100%; aspect-ratio:16/8; object-fit:cover; display:block}
-figure.foto figcaption{font:500 14px/1.5 var(--f-ui); color:var(--gris); margin-top:10px}
-.indice{margin:56px 0 8px; padding:22px 0; border-top:2px solid var(--negro); border-bottom:1px solid var(--linea); font:600 16px/1.5 var(--f-ui)}
-.indice p{margin:0 0 10px; font:italic 400 18px/1.2 var(--f-texto); color:var(--gris)}
-.indice ol{margin:0; padding-left:22px}
-.indice a{text-decoration:none}
-.indice a:hover{text-decoration:underline}
-section.parte{padding-top:64px}
-h2{font:700 clamp(27px,3vw,34px)/1.15 var(--f-ui); letter-spacing:-.02em; margin:0 0 22px; text-wrap:balance}
-h2:has(.n){display:flex; align-items:center; gap:.42em; font-size:clamp(30px,3.6vw,42px); line-height:1.08}
-h2 .n{flex:none; font:400 1.5em/1 'Anton',Impact,sans-serif; color:var(--coral); letter-spacing:0; padding-right:.36em; border-right:3px solid currentColor}
-h3{font:700 21px/1.3 var(--f-ui); letter-spacing:-.01em; margin:40px 0 10px}
-p{margin:0 0 22px}
-sup a{font:700 12px/1 var(--f-ui); color:var(--coral-txt); text-decoration:none; padding:0 1px}
-.grafico{margin:34px 0 34px; padding:24px 0; border-top:1px solid var(--linea); border-bottom:1px solid var(--linea)}
-.grafico h3{font:700 16px/1.35 var(--f-ui); margin:0 0 18px}
-.barras{display:grid; grid-template-columns:repeat(4,1fr); gap:18px; align-items:end; height:210px}
-.barras div{display:flex; flex-direction:column; justify-content:flex-end; height:calc(100% - 78px)}
-.barras span{display:block; flex:none; background:var(--coral); opacity:.45}
-.barras div:last-child span{opacity:1}
-.barras.tres{grid-template-columns:repeat(3,1fr); max-width:560px}
-.barras.dos{grid-template-columns:repeat(2,1fr); max-width:460px}
-.barras b{font:700 26px/1 var(--f-ui); margin-bottom:8px}
-.barras i{font:500 14px/1.25 var(--f-ui); font-style:normal; color:var(--gris); margin-top:8px; height:2.5em; flex:none}
-.grafico small{display:block; font:500 13px/1.45 var(--f-ui); color:var(--gris); margin-top:16px}
-blockquote{margin:40px 0; padding:0 0 0 24px; border-left:3px solid var(--coral)}
-blockquote p{font:400 italic 24px/1.45 var(--f-texto); margin:0 0 12px}
-blockquote footer{font:500 14px/1.45 var(--f-ui); color:var(--gris)}
-.tuyo{background:var(--oscuro); color:#fff; margin-top:72px; padding:clamp(56px,7vw,88px) 0}
-.tuyo h2 .n{color:var(--helecho)}
-.tuyo p{color:#eef2ee}
-.tuyo blockquote{border-left-color:var(--helecho)}
-.tuyo blockquote p{color:#fff}
-.tuyo blockquote footer{color:#fff}
-.tuyo sup a{color:var(--helecho)}
-.preguntas{list-style:none; margin:40px 0 0; padding:0; border-top:1px solid rgba(255,255,255,.2)}
-.preguntas li{font:600 clamp(22px,2.4vw,27px)/1.35 var(--f-ui); letter-spacing:-.01em; padding:22px 0; border-bottom:1px solid rgba(255,255,255,.2)}
-.circulos{margin-top:8px}
-.circulos{position:relative}
-.circulos{--col:64px}
-.circulo{position:relative; display:grid; grid-template-columns:var(--col) 1fr; column-gap:22px; padding:0 0 40px}
-.circulo>*{grid-column:2}
-.circulo::before{content:""; grid-column:1; grid-row:1 / span 9; justify-self:center; align-self:start; margin-top:2px; width:var(--d,16px); height:var(--d,16px); border-radius:50%; border:2px solid var(--coral); background:var(--crema); position:relative; z-index:1}
-.circulo:not(:last-child)::after{content:""; position:absolute; left:calc(var(--col) / 2 - 1px); top:calc(var(--d,16px) + 4px); bottom:0; width:2px; background:var(--linea)}
-.circulo:nth-child(1){--d:14px}.circulo:nth-child(2){--d:22px}.circulo:nth-child(3){--d:30px}.circulo:nth-child(4){--d:38px}.circulo:nth-child(5){--d:46px}.circulo:nth-child(6){--d:54px}.circulo:nth-child(n+7){--d:60px}
-.circulo:last-child::before{background:var(--coral)}
-@media (max-width:600px){.circulos{--col:40px}.circulo{column-gap:12px}.circulo:nth-child(n+4){--d:34px}}
-.circulo .donde{font:italic 400 18px/1.2 var(--f-texto); color:var(--coral-txt); margin:0 0 6px}
-.circulo h3{margin:0 0 10px; font-size:24px}
-.circulo p:last-child{margin-bottom:0}
-.org{display:flex; gap:10px; flex-wrap:wrap; margin-top:16px}
-.org a{font:600 15px/1 var(--f-ui); border:1.5px solid var(--negro); border-radius:999px; padding:10px 16px; text-decoration:none}
-.nosabe{background:#f3ecdd; padding:30px 28px; margin-top:28px}
-.nosabe p:last-child{margin:0}
-.profundizar{margin-top:72px}
-.profundizar h3.sub{font:italic 400 22px/1.2 var(--f-texto); color:var(--negro); margin:44px 0 4px; padding-bottom:10px; border-bottom:1px solid var(--linea)}
-.recurso{padding:24px 0; border-bottom:1px solid var(--linea)}
-.recurso:first-of-type{border-top:2px solid var(--negro)}
-.recurso .tipo{font:600 14px/1.4 var(--f-ui); color:var(--gris); margin:0 0 6px}
-.recurso h3{font:700 20px/1.3 var(--f-ui); letter-spacing:-.01em; margin:0 0 4px}
-.recurso h3 a{text-decoration:none} .recurso h3 a:hover{text-decoration:underline}
-.recurso .autor{font:500 15px/1.4 var(--f-ui); margin:0 0 10px}
-.recurso p.r{font-size:18px; margin:0}
-.orgs{margin-top:20px; display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px}
-.orgs a{display:flex; flex-direction:column; gap:12px; padding:22px 22px 20px; background:#fff; border:1px solid var(--linea); border-top:3px solid var(--oscuro); text-decoration:none; color:inherit; transition:border-color .2s}
-.orgs img{width:48px; height:48px; border-radius:50%; background:#fff; border:1px solid var(--linea); padding:9px; flex:none}
-.orgs a>div{display:flex; flex-direction:column; flex:1}
-.orgs h3{font:700 19px/1.25 var(--f-ui); margin:0 0 6px}
-.orgs p{font-size:17px; line-height:1.45; margin:0 0 14px; flex:1}
-.orgs span{font:600 14px/1 var(--f-ui); color:var(--coral-txt)}
-.orgs a:hover{border-top-color:var(--coral)}
-.orgs a:hover h4{text-decoration:underline}
-.orgs a:focus-visible{outline:3px solid var(--coral); outline-offset:2px}
-@media (max-width:560px){.orgs{grid-template-columns:1fr}}
-.buscar-orgs{display:flex; align-items:center; justify-content:space-between; gap:18px; margin-top:16px; padding:22px 24px; background:var(--oscuro); color:#fff; text-decoration:none}
-.buscar-orgs b{display:block; font:700 20px/1.25 var(--f-ui); margin-bottom:4px}
-.buscar-orgs span{display:block; font:500 16px/1.4 var(--f-ui); color:#d9e6dc}
-.buscar-orgs i{font:700 26px/1 var(--f-ui); font-style:normal; flex:none}
-.buscar-orgs:hover b{text-decoration:underline}
-.buscar-orgs:focus-visible{outline:3px solid var(--coral); outline-offset:2px}
-
-.video{position:relative; aspect-ratio:16/9; background:#000; margin:0 0 16px}
-.video iframe{position:absolute; inset:0; width:100%; height:100%; border:0}
-.recurso.lectura{display:flex; gap:20px; align-items:flex-start}
-.mini{flex:none; width:120px; height:90px; object-fit:cover; border:1px solid var(--linea); background:#fff; display:block}
-.mini.tipo-txt{display:flex; flex-direction:column; justify-content:space-between; padding:10px; font:700 13px/1.2 var(--f-ui); color:#fff; text-decoration:none}
-.mini.tipo-txt small{font:600 11px/1.2 var(--f-ui); opacity:.85}
-@media (max-width:640px){.mini{width:88px; height:68px}}
-.ayuda{font:500 16px/1.5 var(--f-ui); border-top:2px solid var(--negro); padding-top:20px; margin-top:64px}
-.ayuda b{font-weight:700}
-.ayuda p{margin:0 0 8px}
-.notas{font:400 15px/1.55 var(--f-ui); color:#3a3631; margin-top:56px; padding:28px 0 96px; border-top:1px solid var(--linea)}
-.notas h2{font-size:20px; margin-bottom:16px}
-.notas ol{padding-left:22px; margin:0}
-.notas li{margin-bottom:8px}
-@media (max-width:640px){body{font-size:18px} .nav{gap:16px; font-size:14px} .nav .nb{display:none} .barra{flex-wrap:wrap; row-gap:12px} .nav{width:100%; justify-content:space-between} figure.foto{padding:0} figure.foto figcaption{padding:0 22px} .barras{height:180px; margin-bottom:40px}}
-
-.relacionados{margin:56px 0 0; padding:22px 0 18px; border-top:2px solid var(--negro)}
-.relacionados+.indice{margin-top:28px}
-.relacionados p{margin:0 0 10px; font:italic 400 18px/1.2 var(--f-texto); color:var(--gris)}
-.relacionados ul{list-style:none; margin:0; padding:0; columns:2; column-gap:28px}
-.relacionados li{font:600 16px/1.35 var(--f-ui); padding:5px 0; break-inside:avoid}
-.relacionados a{text-decoration:none}
-.relacionados a:hover{text-decoration:underline}
-.relacionados small{font:500 13px/1 var(--f-ui); color:var(--gris)}
-@media (max-width:560px){.relacionados ul{columns:1}}
-.migas{position:sticky; top:0; z-index:40; background:rgba(251,246,236,.95); -webkit-backdrop-filter:blur(10px); backdrop-filter:blur(10px); border-bottom:1px solid var(--linea); padding:11px clamp(20px,4vw,48px)}
-.migas ol{list-style:none; margin:0; padding:0; display:flex; align-items:center; gap:8px; font:600 14px/1.3 var(--f-ui); color:var(--gris); white-space:nowrap; overflow:hidden}
-.migas li{display:flex; align-items:center; gap:8px; min-width:0}
-.migas li:not([aria-current]){flex:none}
-.migas li+li::before{content:"›"; color:var(--coral); font-weight:700}
-.migas a{color:var(--gris); text-decoration:none}
-.migas a:hover{color:var(--negro); text-decoration:underline; text-underline-offset:3px}
-.migas [aria-current]{color:var(--negro); overflow:hidden; text-overflow:ellipsis}
-.migas [aria-current] span{overflow:hidden; text-overflow:ellipsis}
-.circulo{scroll-margin-top:64px}
-.nav a{white-space:nowrap}
-@media (max-width:760px){.nav{overflow-x:auto; scrollbar-width:none; gap:18px}.nav::-webkit-scrollbar{display:none}}
-.puerta{margin:30px 0 34px; padding:20px 22px; background:#f3ecdd; border-left:4px solid var(--coral)}
-.puerta p{font:500 17px/1.5 var(--f-ui); margin:0 0 10px}
-.puerta a{font:700 16px/1.3 var(--f-ui); color:var(--coral-txt); text-underline-offset:3px}
-.puerta a i{font-style:normal}
-.puerta a:hover{color:var(--negro)}
-.puerta a[data-prep] i::after{content:"  En preparación"; font:500 13px/1 var(--f-ui); color:var(--gris)}
-</style>
+<link rel="stylesheet" href="../css/desafio.css?v=4">
 </head>
 <body>
 <header class="barra"><a class="marca" href="../#/">Minga Social</a><nav class="nav"><a href="../#/temas">Causas</a><a href="../que-puedo-hacer.html">¿Qué puedo hacer?</a><a href="../#/noticias">Noticias</a><a href="../organizaciones.html">Organizaciones</a><a href="../#/minga">¿Qué es una minga?</a><a class="nb" href="../#/buscar">Buscar</a></nav></header>
-<nav class="migas" aria-label="Estás en"><ol><li><a href="../#/temas">Causas</a></li><li><a href="../#/area/seguridad">Seguridad</a></li><li aria-current="page"><span>Reinserción</span></li></ol></nav>
-<main>
-<div class="col cab">
-  <h1>Reinserción</h1>
-  <p class="entrada">La primera vez que salió de la cárcel, Khristian buscó trabajo. No lo consiguió por sus antecedentes, siguió delinquiendo y volvió a caer preso. Entre 2025 y 2030, unas 30 mil personas saldrán de las cárceles de Chile. De quienes salieron en 2016, cuatro de cada diez volvieron a ser condenados antes de dos años, y la mayoría de ellos durante el primero.</p>
-  <p class="entrada">Volver a empezar resulta más fácil cuando alguien espera afuera. Una revisión de 16 estudios encontró que quienes recibieron visitas en la cárcel reinciden un 26% menos. No tiene que ser alguien de la familia. Puede ser una profesora jubilada que enseña a leer, un grupo de la parroquia que va todas las semanas o el dueño de un taller que ofrece una entrevista. A Khristian un sacerdote le había dicho «Búscame». Al salir por segunda vez, lo buscó, y él lo ayudó a encontrar trabajo. ¿Qué sabes hacer tú que otra persona podría aprender?</p>
-  <p class="ir"><a href="#p3"><span class="ir-txt"><em>Esto me importa.</em><b>¿Qué puedo hacer?</b></span><span class="ir-flecha" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 5v14M6 13l6 6 6-6"/></svg></span></a></p>
+
+<main class="dos-puertas" data-color="coral">
+<div class="poster"><img src="https://images.unsplash.com/photo-1679797850019-3d0d8659a695?w=1800&q=72&auto=format&fit=crop" style="object-position:50% 45%" alt="Un hombre de barba trabaja una tabla de madera con las manos">
+  <div class="w">
+    <nav class="migas" aria-label="Estás en"><ol><li><a href="../#/temas">Causas</a></li><li><a href="../#/area/seguridad">Seguridad</a></li><li aria-current="page"><span>Reinserción</span></li></ol></nav>
+    <h1>Reinserción</h1>
+  </div>
 </div>
-<figure class="foto"><img src="https://images.unsplash.com/photo-1679797850019-3d0d8659a695?w=1800&q=72&auto=format&fit=crop" style="object-position:50% 45%" alt="Un hombre de barba trabaja una tabla de madera con las manos"><figcaption>Unas 30 mil personas saldrán de las cárceles de Chile entre 2025 y 2030. Muchas buscan un oficio y a alguien que les abra una puerta.</figcaption></figure>
-<div class="col">
-  <nav class="relacionados" aria-label="Desafíos relacionados"><p>Desafíos relacionados</p><ul><li><a href="empleo.html">Capacitación y empleo</a></li><li><a href="riesgos-adolescencia.html">Riesgos en la adolescencia</a></li><li><a href="proteccion-infancia.html">Protección de la infancia</a></li><li><a href="adicciones.html">Adicciones</a></li><li><a href="nivelacion.html">Nivelación de estudios</a></li><li><a href="violencia.html">Violencia y apoyo a víctimas</a></li></ul></nav>
-  <nav class="indice" aria-label="En este desafío"><p>En este desafío</p><ol>
-    <li><a href="#p1">Lo que está pasando</a></li>
-    <li><a href="#p2">Por qué también es asunto tuyo</a></li>
-    <li><a href="#p3">Cómo hacerse cargo</a></li>
-    <li><a href="#p7">Organizaciones que trabajan en esto</a></li>
-    <li><a href="#p4">Lo que muestra la evidencia</a></li>
-    <li><a href="#p5">Lo que todavía no sabemos</a></li>
-    <li><a href="#p6">Para profundizar</a></li>
-  </ol></nav>
-  <section class="parte" id="p1">
-    <h2><span class="n">1</span>Lo que está pasando</h2>
-    <p>Un día la condena se cumple y la puerta se abre. Quien sale necesita dónde dormir esa noche, un documento al día y algo que hacer el lunes. A veces lo espera su mamá. A veces no hay nadie. Lo que pase en los meses siguientes importa mucho para esa persona y su familia, y también para el barrio, porque cada delito que no se repite es una víctima menos.</p>
-    <aside class="puerta"><p>Quien sufrió un delito también necesita que alguien lo escuche y lo acompañe a pedir ayuda.</p><a href="violencia.html" data-desafio="violencia">Ver Violencia y apoyo a víctimas <i aria-hidden="true">›</i></a></aside>
 
-    <h3>Personas que salen de la cárcel</h3>
-    <p>A fines de 2025 había 62.323 personas presas en Chile, con unas 42 mil plazas.<sup><a href="#n1">1</a></sup> Son 329 por cada 100 mil habitantes. En 2020 eran 215.<sup><a href="#n2">2</a></sup> Entre 2025 y 2030, unas 30 mil van a salir.<sup><a href="#n3">3</a></sup> Uno de cada cuatro presos viene de solo diez comunas, entre ellas Antofagasta, Santiago, Puente Alto y Arica.<sup><a href="#n4">4</a></sup> Ahí van a volver cuando cumplan su condena.</p>
-    <p>La mitad tiene entre 25 y 39 años.<sup><a href="#n5">5</a></sup> Más de la mitad no había terminado el colegio al entrar.<sup><a href="#n5">5</a></sup> Un estudio de la Fundación Paz Ciudadana encontró que la mayoría venía de hogares de bajos ingresos y que cuatro de cada diez habían pasado de niños por un centro de menores.<sup><a href="#n6">6</a></sup></p>
-    <p>Gendarmería siguió durante dos años a 16.640 personas que terminaron su condena en 2016. El 42,9% volvió a ser condenado.<sup><a href="#n7">7</a></sup> De ellos, tres de cada cuatro lo fueron en el primer año.<sup><a href="#n8">8</a></sup> Dicho de otra forma, más de la mitad no volvió a tener una condena en ese tiempo. En Noruega reincide el 16%, y en España, cerca del 20%, aunque cada país lo mide a su manera.<sup><a href="#n9">9</a></sup></p>
-    <p>También importa cómo se sale. De quienes cumplieron toda la condena encerrados, reincidió el 47,4%. De quienes salieron con libertad condicional, el 20,8%.<sup><a href="#n10">10</a></sup> Ese beneficio se da a quienes muestran buena conducta, así que los dos grupos no partían igual. Aun así, un regreso gradual permite ordenar la casa, el trabajo y los papeles con alguien que orienta.</p>
-    <p>Los problemas empiezan pronto. La Universidad Católica acompañó durante un año a más de 200 mujeres que salieron de cárceles de Santiago. En la primera semana, el 16% ya había cometido un delito.<sup><a href="#n11">11</a></sup> La mitad vivía en la casa de un familiar, y a una de cada ocho le costaba conseguir comida o un lugar donde estar.<sup><a href="#n12">12</a></sup> En la segunda mitad del año, cuatro de cada diez no tuvieron contacto con ninguna institución, como un consultorio, un municipio o una fundación.<sup><a href="#n13">13</a></sup></p>
-    <p>La inestabilidad se nota en los datos. De quienes vivieron todo el año en un mismo lugar, el 32% volvió a delinquir. De quienes pasaron por tres o más, el 63%.<sup><a href="#n14">14</a></sup> El consumo de drogas pesa todavía más. Entre las mujeres con dependencia al final del año, ocho de cada diez habían cometido algún delito. Entre las que no tenían ese problema, tres de cada diez.<sup><a href="#n15">15</a></sup></p>
-    <aside class="puerta"><p>Dejar una droga toma tiempo y recaídas. La compañía de alguien cercano ayuda a seguir en el tratamiento.</p><a href="adicciones.html" data-desafio="adicciones">Ver Adicciones <i aria-hidden="true">›</i></a></aside>
-    <p>Hay historias que terminan bien. Jeannette Zurita pasó diez años en la cárcel de mujeres de Santiago, y participó en un programa de la pastoral carcelaria. En los últimos cuatro estudió Estética. Cuando contó su historia trabajaba en un spa, tenía casa propia y se preparaba para acompañar a su hijo a la universidad.<sup><a href="#n16">16</a></sup></p>
-
-    <h3>Adolescentes que cumplen una condena</h3>
-    <p>La ley chilena tiene un sistema aparte para quienes cometen un delito entre los 14 y los 17 años.<sup><a href="#n17">17</a></sup> En 2026 había 6.734 adolescentes y jóvenes en el Servicio Nacional de Reinserción Social Juvenil.<sup><a href="#n18">18</a></sup> Casi el 80% cumple en libertad, con un equipo que lo sigue. El resto está en un centro cerrado o semicerrado.<sup><a href="#n18">18</a></sup> La mitad ya había cumplido 18 años.<sup><a href="#n19">19</a></sup> Algo menos de la mitad estudiaba. Entre los demás hay quienes ya terminaron el colegio o trabajan.<sup><a href="#n20">20</a></sup></p>
-    <p>Hay una buena noticia. De los jóvenes que terminaron su sanción en 2009, la mitad tuvo una nueva condena en dos años. De los que terminaron en 2019, tres de cada diez.<sup><a href="#n21">21</a></sup> El informe no explica la causa. En el grupo de 2020 la cifra bajó a 25,6%, pero se midió durante la pandemia y hay que leerla con cuidado.</p>
-    <div class="grafico" role="img" aria-label="Jóvenes con una nueva condena dos años después de terminar su sanción, Chile, según el año en que la terminaron. 2009, 52,1%. 2015, 46,4%. 2019, 31,6%.">
-      <h3>Jóvenes con una nueva condena a los dos años, según el año en que terminaron su sanción</h3>
-      <div class="barras"><div><b>52,1%</b><span style="height:100%"></span><i>2009</i></div><div><b>46,4%</b><span style="height:89%"></span><i>2015</i></div><div><b>31,6%</b><span style="height:61%"></span><i>2019</i></div></div>
-      <small>Sename, seguimiento de los jóvenes que egresaron de una sanción entre 2009 y 2020.<sup><a href="#n21">21</a></sup></small>
+<div class="w trio">
+  <div class="resumen">
+    <p class="entrada">La primera vez que salió de la cárcel, Khristian buscó trabajo. No lo consiguió por sus antecedentes, siguió delinquiendo y volvió a caer preso. Entre 2025 y 2030, unas 30 mil personas saldrán de las cárceles de Chile. De quienes salieron en 2016, cuatro de cada diez volvieron a ser condenados antes de dos años, y la mayoría de ellos durante el primero.</p>
+    <p class="entrada">Volver a empezar resulta más fácil cuando alguien espera afuera. Una revisión de 16 estudios encontró que quienes recibieron visitas en la cárcel reinciden un 26% menos. No tiene que ser alguien de la familia. Puede ser una profesora jubilada que enseña a leer, un grupo de la parroquia que va todas las semanas o el dueño de un taller que ofrece una entrevista. A Khristian un sacerdote le había dicho «Búscame». Al salir por segunda vez, lo buscó, y él lo ayudó a encontrar trabajo. ¿Qué sabes hacer tú que otra persona podría aprender?</p>
+    <p class="ir"><a href="#p3"><span class="ir-txt"><em>Esto me importa.</em><b>¿Qué puedo hacer?</b></span><span class="ir-flecha" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 5v14M6 13l6 6 6-6"/></svg></span></a></p>
+  </div>
+  <section class="parte tuyo" id="p2">
+    <h2>Por qué también es asunto tuyo</h2>
+    <div class="col">
+    <p>Quizás te robaron alguna vez y todavía miras hacia atrás al abrir la reja. Es comprensible que cueste pensar en quien estuvo al otro lado. Pero esa persona va a volver, y va a tomar la misma micro, a hacer la fila en el mismo consultorio y a pedir trabajo en la misma ciudad que tú. Puede que su hija se siente en la sala al lado de la tuya. Lo que encuentre al llegar también lo decidimos los demás: en la mirada de un vecino, en la respuesta a un currículum, en si alguien le enseña a un muchacho a soldar o lo da por perdido. Tú no tienes que olvidar el daño ni confiar a ciegas. Puedes pedir que se cumpla lo acordado y, al mismo tiempo, dejar un espacio para quien quiere hacer las cosas de otra manera. Un barrio tranquilo se construye también con los que regresan.</p>
     </div>
-    <p>Los más chicos son los que más reinciden. Entre quienes tenían 14 o 15 años, el 58,1% tuvo una nueva condena en dos años. Entre los de 20 o más, el 20,8%.<sup><a href="#n22">22</a></sup> A esa edad, un adulto que no se va puede marcar una diferencia. Después de la sanción, el joven puede recibir un acompañamiento voluntario del servicio público.<sup><a href="#n23">23</a></sup></p>
-    <aside class="puerta"><p>Antes de una condena suele haber señales: faltar a clases o empezar a consumir drogas.</p><a href="riesgos-adolescencia.html" data-desafio="riesgos-adolescencia">Ver Riesgos en la adolescencia <i aria-hidden="true">›</i></a></aside>
-
-    <h3>Trabajo para volver a empezar</h3>
-    <p>En el estudio con mujeres de Santiago, casi siete de cada diez trabajaron en algún momento del año. Muchas lo hicieron por cuenta propia, en algo inestable.<sup><a href="#n24">24</a></sup> La mitad buscó empleo. A la mitad de ellas las rechazaron diciéndoles que era por sus antecedentes.<sup><a href="#n25">25</a></sup></p>
-    <p>Quien sale sin trabajo ni compañía parte con más desventaja. De las que nunca trabajaron ese año, ocho de cada diez volvieron a delinquir. De las que tuvieron un empleo pagado, menos de tres.<sup><a href="#n26">26</a></sup> Los autores advierten que esto muestra una relación y no prueba la causa. Quien consume drogas, por ejemplo, encuentra menos trabajo y también reincide más. Un empleo precario, agregan, ayuda poco a la larga.<sup><a href="#n27">27</a></sup> Muchas partían desde atrás: casi nueve de cada diez mujeres presas entraron a la cárcel sin un oficio calificado.<sup><a href="#n28">28</a></sup></p>
-    <div class="grafico" role="img" aria-label="Mujeres que volvieron a delinquir en el año posterior a salir de la cárcel, Santiago, según si trabajaron. Nunca trabajó, 80%. Solo por cuenta propia, 35%. Con empleo pagado, 28%.">
-      <h3>Mujeres que volvieron a delinquir en el año que siguió a su salida, según si trabajaron</h3>
-      <div class="barras"><div><b>80%</b><span style="height:100%"></span><i>Sin trabajo</i></div><div><b>35%</b><span style="height:44%"></span><i>Independiente</i></div><div><b>28%</b><span style="height:35%"></span><i>Empleo</i></div></div>
-      <small>Centro de Estudios Justicia y Sociedad UC, 200 mujeres entrevistadas a los doce meses. Delitos que ellas mismas contaron.<sup><a href="#n26">26</a></sup></small>
-    </div>
-    <p>Khristian Briones lo vivió. «Quería cambiar y buscar trabajo, pero no conseguí por tener antecedentes», cuenta. Tuvo recaídas y se rehabilitó. Cuando dio su testimonio, a los 48 años, llevaba quince sin delinquir y dirigía Aguas Dimas, una empresa de agua purificada que contrata a personas que estuvieron presas.<sup><a href="#n29">29</a></sup></p>
-    <p>Los antecedentes se pueden eliminar. Para eso hay que haber cumplido la condena, saber un oficio y firmar durante dos años, o cinco si hubo más de una condena.<sup><a href="#n30">30</a></sup> La Dirección del Trabajo aclara que, por regla general, una empresa no puede exigir el certificado para contratar, salvo que el cargo lo haga indispensable.<sup><a href="#n31">31</a></sup></p>
-    <aside class="puerta"><p>Encontrar un empleo, y conservarlo los primeros meses, es más fácil con alguien que orienta.</p><a href="empleo.html" data-desafio="empleo">Ver Capacitación y empleo <i aria-hidden="true">›</i></a></aside>
-
-    <h3>Hijos de personas presas</h3>
-    <p>Se estima que unos 72 mil niños tienen a su mamá, a su papá o a otro adulto importante en la cárcel. Los identificados son 27.789.<sup><a href="#n32">32</a></sup> De las 5.050 mujeres presas a fines de 2025, más de ocho de cada diez eran madres. En 2021 las presas eran 2.824.<sup><a href="#n33">33</a></sup></p>
-    <p>Para un niño, esa ausencia trae preguntas que nadie sabe responder. También cambia la casa: quién lo cuida, quién lo lleva al colegio, cuánto alcanza para comer. Una revisión de 40 estudios encontró en estos niños un poco más de problemas de conducta. No encontró más dificultades de salud mental ni peores notas en los trabajos más rigurosos.<sup><a href="#n34">34</a></sup> Es una diferencia pequeña, y no decide el futuro de un niño.</p>
-    <p>Los hijos también son un motivo para cambiar. En el estudio de Santiago, un tercio de las mujeres contó que se detuvo antes de cometer un delito por su pareja, su familia o sus hijos.<sup><a href="#n35">35</a></sup> A los doce meses, la mitad de las madres vivía con al menos uno de ellos.<sup><a href="#n36">36</a></sup> Volver a esa rutina, después de meses o años, también se aprende.</p>
-    <aside class="puerta"><p>Cuando un adulto cae preso, un niño puede quedar con sus abuelos o cambiar de casa y de comuna.</p><a href="proteccion-infancia.html" data-desafio="proteccion-infancia">Ver Protección de la infancia <i aria-hidden="true">›</i></a></aside>
   </section>
 </div>
-<section class="parte tuyo" id="p2">
-  <div class="col">
-    <h2><span class="n">2</span>Por qué también es asunto tuyo</h2>
-    <p>Quizás te robaron alguna vez y todavía miras hacia atrás al abrir la reja. Es comprensible que cueste pensar en quien estuvo al otro lado. Pero esa persona va a volver, y va a tomar la misma micro, a hacer la fila en el mismo consultorio y a pedir trabajo en la misma ciudad que tú. Puede que su hija se siente en la sala al lado de la tuya. Lo que encuentre al llegar también lo decidimos los demás: en la mirada de un vecino, en la respuesta a un currículum, en si alguien le enseña a un muchacho a soldar o lo da por perdido. Tú no tienes que olvidar el daño ni confiar a ciegas. Puedes pedir que se cumpla lo acordado y, al mismo tiempo, dejar un espacio para quien quiere hacer las cosas de otra manera. Un barrio tranquilo se construye también con los que regresan.</p>
-  </div>
-</section>
-<div class="col">
-  <section class="parte" id="p3">
-    <h2><span class="n">3</span>Cómo hacerse cargo</h2>
-    <p>Son tres acciones, y todas se hacen de la mano de un equipo que conoce el tema. La primera pide unas horas y saber escuchar. La segunda, enseñar algo que ya sabes. La tercera es para quien puede ofrecer un puesto de trabajo.</p>
+
+<nav class="puertas w" aria-label="Las dos partes de este desafío">
+  <a href="#p3"><b>Lo que puedes hacer tú</b><span>Tres acciones y las organizaciones que ya trabajan en esto. 4 minutos de lectura.</span></a>
+  <a href="#p1"><b>El desafío en profundidad</b><span>Lo que está pasando, la evidencia y dónde seguir leyendo. 10 minutos de lectura.</span></a>
+</nav>
+
+<div id="parte1">
+  <section class="parte w" id="p3">
+    <div class="cabeza"><h2>Cómo hacerse cargo</h2><div><p>Son tres acciones, y todas se hacen de la mano de un equipo que conoce el tema. La primera pide unas horas y saber escuchar. La segunda, enseñar algo que ya sabes. La tercera es para quien puede ofrecer un puesto de trabajo.</p></div></div>
     <div class="circulos">
       <div class="circulo" id="hacer-1">
         <p class="donde">Unas horas a la semana o al mes, durante un año</p>
         <h3>Ser voluntario en un programa que visita y acompaña a personas privadas de libertad</h3>
-        <p>Menos de la mitad de los presos en Chile recibe visitas, según un trabajo de la Fundación Paz Ciudadana.<sup><a href="#n37">37</a></sup> Un estudio en Minnesota siguió a 836 personas que salieron de la cárcel. Quienes habían recibido visitas de voluntarios, mentores o religiosos, reincidieron menos, y más aún si casi no tenían otras.<sup><a href="#n38">38</a></sup> No fue un experimento, así que parte de la diferencia puede deberse a quiénes aceptan esas visitas.</p>
-        <p><b>Elige con quién ir.</b> La Fundación Mujer Levántate recibe voluntarios en Santiago, Valparaíso y Concepción. Acompaña a mujeres adentro y durante un año después de salir.<sup><a href="#n39">39</a></sup></p>
-        <p><b>Pregunta en tu iglesia.</b> La Pastoral Carcelaria trabaja en todo el país.<sup><a href="#n40">40</a></sup> En Temuco, sus voluntarios van los lunes y los viernes a la cárcel de hombres y a la de mujeres.<sup><a href="#n41">41</a></sup></p>
+        <p>Menos de la mitad de los presos en Chile recibe visitas, según un trabajo de la Fundación Paz Ciudadana.<sup><a href="#n1">1</a></sup> Un estudio en Minnesota siguió a 836 personas que salieron de la cárcel. Quienes habían recibido visitas de voluntarios, mentores o religiosos, reincidieron menos, y más aún si casi no tenían otras.<sup><a href="#n2">2</a></sup> No fue un experimento, así que parte de la diferencia puede deberse a quiénes aceptan esas visitas.</p>
+        <details><summary>Cómo hacerlo, paso a paso</summary>
+        <p><b>Elige con quién ir.</b> La Fundación Mujer Levántate recibe voluntarios en Santiago, Valparaíso y Concepción. Acompaña a mujeres adentro y durante un año después de salir.<sup><a href="#n3">3</a></sup></p>
+        <p><b>Pregunta en tu iglesia.</b> La Pastoral Carcelaria trabaja en todo el país.<sup><a href="#n4">4</a></sup> En Temuco, sus voluntarios van los lunes y los viernes a la cárcel de hombres y a la de mujeres.<sup><a href="#n5">5</a></sup></p>
         <p><b>Comprométete con un plazo.</b> Quien está preso cuenta los días. Es mejor ir una vez al mes todo el año que cuatro veces en marzo.</p>
         <p><b>Escucha más de lo que aconsejas.</b> No preguntes por el delito. Habla de la semana, de los hijos, de lo que quiere hacer al salir.</p>
         <p><b>Respeta las reglas del recinto.</b> No lleves encargos ni recados, no prestes dinero y no des tu dirección. Si algo te incomoda, cuéntaselo al equipo.</p>
+        </details>
       </div>
       <div class="circulo" id="hacer-2">
         <p class="donde">Una clase o un taller, durante algunos meses</p>
         <h3>Ser voluntario en un programa de educación o capacitación dentro de la cárcel</h3>
-        <p>Una revisión de 57 estudios encontró que quienes estudiaron en la cárcel tenían un 28% menos de probabilidad de reincidir, al mirar solo los trabajos más rigurosos.<sup><a href="#n42">42</a></sup> En Chile se ve algo parecido: reincidió el 38,2% de quienes nivelaron estudios y el 45,8% de quienes no.<sup><a href="#n43">43</a></sup> Ese dato chileno es una comparación simple, porque puede que se inscriban los más motivados.</p>
-        <p><b>Si estudias o trabajas en una universidad o un instituto.</b> Las bibliotecas de las cárceles buscan voluntarios para talleres de lectura y de computación en Antofagasta, Santiago y Temuco.<sup><a href="#n44">44</a></sup></p>
-        <p><b>Si sabes hacer algo con las manos.</b> La Corporación Abriendo Puertas busca voluntarios para talleres de manualidades y de alimentación saludable en la cárcel de mujeres de Santiago.<sup><a href="#n45">45</a></sup> También puedes ofrecer un oficio a otra fundación de la lista de más abajo. Es mejor un taller corto que se cumple que un curso largo que se corta.</p>
+        <p>Una revisión de 57 estudios encontró que quienes estudiaron en la cárcel tenían un 28% menos de probabilidad de reincidir, al mirar solo los trabajos más rigurosos.<sup><a href="#n6">6</a></sup> En Chile se ve algo parecido: reincidió el 38,2% de quienes nivelaron estudios y el 45,8% de quienes no.<sup><a href="#n7">7</a></sup> Ese dato chileno es una comparación simple, porque puede que se inscriban los más motivados.</p>
+        <details><summary>Cómo hacerlo, paso a paso</summary>
+        <p><b>Si estudias o trabajas en una universidad o un instituto.</b> Las bibliotecas de las cárceles buscan voluntarios para talleres de lectura y de computación en Antofagasta, Santiago y Temuco.<sup><a href="#n8">8</a></sup></p>
+        <p><b>Si sabes hacer algo con las manos.</b> La Corporación Abriendo Puertas busca voluntarios para talleres de manualidades y de alimentación saludable en la cárcel de mujeres de Santiago.<sup><a href="#n9">9</a></sup> También puedes ofrecer un oficio a otra fundación de la lista de más abajo. Es mejor un taller corto que se cumple que un curso largo que se corta.</p>
         <p><b>Prepara la clase para adultos.</b> Parte por lo que ya saben hacer. A quien le cuesta leer no se lo pidas en voz alta delante de todos.</p>
-        <p><b>Si no puedes ir.</b> Cualquier persona puede regalar libros a esas 82 bibliotecas. Primero revisa cuáles reciben.<sup><a href="#n46">46</a></sup></p>
+        <p><b>Si no puedes ir.</b> Cualquier persona puede regalar libros a esas 82 bibliotecas. Primero revisa cuáles reciben.<sup><a href="#n10">10</a></sup></p>
+        </details>
       </div>
       <div class="circulo" id="hacer-3">
         <p class="donde">En tu empresa, tu local o tu taller</p>
         <h3>Dar trabajo a quien salió de la cárcel, a través de un programa que lo acompaña</h3>
-        <p>Un puesto con acompañamiento puede cambiar el resultado. En un piloto chileno, un grupo de mujeres recibió capacitación, ayuda para trabajar o emprender y seguimiento al salir. A los dos años, el 13,1% tenía una nueva condena. Entre mujeres parecidas que no participaron fue el 26,7%.<sup><a href="#n47">47</a></sup> El grupo era pequeño y no se eligió al azar, por eso el propio BID pide cautela.<sup><a href="#n48">48</a></sup></p>
-        <p><b>Parte por una red.</b> Juntos por la Reinserción reúne a 50 organizaciones y orienta a las empresas que quieren contratar.<sup><a href="#n49">49</a></sup> Una persona natural también puede ofrecer trabajo, con un formulario en el sitio de Gendarmería.<sup><a href="#n50">50</a></sup></p>
+        <p>Un puesto con acompañamiento puede cambiar el resultado. En un piloto chileno, un grupo de mujeres recibió capacitación, ayuda para trabajar o emprender y seguimiento al salir. A los dos años, el 13,1% tenía una nueva condena. Entre mujeres parecidas que no participaron fue el 26,7%.<sup><a href="#n11">11</a></sup> El grupo era pequeño y no se eligió al azar, por eso el propio BID pide cautela.<sup><a href="#n12">12</a></sup></p>
+        <details><summary>Cómo hacerlo, paso a paso</summary>
+        <p><b>Parte por una red.</b> Juntos por la Reinserción reúne a 50 organizaciones y orienta a las empresas que quieren contratar.<sup><a href="#n13">13</a></sup> Una persona natural también puede ofrecer trabajo, con un formulario en el sitio de Gendarmería.<sup><a href="#n14">14</a></sup></p>
         <p><b>Conversa antes de contratar.</b> Pregunta qué sabe hacer, qué horario necesita y qué trámites o firmas tiene pendientes. Acuerden con la fundación a quién llamar si falta un día.</p>
         <p><b>Asigna a un compañero.</b> Alguien que le muestre el lugar, almuerce con él o ella y responda dudas los primeros tres meses.</p>
         <p><b>Cuida su historia.</b> Solo debe saberla quien la necesite para trabajar. La persona decide si se la cuenta al resto.</p>
-        <p><b>Ten paciencia y reglas claras.</b> No siempre resulta. En una de esas redes, de 110 personas que entraron a trabajar, un tercio duró tres meses o más.<sup><a href="#n51">51</a></sup> Exige lo mismo que a los demás y avisa pronto si algo anda mal.</p>
+        <p><b>Ten paciencia y reglas claras.</b> No siempre resulta. En una de esas redes, de 110 personas que entraron a trabajar, un tercio duró tres meses o más.<sup><a href="#n15">15</a></sup> Exige lo mismo que a los demás y avisa pronto si algo anda mal.</p>
+        </details>
       </div>
     </div>
   </section>
-  <section class="parte" id="p7">
-    <h2><span class="n">4</span>Organizaciones que trabajan en esto</h2>
-    <p>Hay personas que ya están trabajando en esto. Conoce lo que hacen y, si quieres hacer más, súmate.</p>
+
+  <section class="parte banda arena" id="p7"><div class="w">
+    <div class="cabeza"><h2>Organizaciones que trabajan en esto</h2><p>Hay personas que ya están trabajando en esto. Conoce lo que hacen y, si quieres hacer más, súmate.</p></div>
     <div class="orgs">
       <a href="https://mujerlevantate.cl/"><img src="https://www.google.com/s2/favicons?domain=mujerlevantate.cl&sz=64" alt=""><div><h3>Fundación Mujer Levántate</h3><p>Acompaña a mujeres dentro de la cárcel y durante el año que sigue a su salida. Recibe voluntarios en tres ciudades.</p><span>mujerlevantate.cl</span></div></a>
       <a href="https://www.corporacionabriendopuertas.cl/"><img src="https://www.google.com/s2/favicons?domain=corporacionabriendopuertas.cl&sz=64" alt=""><div><h3>Corporación Abriendo Puertas</h3><p>Capacita a mujeres en la cárcel de Santiago y las ayuda a encontrar trabajo al salir. Suma empresas y voluntarios.</p><span>corporacionabriendopuertas.cl</span></div></a>
@@ -286,103 +95,163 @@ blockquote footer{font:500 14px/1.45 var(--f-ui); color:var(--gris)}
       <a href="https://tdesperanza.cl/"><img src="https://www.google.com/s2/favicons?domain=tdesperanza.cl&sz=64" alt=""><div><h3>Fundación Tierra de Esperanza</h3><p>Atiende a niños y adolescentes en varias regiones, entre ellos jóvenes que cumplen una sanción.</p><span>tdesperanza.cl</span></div></a>
     </div>
     <a class="buscar-orgs" href="../organizaciones.html?area=seguridad&amp;desde=reinsercion"><div><b>Busca organizaciones cerca de ti</b><span>Más de 17 mil organizaciones de todo Chile, por región, comuna y causa.</span></div><i aria-hidden="true">›</i></a>
+  </div></section>
+  <a class="sigue" href="#p1"><div class="w"><b>El desafío en profundidad</b><span>Lo que está pasando, la evidencia y dónde seguir leyendo. 10 minutos de lectura.</span></div></a>
+</div>
+
+<div id="parte2">
+  <section class="parte w" id="p1">
+    <h2>Lo que está pasando</h2>
+    <div class="fila uno"><div class="lee">
+    <p>Un día la condena se cumple y la puerta se abre. Quien sale necesita dónde dormir esa noche, un documento al día y algo que hacer el lunes. A veces lo espera su mamá. A veces no hay nadie. Lo que pase en los meses siguientes importa mucho para esa persona y su familia, y también para el barrio, porque cada delito que no se repite es una víctima menos.</p>
+    </div><div class="lado"><div class="cien" role="img" aria-label="43 de cada 100"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    <p class="cien-t">El 42,9% de quienes terminaron su condena en 2016 volvió a ser condenado en dos años.<sup><a href="#n16">16</a></sup></p>
+    <aside class="puerta"><p>Quien sufrió un delito también necesita que alguien lo escuche y lo acompañe a pedir ayuda.</p><a href="violencia.html" data-desafio="violencia">Ver Violencia y apoyo a víctimas <i aria-hidden="true">›</i></a></aside></div></div>
+    <details class="cap"><summary><h3>Personas que salen de la cárcel</h3><p>De quienes volvieron a ser condenados, tres de cada cuatro lo fueron en el primer año.</p><b>3 de 4</b></summary>
+      <div class="fila"><div class="lee">
+        <p>A fines de 2025 había 62.323 personas presas en Chile, con unas 42 mil plazas.<sup><a href="#n17">17</a></sup> Son 329 por cada 100 mil habitantes. En 2020 eran 215.<sup><a href="#n18">18</a></sup> Entre 2025 y 2030, unas 30 mil van a salir.<sup><a href="#n19">19</a></sup> Uno de cada cuatro presos viene de solo diez comunas, entre ellas Antofagasta, Santiago, Puente Alto y Arica.<sup><a href="#n20">20</a></sup> Ahí van a volver cuando cumplan su condena.</p>
+    <p>La mitad tiene entre 25 y 39 años.<sup><a href="#n21">21</a></sup> Más de la mitad no había terminado el colegio al entrar.<sup><a href="#n21">21</a></sup> Un estudio de la Fundación Paz Ciudadana encontró que la mayoría venía de hogares de bajos ingresos y que cuatro de cada diez habían pasado de niños por un centro de menores.<sup><a href="#n22">22</a></sup></p>
+    <p>Gendarmería siguió durante dos años a 16.640 personas que terminaron su condena en 2016. El 42,9% volvió a ser condenado.<sup><a href="#n16">16</a></sup> De ellos, tres de cada cuatro lo fueron en el primer año.<sup><a href="#n23">23</a></sup> Dicho de otra forma, más de la mitad no volvió a tener una condena en ese tiempo. En Noruega reincide el 16%, y en España, cerca del 20%, aunque cada país lo mide a su manera.<sup><a href="#n24">24</a></sup></p>
+    <p>También importa cómo se sale. De quienes cumplieron toda la condena encerrados, reincidió el 47,4%. De quienes salieron con libertad condicional, el 20,8%.<sup><a href="#n25">25</a></sup> Ese beneficio se da a quienes muestran buena conducta, así que los dos grupos no partían igual. Aun así, un regreso gradual permite ordenar la casa, el trabajo y los papeles con alguien que orienta.</p>
+    <p>Los problemas empiezan pronto. La Universidad Católica acompañó durante un año a más de 200 mujeres que salieron de cárceles de Santiago. En la primera semana, el 16% ya había cometido un delito.<sup><a href="#n26">26</a></sup> La mitad vivía en la casa de un familiar, y a una de cada ocho le costaba conseguir comida o un lugar donde estar.<sup><a href="#n27">27</a></sup> En la segunda mitad del año, cuatro de cada diez no tuvieron contacto con ninguna institución, como un consultorio, un municipio o una fundación.<sup><a href="#n28">28</a></sup></p>
+    <p>La inestabilidad se nota en los datos. De quienes vivieron todo el año en un mismo lugar, el 32% volvió a delinquir. De quienes pasaron por tres o más, el 63%.<sup><a href="#n29">29</a></sup> El consumo de drogas pesa todavía más. Entre las mujeres con dependencia al final del año, ocho de cada diez habían cometido algún delito. Entre las que no tenían ese problema, tres de cada diez.<sup><a href="#n30">30</a></sup></p>
+    
+    <p>Hay historias que terminan bien. Jeannette Zurita pasó diez años en la cárcel de mujeres de Santiago, y participó en un programa de la pastoral carcelaria. En los últimos cuatro estudió Estética. Cuando contó su historia trabajaba en un spa, tenía casa propia y se preparaba para acompañar a su hijo a la universidad.<sup><a href="#n31">31</a></sup></p>
+      </div><div class="lado"><aside class="puerta"><p>Dejar una droga toma tiempo y recaídas. La compañía de alguien cercano ayuda a seguir en el tratamiento.</p><a href="adicciones.html" data-desafio="adicciones">Ver Adicciones <i aria-hidden="true">›</i></a></aside></div></div>
+    </details>
+    <details class="cap"><summary><h3>Adolescentes que cumplen una condena</h3><p>Casi el 80% de los adolescentes condenados cumple en libertad, con un equipo que lo sigue.</p><b>80%</b></summary>
+      <div class="fila"><div class="lee">
+        <p>La ley chilena tiene un sistema aparte para quienes cometen un delito entre los 14 y los 17 años.<sup><a href="#n32">32</a></sup> En 2026 había 6.734 adolescentes y jóvenes en el Servicio Nacional de Reinserción Social Juvenil.<sup><a href="#n33">33</a></sup> Casi el 80% cumple en libertad, con un equipo que lo sigue. El resto está en un centro cerrado o semicerrado.<sup><a href="#n33">33</a></sup> La mitad ya había cumplido 18 años.<sup><a href="#n34">34</a></sup> Algo menos de la mitad estudiaba. Entre los demás hay quienes ya terminaron el colegio o trabajan.<sup><a href="#n35">35</a></sup></p>
+    <p>Hay una buena noticia. De los jóvenes que terminaron su sanción en 2009, la mitad tuvo una nueva condena en dos años. De los que terminaron en 2019, tres de cada diez.<sup><a href="#n36">36</a></sup> El informe no explica la causa. En el grupo de 2020 la cifra bajó a 25,6%, pero se midió durante la pandemia y hay que leerla con cuidado.</p>
+    
+    <p>Los más chicos son los que más reinciden. Entre quienes tenían 14 o 15 años, el 58,1% tuvo una nueva condena en dos años. Entre los de 20 o más, el 20,8%.<sup><a href="#n37">37</a></sup> A esa edad, un adulto que no se va puede marcar una diferencia. Después de la sanción, el joven puede recibir un acompañamiento voluntario del servicio público.<sup><a href="#n38">38</a></sup></p>
+      </div><div class="lado"><div class="grafico" role="img" aria-label="Jóvenes con una nueva condena dos años después de terminar su sanción, Chile, según el año en que la terminaron. 2009, 52,1%. 2015, 46,4%. 2019, 31,6%.">
+      <h3>Jóvenes con una nueva condena a los dos años, según el año en que terminaron su sanción</h3>
+      <div class="barras"><div style="--v:100"><b>52,1%</b><span></span><i>2009</i></div><div style="--v:89"><b>46,4%</b><span></span><i>2015</i></div><div style="--v:61"><b>31,6%</b><span></span><i>2019</i></div></div>
+      <small>Sename, seguimiento de los jóvenes que egresaron de una sanción entre 2009 y 2020.<sup><a href="#n36">36</a></sup></small>
+    </div>
+        <aside class="puerta"><p>Antes de una condena suele haber señales: faltar a clases o empezar a consumir drogas.</p><a href="riesgos-adolescencia.html" data-desafio="riesgos-adolescencia">Ver Riesgos en la adolescencia <i aria-hidden="true">›</i></a></aside></div></div>
+    </details>
+    <details class="cap"><summary><h3>Trabajo para volver a empezar</h3><p>Casi siete de cada diez mujeres que salieron de la cárcel trabajaron en algún momento del año.</p><b>7 de 10</b></summary>
+      <div class="fila"><div class="lee">
+        <p>En el estudio con mujeres de Santiago, casi siete de cada diez trabajaron en algún momento del año. Muchas lo hicieron por cuenta propia, en algo inestable.<sup><a href="#n39">39</a></sup> La mitad buscó empleo. A la mitad de ellas las rechazaron diciéndoles que era por sus antecedentes.<sup><a href="#n40">40</a></sup></p>
+    <p>Quien sale sin trabajo ni compañía parte con más desventaja. De las que nunca trabajaron ese año, ocho de cada diez volvieron a delinquir. De las que tuvieron un empleo pagado, menos de tres.<sup><a href="#n41">41</a></sup> Los autores advierten que esto muestra una relación y no prueba la causa. Quien consume drogas, por ejemplo, encuentra menos trabajo y también reincide más. Un empleo precario, agregan, ayuda poco a la larga.<sup><a href="#n42">42</a></sup> Muchas partían desde atrás: casi nueve de cada diez mujeres presas entraron a la cárcel sin un oficio calificado.<sup><a href="#n43">43</a></sup></p>
+    
+    <p>Khristian Briones lo vivió. «Quería cambiar y buscar trabajo, pero no conseguí por tener antecedentes», cuenta. Tuvo recaídas y se rehabilitó. Cuando dio su testimonio, a los 48 años, llevaba quince sin delinquir y dirigía Aguas Dimas, una empresa de agua purificada que contrata a personas que estuvieron presas.<sup><a href="#n44">44</a></sup></p>
+    <p>Los antecedentes se pueden eliminar. Para eso hay que haber cumplido la condena, saber un oficio y firmar durante dos años, o cinco si hubo más de una condena.<sup><a href="#n45">45</a></sup> La Dirección del Trabajo aclara que, por regla general, una empresa no puede exigir el certificado para contratar, salvo que el cargo lo haga indispensable.<sup><a href="#n46">46</a></sup></p>
+      </div><div class="lado"><div class="grafico" role="img" aria-label="Mujeres que volvieron a delinquir en el año posterior a salir de la cárcel, Santiago, según si trabajaron. Nunca trabajó, 80%. Solo por cuenta propia, 35%. Con empleo pagado, 28%.">
+      <h3>Mujeres que volvieron a delinquir en el año que siguió a su salida, según si trabajaron</h3>
+      <div class="barras"><div style="--v:100"><b>80%</b><span></span><i>Sin trabajo</i></div><div style="--v:44"><b>35%</b><span></span><i>Independiente</i></div><div style="--v:35"><b>28%</b><span></span><i>Empleo</i></div></div>
+      <small>Centro de Estudios Justicia y Sociedad UC, 200 mujeres entrevistadas a los doce meses. Delitos que ellas mismas contaron.<sup><a href="#n41">41</a></sup></small>
+    </div>
+        <aside class="puerta"><p>Encontrar un empleo, y conservarlo los primeros meses, es más fácil con alguien que orienta.</p><a href="empleo.html" data-desafio="empleo">Ver Capacitación y empleo <i aria-hidden="true">›</i></a></aside></div></div>
+    </details>
+    <details class="cap"><summary><h3>Hijos de personas presas</h3><p>Más de ocho de cada diez mujeres presas son madres.</p><b>8 de 10</b></summary>
+      <div class="fila"><div class="lee">
+        <p>Se estima que unos 72 mil niños tienen a su mamá, a su papá o a otro adulto importante en la cárcel. Los identificados son 27.789.<sup><a href="#n47">47</a></sup> De las 5.050 mujeres presas a fines de 2025, más de ocho de cada diez eran madres. En 2021 las presas eran 2.824.<sup><a href="#n48">48</a></sup></p>
+    <p>Para un niño, esa ausencia trae preguntas que nadie sabe responder. También cambia la casa: quién lo cuida, quién lo lleva al colegio, cuánto alcanza para comer. Una revisión de 40 estudios encontró en estos niños un poco más de problemas de conducta. No encontró más dificultades de salud mental ni peores notas en los trabajos más rigurosos.<sup><a href="#n49">49</a></sup> Es una diferencia pequeña, y no decide el futuro de un niño.</p>
+    <p>Los hijos también son un motivo para cambiar. En el estudio de Santiago, un tercio de las mujeres contó que se detuvo antes de cometer un delito por su pareja, su familia o sus hijos.<sup><a href="#n50">50</a></sup> A los doce meses, la mitad de las madres vivía con al menos uno de ellos.<sup><a href="#n51">51</a></sup> Volver a esa rutina, después de meses o años, también se aprende.</p>
+      </div><div class="lado"><aside class="puerta"><p>Cuando un adulto cae preso, un niño puede quedar con sus abuelos o cambiar de casa y de comuna.</p><a href="proteccion-infancia.html" data-desafio="proteccion-infancia">Ver Protección de la infancia <i aria-hidden="true">›</i></a></aside></div></div>
+    </details>
   </section>
-  <section class="parte" id="p4">
-    <h2><span class="n">5</span>Lo que muestra la evidencia</h2>
-    <h3>Quienes reciben visitas reinciden menos</h3>
-    <p>Una revisión reunió 16 estudios sobre visitas en la cárcel. Quienes las recibieron reincidieron un 26% menos.<sup><a href="#n52">52</a></sup> La relación fue más fuerte en el primer año después de salir. No se vio cuando la reincidencia se medía por nuevas detenciones.<sup><a href="#n53">53</a></sup> Los autores hablan de un efecto modesto. En una cárcel local de Florida, recibir alguna visita no cambió nada, pero entre los visitados, los que tuvieron más visitas reincidieron menos.<sup><a href="#n54">54</a></sup></p>
-    <h3>Un voluntario también cuenta</h3>
-    <p>El estudio de Minnesota miró por separado las visitas de religiosos y mentores de la comunidad. Se asociaron con menos reincidencia en las tres formas en que la midieron. Los autores las recomiendan sobre todo para personas con más riesgo y sin apoyo de su familia.<sup><a href="#n38">38</a></sup> Un detalle importa: a más peso de esas visitas en el total, mayor era la diferencia.</p>
-    <h3>Estudiar adentro ayuda a no volver</h3>
-    <p>La revisión de 57 estudios vio menos reincidencia, pero no más empleo.<sup><a href="#n42">42</a></sup> Otra más reciente, con 79 trabajos, sí encontró las dos cosas, y los mejores resultados estaban en los oficios y en la educación superior.<sup><a href="#n55">55</a></sup> En Chile, entre quienes hicieron un curso de capacitación laboral reincidió el 34,3%, y entre quienes no, el 43,6%.<sup><a href="#n56">56</a></sup></p>
-    <h3>Un trabajo ayuda más a unos que a otros</h3>
-    <p>En Estados Unidos, un programa nacional dio empleo a personas con condenas. Los mayores de 27 años reincidieron menos que quienes no recibieron esa oferta. En los más jóvenes casi no hubo cambio.<sup><a href="#n57">57</a></sup> Una tesis de la Universidad de Chile revisó el trabajo dentro de las cárceles. Al comparar personas parecidas, no encontró un efecto general, aunque sí en algunos grupos.<sup><a href="#n58">58</a></sup> Por eso el puesto solo no basta, y sirve sumarle apoyo.</p>
-    <h3>Los antecedentes cierran puertas</h3>
-    <p>En un experimento en Estados Unidos, parejas de postulantes con currículos equivalentes buscaron los mismos empleos. Tener antecedentes resultó una barrera importante para conseguirlos.<sup><a href="#n59">59</a></sup> En Santiago, una de cada cuatro mujeres del estudio fue rechazada por esa razón en su primer año afuera.<sup><a href="#n25">25</a></sup></p>
-    <h3>La compañía tiene que seguir después de salir</h3>
-    <p>Una revisión de 29 ensayos sobre terapias psicológicas en la cárcel vio un efecto pequeño, que desaparecía al dejar fuera los estudios más chicos. Los autores proponen dar continuidad al tratamiento una vez afuera.<sup><a href="#n60">60</a></sup> El informe chileno de 2025 llega a la misma idea: rinden más los programas que empiezan adentro y continúan en la comunidad.<sup><a href="#n61">61</a></sup> En Santiago, el apoyo que las mujeres sentían de su entorno fue bajando con los meses.<sup><a href="#n62">62</a></sup></p>
-    <h3>Tratar el consumo de drogas es parte del camino</h3>
-    <p>De las mujeres que salieron con abuso o dependencia de drogas en Santiago, el 44% volvió a la cárcel durante el año. De las que no tenían ese problema, el 11%.<sup><a href="#n63">63</a></sup> También fue mucho más frecuente que durmieran en la calle. El dato no prueba la causa, pero muestra a quiénes les hace más falta un tratamiento que no se corte al salir.</p>
-    <h3>Con adolescentes funciona ayudar a cambiar</h3>
-    <p>Un gran análisis de programas para jóvenes que cometieron delitos encontró tres claves: buscar que el joven cambie a través de la ayuda, atender a los de mayor riesgo y hacer bien el trabajo.<sup><a href="#n64">64</a></sup> Otra revisión, de 46 estudios, mostró que un mentor reduce un poco los delitos y la agresividad en jóvenes en riesgo, sobre todo cuando da apoyo emocional y los ayuda a hacerse escuchar.<sup><a href="#n65">65</a></sup></p>
+
+  <section class="parte w" id="p4">
+    <h2>Lo que muestra la evidencia</h2>
+    <div class="evc">
+      <details><summary><h3>Quienes reciben visitas reinciden menos</h3></summary><p>Una revisión reunió 16 estudios sobre visitas en la cárcel. Quienes las recibieron reincidieron un 26% menos.<sup><a href="#n52">52</a></sup> La relación fue más fuerte en el primer año después de salir. No se vio cuando la reincidencia se medía por nuevas detenciones.<sup><a href="#n53">53</a></sup> Los autores hablan de un efecto modesto. En una cárcel local de Florida, recibir alguna visita no cambió nada, pero entre los visitados, los que tuvieron más visitas reincidieron menos.<sup><a href="#n54">54</a></sup></p></details>
+      <details><summary><h3>Un voluntario también cuenta</h3></summary><p>El estudio de Minnesota miró por separado las visitas de religiosos y mentores de la comunidad. Se asociaron con menos reincidencia en las tres formas en que la midieron. Los autores las recomiendan sobre todo para personas con más riesgo y sin apoyo de su familia.<sup><a href="#n2">2</a></sup> Un detalle importa: a más peso de esas visitas en el total, mayor era la diferencia.</p></details>
+      <details><summary><h3>Estudiar adentro ayuda a no volver</h3></summary><p>La revisión de 57 estudios vio menos reincidencia, pero no más empleo.<sup><a href="#n6">6</a></sup> Otra más reciente, con 79 trabajos, sí encontró las dos cosas, y los mejores resultados estaban en los oficios y en la educación superior.<sup><a href="#n55">55</a></sup> En Chile, entre quienes hicieron un curso de capacitación laboral reincidió el 34,3%, y entre quienes no, el 43,6%.<sup><a href="#n56">56</a></sup></p></details>
+      <details><summary><h3>Un trabajo ayuda más a unos que a otros</h3></summary><p>En Estados Unidos, un programa nacional dio empleo a personas con condenas. Los mayores de 27 años reincidieron menos que quienes no recibieron esa oferta. En los más jóvenes casi no hubo cambio.<sup><a href="#n57">57</a></sup> Una tesis de la Universidad de Chile revisó el trabajo dentro de las cárceles. Al comparar personas parecidas, no encontró un efecto general, aunque sí en algunos grupos.<sup><a href="#n58">58</a></sup> Por eso el puesto solo no basta, y sirve sumarle apoyo.</p></details>
+      <details><summary><h3>Los antecedentes cierran puertas</h3></summary><p>En un experimento en Estados Unidos, parejas de postulantes con currículos equivalentes buscaron los mismos empleos. Tener antecedentes resultó una barrera importante para conseguirlos.<sup><a href="#n59">59</a></sup> En Santiago, una de cada cuatro mujeres del estudio fue rechazada por esa razón en su primer año afuera.<sup><a href="#n40">40</a></sup></p></details>
+      <details><summary><h3>La compañía tiene que seguir después de salir</h3></summary><p>Una revisión de 29 ensayos sobre terapias psicológicas en la cárcel vio un efecto pequeño, que desaparecía al dejar fuera los estudios más chicos. Los autores proponen dar continuidad al tratamiento una vez afuera.<sup><a href="#n60">60</a></sup> El informe chileno de 2025 llega a la misma idea: rinden más los programas que empiezan adentro y continúan en la comunidad.<sup><a href="#n61">61</a></sup> En Santiago, el apoyo que las mujeres sentían de su entorno fue bajando con los meses.<sup><a href="#n62">62</a></sup></p></details>
+      <details><summary><h3>Tratar el consumo de drogas es parte del camino</h3></summary><p>De las mujeres que salieron con abuso o dependencia de drogas en Santiago, el 44% volvió a la cárcel durante el año. De las que no tenían ese problema, el 11%.<sup><a href="#n63">63</a></sup> También fue mucho más frecuente que durmieran en la calle. El dato no prueba la causa, pero muestra a quiénes les hace más falta un tratamiento que no se corte al salir.</p></details>
+      <details><summary><h3>Con adolescentes funciona ayudar a cambiar</h3></summary><p>Un gran análisis de programas para jóvenes que cometieron delitos encontró tres claves: buscar que el joven cambie a través de la ayuda, atender a los de mayor riesgo y hacer bien el trabajo.<sup><a href="#n64">64</a></sup> Otra revisión, de 46 estudios, mostró que un mentor reduce un poco los delitos y la agresividad en jóvenes en riesgo, sobre todo cuando da apoyo emocional y los ayuda a hacerse escuchar.<sup><a href="#n65">65</a></sup></p></details>
+    </div>
   </section>
-  <section class="parte" id="p5">
-    <h2><span class="n">6</span>Lo que todavía no sabemos</h2>
+
+  <div class="w resto">
+  <section class="parte" id="p5"><details class="cap"><summary><h2>Lo que todavía no sabemos</h2><p>La cifra más completa de reincidencia en adultos es de personas que salieron en 2016.</p></summary><div class="cols">
     <p>La cifra más completa de reincidencia en adultos es de personas que salieron en 2016.<sup><a href="#n66">66</a></sup> Desde entonces las cárceles se llenaron y cambió la población que las ocupa. No sabemos cuántos reinciden hoy.</p>
     <p>El seguimiento más detallado es de un grupo de mujeres de Santiago.<sup><a href="#n67">67</a></sup> No hay uno parecido con hombres, que son nueve de cada diez presos,<sup><a href="#n68">68</a></sup> ni en otras regiones.</p>
     <p>Casi todos los datos muestran relaciones. Quien estudia, trabaja o recibe visitas puede ser también quien ya estaba decidido a cambiar. Los estudios más sólidos sobre voluntarios vienen de otros países, y no encontramos ninguno que mida lo que logran en una cárcel chilena.</p>
     <p>Varias fundaciones publican tasas de reincidencia muy bajas entre quienes pasan por sus programas. Son alentadoras, pero pocas veces se comparan con un grupo similar. Tampoco se sabe cuántas personas tienen su primer empleo formal al salir ni cuánto les dura, y falta un conteo de los niños con un padre o una madre en la cárcel.<sup><a href="#n69">69</a></sup></p>
     <div class="nosabe"><p>Lo que se sabe permite actuar con cuidado. El primer año es el de mayor riesgo, y mucha gente lo pasa con poca ayuda. Las visitas y el estudio van de la mano con menos reincidencia. Ninguna de las tres acciones promete un resultado, y todas se hacen junto a equipos que ya conocen el camino.</p></div>
-  </section>
-  <section class="parte profundizar" id="p6">
-    <h2>Para profundizar</h2>
-    <h3 class="sub">Charlas</h3>
+  </div></details></section>
+  <section class="parte profundizar" id="p6"><details class="cap"><summary><h2>Para profundizar</h2><p>Charlas, libros y guías.</p></summary><div class="rec">
+    <div><h3 class="sub">Charlas</h3><div class="recs">
     <div class="recurso"><div class="video"><iframe src="https://embed.ted.com/talks/lang/es/cristina_domenech_poetry_that_frees_the_soul" title="Charla TED" loading="lazy" allow="autoplay; fullscreen; encrypted-media" allowfullscreen></iframe></div><p class="tipo">Charla TED · 12 min · Argentina · en español</p><h3><a href="https://www.ted.com/talks/cristina_domenech_poetry_that_frees_the_soul">La poesía que libera el alma</a></h3><p class="autor">Cristina Domenech</p><p class="r">Una profesora cuenta cómo enseña a escribir en una cárcel argentina, y uno de sus alumnos lee un poema ante miles de personas. Muestra lo que puede pasar en un taller sencillo, con papel y tiempo. Buena para animarse a enseñar.</p></div>
     <div class="recurso"><div class="video"><iframe src="https://www.youtube.com/embed/tnJ7YS5x3EM" title="Salir de la cárcel" loading="lazy" allow="autoplay; fullscreen; encrypted-media" allowfullscreen></iframe></div><p class="tipo">Charla TEDx · 17 min · Argentina · en español</p><h3><a href="https://www.youtube.com/watch?v=tnJ7YS5x3EM">Salir de la cárcel</a></h3><p class="autor">Andrea Casamento</p><p class="r">A su hijo de 18 años lo llevaron preso por error. Ella cuenta lo que vivió como madre y cómo empezó a ayudar a otras familias de detenidos. Ayuda a entender qué necesita quien espera afuera.</p></div>
     <div class="recurso"><div class="video"><iframe src="https://www.youtube.com/embed/bOaX1HCRynY" title="Sueños de emprender" loading="lazy" allow="autoplay; fullscreen; encrypted-media" allowfullscreen></iframe></div><p class="tipo">Charla TEDx · 16 min · Chile · en español</p><h3><a href="https://www.youtube.com/watch?v=bOaX1HCRynY">Sueños de emprender</a></h3><p class="autor">Carlos Lobos</p><p class="r">Un emprendedor chileno habla de los tableros de juego que se fabrican en talleres de cárceles. Sirve a quien tiene una empresa chica y se pregunta si podría trabajar con personas presas.</p></div>
     <div class="recurso"><div class="video"><iframe src="https://www.youtube.com/embed/OIfEJKVnOx0" title="«Cuando alguien cree en ti, todo cambia»" loading="lazy" allow="autoplay; fullscreen; encrypted-media" allowfullscreen></iframe></div><p class="tipo">Conversación · 23 min · Chile · en español</p><h3><a href="https://www.youtube.com/watch?v=OIfEJKVnOx0">«Cuando alguien cree en ti, todo cambia»</a></h3><p class="autor">Servicio Nacional de Reinserción Social Juvenil</p><p class="r">Jacob participa en una serie donde jóvenes que pasaron por justicia juvenil hablan de quién creyó en ellos. Es un buen comienzo si piensas en acompañar a un adolescente.</p></div>
-    <h3 class="sub">Libros</h3>
-    <div class="recurso lectura"><a class="mini tipo-txt" style="background:#B8321D" href="https://www.simonandschuster.com/books/Tatuajes-en-el-corazon/Gregory-Boyle/9781439160985">Free Press<small>2010</small></a><div><p class="tipo">Testimonio · Free Press, 2010 · en español</p><h3><a href="https://www.simonandschuster.com/books/Tatuajes-en-el-corazon/Gregory-Boyle/9781439160985">Tatuajes en el corazón. El poder de la compasión sin límite</a></h3><p class="autor">Gregory Boyle</p><p class="r">Un sacerdote de Los Ángeles da trabajo y capacitación a jóvenes que estuvieron en pandillas. Cuenta los logros y también las recaídas y las pérdidas. Prepara para acompañar sin hacerse ilusiones rápidas.</p></div></div>
-    <div class="recurso lectura"><a class="mini tipo-txt" style="background:#1F3A5F" href="https://www.bibliotecaspublicas.gob.cl/sites/www.bibliotecaspublicas.gob.cl/files/2026-01/cartas_sin_direcci_n_completo_p_y_c.pdf">Bibliotecas Públicas<small>2025</small></a><div><p class="tipo">Cartas · Sistema Nacional de Bibliotecas Públicas, 2025 · PDF gratuito</p><h3><a href="https://www.bibliotecaspublicas.gob.cl/sites/www.bibliotecaspublicas.gob.cl/files/2026-01/cartas_sin_direcci_n_completo_p_y_c.pdf">Cartas sin dirección</a></h3><p class="autor">Jóvenes de centros de justicia juvenil de Chile</p><p class="r">Reúne las cartas ganadoras de un concurso. Les escriben a alguien o a algo que no podrá responderles. Se lee en una tarde y deja ver a un joven donde otros ven un expediente.</p></div></div>
-    <h3 class="sub">Guías</h3>
-    <div class="recurso lectura"><a class="mini tipo-txt" style="background:#123F2B" href="https://www.juntosporlareinsercion.cl/_files/ugd/5c7175_0e484dc3ce61455fb900fe9d44d67a54.pdf">Juntos por la Reinserción<small>2025</small></a><div><p class="tipo">Informe en PDF · gratuito · Chile</p><h3><a href="https://www.juntosporlareinsercion.cl/_files/ugd/5c7175_0e484dc3ce61455fb900fe9d44d67a54.pdf">Hablemos de reinserción: condiciones, necesidades y oportunidades</a></h3><p class="autor">Juntos por la Reinserción, con Paz Ciudadana y la Universidad Católica</p><p class="r">Junta los datos chilenos y lo que ha funcionado en otros países. Es útil para un equipo que quiere partir un proyecto y necesita saber qué existe.</p></div></div>
-    <div class="recurso lectura"><a class="mini tipo-txt" style="background:#6B4A12" href="https://www.chileatiende.gob.cl/fichas/2335-eliminacion-de-antecedentes-penales">ChileAtiende</a><div><p class="tipo">Trámite explicado · gratuito · Chile</p><h3><a href="https://www.chileatiende.gob.cl/fichas/2335-eliminacion-de-antecedentes-penales">Eliminación de antecedentes penales</a></h3><p class="autor">ChileAtiende</p><p class="r">Dice quién puede pedirla, qué documentos llevar y dónde firmar. Si conoces a alguien que cumplió su condena, léanla juntos y acompáñalo el primer día.</p></div></div>
-    <div class="recurso lectura"><a class="mini tipo-txt" style="background:#2459C4" href="https://www.chileatiende.gob.cl/fichas/1609-realizar-oferta-de-trabajo-para-personas-en-proceso-de-reinsercion">ChileAtiende</a><div><p class="tipo">Trámite en línea · gratuito · Chile</p><h3><a href="https://www.chileatiende.gob.cl/fichas/1609-realizar-oferta-de-trabajo-para-personas-en-proceso-de-reinsercion">Ofrecer trabajo a personas en proceso de reinserción</a></h3><p class="autor">ChileAtiende y Gendarmería de Chile</p><p class="r">Explica cómo proponer un puesto o encargar un servicio, siendo empresa o persona. Se llena un formulario con ClaveÚnica.</p></div></div>
-  </section>
-  <section class="notas" id="notas">
-    <h2>Notas y fuentes</h2>
+    </div></div>
+<div><h3 class="sub">Libros</h3><div class="recs">
+    <div class="recurso"><p class="tipo">Testimonio · Free Press, 2010 · en español</p><h3><a href="https://www.simonandschuster.com/books/Tatuajes-en-el-corazon/Gregory-Boyle/9781439160985">Tatuajes en el corazón. El poder de la compasión sin límite</a></h3><p class="autor">Gregory Boyle</p><p class="r">Un sacerdote de Los Ángeles da trabajo y capacitación a jóvenes que estuvieron en pandillas. Cuenta los logros y también las recaídas y las pérdidas. Prepara para acompañar sin hacerse ilusiones rápidas.</p></div>
+    <div class="recurso"><p class="tipo">Cartas · Sistema Nacional de Bibliotecas Públicas, 2025 · PDF gratuito</p><h3><a href="https://www.bibliotecaspublicas.gob.cl/sites/www.bibliotecaspublicas.gob.cl/files/2026-01/cartas_sin_direcci_n_completo_p_y_c.pdf">Cartas sin dirección</a></h3><p class="autor">Jóvenes de centros de justicia juvenil de Chile</p><p class="r">Reúne las cartas ganadoras de un concurso. Les escriben a alguien o a algo que no podrá responderles. Se lee en una tarde y deja ver a un joven donde otros ven un expediente.</p></div>
+    </div></div>
+<div><h3 class="sub">Guías</h3><div class="recs">
+    <div class="recurso"><p class="tipo">Informe en PDF · gratuito · Chile</p><h3><a href="https://www.juntosporlareinsercion.cl/_files/ugd/5c7175_0e484dc3ce61455fb900fe9d44d67a54.pdf">Hablemos de reinserción: condiciones, necesidades y oportunidades</a></h3><p class="autor">Juntos por la Reinserción, con Paz Ciudadana y la Universidad Católica</p><p class="r">Junta los datos chilenos y lo que ha funcionado en otros países. Es útil para un equipo que quiere partir un proyecto y necesita saber qué existe.</p></div>
+    <div class="recurso"><p class="tipo">Trámite explicado · gratuito · Chile</p><h3><a href="https://www.chileatiende.gob.cl/fichas/2335-eliminacion-de-antecedentes-penales">Eliminación de antecedentes penales</a></h3><p class="autor">ChileAtiende</p><p class="r">Dice quién puede pedirla, qué documentos llevar y dónde firmar. Si conoces a alguien que cumplió su condena, léanla juntos y acompáñalo el primer día.</p></div>
+    <div class="recurso"><p class="tipo">Trámite en línea · gratuito · Chile</p><h3><a href="https://www.chileatiende.gob.cl/fichas/1609-realizar-oferta-de-trabajo-para-personas-en-proceso-de-reinsercion">Ofrecer trabajo a personas en proceso de reinserción</a></h3><p class="autor">ChileAtiende y Gendarmería de Chile</p><p class="r">Explica cómo proponer un puesto o encargar un servicio, siendo empresa o persona. Se llena un formulario con ClaveÚnica.</p></div>
+    </div></div>
+  </div></details></section>
+  </div>
+</div>
+
+<nav class="relacionados w" aria-label="Desafíos relacionados"><p>Desafíos relacionados</p><ul><li><a href="empleo.html">Capacitación y empleo</a></li><li><a href="riesgos-adolescencia.html">Riesgos en la adolescencia</a></li><li><a href="proteccion-infancia.html">Protección de la infancia</a></li><li><a href="adicciones.html">Adicciones</a></li><li><a href="nivelacion.html">Nivelación de estudios</a></li><li><a href="violencia.html">Violencia y apoyo a víctimas</a></li></ul></nav>
+
+<section class="notas w" id="notas"><details><summary><h2>Notas y fuentes</h2></summary>
     <ol>
-      <li id="n1"><i>Diario UChile</i>, <a href="https://radio.uchile.cl/2026/02/26/carceles-superan-los-62-mil-internos-10-mil-mas-que-la-cifra-critica-de-2023/">Cárceles superan los 62 mil internos</a> (26 de febrero de 2026), con datos de Gendarmería. Las plazas eran 42.437.</li>
-      <li id="n2">World Prison Brief, <a href="https://www.prisonstudies.org/country/chile">ficha de Chile</a>, en inglés. Revisado en diciembre de 2026. La tasa de 329 es de noviembre de 2025.</li>
-      <li id="n3">CIPER, <a href="https://www.ciperchile.cl/2025/10/25/seguridad-con-evidencia-por-que-invertir-en-reinsercion-funciona/">columna sobre reinserción, con datos de Juntos por la Reinserción y Paz Ciudadana</a> (25 de octubre de 2025).</li>
-      <li id="n4">Juntos por la Reinserción, Fundación Paz Ciudadana y Centro de Estudios Justicia y Sociedad UC, <a href="https://www.juntosporlareinsercion.cl/_files/ugd/5c7175_0e484dc3ce61455fb900fe9d44d67a54.pdf"><i>Hablemos de reinserción</i></a> (2025). Datos de enero de 2025, según la comuna que declara cada persona. Las otras son Iquique, Valparaíso, La Pintana, Alto Hospicio, San Bernardo y Estación Central.</li>
-      <li id="n5">Juntos por la Reinserción, Fundación Paz Ciudadana y Centro de Estudios Justicia y Sociedad UC, <a href="https://www.juntosporlareinsercion.cl/_files/ugd/5c7175_0e484dc3ce61455fb900fe9d44d67a54.pdf"><i>Hablemos de reinserción</i></a> (2025). El 54% declaró al ingresar que no había completado su escolaridad.</li>
-      <li id="n6">Juntos por la Reinserción, Fundación Paz Ciudadana y Centro de Estudios Justicia y Sociedad UC, <a href="https://www.juntosporlareinsercion.cl/_files/ugd/5c7175_0e484dc3ce61455fb900fe9d44d67a54.pdf"><i>Hablemos de reinserción</i></a> (2025). Cita a Morales y otros, Fundación Paz Ciudadana (2016): el 42,5% de los adultos presos pasó antes por un centro de menores, y la mayoría viene de sectores de bajos ingresos.</li>
-      <li id="n7">Gendarmería de Chile, <a href="https://html.gendarmeria.gob.cl/doc/reinsercion/ESTUDIO_REINCIDENCIA_EGRESADOS_2016(DIC2019).pdf"><i>Reincidencia delictual en egresados(as) del subsistema penitenciario cerrado, año 2016</i></a> (2019). Cuenta las nuevas condenas de 16.640 personas durante los dos años siguientes a su salida.</li>
-      <li id="n8">Gendarmería de Chile, <a href="https://html.gendarmeria.gob.cl/doc/reinsercion/ESTUDIO_REINCIDENCIA_EGRESADOS_2016(DIC2019).pdf"><i>Reincidencia delictual en egresados(as) del subsistema penitenciario cerrado, año 2016</i></a> (2019). El 74,5% de quienes reincidieron lo hizo en los primeros doce meses.</li>
-      <li id="n9">Juntos por la Reinserción, Fundación Paz Ciudadana y Centro de Estudios Justicia y Sociedad UC, <a href="https://www.juntosporlareinsercion.cl/_files/ugd/5c7175_0e484dc3ce61455fb900fe9d44d67a54.pdf"><i>Hablemos de reinserción</i></a> (2025). Noruega mide la reincidencia a dos años. España siguió hasta 2019 a las personas liberadas en 2009, y registró un 19,8%.</li>
-      <li id="n10">Gendarmería de Chile, <a href="https://html.gendarmeria.gob.cl/doc/reinsercion/ESTUDIO_REINCIDENCIA_EGRESADOS_2016(DIC2019).pdf"><i>Reincidencia delictual en egresados(as) del subsistema penitenciario cerrado, año 2016</i></a> (2019). Las cifras por tipo de egreso están resumidas en el informe <i>Hablemos de reinserción</i> (2025).</li>
-      <li id="n11">Centro de Estudios Justicia y Sociedad UC, <a href="https://justiciaysociedad.uc.cl/wp-content/uploads/2021/12/Informe-Doce-Meses-Final.pdf"><i>Reinserción, desistimiento y reincidencia en mujeres privadas de libertad en Chile. Informe de doce meses</i></a> (2018). Es lo que contaron 153 mujeres que respondieron todas las entrevistas. En cada período, más de la mitad no delinquió.</li>
-      <li id="n12">Centro de Estudios Justicia y Sociedad UC, <a href="https://justiciaysociedad.uc.cl/wp-content/uploads/2021/12/Informe-Doce-Meses-Final.pdf"><i>Reinserción, desistimiento y reincidencia en mujeres privadas de libertad en Chile. Informe de doce meses</i></a> (2018). El 50% vivía en casa de un familiar a los doce meses. El 13% tuvo dificultades serias con la comida o el alojamiento.</li>
-      <li id="n13">Centro de Estudios Justicia y Sociedad UC, <a href="https://justiciaysociedad.uc.cl/wp-content/uploads/2021/12/Informe-Doce-Meses-Final.pdf"><i>Reinserción, desistimiento y reincidencia en mujeres privadas de libertad en Chile. Informe de doce meses</i></a> (2018). Entre los seis y los doce meses, el 40% no tuvo contacto con instituciones, sin considerar a Gendarmería. En el año completo fue el 17%.</li>
-      <li id="n14">Centro de Estudios Justicia y Sociedad UC, <a href="https://justiciaysociedad.uc.cl/wp-content/uploads/2021/12/Informe-Doce-Meses-Final.pdf"><i>Reinserción, desistimiento y reincidencia en mujeres privadas de libertad en Chile. Informe de doce meses</i></a> (2018). Reincidencia según el número de lugares en que vivieron. El informe aclara que estos cruces no demuestran causa.</li>
-      <li id="n15">Centro de Estudios Justicia y Sociedad UC, <a href="https://justiciaysociedad.uc.cl/wp-content/uploads/2021/12/Informe-Doce-Meses-Final.pdf"><i>Reinserción, desistimiento y reincidencia en mujeres privadas de libertad en Chile. Informe de doce meses</i></a> (2018). Reincidió el 78% de quienes tenían síntomas de dependencia a los doce meses, el 71% de quienes tenían síntomas de abuso y el 30% del resto.</li>
-      <li id="n16"><i>Vatican News</i>, <a href="https://www.vaticannews.va/es/iglesia/news/2025-12/redencion-jeannette-carcel-vaticano-jubileo-esperanza-papa.html">La redención de Jeannette</a> (diciembre de 2025).</li>
-      <li id="n17">Biblioteca del Congreso Nacional, <a href="https://www.bcn.cl/leychile/navegar?idNorma=244803">Ley 20.084 sobre responsabilidad penal de los adolescentes</a>. Se aplica a quienes tenían entre 14 y 17 años al momento del delito, por eso puede haber mayores de 18 cumpliendo una sanción.</li>
-      <li id="n18"><i>El Pingüino</i>, <a href="https://www.elpinguino.com/regional/reinsercion-social-juvenil-registra-alza-de-11-en-sus-usuarios/">balance del Servicio Nacional de Reinserción Social Juvenil</a> (6 de julio de 2026), con datos al 30 de abril.</li>
-      <li id="n19">Servicio Nacional de Reinserción Social Juvenil, <a href="https://www.reinsercionjuvenil.gob.cl/wp-content/uploads/2026/09/INFORME-FINAL-CP.pdf">informe de la cuenta pública</a> (2026). Tenía 18 años o más el 51,2%; entre 16 y 17, el 40,3%; entre 14 y 15, el 8,6%.</li>
-      <li id="n20">Servicio Nacional de Reinserción Social Juvenil, <a href="https://www.reinsercionjuvenil.gob.cl/wp-content/uploads/2026/09/INFORME-FINAL-CP.pdf">informe de la cuenta pública</a> (2026). De los 6.734 jóvenes, 3.805 no estaban estudiando, el 56,5%.</li>
-      <li id="n21">Servicio Nacional de Menores, <a href="https://www.sename.cl/web/wp-content/uploads/2024/10/Informe-Ejecutivo-Reincidencia-Cohorte-2009-2020.pdf"><i>Informe ejecutivo de reincidencia, cohortes 2009 a 2020</i></a> (octubre de 2024). Nueva condena a los 24 meses: 52,1% en el grupo de 2009, 46,4% en 2015, 39,8% en 2017, 31,6% en 2019 y 25,6% en 2020.</li>
-      <li id="n22">Servicio Nacional de Menores, <a href="https://www.sename.cl/web/wp-content/uploads/2024/10/Informe-Ejecutivo-Reincidencia-Cohorte-2009-2020.pdf"><i>Informe ejecutivo de reincidencia, cohortes 2009 a 2020</i></a> (octubre de 2024). Grupo que egresó en 2020: 58,1% entre los 14 y 15 años, 36,3% entre los 16 y 17, 23,9% entre los 18 y 19, y 20,8% desde los 20.</li>
-      <li id="n23">Servicio Nacional de Reinserción Social Juvenil, <a href="https://www.reinsercionjuvenil.gob.cl/wp-content/uploads/2026/09/INFORME-FINAL-CP.pdf">informe de la cuenta pública</a> (2026). La Estrategia de Acompañamiento Postegreso es voluntaria para el joven.</li>
-      <li id="n24">Centro de Estudios Justicia y Sociedad UC, <a href="https://justiciaysociedad.uc.cl/wp-content/uploads/2021/12/Informe-Doce-Meses-Final.pdf"><i>Reinserción, desistimiento y reincidencia en mujeres privadas de libertad en Chile. Informe de doce meses</i></a> (2018). El 32% nunca trabajó en los doce meses.</li>
-      <li id="n25">Centro de Estudios Justicia y Sociedad UC, <a href="https://justiciaysociedad.uc.cl/wp-content/uploads/2021/12/Informe-Doce-Meses-Final.pdf"><i>Reinserción, desistimiento y reincidencia en mujeres privadas de libertad en Chile. Informe de doce meses</i></a> (2018). Buscó trabajo el 51%. De ellas, al 52% la rechazaron explícitamente por sus antecedentes: el 27% del total.</li>
-      <li id="n26">Centro de Estudios Justicia y Sociedad UC, <a href="https://justiciaysociedad.uc.cl/wp-content/uploads/2021/12/Informe-Doce-Meses-Final.pdf"><i>Reinserción, desistimiento y reincidencia en mujeres privadas de libertad en Chile. Informe de doce meses</i></a> (2018). Reincidencia según trabajo durante el año: ninguno, 80%; solo independiente, 35%; remunerado, 28%.</li>
-      <li id="n27">Centro de Estudios Justicia y Sociedad UC, <a href="https://justiciaysociedad.uc.cl/wp-content/uploads/2021/12/Informe-Doce-Meses-Final.pdf"><i>Reinserción, desistimiento y reincidencia en mujeres privadas de libertad en Chile. Informe de doce meses</i></a> (2018). Entre las mujeres con dependencia de drogas al salir, el 57% no trabajó en todo el año. Entre las que no tenían síntomas, el 19%.</li>
-      <li id="n28"><i>Emol</i>, <a href="https://www.emol.com/noticias/Nacional/2026/03/06/1193476/encarcelamiento-femenino-alcanza-maximo-historico.html">Encarcelamiento femenino alcanza máximo histórico</a> (6 de marzo de 2026), con datos de la Red de Acción Carcelaria. El 87,1% declaró no tener una calificación laboral formal al ingresar.</li>
-      <li id="n29">Hogar de Cristo, <a href="https://www.hogardecristo.cl/banner-home/khristian-briones-3-000-personas-no-fueron-mis-victimas/">entrevista a Khristian Briones</a> (7 de octubre de 2026).</li>
-      <li id="n30">ChileAtiende, <a href="https://www.chileatiende.gob.cl/fichas/2335-eliminacion-de-antecedentes-penales">Eliminación de antecedentes penales</a>. También pide buena conducta y al menos cuarto básico. Algunas condenas por delitos que impiden trabajar con niños tienen un plazo mayor.</li>
-      <li id="n31">Dirección del Trabajo, <a href="https://dt.gob.cl/portal/1628/w3-article-60778.html">¿Puede el empleador exigir un certificado de antecedentes?</a>. Da como ejemplo un cargo que atiende directamente a menores.</li>
-      <li id="n32">Dipres y Ministerio de Desarrollo Social y Familia, <a href="https://www.dipres.gob.cl/597/articles-341646_doc_pdf.pdf">evaluación del programa Abriendo Caminos, formulación 2025</a>. La estimación es de 72.312 niños, niñas y adolescentes.</li>
-      <li id="n33"><i>Emol</i>, <a href="https://www.emol.com/noticias/Nacional/2026/03/06/1193476/encarcelamiento-femenino-alcanza-maximo-historico.html">Encarcelamiento femenino alcanza máximo histórico</a> (6 de marzo de 2026). El 82,5% son madres.</li>
-      <li id="n34">Murray, J., Farrington, D. y Sekol, I., <a href="https://doi.org/10.1037/a0026407">«Children’s antisocial behavior, mental health, drug use, and educational performance after parental incarceration»</a>, <i>Psychological Bulletin</i> (2012). Cerca de 10% más de riesgo de conductas antisociales. Los autores piden mejores estudios.</li>
-      <li id="n35">Centro de Estudios Justicia y Sociedad UC, <a href="https://justiciaysociedad.uc.cl/wp-content/uploads/2021/12/Informe-Doce-Meses-Final.pdf"><i>Reinserción, desistimiento y reincidencia en mujeres privadas de libertad en Chile. Informe de doce meses</i></a> (2018). El 32% declaró que no cometió algún delito por su pareja, su familia o sus hijos.</li>
-      <li id="n36">Centro de Estudios Justicia y Sociedad UC, <a href="https://justiciaysociedad.uc.cl/wp-content/uploads/2021/12/Informe-Doce-Meses-Final.pdf"><i>Reinserción, desistimiento y reincidencia en mujeres privadas de libertad en Chile. Informe de doce meses</i></a> (2018). Es el 51% de las mujeres con hijos de 18 años o menos.</li>
-      <li id="n37">Juntos por la Reinserción, Fundación Paz Ciudadana y Centro de Estudios Justicia y Sociedad UC, <a href="https://www.juntosporlareinsercion.cl/_files/ugd/5c7175_0e484dc3ce61455fb900fe9d44d67a54.pdf"><i>Hablemos de reinserción</i></a> (2025). Cita a Morales y otros (2018).</li>
-      <li id="n38">Duwe, G. y Johnson, B., <a href="https://doi.org/10.1177/0032885515618468">«The Effects of Prison Visits From Community Volunteers on Offender Recidivism»</a>, <i>The Prison Journal</i> (2015). </li>
-      <li id="n39">Fundación Mujer Levántate, <a href="https://mujerlevantate.cl/voluntariado/">voluntariado</a>.</li>
-      <li id="n40">Fundación Invictus, <a href="https://www.fundacioninvictus.cl/pastoral-nacional-carcelaria">Pastoral Nacional Carcelaria</a>.</li>
-      <li id="n41">Obispado de Temuco, <a href="https://obispadotemuco.cl/pastoral-carcelaria-de-temuco-vivio-jornada-de-reflexion-evaluacion-y-fraternidad/">jornada de la Pastoral Carcelaria</a>.</li>
-      <li id="n42">Bozick, R. y otros, <a href="https://www.rand.org/pubs/external_publications/EP67650.html">«Does providing inmates with education improve postrelease outcomes? A meta-analysis»</a>, <i>Journal of Experimental Criminology</i> (2018). </li>
-      <li id="n43">Gendarmería de Chile, <a href="https://html.gendarmeria.gob.cl/doc/reinsercion/ESTUDIO_REINCIDENCIA_EGRESADOS_2016(DIC2019).pdf"><i>Reincidencia delictual en egresados(as) del subsistema penitenciario cerrado, año 2016</i></a> (2019). El informe <i>Hablemos de reinserción</i> recoge estas cifras y advierte que no permiten atribuir la diferencia al programa.</li>
-      <li id="n44">Bibliotecas en Recintos Penitenciarios, <a href="https://www.bibliotecaspublicas.gob.cl/bibliotecas-en-recintos-penitenciarios/como-participar">cómo participar</a>. El voluntariado se hace con instituciones de educación superior.</li>
-      <li id="n45">Corporación Abriendo Puertas, <a href="https://www.corporacionabriendopuertas.cl/participa/voluntariado/">voluntariado</a>. También busca psicólogos. Revisado en diciembre de 2026.</li>
-      <li id="n46">Bibliotecas en Recintos Penitenciarios, <a href="https://www.bibliotecaspublicas.gob.cl/bibliotecas-en-recintos-penitenciarios">presentación</a>. A fines de 2024 había 82 bibliotecas.</li>
-      <li id="n47">Juntos por la Reinserción, Fundación Paz Ciudadana y Centro de Estudios Justicia y Sociedad UC, <a href="https://www.juntosporlareinsercion.cl/_files/ugd/5c7175_0e484dc3ce61455fb900fe9d44d67a54.pdf"><i>Hablemos de reinserción</i></a> (2025). Cita la evaluación del Centro de Estudios en Seguridad Ciudadana y el BID (2023). A los doce meses: 10,7% y 19,9%.</li>
-      <li id="n48">Banco Interamericano de Desarrollo, <a href="https://www.iadb.org/es/blog/seguridad-ciudadana/nuevos-enfoques-para-la-reinsercion-social-de-mujeres-en-transicion-hacia-la-libertad">Nuevos enfoques para la reinserción social de mujeres en transición hacia la libertad</a> (8 de marzo de 2024). Se compararon participantes con mujeres de características similares. Las participantes que buscaron empleo consiguieron uno en el 48% de los casos.</li>
-      <li id="n49">Juntos por la Reinserción, <a href="https://www.juntosporlareinsercion.cl/">sitio de la red</a>. Revisado en diciembre de 2026.</li>
-      <li id="n50">ChileAtiende y Gendarmería de Chile, <a href="https://www.chileatiende.gob.cl/fichas/1609-realizar-oferta-de-trabajo-para-personas-en-proceso-de-reinsercion">Realizar oferta de trabajo para personas en proceso de reinserción</a>.</li>
-      <li id="n51"><i>Diario Financiero</i>, <a href="https://www.df.cl/sostenibilidad/reinsercion-laboral-el-rol-de-las-empresas-en-evitar-la-reincidencia-de">El rol de las empresas en evitar la reincidencia</a>. Artículo de junio de 2024. La red había conseguido 400 cupos. De las 110 personas que entraron, el 35% siguió tres meses o más.</li>
+      <li id="n1">Juntos por la Reinserción, Fundación Paz Ciudadana y Centro de Estudios Justicia y Sociedad UC, <a href="https://www.juntosporlareinsercion.cl/_files/ugd/5c7175_0e484dc3ce61455fb900fe9d44d67a54.pdf"><i>Hablemos de reinserción</i></a> (2025). Cita a Morales y otros (2018).</li>
+      <li id="n2">Duwe, G. y Johnson, B., <a href="https://doi.org/10.1177/0032885515618468">«The Effects of Prison Visits From Community Volunteers on Offender Recidivism»</a>, <i>The Prison Journal</i> (2015). </li>
+      <li id="n3">Fundación Mujer Levántate, <a href="https://mujerlevantate.cl/voluntariado/">voluntariado</a>.</li>
+      <li id="n4">Fundación Invictus, <a href="https://www.fundacioninvictus.cl/pastoral-nacional-carcelaria">Pastoral Nacional Carcelaria</a>.</li>
+      <li id="n5">Obispado de Temuco, <a href="https://obispadotemuco.cl/pastoral-carcelaria-de-temuco-vivio-jornada-de-reflexion-evaluacion-y-fraternidad/">jornada de la Pastoral Carcelaria</a>.</li>
+      <li id="n6">Bozick, R. y otros, <a href="https://www.rand.org/pubs/external_publications/EP67650.html">«Does providing inmates with education improve postrelease outcomes? A meta-analysis»</a>, <i>Journal of Experimental Criminology</i> (2018). </li>
+      <li id="n7">Gendarmería de Chile, <a href="https://html.gendarmeria.gob.cl/doc/reinsercion/ESTUDIO_REINCIDENCIA_EGRESADOS_2016(DIC2019).pdf"><i>Reincidencia delictual en egresados(as) del subsistema penitenciario cerrado, año 2016</i></a> (2019). El informe <i>Hablemos de reinserción</i> recoge estas cifras y advierte que no permiten atribuir la diferencia al programa.</li>
+      <li id="n8">Bibliotecas en Recintos Penitenciarios, <a href="https://www.bibliotecaspublicas.gob.cl/bibliotecas-en-recintos-penitenciarios/como-participar">cómo participar</a>. El voluntariado se hace con instituciones de educación superior.</li>
+      <li id="n9">Corporación Abriendo Puertas, <a href="https://www.corporacionabriendopuertas.cl/participa/voluntariado/">voluntariado</a>. También busca psicólogos. Revisado en diciembre de 2026.</li>
+      <li id="n10">Bibliotecas en Recintos Penitenciarios, <a href="https://www.bibliotecaspublicas.gob.cl/bibliotecas-en-recintos-penitenciarios">presentación</a>. A fines de 2024 había 82 bibliotecas.</li>
+      <li id="n11">Juntos por la Reinserción, Fundación Paz Ciudadana y Centro de Estudios Justicia y Sociedad UC, <a href="https://www.juntosporlareinsercion.cl/_files/ugd/5c7175_0e484dc3ce61455fb900fe9d44d67a54.pdf"><i>Hablemos de reinserción</i></a> (2025). Cita la evaluación del Centro de Estudios en Seguridad Ciudadana y el BID (2023). A los doce meses: 10,7% y 19,9%.</li>
+      <li id="n12">Banco Interamericano de Desarrollo, <a href="https://www.iadb.org/es/blog/seguridad-ciudadana/nuevos-enfoques-para-la-reinsercion-social-de-mujeres-en-transicion-hacia-la-libertad">Nuevos enfoques para la reinserción social de mujeres en transición hacia la libertad</a> (8 de marzo de 2024). Se compararon participantes con mujeres de características similares. Las participantes que buscaron empleo consiguieron uno en el 48% de los casos.</li>
+      <li id="n13">Juntos por la Reinserción, <a href="https://www.juntosporlareinsercion.cl/">sitio de la red</a>. Revisado en diciembre de 2026.</li>
+      <li id="n14">ChileAtiende y Gendarmería de Chile, <a href="https://www.chileatiende.gob.cl/fichas/1609-realizar-oferta-de-trabajo-para-personas-en-proceso-de-reinsercion">Realizar oferta de trabajo para personas en proceso de reinserción</a>.</li>
+      <li id="n15"><i>Diario Financiero</i>, <a href="https://www.df.cl/sostenibilidad/reinsercion-laboral-el-rol-de-las-empresas-en-evitar-la-reincidencia-de">El rol de las empresas en evitar la reincidencia</a>. Artículo de junio de 2024. La red había conseguido 400 cupos. De las 110 personas que entraron, el 35% siguió tres meses o más.</li>
+      <li id="n16">Gendarmería de Chile, <a href="https://html.gendarmeria.gob.cl/doc/reinsercion/ESTUDIO_REINCIDENCIA_EGRESADOS_2016(DIC2019).pdf"><i>Reincidencia delictual en egresados(as) del subsistema penitenciario cerrado, año 2016</i></a> (2019). Cuenta las nuevas condenas de 16.640 personas durante los dos años siguientes a su salida.</li>
+      <li id="n17"><i>Diario UChile</i>, <a href="https://radio.uchile.cl/2026/02/26/carceles-superan-los-62-mil-internos-10-mil-mas-que-la-cifra-critica-de-2023/">Cárceles superan los 62 mil internos</a> (26 de febrero de 2026), con datos de Gendarmería. Las plazas eran 42.437.</li>
+      <li id="n18">World Prison Brief, <a href="https://www.prisonstudies.org/country/chile">ficha de Chile</a>, en inglés. Revisado en diciembre de 2026. La tasa de 329 es de noviembre de 2025.</li>
+      <li id="n19">CIPER, <a href="https://www.ciperchile.cl/2025/10/25/seguridad-con-evidencia-por-que-invertir-en-reinsercion-funciona/">columna sobre reinserción, con datos de Juntos por la Reinserción y Paz Ciudadana</a> (25 de octubre de 2025).</li>
+      <li id="n20">Juntos por la Reinserción, Fundación Paz Ciudadana y Centro de Estudios Justicia y Sociedad UC, <a href="https://www.juntosporlareinsercion.cl/_files/ugd/5c7175_0e484dc3ce61455fb900fe9d44d67a54.pdf"><i>Hablemos de reinserción</i></a> (2025). Datos de enero de 2025, según la comuna que declara cada persona. Las otras son Iquique, Valparaíso, La Pintana, Alto Hospicio, San Bernardo y Estación Central.</li>
+      <li id="n21">Juntos por la Reinserción, Fundación Paz Ciudadana y Centro de Estudios Justicia y Sociedad UC, <a href="https://www.juntosporlareinsercion.cl/_files/ugd/5c7175_0e484dc3ce61455fb900fe9d44d67a54.pdf"><i>Hablemos de reinserción</i></a> (2025). El 54% declaró al ingresar que no había completado su escolaridad.</li>
+      <li id="n22">Juntos por la Reinserción, Fundación Paz Ciudadana y Centro de Estudios Justicia y Sociedad UC, <a href="https://www.juntosporlareinsercion.cl/_files/ugd/5c7175_0e484dc3ce61455fb900fe9d44d67a54.pdf"><i>Hablemos de reinserción</i></a> (2025). Cita a Morales y otros, Fundación Paz Ciudadana (2016): el 42,5% de los adultos presos pasó antes por un centro de menores, y la mayoría viene de sectores de bajos ingresos.</li>
+      <li id="n23">Gendarmería de Chile, <a href="https://html.gendarmeria.gob.cl/doc/reinsercion/ESTUDIO_REINCIDENCIA_EGRESADOS_2016(DIC2019).pdf"><i>Reincidencia delictual en egresados(as) del subsistema penitenciario cerrado, año 2016</i></a> (2019). El 74,5% de quienes reincidieron lo hizo en los primeros doce meses.</li>
+      <li id="n24">Juntos por la Reinserción, Fundación Paz Ciudadana y Centro de Estudios Justicia y Sociedad UC, <a href="https://www.juntosporlareinsercion.cl/_files/ugd/5c7175_0e484dc3ce61455fb900fe9d44d67a54.pdf"><i>Hablemos de reinserción</i></a> (2025). Noruega mide la reincidencia a dos años. España siguió hasta 2019 a las personas liberadas en 2009, y registró un 19,8%.</li>
+      <li id="n25">Gendarmería de Chile, <a href="https://html.gendarmeria.gob.cl/doc/reinsercion/ESTUDIO_REINCIDENCIA_EGRESADOS_2016(DIC2019).pdf"><i>Reincidencia delictual en egresados(as) del subsistema penitenciario cerrado, año 2016</i></a> (2019). Las cifras por tipo de egreso están resumidas en el informe <i>Hablemos de reinserción</i> (2025).</li>
+      <li id="n26">Centro de Estudios Justicia y Sociedad UC, <a href="https://justiciaysociedad.uc.cl/wp-content/uploads/2021/12/Informe-Doce-Meses-Final.pdf"><i>Reinserción, desistimiento y reincidencia en mujeres privadas de libertad en Chile. Informe de doce meses</i></a> (2018). Es lo que contaron 153 mujeres que respondieron todas las entrevistas. En cada período, más de la mitad no delinquió.</li>
+      <li id="n27">Centro de Estudios Justicia y Sociedad UC, <a href="https://justiciaysociedad.uc.cl/wp-content/uploads/2021/12/Informe-Doce-Meses-Final.pdf"><i>Reinserción, desistimiento y reincidencia en mujeres privadas de libertad en Chile. Informe de doce meses</i></a> (2018). El 50% vivía en casa de un familiar a los doce meses. El 13% tuvo dificultades serias con la comida o el alojamiento.</li>
+      <li id="n28">Centro de Estudios Justicia y Sociedad UC, <a href="https://justiciaysociedad.uc.cl/wp-content/uploads/2021/12/Informe-Doce-Meses-Final.pdf"><i>Reinserción, desistimiento y reincidencia en mujeres privadas de libertad en Chile. Informe de doce meses</i></a> (2018). Entre los seis y los doce meses, el 40% no tuvo contacto con instituciones, sin considerar a Gendarmería. En el año completo fue el 17%.</li>
+      <li id="n29">Centro de Estudios Justicia y Sociedad UC, <a href="https://justiciaysociedad.uc.cl/wp-content/uploads/2021/12/Informe-Doce-Meses-Final.pdf"><i>Reinserción, desistimiento y reincidencia en mujeres privadas de libertad en Chile. Informe de doce meses</i></a> (2018). Reincidencia según el número de lugares en que vivieron. El informe aclara que estos cruces no demuestran causa.</li>
+      <li id="n30">Centro de Estudios Justicia y Sociedad UC, <a href="https://justiciaysociedad.uc.cl/wp-content/uploads/2021/12/Informe-Doce-Meses-Final.pdf"><i>Reinserción, desistimiento y reincidencia en mujeres privadas de libertad en Chile. Informe de doce meses</i></a> (2018). Reincidió el 78% de quienes tenían síntomas de dependencia a los doce meses, el 71% de quienes tenían síntomas de abuso y el 30% del resto.</li>
+      <li id="n31"><i>Vatican News</i>, <a href="https://www.vaticannews.va/es/iglesia/news/2025-12/redencion-jeannette-carcel-vaticano-jubileo-esperanza-papa.html">La redención de Jeannette</a> (diciembre de 2025).</li>
+      <li id="n32">Biblioteca del Congreso Nacional, <a href="https://www.bcn.cl/leychile/navegar?idNorma=244803">Ley 20.084 sobre responsabilidad penal de los adolescentes</a>. Se aplica a quienes tenían entre 14 y 17 años al momento del delito, por eso puede haber mayores de 18 cumpliendo una sanción.</li>
+      <li id="n33"><i>El Pingüino</i>, <a href="https://www.elpinguino.com/regional/reinsercion-social-juvenil-registra-alza-de-11-en-sus-usuarios/">balance del Servicio Nacional de Reinserción Social Juvenil</a> (6 de julio de 2026), con datos al 30 de abril.</li>
+      <li id="n34">Servicio Nacional de Reinserción Social Juvenil, <a href="https://www.reinsercionjuvenil.gob.cl/wp-content/uploads/2026/09/INFORME-FINAL-CP.pdf">informe de la cuenta pública</a> (2026). Tenía 18 años o más el 51,2%; entre 16 y 17, el 40,3%; entre 14 y 15, el 8,6%.</li>
+      <li id="n35">Servicio Nacional de Reinserción Social Juvenil, <a href="https://www.reinsercionjuvenil.gob.cl/wp-content/uploads/2026/09/INFORME-FINAL-CP.pdf">informe de la cuenta pública</a> (2026). De los 6.734 jóvenes, 3.805 no estaban estudiando, el 56,5%.</li>
+      <li id="n36">Servicio Nacional de Menores, <a href="https://www.sename.cl/web/wp-content/uploads/2024/10/Informe-Ejecutivo-Reincidencia-Cohorte-2009-2020.pdf"><i>Informe ejecutivo de reincidencia, cohortes 2009 a 2020</i></a> (octubre de 2024). Nueva condena a los 24 meses: 52,1% en el grupo de 2009, 46,4% en 2015, 39,8% en 2017, 31,6% en 2019 y 25,6% en 2020.</li>
+      <li id="n37">Servicio Nacional de Menores, <a href="https://www.sename.cl/web/wp-content/uploads/2024/10/Informe-Ejecutivo-Reincidencia-Cohorte-2009-2020.pdf"><i>Informe ejecutivo de reincidencia, cohortes 2009 a 2020</i></a> (octubre de 2024). Grupo que egresó en 2020: 58,1% entre los 14 y 15 años, 36,3% entre los 16 y 17, 23,9% entre los 18 y 19, y 20,8% desde los 20.</li>
+      <li id="n38">Servicio Nacional de Reinserción Social Juvenil, <a href="https://www.reinsercionjuvenil.gob.cl/wp-content/uploads/2026/09/INFORME-FINAL-CP.pdf">informe de la cuenta pública</a> (2026). La Estrategia de Acompañamiento Postegreso es voluntaria para el joven.</li>
+      <li id="n39">Centro de Estudios Justicia y Sociedad UC, <a href="https://justiciaysociedad.uc.cl/wp-content/uploads/2021/12/Informe-Doce-Meses-Final.pdf"><i>Reinserción, desistimiento y reincidencia en mujeres privadas de libertad en Chile. Informe de doce meses</i></a> (2018). El 32% nunca trabajó en los doce meses.</li>
+      <li id="n40">Centro de Estudios Justicia y Sociedad UC, <a href="https://justiciaysociedad.uc.cl/wp-content/uploads/2021/12/Informe-Doce-Meses-Final.pdf"><i>Reinserción, desistimiento y reincidencia en mujeres privadas de libertad en Chile. Informe de doce meses</i></a> (2018). Buscó trabajo el 51%. De ellas, al 52% la rechazaron explícitamente por sus antecedentes: el 27% del total.</li>
+      <li id="n41">Centro de Estudios Justicia y Sociedad UC, <a href="https://justiciaysociedad.uc.cl/wp-content/uploads/2021/12/Informe-Doce-Meses-Final.pdf"><i>Reinserción, desistimiento y reincidencia en mujeres privadas de libertad en Chile. Informe de doce meses</i></a> (2018). Reincidencia según trabajo durante el año: ninguno, 80%; solo independiente, 35%; remunerado, 28%.</li>
+      <li id="n42">Centro de Estudios Justicia y Sociedad UC, <a href="https://justiciaysociedad.uc.cl/wp-content/uploads/2021/12/Informe-Doce-Meses-Final.pdf"><i>Reinserción, desistimiento y reincidencia en mujeres privadas de libertad en Chile. Informe de doce meses</i></a> (2018). Entre las mujeres con dependencia de drogas al salir, el 57% no trabajó en todo el año. Entre las que no tenían síntomas, el 19%.</li>
+      <li id="n43"><i>Emol</i>, <a href="https://www.emol.com/noticias/Nacional/2026/03/06/1193476/encarcelamiento-femenino-alcanza-maximo-historico.html">Encarcelamiento femenino alcanza máximo histórico</a> (6 de marzo de 2026), con datos de la Red de Acción Carcelaria. El 87,1% declaró no tener una calificación laboral formal al ingresar.</li>
+      <li id="n44">Hogar de Cristo, <a href="https://www.hogardecristo.cl/banner-home/khristian-briones-3-000-personas-no-fueron-mis-victimas/">entrevista a Khristian Briones</a> (7 de octubre de 2026).</li>
+      <li id="n45">ChileAtiende, <a href="https://www.chileatiende.gob.cl/fichas/2335-eliminacion-de-antecedentes-penales">Eliminación de antecedentes penales</a>. También pide buena conducta y al menos cuarto básico. Algunas condenas por delitos que impiden trabajar con niños tienen un plazo mayor.</li>
+      <li id="n46">Dirección del Trabajo, <a href="https://dt.gob.cl/portal/1628/w3-article-60778.html">¿Puede el empleador exigir un certificado de antecedentes?</a>. Da como ejemplo un cargo que atiende directamente a menores.</li>
+      <li id="n47">Dipres y Ministerio de Desarrollo Social y Familia, <a href="https://www.dipres.gob.cl/597/articles-341646_doc_pdf.pdf">evaluación del programa Abriendo Caminos, formulación 2025</a>. La estimación es de 72.312 niños, niñas y adolescentes.</li>
+      <li id="n48"><i>Emol</i>, <a href="https://www.emol.com/noticias/Nacional/2026/03/06/1193476/encarcelamiento-femenino-alcanza-maximo-historico.html">Encarcelamiento femenino alcanza máximo histórico</a> (6 de marzo de 2026). El 82,5% son madres.</li>
+      <li id="n49">Murray, J., Farrington, D. y Sekol, I., <a href="https://doi.org/10.1037/a0026407">«Children’s antisocial behavior, mental health, drug use, and educational performance after parental incarceration»</a>, <i>Psychological Bulletin</i> (2012). Cerca de 10% más de riesgo de conductas antisociales. Los autores piden mejores estudios.</li>
+      <li id="n50">Centro de Estudios Justicia y Sociedad UC, <a href="https://justiciaysociedad.uc.cl/wp-content/uploads/2021/12/Informe-Doce-Meses-Final.pdf"><i>Reinserción, desistimiento y reincidencia en mujeres privadas de libertad en Chile. Informe de doce meses</i></a> (2018). El 32% declaró que no cometió algún delito por su pareja, su familia o sus hijos.</li>
+      <li id="n51">Centro de Estudios Justicia y Sociedad UC, <a href="https://justiciaysociedad.uc.cl/wp-content/uploads/2021/12/Informe-Doce-Meses-Final.pdf"><i>Reinserción, desistimiento y reincidencia en mujeres privadas de libertad en Chile. Informe de doce meses</i></a> (2018). Es el 51% de las mujeres con hijos de 18 años o menos.</li>
       <li id="n52">Mitchell, M. y otros, <a href="https://doi.org/10.1016/j.jcrimjus.2016.07.006">«The effect of prison visitation on reentry success: A meta-analysis»</a>, <i>Journal of Criminal Justice</i> (2016). El <a href="https://www.ojp.gov/library/publications/effect-prison-visitation-reentry-success-meta-analysis">resumen está en inglés</a>.</li>
       <li id="n53">Mitchell, M. y otros, <a href="https://doi.org/10.1016/j.jcrimjus.2016.07.006">«The effect of prison visitation on reentry success: A meta-analysis»</a>, <i>Journal of Criminal Justice</i> (2016). En el primer año la diferencia fue de 53%.</li>
       <li id="n54">Casey, W., Copp, J. y Bales, W., <a href="https://doi.org/10.1177/0887403420919480">«Releases From a Local Jail: The Impact of Visitation on Recidivism»</a>, <i>Criminal Justice Policy Review</i> (2020). Siguió 6.565 salidas.</li>
@@ -402,75 +271,10 @@ blockquote footer{font:500 14px/1.45 var(--f-ui); color:var(--gris)}
       <li id="n68">World Prison Brief, <a href="https://www.prisonstudies.org/country/chile">ficha de Chile</a>, en inglés. Revisado en diciembre de 2026. Las mujeres eran el 8,2% de la población penal en noviembre de 2025.</li>
       <li id="n69">Dipres y Ministerio de Desarrollo Social y Familia, <a href="https://www.dipres.gob.cl/597/articles-341646_doc_pdf.pdf">evaluación del programa Abriendo Caminos, formulación 2025</a>. Los niños conocidos son los que declara la persona presa.</li>
     </ol>
-  </section>
-</div>
+</details></section>
 </main>
 
-
-<style id="guia-css">
-.guia{position:fixed; z-index:20; font-family:var(--f-ui); opacity:0; pointer-events:none; transition:opacity .2s}
-.guia.ver{opacity:1; pointer-events:auto}
-.guia ol{list-style:none; margin:0; padding:0}
-.guia a{display:flex; gap:10px; align-items:baseline; text-decoration:none; color:var(--gris); font:500 14px/1.3 var(--f-ui); padding:7px 0 7px 14px; border-left:3px solid var(--linea)}
-.guia a b{font:400 16px/1 'Anton',Impact,sans-serif; color:inherit; min-width:.8em}
-.guia a:hover{color:var(--negro)}
-.guia a.activo{color:var(--negro); font-weight:700; border-left-color:var(--coral)}
-.guia a.activo b{color:var(--coral)}
-.guia .g-tit{font:italic 400 15px/1.2 var(--f-texto); color:var(--gris); margin:0 0 10px}
-.guia-fila{display:none}
-@media (min-width:1180px){
-  .guia{top:110px; left:max(24px, calc(50% - 340px - 250px)); width:210px; background:var(--crema); padding:16px 16px 12px; border:1px solid var(--linea)}
-}
-@media (max-width:1179px){
-  .guia{top:var(--guia-top,0px); left:0; right:0; background:var(--crema); border-bottom:1px solid var(--linea); box-shadow:0 2px 10px rgba(0,0,0,.06)}
-  .guia .g-tit{display:none}
-  .cab{padding-top:calc(clamp(48px,7vw,96px) + 52px)}
-  .guia-fila{display:flex; align-items:center; gap:4px; padding:0 8px 0 18px; height:52px}
-  .guia-btn{display:flex; align-items:center; gap:10px; flex:1; min-width:0; background:none; border:0; padding:0; font:700 15px/1.2 var(--f-ui); color:var(--negro); text-align:left; cursor:pointer}
-  .guia-btn b{font:400 20px/1 'Anton',Impact,sans-serif; color:var(--coral)}
-  .guia-btn span{overflow:hidden; text-overflow:ellipsis; white-space:nowrap}
-  .guia-btn i{font-style:normal; color:var(--gris); margin-left:auto; transition:transform .2s}
-  .guia.abierta .guia-btn i{transform:rotate(180deg)}
-  .guia-flecha{flex:none; width:40px; height:40px; border:0; background:none; font:700 20px/1 var(--f-ui); color:var(--negro); cursor:pointer}
-  .guia-flecha:disabled{color:var(--linea); cursor:default}
-  .guia ol{display:none; padding:4px 18px 14px}
-  .guia.abierta ol{display:block}
-}
-.parte{scroll-margin-top:72px}
-@media (prefers-reduced-motion:reduce){.guia{transition:none}}
-</style>
-<script>
-(function(){
-  var links=[].slice.call(document.querySelectorAll('.indice ol a'));
-  if(!links.length) return;
-  var items=links.map(function(a,i){return {id:a.getAttribute('href').slice(1), txt:a.textContent, n:i+1}});
-  var nav=document.createElement('nav'); nav.className='guia'; nav.setAttribute('aria-label','Capítulos de este desafío');
-  nav.innerHTML='<div class="guia-fila"><button class="guia-flecha" data-d="-1" aria-label="Capítulo anterior">‹</button><button class="guia-btn" aria-expanded="false"><b></b><span></span><i>▾</i></button><button class="guia-flecha" data-d="1" aria-label="Capítulo siguiente">›</button></div><p class="g-tit">En este desafío</p><ol>'+
-    items.map(function(it){return '<li><a href="#'+it.id+'"><b>'+it.n+'</b>'+it.txt+'</a></li>'}).join('')+'</ol>';
-  document.body.appendChild(nav);
-  var as=[].slice.call(nav.querySelectorAll('ol a')), btn=nav.querySelector('.guia-btn'), actual=0;
-  function ir(i){var el=document.getElementById(items[i].id); if(el) el.scrollIntoView({behavior: matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'}); nav.classList.remove('abierta'); btn.setAttribute('aria-expanded','false');}
-  as.forEach(function(a,i){a.addEventListener('click',function(e){e.preventDefault(); ir(i);})});
-  btn.addEventListener('click',function(){var ab=nav.classList.toggle('abierta'); btn.setAttribute('aria-expanded',ab)});
-  [].forEach.call(nav.querySelectorAll('.guia-flecha'),function(f){f.addEventListener('click',function(){var j=actual+ +f.dataset.d; if(j>=0&&j<items.length) ir(j);})});
-  var indice=document.querySelector('.indice');
-  function marcar(){
-    var y=innerHeight*0.3, k=0;
-    items.forEach(function(it,i){var el=document.getElementById(it.id); if(el && el.getBoundingClientRect().top<=y) k=i;});
-    actual=k;
-    as.forEach(function(a,i){a.classList.toggle('activo',i===k); if(i===k) a.setAttribute('aria-current','true'); else a.removeAttribute('aria-current');});
-    btn.querySelector('b').textContent=items[k].n; btn.querySelector('span').textContent=items[k].txt;
-    var fl=nav.querySelectorAll('.guia-flecha'); fl[0].disabled=k===0; fl[1].disabled=k===items.length-1;
-    var r=indice.getBoundingClientRect(); var notas=document.getElementById('notas');
-    var fin=notas && notas.getBoundingClientRect().top<innerHeight*0.5;
-    var mg=document.querySelector('.migas'); nav.style.setProperty('--guia-top', (mg ? Math.max(0, Math.round(mg.getBoundingClientRect().bottom)) : 0)+'px');
-    var movil=matchMedia('(max-width:1179px)').matches; /* en móvil la barra se ve desde el inicio */
-    nav.classList.toggle('ver', (movil || r.bottom<0) && !fin);
-    if(!nav.classList.contains('ver')) nav.classList.remove('abierta');
-  }
-  addEventListener('scroll',marcar,{passive:true}); addEventListener('resize',marcar); marcar();
-})();
-</script>
+<script src="../js/desafio.js?v=1"></script>
 <script src="../js/datos/areas.js?v=46"></script>
 <script src="../js/menu.js?v=5" data-base="../"></script>
 </body>
