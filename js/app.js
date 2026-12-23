@@ -31,10 +31,6 @@
     'animales':'animales','agua-residuos':'agua-residuos','incendios':'incendios','seguridad-barrio':'seguridad-barrio','reinsercion':'reinsercion','violencia':'violencia','calle-vivienda':'calle-vivienda','fin-de-mes':'fin-de-mes','buen-trato-trabajo':'buen-trato','trato-digno':'discapacidad','neurodivergencias':'neurodivergencias','adicciones':'adicciones','duelo':'duelo','donacion':'donacion','ninos-hospitalizados':'ninos-hospitalizados','alimentacion':'alimentacion','cohesion':'cohesion','migrantes':'migrantes','indigenas':'indigenas','trastornos-alimentarios':'trastornos-alimentarios','soledad-mayores':'soledad','edadismo':'edadismo','salud-mental-jovenes':'salud-mental-jovenes','primera-infancia':'primera-infancia','proteccion-infancia':'proteccion-infancia','pantallas':'pantallas','convivencia-escolar':'convivencia-escolar','proyecto-de-vida':'proyecto-de-vida','brecha-digital':'brecha-digital','proteccion-mayores':'proteccion-mayores','riesgos-adolescencia':'riesgos-adolescencia','pobreza-infantil':'pobreza-infantil','nivelacion':'nivelacion','leer-comprender':'leer-comprender','cuidar-a-quien-cuida':'cuidar-a-quien-cuida','redes-de-cuidado':'redes-de-cuidado','violencia-colegios':'violencia-colegios','estigma':'estigma','suicidio':'suicidio','empleo':'empleo','emprendedores':'emprendedores'};
   function listo(id){ return !!D[id] || !!PAGINAS[id]; }
   function colorTema(id){ var d = D[id]; if (d && d.color) return d.color; var t = tema(id); return t ? area(t.areas[0]).c : 'coral'; }
-  /* 23 dic 2026: las noticias con evidencia (formato nuevo) son las que se muestran en el inicio y en «Más noticias».
-     Las anteriores siguen en la lista completa, en el buscador y en sus enlaces. */
-  var VIGENTES = NOTICIAS.filter(function(n){ return n.evidencia; });
-  if (VIGENTES.length < 4) VIGENTES = NOTICIAS;
   function noticiasDe(id){ return NOTICIAS.filter(function(n){ return n.temas.indexOf(id) > -1; }); }
   function dominio(u){ try { return new URL(u).hostname.replace(/^www\./,''); } catch(e){ return u; } }
 
@@ -142,12 +138,8 @@
     return orden;
   }
   /* botón «Esto me importa. ¿Qué puedo hacer?» (igual al de las páginas de desafío). En el inicio lleva a la sección «¿Qué puedo hacer?» de la noticia. */
-  /* destino del botón: la parte «¿Qué puedo hacer?» (#p3) del primer desafío ya escrito de la noticia, igual que el botón de esa página.
-     Si ninguno de sus desafíos está escrito todavía, la sección «¿Qué puedo hacer?» de la propia noticia. */
+  /* destino del botón: la acción de hoy, dentro de la noticia */
   function destinoQueHacer(n, enLaNoticia){
-    if (n.evidencia) return enLaNoticia ? '#que-hacer' : '#/noticia/' + n.id + '?ir=que-hacer';
-    var x = n.temas.filter(function(t){ return PAGINAS[ALIAS_T[t] || t]; })[0];
-    if (x) return 'desafio/' + PAGINAS[ALIAS_T[x] || x] + '.html#p3';
     return enLaNoticia ? '#que-hacer' : '#/noticia/' + n.id + '?ir=que-hacer';
   }
   function botonQueHacer(href){
@@ -155,7 +147,7 @@
   }
   function vistaInicio(){
     /* 18 dic 2026: abre con las noticias del último día (la principal grande y las demás al lado), una cinta con las anteriores y después las causas */
-    var ns = VIGENTES.slice(), dia = ns.length ? ns[0].iso : '';
+    var ns = NOTICIAS.slice(), dia = ns.length ? ns[0].iso : '';
     var delDia = ns.filter(function(n){ return n.iso === dia; });
     var lado = delDia.slice(1, 4); ns.forEach(function(n){ if (lado.length < 3 && n.iso !== dia) lado.push(n); });
     var cinta = ns.filter(function(n){ return delDia.indexOf(n) < 0 && lado.indexOf(n) < 0; }).slice(0, 12);
@@ -416,7 +408,7 @@
       '<section class="envoltura" style="padding-bottom:96px">' +
         '<form class="buscador-noticias" id="fNot" role="search" onsubmit="return false">' +
           '<label>Causa<select id="fNotCausa"><option value="">Todas las causas</option>' + causas.map(function(a){ return '<option value="' + a.id + '"' + (q.causa === a.id ? ' selected' : '') + '>' + esc(a.n) + '</option>'; }).join('') + '</select></label>' +
-          '<label>Palabra o desafío<input id="fNotQ" type="search" autocomplete="off" placeholder="Ej.: soledad, colegio, cuidadoras" value="' + esc(q.q || '') + '"></label>' +
+          '<label>Palabra o desafío<input id="fNotQ" type="search" autocomplete="off" placeholder="Ej.: soledad, colegio, barrio" value="' + esc(q.q || '') + '"></label>' +
         '</form>' +
         '<p class="buscador-cuenta" id="fNotCuenta" aria-live="polite"></p>' +
         '<div class="noticias" id="fNotLista">' + NOTICIAS.map(function(n){
@@ -444,24 +436,20 @@
     pintar();
   }
   function vistaNoticia(id){
-    /* 18 dic 2026: página de noticia con el diseño del nuevo inicio. Orden: causa y fecha, título, gancho,
-       «Haz esto hoy», foto, «Qué pasó» en párrafos, los desafíos (los escritos con foto y su primera acción) y más noticias. */
-    var n = NOTICIAS.find(function(x){ return x.id === id; }); if (!n) return vistaNoEncontrada();
+    var n = NOTICIAS.find(function(x){ return x.id === id; }); if (!n) return vistaNoticias({}); /* noticia retirada: se muestra la lista */
     var t0 = tema(n.temas[0]), c0 = t0 ? area(t0.areas[0]) : null;
-    var frases = String(n.que).split(/(?<=[.»”])\s+(?=[A-ZÁÉÍÓÚÑ«“¿¡])/), parrafos = [], buf = '';
-    frases.forEach(function(f){ buf = buf ? buf + ' ' + f : f; if (buf.length > 200){ parrafos.push(buf); buf = ''; } });
-    if (buf) parrafos.push(buf);
     function desafio(x, k){
       var t = tema(x); if (!t) return '';
-      var c = colorTema(x), acc = (window.ACCIONES || []).find(function(a){ return a.tema === t.id; });
+      var c = colorTema(x);
+      /* temas[0] es el desafío principal; los demás van como enlace pequeño */
+      if (k) return '<a class="i2-hd" href="#/tema/' + x + '"><small>También toca</small><b>' + esc(t.n) + '</b><span class="i2-hd-f" aria-hidden="true">→</span></a>';
       if (listo(x)) return '<a class="i2-nd i2-a-' + c + '" href="#/tema/' + x + '">' + foto(fotosDe(x)[0], 'i2-nd-foto') +
-        '<span class="i2-nd-txt"><small>Es parte del desafío</small><b>' + esc(t.n) + '</b><span class="i2-nd-d">' + esc(n.puente && !k ? n.puente : t.d) + '</span>' +
-        (acc && !n.evidencia ? '<span class="i2-nd-acc"><i>Otra cosa que puedes hacer</i>' + esc(acc.t) + '</span>' : '') +
+        '<span class="i2-nd-txt"><small>Es parte del desafío</small><b>' + esc(t.n) + '</b><span class="i2-nd-d">' + esc(n.puente || t.d) + '</span>' +
         '<span class="i2-nd-ir">Ver el desafío <span aria-hidden="true">→</span></span></span></a>';
       return '<a class="i2-hd" href="#/tema/' + x + '"><small>Es parte del desafío</small><b>' + esc(t.n) + '</b><span class="i2-hd-f" aria-hidden="true">→</span><span class="i2-hd-p">Pronto lo explicamos a fondo; mientras, ahí están las noticias que lo tocan.</span></a>';
     }
     /* formato del 23 dic 2026: qué pasó, por qué te importa, qué puedes hacer hoy con la evidencia que lo respalda, y el desafío */
-    function cuerpoNuevo(){
+    function cuerpo(){
       var e = n.evidencia;
       function enlace(f){ return '<a href="' + esc(f.u) + '" target="_blank" rel="noopener">' + esc(f.n) + '</a>'; }
       return '<div class="i2-col i2-nn-txt"><h2 class="i2-kick">Qué pasó</h2><p>' + esc(n.que) + '</p>' +
@@ -472,21 +460,15 @@
           '<div class="i2-nn-ev"><h3>Por qué sirve</h3><p>' + esc(e.t) + '</p><p>' + esc(e.limite) + '</p><p class="i2-nn-fuente">Estudio: ' + enlace(e) + '</p></div></section>' +
         '<section class="i2-ancho i2-nn-des"><h2>Si quieres hacer más</h2><div class="i2-nn-des-l">' + n.temas.map(desafio).join('') + '</div></section>';
     }
-    var otras = VIGENTES.filter(function(x){ return x.id !== n.id && x.temas.some(function(t){ return n.temas.indexOf(t) > -1; }); });
-    VIGENTES.forEach(function(x){ if (otras.length < 3 && x.id !== n.id && otras.indexOf(x) < 0) otras.push(x); });
+    var otras = NOTICIAS.filter(function(x){ return x.id !== n.id && x.temas.some(function(t){ return n.temas.indexOf(t) > -1; }); });
+    NOTICIAS.forEach(function(x){ if (otras.length < 3 && x.id !== n.id && otras.indexOf(x) < 0) otras.push(x); });
     otras = otras.slice(0, 3);
     return '<article class="ini2 i2-nota">' +
       '<header class="i2-ancho i2-nn-cab"><div><p class="i2-nn-meta">' + (c0 ? '<span class="i2-nn-causa i2-a-' + c0.c + '">' + esc(c0.n) + '</span>' : '') + '<span>' + fecha(n.iso) + '</span></p>' +
         '<h1>' + esc(n.t) + '</h1><p class="i2-nn-g">' + esc(n.gancho) + '</p>' +
         botonQueHacer(destinoQueHacer(n, true)) + '</div>' +
         '<figure class="i2-nn-foto"><img src="' + esc(n.img) + '" alt=""></figure></header>' +
-      (n.evidencia ? cuerpoNuevo() :
-      '<div class="i2-col i2-nn-txt"><p class="i2-kick">Qué pasó</p><p>' + esc(parrafos[0] || '') + '</p>' +
-        (parrafos.length > 1 ? '<details class="i2-nn-mas-txt"><summary><span class="i2-lm-a">Leer más</span><span class="i2-lm-c">Leer menos</span></summary>' + parrafos.slice(1).map(function(x){ return '<p>' + esc(x) + '</p>'; }).join('') + '</details>' : '') + '</div>' +
-      '<section class="i2-ancho i2-nn-des" id="que-hacer"><h2>¿Qué puedo hacer?</h2>' +
-        '<p class="i2-hp-hoy i2-nn-hoy"><b>Empieza hoy</b>' + esc(n.hoy) + '</p>' +
-        '<p class="i2-nn-des-int">¿Quieres hacer más? Esta noticia es parte de ' + (n.temas.length > 1 ? 'estos desafíos' : 'este desafío') + ', y ahí encuentras otras formas de ayudar.</p>' +
-        '<div class="i2-nn-des-l">' + n.temas.map(desafio).join('') + '</div></section>') +
+      cuerpo() +
       (otras.length ? '<section class="i2-ancho i2-nn-mas"><h2>Más noticias</h2><div class="i2-nts">' + otras.map(function(x){
         var t = tema(x.temas[0]);
         return '<a class="i2-nt" href="#/noticia/' + x.id + '"><img src="' + esc(x.img) + '" alt="" loading="lazy"><p class="i2-f">' + fecha(x.iso) + '</p><h3>' + esc(x.t) + '</h3><p>' + esc(x.gancho) + '</p>' + (t ? '<p class="i2-d">' + esc(t.n) + '</p>' : '') + '</a>';
@@ -589,7 +571,7 @@
     if (r.q.ir){ var destino = document.getElementById(r.q.ir); if (destino) destino.scrollIntoView(); }
     if (sec === 'tema' && D[r.p[1]]) activarTema(r.p[1]);
     if (sec === 'buscar') activarBuscar(r.q.q || '');
-    if (sec === 'noticias') activarNoticias();
+    if (document.getElementById('fNot')) activarNoticias();
     if (!sec || sec === 'minga') activarInicio();
     var btn = document.getElementById('btnHoy');
     btn.setAttribute('href', sec === 'tema' && D[r.p[1]] ? '#hoy' : '#areas');
