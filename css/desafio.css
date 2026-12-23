@@ -199,3 +199,6 @@ body{font-size:18px}
 .buscar-orgs i{flex:none;font:700 26px/1 var(--ui)}
 .buscar-orgs:hover b{text-decoration:underline}
 @media(max-width:940px){.barra{flex-wrap:wrap;gap:8px}.nav{width:100%;overflow-x:auto;scrollbar-width:none}.nav::-webkit-scrollbar{display:none}}
+/* mientras carga la tipografía, la de reemplazo es más ancha */
+h1,.puertas b,.sigue b{overflow-wrap:anywhere}
+@media(max-width:360px){.puertas{grid-template-columns:1fr}.puertas a+a{border-left:3px solid var(--neg);border-top:0}}
