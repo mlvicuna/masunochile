@@ -60,7 +60,8 @@ window.RELACIONADOS = {
  "soledad-mayores": [
   "brecha-digital",
   "proteccion-mayores",
-  "redes-de-cuidado"
+  "redes-de-cuidado",
+  "incendios"
  ],
  "nivelacion": [
   "leer-comprender",
@@ -132,7 +133,8 @@ window.RELACIONADOS = {
   "soledad-mayores",
   "proteccion-mayores",
   "primera-infancia",
-  "pobreza-infantil"
+  "pobreza-infantil",
+  "incendios"
  ],
  "violencia-colegios": [
   "convivencia-escolar",
@@ -289,7 +291,8 @@ window.RELACIONADOS = {
   "estigma",
   "pobreza-infantil",
   "migrantes",
-  "empleo"
+  "empleo",
+  "incendios"
  ],
  "violencia": [
   "proteccion-infancia",
@@ -306,6 +309,14 @@ window.RELACIONADOS = {
   "proteccion-mayores",
   "pobreza-infantil",
   "adicciones"
+ ],
+ "incendios": [
+  "calle-vivienda",
+  "redes-de-cuidado",
+  "soledad-mayores",
+  "seguridad-barrio",
+  "trato-digno",
+  "estigma"
  ],
  "reinsercion": [
   "empleo",

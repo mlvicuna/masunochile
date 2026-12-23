@@ -104,7 +104,7 @@
     'reinsercion': [U('1679797850019-3d0d8659a695', '50% 45%', 'Un hombre de barba trabaja una tabla de madera con las manos')],
     'seguridad-barrio': [U('1529456559600-c3e56a82b3e1', '50% 60%', 'Vecinos caminan por una calle de casas bajas pintadas de colores')],
     'violencia': [U('1609703244163-8a9b0056e2a3', '50% 35%', 'Una mujer joven de pelo oscuro mira hacia un lado')],
-    'incendios': [P('19894924', '50% 45%', 'Un carro de bomberos frente a un incendio en Linares')],
+    'incendios': [U('1705763924764-73f32e8db95c', '50% 40%', 'Un bombero sube por una escala durante un ejercicio')],
     'agua-residuos': [U('1616680214084-22670de1bc82', '50% 45%', 'Voluntarios limpian una playa')],
     'animales': [U('1633857816315-1513abfc8f08', '50% 40%', 'Una mujer abraza a un perro')]
   };
