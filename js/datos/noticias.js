@@ -236,7 +236,7 @@ window.NOTICIAS=[
 {
 "id": "no-dejarlo-solo",
 "acciones": [
-2
+1
 ],
 "t": "No dejar solo a quien se ve mal",
 "iso": "2026-12-04",
@@ -343,7 +343,9 @@ window.NOTICIAS=[
 },
 {
 "id": "la-regla-del-30",
-"acciones": [],
+"acciones": [
+2
+],
 "t": "La regla del 30: cuándo un incendio crece rápido",
 "iso": "2026-11-30",
 "img": "https://images.pexels.com/photos/19832604/pexels-photo-19832604.jpeg?auto=compress&cs=tinysrgb&w=1600",

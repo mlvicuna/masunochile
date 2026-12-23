@@ -827,17 +827,17 @@ window.ACCIONES = [
  {
   "tema": "incendios",
   "n": 1,
-  "donde": "En tu casa, este fin de semana",
-  "t": "Instalar un detector de humo en tu casa",
-  "r": "En los incendios de viviendas, la tasa de muertes es cerca de la mitad donde hay un detector que funciona. Avisa cuando todavía se puede salir caminando.",
+  "donde": "Donde te toque: la casa, el trabajo o la micro",
+  "t": "Aprender reanimación",
+  "r": "Es probable que la uses con alguien conocido, porque la mayoría de los paros ocurre en la casa. No hace falta ser médico, y las compresiones solas bastan para ayudar a un adulto.",
   "url": "desafio/incendios.html#hacer-1"
  },
  {
   "tema": "incendios",
   "n": 2,
-  "donde": "Donde te toque: la casa, el trabajo o la micro",
-  "t": "Aprender reanimación",
-  "r": "Es probable que la uses con alguien conocido, porque la mayoría de los paros ocurre en la casa. No hace falta ser médico, y las compresiones solas bastan para ayudar a un adulto.",
+  "donde": "Con tus vecinos, cada año antes del verano",
+  "t": "Formar con tus vecinos un comité de prevención de incendios y organizar una charla",
+  "r": "En Florida se comparó lo que pasó cuando hubo más charlas de prevención: disminuyeron los incendios por quemas que se escapan, fogatas, cigarrillos y niños que juegan con fuego. Son descuidos que se pueden conversar entre vecinos.",
   "url": "desafio/incendios.html#hacer-2"
  },
  {
