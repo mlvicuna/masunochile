@@ -29,7 +29,7 @@ window.ACCIONES = [
   "n": 1,
   "donde": "En tu trabajo o tu comunidad, una tarde",
   "t": "Hacer un taller sobre edadismo",
-  "r": "Entender mejor la vejez ya cambia algo. La revisión de 63 estudios, con más de seis mil participantes, encontró que la educación y el contacto entre generaciones mejoran las actitudes hacia las personas mayores.",
+  "r": "Aprender sobre la vejez y conocer a personas mayores mejora la actitud hacia ellas, según una revisión de 63 estudios.",
   "url": "desafio/edadismo.html#hacer-1"
  },
  {
@@ -37,7 +37,7 @@ window.ACCIONES = [
   "n": 2,
   "donde": "Dos veces a la semana, durante varios meses",
   "t": "Participar como voluntario en un programa que reúne a jóvenes y personas mayores",
-  "r": "En Renca, Paine y Melipilla se midieron los prejuicios de 68 voluntarios antes y después de acompañar por teléfono a personas mayores.",
+  "r": "En Renca, Paine y Melipilla se preguntó a 68 voluntarios qué pensaban de la vejez, antes y después de acompañar por teléfono a personas mayores. En 50 de ellos bajaron las ideas negativas sobre la salud en esa etapa.",
   "url": "desafio/edadismo.html#hacer-2"
  },
  {
@@ -45,7 +45,7 @@ window.ACCIONES = [
   "n": 3,
   "donde": "En un colegio o en tu barrio, durante un año",
   "t": "Organizar un programa que reúna a jóvenes y personas mayores",
-  "r": "El ejemplo más estudiado partió en escuelas públicas de Baltimore, en Estados Unidos, donde personas mayores ayudaban a leer a los niños al menos 15 horas a la semana, bastante más que un taller de barrio.",
+  "r": "En escuelas públicas de Baltimore, en Estados Unidos, personas mayores ayudaban a leer a los niños. Los de tercero básico leyeron mejor que los de otras escuelas, y los envíos a inspectoría por mala conducta bajaron cerca de la mitad.",
   "url": "desafio/edadismo.html#hacer-3"
  },
  {
@@ -205,7 +205,7 @@ window.ACCIONES = [
   "n": 1,
   "donde": "Una vez a la semana, cerca de tu casa",
   "t": "Leerles a niños pequeños en el consultorio o el jardín de un barrio vulnerable",
-  "r": "Los niños aprenden más palabras cuando el adulto que lee también pregunta, los deja contar y relaciona la historia con su vida. El efecto es modesto y depende de la constancia: con pocas sesiones casi no se nota.",
+  "r": "Los niños aprenden más palabras cuando el adulto que lee también pregunta y los deja contar. En dos consultas pediátricas de Nueva York, voluntarios leían en la sala de espera y cada niño se llevaba un libro.",
   "url": "desafio/pobreza-infantil.html#hacer-1"
  },
  {
@@ -213,7 +213,7 @@ window.ACCIONES = [
   "n": 2,
   "donde": "Con regularidad, durante al menos unos meses",
   "t": "Hacer tutorías a niños de un colegio de un barrio vulnerable",
-  "r": "Las tutorías están entre lo que mejor funciona en educación, sobre todo en los primeros cursos y con varias sesiones por semana.",
+  "r": "No hace falta ser profesor: en 21 ensayos, los niños con un tutor voluntario leyeron y escribieron mejor que sus compañeros. En Chile avanzaron más los que se llevaban mejor con su tutor.",
   "url": "desafio/pobreza-infantil.html#hacer-2"
  },
  {
@@ -877,7 +877,7 @@ window.ACCIONES = [
   "n": 1,
   "donde": "En tu casa, durante este mes",
   "t": "Esterilizar a tu mascota",
-  "r": "Evita las camadas de tu animal para siempre. En los machos tiene otro efecto que ayuda: a seis de cada diez perros que se escapaban, la operación les redujo ese hábito al menos a la mitad.",
+  "r": "Evita para siempre las camadas de tu animal. En los machos tiene otro efecto útil: a seis de cada diez perros que se escapaban, la operación les redujo ese hábito al menos a la mitad.",
   "url": "desafio/animales.html#hacer-1"
  },
  {
@@ -885,7 +885,7 @@ window.ACCIONES = [
   "n": 2,
   "donde": "Cuando tú o alguien cercano quiera una mascota",
   "t": "Adoptar en vez de comprar",
-  "r": "El efecto es directo: un animal sale del refugio o de la calle y su lugar queda para otro. En Estados Unidos se preguntó a más de 22 mil personas que habían adoptado.",
+  "r": "Un animal sale del refugio o de la calle y su lugar queda para otro. En Estados Unidos se preguntó a más de 22 mil personas que habían adoptado, y casi todas evaluaron bien la experiencia un mes después.",
   "url": "desafio/animales.html#hacer-2"
  },
  {
@@ -893,7 +893,7 @@ window.ACCIONES = [
   "n": 3,
   "donde": "En tu barrio, durante unos dos o tres meses",
   "t": "Organizar con la municipalidad operativos de esterilización masiva en el barrio",
-  "r": "Esterilizar cambia las cosas cuando participan muchos y se repite en el tiempo. En una provincia de Tailandia donde se hizo así, después se veían menos perros por kilómetro y menos cachorros.",
+  "r": "Esterilizar cambia más las cosas cuando participan muchos y se repite. En una provincia de Tailandia donde se hizo así, después se veían menos perros por kilómetro y menos cachorros.",
   "url": "desafio/animales.html#hacer-3"
  }
 ];
