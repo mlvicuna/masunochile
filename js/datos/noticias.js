@@ -61,7 +61,7 @@ window.NOTICIAS=[
 "id": "cuidar-el-barrio",
 "t": "Cuidar el barrio, de vecino a vecino",
 "iso": "2026-12-06",
-"img": "https://images.unsplash.com/photo-1660847426374-d0bbab07e1f0?w=1600&q=75&auto=format&fit=crop",
+"img": "https://images.unsplash.com/photo-1586107214375-16e7993b8fd6?w=1600&q=75&auto=format&fit=crop",
 "temas": [
 "seguridad-barrio"
 ],
