@@ -1,10 +1,11 @@
 # Minga Social (+1): cómo se trabaja en este sitio
 
 ## Siempre, sin que haya que pedirlo
-Antes de escribir o cambiar cualquier texto del sitio, cargar estas tres skills y seguirlas:
+Antes de escribir o cambiar cualquier texto del sitio, cargar estas cuatro skills y seguirlas:
 1. **minga-tono**: la voz.
 2. **minga-foco**: el ángulo, qué puede hacer cada persona.
-3. **minga-desarrollar-desafio**: la estructura de cada página.
+3. **minga-redaccion**: cómo se cuentan los datos, con una tesis y en prosa.
+4. **minga-desarrollar-desafio**: la estructura de cada página.
 
 Si alguna no está disponible, decirlo antes de empezar y seguir al menos las reglas de más abajo. Si una skill y este archivo se contradicen, vale la regla más estricta y se avisa.
 
@@ -12,6 +13,7 @@ Si alguna no está disponible, decirlo antes de empezar y seguir al menos las re
 - **Ninguna cifra de dinero**: ni precios, ni sueldos, pensiones, bonos, fondos, deudas, estafas o presupuestos, tampoco en notas ni noticias. Se dice con palabras, porcentajes o comparaciones.
 - **Nada coloquial**: «dinero», nunca «plata»; «trabajo», nunca «pega». Los subtítulos nombran el tema con sobriedad: «El acceso al tratamiento», no «Cuando falta la plata». Las citas textuales se respetan.
 - **Sin culpables ni política**, sin asustar y sin culpar al lector.
+- **Los datos se traducen.** Cada desafío tiene una tesis apoyada en al menos dos fuentes, y el texto explica qué significan los datos en vez de ponerlos en fila. Lo que es interpretación se nota como tal. Las acciones son breves. El modelo es `desafio/soledad.html`; las páginas que aún no se reescriben no sirven de modelo de redacción.
 - **Toda cifra lleva su nota**, con una fuente que se abrió y se leyó.
 - **No se califica ni se compara el respaldo de las acciones**, en ninguna parte del sitio, tampoco en las notas. No van frases como «el respaldo es débil», «aquí la evidencia es más sólida», «es la acción con mejor respaldo» o «nadie lo ha medido». Si una acción tiene respaldo, basta. Sí se cuenta qué encontró cada estudio, aunque el efecto sea pequeño o no lo haya, y se dice «se asocia a» cuando no muestra causa. Los datos que faltan en Chile van en «Lo que todavía no sabemos». Las acciones se ordenan solo por el compromiso que piden. Esta regla vale por sobre la skill minga-desarrollar-desafio, que pide decir cuando la evidencia es débil.
 - **Nada de actualidad puntual en los desafíos** (`desafio/*.html`): cada página debe seguir siendo cierta en dos años. No van casos policiales, tragedias recientes, anuncios, proyectos de ley en trámite, campañas con fecha ni frases como «este año», «ahora se discute» o «todavía no se publica». Un caso real se cuenta sin fecha y solo si enseña algo. Las encuestas, los censos y las leyes vigentes sí van, con su año, porque el año es parte del dato.
@@ -22,9 +24,10 @@ Si alguna no está disponible, decirlo antes de empezar y seguir al menos las re
 ## Revisión obligatoria antes de publicar
 1. Correr `python3 herramientas/revisar.py <página>` en cada página cambiada. Los errores se corrigen; los avisos se miran uno por uno.
 2. Leer en voz de lector la lista de subtítulos que entrega. Si uno suena coloquial o efectista, se cambia.
-3. Releer el texto nuevo completo con las listas finales de las tres skills:
+3. Releer el texto nuevo completo con las listas finales de las cuatro skills:
    - **Tono**: las preguntas de «Revisión antes de entregar».
    - **Foco**: las preguntas de «Prueba antes de entregar».
+   - **Redacción**: las preguntas de «Prueba antes de entregar».
    - **Desarrollar desafío**: «Al terminar», y que cada acción tenga respaldo.
 4. Al contar los cambios, decir en una línea por skill qué se revisó y qué se corrigió. Si algo no se cumple o no se pudo revisar, se dice.
 

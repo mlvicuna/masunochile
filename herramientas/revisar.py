@@ -24,7 +24,7 @@ TICS = re.compile(r'\b(?:precisamente|en el fondo|conviene)\b', re.I)
 SECCIONES = ['p1', 'p2', 'p3', 'p7', 'p4', 'p5', 'p6']
 # Diseño en dos partes (css/desafio.css): primero lo que puede hacer el lector y después el tema a fondo.
 SECCIONES_DOS_PUERTAS = ['p2', 'p3', 'p7', 'p1', 'p4', 'p5', 'p6']
-LARGOS = {'p1': (1350, 1600), 'p2': (120, 190), 'p3': (630, 875), 'p4': (500, 1100), 'p5': (190, 265), 'p6': (450, 550)}
+LARGOS = {'p1': (1350, 1850), 'p2': (120, 190), 'p3': (400, 600), 'p4': (500, 1100), 'p5': (190, 265), 'p6': (450, 550)}
 MARGEN = 0.1
 
 
@@ -69,8 +69,8 @@ def pagina(ruta):
     orden = list(dict.fromkeys(int(a) for a, _ in usos))
     if orden != sorted(orden):
         avi.append('las notas no están numeradas en el orden en que aparecen')
-    if not 50 <= len(notas) <= 70:
-        avi.append(f'{len(notas)} notas (la skill pide entre 50 y 70)')
+    if not 40 <= len(notas) <= 70:
+        avi.append(f'{len(notas)} notas (la skill pide entre 40 y 70)')
     if s.count('class="circulo"') > 3:
         err.append('más de tres acciones')
     for g in re.findall(r'<div class="grafico"[^>]*>', s):
