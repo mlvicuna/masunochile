@@ -1867,5 +1867,52 @@ window.ORGS_DESAFIOS = {
    "url": "https://colmevet.cl/",
    "dom": "colmevet.cl"
   }
+ ],
+ "enfermedades-graves": [
+  {
+   "n": "Fundación Savia",
+   "url": "https://fundacionsavia.cl",
+   "dom": "fundacionsavia.cl"
+  },
+  {
+   "n": "AHF Chile",
+   "url": "https://ahfchile.cl",
+   "dom": "ahfchile.cl"
+  },
+  {
+   "n": "Corporación Nacional del Cáncer",
+   "url": "https://conac.cl",
+   "dom": "conac.cl"
+  },
+  {
+   "n": "Corporación Yo Mujer",
+   "url": "https://corporacionyomujer.cl",
+   "dom": "corporacionyomujer.cl"
+  },
+  {
+   "n": "Corporación Maxi-Vida",
+   "url": "https://maxi-vida.cl",
+   "dom": "maxi-vida.cl"
+  },
+  {
+   "n": "Asociación de Diabéticos de Chile",
+   "url": "https://adich.cl",
+   "dom": "adich.cl"
+  },
+  {
+   "n": "Asociación de Dializados y Trasplantados de Chile",
+   "url": "https://asodi.cl",
+   "dom": "asodi.cl"
+  },
+  {
+   "n": "Fundación Punto Seguido",
+   "url": "https://fundacionpuntoseguido.cl",
+   "dom": "fundacionpuntoseguido.cl"
+  },
+  {
+   "n": "Liga Chilena contra el Mal de Parkinson",
+   "url": "https://www.parkinson.cl",
+   "dom": "parkinson.cl"
+  }
  ]
 };

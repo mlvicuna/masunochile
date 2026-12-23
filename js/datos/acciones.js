@@ -449,6 +449,30 @@ window.ACCIONES = [
   "url": "desafio/ninos-hospitalizados.html#hacer-3"
  },
  {
+  "tema": "enfermedades-graves",
+  "n": 1,
+  "donde": "Con alguien cercano, desde su próximo control",
+  "t": "Acompañar a alguien en su tratamiento",
+  "r": "De todas las formas de apoyo, la práctica es la que más se relaciona con seguir bien un tratamiento. Y entre dos se recuerda más de lo que dijo el médico.",
+  "url": "desafio/enfermedades-graves.html#hacer-1"
+ },
+ {
+  "tema": "enfermedades-graves",
+  "n": 2,
+  "donde": "En tu trabajo, mientras dure el tratamiento",
+  "t": "Hacer posible el tratamiento en tu trabajo",
+  "r": "En Nueva York, las mujeres con cáncer de mama que sentían que su empleador les facilitaba el tratamiento tuvieron más del doble de posibilidades de conservar su trabajo. Eso muestra una relación, no prueba que una cosa cause la otra.",
+  "url": "desafio/enfermedades-graves.html#hacer-2"
+ },
+ {
+  "tema": "enfermedades-graves",
+  "n": 3,
+  "donde": "Unas horas, un día fijo de cada semana",
+  "t": "Acompañar a pacientes como voluntario en un hospital",
+  "r": "Un voluntario preparado escucha, hace compañía y ayuda a ubicarse. En un hospital de Canadá, eso fue lo que más valoraron los pacientes con cáncer de pulmón y sus familias.",
+  "url": "desafio/enfermedades-graves.html#hacer-3"
+ },
+ {
   "tema": "alimentacion",
   "n": 1,
   "donde": "Una o dos veces a la semana, cerca de tu casa o de tu trabajo",
