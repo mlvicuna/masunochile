@@ -1,5 +1,6 @@
 /* Noticias de Minga Social. Cada noticia puede ir en varios temas (campo temas). Origen: web-temas/noticias.js, 4 dic 2026. */
 /* 18 dic 2026: se agregan las 26 noticias del 4 al 15 de diciembre desde web-masuno/contenido.js. */
+/* 23 dic 2026: formato nuevo (ver «soledad-mayores»): que (40 a 60 palabras) + fuente, importa, hoy + como + evidencia, y puente al desafío. Una noticia usa el formato nuevo cuando trae «evidencia». */
 window.NOTICIAS=[
 {
 "id": "tejedoras-del-bosque",
@@ -909,14 +910,27 @@ window.NOTICIAS=[
 {
 "id": "soledad-mayores",
 "t": "Que nadie pase solo estas fiestas",
-"iso": "2026-11-22",
+"iso": "2026-12-21",
 "img": "https://images.unsplash.com/photo-1695556746253-ab635cedac50?w=1600&q=75&auto=format&fit=crop",
 "temas": [
 "soledad-mayores"
 ],
-"gancho": "Casi la mitad de los mayores en Chile se siente sola.",
-"hoy": "Llama hoy a una persona mayor que conozcas, sin motivo.",
-"que": "El 47% de las personas mayores de 65 años en Chile se ha sentido sola en forma reciente, según la Encuesta Bicentenario UC 2026, publicada a comienzos de noviembre. El 22 de noviembre de 2026, El Mercurio consultó a especialistas y a personas reconocidas en 100 Líderes Mayores 2026, que distinguen la soledad elegida de la «soledad no deseada» y advierten que las fiestas de fin de año agudizan la segunda, sobre todo cuando faltan redes familiares. A nivel nacional hay 79 personas mayores por cada 100 menores de 15 años.",
+"gancho": "Casi la mitad de las personas mayores de Chile se siente sola.",
+"que": "Las fiestas de fin de año pueden pesar más a quien no tiene con quién pasarlas. Lo explica Bianca Puntareli, terapeuta ocupacional y académica de la Universidad Andrés Bello, que distingue entre estar solo y sentirse solo. En Chile, el 49,2% de las personas mayores declara una soledad que no eligió, según el Observatorio del Envejecimiento UC-Confuturo.",
+"fuente": {
+"n": "G5noticias",
+"u": "https://g5noticias.cl/2026/12/21/pasaras-navidad-o-ano-nuevo-solo-las-claves-para-cuidar-tu-salud-emocional-durante-las-fiestas/"
+},
+"importa": "Una de esas personas puede ser la tía que enviudó, un antiguo profesor o la vecina que ya casi no sale. Quizás tienes su número guardado y hace meses que no lo marcas. La soledad tampoco termina con la cena de Navidad, así que tu compañía cuenta en estos días y también en enero.",
+"hoy": "Llama hoy a una persona mayor que esté sola y deja acordada la próxima llamada.",
+"como": "Pregúntale qué días y a qué hora le acomoda. Llámala al menos dos veces por semana durante un mes, deja que elija el tema y escúchala con calma.",
+"evidencia": {
+"t": "En un ensayo hecho en Texas participaron 240 personas que casi no salían de su casa. Dieciséis jóvenes con una capacitación breve llamaron a una parte de ellas, casi todos los días al comienzo y después al menos dos veces por semana. Al cabo de cuatro semanas, quienes recibieron las llamadas se sentían menos solos y tenían menos síntomas de depresión y ansiedad que los demás.",
+"limite": "El estudio probó llamadas repetidas, no una sola. Se hizo durante la pandemia y todavía hay pocos ensayos como este.",
+"n": "Kahlon y otros, JAMA Psychiatry (2021)",
+"u": "https://doi.org/10.1001/jamapsychiatry.2021.0113"
+},
+"puente": "Aquí puedes ver por qué tantas personas mayores se sienten solas y qué más puedes hacer.",
 "mujeres": false
 },
 {
