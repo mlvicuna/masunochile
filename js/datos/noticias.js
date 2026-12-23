@@ -71,14 +71,14 @@ window.NOTICIAS=[
 "n": "El Mercurio, Cartas",
 "u": "https://digital.elmercurio.com/2026/12/06/A/A44MRG59/734MRGML.2"
 },
-"importa": "El lugar donde vives también lo hacen quienes pasan por él todos los días. Es más fácil ponerse de acuerdo para limpiar una plaza o arreglar una escalera cuando los vecinos se conocen. Y eso puede partir por tu puerta y la de al lado.",
-"hoy": "Haz hoy un gesto amable con un vecino y repítelo cada semana durante un mes.",
-"como": "Preséntate, barre también su vereda, ayúdalo con las bolsas o invítalo a arreglar juntos el jardín de la entrada. Elige algo que puedas sostener: uno por semana basta.",
+"importa": "El lugar donde vives también lo hacen quienes pasan por él todos los días. En un rincón cuidado es más fácil detenerse a conversar. Y no hace falta arreglar el barrio entero: entre dos o tres casas pueden hacerse cargo de un jardín, una escalera o una esquina.",
+"hoy": "Habla hoy con dos vecinos y elijan un rincón del barrio para limpiarlo, plantarlo y mantenerlo juntos.",
+"como": "Partan por un lugar pequeño. Saquen la basura, planten algo que resista con poca agua y fijen un día al mes para mantenerlo. Si el terreno no es de ustedes, pidan permiso antes.",
 "evidencia": {
-"t": "En Estados Unidos, el Reino Unido y Australia, 4.284 personas participaron en tres ensayos. A una parte le pidieron al menos un gesto amable por semana durante cuatro semanas. En Estados Unidos y Australia, ese grupo terminó con más contactos en el barrio que los demás, y en Estados Unidos hubo también menos conflictos entre vecinos.",
-"limite": "Los cambios fueron pequeños y distintos en cada país. El estudio midió la relación entre vecinos, no si el barrio quedó mejor cuidado.",
-"n": "Lim y otros, Social Psychiatry and Psychiatric Epidemiology (2024)",
-"u": "https://doi.org/10.1007/s00127-024-02740-z"
+"t": "En Filadelfia, Estados Unidos, se sortearon 541 terrenos abandonados. En unos se sacó la basura, se plantó pasto y algunos árboles y se mantuvo el lugar; en otros solo se limpió, y el resto quedó igual. Quienes vivían cerca de los terrenos plantados usaron 76% más los espacios al aire libre para descansar y conversar, y dejaron de salir por temor 58% menos.",
+"limite": "El trabajo lo hicieron equipos de jardinería, con mantención regular durante todo el estudio. Falta saber si un grupo de vecinos logra lo mismo. En los terrenos que solo se limpiaron, esos cambios no fueron claros.",
+"n": "Branas y otros, PNAS (2018)",
+"u": "https://doi.org/10.1073/pnas.1718503115"
 },
 "puente": "Aquí puedes ver qué cambia cuando los vecinos se conocen y cómo organizarse en la cuadra.",
 "mujeres": false
@@ -98,14 +98,18 @@ window.NOTICIAS=[
 "n": "La Tercera, Cartas al director",
 "u": "https://www.latercera.com/cartas-al-director/noticia/salud-mental-a-la-espera/"
 },
-"importa": "Entre tus amigos, tu familia o tus compañeros de trabajo puede haber alguien más callado que de costumbre. Muchas veces uno lo nota y no dice nada, por temor a incomodar o a no encontrar las palabras. Ese mensaje suele recibirse mejor de lo que uno espera.",
-"hoy": "Escríbele hoy a alguien que lo esté pasando mal y pregúntale cómo está.",
-"como": "Cuéntale lo que has notado: «Te he visto más callado, ¿cómo estás?». Después escucha, sin apurar consejos. Si el malestar sigue, ofrécete a acompañarlo a pedir una hora. Si habla de no querer vivir, llamen al *4141, que atiende las 24 horas.",
+"importa": "Entre tus amigos, tu familia o tus compañeros de trabajo puede haber alguien más callado que de costumbre. Muchas veces uno lo nota y no dice nada, por temor a incomodar o a no encontrar las palabras. Para empezar no necesitas la frase perfecta. Basta con proponer un día y una hora.",
+"hoy": "Acuerda hoy verte o hablar cada semana con alguien que lo esté pasando mal.",
+"como": "Puedes escribirle: «Te he visto más callado, ¿nos tomamos un café el jueves?». Resérvale una hora a la semana durante unos tres meses y escucha, sin apurar consejos. Si el malestar sigue, ofrécete a acompañarlo a pedir una hora. Si habla de no querer vivir, llamen al *4141, que atiende las 24 horas.",
 "evidencia": {
-"t": "En una serie de experimentos, algunas personas enviaron un mensaje de apoyo a un conocido y otras lo dieron en persona a alguien que recién conocían. En ambos casos creyeron que sería peor recibido de lo que fue. Quien apoya se preocupa de decirlo bien, y quien lo recibe parece fijarse más en el cariño.",
-"limite": "Fueron grupos pequeños. El estudio muestra que el apoyo se recibe bien, pero no midió si la persona mejora después. Acompañar no reemplaza la atención profesional.",
-"n": "Dungan y otros, Psychological Science (2022)",
-"u": "https://doi.org/10.1177/09567976221082942"
+"t": "Una revisión reunió ensayos en que una persona, muchas veces voluntaria, acompañaba y escuchaba a otra que lo pasaba mal. En nueve de ellos, quienes tuvieron esa compañía quedaron con menos síntomas de depresión que quienes no la tuvieron. En los cinco que midieron a más largo plazo, la diferencia seguía, aunque era más pequeña.",
+"limite": "El efecto es modesto, y otra revisión, de 14 ensayos, no lo encontró al mirar solo la depresión. En casi todos, los acompañantes habían recibido una preparación. Acompañar no reemplaza la atención profesional.",
+"n": "Mead y otros, The British Journal of Psychiatry (2010)",
+"u": "https://doi.org/10.1192/bjp.bp.109.064089",
+"otro": {
+"n": "Siette y otros, BMJ Open (2017)",
+"u": "https://doi.org/10.1136/bmjopen-2016-014304"
+}
 },
 "puente": "Aquí puedes ver por qué cuesta pedir ayuda y cómo acompañar a quien la necesita.",
 "mujeres": false

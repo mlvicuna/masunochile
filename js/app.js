@@ -457,7 +457,7 @@
         '<h2 class="i2-kick">Por qué te importa</h2><p>' + esc(n.importa) + '</p></div>' +
         '<section class="i2-col i2-nn-hacer" id="que-hacer"><h2>¿Qué puedes hacer hoy?</h2>' +
           '<p class="i2-nn-accion">' + esc(n.hoy) + '</p><p>' + esc(n.como) + '</p>' +
-          '<div class="i2-nn-ev"><h3>Por qué sirve</h3><p>' + esc(e.t) + '</p><p>' + esc(e.limite) + '</p><p class="i2-nn-fuente">Estudio: ' + enlace(e) + '</p></div></section>' +
+          '<div class="i2-nn-ev"><h3>Por qué sirve</h3><p>' + esc(e.t) + '</p><p>' + esc(e.limite) + '</p><p class="i2-nn-fuente">' + (e.otro ? 'Estudios: ' : 'Estudio: ') + enlace(e) + (e.otro ? ' y ' + enlace(e.otro) : '') + '</p></div></section>' +
         '<section class="i2-ancho i2-nn-des"><h2>Si quieres hacer más</h2><div class="i2-nn-des-l">' + n.temas.map(desafio).join('') + '</div></section>';
     }
     var otras = NOTICIAS.filter(function(x){ return x.id !== n.id && x.temas.some(function(t){ return n.temas.indexOf(t) > -1; }); });
