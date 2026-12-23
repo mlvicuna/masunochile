@@ -448,7 +448,7 @@
     if (buf) parrafos.push(buf);
     function desafio(x){
       var t = tema(x); if (!t) return '';
-      var c = colorTema(x), d = D[x], acc = d && d.hoy && d.hoy[0];
+      var c = colorTema(x), acc = (window.ACCIONES || []).find(function(a){ return a.tema === t.id; });
       if (listo(x)) return '<a class="i2-nd i2-a-' + c + '" href="#/tema/' + x + '">' + foto(fotosDe(x)[0], 'i2-nd-foto') +
         '<span class="i2-nd-txt"><small>Es parte del desafío</small><b>' + esc(t.n) + '</b><span class="i2-nd-d">' + esc(t.d) + '</span>' +
         (acc ? '<span class="i2-nd-acc"><i>Otra cosa que puedes hacer</i>' + esc(acc.t) + '</span>' : '') +
@@ -481,16 +481,17 @@
      BUSCADOR
      ====================================================== */
   var INDICE = null;
+  /* palabras con que la gente busca un desafío y que no están en su nombre */
+  var SINONIMOS = {'violencia-colegios':['Acoso escolar, bullying'], 'pantallas':['Celular, ciberacoso, ciberbullying'], 'proyecto-de-vida':['Mentoría']};
   function armarIndice(){
     INDICE = [];
+    /* Lo que se busca de cada desafío sale de su página actual (nombre, descripción, acciones y organizaciones), no de los textos antiguos de js/temas. */
     LISTA.forEach(function(t){
-      var d = D[t.id], txt = t.n;
-      if (d){
-        txt += ' ' + d.bajada + ' ' + d.importa + ' ' + d.hoy.map(function(a){ return a.t + ' ' + a.d; }).join(' ') + ' ' +
-          d.capitulos.map(function(c){ return c.titulo + ' ' + c.bloques.map(function(b){ return b.p || (b.lista||[]).join(' ') || (b.cita ? b.cita.t + ' ' + b.cita.quien : '') || (b.cifra ? b.cifra.t : ''); }).join(' '); }).join(' ') + ' ' +
-          d.mas.map(function(m){ return m.t + ' ' + m.d; }).join(' ') + ' ' + d.faq.map(function(f){ return f.q + ' ' + f.a; }).join(' ');
-      }
-      INDICE.push({tipo:'tema', id:t.id, t:t.n, txt:txt, resumen: d ? d.bajada : (PAGINAS[t.id] ? t.d : 'Desafío en preparación.'), url:'#/tema/' + t.id});
+      var txt = [t.n, t.d].concat(
+        (window.ACCIONES || []).filter(function(a){ return a.tema === t.id; }).map(function(a){ return a.t + '. ' + a.r; }),
+        ((window.ORGS_DESAFIOS || {})[t.id] || []).map(function(o){ return o.n + (o.d ? '. ' + o.d : ''); }),
+        SINONIMOS[t.id] || []).join(' ');
+      INDICE.push({tipo:'tema', id:t.id, t:t.n, txt:txt, resumen:t.d, url:'#/tema/' + t.id});
     });
     NOTICIAS.forEach(function(n){ INDICE.push({tipo:'noticia', id:n.id, t:n.t, txt:n.t + ' ' + n.gancho + ' ' + n.que + ' ' + n.hoy, resumen:n.gancho, url:'#/noticia/' + n.id}); });
   }
