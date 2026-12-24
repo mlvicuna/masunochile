@@ -1914,5 +1914,52 @@ window.ORGS_DESAFIOS = {
    "url": "https://www.parkinson.cl",
    "dom": "parkinson.cl"
   }
+ ],
+ "convivencia": [
+  {
+   "n": "Fundación Mi Parque",
+   "url": "https://www.miparque.cl/",
+   "dom": "miparque.cl"
+  },
+  {
+   "n": "Ciudad Emergente",
+   "url": "https://ciudademergente.org/",
+   "dom": "ciudademergente.org"
+  },
+  {
+   "n": "Fundación Junto al Barrio",
+   "url": "https://juntoalbarrio.cl",
+   "dom": "juntoalbarrio.cl"
+  },
+  {
+   "n": "Casa de la Paz",
+   "url": "https://www.casadelapaz.cl",
+   "dom": "casadelapaz.cl"
+  },
+  {
+   "n": "Fundación Emilia",
+   "url": "https://fundacionemilia.cl",
+   "dom": "fundacionemilia.cl"
+  },
+  {
+   "n": "Bicicultura",
+   "url": "https://www.bicicultura.cl",
+   "dom": "bicicultura.cl"
+  },
+  {
+   "n": "Corporación Cultiva",
+   "url": "https://www.cultiva.cl",
+   "dom": "cultiva.cl"
+  },
+  {
+   "n": "Fundación Basura",
+   "url": "https://fundacionbasura.org",
+   "dom": "fundacionbasura.org"
+  },
+  {
+   "n": "Cruz Roja Chilena",
+   "url": "https://www.cruzroja.cl",
+   "dom": "cruzroja.cl"
+  }
  ]
 };

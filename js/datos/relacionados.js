@@ -223,11 +223,20 @@ window.RELACIONADOS = {
   "agua-residuos"
  ],
  "cohesion": [
+  "convivencia",
   "edadismo",
   "migrantes",
   "trato-digno",
   "convivencia-escolar",
   "redes-de-cuidado"
+ ],
+ "convivencia": [
+  "cohesion",
+  "seguridad-barrio",
+  "buen-trato-trabajo",
+  "violencia",
+  "agua-residuos",
+  "incendios"
  ],
  "migrantes": [
   "cohesion",
@@ -280,7 +289,8 @@ window.RELACIONADOS = {
   "edadismo",
   "migrantes",
   "neurodivergencias",
-  "enfermedades-graves"
+  "enfermedades-graves",
+  "convivencia"
  ],
  "empleo": [
   "proyecto-de-vida",
@@ -324,7 +334,8 @@ window.RELACIONADOS = {
   "proteccion-mayores",
   "fin-de-mes",
   "estigma",
-  "cohesion"
+  "cohesion",
+  "convivencia"
  ],
  "seguridad-barrio": [
   "cohesion",
@@ -334,7 +345,8 @@ window.RELACIONADOS = {
   "pobreza-infantil",
   "adicciones",
   "agua-residuos",
-  "animales"
+  "animales",
+  "convivencia"
  ],
  "incendios": [
   "calle-vivienda",
