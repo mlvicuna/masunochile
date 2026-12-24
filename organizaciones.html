@@ -83,18 +83,35 @@ h1{font:800 clamp(38px,5.2vw,60px)/1.05 var(--f-ui); letter-spacing:-.025em; mar
   function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
   function norm(s){return String(s||'').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'')}
   var CHICAS={de:1,del:1,la:1,las:1,los:1,el:1,y:1,e:1,en:1,para:1,por:1,con:1,a:1,al:1};
-  function nice(t){return t===t.toUpperCase()&&/[A-ZÁÉÍÓÚÑ]{4}/.test(t)?t.toLowerCase().replace(/[^\s]+/g,function(w,i){return /\w\.\w/.test(w)?w.toUpperCase():(i&&CHICAS[w])?w:w.charAt(0).toUpperCase()+w.slice(1)}):t}
+  // en el registro muchos nombres y direcciones vienen en mayúsculas o en minúsculas: aquí pasan a su forma normal
+  function nice(t){
+    t=String(t||'').trim();
+    if(t!==t.toLowerCase()&&(!/[A-ZÁÉÍÓÚÑ]{4}/.test(t)||/[a-z]{2}/.test(t))) return t.charAt(0).toUpperCase()+t.slice(1);
+    return t.toLowerCase().replace(/[a-zñáéíóúü]+/g,function(w,i,s){
+      if(w==='ong'||/^[^aeiouyáéíóúü]{3,}$/.test(w)||/^(?=[ivx]{2})x{0,3}(ix|iv|v?i{0,3})$/.test(w)) return w.toUpperCase();   // CMPC, Juan Pablo II, siglo XXI
+      if(/\d/.test(s.charAt(i-1))) return w;   // 2da, 3era
+      if(CHICAS[w]&&s.charAt(i+w.length)===' '&&/[^\s.,;:]\s$/.test(s.slice(0,i))) return w;
+      return w.charAt(0).toUpperCase()+w.slice(1);
+    });
+  }
+  // una descripción larga termina en su última oración completa: el resto está en el sitio de la organización
+  function breve(t){
+    t=t.charAt(0).toUpperCase()+t.slice(1); if(t.length<=300) return t;
+    var c=t.slice(0,300), rx=/[a-zñáéíóú)»”"]{3,}\.\s+(?=[A-ZÁÉÍÓÚÑ«“"¿])/g, m, f=0; while(m=rx.exec(c)) f=m.index+m[0].trim().length;
+    return f>90?c.slice(0,f):c.slice(0,c.lastIndexOf(' ')).replace(/[\s,;:.(-]+$/,'')+'…';
+  }
   function host(u){try{return new URL(u).hostname.replace(/^www\./,'')}catch(e){return u}}
   var RX=/\s*;\s*|\s+>\s+|\s*,\s+(?=https?:|www\.|\+?\d|[\w.-]+@)|\s+(?=https?:\/\/)/;
   function contacto(s){
     var out={links:[],addr:[]}; if(!s) return out;
     s.split(RX).map(function(x){return x.trim().replace(/^[>\s<|]+|[>\s<|]+$/g,'').replace(/^(Teléfonos?|tel)\s*:\s*/i,'').replace(/^tel:/i,'')}).filter(Boolean).forEach(function(p){
+      if(/^\S+(\.\.\.|…)$/.test(p)) return;   // enlaces que vienen cortados en el registro: no llevan a ninguna parte
       if(/instagram\.com/i.test(p)) out.links.push([p.indexOf('http')===0?p:'https://'+p,'Instagram']);
       else if(/facebook\.com/i.test(p)) out.links.push([p.indexOf('http')===0?p:'https://'+p,'Facebook']);
       else if(/^[\w.+-]+@[\w-]+(\.[\w-]+)+$/.test(p)) out.links.push(['mailto:'+p,'Correo']);
       else if(/^(https?:\/\/|www\.)\S+$/i.test(p)||/^[\w-]+(\.[\w-]+)+(\/\S*)?$/.test(p)){var u=p.indexOf('http')===0?p:'https://'+p; out.links.push([u,host(u)]);}
       else if(/^\+?[\d\s()-]{7,}$/.test(p)) out.links.push(['tel:'+p.replace(/[^\d+]/g,''),p]);
-      else {var em=p.match(/[\w.+-]+@[\w-]+(\.[\w-]+)+/g)||[]; em.forEach(function(e){out.links.push(['mailto:'+e.toLowerCase(),'Correo'])}); var rest=p.replace(/[\w.+-]+@[\w-]+(\.[\w-]+)+/g,'').trim(); if(/(https?:|www\.|linkedin|\.(cl|com|org)\b)/i.test(rest)){var m=rest.match(/https?:\/\/\S+/); if(m) out.links.push([m[0],host(m[0])]);} else if(rest&&/[a-z]{3}/i.test(rest)&&!/^\d+$/.test(rest)&&rest.length<90) out.addr.push(rest);}
+      else {var em=p.match(/[\w.+-]+@[\w-]+(\.[\w-]+)+/g)||[]; em.forEach(function(e){out.links.push(['mailto:'+e.toLowerCase(),'Correo'])}); var rest=p.replace(/[\w.+-]+@[\w-]+(\.[\w-]+)+/g,'').replace(/(?:\+?56 ?)?[2-9]\d{8}(?!\d)/g,function(n){out.links.push(['tel:'+n.replace(/[^\d+]/g,''),n]); return ''}).replace(/\s*Club Adulto Mayor$/i,'').replace(/^N[úu]mero de contacto:?/i,'').replace(/^[\s-]+|[\s-]+$/g,''); if(/(https?:|www\.|linkedin|\.(cl|com|org)\b)/i.test(rest)){var m=rest.match(/https?:\/\/\S+/); if(m) out.links.push([m[0],host(m[0])]);} else if(rest&&/[a-z]{3}/i.test(rest)&&!/^\d+$/.test(rest)&&rest.length<90) out.addr.push(rest);}
     });
     var seen={}; out.links=out.links.filter(function(l){if(seen[l[0]])return false; seen[l[0]]=1; return true});
     return out;
@@ -107,6 +124,9 @@ h1{font:800 clamp(38px,5.2vw,60px)/1.05 var(--f-ui); letter-spacing:-.025em; mar
   window.mingaLogo=function(img){ if(!img.naturalWidth||img.naturalWidth<32){var sp=img.parentNode; sp.outerHTML=sp.getAttribute('data-mono')} };
   // índice de texto por fila, una vez
   var ROWS=CAT.rows.map(function(r){var c=contacto(r[5]); return {r:r,c:c,t:norm(r[0]+' '+(CAT.subs[r[2]]||'')+' '+(CAT.acts[r[4]]||'')+' '+c.addr.join(' ')),l:c.links.length>0?(web(c)?2:1):0}});
+  // las sedes de una fundación van juntas en una tarjeta. Los clubes y consejos comunales no: muchos se llaman igual y son distintos
+  var CLUB=CAT.subs.indexOf('Club Adulto Mayor');
+  function local(r){return r[2]===CLUB||/ comunal /i.test(r[0])}
   var fa=document.getElementById('fa'), fr=document.getElementById('fr'), fq=document.getElementById('fq'), box=document.getElementById('res');
   fa.innerHTML+=CAT.areas.map(function(a){return '<option value="'+a[0]+'">'+esc(a[1])+'</option>'}).join('');
   fr.innerHTML+=CAT.regiones.map(function(r,i){return r==='Nacional'?'':'<option value="'+i+'">'+esc(r)+'</option>'}).join('');
@@ -118,7 +138,7 @@ h1{font:800 clamp(38px,5.2vw,60px)/1.05 var(--f-ui); letter-spacing:-.025em; mar
     var r=x.r, a=CAT.areas[r[1]][1], sub=CAT.subs[r[2]], act=CAT.acts[r[4]], rr=x.regs, reg=rr.length>3?rr.length+' regiones':rr.map(function(i){return i===16?'Alcance nacional':CAT.regiones[i]}).join(', ');
     var nom=nice(r[0]), h=web(x.c), m=mono(nom,r[1]+nom.length), lg=h?'<span class="logo" data-mono="'+esc(m)+'"><img src="https://www.google.com/s2/favicons?domain='+encodeURIComponent(h)+'&amp;sz=128" alt="" loading="lazy" onload="mingaLogo(this)" onerror="mingaLogo(this)"></span>':m;
     return '<article class="org"><div class="cab-org">'+lg+'<div><span class="tipo">'+esc(sub&&sub!==a?sub:a)+'</span><h2>'+esc(nom)+'</h2></div></div>'+(reg?'<span class="donde">'+esc(reg)+(x.c.addr.length?' · '+esc(nice(x.c.addr[0])):'')+'</span>':'')+
-      (act?'<p>'+esc(act)+'</p>':'')+
+      (act?'<p>'+esc(breve(act))+'</p>':'')+
       (x.c.links.length?'<div class="enlaces">'+x.c.links.slice(0,4).map(function(l){return '<a href="'+esc(l[0])+'"'+(l[0].indexOf('http')===0?' target="_blank" rel="noopener"':'')+'>'+esc(l[1])+'</a>'}).join('')+'</div>':'<span class="sin">Sin web ni correo registrados</span>')+'</article>';
   }
   function buscar(){
@@ -129,7 +149,7 @@ h1{font:800 clamp(38px,5.2vw,60px)/1.05 var(--f-ui); letter-spacing:-.025em; mar
       if(ai>-1&&r[1]!==ai) return;
       if(rg!==null&&r[3]!==rg&&r[3]!==16) return;
       for(var i=0;i<qs.length;i++) if(x.t.indexOf(qs[i])<0) return;
-      var k=norm(r[0]).replace(/[^a-z0-9]/g,''), o=por[k];
+      var k=norm(r[0]).replace(/[^a-z0-9]/g,'')+(local(r)?'|'+r[3]+'|'+r[5]:''), o=por[k];
       if(o){ if(r[3]>=0&&o.regs.indexOf(r[3])<0) o.regs.push(r[3]); if(x.l>o.l){o.c=x.c;o.l=x.l;} return; }
       o={r:r,c:x.c,l:x.l,regs:r[3]>=0?[r[3]]:[]}; por[k]=o; out.push(o);
     });
