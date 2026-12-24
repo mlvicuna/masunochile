@@ -69,7 +69,7 @@ window.ACCIONES = [
   "n": 1,
   "donde": "Una vez a la semana, durante varios meses",
   "t": "Enseñar con regularidad como voluntario en un programa de alfabetización digital para personas mayores",
-  "r": "Enseñar a usar internet está entre lo que mejor resulta para que las personas mayores se sientan menos solas. El efecto es modesto y aparece en varios ensayos. Lo que más cuenta es seguir yendo.",
+  "r": "Aprender a usar internet ayuda a las personas mayores a sentirse algo menos solas. Importa seguir yendo: en un ensayo el beneficio se notó a los seis meses y se diluyó al año.",
   "url": "desafio/brecha-digital.html#hacer-1"
  },
  {
@@ -77,7 +77,7 @@ window.ACCIONES = [
   "n": 2,
   "donde": "Con tus vecinos o tus compañeros de trabajo",
   "t": "Armar un taller digital para personas mayores en la junta de vecinos o en tu trabajo",
-  "r": "Un taller en un lugar conocido llega a quienes no se inscribirían en un curso, y suma la compañía, porque las actividades en grupo también reducen la soledad.",
+  "r": "Un taller en un lugar conocido llega a quienes no se inscribirían en un curso, y suma compañía: las actividades en grupo también reducen la soledad.",
   "url": "desafio/brecha-digital.html#hacer-2"
  },
  {
@@ -629,7 +629,7 @@ window.ACCIONES = [
   "n": 1,
   "donde": "En tu cuadra, unas horas a la semana",
   "t": "Sumarte a una red de vecinos que se turnan para acompañar y ayudar a quien está enfermo o cuidando a alguien",
-  "r": "Los ensayos con voluntarios que acompañan a personas mayores, enfermas o a quienes las cuidan casi no muestran efecto en su soledad ni en su ánimo, aunque tampoco han mostrado daños.",
+  "r": "Quien cuida solo gana unas horas, y quien acompaña también gana. En Hong Kong, personas que se sentían solas empezaron a acompañar por teléfono a personas mayores, y su propia soledad bajó mientras siguieron haciéndolo.",
   "url": "desafio/redes-de-cuidado.html#hacer-1"
  },
  {
@@ -637,7 +637,7 @@ window.ACCIONES = [
   "n": 2,
   "donde": "Con tu junta de vecinos o tu consultorio, durante al menos un año",
   "t": "Armar una red así en tu barrio, junto al consultorio o la junta de vecinos",
-  "r": "Las «comunidades compasivas», barrios que se organizan para acompañar a enfermos y a quienes los cuidan, se han extendido por muchos países.",
+  "r": "En muchos países hay barrios que se organizan para acompañar a enfermos y a quienes los cuidan.",
   "url": "desafio/redes-de-cuidado.html#hacer-2"
  },
  {
@@ -741,7 +741,7 @@ window.ACCIONES = [
   "n": 1,
   "donde": "En tu casa, antes de que empiece el frío",
   "t": "Donar a una organización la ropa y las cosas que ya no usas y están en buen estado",
-  "r": "El efecto es directo: quien se moja puede cambiarse. Los zapatos son especialmente útiles.",
+  "r": "Quien se moja puede cambiarse. Los zapatos son especialmente útiles: las personas en situación de calle tienen más dolor y hongos en los pies, y a menudo usan calzado que no es de su talla.",
   "url": "desafio/calle-vivienda.html#hacer-1"
  },
  {
@@ -749,7 +749,7 @@ window.ACCIONES = [
   "n": 2,
   "donde": "Una vez a la semana o cada quince días, con un equipo",
   "t": "Ser voluntario en un programa que acompaña a personas en situación de calle y las ayuda a llegar a salud, a hacer trámites o a encontrar un lugar donde vivir",
-  "r": "Acompañar de cerca funciona. Una revisión de 56 estudios encontró que las personas con un apoyo intensivo pasaron menos días en la calle. Con un apoyo más débil, los cambios fueron pocos y duraron menos.",
+  "r": "Una revisión de 56 estudios encontró que las personas con un apoyo cercano y frecuente pasaron menos días en la calle. Esos equipos eran profesionales, y por eso lo mejor es sumarse a uno.",
   "url": "desafio/calle-vivienda.html#hacer-2"
  },
  {
@@ -757,7 +757,7 @@ window.ACCIONES = [
   "n": 3,
   "donde": "En tu empresa, tu taller o tu negocio",
   "t": "Dar trabajo a quien está saliendo de la calle, a través de un programa que lo acompaña",
-  "r": "Ramón tiene 54 años y vive bajo un puente en Quinta Normal. «Quiero trabajar, aunque sea por el mínimo, y cambiar mi vida», dice.",
+  "r": "En Canadá se probó un apoyo para emplearse con personas que recién tenían casa y vivían con un problema de salud mental.",
   "url": "desafio/calle-vivienda.html#hacer-3"
  },
  {
