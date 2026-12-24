@@ -62,7 +62,7 @@ window.NOTICIAS=[
 "n": "La Tercera, «Los seropositivo que quedan fuera del sistema» (noticia)",
 "u": "https://www.latercera.com/nacional/noticia/los-diagnosticados-con-vih-fuera-del-sistema/"
 },
-"importa": "El tratamiento es gratuito en Fonasa, y quien mantiene el virus indetectable no lo transmite por vía sexual. Aun así, a muchos les cuesta contarlo. Una de esas personas puede ser un amigo, un primo o alguien de tu trabajo. Que te vea hablar del tema con respeto puede ayudarle a pedir compañía para volver a su control.",
+"importa": "El tratamiento es gratuito en Fonasa, y quien mantiene el virus indetectable no lo transmite por vía sexual. Aun así, a muchos les cuesta contarlo. Es posible que alguien cercano a ti lo viva sin decirlo. Que te vea hablar del tema con respeto puede ayudarle a pedir compañía para volver a su control.",
 "puente": "Aquí puedes ver cómo se vive con una enfermedad grave o crónica, y qué puedes hacer para acompañar.",
 "mujeres": false
 },
@@ -76,12 +76,12 @@ window.NOTICIAS=[
 "leer-comprender"
 ],
 "gancho": "Tres de cada cuatro estudiantes que dejaron el colegio habían faltado mucho el año anterior.",
-"que": "Dejar el colegio suele ser un proceso lento, recuerda Fundación Presente en una carta a La Tercera. De los estudiantes que salieron definitivamente del sistema escolar en 2025, el 75% había tenido ausentismo crónico el año anterior. En 2026, el 47% de los estudiantes está en esa situación. Por eso la fundación propone fortalecer antes su vínculo con la escuela.",
+"que": "Dejar el colegio suele ser un proceso lento, recuerda Fundación Presente en una carta a La Tercera, y una de las principales señales son las faltas repetidas. En 2026, casi la mitad de los estudiantes está en esa situación. La fundación propone actuar antes: que cada niño encuentre en su escuela relaciones de confianza y motivos para ir.",
 "fuente": {
 "n": "La Tercera, «La sociedad frente a la deserción escolar» (carta)",
 "u": "https://www.latercera.com/cartas-al-director/noticia/la-sociedad-frente-a-la-desercion-escolar/"
 },
-"importa": "A un niño que falta mucho le cuesta más volver a tomar el ritmo. Alrededor suyo hay más adultos que sus papás y sus profesores: un tío, una vecina, un universitario con una mañana libre. Uno de ellos puede ser quien lo espere cada semana para leer.",
+"importa": "A un niño que falta mucho le cuesta cada vez más volver a tomar el ritmo. Saber que alguien lo espera puede ser un motivo para llegar. Esa persona no tiene que ser su papá ni su profesora. Un universitario con una mañana libre puede ir todas las semanas a leer con él.",
 "hoy": "Inscríbete hoy como tutor voluntario de lectura para el próximo año escolar.",
 "como": "Conectado Aprendo capacita a sus voluntarios y les entrega el material, y Fundación Letra Libre también busca tutores. Las dos trabajan en línea. Si prefieres ir en persona, ofrécete en la escuela de tu barrio. Comprométete solo si puedes llegar hasta el final.",
 "evidencia": {
@@ -102,13 +102,13 @@ window.NOTICIAS=[
 "cuidar-a-quien-cuida",
 "redes-de-cuidado"
 ],
-"gancho": "Las mujeres dedican 36 horas a la semana a tareas por las que nadie les paga.",
-"que": "Una columna de ComunidadMujer en La Tercera reúne datos sobre el tiempo que toma cuidar. Las mujeres trabajan en total 54 horas a la semana y 36 de ellas no son pagadas. En los hombres son 50 horas, 20 sin pago. Con los niños de 0 a 4 años, las mujeres concentran el 74,6% del tiempo de cuidado.",
+"gancho": "De cada tres horas que trabaja una mujer en Chile, dos son sin pago.",
+"que": "Una columna de ComunidadMujer en La Tercera recuerda cuánto trabajo pasa dentro de las casas. En Chile, las mujeres trabajan 54 horas a la semana, y dos tercios de ese tiempo es sin pago. En los hombres es menos de la mitad. La diferencia es más marcada cuando hay niños pequeños que cuidar.",
 "fuente": {
 "n": "La Tercera, «No es tendencia, no está superada» (columna)",
 "u": "https://www.latercera.com/opinion/noticia/no-es-tendencia-no-esta-superada/"
 },
-"importa": "Detrás de esas horas hay alguien que conoces: una hermana con una guagua, un vecino que cuida a su papá, una compañera que sale corriendo a las seis. Muchas veces no pide ayuda. Una tarde libre o un almuerzo listo pueden darle un descanso que hace tiempo no tiene.",
+"importa": "Ese trabajo casi no se ve desde afuera. Lo hace una hermana que se levanta de noche con la guagua, o la compañera que sale corriendo a las seis para ver a su papá. Quien cuida muchas veces no pide ayuda. Una tarde libre o un almuerzo listo pueden darle un descanso que hace tiempo no tiene.",
 "puente": "Aquí puedes ver cómo vive quien cuida a otro y qué puedes hacer para acompañarlo.",
 "mujeres": false
 },
@@ -128,7 +128,7 @@ window.NOTICIAS=[
 "n": "La Tercera, «Aprender en la era de la inmediatez» (columna)",
 "u": "https://www.latercera.com/opinion/noticia/aprender-en-la-era-de-la-inmediatez/"
 },
-"importa": "El gusto por entender se forma cuando un adulto lee con un niño, le pregunta qué cree que va a pasar y espera su respuesta sin apurarlo. Hay niños que no tienen a nadie en la casa que pueda hacerlo. Ese adulto puede ser una vecina, el papá de un compañero o un tutor que llega una vez por semana.",
+"importa": "El gusto por entender se forma cuando un adulto lee con un niño, le pregunta qué cree que va a pasar y espera su respuesta sin apurarlo. Hay niños que no tienen a nadie en la casa que pueda hacerlo. Un tutor que llega una vez por semana puede ocupar ese lugar.",
 "puente": "Aquí puedes ver qué ayuda a un niño a comprender lo que lee y qué puedes hacer tú.",
 "mujeres": false,
 "acciones": [
@@ -172,7 +172,7 @@ window.NOTICIAS=[
 "n": "El Mercurio, «Castigado por cuidar a mi hijo» (carta)",
 "u": "https://digital.elmercurio.com/2026/12/08/A/PB4MTKQ5/LB4MTL3L.5"
 },
-"importa": "Quizás trabajas con alguien que a veces sale antes para acompañar a su hijo. Puedes cubrirlo un rato sin hacer comentarios, y si tienes personas a cargo, buscar con él un horario que funcione. En la calle o en el supermercado también ayudas: si un niño se descompensa, pregunta a sus papás si necesitan algo, sin juzgarlos.",
+"importa": "En muchos trabajos hay alguien que a veces sale antes para acompañar a su hijo. Puedes cubrirlo un rato sin hacer comentarios, y si tienes personas a cargo, buscar con él un horario que funcione. En la calle o en el supermercado también ayudas: si un niño se descompensa, pregunta a sus papás si necesitan algo, sin juzgarlos.",
 "puente": "Aquí puedes ver qué ajustes sirven en el trabajo y en el colegio, y qué puedes hacer tú.",
 "mujeres": false
 },
@@ -352,8 +352,8 @@ window.NOTICIAS=[
 "temas": [
 "incendios"
 ],
-"gancho": "Más de 30 grados, viento de más de 30 kilómetros por hora y humedad bajo el 30%.",
-"que": "Una carta a La Tercera explica la regla del 30-30-30. Cuando hay más de 30 grados, viento de más de 30 kilómetros por hora y menos de 30% de humedad, el fuego puede avanzar muy rápido. Este año, además, el invierno lluvioso dejó los cerros con mucho pasto. La carta recuerda que prevenir es tarea de todos.",
+"gancho": "Hay días en que una chispa basta para que el fuego avance muy rápido.",
+"que": "Quienes combaten incendios reconocen esos días por tres números, recuerda una carta a La Tercera: más de 30 grados, viento de más de 30 kilómetros por hora y humedad bajo el 30%. Este verano hay además otra razón para estar atentos, porque el invierno lluvioso dejó los cerros cubiertos de pasto.",
 "fuente": {
 "n": "La Tercera, «La amenaza 30-30-30: el desastre que sí vimos venir» (carta)",
 "u": "https://www.latercera.com/cartas-al-director/noticia/la-amenaza-30-30-30-el-desastre-que-si-vimos-venir/"
@@ -377,7 +377,7 @@ window.NOTICIAS=[
 "n": "La Tercera, «El desempleo también tiene edad» (carta)",
 "u": "https://www.latercera.com/cartas-al-director/noticia/el-desempleo-tambien-tiene-edad/"
 },
-"importa": "Quizás conoces a alguien que perdió su trabajo después de muchos años: un primo, una excompañera, el papá de un amigo. Buscar sin compañía cansa, y con los meses es fácil perder el orden. Sentarte con esa persona una tarde está a tu alcance, aunque no tengas un empleo que ofrecerle.",
+"importa": "Buscar trabajo sin compañía cansa, sobre todo después de muchos años en un mismo lugar, y con los meses es fácil perder el orden. Sentarte una tarde con quien está en eso está a tu alcance, aunque no tengas un empleo que ofrecerle.",
 "hoy": "Siéntate hoy con alguien que busca trabajo y ayúdalo a escribir su plan de la semana.",
 "como": "Anoten a cuántos lugares va a postular, qué días y por qué medios. Mientras más concreto, mejor: el lunes, dos postulaciones en un portal; el miércoles, dejar el currículum en tres locales del barrio.",
 "evidencia": {
