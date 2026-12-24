@@ -73,8 +73,8 @@ def cabeza(titulo, descripcion, url, n, b, tipo='article'):
 
 def pie(b, extra=''):
     return f'''
-{extra}<script src="{b}js/datos/areas.js?v=48"></script>
-<script src="{b}js/menu.js?v=5" data-base="{b}"></script>
+{extra}<script src="{b}js/datos/areas.js?v=49"></script>
+<script src="{b}js/menu.js?v=6" data-base="{b}"></script>
 </body>
 </html>
 '''

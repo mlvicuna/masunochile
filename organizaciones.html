@@ -63,9 +63,11 @@ h1{font:800 clamp(38px,5.2vw,60px)/1.05 var(--f-ui); letter-spacing:-.025em; mar
 .mas button:hover{background:var(--oscuro)}
 .mas button:focus-visible{outline:3px solid var(--coral); outline-offset:2px}
 .nota{font:500 14px/1.55 var(--f-ui); color:var(--gris); margin:56px 0 80px; padding-top:18px; border-top:1px solid var(--linea); max-width:680px}
-@media (max-width:760px){.filtros{grid-template-columns:1fr}.lista{grid-template-columns:1fr}.barra{flex-wrap:wrap; row-gap:12px}.nav{width:100%; justify-content:space-between; font-size:14px}}
+@media (max-width:760px){.filtros{grid-template-columns:1fr}.lista{grid-template-columns:1fr}}
 .nav a{white-space:nowrap}
-@media (max-width:760px){.nav{overflow-x:auto; scrollbar-width:none; gap:18px}.nav::-webkit-scrollbar{display:none}}
+/* los seis enlaces del menú quedan siempre a la vista: una línea bajo el logo y, en el teléfono, dos filas de tres */
+@media (max-width:980px){.barra{flex-wrap:wrap;gap:4px 12px;padding-top:12px;padding-bottom:8px}.nav{flex:1 0 100%;flex-wrap:wrap;gap:0 22px}}
+@media (max-width:780px){.nav{display:grid;grid-template-columns:repeat(3,auto);justify-content:space-between;gap:10px;padding-right:max(0px,calc(100% - 460px));font-size:clamp(13px,3.9vw,15px)}.nav a{white-space:normal}.nav>a,.mc-wrap>a{position:relative}.nav>a::before,.mc-wrap>a::before{content:"";position:absolute;inset:-5px}}
 </style>
 </head>
 <body>
@@ -84,7 +86,7 @@ h1{font:800 clamp(38px,5.2vw,60px)/1.05 var(--f-ui); letter-spacing:-.025em; mar
   <div id="res" aria-live="polite"></div>
   <p class="nota">Los datos vienen de la base nacional de organizaciones de la sociedad civil, actualizada en abril de 2025. Algunos contactos pueden haber cambiado: antes de sumarte, revisa que su web o sus redes estén al día. Primero aparecen las que tienen sitio web. Cuando una organización no tiene logo publicado, mostramos sus iniciales.</p>
 </main>
-<script src="js/datos/areas.js?v=48"></script>
+<script src="js/datos/areas.js?v=49"></script>
 <script src="js/datos/catastro.js?v=2"></script>
 <script>
 (function(){
@@ -184,6 +186,6 @@ h1{font:800 clamp(38px,5.2vw,60px)/1.05 var(--f-ui); letter-spacing:-.025em; mar
   pintar();
 })();
 </script>
-<script src="js/menu.js?v=5"></script>
+<script src="js/menu.js?v=6"></script>
 </body>
 </html>
