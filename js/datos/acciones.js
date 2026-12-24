@@ -523,18 +523,50 @@ window.ACCIONES = [
  {
   "tema": "cohesion",
   "n": 1,
-  "donde": "Una vez a la semana, en un grupo que ya existe",
-  "t": "Participar en una actividad con personas distintas a ti",
-  "r": "Una revisión de 515 estudios encontró que, cuando personas de grupos distintos se conocen, por lo general hay menos prejuicios.",
+  "donde": "En una fila, una tienda o una mesa donde estés",
+  "t": "Intervenir con calma cuando tratan mal a alguien por cómo se ve o de dónde viene, y acercarse a esa persona",
+  "r": "Una revisión de estudios encontró que, cuando a alguien le hacen ver que actuó con prejuicio, después actúa con menos.",
   "url": "desafio/cohesion.html#hacer-1"
  },
  {
   "tema": "cohesion",
   "n": 2,
+  "donde": "Una vez a la semana, en un grupo que ya existe",
+  "t": "Participar en una actividad con personas distintas a ti",
+  "r": "Una revisión de 515 estudios encontró que, cuando personas de grupos distintos se conocen, por lo general hay menos prejuicios.",
+  "url": "desafio/cohesion.html#hacer-2"
+ },
+ {
+  "tema": "cohesion",
+  "n": 3,
   "donde": "Una primera vez, y después cada mes o cada estación",
   "t": "Organizar un encuentro en tu barrio o tu trabajo",
   "r": "Los programas que reúnen a personas de distinto origen étnico mejoran la manera en que se miran, y el cambio seguía al menos un mes después.",
-  "url": "desafio/cohesion.html#hacer-2"
+  "url": "desafio/cohesion.html#hacer-3"
+ },
+ {
+  "tema": "convivencia",
+  "n": 1,
+  "donde": "Todos los días, con cualquiera",
+  "t": "Tratar bien a quien te cruzas: saludar, dar las gracias, respetar la fila y manejar con calma, también en un mal día",
+  "r": "El trato se contagia. En tres estudios, quien recibía una grosería pasaba a tratar peor a los siguientes. Y al reunir otros 88, ver a alguien ayudar hizo que los demás ayudaran más. No hace falta andar contento.",
+  "url": "desafio/convivencia.html#hacer-1"
+ },
+ {
+  "tema": "convivencia",
+  "n": 2,
+  "donde": "En la calle, en la micro o en tu edificio",
+  "t": "Ofrecer ayuda a un desconocido que la necesita",
+  "r": "Quien necesita ayuda suele creer que va a molestar. En una serie de experimentos con más de dos mil personas, los demás estaban más dispuestos a ayudar de lo que calculaba quien lo pedía. Si tú la ofreces, esa persona no tiene que pedirla.",
+  "url": "desafio/convivencia.html#hacer-2"
+ },
+ {
+  "tema": "convivencia",
+  "n": 3,
+  "donde": "Con dos o tres vecinos, unas horas al mes",
+  "t": "Recuperar y cuidar con tus vecinos un espacio común",
+  "r": "En Filadelfia limpiaron y plantaron sitios abandonados elegidos al azar, y quienes vivían cerca se sintieron más seguros. En Andacollo, dos vecinas transformaron un basural en una plaza con juegos y un mirador.",
+  "url": "desafio/convivencia.html#hacer-3"
  },
  {
   "tema": "migrantes",
@@ -763,26 +795,18 @@ window.ACCIONES = [
  {
   "tema": "violencia",
   "n": 1,
-  "donde": "En tu casa, en el trabajo y en la calle, todos los días",
-  "t": "Ser ejemplo en el trato con los demás: mantener la calma, tratar con respeto a todos y respetar la fila y las normas de convivencia",
-  "r": "El trato se contagia. En tres estudios, quien recibía una grosería pasaba a tratar peor a los siguientes. Al reunir otros 88, ver a alguien ayudar hizo que los demás ayudaran más. Eso cambia un lugar.",
+  "donde": "Con alguien cercano, el tiempo que haga falta",
+  "t": "Acompañar a quien vive violencia a pedir ayuda y salir de forma segura",
+  "r": "Escuchar no detiene la violencia, pero puede ayudar a que la persona dé el paso acompañada. En Chile, el consejo de familiares y amigos está entre lo que llevó a varias mujeres a pedir ayuda.",
   "url": "desafio/violencia.html#hacer-1"
  },
  {
   "tema": "violencia",
   "n": 2,
-  "donde": "Con alguien cercano, el tiempo que haga falta",
-  "t": "Acompañar a quien vive violencia a pedir ayuda y salir de forma segura",
-  "r": "Escuchar no detiene la violencia, pero puede ayudar a que la persona dé el paso acompañada. En Chile, el consejo de familiares y amigos está entre lo que llevó a varias mujeres a pedir ayuda.",
-  "url": "desafio/violencia.html#hacer-2"
- },
- {
-  "tema": "violencia",
-  "n": 3,
   "donde": "Unas horas a la semana, durante varios meses",
   "t": "Ser voluntario en una organización que acompaña a víctimas",
   "r": "En Melbourne, unas madres sin formación profesional se prepararon cinco días y tuvieron el apoyo de un equipo. Acompañaron hasta por un año a otras madres que vivían violencia o estaban en riesgo.",
-  "url": "desafio/violencia.html#hacer-3"
+  "url": "desafio/violencia.html#hacer-2"
  },
  {
   "tema": "reinsercion",

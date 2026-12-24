@@ -13,7 +13,7 @@ window.NOTICIAS=[
 "iso": "2026-12-24",
 "img": "https://images.pexels.com/photos/20848557/pexels-photo-20848557.jpeg?auto=compress&cs=tinysrgb&w=1600",
 "temas": [
-"violencia"
+"convivencia"
 ],
 "gancho": "Un auto se detiene un momento a un costado de la calle, y atrás se forma una larga fila.",
 "que": "En una columna de El Mercurio, Leonidas Montes describe algo que ve cada vez más: autos detenidos a un costado de la calle, sin luces intermitentes, mientras atrás se forma una fila. Dice que las malas costumbres pueden contagiarse. También cuenta una que mejoró: los pasos de cebra, que antes se ignoraban, hoy se respetan.",
@@ -22,7 +22,7 @@ window.NOTICIAS=[
 "u": "https://digital.elmercurio.com/2026/12/24/A/GH4N1JIF"
 },
 "importa": "Con el trato pasa algo parecido: quien recibe una grosería suele tratar peor a los siguientes, y ver a alguien ayudar anima a otros a hacerlo. Por eso cuentan los gestos de todos los días. Puedes avanzar hasta un lugar donde el auto no tape a nadie, dejar bajar antes de subir al metro y esperar tu turno en la fila.",
-"puente": "Aquí puedes ver cómo el trato de todos los días cambia un lugar y qué puedes hacer tú.",
+"puente": "Aquí puedes ver cómo el trato pasa de una persona a otra y qué puedes hacer tú.",
 "mujeres": false,
 "acciones": [
 1
