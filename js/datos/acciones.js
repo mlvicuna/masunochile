@@ -53,7 +53,7 @@ window.ACCIONES = [
   "n": 1,
   "donde": "En su casa, una tarde",
   "t": "Revisar con una persona mayor que ya se cayó, o que tiene más riesgo de caer, su casa para quitar lo que la hace tropezar",
-  "r": "Arreglar la casa reduce las caídas cuando la persona tiene más riesgo de caer, y una tarde basta para hacerlo.",
+  "r": "Quitar alfombras sueltas, poner luz e instalar pasamanos redujo las caídas en más de un tercio entre quienes tenían más riesgo de caer. En las personas sin un riesgo particular no hubo cambio.",
   "url": "desafio/proteccion-mayores.html#hacer-1"
  },
  {
@@ -61,7 +61,7 @@ window.ACCIONES = [
   "n": 2,
   "donde": "En su casa, tres o más veces por semana",
   "t": "Ayudar a tu papá o tu mamá mayor a hacer ejercicios de equilibrio y fuerza, que previenen las caídas",
-  "r": "El ejercicio ayuda a prevenir las caídas de las personas mayores, y se puede hacer en la casa con alguien al lado.",
+  "r": "El ejercicio reduce las caídas en casi una cuarta parte, y más cuando combina equilibrio y fuerza. En la casa, solo una de cada cinco personas cumple todo lo indicado.",
   "url": "desafio/proteccion-mayores.html#hacer-2"
  },
  {
@@ -309,7 +309,7 @@ window.ACCIONES = [
   "n": 1,
   "donde": "Con un compañero de trabajo o un vecino",
   "t": "Animar a un compañero de trabajo o a un vecino que no terminó el colegio a inscribirse en un programa de nivelación, y acompañarlo en la inscripción",
-  "r": "Acompañar el trámite funciona mejor que dar información.",
+  "r": "En Estados Unidos, ayudar a una familia a llenar el formulario de ayuda para estudiar hizo que más jóvenes llegaran a la educación superior. A quienes solo recibieron la información no les cambió nada.",
   "url": "desafio/nivelacion.html#hacer-1"
  },
  {
@@ -317,7 +317,7 @@ window.ACCIONES = [
   "n": 2,
   "donde": "En tu lugar de trabajo",
   "t": "Proponer en tu trabajo horarios flexibles para quienes estudian para terminar el colegio",
-  "r": "El horario es la principal barrera: en Europa, el 39,6% de los adultos que querían estudiar y no pudieron lo atribuye a que no le calzaban los horarios.",
+  "r": "En Europa, cuatro de cada diez adultos que querían estudiar y no pudieron dijeron que no les calzaban los horarios.",
   "url": "desafio/nivelacion.html#hacer-2"
  },
  {
@@ -365,7 +365,7 @@ window.ACCIONES = [
   "n": 1,
   "donde": "En tu familia, durante algunas semanas",
   "t": "Aprender cómo acercar a un familiar a un tratamiento, con un método para familias como CRAFT",
-  "r": "En los estudios reunidos en 2010, cerca de dos tercios de las personas que rechazaban tratarse terminaron aceptando, después de cuatro a seis sesiones con su familia. En Europa, los resultados han sido más modestos: cerca de un tercio.",
+  "r": "En los estudios reunidos en 2010, cerca de dos tercios de quienes rechazaban tratarse aceptaron después de unas pocas sesiones con su familia. En Europa fue cerca de un tercio.",
   "url": "desafio/adicciones.html#hacer-1"
  },
  {
@@ -373,7 +373,7 @@ window.ACCIONES = [
   "n": 2,
   "donde": "Una tarde, con un compañero o un vecino",
   "t": "Acompañar a un compañero o un vecino a un grupo de ayuda mutua o a tratamiento",
-  "r": "Llegar solo la primera vez cuesta.",
+  "r": "Llegar solo la primera vez cuesta. En un ensayo con 345 personas en tratamiento, a unas les dieron información sobre los grupos y a otras las conectaron con un voluntario que ya iba.",
   "url": "desafio/adicciones.html#hacer-2"
  },
  {
@@ -381,7 +381,7 @@ window.ACCIONES = [
   "n": 3,
   "donde": "Cada semana, mientras dure el tratamiento",
   "t": "Acompañar con frecuencia a alguien que conoces que está en tratamiento y, cuando estés con él, no consumir",
-  "r": "El grupo de amigos pesa. En un estudio con 655 personas que se trataron por alcohol, quienes tenían menos bebedores fuertes en su círculo, y más gente que las animaba a beber menos, estaban más a menudo sin beber uno y tres años después.",
+  "r": "El grupo de amigos pesa. En un estudio con 655 personas que se trataron por alcohol, las que tenían menos bebedores fuertes a su alrededor y más gente que las animaba estaban más a menudo sin beber uno y tres años después.",
   "url": "desafio/adicciones.html#hacer-3"
  },
  {
