@@ -1,12 +1,12 @@
 /* Minga Social · menú «Causas» desplegable (15 dic 2026).
-   Lo usan index.html, organizaciones.html y desafio/*.html.
+   Lo usan todas las páginas.
    Necesita js/datos/areas.js cargado antes. Busca en .nav el enlace que termina en #/temas
    y le cuelga un panel con cada causa y sus desafíos (un desafío puede repetirse en varias causas).
-   data-base en el <script> indica la ruta a la raíz del sitio ('' o '../'). */
+   La ruta a la portada ('', './' o '../') se toma de ese mismo enlace. */
 (function(){
   var AREAS = window.AREAS || [], LISTA = window.TEMAS_LISTA || [];
   if (!AREAS.length) return;
-  var me = document.currentScript, base = (me && me.getAttribute('data-base')) || '';
+  var base = '';
   var COL = {coral:'#F0503A', azul:'#2F6BE0', helecho:'#70B865', lila:'#B8A4F2', rosado:'#F9A8C9', durazno:'#FFC2A8', negro:'#151515', oscuro:'#123F2B'};
   function esc(s){ return String(s == null ? '' : s).replace(/[&<>"']/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]; }); }
 
@@ -41,7 +41,7 @@
     return '<div class="mc-in"><div class="mc-grid">' + AREAS.map(function(a){
       var ts = LISTA.filter(function(t){ return t.areas.indexOf(a.id) > -1; });
       var prin = ts.filter(function(t){ return t.areas[0] === a.id; }), otros = ts.filter(function(t){ return t.areas[0] !== a.id; });
-      function lis(l){ return l.map(function(t){ return '<li><a href="' + base + '#/tema/' + t.id + '">' + esc(t.n) + '</a></li>'; }).join(''); }
+      function lis(l){ return l.map(function(t){ return '<li><a href="' + base + (t.listo ? 'desafio/' + (t.archivo || t.id) + '.html' : '#/tema/' + t.id) + '">' + esc(t.n) + '</a></li>'; }).join(''); } /* directo a la página: pasar por la portada demora */
       return '<div class="mc-causa"><a class="mc-t" href="' + base + '#/area/' + a.id + '"><span class="mc-punto" style="background:' + (COL[a.c] || '#151515') + '"></span>' + esc(a.n) + '</a>' +
         '<ul>' + lis(prin) + '</ul></div>';
     }).join('') + '</div><div class="mc-pie"><a href="' + base + '#/temas">Ver todas las causas →</a></div></div>';
@@ -50,6 +50,7 @@
   function montar(){
     var link = document.querySelector('.nav a[href$="#/temas"]');
     if (!link || link.parentNode.classList.contains('mc-wrap')) return;
+    base = link.getAttribute('href').replace('#/temas', '');
     var wrap = document.createElement('div'); wrap.className = 'mc-wrap';
     link.parentNode.insertBefore(wrap, link); wrap.appendChild(link);
     var panel = document.createElement('div'); panel.className = 'mc-panel'; panel.id = 'menu-causas'; panel.innerHTML = panelHTML();
