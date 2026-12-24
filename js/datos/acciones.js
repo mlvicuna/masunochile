@@ -109,7 +109,7 @@ window.ACCIONES = [
   "n": 1,
   "donde": "Cada día, en tu casa",
   "t": "Criar sin castigo físico",
-  "r": "Ninguna palmada es «leve» para un niño.",
+  "r": "Las palmadas no mejoran la conducta. Se asocian con más agresividad, más problemas de salud mental y una peor relación con los padres. Dos grandes revisiones buscaron algún beneficio y no lo encontraron.",
   "url": "desafio/proteccion-infancia.html#hacer-1"
  },
  {
@@ -117,7 +117,7 @@ window.ACCIONES = [
   "n": 2,
   "donde": "En el colegio de tus hijos",
   "t": "Proponer en el colegio un programa de autocuidado y prevención del abuso que tenga evidencia",
-  "r": "Los programas de prevención en el colegio aumentan lo que los niños saben y sus conductas de autoprotección.",
+  "r": "Estos programas aumentan lo que los niños saben y sus conductas de autoprotección, según 24 ensayos. Todos los colegios y jardines deben tener un protocolo frente al abuso, pero ninguna norma les exige enseñar a prevenirlo.",
   "url": "desafio/proteccion-infancia.html#hacer-2"
  },
  {
@@ -125,7 +125,7 @@ window.ACCIONES = [
   "n": 3,
   "donde": "En tu casa, por un tiempo",
   "t": "Ser familia de acogida",
-  "r": "Vivir en una institución se asocia con peor desarrollo, y pasar a una familia permite recuperar buena parte de ese daño.",
+  "r": "Vivir en una institución se asocia con un peor desarrollo, y pasar a una familia permite recuperar buena parte.",
   "url": "desafio/proteccion-infancia.html#hacer-3"
  },
  {
@@ -597,7 +597,7 @@ window.ACCIONES = [
   "n": 1,
   "donde": "En tu trabajo, desde esta semana",
   "t": "Hacer en tu trabajo los ajustes que necesita una persona neurodivergente",
-  "r": "Una revisión de diez estudios encontró que los ajustes se relacionan con mantenerse en el trabajo y estar más satisfecho en él, sobre todo cuando se acuerdan con cada persona y hay una buena relación con la jefatura.",
+  "r": "Los ajustes se relacionan con mantenerse en el trabajo y estar más satisfecho en él, sobre todo cuando se acuerdan con cada persona, según una revisión de diez estudios.",
   "url": "desafio/neurodivergencias.html#hacer-1"
  },
  {
@@ -605,7 +605,7 @@ window.ACCIONES = [
   "n": 2,
   "donde": "Con otros apoderados y el colegio, durante un semestre",
   "t": "Proponer en el colegio un programa en que los compañeros apoyan a estudiantes autistas",
-  "r": "En 30 colegios de Estados Unidos, un adulto enseñó a tres compañeros de cada niño autista a invitar, conversar y jugar con quien se queda aparte. Fueron 12 sesiones en seis semanas.",
+  "r": "En 30 colegios de Estados Unidos, un adulto enseñó a tres compañeros de cada niño autista a invitar, conversar y jugar con quien se queda aparte. Los niños autistas pasaron menos recreos solos y más compañeros los nombraron como amigos.",
   "url": "desafio/neurodivergencias.html#hacer-2"
  },
  {
@@ -693,7 +693,7 @@ window.ACCIONES = [
   "n": 1,
   "donde": "En tu trabajo, el mismo día en que lo veas",
   "t": "Apoyar a quien es maltratado en tu trabajo y no quedarte callado",
-  "r": "En equipos donde más personas defendían al afectado, el acoso se asociaba menos con perder las ganas de trabajar. Donde más gente miraba sin hacer nada, se asociaba más. A muchos los frena el temor a ser los siguientes.",
+  "r": "Donde más compañeros defendían al afectado, el acoso se asociaba menos con perder las ganas de trabajar. Donde más gente miraba sin hacer nada, se asociaba más.",
   "url": "desafio/buen-trato.html#hacer-1"
  },
  {
@@ -701,7 +701,7 @@ window.ACCIONES = [
   "n": 2,
   "donde": "En tu trabajo, una vez al mes",
   "t": "Cubrir a un compañero que cuida a alguien, y ofrecerlo antes de que lo pida",
-  "r": "Una hora cubierta puede ser el control médico de una mamá o la reunión del colegio de un hijo.",
+  "r": "Una hora cubierta puede ser el control médico de una mamá o la reunión del colegio de un hijo. Al reunir 178 grupos de trabajadores, el apoyo de los compañeros apareció entre los factores ligados a cuánto chocan el trabajo y la familia.",
   "url": "desafio/buen-trato.html#hacer-2"
  },
  {
@@ -709,7 +709,7 @@ window.ACCIONES = [
   "n": 3,
   "donde": "Con tu equipo, durante unos seis meses",
   "t": "Proponer en tu trabajo un programa de buen trato para los equipos",
-  "r": "El programa más estudiado acompaña a cada equipo durante unos seis meses para que defina cómo se quiere tratar.",
+  "r": "En servicios de salud de Canadá, ocho equipos acordaron cómo querían tratarse y lo trabajaron durante seis meses. Terminaron con más respeto entre compañeros y menos ausencias que otros 33 que no lo hicieron.",
   "url": "desafio/buen-trato.html#hacer-3"
  },
  {
