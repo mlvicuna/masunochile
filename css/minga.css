@@ -28,6 +28,7 @@ a{color:inherit; text-underline-offset:.22em; text-decoration-thickness:.08em}
 button{font:inherit; color:inherit}
 ::selection{background:var(--coral); color:var(--negro)}
 :focus-visible{outline:3px solid var(--azul); outline-offset:3px; border-radius:6px}
+#principal:focus{outline:none}   /* recibe el foco por código al cambiar de vista: no necesita marco */
 html{scrollbar-color:var(--oscuro) var(--crema)}
 .saltar{position:absolute; left:-999px; top:8px; background:var(--negro); color:#fff; padding:10px 16px; border-radius:var(--r-pill); z-index:100}
 .saltar:focus{left:12px}
@@ -617,7 +618,7 @@ html{scrollbar-color:var(--oscuro) var(--crema)}
 .al-filas{list-style:none; margin:0; padding:0}
 .al-filas li{border-bottom:1px solid var(--linea)}
 .al-fila{display:grid; grid-template-columns:clamp(44px,6vw,80px) minmax(0,1fr) 44px; align-items:center; gap:clamp(12px,2vw,24px); padding:clamp(18px,2.2vw,26px) clamp(8px,1.2vw,16px); color:var(--tinta); text-decoration:none; border-radius:12px; transition:background .25s var(--ease), color .25s var(--ease)}
-.al-num{font:400 clamp(22px,2.2vw,30px)/1 var(--f-titulo); color:var(--tinta-2); opacity:.55; font-variant-numeric:tabular-nums}
+.al-num{font:400 clamp(22px,2.2vw,30px)/1 var(--f-titulo); color:var(--tinta-2); opacity:.75; font-variant-numeric:tabular-nums}
 .al-txt{display:flex; flex-direction:column; gap:6px}
 .al-n{font:400 clamp(22px,2.3vw,32px)/1.1 var(--f-titulo); text-transform:uppercase}
 .al-d{font:400 16px/1.45 var(--f-texto); color:var(--tinta-2)}

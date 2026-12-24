@@ -31,11 +31,13 @@ window.RELACIONADOS = {
   "violencia"
  ],
  "convivencia-escolar": [
-  "pantallas",
-  "salud-mental-jovenes",
-  "neurodivergencias",
   "violencia-colegios",
   "leer-comprender",
+  "neurodivergencias",
+  "pantallas",
+  "pobreza-infantil",
+  "proyecto-de-vida",
+  "salud-mental-jovenes",
   "trastornos-alimentarios",
   "trato-digno"
  ],
@@ -59,8 +61,10 @@ window.RELACIONADOS = {
  ],
  "soledad-mayores": [
   "brecha-digital",
+  "edadismo",
   "proteccion-mayores",
   "redes-de-cuidado",
+  "cuidar-a-quien-cuida",
   "incendios",
   "animales"
  ],
@@ -73,8 +77,8 @@ window.RELACIONADOS = {
  ],
  "brecha-digital": [
   "soledad-mayores",
-  "edadismo",
   "proteccion-mayores",
+  "edadismo",
   "nivelacion",
   "redes-de-cuidado"
  ],
@@ -99,6 +103,7 @@ window.RELACIONADOS = {
   "pantallas",
   "convivencia-escolar",
   "adicciones",
+  "pobreza-infantil",
   "seguridad-barrio",
   "reinsercion"
  ],
@@ -107,6 +112,7 @@ window.RELACIONADOS = {
   "proyecto-de-vida",
   "riesgos-adolescencia",
   "redes-de-cuidado",
+  "fin-de-mes",
   "calle-vivienda",
   "leer-comprender",
   "alimentacion"
@@ -154,7 +160,7 @@ window.RELACIONADOS = {
   "soledad-mayores",
   "cuidar-a-quien-cuida",
   "adicciones",
-  "redes-de-cuidado",
+  "fin-de-mes",
   "trastornos-alimentarios"
  ],
  "estigma": [

@@ -45,7 +45,7 @@ h1{font:400 clamp(52px,8vw,112px)/.98 var(--f-titulo); text-transform:uppercase;
 .des{background:var(--campo); color:var(--sobre); border-radius:16px; padding:18px 18px 16px; display:flex; flex-direction:column; justify-content:space-between; gap:14px; text-decoration:none; min-height:100%; transition:transform .25s var(--ease)}
 .des:hover{transform:translateY(-2px)}
 .des h2{font:400 clamp(24px,2.2vw,30px)/1.02 var(--f-titulo); text-transform:uppercase; margin:0}
-.des span{font:600 13px/1.35 var(--f-ui); opacity:.85}
+.des span{font:600 13px/1.35 var(--f-ui); opacity:.95}
 .accs{display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:12px; align-content:start}
 .acc{position:relative; display:flex; flex-direction:column; gap:6px; padding:16px 16px 40px; background:var(--papel); border:1.5px solid var(--linea); border-radius:14px; text-decoration:none; transition:border-color .2s, background .2s}
 .acc:hover{border-color:var(--negro); background:#fff}
@@ -87,8 +87,8 @@ h1{font:400 clamp(52px,8vw,112px)/.98 var(--f-titulo); text-transform:uppercase;
   <p class="prep" id="prep"></p>
   <div class="pie-org"><p>¿Prefieres sumarte a algo que ya existe? Hay organizaciones en todo Chile trabajando en estos desafíos.</p><a href="organizaciones.html">Busca organizaciones ›</a></div>
 </main>
-<script src="js/datos/areas.js?v=47"></script>
-<script src="js/datos/acciones.js?v=6"></script>
+<script src="js/datos/areas.js?v=48"></script>
+<script src="js/datos/acciones.js?v=7"></script>
 <script>
 (function(){
   var A=window.ACCIONES||[], AREAS=window.AREAS||[], T={}, AR={};
@@ -129,7 +129,9 @@ h1{font:400 clamp(52px,8vw,112px)/.98 var(--f-titulo); text-transform:uppercase;
   if(P.get('causa')) fa.value=P.get('causa'); opcionesDesafio();
   if(P.get('desafio')) fd.value=P.get('desafio'); if(P.get('q')) fq.value=P.get('q');
   var prep=(window.TEMAS_LISTA||[]).filter(function(t){ return temas.indexOf(t.id)<0; }).length;
-  document.getElementById('prep').textContent='Estamos escribiendo '+prep+' desafíos más. Sus acciones aparecerán aquí a medida que estén listos.';
+  var pp=document.getElementById('prep');
+  if(prep) pp.textContent='Estamos escribiendo '+(prep===1?'un desafío más. Sus acciones aparecerán aquí cuando esté listo.':prep+' desafíos más. Sus acciones aparecerán aquí a medida que estén listos.');
+  else pp.hidden=true;
   var tm; fa.onchange=function(){ opcionesDesafio(); pintar(); }; fd.onchange=pintar; fq.oninput=function(){ clearTimeout(tm); tm=setTimeout(pintar,150); };
   pintar();
 })();

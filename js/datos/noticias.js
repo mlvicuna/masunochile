@@ -16,12 +16,12 @@ window.NOTICIAS=[
 "trato-digno"
 ],
 "gancho": "Un estacionamiento reservado que está ocupado puede significar más dolor para quien lo necesita.",
-"que": "La periodista Isidora Bello, que tiene una discapacidad física, cuenta en una carta a La Tercera que en estos días de compras muchos conductores sin credencial usan los estacionamientos reservados. Eso, dice, hace que su condición sea mucho más dolorosa. Propone que el espíritu que aparece en noviembre con la Teletón dure los doce meses.",
+"que": "La periodista Isidora Bello tiene una discapacidad física. En una carta a La Tercera cuenta que en estos días de compras muchos conductores sin credencial usan los estacionamientos reservados. Eso, dice, hace que su condición sea mucho más dolorosa. Propone que el espíritu que aparece en noviembre con la Teletón dure los doce meses.",
 "fuente": {
 "n": "La Tercera, «Espíritu navideño y discapacidad» (carta)",
 "u": "https://www.latercera.com/cartas-al-director/noticia/espiritu-navideno-y-discapacidad/"
 },
-"importa": "Para quien se mueve con dificultad, el día tiene muchos momentos así: una rampa tapada por un auto o un baño reservado que otro está usando. Dejarlos libres, también cuando es solo un minuto, depende de cada uno. Y si ves a alguien complicado para pasar, pregúntale si necesita ayuda y cómo prefiere que se la des.",
+"importa": "Para quien se mueve con dificultad, el día tiene muchos momentos así. Puede ser una rampa tapada por un auto o un baño reservado que otro está usando. Dejarlos libres, también cuando es solo un minuto, depende de cada uno. Y si ves a alguien complicado para pasar, pregúntale si necesita ayuda y cómo prefiere que se la des.",
 "puente": "Aquí puedes ver cómo es el día a día de una persona con discapacidad y qué puedes hacer tú.",
 "mujeres": false
 },
@@ -76,7 +76,7 @@ window.NOTICIAS=[
 "leer-comprender"
 ],
 "gancho": "Tres de cada cuatro estudiantes que dejaron el colegio habían faltado mucho el año anterior.",
-"que": "Dejar el colegio suele ser un proceso lento, recuerda Fundación Presente en una carta a La Tercera, y una de las principales señales son las faltas repetidas. En 2026, casi la mitad de los estudiantes está en esa situación. La fundación propone actuar antes: que cada niño encuentre en su escuela relaciones de confianza y motivos para ir.",
+"que": "Dejar el colegio suele ser un proceso lento, recuerda Fundación Presente en una carta a La Tercera. Una de las principales señales son las faltas repetidas. En 2026, casi la mitad de los estudiantes está en esa situación. La fundación propone actuar antes: que cada niño encuentre en su escuela relaciones de confianza y motivos para ir.",
 "fuente": {
 "n": "La Tercera, «La sociedad frente a la deserción escolar» (carta)",
 "u": "https://www.latercera.com/cartas-al-director/noticia/la-sociedad-frente-a-la-desercion-escolar/"
@@ -108,7 +108,7 @@ window.NOTICIAS=[
 "n": "La Tercera, «No es tendencia, no está superada» (columna)",
 "u": "https://www.latercera.com/opinion/noticia/no-es-tendencia-no-esta-superada/"
 },
-"importa": "Ese trabajo casi no se ve desde afuera. Lo hace una hermana que se levanta de noche con la guagua, o la compañera que sale corriendo a las seis para ver a su papá. Quien cuida muchas veces no pide ayuda. Una tarde libre o un almuerzo listo pueden darle un descanso que hace tiempo no tiene.",
+"importa": "Ese trabajo casi no se ve desde afuera. Lo hace una hermana que se levanta de noche con la guagua. También la compañera que sale corriendo a las seis para ver a su papá. Quien cuida muchas veces no pide ayuda. Una tarde libre o un almuerzo listo pueden darle un descanso que hace tiempo no tiene.",
 "puente": "Aquí puedes ver cómo vive quien cuida a otro y qué puedes hacer para acompañarlo.",
 "mujeres": false
 },
@@ -123,12 +123,12 @@ window.NOTICIAS=[
 "pantallas"
 ],
 "gancho": "Tener la respuesta no es lo mismo que haberla entendido.",
-"que": "La académica Soledad Arellano, de la Universidad Adolfo Ibáñez, ve con preocupación que algunos jóvenes le encarguen a la inteligencia artificial tareas pensadas para que aprendieran. Hoy pueden hacer un informe o resolver un problema en segundos, escribe en La Tercera, sin comprender necesariamente lo que están haciendo. Propone recuperar la satisfacción de entender algo por uno mismo.",
+"que": "Algunos jóvenes le encargan a la inteligencia artificial tareas pensadas para que aprendieran. Lo ve con preocupación la académica Soledad Arellano, de la Universidad Adolfo Ibáñez. Hoy pueden hacer un informe o resolver un problema en segundos, escribe en La Tercera, sin comprender necesariamente lo que están haciendo. Propone recuperar la satisfacción de entender algo por uno mismo.",
 "fuente": {
 "n": "La Tercera, «Aprender en la era de la inmediatez» (columna)",
 "u": "https://www.latercera.com/opinion/noticia/aprender-en-la-era-de-la-inmediatez/"
 },
-"importa": "El gusto por entender se forma cuando un adulto lee con un niño, le pregunta qué cree que va a pasar y espera su respuesta sin apurarlo. Hay niños que no tienen a nadie en la casa que pueda hacerlo. Un tutor que llega una vez por semana puede ocupar ese lugar.",
+"importa": "El gusto por entender se forma cuando un adulto lee con un niño. Le pregunta qué cree que va a pasar y espera su respuesta sin apurarlo. Hay niños que no tienen a nadie en la casa que pueda hacerlo. Un tutor que llega una vez por semana puede ocupar ese lugar.",
 "puente": "Aquí puedes ver qué ayuda a un niño a comprender lo que lee y qué puedes hacer tú.",
 "mujeres": false,
 "acciones": [
@@ -194,11 +194,11 @@ window.NOTICIAS=[
 "n": "El Mercurio, «Valparaíso, el puerto de Chile» (carta)",
 "u": "https://digital.elmercurio.com/2026/12/06/A/A44MRG59/734MRGML.2"
 },
-"importa": "Lo que ella pide para su puerto sirve para cualquier barrio, porque el lugar donde vives también lo hacen quienes pasan por él todos los días. Y no hace falta arreglarlo entero. Entre dos o tres casas pueden hacerse cargo de un jardín, una escalera o una esquina.",
+"importa": "Lo que ella pide para su puerto sirve para cualquier barrio. El lugar donde vives también lo hacen quienes pasan por él todos los días. Y no hace falta arreglarlo entero. Entre dos o tres casas pueden hacerse cargo de un jardín, una escalera o una esquina.",
 "hoy": "Habla hoy con dos vecinos y elijan un rincón del barrio para limpiarlo, plantarlo y mantenerlo juntos.",
 "como": "Partan por un lugar pequeño. Saquen la basura, planten algo que resista con poca agua y fijen un día al mes para mantenerlo. Si el terreno no es de ustedes, pidan permiso antes.",
 "evidencia": {
-"t": "En Filadelfia, Estados Unidos, se sortearon 541 terrenos abandonados. En unos se sacó la basura, se plantó pasto y algunos árboles y se mantuvo el lugar; en otros solo se limpió, y el resto quedó igual. Quienes vivían cerca de los terrenos plantados usaron 76% más los espacios al aire libre para descansar y conversar, y dejaron de salir por temor 58% menos.",
+"t": "En Filadelfia, Estados Unidos, se sortearon 541 terrenos abandonados. En unos se sacó la basura, se plantó pasto y algunos árboles y se mantuvo el lugar; en otros solo se limpió, y el resto quedó igual. Quienes vivían cerca de los terrenos plantados usaron 76% más los espacios al aire libre para descansar y conversar. La preocupación por su seguridad al salir de la casa bajó 58%.",
 "limite": "El trabajo lo hicieron equipos de jardinería, con mantención regular durante todo el estudio. Falta saber si un grupo de vecinos logra lo mismo. En los terrenos que solo se limpiaron, esos cambios no fueron claros.",
 "n": "Branas y otros, PNAS (2018)",
 "u": "https://doi.org/10.1073/pnas.1718503115"
@@ -216,7 +216,7 @@ window.NOTICIAS=[
 "salud-mental-jovenes"
 ],
 "gancho": "Más de la mitad de los chilenos se siente sola al menos algunas veces.",
-"que": "El 52% de los chilenos declara sentirse solo al menos algunas veces, y entre los jóvenes es el 59%, según la Encuesta Bicentenario UC 2026. Los datos aparecen en una carta a La Tercera del psiquiatra Matías González, decano de Medicina de la Universidad Diego Portales, que plantea detectar antes la soledad, cerca de donde viven las personas.",
+"que": "El 52% de los chilenos declara sentirse solo al menos algunas veces, y entre los jóvenes es el 59%, según la Encuesta Bicentenario UC 2026. Los datos aparecen en una carta a La Tercera del psiquiatra Matías González, decano de Medicina de la Universidad Diego Portales. Plantea detectar antes la soledad, cerca de donde viven las personas.",
 "fuente": {
 "n": "La Tercera, «Salud mental a la espera» (carta)",
 "u": "https://www.latercera.com/cartas-al-director/noticia/salud-mental-a-la-espera/"
@@ -250,7 +250,7 @@ window.NOTICIAS=[
 "riesgos-adolescencia"
 ],
 "gancho": "A veces la única persona que lo nota es alguien que no lo conoce.",
-"que": "Una carta a La Tercera habla de las familias que tendrán una silla vacía en estas fiestas. Regina Fuentes Riffo la escribió después de la muerte de un joven que había salido de noche, y recuerda también a otras personas que murieron. Pide que no nos dé lo mismo.",
+"que": "Una carta a La Tercera habla de las familias que tendrán una silla vacía en estas fiestas. Regina Fuentes Riffo la escribió después de la muerte de un joven que había salido de noche. Recuerda también a otras personas que murieron. Pide que no nos dé lo mismo.",
 "fuente": {
 "n": "La Tercera, «Sillas vacías» (carta)",
 "u": "https://www.latercera.com/cartas-al-director/noticia/sillas-vacias/"
@@ -269,7 +269,7 @@ window.NOTICIAS=[
 "adicciones"
 ],
 "gancho": "Las apuestas en línea ya llegaron a la sala de clases.",
-"que": "Una carta a El Mercurio comenta una investigación de la Universidad Católica que encontró apuestas en línea en las salas de clases y escolares endeudados por apostar. Su autor, Antonio Vega Montalva, contrasta lo que pasa en el aula con la publicidad de las casas de apuestas en el fútbol.",
+"que": "Una carta a El Mercurio comenta una investigación de la Universidad Católica. El estudio encontró apuestas en línea en las salas de clases y escolares endeudados por apostar. Su autor, Antonio Vega Montalva, contrasta lo que pasa en el aula con la publicidad de las casas de apuestas en el fútbol.",
 "fuente": {
 "n": "El Mercurio, «Apuestas en el aula y en la cancha» (carta)",
 "u": "https://digital.elmercurio.com/2026/12/04/A/HB4MPSUH"
@@ -357,12 +357,12 @@ window.NOTICIAS=[
 "incendios"
 ],
 "gancho": "Hay días en que una chispa basta para que el fuego avance muy rápido.",
-"que": "Quienes combaten incendios reconocen esos días por tres números, recuerda una carta a La Tercera: más de 30 grados, viento de más de 30 kilómetros por hora y humedad bajo el 30%. Este verano hay además otra razón para estar atentos, porque el invierno lluvioso dejó los cerros cubiertos de pasto.",
+"que": "Quienes combaten incendios reconocen esos días por tres números, recuerda una carta a La Tercera. Son más de 30 grados, viento de más de 30 kilómetros por hora y humedad bajo el 30%. Este verano hay además otra razón para estar atentos, porque el invierno lluvioso dejó los cerros cubiertos de pasto.",
 "fuente": {
 "n": "La Tercera, «La amenaza 30-30-30: el desastre que sí vimos venir» (carta)",
 "u": "https://www.latercera.com/cartas-al-director/noticia/la-amenaza-30-30-30-el-desastre-que-si-vimos-venir/"
 },
-"importa": "Casi todos los incendios forestales los provocan personas, muchas veces sin querer, y una chispa en tu terreno puede llegar a la casa de otro. En un día así no se hacen quemas, ni asados en el pasto, ni trabajos que lancen chispas. Quizás tu vecino no lo sabe: avísale. Y si ves humo, aunque sea lejos de tu casa, llama al 130.",
+"importa": "Casi todos los incendios forestales los provocan personas, muchas veces sin querer. Una chispa en tu terreno puede llegar a la casa de otro. En un día así no se hacen quemas, ni asados en el pasto, ni trabajos que lancen chispas. Quizás tu vecino no lo sabe: avísale. Y si ves humo, aunque sea lejos de tu casa, llama al 130.",
 "puente": "Aquí puedes ver cómo empiezan los incendios y cómo prepararte junto a tu familia y tu barrio.",
 "mujeres": false
 },
@@ -376,7 +376,7 @@ window.NOTICIAS=[
 "edadismo"
 ],
 "gancho": "La mayoría valora la experiencia de los mayores de 50, pero pocos ven que se los contrate.",
-"que": "Una carta publicada en La Tercera muestra una distancia. En el estudio Chile No Sabe 2026, el 88,3% de las personas encuestadas reconoce el aporte de quienes tienen 50 años o más, pero solo el 28,8% dice que es frecuente ver que se los contrate. Quien busca trabajo a esa edad puede quedar fuera antes de la primera entrevista.",
+"que": "Una carta publicada en La Tercera muestra una distancia. En el estudio Chile No Sabe 2026, el 88,3% de las personas encuestadas reconoce el aporte de quienes tienen 50 años o más. Pero solo el 28,8% dice que es frecuente ver que se los contrate. Quien busca trabajo a esa edad puede quedar fuera antes de la primera entrevista.",
 "fuente": {
 "n": "La Tercera, «El desempleo también tiene edad» (carta)",
 "u": "https://www.latercera.com/cartas-al-director/noticia/el-desempleo-tambien-tiene-edad/"

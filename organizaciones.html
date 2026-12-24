@@ -73,11 +73,13 @@ h1{font:800 clamp(38px,5.2vw,60px)/1.05 var(--f-ui); letter-spacing:-.025em; mar
   <div id="res" aria-live="polite"></div>
   <p class="nota">Los datos vienen de la base nacional de organizaciones de la sociedad civil, actualizada en abril de 2025. Algunos contactos pueden haber cambiado: antes de sumarte, revisa que su web o sus redes estén al día. Primero aparecen las que tienen sitio web. Cuando una organización no tiene logo publicado, mostramos sus iniciales.</p>
 </main>
-<script src="js/datos/catastro.js"></script>
+<script src="js/datos/areas.js?v=48"></script>
+<script src="js/datos/catastro.js?v=2"></script>
 <script>
 (function(){
   var CAT=window.MU_CAT, P=new URLSearchParams(location.search);
-  var DESAFIOS={'soledad':'Soledad en personas mayores','edadismo':'Edadismo','salud-mental-jovenes':'Salud mental de los jóvenes','primera-infancia':'Primera infancia','proteccion-infancia':'Protección de la infancia','convivencia-escolar':'Convivencia escolar','proyecto-de-vida':'Proyecto de vida de los jóvenes','pantallas':'Pantallas y redes sociales'};
+  // nombre y página de cada desafío, por su id o por el nombre de su archivo (js/datos/areas.js)
+  var DESAFIOS={}; (window.TEMAS_LISTA||[]).forEach(function(x){ var a=x.archivo||x.id, v={n:x.n,a:a}; DESAFIOS[x.id]=v; DESAFIOS[a]=v; });
   function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
   function norm(s){return String(s||'').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'')}
   var CHICAS={de:1,del:1,la:1,las:1,los:1,el:1,y:1,e:1,en:1,para:1,por:1,con:1,a:1,al:1};
@@ -104,13 +106,14 @@ h1{font:800 clamp(38px,5.2vw,60px)/1.05 var(--f-ui); letter-spacing:-.025em; mar
   function mono(n,k){return '<span class="logo mono" style="background:'+COLORES[k%COLORES.length]+'" aria-hidden="true">'+esc(iniciales(n))+'</span>'}
   window.mingaLogo=function(img){ if(!img.naturalWidth||img.naturalWidth<32){var sp=img.parentNode; sp.outerHTML=sp.getAttribute('data-mono')} };
   // índice de texto por fila, una vez
-  var ROWS=CAT.rows.map(function(r){var c=contacto(r[5]); return {r:r,c:c,t:norm(r[0]+' '+(CAT.acts[r[4]]||'')+' '+c.addr.join(' ')),l:c.links.length>0?(web(c)?2:1):0}});
+  var ROWS=CAT.rows.map(function(r){var c=contacto(r[5]); return {r:r,c:c,t:norm(r[0]+' '+(CAT.subs[r[2]]||'')+' '+(CAT.acts[r[4]]||'')+' '+c.addr.join(' ')),l:c.links.length>0?(web(c)?2:1):0}});
   var fa=document.getElementById('fa'), fr=document.getElementById('fr'), fq=document.getElementById('fq'), box=document.getElementById('res');
   fa.innerHTML+=CAT.areas.map(function(a){return '<option value="'+a[0]+'">'+esc(a[1])+'</option>'}).join('');
   fr.innerHTML+=CAT.regiones.map(function(r,i){return r==='Nacional'?'':'<option value="'+i+'">'+esc(r)+'</option>'}).join('');
   var guardada=null; try{guardada=localStorage.getItem('minga-region')}catch(e){}
-  fa.value=P.get('area')||''; fr.value=P.get('region')||guardada||''; fq.value=P.get('q')||'';
-  var d=P.get('desde'); if(d&&DESAFIOS[d]) document.getElementById('volver').innerHTML='<a href="desafio/'+d+'.html#p7">‹ Volver a '+esc(DESAFIOS[d])+'</a>';
+  function elegir(sel,v){sel.value=v||''; if(sel.selectedIndex<0) sel.value='';}   // si la opción no existe, se muestran todas
+  elegir(fa,P.get('area')); elegir(fr,P.get('region')||guardada); fq.value=P.get('q')||'';
+  var d=P.get('desde'); if(d&&DESAFIOS[d]) document.getElementById('volver').innerHTML='<a href="desafio/'+DESAFIOS[d].a+'.html#p7">‹ Volver a '+esc(DESAFIOS[d].n)+'</a>';
   function tarjeta(x){
     var r=x.r, a=CAT.areas[r[1]][1], sub=CAT.subs[r[2]], act=CAT.acts[r[4]], rr=x.regs, reg=rr.length>3?rr.length+' regiones':rr.map(function(i){return i===16?'Alcance nacional':CAT.regiones[i]}).join(', ');
     var nom=nice(r[0]), h=web(x.c), m=mono(nom,r[1]+nom.length), lg=h?'<span class="logo" data-mono="'+esc(m)+'"><img src="https://www.google.com/s2/favicons?domain='+encodeURIComponent(h)+'&amp;sz=128" alt="" loading="lazy" onload="mingaLogo(this)" onerror="mingaLogo(this)"></span>':m;
@@ -150,7 +153,6 @@ h1{font:800 clamp(38px,5.2vw,60px)/1.05 var(--f-ui); letter-spacing:-.025em; mar
   pintar();
 })();
 </script>
-<script src="js/datos/areas.js?v=47"></script>
 <script src="js/menu.js?v=5"></script>
 </body>
 </html>

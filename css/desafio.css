@@ -39,6 +39,7 @@ sup a{font:700 12px/1 var(--ui);color:var(--cifra);text-decoration:none;padding:
 .ir svg{width:20px;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round}
 .tuyo{background:var(--tuyo,var(--osc));color:var(--tuyo-t,#fff)}
 .tuyo p{margin:0}
+.tuyo p+p{margin-top:.85em}
 .cabeza{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:end;border-bottom:3px solid var(--neg);padding-bottom:22px;margin-bottom:32px}
 .cabeza h2, .cabeza p{margin:0}
 .circulos{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}

@@ -1,6 +1,6 @@
 /* Minga Social · causas y desafíos.
    Base: doc «Minga Social: mapa de áreas y desafíos» (14 dic 2026), https://claude.ai/artifact/KXXGH5GAQ2pxsyMihRoC8b
-   9 causas (en el código se llaman AREAS) y 40 desafíos. Un desafío puede estar en más de una causa (campo areas):
+   9 causas (en el código se llaman AREAS) y 42 desafíos. Un desafío puede estar en más de una causa (campo areas):
    la primera es la principal y las demás son las «También en» del mapa.
    listo: true cuando el desafío ya tiene su página escrita.
    archivo: solo si la página se llama distinto del id (desafio/<archivo>.html). */
@@ -9,19 +9,19 @@ window.AREAS = [
   {id:'mayores', n:'Personas mayores', c:'coral', frase:'Contra la soledad, más encuentros.',
     intro:'Cada vez hay más personas mayores en Chile, y muchas pasan los días con poca compañía o con la sensación de estorbar. Lo que vivan en esta etapa depende en buena parte de cómo las miramos y de cuánto las incluimos en la vida de todos. Una conversación, una visita o un trabajo compartido les devuelve un lugar, y eso está al alcance de cualquiera.'},
   {id:'ninez', n:'Niñez y juventud', c:'azul', frase:'Que cada niño crezca con un adulto que esté ahí.',
-    intro:'Lo que un niño vive en sus primeros años y en la adolescencia lo acompaña toda la vida: cómo aprende, cómo confía y qué espera de sí mismo. Ningún niño crece solo con lo que tiene en su casa; también lo forman el colegio, el barrio y los adultos que se cruzan en su camino. Por eso cualquiera puede ser ese adulto que está ahí.'},
+    intro:'Lo que un niño vive en sus primeros años y en la adolescencia lo acompaña toda la vida. Marca cómo aprende, cómo confía y qué espera de sí mismo. Ningún niño crece solo con lo que tiene en su casa. También lo forman el colegio, el barrio y los adultos que se cruzan en su camino. Por eso cualquiera puede ser ese adulto que está ahí.'},
   {id:'educacion', n:'Educación', c:'helecho', frase:'Que nadie se quede fuera de la sala.',
     intro:'La sala de clases es el primer lugar donde se aprende a convivir con otros y donde se abren o se cierran oportunidades. Cuando un estudiante se queda atrás o se aleja del colegio, el costo lo pagamos todos durante años. Apoyar a un curso, a un profesor o a un alumno con dificultades es una forma directa de cambiar el futuro de alguien.'},
   {id:'salud', n:'Salud y salud mental', c:'lila', frase:'Hablar a tiempo, acompañar siempre.',
-    intro:'La salud mental se juega en la vida diaria: en cómo nos hablamos, en a quién le contamos lo que nos pasa y en si alguien se da cuenta a tiempo. Muchas personas sufren en silencio porque no saben a quién acudir o temen ser juzgadas. Escuchar sin apuro y saber dónde orientar a alguien son cosas que todos podemos aprender.'},
+    intro:'La salud mental se juega en la vida diaria. Importa cómo nos hablamos, a quién le contamos lo que nos pasa y si alguien se da cuenta a tiempo. Muchas personas sufren en silencio porque no saben a quién acudir o temen ser juzgadas. Escuchar sin apuro y saber dónde orientar a alguien son cosas que todos podemos aprender.'},
   {id:'inclusion', n:'Inclusión', c:'rosado', frase:'Un país donde todos caben.',
     intro:'Muchas personas quedan fuera por algo que no eligieron: una discapacidad, su origen, su forma de aprender, su manera de ser o de pensar. Esa distancia se arma en lo cotidiano, en cómo miramos, hablamos y abrimos espacio en el barrio, el trabajo o el colegio. Por eso cada uno puede achicarla, empezando por conocer y tratar bien a quien es distinto.'},
   {id:'cuidados', n:'Cuidados', c:'durazno', frase:'Nadie debería cuidar solo.',
     intro:'Detrás de cada persona que necesita cuidados hay alguien que cuida, casi siempre una mujer y muchas veces sin descanso ni apoyo. Cuidar es un trabajo que sostiene a las familias y al país, aunque rara vez se ve. Compartir esa carga, aunque sea por unas horas, alivia a quien cuida y mejora la vida de quien es cuidado.'},
   {id:'trabajo', n:'Trabajo y hogar', c:'oscuro', frase:'Trabajo, techo y una mesa servida.',
-    intro:'Tener un trabajo, que el dinero alcance y un lugar seguro donde vivir sostiene todo lo demás en la vida de una persona. Cuando una de esas cosas falla, se resiente la salud, la crianza y la confianza en los demás. Una oportunidad laboral, un buen trato entre compañeros o el apoyo a una familia que no llega a fin de mes pueden cambiar el rumbo de una casa entera.'},
+    intro:'Tener un trabajo, que el dinero alcance y un lugar seguro donde vivir sostiene todo lo demás en la vida de una persona. Cuando una de esas cosas falla, se resiente la salud, la crianza y la confianza en los demás. Una oportunidad laboral o un buen trato entre compañeros pueden cambiar el rumbo de una casa entera. También el apoyo a una familia que no llega a fin de mes.'},
   {id:'seguridad', n:'Seguridad y violencia', c:'coral', frase:'Romper el círculo, abrir una puerta.',
-    intro:'La violencia deja marcas en quien la sufre, en su familia y en el barrio completo. Detrás de muchos delitos hay historias que se pudieron torcer antes, y detrás de cada víctima hay alguien que necesita compañía para salir adelante. Acompañar, apoyar una segunda oportunidad o cuidar los espacios comunes ayuda a romper el círculo.'},
+    intro:'La violencia deja marcas en quien la sufre, en su familia y en el barrio completo. Detrás de muchos delitos hay historias que pudieron tomar otro rumbo, y detrás de cada víctima hay alguien que necesita compañía para salir adelante. Acompañar, apoyar una segunda oportunidad o cuidar los espacios comunes ayuda a romper el círculo.'},
   {id:'ambiente', n:'Medio ambiente y animales', c:'helecho', frase:'Lo que cuidas cerca también cuenta.',
     intro:'El lugar donde vivimos es de todos, y cuidarlo depende de lo que hacemos cada día. Los incendios, la basura y los animales abandonados afectan la salud y la calidad de vida de comunidades enteras. Prevenir, limpiar o adoptar son gestos simples que, sumados, cambian el entorno de un barrio.'}
 ];

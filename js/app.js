@@ -169,7 +169,7 @@
     }).join('') + '<a class="i2-hl-todas" href="noticias.html">Todas las noticias</a></div>';
     var tira = cinta.map(function(n){ return '<a href="' + urlNoticia(n.id) + '">' + esc(n.t) + '</a><span aria-hidden="true">+1</span>'; }).join('');
     var htmlCinta = cinta.length ? '<nav class="i2-cinta" aria-label="Noticias anteriores"><div class="i2-cinta-in">' + tira + '<span class="i2-cinta-dup" aria-hidden="true">' + tira.replace(/<a /g, '<a tabindex="-1" ') + '</span></div></nav>' : '';
-    return window.INICIO_HTML.replace('<!--LO_ULTIMO-->', '<div class="i2-hoy-grid">' + principal + col + '</div>').replace('<!--CINTA-->', htmlCinta);
+    return '<h1 class="oculto">Minga Social: las noticias, las causas y lo que puedes hacer tú</h1>' + window.INICIO_HTML.replace('<!--LO_ULTIMO-->', '<div class="i2-hoy-grid">' + principal + col + '</div>').replace('<!--CINTA-->', htmlCinta);
   }
   function vistaMinga(){ return window.MINGA_HTML || vistaNoEncontrada(); }
   function activarInicio(){
@@ -488,7 +488,7 @@
     else html = vistaNoEncontrada();
     main.innerHTML = html;
     document.querySelectorAll('[data-nav]').forEach(function(a){ if (a.dataset.nav === nav) a.setAttribute('aria-current','page'); else a.removeAttribute('aria-current'); });
-    var t = sec === 'tema' && tema(r.p[1]);
+    var t = sec === 'tema' ? tema(r.p[1]) : sec === 'area' ? area(r.p[1]) : {temas:{n:'Causas'}, minga:{n:'¿Qué es una minga?'}, buscar:{n:'Buscar'}}[sec];
     document.title = (t ? t.n + ' · ' : '') + 'Minga Social';
     window.scrollTo(0,0);
     main.focus({preventScroll:true});
