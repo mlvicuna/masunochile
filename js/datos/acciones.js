@@ -181,7 +181,7 @@ window.ACCIONES = [
   "n": 1,
   "donde": "En tu casa y en cada celebración",
   "t": "No darles alcohol a los menores de edad, ni siquiera en la casa, y saber dónde y con quién están",
-  "r": "Mucha gente cree que enseñar a tomar en la casa protege.",
+  "r": "Enseñarles a tomar en la casa parece una forma de cuidarlos.",
   "url": "desafio/riesgos-adolescencia.html#hacer-1"
  },
  {
@@ -189,7 +189,7 @@ window.ACCIONES = [
   "n": 2,
   "donde": "Con otros, en el colegio",
   "t": "Proponer en el colegio un programa de prevención con evidencia",
-  "r": "Los programas que enseñan a manejar emociones, a decir que no y a resistir la presión del grupo previenen más que la charla anual. El efecto es pequeño, y alcanza a todo un curso.",
+  "r": "Los programas que enseñan a manejar emociones y a resistir la presión del grupo previenen el consumo de drogas. El efecto es pequeño, y alcanza a todo un curso.",
   "url": "desafio/riesgos-adolescencia.html#hacer-2"
  },
  {
@@ -197,7 +197,7 @@ window.ACCIONES = [
   "n": 3,
   "donde": "Con regularidad, durante al menos un año",
   "t": "Ser mentor o tutor de un joven que no tiene a un adulto cerca",
-  "r": "Una revisión de 46 estudios con jóvenes en riesgo encontró que quienes tuvieron un mentor cometieron menos delitos, fueron menos agresivos y consumieron menos drogas.",
+  "r": "Una revisión de 46 estudios encontró que los jóvenes en riesgo que tuvieron un mentor cometieron menos delitos, fueron menos agresivos y consumieron menos drogas.",
   "url": "desafio/riesgos-adolescencia.html#hacer-3"
  },
  {
@@ -221,7 +221,7 @@ window.ACCIONES = [
   "n": 1,
   "donde": "Una mañana, con un curso de tercero o cuarto medio",
   "t": "Contarles tu trabajo a estudiantes de un liceo",
-  "r": "En tercero y cuarto medio, los jóvenes eligen carrera, instituto u oficio con muy poca información, y suelen sobrestimar cuánto ganan los egresados de las carreras que eligen.",
+  "r": "En liceos técnicos de Chile, entregar solo información no cambió lo que hicieron los estudiantes. Sumarle cuatro conversaciones de una hora con orientadores capacitados aumentó en siete puntos la entrada a la educación superior.",
   "url": "desafio/proyecto-de-vida.html#hacer-1"
  },
  {
@@ -229,7 +229,7 @@ window.ACCIONES = [
   "n": 2,
   "donde": "Una vez al mes o más, durante al menos un año",
   "t": "Ser mentor de un joven durante al menos un año",
-  "r": "Una revisión de 70 evaluaciones con más de 25 mil jóvenes encontró que la mentoría tiene un efecto positivo y consistente, modesto en tamaño, en la escuela, la conducta y la salud emocional.",
+  "r": "Setenta evaluaciones, con más de 25 mil jóvenes, encontraron que tener un mentor mejora un poco la escuela, la conducta y el ánimo. El efecto es más del doble cuando el mentor ayuda con metas concretas, como preparar una postulación.",
   "url": "desafio/proyecto-de-vida.html#hacer-2"
  },
  {
@@ -237,7 +237,7 @@ window.ACCIONES = [
   "n": 3,
   "donde": "En tu trabajo, durante tres meses a un año",
   "t": "Recibir aprendices en tu trabajo y enseñarles el oficio",
-  "r": "Aprender trabajando con alguien que sabe es de las pocas cosas que cambian el sueldo de un joven años después.",
+  "r": "En Colombia, tres meses de clases y tres de práctica en una empresa aumentaron en casi una quinta parte los ingresos de las mujeres que participaron.",
   "url": "desafio/proyecto-de-vida.html#hacer-3"
  },
  {
@@ -325,7 +325,7 @@ window.ACCIONES = [
   "n": 1,
   "donde": "Esta semana, con alguien de tu trabajo o de tu barrio",
   "t": "Preguntar y escuchar sin juzgar a un compañero o un vecino que está mal, y acompañarlo a pedir ayuda",
-  "r": "Muchos no se acercan por miedo a decir algo torpe. En una serie de experimentos, quienes daban apoyo creían que sería peor recibido de lo que fue. Se fijaban en encontrar las palabras correctas, y el otro valoraba sobre todo el cariño.",
+  "r": "Muchos no se acercan por miedo a decir algo torpe. En una serie de experimentos, quienes daban apoyo creían que sería peor recibido de lo que fue. Se fijaban en las palabras, y el otro valoraba sobre todo el cariño.",
   "url": "desafio/estigma.html#hacer-1"
  },
  {
@@ -333,7 +333,7 @@ window.ACCIONES = [
   "n": 2,
   "donde": "Unas horas, en línea o en tu trabajo",
   "t": "Hacer un curso de primeros auxilios en salud mental, que enseña a reconocer cuándo alguien lo está pasando mal y cómo ayudarlo a buscar apoyo",
-  "r": "Una revisión de 18 ensayos, con casi seis mil personas, encontró que quienes hacen el curso internacional de primeros auxilios en salud mental saben más, se sienten más seguros y ayudan algo más que antes, hasta seis meses después.",
+  "r": "Dieciocho ensayos, con casi seis mil personas, encontraron que quienes hacen el curso internacional de primeros auxilios en salud mental saben más, se sienten más seguros y ayudan algo más que antes, hasta seis meses después.",
   "url": "desafio/estigma.html#hacer-2"
  },
  {
@@ -341,7 +341,7 @@ window.ACCIONES = [
   "n": 3,
   "donde": "Unas horas de formación, y después cada semana con tu equipo",
   "t": "Si tienes gente a cargo, formarte en salud mental para jefaturas",
-  "r": "Una revisión de diez ensayos encontró que las jefaturas que se forman saben más, tienen menos prejuicios y dicen apoyar mejor a su gente.",
+  "r": "Las jefaturas que se forman saben más, tienen menos prejuicios y dicen apoyar mejor a su gente, según diez ensayos. En un servicio de bomberos de Australia bastaron cuatro horas para que bajaran las ausencias por causas ligadas al trabajo.",
   "url": "desafio/estigma.html#hacer-3"
  },
  {
