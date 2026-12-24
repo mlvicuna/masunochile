@@ -33,7 +33,6 @@
     ],
     'salud-mental-jovenes': [
       U('1553013605-04db0a7a7cb3', '50% 30%', 'Joven pensativa, apoyada en un muro'),
-      U('1615657713461-8c4226108a8d', '50% 35%', 'Una madre conversa con su hijo adolescente'),
       P('4060682', '50% 30%', 'Joven serio apoyado en un muro, en Punta Arenas')
     ],
     'primera-infancia': [
@@ -60,18 +59,16 @@
       U('1760574756267-ad17f96cea76', '50% 45%', 'Tres jóvenes conversan sentados en una escalera')
     ],
     'proyecto-de-vida': [
-      P('9883889', '50% 30%', 'Adolescente sonríe con su mochila al hombro'),
+      P('9883889', '50% 30%', 'Un adolescente sonríe, con un bolso cruzado al hombro'),
       U('1758270704763-22072a90d3b6', '50% 45%', 'Estudiantes en clases'),
-      P('37021101', '50% 45%', 'Estudiantes conversan sentados en una escalera'),
-      U('1615657713461-8c4226108a8d', '50% 35%', 'Un joven escucha con atención a una mujer adulta que le habla')
+      P('37021101', '50% 45%', 'Estudiantes conversan sentados en una escalera')
     ],
     'violencia-colegios': [
       U('1552869094-903012a0c862', '50% 62%', 'Tres compañeras con mochila se encuentran camino a casa y una le tiende la mano a otra')
     ],
     'proteccion-infancia': [
       P('7282773', '50% 30%', 'Una madre sostiene a su hijo en brazos'),
-      U('1568295448224-f5c0aad9ddc4', '50% 30%', 'Una abuela abraza a una guagua dormida'),
-      U('1705598141124-3feb2b46ba5b', '50% 50%', 'Una mujer conversa con un niño en un banco')
+      U('1568295448224-f5c0aad9ddc4', '50% 30%', 'Una abuela abraza a una guagua dormida')
     ],
     /* Desafíos en preparación: una foto para su baldosa en la página del área. */
     'soledad-adolescentes': [P('29765590', '50% 35%', 'Una niña camina sola al colegio con su mochila')],
@@ -86,7 +83,7 @@
       U('1760976353573-c1cbf1b74bc3', '50% 45%', 'Dos personas sentadas de espaldas en la banca de una plaza; una abraza a la otra por los hombros'),
       U('1758274252296-a63b1d7d4bb8', '50% 40%', 'Dos mujeres conversan en una mesa al aire libre')
     ],
-    'adicciones': [U('1654432008892-5cf90d13df6b', '50% 40%', 'Dos hombres jóvenes conversan sentados al aire libre'), P('3760284', '55% 30%', 'Un hombre mira su celular en su pieza')],
+    'adicciones': [U('1654432008892-5cf90d13df6b', '50% 40%', 'Dos hombres jóvenes conversan sentados al aire libre'), P('3760284', '55% 30%', 'Un hombre mira por la ventana con el celular en la mano')],
     'duelo': [U('1505189014261-0148f9aefa85', '50% 35%', 'Un hombre mayor abraza a una mujer en un parque'), U('1484973768669-7fb6b5451095', '50% 45%', 'Una persona consuela a otra en un sillón')],
     'donacion': [U('1578496780896-7081cc23c111', '50% 35%', 'Una familia conversa sentada a la mesa'), U('1615461066159-fea0960485d5', '50% 50%', 'Una persona dona sangre')],
     'enfermedades-graves': [U('1620665482975-7c093e11a3a8', '55% 45%', 'Una mujer joven y una mayor se abrazan con las frentes juntas, al aire libre')],
@@ -112,11 +109,11 @@
   /* Foto de cada área en la portada. Las que no están aquí usan la primera foto de su primer desafío listo. */
   window.FOTOS_AREA = {
     'discapacidad': P('7495965', '50% 35%', 'Mujer en silla de ruedas trabaja en su mesa'),
-    'cuidados': P('7659543', '50% 30%', 'Una mujer acompaña a otra que está enferma'),
+    'cuidados': P('7659543', '50% 44%', 'Una mujer acompaña a otra que está enferma'),
     'pobreza': P('37276554', '50% 35%', 'Mujer cosecha tomates en el campo'),
     'trabajo': U('1753164597612-5e71b83fda91', '50% 35%', 'Mujer trabaja en su taller con el computador'),
     'ambiente': U('1544928938-6852c1925194', '50% 35%', 'Dos voluntarias sonríen con herramientas para limpiar el barrio'),
     'inclusion': P('37021101', '50% 45%', 'Estudiantes conversan sentados en una escalera'),
-    'seguridad': U('1705598141124-3feb2b46ba5b', '50% 50%', 'Una mujer conversa con un niño en un banco')
+    'seguridad': U('1529456559600-c3e56a82b3e1', '50% 60%', 'Vecinos caminan por una calle de casas bajas pintadas de colores')
   };
 })();

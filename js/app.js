@@ -214,7 +214,7 @@
       '<p class="ph-accion"><span class="accion-tiempo">' + esc(a.tiempo) + '</span>' + esc(a.t) + '</p>' +
       '<p class="ph-tema">Del desafío ' + esc(t.n.toLowerCase()) + '.</p>' +
       '<a class="ph-ir" href="#/tema/' + t.id + '">Ver las tres acciones ' + ICO.flecha + '</a>' +
-      '<a class="ph-mas" href="#areas">O mira otros desafíos</a></aside>';
+      '<a class="ph-mas" href="#/temas">O mira otros desafíos</a></aside>';
   }
   function fotoArea(id){
     var f = window.FOTOS_AREA && window.FOTOS_AREA[id];
@@ -497,7 +497,7 @@
     if (sec === 'buscar') activarBuscar(r.q.q || '');
     if (!sec || sec === 'minga') activarInicio();
     var btn = document.getElementById('btnHoy');
-    btn.setAttribute('href', sec === 'tema' && D[r.p[1]] ? '#hoy' : '#areas');
+    btn.setAttribute('href', sec === 'tema' && D[r.p[1]] ? '#hoy' : 'que-puedo-hacer.html');
     btn.hidden = !sec || sec === 'minga';
   }
 
