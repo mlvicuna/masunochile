@@ -245,7 +245,7 @@ window.ACCIONES = [
   "n": 1,
   "donde": "Unas pocas tardes al año, en el colegio de tus hijos o nietos",
   "t": "Participar como apoderado en las reuniones y formaciones del programa contra el acoso",
-  "r": "Los programas contra el acoso que incluyen a las familias logran bajarlo un poco: así lo muestra una revisión de 22 estudios con más de 212 mil estudiantes.",
+  "r": "Los programas que incluyen a las familias bajan un poco el acoso, según una revisión de 22 estudios. En otra, los resultados fueron mejores cuando los padres recibían información.",
   "url": "desafio/violencia-colegios.html#hacer-1"
  },
  {
@@ -253,7 +253,7 @@ window.ACCIONES = [
   "n": 2,
   "donde": "Con otros apoderados, durante un año escolar",
   "t": "Proponer en el colegio un programa contra el acoso escolar que enseñe a los testigos a defender",
-  "r": "Una revisión de 100 evaluaciones encontró que estos programas reducen el acoso: cerca de 20% menos estudiantes que agreden y 15% menos que lo sufren.",
+  "r": "En 100 evaluaciones, los colegios con un programa tuvieron cerca de 20% menos estudiantes que agreden. Y cuando se enseña a los testigos a intervenir, defienden más.",
   "url": "desafio/violencia-colegios.html#hacer-2"
  },
  {
@@ -557,7 +557,7 @@ window.ACCIONES = [
   "n": 1,
   "donde": "En tu casa, diez minutos al día",
   "t": "Conocer más de su cultura: su historia, sus fiestas y algunas palabras de su lengua",
-  "r": "Cuando se preguntó a personas mapuche del sur qué es lo más importante para mantener su cultura, las dos respuestas más frecuentes fueron conocer la historia de su pueblo y hablar la lengua. Es algo que cualquiera puede acompañar.",
+  "r": "Cuando se preguntó a personas mapuche del sur qué es lo más importante para mantener su cultura, las dos respuestas más repetidas fueron conocer la historia de su pueblo y hablar la lengua.",
   "url": "desafio/indigenas.html#hacer-1"
  },
  {
@@ -565,7 +565,7 @@ window.ACCIONES = [
   "n": 2,
   "donde": "En el trabajo, en la mesa o en un chat",
   "t": "No repetir estereotipos sobre los pueblos indígenas y corregirlos con respeto cuando aparecen en tu trabajo o tu grupo",
-  "r": "Una revisión que reunió 91 comparaciones encontró que, cuando a alguien le hacen ver que usó un estereotipo, después lo usa menos. En unos experimentos de 2006 funcionó sin importar quién hiciera el comentario ni si era amable o duro.",
+  "r": "Cuando a alguien le hacen ver que usó un estereotipo, después lo usa menos, según una revisión que reunió 91 comparaciones. En unos experimentos funcionó con un comentario amable y también con uno duro.",
   "url": "desafio/indigenas.html#hacer-2"
  },
  {
@@ -573,7 +573,7 @@ window.ACCIONES = [
   "n": 3,
   "donde": "Una o dos veces al año, y ojalá más",
   "t": "Participar en actividades y encuentros con comunidades indígenas de tu ciudad",
-  "r": "Conocer a alguien enseña cosas que no están en un libro. En general, las personas que tienen trato con otro grupo muestran menos prejuicios hacia él.",
+  "r": "Quienes tienen trato con personas de otro grupo suelen tener menos prejuicios hacia él. En Chile se vio desde el otro lado: entre personas mapuche, el contacto con quienes no lo son se asoció a conocerlos más y a sentir menos incomodidad.",
   "url": "desafio/indigenas.html#hacer-3"
  },
  {
@@ -669,7 +669,7 @@ window.ACCIONES = [
   "n": 1,
   "donde": "Con tus vecinos, una vez al mes",
   "t": "Promover en tu barrio que los vecinos les compren a los emprendedores del sector",
-  "r": "Una venta más se nota en un negocio chico. En Ghana, las dueñas de pequeños talleres produjeron y ganaron más cuando recibieron pedidos que se repartieron por sorteo. A los hombres no les cambió el resultado.",
+  "r": "En Ghana se repartieron pedidos por sorteo entre pequeños talleres de costura. Las dueñas produjeron más y ganaron más. A los dueños hombres no les cambió el resultado.",
   "url": "desafio/emprendedores.html#hacer-1"
  },
  {
@@ -677,7 +677,7 @@ window.ACCIONES = [
   "n": 2,
   "donde": "Con una persona de tu barrio, lo que dure el curso",
   "t": "Acompañar a un emprendedor de tu barrio a inscribirse en un curso de gestión de negocios",
-  "r": "Ir con alguien puede cambiar el resultado. En India, dos días de asesoría aumentaron la actividad de los negocios solo entre las mujeres que asistieron con una amiga.",
+  "r": "En India, dos días de asesoría aumentaron la actividad de los negocios solo entre las mujeres que asistieron con una amiga.",
   "url": "desafio/emprendedores.html#hacer-2"
  },
  {
@@ -685,7 +685,7 @@ window.ACCIONES = [
   "n": 3,
   "donde": "Con la municipalidad o tu trabajo, durante algunos meses",
   "t": "Organizar con la municipalidad o tu trabajo un curso de gestión o de iniciativa personal para emprendedores del barrio",
-  "r": "La iniciativa personal es la costumbre de adelantarse: probar algo distinto, ponerse una meta e insistir. En Togo, un curso que la enseñaba aumentó las ganancias de los negocios en 30%.",
+  "r": "La iniciativa personal es la costumbre de adelantarse, ponerse una meta e insistir. En Togo, un curso que la enseñaba aumentó las ganancias de los negocios en 30%. Con uno tradicional de gestión, el aumento fue menor y pudo ser azar.",
   "url": "desafio/emprendedores.html#hacer-3"
  },
  {
