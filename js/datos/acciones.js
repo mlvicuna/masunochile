@@ -461,7 +461,7 @@ window.ACCIONES = [
   "n": 2,
   "donde": "En tu trabajo, mientras dure el tratamiento",
   "t": "Hacer posible el tratamiento en tu trabajo",
-  "r": "En Nueva York, las mujeres con cáncer de mama que sentían que su empleador les facilitaba el tratamiento tuvieron más del doble de posibilidades de conservar su trabajo. Eso muestra una relación, no prueba que una cosa cause la otra.",
+  "r": "En Nueva York, las mujeres con cáncer de mama que sentían que su empleador les facilitaba el tratamiento conservaron su trabajo más a menudo. En Chile, quienes volvieron cuentan que la cercanía de la jefatura ayuda.",
   "url": "desafio/enfermedades-graves.html#hacer-2"
  },
  {
@@ -469,7 +469,7 @@ window.ACCIONES = [
   "n": 3,
   "donde": "Unas horas, un día fijo de cada semana",
   "t": "Acompañar a pacientes como voluntario en un hospital",
-  "r": "Un voluntario preparado escucha, hace compañía y ayuda a ubicarse. En un hospital de Canadá, eso fue lo que más valoraron los pacientes con cáncer de pulmón y sus familias.",
+  "r": "Un voluntario preparado escucha, hace compañía y ayuda a ubicarse. En un hospital de Canadá, los pacientes con cáncer de pulmón valoraron ese apoyo y la información que recibían. No cura ni acorta el tratamiento.",
   "url": "desafio/enfermedades-graves.html#hacer-3"
  },
  {
@@ -525,7 +525,7 @@ window.ACCIONES = [
   "n": 1,
   "donde": "Una vez a la semana, en un grupo que ya existe",
   "t": "Participar en una actividad con personas distintas a ti",
-  "r": "Compartir una actividad es la manera más sencilla de conocer a quien no te habrías topado. Una revisión de 515 estudios encontró que el contacto entre personas de grupos distintos por lo general va de la mano con menos prejuicios.",
+  "r": "Una revisión de 515 estudios encontró que, cuando personas de grupos distintos se conocen, por lo general hay menos prejuicios.",
   "url": "desafio/cohesion.html#hacer-1"
  },
  {
@@ -533,7 +533,7 @@ window.ACCIONES = [
   "n": 2,
   "donde": "Una primera vez, y después cada mes o cada estación",
   "t": "Organizar un encuentro en tu barrio o tu trabajo",
-  "r": "Los programas que reúnen en la vida real a personas de distinto origen étnico mejoran la manera en que se miran, y en los que volvieron a medir, el cambio seguía al menos un mes después. En Chile hay un formato listo para usar.",
+  "r": "Los programas que reúnen a personas de distinto origen étnico mejoran la manera en que se miran, y el cambio seguía al menos un mes después.",
   "url": "desafio/cohesion.html#hacer-2"
  },
  {
@@ -765,7 +765,7 @@ window.ACCIONES = [
   "n": 1,
   "donde": "En tu casa, en el trabajo y en la calle, todos los días",
   "t": "Ser ejemplo en el trato con los demás: mantener la calma, tratar con respeto a todos y respetar la fila y las normas de convivencia",
-  "r": "El trato se contagia. En tres estudios, quien recibía una grosería pasaba a tratar peor a los siguientes, y bastaba con una sola vez. También ocurre al revés. Al reunir 88 estudios, ver a alguien ayudar hizo que otros ayudaran más.",
+  "r": "El trato se contagia. En tres estudios, quien recibía una grosería pasaba a tratar peor a los siguientes. Al reunir otros 88, ver a alguien ayudar hizo que los demás ayudaran más. Eso cambia un lugar.",
   "url": "desafio/violencia.html#hacer-1"
  },
  {
@@ -773,7 +773,7 @@ window.ACCIONES = [
   "n": 2,
   "donde": "Con alguien cercano, el tiempo que haga falta",
   "t": "Acompañar a quien vive violencia a pedir ayuda y salir de forma segura",
-  "r": "Escuchar no detiene la violencia. Sirve para que la persona confíe y dé el paso con ayuda. En Chile, el consejo de familiares y amigos está entre lo que llevó a varias mujeres a pedirla.",
+  "r": "Escuchar no detiene la violencia, pero puede ayudar a que la persona dé el paso acompañada. En Chile, el consejo de familiares y amigos está entre lo que llevó a varias mujeres a pedir ayuda.",
   "url": "desafio/violencia.html#hacer-2"
  },
  {
@@ -781,7 +781,7 @@ window.ACCIONES = [
   "n": 3,
   "donde": "Unas horas a la semana, durante varios meses",
   "t": "Ser voluntario en una organización que acompaña a víctimas",
-  "r": "En Melbourne, unas madres sin formación profesional recibieron cinco días de preparación y el apoyo permanente de un equipo. Después acompañaron hasta por un año a otras madres que vivían violencia o estaban en riesgo.",
+  "r": "En Melbourne, unas madres sin formación profesional se prepararon cinco días y tuvieron el apoyo de un equipo. Acompañaron hasta por un año a otras madres que vivían violencia o estaban en riesgo.",
   "url": "desafio/violencia.html#hacer-3"
  },
  {
