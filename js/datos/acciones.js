@@ -429,7 +429,7 @@ window.ACCIONES = [
   "n": 1,
   "donde": "Una mañana, dos o tres veces al año",
   "t": "Donar sangre o plaquetas para niños en tratamiento",
-  "r": "La quimioterapia frena por un tiempo la fábrica de sangre del cuerpo. Un niño con leucemia aguda necesita en promedio 8 transfusiones de glóbulos rojos y 25 de plaquetas, que son las que detienen las hemorragias.",
+  "r": "Un niño con leucemia aguda necesita en promedio más de treinta transfusiones, la mayoría de plaquetas, que son las que detienen las hemorragias. Las plaquetas se guardan muy pocos días, así que hacen falta donantes todas las semanas.",
   "url": "desafio/ninos-hospitalizados.html#hacer-1"
  },
  {
@@ -437,7 +437,7 @@ window.ACCIONES = [
   "n": 2,
   "donde": "Una tarde fija a la semana, con una familia que conoces",
   "t": "Hacerse cargo de los hermanos un día fijo a la semana",
-  "r": "Mientras un hijo está en el hospital, los otros siguen teniendo tareas, entrenamientos y hambre a las siete. Cuando alguien se encarga de ellos una tarde, sus papás pueden estar en el hospital sin ese pendiente.",
+  "r": "Cuando alguien se encarga de los otros hijos una tarde, los papás pueden estar en el hospital sin ese pendiente, y el hermano tiene un rato que es suyo. En los estudios, a los hermanos con menos apoyo de otras personas tiende a irles peor.",
   "url": "desafio/ninos-hospitalizados.html#hacer-2"
  },
  {
@@ -445,7 +445,7 @@ window.ACCIONES = [
   "n": 3,
   "donde": "Un par de horas a la semana, durante un año",
   "t": "Ser voluntario de acompañamiento y juego con niños hospitalizados",
-  "r": "En un ensayo con 81 niños de cuidados intensivos, media hora de cuento bajó el dolor y la hormona del estrés más que media hora de adivinanzas con la misma persona.",
+  "r": "En un ensayo con niños en cuidados intensivos, media hora de cuento bajó el dolor más que media hora de adivinanzas con la misma persona. El juego y los payasos de hospital también alivian el miedo.",
   "url": "desafio/ninos-hospitalizados.html#hacer-3"
  },
  {
@@ -501,7 +501,7 @@ window.ACCIONES = [
   "n": 1,
   "donde": "En tu casa, todos los días",
   "t": "Dejar de comentar el cuerpo, el peso y las dietas, los tuyos y los de otros",
-  "r": "Una revisión de 42 estudios encontró que criticar el peso de un hijo, o animarlo a bajarlo, se relaciona con que se sienta peor con su cuerpo y coma de forma más dañina.",
+  "r": "Criticar el peso de un hijo, o animarlo a bajarlo, se relaciona con que se sienta peor con su cuerpo y coma de forma más dañina, según una revisión de 42 estudios.",
   "url": "desafio/trastornos-alimentarios.html#hacer-1"
  },
  {
@@ -509,7 +509,7 @@ window.ACCIONES = [
   "n": 2,
   "donde": "Con alguien que te preocupa, esta semana",
   "t": "Hablar a tiempo con quien te preocupa y acompañarlo a consultar",
-  "r": "Una de las razones por las que la gente no pide ayuda es que nadie la anima a hacerlo. Tú puedes ser quien lo haga. En Australia, 73 personas tomaron un curso de cuatro horas para aprender esta conversación.",
+  "r": "Una de las razones por las que la gente no pide ayuda es que nadie la anima a hacerlo. En Australia, 73 personas tomaron un curso de cuatro horas para aprender esta conversación.",
   "url": "desafio/trastornos-alimentarios.html#hacer-2"
  },
  {
