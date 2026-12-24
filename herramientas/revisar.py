@@ -11,6 +11,9 @@ invite, que no culpe, que la acción tenga respaldo) se revisa leyendo: ver CLAU
 """
 import glob, html, json, os, re, sys
 
+sys.dont_write_bytecode = True  # sin carpeta __pycache__ en el repositorio
+from generar_compartir import GENERALES, con_tarjeta  # noqa: E402
+
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 MONEDA = r'(?:pesos|dólar(?:es)?|euros?|libras esterlinas|UF|UTM)'
 DINERO = re.compile(
@@ -71,11 +74,21 @@ def lectura(s):
     return avi
 
 
+def tarjeta(ruta):
+    """La foto, el título y la descripción que salen al compartir. Una página copiada de otra trae las de la otra."""
+    t = con_tarjeta(ruta)
+    if t is None:
+        return ['falta en js/datos/areas.js, o no tiene su descripción (d)']
+    if t != open(ruta, encoding='utf-8').read():
+        return ['la tarjeta para compartir falta o es de otra página: correr python3 herramientas/generar_compartir.py']
+    return []
+
+
 def pagina(ruta):
     s = open(ruta, encoding='utf-8').read()
     if 'class="parte' not in s:
         return [], [], []          # redirección, sin contenido propio
-    err, avi = lenguaje(limpio(s)), []
+    err, avi = lenguaje(limpio(s)) + tarjeta(ruta), []
     for m in re.finditer(r'(?:aria-label|alt|title|content)="([^"]*)"', s):
         err += lenguaje(m[1])
     secciones = SECCIONES_DOS_PUERTAS if 'class="dos-puertas"' in s else SECCIONES
@@ -154,10 +167,10 @@ def main():
             salida.append('  Subtítulos, para leer uno por uno:')
             salida += ['    · ' + x for x in tit]
     if not args:
-        for r in ['index.html', 'organizaciones.html', 'que-puedo-hacer.html'] + \
+        for r in list(GENERALES) + \
                  [os.path.relpath(x, RAIZ) for d in ('js/datos', 'js/temas') for x in sorted(glob.glob(os.path.join(RAIZ, d, '*.js')))
                   if not x.endswith('catastro.js')]:  # el catastro son nombres propios de clubes
-            e = lenguaje(limpio(open(os.path.join(RAIZ, r), encoding='utf-8').read()))
+            e = lenguaje(limpio(open(os.path.join(RAIZ, r), encoding='utf-8').read())) + (tarjeta(os.path.join(RAIZ, r)) if r in GENERALES else [])
             errores += len(e)
             if e:
                 salida.append('\n' + r); salida += ['  ERROR  ' + x for x in e]

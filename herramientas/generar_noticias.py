@@ -6,23 +6,19 @@ Las acciones salen de js/datos/acciones.js (las del desafío principal, temas[0]
 "acciones" de una noticia elige cuáles se muestran: [2] solo la segunda, [] ninguna.
 Las páginas no se editan a mano. Para generarlas: python3 herramientas/generar_noticias.py
 """
-import html
 import json
 import re
-from pathlib import Path
+import sys
 
-RAIZ = Path(__file__).resolve().parent.parent
-SITIO = 'https://mlvicuna.github.io/masunochile/'
+sys.dont_write_bytecode = True  # sin carpeta __pycache__ en el repositorio
+from generar_compartir import RAIZ, esc, tarjeta  # noqa: E402
+
 MESES = 'enero febrero marzo abril mayo junio julio agosto septiembre octubre noviembre diciembre'.split()
 
 
 def lista(archivo):
     s = (RAIZ / archivo).read_text(encoding='utf-8')
     return json.JSONDecoder().raw_decode(s[s.index('=') + 1:].strip())[0]
-
-
-def esc(s):
-    return html.escape(str(s or ''), quote=True)
 
 
 def fecha(iso):
@@ -57,22 +53,14 @@ def foto(n, ancho):
     return re.sub(r'([?&]w=)\d+', rf'\g<1>{ancho}', n['img'])
 
 
-def cabeza(titulo, descripcion, url, imagen, b):
-    og = f'<meta property="og:image" content="{esc(imagen)}">\n<meta name="twitter:card" content="summary_large_image">\n' if imagen else ''
+def cabeza(titulo, descripcion, url, n, b, tipo='article'):
     return f'''<!doctype html>
 <html lang="es">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{esc(titulo)} · Minga Social</title>
-<meta name="description" content="{esc(descripcion)}">
-<meta property="og:type" content="{'article' if imagen else 'website'}">
-<meta property="og:site_name" content="Minga Social">
-<meta property="og:locale" content="es_CL">
-<meta property="og:title" content="{esc(titulo)}">
-<meta property="og:description" content="{esc(descripcion)}">
-<meta property="og:url" content="{SITIO}{url}">
-{og}<link rel="preconnect" href="https://fonts.googleapis.com">
+{tarjeta(titulo, descripcion, url, n['img'], n.get('pos', '50% 50%'), '', tipo)}<link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@500;600;700;800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="{b}css/desafio.css?v=8">
@@ -135,8 +123,7 @@ def pagina(n, noticias, acciones):
     tambien = ''.join(f'<p class="tambien">También toca: <a href="../desafio/{ARCHIVOS[t]}.html">{esc(TEMAS[t][0])}</a></p>' for t in n['temas'][1:])
     otras = [x for x in noticias if x is not n and x not in vecinas and set(x['temas']) & set(n['temas'])]
     otras += [x for x in noticias if x is not n and x not in vecinas and x not in otras]
-    compartir = re.sub(r'\?.*', '', n['img']) + '?w=1200&h=630&q=75&fm=jpg&fit=crop'
-    return cabeza(n['t'], n['gancho'], f'noticia/{n["id"]}.html', compartir, '../') + f'''
+    return cabeza(n['t'], n['gancho'], f'noticia/{n["id"]}.html', n, '../') + f'''
 <main class="noticia" data-color="{color(n)}">
 {ruta}
 <div class="np"><img src="{esc(foto(n, 1400))}" alt="" style="object-position:{n.get('pos', '50% 50%')}"><div><p class="nm">Noticia · {fecha(n['iso'])}</p><h1>{esc(n['t'])}</h1><p class="g">{esc(n['gancho'])}</p></div></div>
@@ -179,7 +166,7 @@ def portada(noticias):
     con = [c for c in CAUSAS if any(c in causas_de(x) for x in noticias)]
     botones = '<button type="button" value="" aria-pressed="true">Todas</button>' + ''.join(f'<button type="button" value="{c}" aria-pressed="false">{esc(CAUSAS[c][0])}</button>' for c in con)
     filas = ''.join(fila(x, '', f' data-causas="{" ".join(causas_de(x))}"' + (' hidden' if x is n else '')) for x in noticias)
-    return cabeza('Noticias', 'Qué pasó, por qué te importa y qué puedes hacer tú.', 'noticias.html', '', '') + f'''
+    return cabeza('Noticias', 'Qué pasó, por qué te importa y qué puedes hacer tú.', 'noticias.html', n, '', 'website') + f'''
 <main class="noticia li">
 <div class="w"><h1>Noticias</h1></div>
 <div class="w fi" role="group" aria-label="Ver noticias por causa">{botones}</div>
