@@ -159,11 +159,14 @@ window.NOTICIAS=[
 },
 {
 "id": "trabajar-y-cuidar-a-un-hijo",
+"acciones": [
+2
+],
 "t": "Trabajar y cuidar a un hijo con autismo",
 "iso": "2026-12-08",
 "img": "https://images.unsplash.com/photo-1644941002474-6ee8ab0ee8cb?w=1600&q=75&auto=format&fit=crop",
 "temas": [
-"buen-trato",
+"buen-trato-trabajo",
 "neurodivergencias",
 "cuidar-a-quien-cuida"
 ],
@@ -171,10 +174,7 @@ window.NOTICIAS=[
 "que": "Marco Gavilán llevaba 19 años en la misma empresa cuando pidió hacer teletrabajo para cuidar a su hijo, que tiene autismo. Seis meses después lo despidieron. Lo cuenta en una carta a El Mercurio que tituló «Castigado por cuidar a mi hijo».",
 "fuente": {
 "n": "El Mercurio, «Castigado por cuidar a mi hijo» (carta)",
-"u": "https://digital.elmercurio.com/2026/12/08/A/PB4MTKQ5/LB4MTL3L.5",
-"acciones": [
-2
-]
+"u": "https://digital.elmercurio.com/2026/12/08/A/PB4MTKQ5/LB4MTL3L.5"
 },
 "importa": "En muchos trabajos hay alguien que a veces sale antes para acompañar a su hijo. Puedes cubrirlo un rato sin hacer comentarios, y si tienes personas a cargo, buscar con él un horario que funcione. En la calle o en el supermercado también ayudas: si un niño se descompensa, pregunta a sus papás si necesitan algo, sin juzgarlos.",
 "puente": "Aquí puedes ver qué ajustes sirven en el trabajo y en el colegio, y qué puedes hacer tú.",
