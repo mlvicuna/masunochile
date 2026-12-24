@@ -9,7 +9,7 @@ minga-tono y minga-desarrollar-desafio. No cambia ningún archivo.
 ERROR impide publicar. AVISO pide mirar. Lo que no se puede medir (que el texto
 invite, que no culpe, que la acción tenga respaldo) se revisa leyendo: ver CLAUDE.md.
 """
-import glob, json, os, re, sys
+import glob, html, json, os, re, sys
 
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 MONEDA = r'(?:pesos|dólar(?:es)?|euros?|libras esterlinas|UF|UTM)'
@@ -26,16 +26,19 @@ SECCIONES = ['p1', 'p2', 'p3', 'p7', 'p4', 'p5', 'p6']
 SECCIONES_DOS_PUERTAS = ['p2', 'p3', 'p7', 'p1', 'p4', 'p5', 'p6']
 LARGOS = {'p1': (1350, 1850), 'p2': (120, 190), 'p3': (400, 600), 'p4': (500, 1100), 'p5': (190, 265), 'p6': (450, 550)}
 MARGEN = 0.1
+# En pantalla se lee con menos atención que en papel: oraciones y párrafos cortos.
+MAX_ORACION, MAX_PARRAFO = 25, 100
+BLOQUES = r'</?(?:p|h\d|li|ol|ul|div|section|small|figcaption|aside|summary|details|nav|main|header|footer|button)\b[^>]*>|<a class="(?:sigue|buscar-orgs)"[^>]*>'
 # Manera de abrir «Lo que está pasando» (data-apertura en #p1). Ninguna se usa en más de MAX_APERTURA desafíos.
 APERTURAS = {'supuesto', 'directa', 'historia', 'recorrido', 'escena', 'pregunta', 'contraste', 'objeto', 'voz', 'antes-y-ahora'}
 MAX_APERTURA = 5
 
 
-def limpio(html):
-    html = re.sub(r'<(script|style)\b.*?</\1>', ' ', html, flags=re.S)
-    html = re.sub(r'<sup>.*?</sup>', '', html, flags=re.S)
-    html = re.sub(r'<(/?)(p|h\d|li|div|section|small|figcaption|aside)\b[^>]*>', ' ', html)
-    return re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', '', html)).strip()
+def limpio(s):
+    s = re.sub(r'<(script|style)\b.*?</\1>', ' ', s, flags=re.S)
+    s = re.sub(r'<sup>.*?</sup>', '', s, flags=re.S)
+    s = re.sub(r'<(/?)(p|h\d|li|div|section|small|figcaption|aside)\b[^>]*>', ' ', s)
+    return re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', '', s)).strip()
 
 
 def trozo(t, m):
@@ -48,6 +51,24 @@ def lenguaje(t):
     s = re.sub(r'«[^»]*»', lambda m: '«' + ' ' * (len(m[0]) - 2) + '»', t)
     err += [f'palabra coloquial: {trozo(t, m)}' for m in COLOQUIAL.finditer(s)]
     return err
+
+
+def lectura(s):
+    """Oraciones y párrafos demasiado largos. No mira las notas ni los teléfonos de ayuda,
+    y una cita textual cuenta como una palabra, porque se deja como la dijeron."""
+    s = re.sub(r'<(script|style)\b.*?</\1>|<sup>.*?</sup>', '', s.split('id="notas"')[0], flags=re.S)
+    s = re.sub(r'<div class="ayuda.*?</div>', '', s, flags=re.S)
+    avi = []
+    for b in re.split(BLOQUES, s):
+        t = re.sub(r'\s+', ' ', html.unescape(re.sub(r'<[^>]+>', '', b))).strip()
+        for x in re.split(r'(?<=[.!?…])[»)]?\s+(?=[A-ZÁÉÍÓÚÑ¿¡«\d])', re.sub(r'«[^»]*»', '«cita»', t)):
+            n = len(re.findall(r'\S*\w\S*', x))
+            if n > MAX_ORACION and not re.search(r'\b(?:\d{3} ?){2}\d{3,4}\b|\(1\d\d\)|, 1\d\d\d?\b', x):
+                avi.append(f'oración de {n} palabras (hasta {MAX_ORACION}): «{x[:70]}…»')
+        n = len(re.findall(r'\S*\w\S*', t))
+        if n > MAX_PARRAFO:
+            avi.append(f'párrafo de {n} palabras (hasta {MAX_PARRAFO}): «{t[:70]}…»')
+    return avi
 
 
 def pagina(ruta):
@@ -92,6 +113,7 @@ def pagina(ruta):
             avi.append(f'sección {i} de {n} palabras ({a} a {b})')
     t = limpio(s[:s.find('id="notas"')])
     avi += [f'muletilla: {trozo(t, m)}' for m in TICS.finditer(t)]
+    avi += lectura(s)
     tit = [limpio(x) for x in re.findall(r'<h[23][^>]*>(.*?)</h[23]>', s, re.S)]
     return err, avi, tit
 
@@ -139,6 +161,11 @@ def main():
             errores += len(e)
             if e:
                 salida.append('\n' + r); salida += ['  ERROR  ' + x for x in e]
+        for r in [] if gancho else sorted(glob.glob(os.path.join(RAIZ, 'noticia', '*.html'))):
+            a = lectura(''.join(re.findall(r'<section>.*?</section>', open(r, encoding='utf-8').read(), re.S)))
+            avisos += len(a)
+            if a:
+                salida.append('\n' + os.path.relpath(r, RAIZ)); salida += ['  AVISO  ' + x for x in a]
         rel = open(os.path.join(RAIZ, 'js/datos/relacionados.js'), encoding='utf-8').read()
         try:
             json.loads(rel[rel.index('=') + 1:].strip().rstrip(';'))
