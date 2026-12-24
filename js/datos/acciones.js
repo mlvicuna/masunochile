@@ -52,7 +52,7 @@ window.ACCIONES = [
   "tema": "proteccion-mayores",
   "n": 1,
   "donde": "En su casa, una tarde",
-  "t": "Revisar con una persona mayor que ya se cayó, o que tiene más riesgo de caer, su casa para quitar lo que la hace tropezar",
+  "t": "Revisar la casa con una persona mayor que ya se cayó, o que tiene más riesgo de caer, y quitar lo que la hace tropezar",
   "r": "Quitar alfombras sueltas, poner luz e instalar pasamanos redujo las caídas en más de un tercio entre quienes tenían más riesgo de caer. En las personas sin un riesgo particular no hubo cambio.",
   "url": "desafio/proteccion-mayores.html#hacer-1"
  },
@@ -77,14 +77,14 @@ window.ACCIONES = [
   "n": 2,
   "donde": "Con tus vecinos o tus compañeros de trabajo",
   "t": "Armar un taller digital para personas mayores en la junta de vecinos o en tu trabajo",
-  "r": "Un taller en un lugar conocido llega a quienes no se inscribirían en un curso, y suma compañía: las actividades en grupo también reducen la soledad.",
+  "r": "Un taller en un lugar conocido llega a quienes no se inscribirían en un curso. Y suma compañía, porque las actividades en grupo también reducen la soledad.",
   "url": "desafio/brecha-digital.html#hacer-2"
  },
  {
   "tema": "primera-infancia",
   "n": 1,
   "donde": "Cada día, en tu casa o en tu barrio",
-  "t": "Leerles en voz alta a niños pequeños, conversando sobre el cuento: a tus hijos cada día, o a otros niños en el consultorio o el jardín",
+  "t": "Leerles en voz alta a niños pequeños y conversar sobre el cuento, en tu casa, en el consultorio o en el jardín",
   "r": "Conversar sobre el cuento ayuda a que los niños usen más palabras, sobre todo a los dos y tres años. Los pediatras de Estados Unidos recomiendan leerles desde que nacen.",
   "url": "desafio/primera-infancia.html#hacer-1"
  },
@@ -125,7 +125,7 @@ window.ACCIONES = [
   "n": 3,
   "donde": "En tu casa, por un tiempo",
   "t": "Ser familia de acogida",
-  "r": "Vivir en una institución se asocia con un peor desarrollo, y pasar a una familia permite recuperar buena parte.",
+  "r": "Vivir en una institución se asocia con un peor desarrollo, y pasar a una familia permite recuperar buena parte. Una familia de acogida recibe a un niño que no puede vivir con sus padres.",
   "url": "desafio/proteccion-infancia.html#hacer-3"
  },
  {
@@ -133,7 +133,7 @@ window.ACCIONES = [
   "n": 1,
   "donde": "Cada noche, en tu casa",
   "t": "Sacar las pantallas de la pieza de tus hijos en la noche",
-  "r": "Los niños que tienen el celular en la pieza duermen menos y peor, aunque no lo usen. Al seguir a más de nueve mil niños de 11 y 12 años se vio que tener ahí un aparato con internet anticipaba menos horas de sueño un año después.",
+  "r": "Los niños que tienen el celular en la pieza duermen menos y peor, aunque no lo usen. Un estudio siguió a más de nueve mil niños de 11 y 12 años. Tener en la pieza un aparato con internet anticipaba menos horas de sueño un año después.",
   "url": "desafio/pantallas.html#hacer-1"
  },
  {
@@ -141,7 +141,7 @@ window.ACCIONES = [
   "n": 2,
   "donde": "En el colegio o el jardín de tus hijos",
   "t": "Proponer en el colegio o el jardín un taller de varias sesiones para apoderados sobre el uso de pantallas en la familia",
-  "r": "Al reunir más de doscientos estudios, los programas para reducir las pantallas mostraron un efecto pequeño, que crece cuando las familias fijan metas, planifican y revisan cómo les fue. Eso toma varias sesiones, y no cabe en una charla.",
+  "r": "En más de doscientos estudios, los programas para reducir las pantallas mostraron un efecto pequeño. Crece cuando las familias fijan metas, planifican y revisan cómo les fue. Eso toma varias sesiones, y no cabe en una charla.",
   "url": "desafio/pantallas.html#hacer-2"
  },
  {
@@ -149,7 +149,7 @@ window.ACCIONES = [
   "n": 3,
   "donde": "Con los apoderados del curso",
   "t": "Ponerte de acuerdo con los demás apoderados del curso para retrasar la entrega del primer celular a los hijos",
-  "r": "Nadie quiere que su hijo sea el único sin celular, así que ayuda decidirlo entre varios.",
+  "r": "Nadie quiere que su hijo sea el único sin celular, así que ayuda decidirlo entre varios. En el Reino Unido hubo colegios donde al menos una de cada cinco familias firmó un pacto para esperar.",
   "url": "desafio/pantallas.html#hacer-3"
  },
  {
@@ -164,7 +164,7 @@ window.ACCIONES = [
   "tema": "salud-mental-jovenes",
   "n": 2,
   "donde": "En unas pocas horas, por tu cuenta o con tu colegio",
-  "t": "Hacer un curso de primeros auxilios en salud mental para jóvenes, que enseña a reconocer cuándo un joven lo está pasando mal y cómo ayudarlo a buscar apoyo",
+  "t": "Hacer un curso de primeros auxilios en salud mental para reconocer cuándo un joven lo está pasando mal y ayudarlo a buscar apoyo",
   "r": "Quienes hacen estos cursos aprenden a reconocer señales de ansiedad, depresión o riesgo suicida, se sienten más seguros y ayudan más que antes. No forman terapeutas: enseñan a conversar y a saber adónde acudir.",
   "url": "desafio/salud-mental-jovenes.html#hacer-2"
  },
@@ -181,7 +181,7 @@ window.ACCIONES = [
   "n": 1,
   "donde": "En tu casa y en cada celebración",
   "t": "No darles alcohol a los menores de edad, ni siquiera en la casa, y saber dónde y con quién están",
-  "r": "Enseñarles a tomar en la casa parece una forma de cuidarlos.",
+  "r": "Enseñarles a tomar en la casa parece una forma de cuidarlos. Un estudio siguió durante seis años a casi dos mil familias australianas y encontró lo contrario.",
   "url": "desafio/riesgos-adolescencia.html#hacer-1"
  },
  {
@@ -237,7 +237,7 @@ window.ACCIONES = [
   "n": 3,
   "donde": "En tu trabajo, durante tres meses a un año",
   "t": "Recibir aprendices en tu trabajo y enseñarles el oficio",
-  "r": "En Colombia, tres meses de clases y tres de práctica en una empresa aumentaron en casi una quinta parte los ingresos de las mujeres que participaron.",
+  "r": "En Colombia, unos jóvenes tuvieron tres meses de clases y tres de práctica en una empresa. Los ingresos de las mujeres que participaron aumentaron en casi una quinta parte.",
   "url": "desafio/proyecto-de-vida.html#hacer-3"
  },
  {
@@ -308,7 +308,7 @@ window.ACCIONES = [
   "tema": "nivelacion",
   "n": 1,
   "donde": "Con un compañero de trabajo o un vecino",
-  "t": "Animar a un compañero de trabajo o a un vecino que no terminó el colegio a inscribirse en un programa de nivelación, y acompañarlo en la inscripción",
+  "t": "Animar a un compañero o un vecino a inscribirse en un programa para terminar el colegio, y acompañarlo en el trámite",
   "r": "En Estados Unidos, ayudar a una familia a llenar el formulario de ayuda para estudiar hizo que más jóvenes llegaran a la educación superior. A quienes solo recibieron la información no les cambió nada.",
   "url": "desafio/nivelacion.html#hacer-1"
  },
@@ -317,7 +317,7 @@ window.ACCIONES = [
   "n": 2,
   "donde": "En tu lugar de trabajo",
   "t": "Proponer en tu trabajo horarios flexibles para quienes estudian para terminar el colegio",
-  "r": "En Europa, cuatro de cada diez adultos que querían estudiar y no pudieron dijeron que no les calzaban los horarios.",
+  "r": "En Europa, cuatro de cada diez adultos que querían estudiar y no pudieron dijeron que no les calzaban los horarios. El tiempo tiene que ser suficiente.",
   "url": "desafio/nivelacion.html#hacer-2"
  },
  {
@@ -333,7 +333,7 @@ window.ACCIONES = [
   "n": 2,
   "donde": "Unas horas, en línea o en tu trabajo",
   "t": "Hacer un curso de primeros auxilios en salud mental, que enseña a reconocer cuándo alguien lo está pasando mal y cómo ayudarlo a buscar apoyo",
-  "r": "Dieciocho ensayos, con casi seis mil personas, encontraron que quienes hacen el curso internacional de primeros auxilios en salud mental saben más, se sienten más seguros y ayudan algo más que antes, hasta seis meses después.",
+  "r": "El curso internacional de primeros auxilios en salud mental se ha probado en dieciocho ensayos, con casi seis mil personas. Quienes lo hacen saben más, se sienten más seguros y ayudan algo más que antes, hasta seis meses después.",
   "url": "desafio/estigma.html#hacer-2"
  },
  {
@@ -349,7 +349,7 @@ window.ACCIONES = [
   "n": 1,
   "donde": "Hoy, con alguien de tu trabajo o de tu barrio",
   "t": "Acercarte a alguien que te preocupa, preguntarle cómo está y ayudarlo a buscar apoyo",
-  "r": "Sentirse acompañado ayuda. En diez ensayos, entre quienes participaron en programas de apoyo social hubo cerca de la mitad de muertes por suicidio, aunque los intentos no bajaron con claridad.",
+  "r": "Sentirse acompañado ayuda. En diez ensayos, entre quienes participaron en programas de apoyo social hubo cerca de la mitad de muertes por suicidio. Los intentos no bajaron con claridad.",
   "url": "desafio/suicidio.html#hacer-1"
  },
  {
@@ -373,7 +373,7 @@ window.ACCIONES = [
   "n": 2,
   "donde": "Una tarde, con un compañero o un vecino",
   "t": "Acompañar a un compañero o un vecino a un grupo de ayuda mutua o a tratamiento",
-  "r": "Llegar solo la primera vez cuesta. En un ensayo con 345 personas en tratamiento, a unas les dieron información sobre los grupos y a otras las conectaron con un voluntario que ya iba.",
+  "r": "Llegar solo la primera vez cuesta. Un ensayo siguió a 345 personas en tratamiento. A unas les dieron información sobre los grupos y a otras las conectaron con un voluntario que ya iba.",
   "url": "desafio/adicciones.html#hacer-2"
  },
  {
@@ -381,7 +381,7 @@ window.ACCIONES = [
   "n": 3,
   "donde": "Cada semana, mientras dure el tratamiento",
   "t": "Acompañar con frecuencia a alguien que conoces que está en tratamiento y, cuando estés con él, no consumir",
-  "r": "El grupo de amigos pesa. En un estudio con 655 personas que se trataron por alcohol, las que tenían menos bebedores fuertes a su alrededor y más gente que las animaba estaban más a menudo sin beber uno y tres años después.",
+  "r": "El grupo de amigos pesa. Un estudio siguió a 655 personas que se trataron por alcohol. Algunas tenían menos bebedores fuertes a su alrededor y más gente que las animaba. Ellas estaban más a menudo sin beber uno y tres años después.",
   "url": "desafio/adicciones.html#hacer-3"
  },
  {
@@ -396,7 +396,7 @@ window.ACCIONES = [
   "tema": "duelo",
   "n": 2,
   "donde": "Con un compañero o un vecino, muchos meses después de la pérdida",
-  "t": "Acompañar a un compañero de trabajo o un vecino que sigue muy afectado muchos meses después de una pérdida a buscar una terapia especializada en duelo",
+  "t": "Acompañar a buscar una terapia especializada en duelo a un compañero o vecino que sigue muy afectado muchos meses después",
   "r": "Cuando la pena sigue detenida, una terapia especializada en duelo ayudó a siete de cada diez personas en un ensayo. Llegar a ella es lo que cuesta.",
   "url": "desafio/duelo.html#hacer-2"
  },
@@ -437,7 +437,7 @@ window.ACCIONES = [
   "n": 2,
   "donde": "Una tarde fija a la semana, con una familia que conoces",
   "t": "Hacerse cargo de los hermanos un día fijo a la semana",
-  "r": "Cuando alguien se encarga de los otros hijos una tarde, los papás pueden estar en el hospital sin ese pendiente, y el hermano tiene un rato que es suyo. En los estudios, a los hermanos con menos apoyo de otras personas tiende a irles peor.",
+  "r": "Cuando alguien se encarga de los otros hijos una tarde, los papás pueden estar en el hospital sin ese pendiente. Y el hermano tiene un rato que es suyo. En los estudios, a los hermanos con menos apoyo de otras personas tiende a irles peor.",
   "url": "desafio/ninos-hospitalizados.html#hacer-2"
  },
  {
@@ -501,7 +501,7 @@ window.ACCIONES = [
   "n": 1,
   "donde": "En tu casa, todos los días",
   "t": "Dejar de comentar el cuerpo, el peso y las dietas, los tuyos y los de otros",
-  "r": "Criticar el peso de un hijo, o animarlo a bajarlo, se relaciona con que se sienta peor con su cuerpo y coma de forma más dañina, según una revisión de 42 estudios.",
+  "r": "Una revisión de 42 estudios miró qué pasa al criticar el peso de un hijo o animarlo a bajarlo. Se relaciona con que se sienta peor con su cuerpo y coma de forma más dañina.",
   "url": "desafio/trastornos-alimentarios.html#hacer-1"
  },
  {
@@ -525,7 +525,7 @@ window.ACCIONES = [
   "n": 1,
   "donde": "En una fila, una tienda o una mesa donde estés",
   "t": "Intervenir con calma cuando tratan mal a alguien por cómo se ve o de dónde viene, y acercarse a esa persona",
-  "r": "Una revisión de estudios encontró que, cuando a alguien le hacen ver que actuó con prejuicio, después actúa con menos.",
+  "r": "Una revisión de estudios encontró que, cuando a alguien le hacen ver que actuó con prejuicio, después actúa con menos. También ayuda a quien lo vivió. En un experimento, a unos jóvenes afroamericanos los dejaron fuera de un juego.",
   "url": "desafio/cohesion.html#hacer-1"
  },
  {
@@ -533,7 +533,7 @@ window.ACCIONES = [
   "n": 2,
   "donde": "Una vez a la semana, en un grupo que ya existe",
   "t": "Participar en una actividad con personas distintas a ti",
-  "r": "Una revisión de 515 estudios encontró que, cuando personas de grupos distintos se conocen, por lo general hay menos prejuicios.",
+  "r": "Una revisión de 515 estudios encontró que, cuando personas de grupos distintos se conocen, por lo general hay menos prejuicios. En India se repartió al azar a hombres de distintas castas en equipos de críquet.",
   "url": "desafio/cohesion.html#hacer-2"
  },
  {
@@ -541,7 +541,7 @@ window.ACCIONES = [
   "n": 3,
   "donde": "Una primera vez, y después cada mes o cada estación",
   "t": "Organizar un encuentro en tu barrio o tu trabajo",
-  "r": "Los programas que reúnen a personas de distinto origen étnico mejoran la manera en que se miran, y el cambio seguía al menos un mes después.",
+  "r": "Los programas que reúnen a personas de distinto origen étnico mejoran la manera en que se miran. El cambio seguía al menos un mes después.",
   "url": "desafio/cohesion.html#hacer-3"
  },
  {
@@ -589,7 +589,7 @@ window.ACCIONES = [
   "n": 1,
   "donde": "En tu casa, diez minutos al día",
   "t": "Conocer más de su cultura: su historia, sus fiestas y algunas palabras de su lengua",
-  "r": "Cuando se preguntó a personas mapuche del sur qué es lo más importante para mantener su cultura, las dos respuestas más repetidas fueron conocer la historia de su pueblo y hablar la lengua.",
+  "r": "A personas mapuche del sur se les preguntó qué es lo más importante para mantener su cultura. Las dos respuestas más repetidas fueron conocer la historia de su pueblo y hablar la lengua.",
   "url": "desafio/indigenas.html#hacer-1"
  },
  {
@@ -605,7 +605,7 @@ window.ACCIONES = [
   "n": 3,
   "donde": "Una o dos veces al año, y ojalá más",
   "t": "Participar en actividades y encuentros con comunidades indígenas de tu ciudad",
-  "r": "Quienes tienen trato con personas de otro grupo suelen tener menos prejuicios hacia él. En Chile se vio desde el otro lado: entre personas mapuche, el contacto con quienes no lo son se asoció a conocerlos más y a sentir menos incomodidad.",
+  "r": "Quienes tienen trato con personas de otro grupo suelen tener menos prejuicios hacia él. En Chile se vio desde el otro lado. Entre personas mapuche, el contacto con quienes no lo son se asoció a conocerlos más y a sentir menos incomodidad.",
   "url": "desafio/indigenas.html#hacer-3"
  },
  {
@@ -629,7 +629,7 @@ window.ACCIONES = [
   "n": 1,
   "donde": "En tu trabajo, desde esta semana",
   "t": "Hacer en tu trabajo los ajustes que necesita una persona neurodivergente",
-  "r": "Los ajustes se relacionan con mantenerse en el trabajo y estar más satisfecho en él, sobre todo cuando se acuerdan con cada persona, según una revisión de diez estudios.",
+  "r": "Según una revisión de diez estudios, los ajustes se relacionan con mantenerse en el trabajo y estar más satisfecho en él. Se nota más cuando se acuerdan con cada persona.",
   "url": "desafio/neurodivergencias.html#hacer-1"
  },
  {
@@ -637,7 +637,7 @@ window.ACCIONES = [
   "n": 2,
   "donde": "Con otros apoderados y el colegio, durante un semestre",
   "t": "Proponer en el colegio un programa en que los compañeros apoyan a estudiantes autistas",
-  "r": "En 30 colegios de Estados Unidos, un adulto enseñó a tres compañeros de cada niño autista a invitar, conversar y jugar con quien se queda aparte. Los niños autistas pasaron menos recreos solos y más compañeros los nombraron como amigos.",
+  "r": "En 30 colegios de Estados Unidos, un adulto preparó a tres compañeros de cada niño autista. Aprendieron a invitar, conversar y jugar con quien se queda aparte.",
   "url": "desafio/neurodivergencias.html#hacer-2"
  },
  {
@@ -669,7 +669,7 @@ window.ACCIONES = [
   "n": 2,
   "donde": "Con tu junta de vecinos o tu consultorio, durante al menos un año",
   "t": "Armar una red así en tu barrio, junto al consultorio o la junta de vecinos",
-  "r": "En muchos países hay barrios que se organizan para acompañar a enfermos y a quienes los cuidan.",
+  "r": "En muchos países hay barrios que se organizan para acompañar a enfermos y a quienes los cuidan. En Frome, en Inglaterra, los ingresos de urgencia al hospital bajaron mientras en el resto del condado subían.",
   "url": "desafio/redes-de-cuidado.html#hacer-2"
  },
  {
@@ -749,7 +749,7 @@ window.ACCIONES = [
   "n": 1,
   "donde": "Una vez a la semana, cerca de tu casa",
   "t": "Ser voluntario con regularidad en un comedor o un banco de alimentos",
-  "r": "Lo regular importa. En un experimento de Estados Unidos, las personas mayores que recibían comida a diario contaron con más frecuencia que eso alivió su soledad que las que la recibían una vez por semana.",
+  "r": "Lo regular importa. En un experimento de Estados Unidos, unas personas mayores recibían comida a diario y otras, una vez por semana. Las primeras contaron con más frecuencia que eso alivió su soledad.",
   "url": "desafio/fin-de-mes.html#hacer-1"
  },
  {
@@ -773,14 +773,14 @@ window.ACCIONES = [
   "n": 1,
   "donde": "En tu casa, antes de que empiece el frío",
   "t": "Donar a una organización la ropa y las cosas que ya no usas y están en buen estado",
-  "r": "Quien se moja puede cambiarse. Los zapatos son especialmente útiles: las personas en situación de calle tienen más dolor y hongos en los pies, y a menudo usan calzado que no es de su talla.",
+  "r": "Quien se moja puede cambiarse. Los zapatos son especialmente útiles. Las personas en situación de calle tienen más dolor y hongos en los pies, y a menudo usan calzado que no es de su talla.",
   "url": "desafio/calle-vivienda.html#hacer-1"
  },
  {
   "tema": "calle-vivienda",
   "n": 2,
   "donde": "Una vez a la semana o cada quince días, con un equipo",
-  "t": "Ser voluntario en un programa que acompaña a personas en situación de calle y las ayuda a llegar a salud, a hacer trámites o a encontrar un lugar donde vivir",
+  "t": "Ser voluntario en un programa que acompaña a personas en situación de calle en salud, trámites o vivienda",
   "r": "Una revisión de 56 estudios encontró que las personas con un apoyo cercano y frecuente pasaron menos días en la calle. Esos equipos eran profesionales, y por eso lo mejor es sumarse a uno.",
   "url": "desafio/calle-vivienda.html#hacer-2"
  },
@@ -885,7 +885,7 @@ window.ACCIONES = [
   "n": 2,
   "donde": "Cuando algo se rompe o ya no te queda",
   "t": "Arreglar, reutilizar y comprar de segunda mano",
-  "r": "Lo que se arregla no hay que volver a comprarlo. Según un estudio británico, cuatro de cada cinco prendas reparadas reemplazan una nueva. Con la ropa usada ocurre en unas tres de cada cinco.",
+  "r": "Lo que se arregla no hay que volver a comprarlo. Según un estudio británico, cuatro de cada cinco prendas reparadas reemplazan una nueva. Con la ropa usada ocurre en cerca de dos de cada tres.",
   "url": "desafio/agua-residuos.html#hacer-2"
  },
  {
@@ -901,7 +901,7 @@ window.ACCIONES = [
   "n": 1,
   "donde": "En tu casa, durante este mes",
   "t": "Esterilizar a tu mascota",
-  "r": "Evita para siempre las camadas de tu animal. En los machos tiene otro efecto útil: a seis de cada diez perros que se escapaban, la operación les redujo ese hábito al menos a la mitad.",
+  "r": "Evita para siempre las camadas de tu animal. En los machos tiene otro efecto útil. A seis de cada diez perros que se escapaban, la operación les redujo ese hábito al menos a la mitad.",
   "url": "desafio/animales.html#hacer-1"
  },
  {

@@ -295,9 +295,9 @@ window.ORGS_DESAFIOS = {
    "dom": "todomejora.org"
   },
   {
-   "n": "Línea Libre",
-   "url": "https://www.linealibre.cl",
-   "dom": "linealibre.cl"
+   "n": "Línea Libre, de la Fundación para la Confianza",
+   "url": "https://www.paralaconfianza.org/",
+   "dom": "paralaconfianza.org"
   },
   {
    "n": "Hablemos de Todo",
@@ -844,9 +844,9 @@ window.ORGS_DESAFIOS = {
    "dom": "amanoz.cl"
   },
   {
-   "n": "Línea Libre",
-   "url": "https://www.linealibre.cl",
-   "dom": "linealibre.cl"
+   "n": "Línea Libre, de la Fundación para la Confianza",
+   "url": "https://www.paralaconfianza.org/",
+   "dom": "paralaconfianza.org"
   },
   {
    "n": "PsiConecta",
@@ -1252,9 +1252,9 @@ window.ORGS_DESAFIOS = {
    "dom": "tcaconcepcion.cl"
   },
   {
-   "n": "Línea Libre",
-   "url": "https://www.linealibre.cl",
-   "dom": "linealibre.cl"
+   "n": "Línea Libre, de la Fundación para la Confianza",
+   "url": "https://www.paralaconfianza.org/",
+   "dom": "paralaconfianza.org"
   },
   {
    "n": "Núcleo Milenio Imhay",
