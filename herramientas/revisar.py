@@ -6,8 +6,9 @@ minga-tono y minga-desarrollar-desafio. No cambia ningún archivo.
   python3 herramientas/revisar.py suicidio duelo   solo esas, con sus subtítulos para leerlos
   python3 herramientas/revisar.py --antes-de-publicar   lo usa .claude/settings.json
 
-ERROR impide publicar. AVISO pide mirar. Lo que no se puede medir (que el texto
-invite, que no culpe, que la acción tenga respaldo) se revisa leyendo: ver CLAUDE.md.
+ERROR impide publicar. AVISO pide mirar. Una oración de más de 25 palabras es un ERROR.
+Lo que no se puede medir (que el texto invite, que no culpe, que la acción tenga respaldo)
+se revisa leyendo: ver CLAUDE.md.
 """
 import glob, html, json, os, re, sys
 
@@ -29,9 +30,19 @@ SECCIONES = ['p1', 'p2', 'p3', 'p7', 'p4', 'p5', 'p6']
 SECCIONES_DOS_PUERTAS = ['p2', 'p3', 'p7', 'p1', 'p4', 'p5', 'p6']
 LARGOS = {'p1': (1350, 1850), 'p2': (120, 190), 'p3': (400, 600), 'p4': (500, 1100), 'p5': (190, 265), 'p6': (450, 550)}
 MARGEN = 0.1
-# En pantalla se lee con menos atención que en papel: oraciones y párrafos cortos.
+# En pantalla se lee con menos atención que en papel. Una oración larga no deja publicar; un párrafo largo solo avisa.
 MAX_ORACION, MAX_PARRAFO = 25, 100
-BLOQUES = r'</?(?:p|h\d|li|ol|ul|div|section|small|figcaption|aside|summary|details|nav|main|header|footer|button)\b[^>]*>|<a class="(?:sigue|buscar-orgs)"[^>]*>'
+BLOQUES = (r'</?(?:p|h\d|li|ol|ul|dl|dt|dd|div|section|article|small|blockquote|figure|figcaption|aside|summary|details|nav|main'
+           r'|header|footer|button|form|label|select|option|table|tr|t[dh]|title|br)\b[^>]*>|<a class="(?:sigue|buscar-orgs)"[^>]*>')
+# Dos textos unidos solo por etiquetas, sin espacio, se ven separados en pantalla: el título y la fecha de una tarjeta.
+PEGADO = re.compile(r'(?<=[\w.?!…%»)›])(?:<[^>]+>)+(?=[A-ZÁÉÍÓÚÑ¿¡«])')
+CITA = re.compile(r'«[^»]*»|“[^”]*”')
+# El teléfono de ayuda va junto a cuándo llamar, aunque la oración quede larga. «En Chile, 120 de cada mil» no es un teléfono.
+TELEFONO = re.compile(
+    r'\*\d{4}\b|\b(?:\d{3} ?){2}\d{3,4}\b|\b9 \d{4} \d{4}\b'
+    r'|\b(?:[Aa]l|[Ee]l) 1[345]\d\d?\b(?! ?%|[.,]\d| (?:por ciento|mil|de cada)\b)'
+    r'|[:,(] ?1[345]\d\d?(?=[.;:)]|, |$)')
+CADENA = re.compile(r"'((?:[^'\\\n]|\\.)*)'|\"((?:[^\"\\\n]|\\.)*)\"")
 # Manera de abrir «Lo que está pasando» (data-apertura en #p1). Ninguna se usa en más de MAX_APERTURA desafíos.
 APERTURAS = {'supuesto', 'directa', 'historia', 'recorrido', 'escena', 'pregunta', 'contraste', 'objeto', 'voz', 'antes-y-ahora'}
 MAX_APERTURA = 5
@@ -57,21 +68,33 @@ def lenguaje(t):
 
 
 def lectura(s):
-    """Oraciones y párrafos demasiado largos. No mira las notas ni los teléfonos de ayuda,
+    """Oraciones (error) y párrafos (aviso) demasiado largos. No mira las notas ni los teléfonos de ayuda,
     y una cita textual cuenta como una palabra, porque se deja como la dijeron."""
     s = re.sub(r'<(script|style)\b.*?</\1>|<sup>.*?</sup>', '', s.split('id="notas"')[0], flags=re.S)
-    s = re.sub(r'<div class="ayuda.*?</div>', '', s, flags=re.S)
-    avi = []
+    s = PEGADO.sub('<br>', re.sub(r'<div class="ayuda.*?</div>', '', s, flags=re.S))
+    err, avi = [], []
     for b in re.split(BLOQUES, s):
         t = re.sub(r'\s+', ' ', html.unescape(re.sub(r'<[^>]+>', '', b))).strip()
-        for x in re.split(r'(?<=[.!?…])[»)]?\s+(?=[A-ZÁÉÍÓÚÑ¿¡«\d])', re.sub(r'«[^»]*»', '«cita»', t)):
+        for x in re.split(r'(?<=[.!?…])[»)]?\s+(?=[A-ZÁÉÍÓÚÑ¿¡«\d])', CITA.sub('«cita»', t)):
             n = len(re.findall(r'\S*\w\S*', x))
-            if n > MAX_ORACION and not re.search(r'\b(?:\d{3} ?){2}\d{3,4}\b|\(1\d\d\)|, 1\d\d\d?\b', x):
-                avi.append(f'oración de {n} palabras (hasta {MAX_ORACION}): «{x[:70]}…»')
+            if n > MAX_ORACION and not TELEFONO.search(x):
+                err.append(f'oración de {n} palabras (máximo {MAX_ORACION}): «{x[:90]}…»')
         n = len(re.findall(r'\S*\w\S*', t))
         if n > MAX_PARRAFO:
             avi.append(f'párrafo de {n} palabras (hasta {MAX_PARRAFO}): «{t[:70]}…»')
-    return avi
+    return err, avi
+
+
+def otros_textos():
+    """Lo que se lee fuera de los desafíos. No entran el buscador de organizaciones (catastro.js), que trae los textos
+    de su base, ni js/temas y reflexion.js, que son textos antiguos y no se ven en ninguna página."""
+    leer = lambda r: open(os.path.join(RAIZ, r), encoding='utf-8').read()
+    cadenas = lambda s: [re.sub(r'\\(.)', lambda m: ' ' if m[1] in 'nt' else m[1], a or b) for a, b in CADENA.findall(s)]
+    yield 'js/datos/noticias.js', re.findall(r'"(?:gancho|que|importa)": "((?:[^"\\]|\\.)*)"', leer('js/datos/noticias.js'))
+    for r in ('js/datos/areas.js', 'js/inicio.js', 'js/app.js'):
+        yield r, cadenas(leer(r))
+    for r in [*GENERALES, 'noticias.html'] + [os.path.relpath(x, RAIZ) for x in sorted(glob.glob(os.path.join(RAIZ, 'noticia', '*.html')))]:
+        yield r, [leer(r)] + cadenas(' '.join(re.findall(r'<script>(.*?)</script>', leer(r), re.S)))
 
 
 def tarjeta(ruta):
@@ -126,7 +149,8 @@ def pagina(ruta):
             avi.append(f'sección {i} de {n} palabras ({a} a {b})')
     t = limpio(s[:s.find('id="notas"')])
     avi += [f'muletilla: {trozo(t, m)}' for m in TICS.finditer(t)]
-    avi += lectura(s)
+    largas, parrafos = lectura(s)
+    err += largas; avi += parrafos
     tit = [limpio(x) for x in re.findall(r'<h[23][^>]*>(.*?)</h[23]>', s, re.S)]
     return err, avi, tit
 
@@ -174,11 +198,16 @@ def main():
             errores += len(e)
             if e:
                 salida.append('\n' + r); salida += ['  ERROR  ' + x for x in e]
-        for r in [] if gancho else sorted(glob.glob(os.path.join(RAIZ, 'noticia', '*.html'))):
-            a = lectura(''.join(re.findall(r'<section>.*?</section>', open(r, encoding='utf-8').read(), re.S)))
-            avisos += len(a)
-            if a:
-                salida.append('\n' + os.path.relpath(r, RAIZ)); salida += ['  AVISO  ' + x for x in a]
+        vistas = set(salida)          # una misma oración puede salir en varias páginas: se cuenta una vez
+        for r, textos in otros_textos():
+            e, a = [], []
+            for largas, parrafos in map(lectura, textos):
+                e += ['  ERROR  ' + x for x in largas if '  ERROR  ' + x not in vistas]
+                a += ['  AVISO  ' + x for x in parrafos if not gancho and '  AVISO  ' + x not in vistas]
+            vistas.update(e + a)
+            errores += len(e); avisos += len(a)
+            if e or a:
+                salida += ['\n' + r] + e + a
         rel = open(os.path.join(RAIZ, 'js/datos/relacionados.js'), encoding='utf-8').read()
         try:
             json.loads(rel[rel.index('=') + 1:].strip().rstrip(';'))
@@ -191,6 +220,9 @@ def main():
             if k not in APERTURAS or len(v) > MAX_APERTURA:
                 avisos += 1
                 salida.append(f'  AVISO  la apertura «{k}» ' + ('no está en la lista' if k not in APERTURAS else f'se repite en más de {MAX_APERTURA} desafíos'))
+    if any(x.startswith('  ERROR  oración') for x in salida):
+        salida.append('\nUna oración larga se parte en dos que se entiendan solas, sin pedazos sueltos y sin cambiar el dato.'
+                      '\nLas noticias se corrigen en js/datos/noticias.js y después se corre python3 herramientas/generar_noticias.py.')
     salida.append(f'\n{errores} errores, {avisos} avisos.')
     if gancho:
         if errores:
@@ -202,4 +234,10 @@ def main():
 
 
 if __name__ == '__main__':
-    sys.exit(main())
+    try:
+        sys.exit(main())
+    except Exception as x:          # si la revisión no pudo terminar, tampoco se publica
+        if '--antes-de-publicar' not in sys.argv:
+            raise
+        print(f'No se publica: la revisión no pudo terminar ({type(x).__name__}: {x}).', file=sys.stderr)
+        sys.exit(2)
