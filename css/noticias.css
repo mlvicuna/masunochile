@@ -44,5 +44,3 @@
 .nf img{width:96px;height:76px}
 }
 @media (min-width:900px){.fi{flex-wrap:wrap;overflow-x:visible}}
-/* La tarjeta de la siguiente noticia lleva su propio color: el texto no hereda el blanco de una página oscura. */
-.seguir .sig:not([data-color=azul]):not([data-color=oscuro]){--sobre:#151515}

@@ -64,7 +64,7 @@ def cabeza(titulo, descripcion, url, n, b, tipo='article'):
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@500;600;700;800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="{b}css/desafio.css?v=8">
-<link rel="stylesheet" href="{b}css/noticias.css?v=3">
+<link rel="stylesheet" href="{b}css/noticias.css?v=4">
 </head>
 <body>
 <header class="barra"><a class="marca" href="{b or './'}#/">Minga Social</a><nav class="nav"><a href="{b or './'}#/temas">Causas</a><a href="{b}que-puedo-hacer.html">¿Qué puedo hacer?</a><a href="{b}noticias.html" aria-current="page">Noticias</a><a href="{b}organizaciones.html">Organizaciones</a><a href="{b or './'}#/minga">¿Qué es una minga?</a><a class="nb" href="{b or './'}#/buscar">Buscar</a></nav></header>
@@ -86,7 +86,7 @@ def fila(n, b, atributos=''):
 
 
 def paso(noticias, i):
-    """Ruta de arriba y cierre de abajo. El orden es el de la lista: de la más nueva a la más antigua."""
+    """Ruta de arriba, con el paso a la noticia anterior y a la siguiente. El orden es el de la lista: de la más nueva a la más antigua."""
     n = noticias[i]
     causa = TEMAS[n['temas'][0]][1][0]
     ant, sig = noticias[i - 1] if i else None, noticias[i + 1] if i + 1 < len(noticias) else None
@@ -96,16 +96,11 @@ def paso(noticias, i):
               f'<div class="paso" role="group" aria-label="Pasar a otra noticia">'
               + flecha(ant, 'prev', 'Anterior', '<i aria-hidden="true">‹</i><span>Anterior</span>') + f'<em>{i + 1} de {len(noticias)}</em>'
               + flecha(sig, 'next', 'Siguiente', '<span>Siguiente</span><i aria-hidden="true">›</i>') + '</div></div>')
-    abajo = '<nav class="seguir w" aria-label="Seguir con otra noticia"><div>'
-    if ant:
-        abajo += f'<a class="ant" rel="prev" href="{ant["id"]}.html"><small>Noticia anterior</small><b>{esc(ant["t"])}</b></a>'
-    if sig:
-        abajo += f'<a class="sig" rel="next" href="{sig["id"]}.html" data-color="{color(sig)}"><small>Siguiente noticia</small><b>{esc(sig["t"])}</b><span>{esc(sig["gancho"])}</span></a>'
-    return arriba, abajo + '</div></nav>', [x for x in (ant, sig) if x]
+    return arriba
 
 
 def pagina(n, noticias, acciones):
-    ruta, seguir, vecinas = paso(noticias, noticias.index(n))
+    ruta = paso(noticias, noticias.index(n))
     tema = n['temas'][0]
     visibles = [a for a in acciones if a['tema'] == tema and a['n'] in n.get('acciones', (1, 2, 3))]
     bloque = ''
@@ -121,8 +116,8 @@ def pagina(n, noticias, acciones):
     fuentes = n['fuente'] if isinstance(n['fuente'], list) else [n['fuente']]
     enlaces = '; '.join(f'<a href="{esc(f["u"])}" target="_blank" rel="noopener">{esc(f["n"])}</a>' for f in fuentes)
     tambien = ''.join(f'<p class="tambien">También toca: <a href="../desafio/{ARCHIVOS[t]}.html">{esc(TEMAS[t][0])}</a></p>' for t in n['temas'][1:])
-    otras = [x for x in noticias if x is not n and x not in vecinas and set(x['temas']) & set(n['temas'])]
-    otras += [x for x in noticias if x is not n and x not in vecinas and x not in otras]
+    otras = [x for x in noticias if x is not n and set(x['temas']) & set(n['temas'])]
+    otras += [x for x in noticias if x is not n and x not in otras]
     return cabeza(n['t'], n['gancho'], f'noticia/{n["id"]}.html', n, '../') + f'''
 <main class="noticia" data-color="{color(n)}">
 {ruta}
@@ -135,7 +130,6 @@ def pagina(n, noticias, acciones):
 {bloque}  <a class="mas" href="../desafio/{ARCHIVOS[tema]}.html"><span>Conoce el desafío completo: <b>{esc(TEMAS[tema][0])}</b></span><span aria-hidden="true">›</span></a>
   {tambien}
 </div>
-{seguir}
 <div class="w no"><h2>Otras noticias</h2><div class="nl">{''.join(fila(x, '../') for x in otras[:3])}</div><p class="todas"><a href="../noticias.html">Todas las noticias</a></p></div>
 </main>
 ''' + pie('../')
