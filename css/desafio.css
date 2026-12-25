@@ -260,22 +260,9 @@ main:has(>.trio+.ayuda) .tuyo{order:2}
 .paso a:hover span{text-decoration:underline}
 .paso i{font:700 26px/1 var(--ui);margin-top:-4px}
 .paso em{font-style:normal;color:var(--gris);white-space:nowrap;padding:0 6px}
-.seguir{padding-top:clamp(44px,5vw,72px)}
-.seguir>div{display:grid;grid-template-columns:4fr 7fr;border:3px solid var(--neg)}
-.seguir>div>a{display:flex;flex-direction:column;padding:clamp(20px,2.4vw,34px);text-decoration:none}
-.seguir>div>a:only-child{grid-column:1/-1}
-.seguir small{font:600 15px/1.3 var(--ui);margin-bottom:10px}
-.seguir b{font:800 21px/1.2 var(--ui);letter-spacing:-.01em;text-wrap:balance}
-.seguir .sig b{font:400 clamp(28px,3.2vw,48px)/1.08 var(--tit);text-transform:uppercase;letter-spacing:0;overflow-wrap:anywhere}
-.seguir .sig span{font:500 17px/1.4 var(--ui);margin-top:10px}
-.seguir .sig{background:var(--campo);color:var(--sobre)}
-.seguir .ant small::before{content:"‹ "}.seguir .sig small::after{content:" ›"}
-.seguir>div>a:hover b{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:4px}
-.seguir>p{font:700 17px/1.3 var(--ui);margin:20px 0 0}
 @media(max-width:700px){
 .paso span,.ruta .migas li[aria-current]{display:none}
 .ruta .migas{font-size:14px}.ruta .migas li{flex:0 1 auto}
 .ruta{gap:8px}.paso{gap:0;margin-right:-12px}.paso em{padding:0 2px;font-size:14px}
-.seguir>div{grid-template-columns:1fr}.seguir .sig{order:-1}
 }
-@media print{.ruta,.seguir{display:none}}
+@media print{.ruta{display:none}}

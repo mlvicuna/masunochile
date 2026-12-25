@@ -63,7 +63,7 @@ def cabeza(titulo, descripcion, url, n, b, tipo='article'):
 {tarjeta(titulo, descripcion, url, n['img'], n.get('pos', '50% 50%'), '', tipo)}<link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@500;600;700;800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="{b}css/desafio.css?v=8">
+<link rel="stylesheet" href="{b}css/desafio.css?v=9">
 <link rel="stylesheet" href="{b}css/noticias.css?v=4">
 </head>
 <body>
