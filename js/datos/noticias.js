@@ -8,6 +8,34 @@
    23 dic 2026: se retiraron las 60 noticias anteriores a este formato; quedan en el historial de git. */
 window.NOTICIAS=[
 {
+"id": "junto-al-rio",
+"t": "Las personas que viven junto al río",
+"iso": "2026-12-25",
+"img": "https://images.pexels.com/photos/23948210/pexels-photo-23948210.jpeg?auto=compress&cs=tinysrgb&w=1600",
+"temas": [
+"calle-vivienda",
+"convivencia"
+],
+"gancho": "El río Mapocho cambió de color. En su orilla también vive gente.",
+"que": "En la orilla del Mapocho hay personas que usan el agua del río para beber, asearse y lavar sus cosas. Cuando se contaminó, es probable que muchas no conocieran el peligro, dijo el Hogar de Cristo a El Mercurio. Organizaciones y equipos públicos las están acompañando, y se prepara un albergue de emergencia.",
+"fuente": [
+{
+"n": "El Mercurio, «Autoridades y ONG se despliegan para ayudar a personas en situación de calle expuestas en el río Mapocho» (noticia)",
+"u": "https://digital.elmercurio.com/2026/12/25/C/IH4N1K2M/JO4N50H4"
+},
+{
+"n": "24 Horas, «Mapocho contaminado: Hogar de Cristo alerta por personas en calle» (noticia)",
+"u": "https://www.24horas.cl/actualidad/nacional/mapocho-contaminado-hogar-cristo-personas-calle"
+}
+],
+"importa": "Un aviso que sale en las noticias puede no llegar a una persona que vive en la calle. Por eso ayuda que alguien la conozca y vuelva a verla. En tu propio recorrido puedes acercarte, preguntarle su nombre y si le falta agua. Si está enferma, llama al SAMU, al 131. Para pedir otra ayuda está el Fono Calle: 800 104 777, opción 0.",
+"puente": "Aquí puedes ver cómo se llega a vivir en la calle y qué puedes hacer tú.",
+"mujeres": false,
+"acciones": [
+2
+]
+},
+{
 "id": "las-costumbres-se-contagian",
 "t": "Las costumbres se contagian",
 "iso": "2026-12-24",
