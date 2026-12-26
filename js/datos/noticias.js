@@ -36,6 +36,29 @@ window.NOTICIAS=[
 ]
 },
 {
+"id": "volver-al-colegio",
+"t": "Volver al colegio",
+"iso": "2026-12-24",
+"img": "https://images.pexels.com/photos/37739886/pexels-photo-37739886.jpeg?auto=compress&cs=tinysrgb&w=1600",
+"pos": "72% 30%",
+"temas": [
+"proyecto-de-vida",
+"convivencia-escolar"
+],
+"gancho": "Para volver a estudiar, un joven necesita confiar otra vez en que puede aprender.",
+"que": "Cerca de 70 mil jóvenes de 12 a 21 años están fuera del colegio en Chile, informa El País. Carola Gana dirige la Fundación Súmate, que tiene escuelas para quienes quieren volver. En una entrevista cuenta que antes de irse siempre hay señales, como faltar mucho. Algunos tienen que trabajar o cuidar a alguien de su familia.",
+"fuente": {
+"n": "El País, «Que un joven termine cuarto medio incide directamente en sus posibilidades de salir de la pobreza» (entrevista)",
+"u": "https://elpais.com/chile/2026-12-24/carola-gana-profesora-y-directora-de-la-fundacion-sumate-que-un-joven-termine-cuarto-medio-incide-directamente-en-sus-posibilidades-de-salir-de-la-pobreza.html"
+},
+"importa": "Cuando un joven no estudia ni trabaja, es fácil pensar que no quiere hacer nada. Gana ve otra cosa: muchos quieren aportar y han perdido la confianza. Por eso importa tener cerca a un adulto que cumple lo que dice. Puede ser una tía, un vecino o un entrenador. Si conoces a un joven que quiere retomar, revisen juntos las opciones en epja.mineduc.cl o llamen a Ayuda Mineduc, al 600 600 2626.",
+"puente": "Aquí puedes ver qué viven los jóvenes que no estudian ni trabajan y qué puedes hacer tú.",
+"mujeres": false,
+"acciones": [
+2
+]
+},
+{
 "id": "las-costumbres-se-contagian",
 "t": "Las costumbres se contagian",
 "iso": "2026-12-24",
