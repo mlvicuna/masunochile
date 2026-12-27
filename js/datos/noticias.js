@@ -8,6 +8,34 @@
    23 dic 2026: se retiraron las 60 noticias anteriores a este formato; quedan en el historial de git. */
 window.NOTICIAS=[
 {
+"id": "un-globo-a-la-estratosfera",
+"t": "Un globo a la estratósfera",
+"iso": "2026-12-27",
+"img": "https://images.pexels.com/photos/7869041/pexels-photo-7869041.jpeg?auto=compress&cs=tinysrgb&w=1600",
+"temas": [
+"convivencia-escolar",
+"proyecto-de-vida"
+],
+"gancho": "El primer lanzamiento falló. Tiempo después, la cámara del globo grabó la curva de la Tierra.",
+"que": "Estudiantes de un liceo de Colina y su profesor de Matemática, Pablo Pailamilla, lanzaron un globo de helio el verano pasado. Subió a más de 30 mil metros y desde ahí grabó la curvatura de la Tierra. Este mes hicieron una segunda misión, junto a una escuela de Talca, cuenta El Mercurio.",
+"fuente": [
+{
+"n": "El Mercurio, «Las historias detrás de los profesores que en 2026 conquistaron las redes desde sus aulas» (reportaje)",
+"u": "https://digital.elmercurio.com/2026/12/27/A/QH4N1L75"
+},
+{
+"n": "24 Horas, «Staxplorer: Astronauta italiano visitó estudiantes chilenos que lanzaron globo a la estratósfera» (noticia)",
+"u": "https://www.24horas.cl/tendencias/tecnologia-y-ciencias/staxplorer-estudiantes-lanzaron-un-globo-a-la-extratosfera"
+}
+],
+"importa": "Pailamilla quería que sus alumnos aprendieran también a enfrentar lo que no resulta. Otros adultos pueden ayudar en eso. Puedes contarle a un curso en qué trabajas, qué estudiaste y en qué te equivocaste. A un joven le cuesta imaginar un trabajo si no conoce a nadie que lo haga. Prepara la charla en estas vacaciones y ofrécela a un liceo de tu comuna cuando vuelvan las clases.",
+"puente": "Aquí puedes ver cómo se vive hoy el colegio y qué puedes hacer tú.",
+"mujeres": false,
+"acciones": [
+1
+]
+},
+{
 "id": "junto-al-rio",
 "t": "Las personas que viven junto al río",
 "iso": "2026-12-25",
