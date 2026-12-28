@@ -8,6 +8,35 @@
    23 dic 2026: se retiraron las 60 noticias anteriores a este formato; quedan en el historial de git. */
 window.NOTICIAS=[
 {
+"id": "despues-de-una-expulsion",
+"t": "Después de una expulsión",
+"iso": "2026-12-28",
+"img": "https://images.pexels.com/photos/5543193/pexels-photo-5543193.jpeg?auto=compress&cs=tinysrgb&w=1600",
+"pos": "42% 60%",
+"temas": [
+"riesgos-adolescencia",
+"violencia-colegios"
+],
+"gancho": "Perder el colegio puede ser también perder a los adultos que uno veía cada día.",
+"que": "Los procesos para expulsar a un estudiante o cancelarle la matrícula se duplicaron en Chile entre el primer semestre de 2025 y el de 2026. Son cifras de la Defensoría de la Niñez sobre colegios con financiamiento estatal. En El Mercurio, la investigadora Catalina Droppelmann cuenta que algunos jóvenes empiezan a sentir que la vida escolar no es para ellos.",
+"fuente": [
+{
+"n": "El Mercurio, «Aumentan 101% los expedientes de expulsión escolar» (noticia)",
+"u": "https://digital.elmercurio.com/2026/12/28/C/664N2FTC/4R4N5HGS"
+},
+{
+"n": "El Dínamo, «Expedientes de expulsión y cancelación de matrícula escolar aumentaron 101% en el primer semestre de 2026» (noticia)",
+"u": "https://www.eldinamo.cl/pais/2026/12/16/expedientes-de-expulsion-y-cancelacion-de-matricula-escolar-aumentaron-101-en-el-primer-semestre-de-2026/"
+}
+],
+"importa": "Muchas expulsiones vienen de una agresión, y quien la sufrió necesita cuidado. El joven que se va también necesita a alguien cerca. Puede ser un mentor que lo escuche y siga ahí al menos un año. Si vive en tu barrio, salúdalo por su nombre y pregúntale cómo está. Si busca dónde seguir estudiando, puede llamar a Ayuda Mineduc, al 600 600 2626.",
+"puente": "Aquí puedes ver qué protege a un adolescente y qué puedes hacer tú.",
+"mujeres": false,
+"acciones": [
+3
+]
+},
+{
 "id": "un-globo-a-la-estratosfera",
 "t": "Un globo a la estratósfera",
 "iso": "2026-12-27",
