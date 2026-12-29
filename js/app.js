@@ -167,8 +167,8 @@
        Si no lo trae, van las otras noticias. */
     var d = p && p.destacado;
     if (d) cinta = ns.filter(function(n){ return n !== p; }).slice(0, 12);
-    var col = d ? '<aside class="i2-hl i2-ds" aria-labelledby="dsTit"><h2 id="dsTit">' + esc(d.titulo) + '</h2>' + d.texto.map(function(x){ return '<p>' + esc(x) + '</p>'; }).join('') +
-      (d.accion ? '<p class="i2-ds-q">' + esc(d.accion) + '</p>' : '') + (d.fuente ? '<small>' + esc(d.fuente) + '</small>' : '') + '<a class="i2-hl-todas" href="noticias.html">Todas las noticias</a></aside>' :
+    var col = d ? '<div><aside class="i2-ds i2-a-' + (cp ? cp.c : 'coral') + '" aria-labelledby="dsTit"><h2 id="dsTit">' + esc(d.titulo) + '</h2>' + d.texto.map(function(x){ return '<p>' + esc(x) + '</p>'; }).join('') +
+      (d.accion ? '<p class="i2-ds-q">' + esc(d.accion) + '</p>' : '') + (d.fuente ? '<small>' + esc(d.fuente) + '</small>' : '') + '</aside><a class="i2-hl-todas" href="noticias.html">Todas las noticias</a></div>' :
       '<div class="i2-hl"><p class="i2-hl-t">' + 'Más noticias' + '</p>' + lado.map(function(n){
       var c = causaDe(n);
       return '<a class="i2-hl-n" href="' + urlNoticia(n.id) + '"><img src="' + esc(n.img) + '" alt="" loading="lazy"><span><i class="i2-a-' + (c ? c.c : 'coral') + '">' + esc(c ? c.n : '') + '</i><b>' + esc(n.t) + '</b></span></a>';

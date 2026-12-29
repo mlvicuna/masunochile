@@ -317,8 +317,10 @@
 .ini2 .i2-nn-fuente a{color:var(--negro); text-underline-offset:3px}
 @media (min-width:761px){.ini2 .i2-nd-foto{height:320px}}
 
-/* 29 dic 2026: destacado al lado de la noticia, en el lugar de «Más noticias» */
-.ini2 .i2-ds h2{font:400 clamp(30px,2.7vw,38px)/1.12 'Anton',Impact,sans-serif; letter-spacing:0; margin:18px 0 16px; text-wrap:balance}
-.ini2 .i2-ds p{font:400 19px/1.48 var(--f-texto); color:#2b2824; margin:0 0 12px}
-.ini2 .i2-ds p.i2-ds-q{font:700 19px/1.4 var(--f-ui); color:var(--negro); margin:16px 0}
-.ini2 .i2-ds small{display:block; font:500 13px/1.5 var(--f-ui); color:var(--gris)}
+/* 29 dic 2026: destacado al lado de la noticia, en el lugar de «Más noticias». Es un recuadro con el color suave de la causa
+   y letra más chica que la de la noticia, para que el único titular sea el de la noticia. */
+.ini2 .i2-ds{background:#efe6d3; background:color-mix(in srgb, var(--ac) 30%, #fff); color:var(--negro); padding:24px 24px 22px}
+.ini2 .i2-ds h2{font:700 22px/1.28 var(--f-ui); letter-spacing:-.01em; margin:0 0 12px; color:inherit; text-wrap:balance}
+.ini2 .i2-ds p{font:400 17px/1.5 var(--f-texto); color:inherit; margin:0 0 10px}
+.ini2 .i2-ds p.i2-ds-q{font:600 16px/1.45 var(--f-ui); margin:14px 0}
+.ini2 .i2-ds small{display:block; font:500 13px/1.45 var(--f-ui); color:#3d3a35}
