@@ -8,6 +8,29 @@
    23 dic 2026: se retiraron las 60 noticias anteriores a este formato; quedan en el historial de git. */
 window.NOTICIAS=[
 {
+"id": "el-dia-despues",
+"t": "El día después de una expulsión",
+"iso": "2026-12-29",
+"img": "https://images.unsplash.com/photo-1596479042353-6c83567a1d00?w=1600&q=75&auto=format&fit=crop",
+"pos": "50% 30%",
+"temas": [
+"riesgos-adolescencia",
+"convivencia-escolar"
+],
+"gancho": "Contamos que las expulsiones escolares se duplicaron. Queda una pregunta: qué pasa con ese joven al día siguiente.",
+"que": "Una columna en El Mercurio retoma la noticia de las expulsiones con esa pregunta. ¿Quién se hace cargo del adolescente expulsado, dónde estudia y con quién pasa su tiempo? El autor recuerda un colegio de fines de los noventa para jóvenes que habían dejado otros. Cada alumno elegía a un profesor como tutor, y los mayores acompañaban a los menores.",
+"fuente": {
+"n": "El Mercurio, «Deserción escolar: la última \"puerta\"» (columna)",
+"u": "https://digital.elmercurio.com/2026/12/29/A/6U4N3SVU/KS4N3T9Q"
+},
+"importa": "En ese colegio, cada joven elegía al adulto que lo iba a acompañar. Esa confianza también puede nacer fuera de una sala de clases. Si conoces a un adolescente que quedó sin colegio, pregúntale cómo está y vuelve a preguntarle la semana siguiente. Si busca dónde seguir estudiando, puede llamar a Ayuda Mineduc, al 600 600 2626. También puedes ser mentor de un joven que no tiene a un adulto cerca, durante al menos un año.",
+"puente": "Aquí puedes ver qué protege a un adolescente y qué puedes hacer tú.",
+"mujeres": false,
+"acciones": [
+3
+]
+},
+{
 "id": "despues-de-una-expulsion",
 "t": "Después de una expulsión",
 "iso": "2026-12-28",
