@@ -157,35 +157,23 @@
     function causaDe(n){ var t = tema(n.temas[0]); return t ? area(t.areas[0]) : null; }
     function desafio(n){ var t = tema(n.temas[0]); return t ? '<a class="i2-dp" href="#/tema/' + t.id + '"><small>Desafío</small><b>' + esc(t.n) + '</b><span aria-hidden="true">→</span></a>' : ''; }
     var p = delDia[0];
-    if (p && p.portada) return inicioConDestacado(p, ns, causaDe(p));
     var cp = p && causaDe(p);
     /* la noticia y su desafío son dos enlaces distintos: el desafío lleva directo a su página */
     var principal = p ? '<article class="i2-hp i2-a-' + (cp ? cp.c : 'coral') + '"><a class="i2-hp-a" href="' + urlNoticia(p.id) + '">' +
       '<span class="i2-hp-img"><img src="' + esc(p.img) + '" alt=""' + (p.pos ? ' style="object-position:' + esc(p.pos) + '"' : '') + ' loading="eager"><span class="i2-hp-causa">' + esc(cp ? cp.n : '') + '</span></span>' +
       '<span class="i2-hp-txt"><h2 id="hoyTit">' + esc(p.t) + '</h2><span class="i2-hp-g">' + esc(p.gancho) + '</span>' +
       '</span></a><div class="i2-hp-acc">' + botonQueHacer(destinoQueHacer(p)) + desafio(p) + '</div></article>' : '';
-    var col = '<div class="i2-hl"><p class="i2-hl-t">' + 'Más noticias' + '</p>' + lado.map(function(n){
+    /* 29 dic 2026: al lado de la noticia va un destacado sobre el mismo tema (un dato, una cita o un caso), si la noticia trae «destacado» en noticias.js.
+       Si no lo trae, van las otras noticias. */
+    var d = p && p.destacado;
+    if (d) cinta = ns.filter(function(n){ return n !== p; }).slice(0, 12);
+    var col = d ? '<aside class="i2-hl i2-ds" aria-labelledby="dsTit"><h2 id="dsTit">' + esc(d.titulo) + '</h2>' + d.texto.map(function(x){ return '<p>' + esc(x) + '</p>'; }).join('') +
+      (d.accion ? '<p class="i2-ds-q">' + esc(d.accion) + '</p>' : '') + (d.fuente ? '<small>' + esc(d.fuente) + '</small>' : '') + '<a class="i2-hl-todas" href="noticias.html">Todas las noticias</a></aside>' :
+      '<div class="i2-hl"><p class="i2-hl-t">' + 'Más noticias' + '</p>' + lado.map(function(n){
       var c = causaDe(n);
       return '<a class="i2-hl-n" href="' + urlNoticia(n.id) + '"><img src="' + esc(n.img) + '" alt="" loading="lazy"><span><i class="i2-a-' + (c ? c.c : 'coral') + '">' + esc(c ? c.n : '') + '</i><b>' + esc(n.t) + '</b></span></a>';
     }).join('') + '<a class="i2-hl-todas" href="noticias.html">Todas las noticias</a></div>';
     return '<h1 class="oculto">Minga Social: las noticias, las causas y lo que puedes hacer tú</h1>' + window.INICIO_HTML.replace('<!--LO_ULTIMO-->', '<div class="i2-hoy-grid">' + principal + col + '</div>').replace('<!--CINTA-->', function(){ return cintaDe(cinta); });
-  }
-  /* 29 dic 2026: portada con una sola noticia y, debajo, un destacado sobre el mismo tema: un dato, una cita o un caso.
-     Se usa cuando la noticia más nueva trae «portada» en noticias.js; si no la trae, sale la portada de siempre.
-     «destacado» también es opcional: si no hay algo bueno que contar, no se pone. */
-  function inicioConDestacado(n, ns, c){
-    var o = n.portada, d = o.destacado, t = tema(n.temas[0]), color = c ? c.c : 'coral';
-    function ps(l){ return (l || []).map(function(x){ return '<p>' + esc(x) + '</p>'; }).join(''); }
-    var enlaces = '<p class="i2-un-ln">' + (t ? '<a href="#/tema/' + t.id + '">Conocer el desafío: ' + esc(t.n) + '</a>' : '') + '<a href="noticias.html">Todas las noticias</a></p>';
-    var uno = '<section class="i2-un i2-a-' + color + '" aria-labelledby="hoyTit"><div class="i2-un-t"><h2 id="hoyTit"' + (n.t.length > 62 ? ' class="i2-largo"' : '') + '>' + esc(n.t) + '</h2>' + ps(o.bajada) +
-      (o.pregunta ? '<p class="i2-un-q">' + esc(o.pregunta) + '</p>' : '') + (o.fuente ? '<small>' + esc(o.fuente) + '</small>' : '') +
-      '<div class="i2-hp-acc">' + botonQueHacer(destinoQueHacer(n)) + '<a class="i2-un-leer" href="' + urlNoticia(n.id) + '">Leer la noticia</a></div></div>' +
-      '<div class="i2-un-f"><img src="' + esc(n.img) + '" alt="" style="object-position:' + esc(o.pos || n.pos || '50% 50%') + '" loading="eager">' + (c ? '<span class="i2-un-causa">' + esc(c.n) + '</span>' : '') + '</div></section>';
-    var dos = d ? '<section class="i2-ds" aria-labelledby="dsTit"><div class="i2-ds-in"><h2 id="dsTit">' + esc(d.titulo) + '</h2><div>' + ps(d.texto) + (d.accion ? '<p class="i2-un-q">' + esc(d.accion) + '</p>' : '') +
-      (d.fuente ? '<small>' + esc(d.fuente) + '</small>' : '') + enlaces + '</div></div></section>' : '<div class="i2-ds"><div class="i2-ds-solo">' + enlaces + '</div></div>';
-    return '<h1 class="oculto">Minga Social: las noticias, las causas y lo que puedes hacer tú</h1>' +
-      window.INICIO_HTML.replace(/<section class="i2-hoy[^>]*><!--LO_ULTIMO--><\/section>/, function(){ return uno + dos; })
-        .replace('<!--CINTA-->', function(){ return cintaDe(ns.filter(function(x){ return x !== n; }).slice(0, 12)); });
   }
   function cintaDe(l){
     var tira = l.map(function(n){ return '<a href="' + urlNoticia(n.id) + '">' + esc(n.t) + '</a><span aria-hidden="true">+1</span>'; }).join('');

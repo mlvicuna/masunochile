@@ -39,14 +39,6 @@ window.NOTICIAS=[
 "acciones": [
 2
 ],
-"portada": {
-"pos": "78% 40%",
-"bajada": [
-"Si mañana lo expulsaran, esa misma tarde estarías llamando a otros colegios. Pedirías una entrevista, explicarías lo que pasó y no pararías hasta encontrarle un lugar.",
-"Los procesos de expulsión se duplicaron en un año. Y no todos esos jóvenes tienen a alguien que llame por ellos."
-],
-"pregunta": "¿Harías esa llamada por uno que no es tu hijo?",
-"fuente": "Columna en El Mercurio (29 de diciembre de 2026). El Dínamo (16 de diciembre de 2026): primer semestre de 2026 comparado con el de 2025, en colegios con financiamiento público.",
 "destacado": {
 "titulo": "A casi dos de cada tres los habían expulsado de un colegio",
 "texto": [
@@ -55,7 +47,6 @@ window.NOTICIAS=[
 ],
 "accion": "Si conoces a un joven que quedó sin colegio, llamen juntos a Ayuda Mineduc: 600 600 2626.",
 "fuente": "Estudio «Vidas reclutables», Centro de Estudios Justicia y Sociedad UC, según Emol (noviembre de 2026): 64%. Resultados preliminares."
-}
 }
 },
 {

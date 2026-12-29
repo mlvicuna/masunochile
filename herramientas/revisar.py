@@ -91,8 +91,8 @@ def otros_textos():
     leer = lambda r: open(os.path.join(RAIZ, r), encoding='utf-8').read()
     cadenas = lambda s: [re.sub(r'\\(.)', lambda m: ' ' if m[1] in 'nt' else m[1], a or b) for a, b in CADENA.findall(s)]
     yield 'js/datos/noticias.js', re.findall(r'"(?:gancho|que|importa)": "((?:[^"\\]|\\.)*)"', leer('js/datos/noticias.js'))
-    portadas = re.findall(r'"portada": (\{.*?\n\})(?=,?\n)', leer('js/datos/noticias.js'), re.S)
-    yield 'js/datos/noticias.js (portada)', [x for p in portadas for x in re.findall(r'"((?:[^"\\]|\\.)*)"(?!:)', p)]
+    destacados = re.findall(r'"destacado": (\{.*?\n\})(?=,?\n)', leer('js/datos/noticias.js'), re.S)
+    yield 'js/datos/noticias.js (destacado)', [x for p in destacados for x in re.findall(r'"((?:[^"\\]|\\.)*)"(?!:)', p)]
     for r in ('js/datos/areas.js', 'js/inicio.js', 'js/app.js'):
         yield r, cadenas(leer(r))
     for r in [*GENERALES, 'noticias.html'] + [os.path.relpath(x, RAIZ) for x in sorted(glob.glob(os.path.join(RAIZ, 'noticia', '*.html')))]:
