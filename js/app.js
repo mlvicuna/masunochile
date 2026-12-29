@@ -171,18 +171,39 @@
       '<span class="i2-hp-txt"><span class="i2-hp-de"><b>' + laNoticiaDe(p.iso) + '</b></span><h2 id="hoyTit">' + esc(p.t) + '</h2>' +
       (p.entrada || [p.gancho]).map(function(x){ return '<span class="i2-hp-g">' + esc(x) + '</span>'; }).join('') +
       '</span></a><div class="i2-hp-acc">' + botonQueHacer(destinoQueHacer(p)) + desafio(p) + '</div></article>' : '';
-    /* 29 dic 2026: al lado de la noticia va un destacado sobre el mismo tema (un dato, una cita o un caso), si la noticia trae «destacado» en noticias.js.
-       Si no lo trae, van las otras noticias. */
-    var d = p && p.destacado;
-    if (d) cinta = ns.filter(function(n){ return n !== p; }).slice(0, 12);
-    /* sin título: el único de la portada es el de la noticia. Primero de dónde viene, con [texto](enlace), y después el dato, la cita o el caso, sin explicarlo */
-    var col = d ? '<div><aside class="i2-ds i2-a-' + (cp ? cp.c : 'coral') + '" aria-label="De dónde viene"><p class="i2-ds-de">' + esc(d.origen).replace(/\[([^\]]+)\]\((https:[^)\s]+)\)/g, '<a href="$2" target="_blank" rel="noopener">$1</a>') + '</p>' +
-      '<p class="i2-ds-dato">' + esc(d.dato) + '</p>' + (d.fuente ? '<small>' + esc(d.fuente) + '</small>' : '') + '</aside><a class="i2-hl-todas" href="noticias.html">Todas las noticias</a></div>' :
+    /* 29 dic 2026: si la noticia trae «destacado» en noticias.js, la portada es un collage. Si no lo trae, van las otras noticias al lado. */
+    if (p && p.destacado) return portada(collage(p, cp), ns.filter(function(n){ return n !== p; }).slice(0, 12));
+    var col =
       '<div class="i2-hl"><p class="i2-hl-t">' + 'Más noticias' + '</p>' + lado.map(function(n){
       var c = causaDe(n);
       return '<a class="i2-hl-n" href="' + urlNoticia(n.id) + '"><img src="' + esc(n.img) + '" alt="" loading="lazy"><span><i class="i2-a-' + (c ? c.c : 'coral') + '">' + esc(c ? c.n : '') + '</i><b>' + esc(n.t) + '</b></span></a>';
     }).join('') + '<a class="i2-hl-todas" href="noticias.html">Todas las noticias</a></div>';
-    return '<h1 class="oculto">Minga Social: las noticias, las causas y lo que puedes hacer tú</h1>' + window.INICIO_HTML.replace('<!--LO_ULTIMO-->', '<div class="i2-hoy-grid">' + principal + col + '</div>').replace('<!--CINTA-->', function(){ return cintaDe(cinta); });
+    return portada('<div class="i2-hoy-grid">' + principal + col + '</div>', cinta);
+  }
+  function portada(html, cinta){
+    return '<h1 class="oculto">Minga Social: las noticias, las causas y lo que puedes hacer tú</h1>' + window.INICIO_HTML.replace('<!--LO_ULTIMO-->', function(){ return html; }).replace('<!--CINTA-->', function(){ return cintaDe(cinta); });
+  }
+  /* dibujos del dato: cada unidad va entera o apenas punteada */
+  var DIBUJOS = {
+    silla: ['0 0 84 116', '<path d="M14 6 L20 62 M20 62 H66 M20 62 L12 112 M62 62 L70 112 M16 92 H67"/><path class="i2-r" d="M11 8 Q9 3 15 3 H22 Q27 3 27.5 8 L30 33 Q30 38 25 38 H18 Q14 38 13.5 33Z"/><path class="i2-r" d="M17 57 H68 Q72 57 72 62 Q72 67 68 67 H21 Q17 67 17 62Z"/>'],
+    plato: ['0 0 80 80', '<path class="i2-r" d="M6 40H74C74 60 60 70 40 70S6 60 6 40Z"/><path d="M27 76H53"/><path class="i2-v" d="M29 28c-6-7 6-11 0-19M44 28c-6-7 6-11 0-19"/>']
+  };
+  function dibujo(d){
+    var g = DIBUJOS[d.dibujo], h = ''; if (!g) return '';
+    for (var k = 0; k < d.total; k++) h += '<svg viewBox="' + g[0] + '"' + (k < d.llenas ? '' : ' class="i2-no"') + '>' + g[1] + '</svg>';
+    return '<div class="i2-dib' + (d.total > 3 ? ' i2-dib-n' : '') + '" aria-hidden="true">' + h + '</div>';
+  }
+  function collage(p, c){
+    var d = p.destacado, t = tema(p.temas[0]), url = urlNoticia(p.id), dia = laNoticiaDe(p.iso);
+    var cuando = dia.indexOf('hoy') > 0 ? 'Hoy en ' + d.medio + '.' : d.medio + ', ' + dia.replace('La noticia del ', '') + '.';
+    return '<div class="i2-co i2-a-' + (c ? c.c : 'coral') + '"><div class="i2-co-g"><div class="i2-co-t">' +
+      '<h2 id="hoyTit"' + (p.t.length > 55 ? ' class="i2-l"' : '') + '><a href="' + url + '">' + esc(p.t) + '</a></h2>' +
+      (p.entrada || [p.gancho]).map(function(x){ return '<p>' + esc(x) + '</p>'; }).join('') +
+      '<div class="i2-co-ir">' + botonQueHacer(destinoQueHacer(p)) + (t ? '<a class="i2-co-des" href="#/tema/' + t.id + '">Conocer el desafío: ' + esc(t.n) + '</a>' : '') + '</div></div>' +
+      '<div class="i2-co-f"><a class="i2-co-img" href="' + url + '" tabindex="-1" aria-hidden="true"><img src="' + esc(p.img) + '" alt=""' + (p.pos ? ' style="object-position:' + esc(p.pos) + '"' : '') + ' loading="eager"><span class="i2-hp-causa">' + esc(c ? c.n : '') + '</span></a>' +
+      '<figure class="i2-rec"><div><blockquote>' + esc(d.cita).replace(/==(.+?)==/g, '<mark>$1</mark>') + '</blockquote><figcaption>' + esc(cuando) + ' <a href="' + url + '">Leer la noticia</a></figcaption></div></figure>' +
+      (d.nota ? '<p class="i2-nota"><svg viewBox="0 0 42 40" aria-hidden="true"><path d="M38 34C22 35 10 26 9 7M2 15 9 5l9 7"/></svg>' + esc(d.nota) + '</p>' : '') + '</div></div>' +
+      (d.dato ? '<div class="i2-dato"><div>' + dibujo(d) + '<div><p>' + esc(d.dato) + '</p><small>' + esc(d.fuente) + '</small></div></div></div>' : '') + '</div>';
   }
   function cintaDe(l){
     var tira = l.map(function(n){ return '<a href="' + urlNoticia(n.id) + '">' + esc(n.t) + '</a><span aria-hidden="true">+1</span>'; }).join('');

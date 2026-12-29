@@ -4,6 +4,9 @@
    fuente: un objeto {n, u} o una lista de ellos.
    acciones (opcional): qué acciones del desafío principal se muestran; [] si ninguna responde a la noticia.
    pos (opcional): encuadre de la foto.
+   entrada (opcional): los párrafos de la portada; si falta, va el gancho.
+   destacado (opcional): arma la portada como collage. cita: palabras textuales de la prensa, con dos signos igual a cada lado de lo que va marcado; medio: el diario. El enlace lleva a nuestra noticia, porque la prensa suele pedir suscripción;
+     nota: la pregunta escrita a mano; dato y fuente; dibujo («silla» o «plato»), total y llenas. Si falta, la portada muestra las otras noticias al lado.
    Después de cambiar este archivo: python3 herramientas/generar_noticias.py
    23 dic 2026: se retiraron las 60 noticias anteriores a este formato; quedan en el historial de git. */
 window.NOTICIAS=[
@@ -40,12 +43,17 @@ window.NOTICIAS=[
 2
 ],
 "entrada": [
-"Los procesos de expulsión escolar se duplicaron en un año. Una columna pregunta quién se hace cargo de esos jóvenes al día siguiente.",
-"Por tu hijo llamarías a otros colegios esa misma tarde. No todos los jóvenes tienen a alguien que llame por ellos. ¿Harías esa llamada por uno que no es el tuyo?"
+"Los procesos de expulsión escolar se duplicaron en un año. Y al día siguiente, cada joven expulsado necesita dónde estudiar.",
+"Por tu hijo llamarías a otros colegios esa misma tarde. No todos los jóvenes tienen a alguien que llame por ellos."
 ],
 "destacado": {
-"origen": "Esta pregunta nace de [una columna publicada en El Mercurio](https://digital.elmercurio.com/2026/12/29/A/6U4N3SVU/KS4N3T9Q) sobre jóvenes expulsados del colegio.",
-"dato": "A casi dos de cada tres jóvenes que están en el sistema de justicia juvenil los habían expulsado de un colegio.",
+"cita": "…qué ocurre al día siguiente con un adolescente expulsado de un colegio. ==¿Quién se hace cargo de él?== ¿Dónde estudia? ¿Con quién pasa su tiempo?",
+"medio": "El Mercurio",
+"nota": "¿Y si fueras tú?",
+"dibujo": "silla",
+"total": 3,
+"llenas": 1,
+"dato": "A casi dos de cada tres jóvenes del sistema de justicia juvenil los habían expulsado de un colegio.",
 "fuente": "Estudio «Vidas reclutables», Centro de Estudios Justicia y Sociedad UC, según Emol (noviembre de 2026): 64%. Resultados preliminares."
 }
 },
