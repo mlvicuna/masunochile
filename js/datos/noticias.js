@@ -9,25 +9,35 @@
 window.NOTICIAS=[
 {
 "id": "el-dia-despues",
-"t": "El día después de una expulsión",
+"t": "¿Tu hijo habría terminado el colegio sin ti?",
 "iso": "2026-12-29",
 "img": "https://images.unsplash.com/photo-1596479042353-6c83567a1d00?w=1600&q=75&auto=format&fit=crop",
 "pos": "50% 30%",
 "temas": [
-"riesgos-adolescencia",
-"convivencia-escolar"
+"convivencia-escolar",
+"riesgos-adolescencia"
 ],
-"gancho": "Contamos que los procesos de expulsión escolar se duplicaron. Queda una pregunta: qué pasa con ese joven al día siguiente.",
-"que": "Una columna en El Mercurio retoma la noticia de las expulsiones con esa pregunta. ¿Quién se hace cargo del adolescente expulsado, dónde estudia y con quién pasa su tiempo? El autor recuerda un colegio de fines de los noventa para jóvenes que habían dejado otros. Cada alumno elegía a un profesor como tutor, y los mayores acompañaban a los menores.",
-"fuente": {
+"gancho": "Si mañana lo expulsaran, esa misma tarde estarías llamando a otros colegios. No todos los jóvenes tienen a alguien que llame por ellos. ¿Harías esa llamada por uno que no es tu hijo?",
+"que": "Los procesos para expulsar a un estudiante o cancelarle la matrícula se duplicaron en Chile entre el primer semestre de 2025 y el de 2026. Una columna en El Mercurio pregunta quién se hace cargo de ese joven al día siguiente. En una encuesta a jóvenes del sistema de justicia juvenil, a casi dos de cada tres los habían expulsado alguna vez de un colegio. La expulsión no explica por sí sola lo que vino después.",
+"fuente": [
+{
 "n": "El Mercurio, «Deserción escolar: la última \"puerta\"» (columna)",
 "u": "https://digital.elmercurio.com/2026/12/29/A/6U4N3SVU/KS4N3T9Q"
 },
-"importa": "En ese colegio, cada joven elegía al adulto que lo iba a acompañar. Esa confianza también puede nacer fuera de una sala de clases. Si conoces a un adolescente que quedó sin colegio, pregúntale cómo está y vuelve a preguntarle la semana siguiente. Si busca dónde seguir estudiando, puede llamar a Ayuda Mineduc, al 600 600 2626. También puedes ser mentor de un joven que no tiene a un adulto cerca, durante al menos un año.",
-"puente": "Aquí puedes ver qué protege a un adolescente y qué puedes hacer tú.",
+{
+"n": "El Dínamo, «Expedientes de expulsión y cancelación de matrícula escolar aumentaron 101% en el primer semestre de 2026» (noticia)",
+"u": "https://www.eldinamo.cl/pais/2026/12/16/expedientes-de-expulsion-y-cancelacion-de-matricula-escolar-aumentaron-101-en-el-primer-semestre-de-2026/"
+},
+{
+"n": "Emol, estudio «Vidas reclutables» del Centro de Estudios Justicia y Sociedad UC (noticia)",
+"u": "https://www.emol.com/noticias/Nacional/2026/11/04/1216087/vidas-reclutables-estudio-ninos-crimen.html"
+}
+],
+"importa": "Por tu hijo pedirías una entrevista, explicarías lo que pasó y no pararías hasta encontrarle un lugar. Los jóvenes de la encuesta también estuvieron en una sala de clases, y en ese momento todavía se podía hacer algo. Si conoces a un joven que quedó sin colegio, llamen juntos a Ayuda Mineduc, al 600 600 2626. Ofrécele a su familia sentarse a pedir el cupo, y pregúntale después cómo le va.",
+"puente": "Aquí puedes ver cómo ayudar a un joven a encontrar otro colegio.",
 "mujeres": false,
 "acciones": [
-3
+2
 ]
 },
 {

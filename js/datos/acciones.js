@@ -267,17 +267,17 @@ window.ACCIONES = [
  {
   "tema": "convivencia-escolar",
   "n": 2,
-  "donde": "Una hora a la semana, durante al menos tres meses",
-  "t": "Hacer tutorías a niños con regularidad",
-  "r": "Al reunir 89 experimentos se vio que las tutorías mejoran la lectura y la matemática, sobre todo en los primeros cursos. Los voluntarios también logran avances en lectura.",
+  "donde": "Con un joven que conozcas, durante unas semanas",
+  "t": "Ayudar a un joven que quedó sin colegio a encontrar otro, y acompañar el trámite",
+  "r": "En Estados Unidos, un grupo de familias recibió ayuda para llenar el formulario con que se pide apoyo para estudiar. Más hijos de esas familias llegaron a la educación superior. A las que solo recibieron información no les cambió nada.",
   "url": "desafio/convivencia-escolar.html#hacer-2"
  },
  {
   "tema": "convivencia-escolar",
   "n": 3,
-  "donde": "Con tu trabajo o tu comunidad, durante todo un año escolar",
-  "t": "Organizar con tu trabajo o tu comunidad un programa de tutorías en un colegio de un barrio vulnerable",
-  "r": "Un grupo puede hacer lo que una persona sola no alcanza: llegar varias veces a la semana. Las tutorías rinden más con tres sesiones semanales o más, y dentro del horario de clases.",
+  "donde": "Una hora a la semana, durante al menos tres meses",
+  "t": "Hacer tutorías a niños con regularidad, por tu cuenta o con un grupo de tu trabajo",
+  "r": "Al reunir 89 experimentos se vio que las tutorías mejoran la lectura y la matemática, sobre todo en los primeros cursos. Los voluntarios también logran avances en lectura.",
   "url": "desafio/convivencia-escolar.html#hacer-3"
  },
  {
