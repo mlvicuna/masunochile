@@ -17,7 +17,7 @@ window.NOTICIAS=[
 "riesgos-adolescencia",
 "convivencia-escolar"
 ],
-"gancho": "Contamos que las expulsiones escolares se duplicaron. Queda una pregunta: qué pasa con ese joven al día siguiente.",
+"gancho": "Contamos que los procesos de expulsión escolar se duplicaron. Queda una pregunta: qué pasa con ese joven al día siguiente.",
 "que": "Una columna en El Mercurio retoma la noticia de las expulsiones con esa pregunta. ¿Quién se hace cargo del adolescente expulsado, dónde estudia y con quién pasa su tiempo? El autor recuerda un colegio de fines de los noventa para jóvenes que habían dejado otros. Cada alumno elegía a un profesor como tutor, y los mayores acompañaban a los menores.",
 "fuente": {
 "n": "El Mercurio, «Deserción escolar: la última \"puerta\"» (columna)",
