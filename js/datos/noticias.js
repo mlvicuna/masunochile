@@ -29,7 +29,7 @@ window.NOTICIAS=[
 "u": "https://www.eldinamo.cl/pais/2026/12/16/expedientes-de-expulsion-y-cancelacion-de-matricula-escolar-aumentaron-101-en-el-primer-semestre-de-2026/"
 },
 {
-"n": "Emol, estudio «Vidas reclutables» del Centro de Estudios Justicia y Sociedad UC (noticia)",
+"n": "Emol, estudio «Vidas reclutables» del Centro de Estudios Justicia y Sociedad UC, resultados preliminares (noticia)",
 "u": "https://www.emol.com/noticias/Nacional/2026/11/04/1216087/vidas-reclutables-estudio-ninos-crimen.html"
 }
 ],
@@ -38,7 +38,25 @@ window.NOTICIAS=[
 "mujeres": false,
 "acciones": [
 2
-]
+],
+"portada": {
+"pos": "78% 40%",
+"bajada": [
+"Si mañana lo expulsaran, esa misma tarde estarías llamando a otros colegios. Pedirías una entrevista, explicarías lo que pasó y no pararías hasta encontrarle un lugar.",
+"Los procesos de expulsión se duplicaron en un año. Y no todos esos jóvenes tienen a alguien que llame por ellos."
+],
+"pregunta": "¿Harías esa llamada por uno que no es tu hijo?",
+"fuente": "Columna en El Mercurio (29 de diciembre de 2026). El Dínamo (16 de diciembre de 2026): primer semestre de 2026 comparado con el de 2025, en colegios con financiamiento público.",
+"destacado": {
+"titulo": "A casi dos de cada tres los habían expulsado de un colegio",
+"texto": [
+"Es lo que contaron en una encuesta jóvenes que están en el sistema de justicia juvenil.",
+"La expulsión no explica por sí sola lo que vino después. Pero antes de llegar ahí, estuvieron en una sala de clases. En ese momento todavía se podía hacer algo."
+],
+"accion": "Si conoces a un joven que quedó sin colegio, llamen juntos a Ayuda Mineduc: 600 600 2626.",
+"fuente": "Estudio «Vidas reclutables», Centro de Estudios Justicia y Sociedad UC, según Emol (noviembre de 2026): 64%. Resultados preliminares."
+}
+}
 },
 {
 "id": "despues-de-una-expulsion",
