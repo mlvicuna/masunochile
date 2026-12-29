@@ -39,18 +39,13 @@ window.NOTICIAS=[
 "acciones": [
 2
 ],
-"origen": "columna publicada en El Mercurio",
 "entrada": [
 "Los procesos de expulsión escolar se duplicaron en un año. Una columna pregunta quién se hace cargo de esos jóvenes al día siguiente.",
 "Por tu hijo llamarías a otros colegios esa misma tarde. No todos los jóvenes tienen a alguien que llame por ellos. ¿Harías esa llamada por uno que no es el tuyo?"
 ],
 "destacado": {
-"titulo": "A casi dos de cada tres los habían expulsado de un colegio",
-"texto": [
-"Es lo que contaron en una encuesta jóvenes que están en el sistema de justicia juvenil.",
-"La expulsión no explica por sí sola lo que vino después. Pero antes de llegar ahí, estuvieron en una sala de clases. En ese momento todavía se podía hacer algo."
-],
-"accion": "Si conoces a un joven que quedó sin colegio, llamen juntos a Ayuda Mineduc: 600 600 2626.",
+"origen": "Esta pregunta nace de [una columna publicada en El Mercurio](https://digital.elmercurio.com/2026/12/29/A/6U4N3SVU/KS4N3T9Q) sobre jóvenes expulsados del colegio.",
+"dato": "A casi dos de cada tres jóvenes que están en el sistema de justicia juvenil los habían expulsado de un colegio.",
 "fuente": "Estudio «Vidas reclutables», Centro de Estudios Justicia y Sociedad UC, según Emol (noviembre de 2026): 64%. Resultados preliminares."
 }
 },

@@ -148,7 +148,7 @@
   function botonQueHacer(href){
     return '<p class="i2-ir"><a href="' + href + '"><span class="i2-ir-txt"><em>Esto me importa.</em><b>¿Qué puedo hacer?</b></span><span class="i2-ir-f" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a></p>';
   }
-  /* sobre el titular: «La noticia de hoy, 29 de diciembre». Al otro día dice solo la fecha. Con «origen» en noticias.js agrega de dónde viene.
+  /* sobre el titular: «La noticia de hoy, 29 de diciembre». Al otro día dice solo la fecha. 
      «entrada» (opcional) reemplaza al gancho en la portada: primero qué pasó y después la pregunta. */
   function laNoticiaDe(iso){
     var f = iso.split('-'), dia = +f[2] + ' de ' + ['enero','febrero','marzo','abril','mayo','junio','julio','agosto','septiembre','octubre','noviembre','diciembre'][f[1] - 1], hoy = '';
@@ -168,15 +168,16 @@
     /* la noticia y su desafío son dos enlaces distintos: el desafío lleva directo a su página */
     var principal = p ? '<article class="i2-hp i2-a-' + (cp ? cp.c : 'coral') + '"><a class="i2-hp-a" href="' + urlNoticia(p.id) + '">' +
       '<span class="i2-hp-img"><img src="' + esc(p.img) + '" alt=""' + (p.pos ? ' style="object-position:' + esc(p.pos) + '"' : '') + ' loading="eager"><span class="i2-hp-causa">' + esc(cp ? cp.n : '') + '</span></span>' +
-      '<span class="i2-hp-txt"><span class="i2-hp-de"><b>' + laNoticiaDe(p.iso) + (p.origen ? ':</b> ' + esc(p.origen) : '</b>') + '</span><h2 id="hoyTit">' + esc(p.t) + '</h2>' +
+      '<span class="i2-hp-txt"><span class="i2-hp-de"><b>' + laNoticiaDe(p.iso) + '</b></span><h2 id="hoyTit">' + esc(p.t) + '</h2>' +
       (p.entrada || [p.gancho]).map(function(x){ return '<span class="i2-hp-g">' + esc(x) + '</span>'; }).join('') +
       '</span></a><div class="i2-hp-acc">' + botonQueHacer(destinoQueHacer(p)) + desafio(p) + '</div></article>' : '';
     /* 29 dic 2026: al lado de la noticia va un destacado sobre el mismo tema (un dato, una cita o un caso), si la noticia trae «destacado» en noticias.js.
        Si no lo trae, van las otras noticias. */
     var d = p && p.destacado;
     if (d) cinta = ns.filter(function(n){ return n !== p; }).slice(0, 12);
-    var col = d ? '<div><aside class="i2-ds i2-a-' + (cp ? cp.c : 'coral') + '" aria-labelledby="dsTit"><h2 id="dsTit">' + esc(d.titulo) + '</h2>' + d.texto.map(function(x){ return '<p>' + esc(x) + '</p>'; }).join('') +
-      (d.accion ? '<p class="i2-ds-q">' + esc(d.accion) + '</p>' : '') + (d.fuente ? '<small>' + esc(d.fuente) + '</small>' : '') + '</aside><a class="i2-hl-todas" href="noticias.html">Todas las noticias</a></div>' :
+    /* sin título: el único de la portada es el de la noticia. Primero de dónde viene, con [texto](enlace), y después el dato, la cita o el caso, sin explicarlo */
+    var col = d ? '<div><aside class="i2-ds i2-a-' + (cp ? cp.c : 'coral') + '" aria-label="De dónde viene"><p class="i2-ds-de">' + esc(d.origen).replace(/\[([^\]]+)\]\((https:[^)\s]+)\)/g, '<a href="$2" target="_blank" rel="noopener">$1</a>') + '</p>' +
+      '<p class="i2-ds-dato">' + esc(d.dato) + '</p>' + (d.fuente ? '<small>' + esc(d.fuente) + '</small>' : '') + '</aside><a class="i2-hl-todas" href="noticias.html">Todas las noticias</a></div>' :
       '<div class="i2-hl"><p class="i2-hl-t">' + 'Más noticias' + '</p>' + lado.map(function(n){
       var c = causaDe(n);
       return '<a class="i2-hl-n" href="' + urlNoticia(n.id) + '"><img src="' + esc(n.img) + '" alt="" loading="lazy"><span><i class="i2-a-' + (c ? c.c : 'coral') + '">' + esc(c ? c.n : '') + '</i><b>' + esc(n.t) + '</b></span></a>';
