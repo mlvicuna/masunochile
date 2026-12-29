@@ -39,6 +39,11 @@ window.NOTICIAS=[
 "acciones": [
 2
 ],
+"origen": "columna publicada en El Mercurio",
+"entrada": [
+"Los procesos de expulsión escolar se duplicaron en un año. Una columna pregunta quién se hace cargo de esos jóvenes al día siguiente.",
+"Por tu hijo llamarías a otros colegios esa misma tarde. No todos los jóvenes tienen a alguien que llame por ellos. ¿Harías esa llamada por uno que no es el tuyo?"
+],
 "destacado": {
 "titulo": "A casi dos de cada tres los habían expulsado de un colegio",
 "texto": [

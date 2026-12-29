@@ -324,3 +324,8 @@
 .ini2 .i2-ds p{font:400 17px/1.5 var(--f-texto); color:inherit; margin:0 0 10px}
 .ini2 .i2-ds p.i2-ds-q{font:600 16px/1.45 var(--f-ui); margin:14px 0}
 .ini2 .i2-ds small{display:block; font:500 13px/1.45 var(--f-ui); color:#3d3a35}
+/* de dónde viene la noticia, sobre el titular */
+.ini2 .i2-hp-de{display:block; font:500 16px/1.4 var(--f-ui); color:var(--negro); margin:0 0 12px}
+.ini2 .i2-hp-de b{font-weight:800}
+.ini2 .i2-hp-g + .i2-hp-g{margin-top:12px}
+.ini2 .i2-hp-g{font-size:clamp(19px,1.7vw,22px)}

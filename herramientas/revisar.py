@@ -92,6 +92,8 @@ def otros_textos():
     cadenas = lambda s: [re.sub(r'\\(.)', lambda m: ' ' if m[1] in 'nt' else m[1], a or b) for a, b in CADENA.findall(s)]
     yield 'js/datos/noticias.js', re.findall(r'"(?:gancho|que|importa)": "((?:[^"\\]|\\.)*)"', leer('js/datos/noticias.js'))
     destacados = re.findall(r'"destacado": (\{.*?\n\})(?=,?\n)', leer('js/datos/noticias.js'), re.S)
+    entradas = re.findall(r'"entrada": (\[.*?\n\])', leer('js/datos/noticias.js'), re.S)
+    yield 'js/datos/noticias.js (entrada)', [x for p in entradas for x in re.findall(r'"((?:[^"\\]|\\.)*)"', p)]
     yield 'js/datos/noticias.js (destacado)', [x for p in destacados for x in re.findall(r'"((?:[^"\\]|\\.)*)"(?!:)', p)]
     for r in ('js/datos/areas.js', 'js/inicio.js', 'js/app.js'):
         yield r, cadenas(leer(r))

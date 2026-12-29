@@ -148,6 +148,13 @@
   function botonQueHacer(href){
     return '<p class="i2-ir"><a href="' + href + '"><span class="i2-ir-txt"><em>Esto me importa.</em><b>¿Qué puedo hacer?</b></span><span class="i2-ir-f" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a></p>';
   }
+  /* sobre el titular: «La noticia de hoy, 29 de diciembre». Al otro día dice solo la fecha. Con «origen» en noticias.js agrega de dónde viene.
+     «entrada» (opcional) reemplaza al gancho en la portada: primero qué pasó y después la pregunta. */
+  function laNoticiaDe(iso){
+    var f = iso.split('-'), dia = +f[2] + ' de ' + ['enero','febrero','marzo','abril','mayo','junio','julio','agosto','septiembre','octubre','noviembre','diciembre'][f[1] - 1], hoy = '';
+    try { hoy = new Date().toLocaleDateString('en-CA', {timeZone:'America/Santiago'}); } catch (e) {}
+    return hoy === iso ? 'La noticia de hoy, ' + dia : 'La noticia del ' + dia;
+  }
   function vistaInicio(){
     /* 18 dic 2026: abre con las noticias del último día (la principal grande y las demás al lado), una cinta con las anteriores y después las causas */
     var ns = NOTICIAS.slice(), dia = ns.length ? ns[0].iso : '';
@@ -161,7 +168,8 @@
     /* la noticia y su desafío son dos enlaces distintos: el desafío lleva directo a su página */
     var principal = p ? '<article class="i2-hp i2-a-' + (cp ? cp.c : 'coral') + '"><a class="i2-hp-a" href="' + urlNoticia(p.id) + '">' +
       '<span class="i2-hp-img"><img src="' + esc(p.img) + '" alt=""' + (p.pos ? ' style="object-position:' + esc(p.pos) + '"' : '') + ' loading="eager"><span class="i2-hp-causa">' + esc(cp ? cp.n : '') + '</span></span>' +
-      '<span class="i2-hp-txt"><h2 id="hoyTit">' + esc(p.t) + '</h2><span class="i2-hp-g">' + esc(p.gancho) + '</span>' +
+      '<span class="i2-hp-txt"><span class="i2-hp-de"><b>' + laNoticiaDe(p.iso) + (p.origen ? ':</b> ' + esc(p.origen) : '</b>') + '</span><h2 id="hoyTit">' + esc(p.t) + '</h2>' +
+      (p.entrada || [p.gancho]).map(function(x){ return '<span class="i2-hp-g">' + esc(x) + '</span>'; }).join('') +
       '</span></a><div class="i2-hp-acc">' + botonQueHacer(destinoQueHacer(p)) + desafio(p) + '</div></article>' : '';
     /* 29 dic 2026: al lado de la noticia va un destacado sobre el mismo tema (un dato, una cita o un caso), si la noticia trae «destacado» en noticias.js.
        Si no lo trae, van las otras noticias. */
