@@ -5,7 +5,7 @@
    acciones (opcional): qué acciones del desafío principal se muestran; [] si ninguna responde a la noticia.
    pos (opcional): encuadre de la foto.
    entrada (opcional): los párrafos de la portada; si falta, va el gancho.
-   destacado (opcional): arma la portada como collage. cita: palabras textuales de la prensa, con dos signos igual a cada lado de lo que va marcado; medio: el diario. El enlace lleva a nuestra noticia, porque la prensa suele pedir suscripción;
+   destacado (opcional): arma la portada como collage. cita: palabras textuales de la prensa, con dos signos igual a cada lado de lo que va marcado; medio: el diario; titular y tipo («Columna», «Carta»): salen en el recorte de la página de la noticia. El enlace lleva a nuestra noticia, porque la prensa suele pedir suscripción;
      nota: la pregunta escrita a mano; dato y fuente; dibujo («silla» o «plato»), total y llenas. Si falta, la portada muestra las otras noticias al lado.
    Después de cambiar este archivo: python3 herramientas/generar_noticias.py
    23 dic 2026: se retiraron las 60 noticias anteriores a este formato; quedan en el historial de git. */
@@ -48,6 +48,8 @@ window.NOTICIAS=[
 ],
 "destacado": {
 "cita": "…qué ocurre al día siguiente con un adolescente expulsado de un colegio. ==¿Quién se hace cargo de él?== ¿Dónde estudia? ¿Con quién pasa su tiempo?",
+"titular": "Deserción escolar: la última “puerta”",
+"tipo": "Columna",
 "medio": "El Mercurio",
 "nota": "¿Y si fueras tú?",
 "dibujo": "silla",

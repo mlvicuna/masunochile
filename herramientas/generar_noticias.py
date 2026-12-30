@@ -62,9 +62,9 @@ def cabeza(titulo, descripcion, url, n, b, tipo='article'):
 <title>{esc(titulo)} · Minga Social</title>
 {tarjeta(titulo, descripcion, url, n['img'], n.get('pos', '50% 50%'), '', tipo)}<link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@500;600;700;800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@500;600;700;800&family=Caveat:wght@700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="{b}css/desafio.css?v=9">
-<link rel="stylesheet" href="{b}css/noticias.css?v=4">
+<link rel="stylesheet" href="{b}css/noticias.css?v=5">
 </head>
 <body>
 <header class="barra"><a class="marca" href="{b or './'}#/">Minga Social</a><nav class="nav"><a href="{b or './'}#/temas">Causas</a><a href="{b}que-puedo-hacer.html">¿Qué puedo hacer?</a><a href="{b}noticias.html" aria-current="page">Noticias</a><a href="{b}organizaciones.html">Organizaciones</a><a href="{b or './'}#/minga">¿Qué es una minga?</a><a class="nb" href="{b or './'}#/buscar">Buscar</a></nav></header>
@@ -99,6 +99,17 @@ def paso(noticias, i):
     return arriba
 
 
+def recorte(n):
+    """El recorte de prensa de la portada, ahora con el titular del diario. Va sobre el borde de la foto."""
+    d = n.get('destacado')
+    if not d:
+        return ''
+    cita = re.sub(r'==(.+?)==', r'<mark>\1</mark>', esc(d['cita']))
+    nota = (f'<p class="rec-nota"><svg viewBox="0 0 42 40" aria-hidden="true"><path d="M38 34C22 35 10 26 9 7M2 15 9 5l9 7"/></svg>{esc(d["nota"])}</p>' if d.get('nota') else '')
+    return f'''
+  <div class="pr"><figure class="recorte"><div><p class="ti">{esc(d['titular'])}</p><blockquote>{cita}</blockquote><figcaption>{esc(d['tipo'])} en {esc(d['medio'])}, {fecha(n['iso'])}</figcaption></div></figure>{nota}</div>'''
+
+
 def pagina(n, noticias, acciones):
     ruta = paso(noticias, noticias.index(n))
     tema = n['temas'][0]
@@ -122,7 +133,7 @@ def pagina(n, noticias, acciones):
 <main class="noticia" data-color="{color(n)}">
 {ruta}
 <div class="np"><img src="{esc(foto(n, 1400))}" alt="" style="object-position:{n.get('pos', '50% 50%')}"><div><p class="nm">Noticia · {fecha(n['iso'])}</p><h1>{esc(n['t'])}</h1><p class="g">{esc(n['gancho'])}</p></div></div>
-<div class="w nt">
+<div class="w nt{' con' if n.get('destacado') else ''}">{recorte(n)}
   <section><h2>Qué pasó</h2><p>{esc(n['que'])}</p><p class="f">{'Fuentes' if len(fuentes) > 1 else 'Fuente'}: {enlaces}</p></section>
   <section><h2>Por qué te importa</h2><p>{esc(n['importa'])}</p></section>
 </div>
