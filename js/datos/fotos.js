@@ -104,6 +104,7 @@
     'seguridad-barrio': [U('1529456559600-c3e56a82b3e1', '50% 60%', 'Vecinos caminan por una calle de casas bajas pintadas de colores')],
     'violencia': [U('1609703244163-8a9b0056e2a3', '50% 35%', 'Una mujer joven de pelo oscuro mira hacia un lado')],
     'incendios': [U('1705763924764-73f32e8db95c', '50% 40%', 'Un bombero sube por una escala durante un ejercicio')],
+    'clima-extremo': [P('23369549', '50% 40%', 'Una mujer y un hombre mayor con bastón descansan en una banca, a la sombra')],
     'agua-residuos': [U('1616680214084-22670de1bc82', '50% 45%', 'Voluntarios limpian una playa')],
     'animales': [U('1729707014853-bbbf52a97781', '50% 18%', 'Tres perros descansan en la vereda junto a unos hombres sentados en bancas azules, en Vicuña')]
   };

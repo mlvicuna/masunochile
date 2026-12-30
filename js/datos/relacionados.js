@@ -66,7 +66,8 @@ window.RELACIONADOS = {
   "redes-de-cuidado",
   "cuidar-a-quien-cuida",
   "incendios",
-  "animales"
+  "animales",
+  "clima-extremo"
  ],
  "nivelacion": [
   "leer-comprender",
@@ -134,7 +135,8 @@ window.RELACIONADOS = {
   "neurodivergencias",
   "trato-digno",
   "buen-trato-trabajo",
-  "enfermedades-graves"
+  "enfermedades-graves",
+  "clima-extremo"
  ],
  "redes-de-cuidado": [
   "cuidar-a-quien-cuida",
@@ -143,7 +145,8 @@ window.RELACIONADOS = {
   "primera-infancia",
   "pobreza-infantil",
   "incendios",
-  "enfermedades-graves"
+  "enfermedades-graves",
+  "clima-extremo"
  ],
  "violencia-colegios": [
   "convivencia-escolar",
@@ -326,7 +329,8 @@ window.RELACIONADOS = {
   "migrantes",
   "empleo",
   "incendios",
-  "agua-residuos"
+  "agua-residuos",
+  "clima-extremo"
  ],
  "violencia": [
   "proteccion-infancia",
@@ -349,6 +353,7 @@ window.RELACIONADOS = {
   "convivencia"
  ],
  "incendios": [
+  "clima-extremo",
   "calle-vivienda",
   "redes-de-cuidado",
   "soledad-mayores",
@@ -366,6 +371,7 @@ window.RELACIONADOS = {
   "violencia"
  ],
  "agua-residuos": [
+  "clima-extremo",
   "alimentacion",
   "emprendedores",
   "calle-vivienda",
@@ -381,5 +387,13 @@ window.RELACIONADOS = {
   "fin-de-mes",
   "redes-de-cuidado",
   "calle-vivienda"
+ ],
+ "clima-extremo": [
+  "incendios",
+  "agua-residuos",
+  "redes-de-cuidado",
+  "soledad-mayores",
+  "calle-vivienda",
+  "cuidar-a-quien-cuida"
  ]
 };

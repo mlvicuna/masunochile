@@ -1,6 +1,6 @@
 /* Minga Social · causas y desafíos.
    Base: doc «Minga Social: mapa de áreas y desafíos» (14 dic 2026), https://claude.ai/artifact/KXXGH5GAQ2pxsyMihRoC8b
-   9 causas (en el código se llaman AREAS) y 42 desafíos. Un desafío puede estar en más de una causa (campo areas):
+   9 causas (en el código se llaman AREAS) y 43 desafíos. Un desafío puede estar en más de una causa (campo areas):
    la primera es la principal y las demás son las «También en» del mapa.
    listo: true cuando el desafío ya tiene su página escrita.
    archivo: solo si la página se llama distinto del id (desafio/<archivo>.html). */
@@ -68,6 +68,7 @@ window.TEMAS_LISTA = [
   {id:'reinsercion', n:'Reinserción', areas:['seguridad','ninez','trabajo'], listo:true, d:'Acompañar a quien sale de la cárcel para que vuelva a empezar.'},
   {id:'seguridad-barrio', n:'Seguridad en el barrio', areas:['seguridad','inclusion','ninez'], listo:true, d:'Lo que los vecinos pueden hacer juntos para cuidar su cuadra.'},
   {id:'incendios', n:'Incendios, emergencias y primeros auxilios', areas:['ambiente','salud'], listo:true, d:'Estar preparado para un incendio, un terremoto o una emergencia médica.'},
+  {id:'clima-extremo', n:'Clima extremo', areas:['ambiente','cuidados','trabajo'], listo:true, d:'Olas de calor, inundaciones y falta de agua que no golpean a todos por igual.'},
   {id:'agua-residuos', n:'Agua y residuos', areas:['ambiente','seguridad'], d:'Cuidar el agua y reducir la basura desde la casa y el barrio.', listo:true},
   {id:'animales', n:'Animales abandonados', areas:['ambiente'], d:'Perros y gatos en la calle, y la tenencia responsable.', listo:true}
 ];
