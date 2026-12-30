@@ -873,6 +873,22 @@ window.ACCIONES = [
   "url": "desafio/incendios.html#hacer-3"
  },
  {
+  "tema": "clima-extremo",
+  "n": 1,
+  "donde": "Con tus vecinos, los días de más calor",
+  "t": "Abrir un lugar fresco y pasar a buscar a quien no llega solo",
+  "r": "En un experimento, personas mayores salieron del calor y pasaron dos horas en una sala fresca. Su cuerpo quedó casi un grado más fresco que el de quienes siguieron al calor. Dos horas después de volver al calor, el alivio se había perdido.",
+  "url": "desafio/clima-extremo.html#hacer-1"
+ },
+ {
+  "tema": "clima-extremo",
+  "n": 2,
+  "donde": "Una mañana para plantar y tres años para cuidar",
+  "t": "Plantar árboles en un barrio con poca sombra y cuidarlos los primeros años",
+  "r": "En Nueva York siguieron a los árboles jóvenes de las veredas. De cada cien sin cuidadores, unos cuatro morían cada año. De los que tenían voluntarios a cargo, cerca de uno.",
+  "url": "desafio/clima-extremo.html#hacer-2"
+ },
+ {
   "tema": "agua-residuos",
   "n": 1,
   "donde": "En tu cocina, desde esta semana",
