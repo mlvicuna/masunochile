@@ -171,7 +171,7 @@
       '<span class="i2-hp-txt"><span class="i2-hp-de"><b>' + laNoticiaDe(p.iso) + '</b></span><h2 id="hoyTit">' + esc(p.t) + '</h2>' +
       (p.entrada || [p.gancho]).map(function(x){ return '<span class="i2-hp-g">' + esc(x) + '</span>'; }).join('') +
       '</span></a><div class="i2-hp-acc">' + botonQueHacer(destinoQueHacer(p)) + desafio(p) + '</div></article>' : '';
-    /* 29 dic 2026: si la noticia trae «destacado» en noticias.js, la portada es un collage. Si no lo trae, van las otras noticias al lado. */
+    /* 29 dic 2026: si la noticia trae «destacado» en noticias.js, la portada se arma con lo que traiga (recorte, dato o ambos). Si no lo trae, van las otras noticias al lado. */
     if (p && p.destacado) return portada(collage(p, cp), ns.filter(function(n){ return n !== p; }).slice(0, 12));
     var col =
       '<div class="i2-hl"><p class="i2-hl-t">' + 'Más noticias' + '</p>' + lado.map(function(n){
@@ -201,8 +201,8 @@
       (p.entrada || [p.gancho]).map(function(x){ return '<p>' + esc(x) + '</p>'; }).join('') +
       '<div class="i2-co-ir">' + botonQueHacer(destinoQueHacer(p)) + (t ? '<a class="i2-co-des" href="#/tema/' + t.id + '">Conocer el desafío: ' + esc(t.n) + '</a>' : '') + '</div></div>' +
       '<div class="i2-co-f"><a class="i2-co-img" href="' + url + '" tabindex="-1" aria-hidden="true"><img src="' + esc(p.img) + '" alt=""' + (p.pos ? ' style="object-position:' + esc(p.pos) + '"' : '') + ' loading="eager"><span class="i2-hp-causa">' + esc(c ? c.n : '') + '</span></a>' +
-      '<figure class="i2-rec"><div><blockquote>' + esc(d.cita).replace(/==(.+?)==/g, '<mark>$1</mark>') + '</blockquote><figcaption>' + esc(cuando) + ' <a href="' + url + '">Leer la noticia</a></figcaption></div></figure>' +
-      (d.nota ? '<p class="i2-nota"><svg viewBox="0 0 42 40" aria-hidden="true"><path d="M38 34C22 35 10 26 9 7M2 15 9 5l9 7"/></svg>' + esc(d.nota) + '</p>' : '') + '</div></div>' +
+      (d.cita ? '<figure class="i2-rec"><div><blockquote>' + esc(d.cita).replace(/==(.+?)==/g, '<mark>$1</mark>') + '</blockquote><figcaption>' + esc(cuando) + ' <a href="' + url + '">Leer la noticia</a></figcaption></div></figure>' : '') +
+      (d.cita && d.nota ? '<p class="i2-nota"><svg viewBox="0 0 42 40" aria-hidden="true"><path d="M38 34C22 35 10 26 9 7M2 15 9 5l9 7"/></svg>' + esc(d.nota) + '</p>' : '') + '</div></div>' +
       (d.dato ? '<div class="i2-dato"><div>' + dibujo(d) + '<div><p>' + esc(d.dato) + '</p><small>' + esc(d.fuente) + '</small></div></div></div>' : '') + '</div>';
   }
   function cintaDe(l){

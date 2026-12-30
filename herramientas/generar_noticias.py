@@ -101,8 +101,8 @@ def paso(noticias, i):
 
 def recorte(n):
     """El recorte de prensa de la portada, ahora con el titular del diario. Va sobre el borde de la foto."""
-    d = n.get('destacado')
-    if not d:
+    d = n.get('destacado', {})
+    if not d.get('cita'):
         return ''
     cita = re.sub(r'==(.+?)==', r'<mark>\1</mark>', esc(d['cita']))
     nota = (f'<p class="rec-nota"><svg viewBox="0 0 42 40" aria-hidden="true"><path d="M38 34C22 35 10 26 9 7M2 15 9 5l9 7"/></svg>{esc(d["nota"])}</p>' if d.get('nota') else '')
@@ -133,7 +133,7 @@ def pagina(n, noticias, acciones):
 <main class="noticia" data-color="{color(n)}">
 {ruta}
 <div class="np"><img src="{esc(foto(n, 1400))}" alt="" style="object-position:{n.get('pos', '50% 50%')}"><div><p class="nm">Noticia · {fecha(n['iso'])}</p><h1>{esc(n['t'])}</h1><p class="g">{esc(n['gancho'])}</p></div></div>
-<div class="w nt{' con' if n.get('destacado') else ''}">{recorte(n)}
+<div class="w nt{' con' if n.get('destacado', {}).get('cita') else ''}">{recorte(n)}
   <section><h2>Qué pasó</h2><p>{esc(n['que'])}</p><p class="f">{'Fuentes' if len(fuentes) > 1 else 'Fuente'}: {enlaces}</p></section>
   <section><h2>Por qué te importa</h2><p>{esc(n['importa'])}</p></section>
 </div>
