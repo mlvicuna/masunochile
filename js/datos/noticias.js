@@ -266,7 +266,7 @@ window.NOTICIAS=[
 "hoy": "Inscríbete hoy como tutor voluntario de lectura para el próximo año escolar.",
 "como": "Conectado Aprendo capacita a sus voluntarios y les entrega el material, y Fundación Letra Libre también busca tutores. Las dos trabajan en línea. Si prefieres ir en persona, ofrécete en la escuela de tu barrio. Comprométete solo si puedes llegar hasta el final.",
 "evidencia": {
-"t": "En Chile se sortearon 85 escuelas. En 45 de ellas, universitarios voluntarios leyeron una vez por semana con grupos de cinco o seis niños de cuarto básico, durante tres meses. Siete años después, esos niños habían dejado menos el colegio: 1,8 puntos menos, cuando en total lo dejaban 16 de cada 100. Entre los que tenían más riesgo, la diferencia fue de 3,7 puntos.",
+"t": "En Chile se sortearon 85 escuelas. En 45 de ellas, universitarios voluntarios leyeron una vez por semana con grupos de cinco o seis niños de cuarto básico, durante tres meses. Siete años después, esos niños habían dejado menos el colegio: 1,8 puntos menos, cuando en total lo dejaban 16 de cada 100. Entre los niños con más riesgo de dejarlo, la diferencia fue de 3,7 puntos.",
 "limite": "La comprensión lectora mejoró poco. Las tutorías se hicieron en la escuela y con un coordinador en cada una, así que en línea el resultado puede ser distinto.",
 "n": "Cabezas, Cuesta y Gallego, J-PAL",
 "u": "https://www.povertyactionlab.org/evaluation/medium-term-educational-effects-short-term-literacy-tutoring-chile"
@@ -490,7 +490,7 @@ window.NOTICIAS=[
 "edadismo",
 "soledad-mayores"
 ],
-"gancho": "Más de un tercio de las personas mayores integra una organización. Entre los más jóvenes es uno de cada cuatro.",
+"gancho": "Más de un tercio de las personas mayores integra una organización. Entre los más jóvenes, lo hace uno de cada cuatro.",
 "que": "Las personas mayores son quienes más participan en organizaciones en Chile, recuerda una columna de La Tercera con datos de la encuesta Casen. Más de un tercio integra alguna, frente a uno de cada cuatro entre quienes tienen de 15 a 59 años. Sostienen clubes, uniones comunales y juntas de vecinos en barrios de todo el país.",
 "fuente": {
 "n": "La Tercera, «Hacia el envejecimiento activo» (columna)",
