@@ -46,6 +46,18 @@ CADENA = re.compile(r"'((?:[^'\\\n]|\\.)*)'|\"((?:[^\"\\\n]|\\.)*)\"")
 # Manera de abrir «Lo que está pasando» (data-apertura en #p1). Ninguna se usa en más de MAX_APERTURA desafíos.
 APERTURAS = {'supuesto', 'directa', 'historia', 'recorrido', 'escena', 'pregunta', 'contraste', 'objeto', 'voz', 'antes-y-ahora'}
 MAX_APERTURA = 5
+# «De los que tenían voluntarios a cargo, cerca de uno.»: falta decir uno de qué y qué le pasó. Hay que volver a leerla.
+NUM = (r'(?!(?:19|20)\d\d\b)(?:(?:\d[\d.,]*|un[oa]?|ningun[oa]|dos|tres|cuatro|cinco|seis|siete|ocho|nueve|diez|once|doce|quince|veinte|treinta|cuarenta|cincuenta'
+       r'|cien|mil|la mitad|(?:un|una|dos|tres|cuatro) (?:tercios?|cuartos?|quintos?|(?:tercera|cuarta|quinta|décima) partes?))'
+       r'(?: ?%| por ciento| puntos)?(?: de cada [\w.]+)?)')
+SIN_SUJETO = re.compile(
+    r'^(?:(?:De|Entre|En|Con|A|Para) )?(?:los|las|el|la|quienes|ellos|ellas|otros|otras|Los|Las|El|La)\b(?:(?!, y )[^.;:])*, '
+    r'(?:(?:solo|apenas|casi|cerca|unos|unas|el|más|menos|poco|algo|alrededor|en|de|que|a) )*' + NUM + r'\.?$')
+# Una acción que parte por el estudio y no por la idea: «En Nueva York siguieron a…», «Una revisión de 46 estudios encontró…».
+PARTE_CON_ESTUDIO = re.compile(
+    r'^(?:En (?!Chile la|Chile,? (?:el|los|las)\b)(?:\w+ (?:\w+ )?(?:de )?)?[A-ZÁÉÍÓÚÑ]\w+'
+    r'|(?:En|Al reunir|Según|Al revisar)\b[^,.]*\b(?:estudios?|ensayos?|experimentos?|evaluaci(?:ón|ones)|revisi(?:ón|ones)|encuestas?|pilotos?)\b'
+    r'|(?:Una?|La|El|Los|Las|\w+) (?:\w+ )?(?:estudios?|ensayos?|experimentos?|evaluaci(?:ón|ones)|revisi(?:ón|ones)|encuestas?)\b)')
 
 
 def limpio(s):
@@ -83,6 +95,20 @@ def lectura(s):
         if n > MAX_PARRAFO:
             avi.append(f'párrafo de {n} palabras (hasta {MAX_PARRAFO}): «{t[:70]}…»')
     return err, avi
+
+
+def claridad(s):
+    """Avisos sobre lo que obliga a leer dos veces. No reemplazan la lectura: solo encuentran las formas más repetidas."""
+    s = re.sub(r'<(script|style)\b.*?</\1>|<sup>.*?</sup>', '', s.split('id="notas"')[0], flags=re.S)
+    avi = []
+    for b in re.split(BLOQUES, s):
+        t = re.sub(r'\s+', ' ', html.unescape(re.sub(r'<[^>]+>', '', b))).strip()
+        avi += [f'cifra sin su sujeto o su verbo: «{x}»' for x in re.split(r'(?<=[.!?…])\s+', t) if SIN_SUJETO.search(x)]
+    for x in re.findall(r'<div class="circulo".*?</h3>\s*<p>(.*?)</p>', s, re.S):
+        t = limpio(x)
+        if PARTE_CON_ESTUDIO.search(t):
+            avi.append(f'la acción parte con el estudio y no con la idea: «{t[:80]}…»')
+    return avi
 
 
 def otros_textos():
@@ -154,7 +180,7 @@ def pagina(ruta):
     t = limpio(s[:s.find('id="notas"')])
     avi += [f'muletilla: {trozo(t, m)}' for m in TICS.finditer(t)]
     largas, parrafos = lectura(s)
-    err += largas; avi += parrafos
+    err += largas; avi += parrafos + claridad(s)
     tit = [limpio(x) for x in re.findall(r'<h[23][^>]*>(.*?)</h[23]>', s, re.S)]
     return err, avi, tit
 
@@ -205,7 +231,7 @@ def main():
         vistas = set(salida)          # una misma oración puede salir en varias páginas: se cuenta una vez
         for r, textos in otros_textos():
             e, a = [], []
-            for largas, parrafos in map(lectura, textos):
+            for largas, parrafos in ((l, p + claridad(x)) for x in textos for l, p in [lectura(x)]):
                 e += ['  ERROR  ' + x for x in largas if '  ERROR  ' + x not in vistas]
                 a += ['  AVISO  ' + x for x in parrafos if not gancho and '  AVISO  ' + x not in vistas]
             vistas.update(e + a)

@@ -15,6 +15,17 @@ Si alguna no está disponible, decirlo antes de empezar y seguir al menos las re
 - **Sin culpables ni política**, sin asustar y sin culpar al lector.
 - **Los datos se traducen.** Cada desafío tiene una tesis apoyada en al menos dos fuentes, y el texto explica qué significan los datos en vez de ponerlos en fila. Lo que es interpretación se nota como tal. Las acciones son breves. El modelo es `desafio/soledad.html`; las páginas que aún no se reescriben no sirven de modelo de redacción.
 - **Oraciones cortas.** En pantalla se lee con menos atención que en papel. Va una idea por oración, con 25 palabras como máximo, salvo en las citas textuales y los teléfonos de ayuda. Al partir una oración no quedan pedazos sueltos: cada una se entiende sola. Los párrafos no pasan de 100 palabras y suelen ser bastante más cortos. «Por qué también es asunto tuyo» va en dos a cuatro párrafos, aunque una versión antigua de la skill minga-desarrollar-desafio pida uno solo. Una oración que pasa de 25 palabras no deja publicar: `revisar.py` la marca como error en los desafíos, las noticias, la portada y las páginas generales. Un párrafo largo solo da un aviso. Quedan fuera las descripciones del buscador de organizaciones, que vienen de su base.
+- **Se entiende a la primera.** Si hay que volver a leer una oración, está mal escrita, aunque sea corta. Precisa vale más que elegante.
+  - **Cada cifra dice de quién es y qué le pasó.** El sujeto y el verbo se escriben, aunque se repitan. No se deja que el lector complete la frase con lo que leyó antes.
+    - No: «De cada cien sin cuidadores, unos cuatro morían cada año. De los que tenían voluntarios a cargo, cerca de uno.»
+    - Sí: «De 100 árboles que no tenían cuidadores, 4 se murieron cada año. De los que sí tenían voluntarios, se murió solo 1.»
+  - **Si la comparación no hace falta, no va.** Antes de arreglar las cifras se prueba a decir solo la idea: «los que tenían voluntarios a cargo morían bastante menos que los demás». La cifra exacta queda en la nota.
+  - **Se dice la idea y se termina.** No va una frase final que suene a proverbio o repita lo ya dicho: «Plantar toma unas horas, y la sombra depende de lo que viene después».
+- **Las acciones parten por la idea, no por el estudio.** La primera oración dice por qué sirve lo que se propone. El estudio viene después y la apoya, en una o dos oraciones cortas.
+  - No: «En Nueva York siguieron a los árboles jóvenes de las veredas…»
+  - Sí: «Los árboles jóvenes necesitan que alguien los riegue y esté pendiente de ellos. En Nueva York, los que tenían voluntarios a cargo morían bastante menos que los demás.»
+  - Se puede partir por el estudio solo si es una historia que se entiende sola y muestra a personas haciendo lo mismo que se propone. Al corregir varias acciones no se usa un mismo molde en todas.
+  - `revisar.py` avisa de las cifras sin sujeto o sin verbo y de las acciones que parten por el estudio. Encuentra las formas más repetidas, no todas: igual se lee.
 - **No todas las páginas empiezan igual.** Antes de escribir se mira qué aperturas ya se usaron (las lista `herramientas/revisar.py`), se elige otra y se anota en `data-apertura`, en la sección `#p1`. Una misma manera se repite en cinco desafíos como máximo, y nunca en dos seguidos.
 - **Toda cifra lleva su nota**, con una fuente que se abrió y se leyó.
 - **No se califica ni se compara el respaldo de las acciones**, en ninguna parte del sitio, tampoco en las notas. No van frases como «el respaldo es débil», «aquí la evidencia es más sólida», «es la acción con mejor respaldo» o «nadie lo ha medido». Si una acción tiene respaldo, basta. Sí se cuenta qué encontró cada estudio, aunque el efecto sea pequeño o no lo haya, y se dice «se asocia a» cuando no muestra causa. Los datos que faltan en Chile van en «Lo que todavía no sabemos». Las acciones se ordenan solo por el compromiso que piden. Esta regla vale por sobre la skill minga-desarrollar-desafio, que pide decir cuando la evidencia es débil.
@@ -42,7 +53,7 @@ Si alguna no está disponible, decirlo antes de empezar y seguir al menos las re
 3. Releer el texto nuevo completo con las listas finales de las cuatro skills:
    - **Tono**: las preguntas de «Revisión antes de entregar».
    - **Foco**: las preguntas de «Prueba antes de entregar».
-   - **Redacción**: las preguntas de «Prueba antes de entregar».
+   - **Redacción**: las preguntas de «Prueba antes de entregar», y una más: ¿hay alguna oración que tuve que leer dos veces?
    - **Desarrollar desafío**: «Al terminar», y que cada acción tenga respaldo.
 4. Al contar los cambios, decir en una línea por skill qué se revisó y qué se corrigió. Si algo no se cumple o no se pudo revisar, se dice.
 
