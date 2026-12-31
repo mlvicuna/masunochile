@@ -303,7 +303,7 @@ window.NOTICIAS=[
 "leer-comprender"
 ],
 "gancho": "Tres de cada cuatro estudiantes que dejaron el colegio habían faltado mucho el año anterior.",
-"que": "Dejar el colegio suele ser un proceso lento, recuerda Fundación Presente en una carta a La Tercera. Una de las principales señales son las faltas repetidas. En 2026, casi la mitad de los estudiantes está en esa situación. La fundación propone actuar antes: que cada niño encuentre en su escuela relaciones de confianza y motivos para ir.",
+"que": "Dejar el colegio suele ser un proceso lento, recuerda Fundación Presente en una carta a La Tercera. Una de las principales señales son las faltas repetidas. La fundación propone actuar antes: que cada niño encuentre en su escuela relaciones de confianza y motivos para ir.",
 "fuente": {
 "n": "La Tercera, «La sociedad frente a la deserción escolar» (carta)",
 "u": "https://www.latercera.com/cartas-al-director/noticia/la-sociedad-frente-a-la-desercion-escolar/"
