@@ -1961,5 +1961,52 @@ window.ORGS_DESAFIOS = {
    "url": "https://www.cruzroja.cl",
    "dom": "cruzroja.cl"
   }
+ ],
+ "clima-extremo": [
+  {
+   "n": "Fundación Mi Parque",
+   "url": "https://miparque.cl/",
+   "dom": "miparque.cl"
+  },
+  {
+   "n": "Corporación Cultiva",
+   "url": "https://www.cultiva.cl/",
+   "dom": "cultiva.cl"
+  },
+  {
+   "n": "Fundación Reforestemos",
+   "url": "https://www.reforestemos.org/",
+   "dom": "reforestemos.org"
+  },
+  {
+   "n": "TECHO-Chile",
+   "url": "https://cl.techo.org/",
+   "dom": "cl.techo.org"
+  },
+  {
+   "n": "Cruz Roja Chilena",
+   "url": "https://www.cruzroja.cl/",
+   "dom": "cruzroja.cl"
+  },
+  {
+   "n": "Movidos x Chile",
+   "url": "https://www.movidosxchile.cl/",
+   "dom": "movidosxchile.cl"
+  },
+  {
+   "n": "Hogar de Cristo",
+   "url": "https://www.hogardecristo.cl/",
+   "dom": "hogardecristo.cl"
+  },
+  {
+   "n": "Fundación Amulén",
+   "url": "https://www.fundacionamulen.cl/",
+   "dom": "fundacionamulen.cl"
+  },
+  {
+   "n": "CIGIDEN",
+   "url": "https://cigiden.cl/",
+   "dom": "cigiden.cl"
+  }
  ]
 };
