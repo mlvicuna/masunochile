@@ -30,6 +30,16 @@ Ejemplo (soledad en personas mayores): la soledad en la vejez se parece a quedar
 - **Elegir.** Queda en el texto lo que cambia la comprensión. Lo útil pero secundario va a la nota o al gráfico. El resto se saca.
 - **Los estudios se cuentan, no se citan**: quiénes eran, qué hicieron, qué pasó. Autores, tamaños de muestra y nombres de escalas van en la nota.
 
+### Las cifras calzan entre páginas
+Quien lee dos desafíos no puede encontrar dos respuestas para la misma pregunta. Antes de publicar una cifra sobre Chile, se busca en `desafio/*.html` y en `js/datos/noticias.js` si otra página ya habla de lo mismo. Se busca por tema y con varias palabras, porque muchas cifras están escritas con letras.
+- **Si las cifras difieren, se abren las dos fuentes.** Se usa la misma en ambas páginas, o se explica en el texto o en la nota por qué son distintas.
+- **Se revisan tres cosas:** a quiénes cuenta, de qué año es y qué mide.
+  - A quiénes: «450 mil personas mayores viven solas» contaba desde los 65 años, y «600 mil», desde los 60.
+  - Qué cuenta: el camión aljibe llega a uno de cada tres campamentos, no a una de cada tres familias.
+  - Qué mide: dos encuestas del mismo año daban 13% y 22% de personas mayores con dependencia, porque preguntaban cosas distintas.
+- **Entre dos fuentes, se prefiere** la oficial o la original antes que la prensa, y la más reciente si miden lo mismo.
+- **Al actualizar una cifra, se actualiza en todas las páginas** que la usan, con su nota y su gráfico.
+
 ## 3. Prosa que avanza
 - Cada párrafo responde a la pregunta que dejó el anterior. Sirven las preguntas que el lector se haría («¿Qué faltaba, entonces?»), con moderación.
 - Se alternan frases cortas y medianas. Muchas frases cortas seguidas, cada una con su dato, suenan a lista.
@@ -156,3 +166,4 @@ Interpretar es parte del trabajo, y el lector tiene que poder distinguirlo de lo
 8. Puesta al lado de las últimas tres páginas, ¿empieza, avanza y cierra de otra manera?
 9. ¿Alguna oración pasa de 25 palabras o lleva dos ideas? ¿Alguna quedó como un pedazo suelto? Se corrige.
 10. ¿Hay alguna oración que tuve que leer dos veces, o que no se entiende si tapo la anterior? Se le devuelve su sujeto y su verbo.
+11. ¿Otra página habla de lo mismo con una cifra distinta? Se usa la misma o se explica la diferencia.
