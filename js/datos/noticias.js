@@ -266,7 +266,7 @@ window.NOTICIAS=[
 "hoy": "Inscríbete hoy como tutor voluntario de lectura para el próximo año escolar.",
 "como": "Conectado Aprendo capacita a sus voluntarios y les entrega el material, y Fundación Letra Libre también busca tutores. Las dos trabajan en línea. Si prefieres ir en persona, ofrécete en la escuela de tu barrio. Comprométete solo si puedes llegar hasta el final.",
 "evidencia": {
-"t": "En Chile se sortearon 85 escuelas. En 45 de ellas, universitarios voluntarios leyeron una vez por semana con grupos de cinco o seis niños de cuarto básico, durante tres meses. Siete años después, esos niños habían dejado menos el colegio: 1,8 puntos menos, cuando en total lo dejaban 16 de cada 100. Entre los niños con más riesgo de dejarlo, la diferencia fue de 3,7 puntos.",
+"t": "En Chile se sortearon 85 escuelas. En 45 de ellas, universitarios voluntarios leyeron una vez por semana con grupos de cinco o seis niños de cuarto básico, durante tres meses. Siete años después, esos niños habían dejado el colegio menos que los de las otras escuelas. La diferencia fue de 1,8 puntos porcentuales, cuando en total dejaban el colegio 16 de cada 100. Entre los niños con más riesgo de dejarlo, la diferencia fue de 3,7 puntos.",
 "limite": "La comprensión lectora mejoró poco. Las tutorías se hicieron en la escuela y con un coordinador en cada una, así que en línea el resultado puede ser distinto.",
 "n": "Cabezas, Cuesta y Gallego, J-PAL",
 "u": "https://www.povertyactionlab.org/evaluation/medium-term-educational-effects-short-term-literacy-tutoring-chile"
@@ -284,12 +284,12 @@ window.NOTICIAS=[
 "redes-de-cuidado"
 ],
 "gancho": "De cada tres horas que trabaja una mujer en Chile, dos son sin pago.",
-"que": "Una columna de ComunidadMujer en La Tercera recuerda cuánto trabajo pasa dentro de las casas. En Chile, las mujeres trabajan 54 horas a la semana, y dos tercios de ese tiempo es sin pago. En los hombres es menos de la mitad. La diferencia es más marcada cuando hay niños pequeños que cuidar.",
+"que": "Una columna de ComunidadMujer en La Tercera recuerda cuánto trabajo pasa dentro de las casas. En Chile, las mujeres trabajan 54 horas a la semana, y dos tercios de ese tiempo es sin pago. En el caso de los hombres, menos de la mitad de su trabajo es sin pago. La diferencia es más marcada cuando hay niños pequeños que cuidar.",
 "fuente": {
 "n": "La Tercera, «No es tendencia, no está superada» (columna)",
 "u": "https://www.latercera.com/opinion/noticia/no-es-tendencia-no-esta-superada/"
 },
-"importa": "Ese trabajo casi no se ve desde afuera. Lo hace una hermana que se levanta de noche con la guagua. También la compañera que sale corriendo a las seis para ver a su papá. Quien cuida muchas veces no pide ayuda. Una tarde libre o un almuerzo listo pueden darle un descanso que hace tiempo no tiene.",
+"importa": "Ese trabajo casi no se ve desde afuera. Lo hace una hermana que se levanta de noche con la guagua. También lo hace la compañera que sale corriendo a las seis para ver a su papá. Quien cuida muchas veces no pide ayuda. Una tarde libre o un almuerzo listo pueden darle un descanso que hace tiempo no tiene.",
 "puente": "Aquí puedes ver cómo vive quien cuida a otro y qué puedes hacer para acompañarlo.",
 "mujeres": false
 },
@@ -304,7 +304,7 @@ window.NOTICIAS=[
 "pantallas"
 ],
 "gancho": "Tener la respuesta no es lo mismo que haberla entendido.",
-"que": "Algunos jóvenes le encargan a la inteligencia artificial tareas pensadas para que aprendieran. Lo ve con preocupación la académica Soledad Arellano, de la Universidad Adolfo Ibáñez. Hoy pueden hacer un informe o resolver un problema en segundos, escribe en La Tercera, sin comprender necesariamente lo que están haciendo. Propone recuperar la satisfacción de entender algo por uno mismo.",
+"que": "Algunos jóvenes le encargan a la inteligencia artificial tareas pensadas para que aprendieran. A la académica Soledad Arellano, de la Universidad Adolfo Ibáñez, eso le preocupa. Hoy los jóvenes pueden hacer un informe o resolver un problema en segundos, escribe en La Tercera, sin comprender necesariamente lo que están haciendo. Propone recuperar la satisfacción de entender algo por uno mismo.",
 "fuente": {
 "n": "La Tercera, «Aprender en la era de la inmediatez» (columna)",
 "u": "https://www.latercera.com/opinion/noticia/aprender-en-la-era-de-la-inmediatez/"
@@ -379,7 +379,7 @@ window.NOTICIAS=[
 "hoy": "Habla hoy con dos vecinos y elijan un rincón del barrio para limpiarlo, plantarlo y mantenerlo juntos.",
 "como": "Partan por un lugar pequeño. Saquen la basura, planten algo que resista con poca agua y fijen un día al mes para mantenerlo. Si el terreno no es de ustedes, pidan permiso antes.",
 "evidencia": {
-"t": "En Filadelfia, Estados Unidos, se sortearon 541 terrenos abandonados. En unos se sacó la basura, se plantó pasto y algunos árboles y se mantuvo el lugar; en otros solo se limpió, y el resto quedó igual. Quienes vivían cerca de los terrenos plantados usaron 76% más los espacios al aire libre para descansar y conversar. La preocupación por su seguridad al salir de la casa bajó 58%.",
+"t": "En Filadelfia, Estados Unidos, se sortearon 541 terrenos abandonados. En algunos terrenos se sacó la basura, se plantó pasto y algunos árboles y se mantuvo el lugar. Otros terrenos solo se limpiaron, y el resto quedó igual. Quienes vivían cerca de los terrenos plantados usaron 76% más los espacios al aire libre para descansar y conversar. La preocupación por su seguridad al salir de la casa bajó 58%.",
 "limite": "El trabajo lo hicieron equipos de jardinería, con mantención regular durante todo el estudio. Falta saber si un grupo de vecinos logra lo mismo. En los terrenos que solo se limpiaron, esos cambios no fueron claros.",
 "n": "Branas y otros, PNAS (2018)",
 "u": "https://doi.org/10.1073/pnas.1718503115"
@@ -397,7 +397,7 @@ window.NOTICIAS=[
 "salud-mental-jovenes"
 ],
 "gancho": "Más de la mitad de los chilenos se siente sola al menos algunas veces.",
-"que": "El 52% de los chilenos declara sentirse solo al menos algunas veces, y entre los jóvenes es el 59%, según la Encuesta Bicentenario UC 2026. Los datos aparecen en una carta a La Tercera del psiquiatra Matías González, decano de Medicina de la Universidad Diego Portales. Plantea detectar antes la soledad, cerca de donde viven las personas.",
+"que": "El 52% de los chilenos declara sentirse solo al menos algunas veces, según la Encuesta Bicentenario UC 2026. Entre los jóvenes lo declara el 59%. Los datos aparecen en una carta a La Tercera del psiquiatra Matías González, decano de Medicina de la Universidad Diego Portales. Plantea detectar antes la soledad, cerca de donde viven las personas.",
 "fuente": {
 "n": "La Tercera, «Salud mental a la espera» (carta)",
 "u": "https://www.latercera.com/cartas-al-director/noticia/salud-mental-a-la-espera/"
@@ -407,7 +407,7 @@ window.NOTICIAS=[
 "como": "Puedes escribirle: «Te he visto más callado, ¿nos tomamos un café el jueves?». Resérvale una hora a la semana durante unos tres meses y escucha, sin apurar consejos. Si el malestar sigue, ofrécete a acompañarlo a pedir una hora. Si habla de no querer vivir, llamen al *4141, que atiende las 24 horas.",
 "evidencia": {
 "t": "Una revisión reunió ensayos en que una persona, muchas veces voluntaria, acompañaba y escuchaba a otra que lo pasaba mal. En nueve de ellos, quienes tuvieron esa compañía quedaron con menos síntomas de depresión que quienes no la tuvieron. En los cinco que midieron a más largo plazo, la diferencia seguía, aunque era más pequeña.",
-"limite": "El efecto es modesto, y otra revisión, de 14 ensayos, no lo encontró al mirar solo la depresión. En casi todos, los acompañantes habían recibido una preparación. Acompañar no reemplaza la atención profesional.",
+"limite": "El efecto es modesto, y otra revisión, de 14 ensayos, no lo encontró al mirar solo la depresión. En casi todos los ensayos, los acompañantes habían recibido una preparación. Acompañar no reemplaza la atención profesional.",
 "n": "Mead y otros, The British Journal of Psychiatry (2010)",
 "u": "https://doi.org/10.1192/bjp.bp.109.064089",
 "otro": {
@@ -430,7 +430,7 @@ window.NOTICIAS=[
 "incendios",
 "riesgos-adolescencia"
 ],
-"gancho": "A veces la única persona que lo nota es alguien que no lo conoce.",
+"gancho": "A veces, la única persona que nota que alguien está mal es un desconocido.",
 "que": "Una carta a La Tercera habla de las familias que tendrán una silla vacía en estas fiestas. Regina Fuentes Riffo la escribió después de la muerte de un joven que había salido de noche. Recuerda también a otras personas que murieron. Pide que no nos dé lo mismo.",
 "fuente": {
 "n": "La Tercera, «Sillas vacías» (carta)",
@@ -490,8 +490,8 @@ window.NOTICIAS=[
 "edadismo",
 "soledad-mayores"
 ],
-"gancho": "Más de un tercio de las personas mayores integra una organización. Entre los más jóvenes, lo hace uno de cada cuatro.",
-"que": "Las personas mayores son quienes más participan en organizaciones en Chile, recuerda una columna de La Tercera con datos de la encuesta Casen. Más de un tercio integra alguna, frente a uno de cada cuatro entre quienes tienen de 15 a 59 años. Sostienen clubes, uniones comunales y juntas de vecinos en barrios de todo el país.",
+"gancho": "Más de un tercio de las personas mayores integra una organización. Una de cada cuatro personas de 15 a 59 años participa en alguna.",
+"que": "Las personas mayores son quienes más participan en organizaciones en Chile, recuerda una columna de La Tercera con datos de la encuesta Casen. Más de un tercio de ellas integra alguna. En cambio, solo una de cada cuatro personas de 15 a 59 años participa en una organización. Las personas mayores sostienen clubes, uniones comunales y juntas de vecinos en barrios de todo el país.",
 "fuente": {
 "n": "La Tercera, «Hacia el envejecimiento activo» (columna)",
 "u": "https://www.latercera.com/opinion/noticia/hacia-el-envejecimiento-activo/"
@@ -518,7 +518,7 @@ window.NOTICIAS=[
 "hoy": "Enséñale hoy a una persona mayor un paso de un trámite en línea y fijen la próxima clase.",
 "como": "Que elija ella por dónde empezar. Muéstrale el paso y deja que lo repita en su propio teléfono, sin tomarlo tú. Repitan la clase cada dos semanas, o al menos una vez al mes. Nunca le pidas sus claves.",
 "evidencia": {
-"t": "En Singapur, voluntarios enseñaron a usar el teléfono a personas de 55 años o más con pocos recursos. Lo hacían de a una y en su casa, entre cada dos semanas y una vez al mes. En el estudio participaron 138 personas, y quienes recibieron las clases mejoraron sus habilidades digitales más que quienes todavía esperaban su turno.",
+"t": "En Singapur, voluntarios enseñaron a usar el teléfono a personas de 55 años o más con pocos recursos. Le enseñaban a una persona a la vez, en su casa, cada dos semanas o una vez al mes. En el estudio participaron 138 personas, y quienes recibieron las clases mejoraron sus habilidades digitales más que quienes todavía esperaban su turno.",
 "limite": "Los grupos no se formaron por sorteo, y los participantes recibieron también un teléfono con internet. Las clases no cambiaron cuán solos se sentían.",
 "n": "Ngiam y otros, Journal of Medical Internet Research (2022)",
 "u": "https://doi.org/10.2196/40341"
@@ -557,16 +557,16 @@ window.NOTICIAS=[
 "edadismo"
 ],
 "gancho": "La mayoría valora la experiencia de los mayores de 50, pero pocos ven que se los contrate.",
-"que": "Una carta publicada en La Tercera muestra una distancia. En el estudio Chile No Sabe 2026, el 88,3% de las personas encuestadas reconoce el aporte de quienes tienen 50 años o más. Pero solo el 28,8% dice que es frecuente ver que se los contrate. Quien busca trabajo a esa edad puede quedar fuera antes de la primera entrevista.",
+"que": "Una carta publicada en La Tercera muestra que valorar la experiencia no siempre significa contratar a quien la tiene. En el estudio Chile No Sabe 2026, el 88,3% de las personas encuestadas reconoce el aporte de quienes tienen 50 años o más. Pero solo el 28,8% dice que es frecuente ver que se los contrate. Quien busca trabajo a esa edad puede quedar fuera antes de la primera entrevista.",
 "fuente": {
 "n": "La Tercera, «El desempleo también tiene edad» (carta)",
 "u": "https://www.latercera.com/cartas-al-director/noticia/el-desempleo-tambien-tiene-edad/"
 },
-"importa": "Buscar trabajo sin compañía cansa, sobre todo después de muchos años en un mismo lugar, y con los meses es fácil perder el orden. Sentarte una tarde con quien está en eso está a tu alcance, aunque no tengas un empleo que ofrecerle.",
+"importa": "Buscar trabajo sin compañía cansa, sobre todo después de muchos años en un mismo lugar, y con los meses es fácil perder el orden. Tú puedes sentarte una tarde con quien busca trabajo, aunque no tengas un empleo que ofrecerle.",
 "hoy": "Siéntate hoy con alguien que busca trabajo y ayúdalo a escribir su plan de la semana.",
 "como": "Anoten a cuántos lugares va a postular, qué días y por qué medios. Mientras más concreto, mejor: el lunes, dos postulaciones en un portal; el miércoles, dejar el currículum en tres locales del barrio.",
 "evidencia": {
-"t": "En Sudáfrica, un experimento con jóvenes desempleados comparó a quienes completaron un plan detallado de búsqueda con quienes no lo hicieron. Los que hicieron el plan enviaron 15% más postulaciones, usaron más medios para buscar y la proporción que tenía empleo después fue 26% mayor.",
+"t": "En Sudáfrica, un experimento con jóvenes desempleados comparó a quienes completaron un plan detallado de búsqueda con quienes no lo hicieron. Los que hicieron el plan enviaron 15% más postulaciones y usaron más medios para buscar. Después, la proporción de ellos que tenía empleo fue 26% mayor que la del otro grupo.",
 "limite": "Participaron jóvenes, así que falta saber si funciona igual después de los 50. El plan se hacía en un taller de orientación laboral, no con un familiar o un amigo.",
 "n": "Abel y otros, American Economic Journal: Applied Economics (2019)",
 "u": "https://doi.org/10.1257/app.20170566"

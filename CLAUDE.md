@@ -22,6 +22,7 @@ Si alguna no está disponible, decirlo antes de empezar y seguir al menos las re
   - **El orden es directo:** primero quién, después qué le pasó. No: «De los hombres, lo hizo por eso uno de cada diez». Sí: «Solo uno de cada diez hombres lo hizo por eso».
   - **Las palabras que reemplazan a otra** («los demás», «las segundas», «la otra», «eso») van solo si se sabe al instante a quién nombran. Si no, se escribe el nombre.
   - **La prueba:** se tapa la oración anterior. Si la que queda no se entiende, se corrige.
+  - **«Revisar todo» es leer todo.** Se lee cada página completa, oración por oración, sin un filtro que elija qué leer. `revisar.py` encuentra solo una parte. Si algo quedó sin leer, se dice.
   - **Si la comparación no hace falta, no va.** Antes de arreglar las cifras se prueba a decir solo la idea: «los que tenían voluntarios a cargo morían bastante menos que los demás». La cifra exacta queda en la nota.
   - **Se dice la idea y se termina.** No va una frase final que suene a proverbio o repita lo ya dicho: «Plantar toma unas horas, y la sombra depende de lo que viene después».
 - **Las acciones parten por la idea, no por el estudio.** La primera oración dice por qué sirve lo que se propone. El estudio viene después y la apoya, en una o dos oraciones cortas.
