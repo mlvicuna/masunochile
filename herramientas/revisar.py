@@ -112,8 +112,7 @@ def claridad(s):
 
 
 def otros_textos():
-    """Lo que se lee fuera de los desafíos. No entran el buscador de organizaciones (catastro.js), que trae los textos
-    de su base, ni js/temas y reflexion.js, que son textos antiguos y no se ven en ninguna página."""
+    """Lo que se lee fuera de los desafíos. No entra el buscador de organizaciones (catastro.js), que trae los textos de su base."""
     leer = lambda r: open(os.path.join(RAIZ, r), encoding='utf-8').read()
     cadenas = lambda s: [re.sub(r'\\(.)', lambda m: ' ' if m[1] in 'nt' else m[1], a or b) for a, b in CADENA.findall(s)]
     yield 'js/datos/noticias.js', re.findall(r'"(?:gancho|que|importa)": "((?:[^"\\]|\\.)*)"', leer('js/datos/noticias.js'))
@@ -222,7 +221,7 @@ def main():
             salida += ['    · ' + x for x in tit]
     if not args:
         for r in list(GENERALES) + \
-                 [os.path.relpath(x, RAIZ) for d in ('js/datos', 'js/temas') for x in sorted(glob.glob(os.path.join(RAIZ, d, '*.js')))
+                 [os.path.relpath(x, RAIZ) for x in sorted(glob.glob(os.path.join(RAIZ, 'js/datos', '*.js')))
                   if not x.endswith('catastro.js')]:  # el catastro son nombres propios de clubes
             e = lenguaje(limpio(open(os.path.join(RAIZ, r), encoding='utf-8').read())) + (tarjeta(os.path.join(RAIZ, r)) if r in GENERALES else [])
             errores += len(e)
