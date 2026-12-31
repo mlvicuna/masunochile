@@ -11,6 +11,52 @@
    23 dic 2026: se retiraron las 60 noticias anteriores a este formato; quedan en el historial de git. */
 window.NOTICIAS=[
 {
+"id": "calor-riesgo-desigual",
+"t": "Con 36 grados, no todos corren el mismo riesgo",
+"iso": "2026-12-30",
+"img": "https://images.pexels.com/photos/23369549/pexels-photo-23369549.jpeg?auto=compress&cs=tinysrgb&w=1600",
+"pos": "50% 40%",
+"temas": [
+"clima-extremo",
+"soledad-mayores"
+],
+"gancho": "El calor no derriba nada. Muchas de las muertes que causa parecen un infarto, y pocas veces se relacionan con la temperatura.",
+"que": "Santiago espera hasta 36 grados este jueves 31, con alerta por calor en toda la región. Cuesta ver el calor como un peligro, porque muchas de las muertes que causa parecen un infarto. En tres semanas de enero de 2017 murieron en Chile más de 500 personas por sobre lo esperado. El terremoto de 2010 dejó una cifra de muertes parecida.",
+"fuente": [
+{
+"n": "La Tercera, «Se esperan hasta 36°C para Año Nuevo: Senapred declara alerta amarilla para la Región Metropolitana por calor intenso» (noticia)",
+"u": "https://www.latercera.com/nacional/noticia/se-esperan-hasta-36c-para-ano-nuevo-senapred-declara-alerta-amarilla-para-la-region-metropolitana-por-calor-intenso/"
+},
+{
+"n": "Universidad Católica, muertes por calor (584 en 2017)",
+"u": "https://politicaspublicas.uc.cl/noticia/estudio-uc-revela-que-mas-de-580-muertes-en-un-solo-mes-son-atribuibles-a-olas-de-calor/"
+},
+{
+"n": "Memoria Chilena, terremoto de 2010 (521 fallecidos)",
+"u": "https://www.memoriachilena.gob.cl/602/w3-article-93853.html"
+},
+{
+"n": "The Lancet, calor y salud",
+"u": "https://fenix.igot.ulisboa.pt/downloadFile/2533403639414819/Ebi%20et%20al_2021.pdf"
+}
+],
+"importa": "Para enfriarse, el cuerpo hace trabajar más al corazón. Por eso necesita descansar del calor, y no todas las personas pueden hacerlo. Algunas viven en casas que no refrescan de noche, y otras no pueden salir sin ayuda. Este jueves, pasa a ver a alguien que esté en una casa calurosa. Si tu casa es más fresca, llévalo contigo hasta que baje el calor. Si está confundido o muy somnoliento, llama al 131.",
+"puente": "Aquí puedes ver a quiénes golpea más el calor y cómo abrir un lugar fresco con tus vecinos.",
+"mujeres": false,
+"acciones": [
+1,
+2
+],
+"entrada": [
+"En tres semanas de enero de 2017, el calor se asoció a más de 500 muertes en Chile. El terremoto de 2010 dejó una cifra parecida.",
+"Este jueves Santiago espera hasta 36 grados. Cuánto sufre cada persona cambia según su casa, la sombra de su calle y quién esté cerca."
+],
+"destacado": {
+"dato": "En un mismo verano de Santiago, las casas de hormigón llegaron a 30 grados por dentro. Las casas de tabique llegaron a casi 33.",
+"fuente": "La Tercera (2018), con mediciones del Ministerio de Vivienda y Urbanismo en el verano de 2017: 30,2 °C y 32,9 °C."
+}
+},
+{
 "id": "el-dia-despues",
 "t": "¿Tu hijo habría terminado el colegio sin ti?",
 "iso": "2026-12-29",
