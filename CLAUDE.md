@@ -4,7 +4,7 @@
 Antes de escribir o cambiar cualquier texto del sitio, cargar estas cuatro skills y seguirlas:
 1. **minga-tono**: la voz.
 2. **minga-foco**: el ángulo, qué puede hacer cada persona.
-3. **minga-redaccion**: cómo se cuentan los datos, con una tesis y en prosa.
+3. **minga-redaccion**: cómo se cuentan los datos, con una tesis y en prosa. La versión que vale es la de este repositorio, `.claude/skills/minga-redaccion/SKILL.md`. Si también aparece la del plugin, es más antigua: no se usa. Los cambios a esta skill se hacen en ese archivo.
 4. **minga-desarrollar-desafio**: la estructura de cada página.
 
 Si alguna no está disponible, decirlo antes de empezar y seguir al menos las reglas de más abajo. Si una skill y este archivo se contradicen, vale la regla más estricta y se avisa.
