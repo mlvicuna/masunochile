@@ -603,7 +603,7 @@ window.NOTICIAS=[
 "edadismo"
 ],
 "gancho": "La mayoría valora la experiencia de los mayores de 50, pero pocos ven que se los contrate.",
-"que": "Una carta publicada en La Tercera muestra que valorar la experiencia no siempre significa contratar a quien la tiene. En el estudio Chile No Sabe 2026, el 88,3% de las personas encuestadas reconoce el aporte de quienes tienen 50 años o más. Pero solo el 28,8% dice que es frecuente ver que se los contrate. Quien busca trabajo a esa edad puede quedar fuera antes de la primera entrevista.",
+"que": "Una carta publicada en La Tercera muestra que valorar la experiencia no siempre significa contratar a quien la tiene. En el estudio Chile No Sabe 2026, el 88,3% de las personas encuestadas reconoce el aporte de quienes tienen 50 años o más. Pero son pocas las que creen que se los contrata con frecuencia. Quien busca trabajo a esa edad puede quedar fuera antes de la primera entrevista.",
 "fuente": {
 "n": "La Tercera, «El desempleo también tiene edad» (carta)",
 "u": "https://www.latercera.com/cartas-al-director/noticia/el-desempleo-tambien-tiene-edad/"
