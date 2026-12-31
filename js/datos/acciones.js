@@ -77,7 +77,7 @@ window.ACCIONES = [
   "n": 2,
   "donde": "Con tus vecinos o tus compañeros de trabajo",
   "t": "Armar un taller digital para personas mayores en la junta de vecinos o en tu trabajo",
-  "r": "Un taller en un lugar conocido llega a quienes no se inscribirían en un curso. Y suma compañía, porque las actividades en grupo también reducen la soledad.",
+  "r": "Un taller en un lugar conocido llega a quienes no se inscribirían en un curso. Y suma compañía: los grupos de apoyo guiados también reducen algo la soledad.",
   "url": "desafio/brecha-digital.html#hacer-2"
  },
  {
@@ -301,7 +301,7 @@ window.ACCIONES = [
   "n": 3,
   "donde": "Con tu trabajo, tu junta de vecinos o tu comunidad",
   "t": "Organizar con tu trabajo o tu comunidad un programa de tutores de lectura",
-  "r": "Un programa de tutores resulta mejor cuando los encuentros son frecuentes y alguien lo coordina. En Irlanda del Norte, una sesión a la semana con voluntarios de empresas no cambió nada.",
+  "r": "Un programa de tutores resulta mejor cuando los encuentros son frecuentes y alguien lo coordina. En Irlanda del Norte, una sesión a la semana con voluntarios de empresas no mejoró la lectura.",
   "url": "desafio/leer-comprender.html#hacer-3"
  },
  {
@@ -453,7 +453,7 @@ window.ACCIONES = [
   "n": 1,
   "donde": "Con alguien cercano, desde su próximo control",
   "t": "Acompañar a alguien en su tratamiento",
-  "r": "La ayuda práctica es la forma de apoyo que más se relaciona con seguir bien un tratamiento. Además, dos personas juntas recuerdan mejor lo que dijo el médico.",
+  "r": "La ayuda práctica es la forma de apoyo que más se relaciona con seguir bien un tratamiento. Además, dos personas juntas recuerdan mejor lo que se dijo en la consulta.",
   "url": "desafio/enfermedades-graves.html#hacer-1"
  },
  {
@@ -493,7 +493,7 @@ window.ACCIONES = [
   "n": 3,
   "donde": "Con el colegio más cercano, durante un año escolar y su verano",
   "t": "Proponer un huerto en el colegio del barrio",
-  "r": "Cuando los niños plantan verduras y aprenden a cocinarlas, comen un poco más de ellas. Así ocurrió en 16 escuelas de Texas que tuvieron huerto y clases de cocina durante un año. El peso de los niños no cambió.",
+  "r": "Cuando los niños plantan verduras y aprenden a cocinarlas, comen un poco más de ellas. Así ocurrió en ocho escuelas de Texas que tuvieron huerto y clases de cocina durante un año. El peso de los niños no cambió.",
   "url": "desafio/alimentacion.html#hacer-3"
  },
  {
@@ -581,7 +581,7 @@ window.ACCIONES = [
   "n": 2,
   "donde": "Cuando necesites contratar a alguien",
   "t": "Contratar a personas migrantes con contrato",
-  "r": "Un contrato da, desde el primer mes, cobertura de salud, cotizaciones para la pensión, seguro de cesantía y protección si hay un accidente.",
+  "r": "Un contrato da cobertura de salud, cotizaciones para la pensión, seguro de cesantía y protección si hay un accidente.",
   "url": "desafio/migrantes.html#hacer-2"
  },
  {
@@ -869,7 +869,7 @@ window.ACCIONES = [
   "n": 3,
   "donde": "En la compañía de tu comuna, por varios años",
   "t": "Sumarte a bomberos",
-  "r": "Los bomberos de Chile son voluntarios. Cuando alguien queda atrapado en un choque o se incendia una casa, llegan vecinos que se prepararon para eso. La mayor parte del trabajo no es frente al fuego: hacen muchos más rescates que incendios.",
+  "r": "Los bomberos de Chile son voluntarios. Cuando alguien queda atrapado en un choque o se incendia una casa, llegan vecinos que se prepararon para eso. La mayor parte del trabajo no es frente al fuego.",
   "url": "desafio/incendios.html#hacer-3"
  },
  {
