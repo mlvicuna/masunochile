@@ -5,7 +5,7 @@ window.ACCIONES = [
   "n": 1,
   "donde": "Una vez a la semana, el mismo día",
   "t": "Llamar cada semana a una persona mayor que vive sola",
-  "r": "En Texas, jóvenes sin formación clínica llamaron varias veces por semana a personas que casi no salían de su casa. Después de un mes, ellas se sentían menos solas que quienes no recibieron llamadas.",
+  "r": "Para acompañar a alguien por teléfono no hace falta ser profesional de la salud. En Texas, jóvenes sin formación clínica llamaron varias veces por semana a personas que casi no salían de su casa.",
   "url": "desafio/soledad.html#hacer-1"
  },
  {
@@ -37,7 +37,7 @@ window.ACCIONES = [
   "n": 2,
   "donde": "Dos veces a la semana, durante varios meses",
   "t": "Participar como voluntario en un programa que reúne a jóvenes y personas mayores",
-  "r": "En Renca, Paine y Melipilla se preguntó a 68 voluntarios qué pensaban de la vejez, antes y después de acompañar por teléfono a personas mayores. En 50 de ellos bajaron las ideas negativas sobre la salud en esa etapa.",
+  "r": "Acompañar a una persona mayor puede cambiar lo que un joven piensa de la vejez. En Renca, Paine y Melipilla, 68 voluntarios lo hicieron por teléfono. En 50 de ellos bajaron las ideas negativas sobre la salud en esa etapa.",
   "url": "desafio/edadismo.html#hacer-2"
  },
  {
@@ -45,7 +45,7 @@ window.ACCIONES = [
   "n": 3,
   "donde": "En un colegio o en tu barrio, durante un año",
   "t": "Organizar un programa que reúna a jóvenes y personas mayores",
-  "r": "En escuelas públicas de Baltimore, en Estados Unidos, personas mayores ayudaban a leer a los niños. Los de tercero básico leyeron mejor que los de otras escuelas, y los envíos a inspectoría por mala conducta bajaron cerca de la mitad.",
+  "r": "Cuando una persona mayor ayuda a un niño a leer, puede hacerles bien a los dos. En escuelas públicas de Baltimore, los niños de tercero básico con estos tutores leyeron mejor que los de otras escuelas.",
   "url": "desafio/edadismo.html#hacer-3"
  },
  {
@@ -141,7 +141,7 @@ window.ACCIONES = [
   "n": 2,
   "donde": "En el colegio o el jardín de tus hijos",
   "t": "Proponer en el colegio o el jardín un taller de varias sesiones para apoderados sobre el uso de pantallas en la familia",
-  "r": "En más de doscientos estudios, los programas para reducir las pantallas mostraron un efecto pequeño. El efecto crece cuando las familias fijan metas, planifican y revisan cómo les fue. Eso toma varias sesiones, y no cabe en una charla.",
+  "r": "Una sola charla no alcanza para cambiar cómo se usan las pantallas en una casa. Ayuda más que las familias fijen metas, planifiquen y revisen cómo les fue, y eso toma varias sesiones.",
   "url": "desafio/pantallas.html#hacer-2"
  },
  {
@@ -197,7 +197,7 @@ window.ACCIONES = [
   "n": 3,
   "donde": "Con regularidad, durante al menos un año",
   "t": "Ser mentor o tutor de un joven que no tiene a un adulto cerca",
-  "r": "Una revisión de 46 estudios encontró que los jóvenes en riesgo que tuvieron un mentor cometieron menos delitos, fueron menos agresivos y consumieron menos drogas. La diferencia es modesta.",
+  "r": "Un adulto de confianza puede alejar a un joven del delito y de las drogas. En 46 estudios, los jóvenes en riesgo que tuvieron un mentor cometieron menos delitos, fueron menos agresivos y consumieron menos drogas. La diferencia es modesta.",
   "url": "desafio/riesgos-adolescencia.html#hacer-3"
  },
  {
@@ -221,7 +221,7 @@ window.ACCIONES = [
   "n": 1,
   "donde": "Una mañana, con un curso de tercero o cuarto medio",
   "t": "Contarles tu trabajo a estudiantes de un liceo",
-  "r": "En liceos técnicos de Chile, entregar solo información no cambió lo que hicieron los estudiantes. Sumarle cuatro conversaciones de una hora con orientadores capacitados aumentó en siete puntos la entrada a la educación superior.",
+  "r": "Para decidir qué hacer después del liceo, la información sola no siempre basta. También sirve conversarla.",
   "url": "desafio/proyecto-de-vida.html#hacer-1"
  },
  {
@@ -229,7 +229,7 @@ window.ACCIONES = [
   "n": 2,
   "donde": "Una vez al mes o más, durante al menos un año",
   "t": "Ser mentor de un joven durante al menos un año",
-  "r": "Setenta evaluaciones, con más de 25 mil jóvenes, encontraron que tener un mentor mejora un poco la escuela, la conducta y el ánimo. El efecto es más del doble cuando el mentor ayuda con metas concretas, como preparar una postulación.",
+  "r": "Un mentor ayuda más cuando acompaña una meta concreta, como preparar una postulación. En setenta evaluaciones, a los jóvenes con mentor les fue un poco mejor en el colegio, la conducta y el ánimo.",
   "url": "desafio/proyecto-de-vida.html#hacer-2"
  },
  {
@@ -237,7 +237,7 @@ window.ACCIONES = [
   "n": 3,
   "donde": "En tu trabajo, durante tres meses a un año",
   "t": "Recibir aprendices en tu trabajo y enseñarles el oficio",
-  "r": "En Colombia, unos jóvenes tuvieron tres meses de clases y tres de práctica en una empresa. Los ingresos de las mujeres que participaron aumentaron en casi una quinta parte.",
+  "r": "Aprender un oficio en una empresa puede mejorar los ingresos de un joven por muchos años. En Colombia, unos jóvenes tuvieron tres meses de clases y tres de práctica.",
   "url": "desafio/proyecto-de-vida.html#hacer-3"
  },
  {
@@ -253,7 +253,7 @@ window.ACCIONES = [
   "n": 2,
   "donde": "Con otros apoderados, durante un año escolar",
   "t": "Proponer en el colegio un programa contra el acoso escolar que enseñe a los testigos a defender",
-  "r": "En 100 evaluaciones, hubo cerca de 20% menos estudiantes que agreden en los colegios con un programa que en los demás. Y cuando se enseña a los testigos a intervenir, defienden más a sus compañeros.",
+  "r": "El acoso escolar se puede prevenir, y los compañeros que miran pueden ayudar. En 100 evaluaciones, hubo cerca de 20% menos estudiantes que agreden en los colegios con un programa que en los demás.",
   "url": "desafio/violencia-colegios.html#hacer-2"
  },
  {
@@ -269,7 +269,7 @@ window.ACCIONES = [
   "n": 2,
   "donde": "Con un joven que conozcas, durante unas semanas",
   "t": "Ayudar a un joven que quedó sin colegio a encontrar otro, y acompañar el trámite",
-  "r": "En Estados Unidos, un grupo de familias recibió ayuda para llenar el formulario con que se pide apoyo para estudiar. Más hijos de esas familias llegaron a la educación superior. A las que solo recibieron información no les cambió nada.",
+  "r": "Explicar un trámite no siempre basta. A veces hay que hacerlo juntos. En Estados Unidos, más jóvenes llegaron a la educación superior cuando alguien ayudó a su familia a llenar el formulario de apoyo para estudiar.",
   "url": "desafio/convivencia-escolar.html#hacer-2"
  },
  {
@@ -277,7 +277,7 @@ window.ACCIONES = [
   "n": 3,
   "donde": "Una hora a la semana, durante al menos tres meses",
   "t": "Hacer tutorías a niños con regularidad, por tu cuenta o con un grupo de tu trabajo",
-  "r": "Al reunir 89 experimentos se vio que las tutorías mejoran la lectura y la matemática, sobre todo en los primeros cursos. Los voluntarios también logran avances en lectura.",
+  "r": "Las tutorías sirven, también cuando quien enseña es un voluntario. En 89 experimentos mejoraron la lectura y la matemática de los niños, sobre todo en los primeros cursos. Con tutores voluntarios se han visto avances en lectura.",
   "url": "desafio/convivencia-escolar.html#hacer-3"
  },
  {
@@ -285,7 +285,7 @@ window.ACCIONES = [
   "n": 1,
   "donde": "En tu casa, cada día",
   "t": "Leerles a tus hijos en voz alta cada día, conversando sobre el cuento",
-  "r": "En 19 ensayos con niños de uno a seis años, enseñar a los padres a compartir libros mejoró el lenguaje de sus hijos. Dio lo mismo cuánto habían estudiado esos padres. Lo que sí importó fue que les leyeran seguido.",
+  "r": "Leerle seguido a un niño ayuda a su lenguaje, hayas estudiado mucho o poco. Así lo muestran 19 ensayos en que padres de niños de uno a seis años aprendieron a compartir libros con sus hijos.",
   "url": "desafio/leer-comprender.html#hacer-1"
  },
  {
@@ -293,7 +293,7 @@ window.ACCIONES = [
   "n": 2,
   "donde": "Dos o más veces a la semana, durante todo el año escolar",
   "t": "Ser tutor de lectura voluntario cada semana",
-  "r": "En Chile, 85 escuelas participaron en un ensayo con universitarios voluntarios. Las tutorías duraron tres meses.",
+  "r": "Una tutoría de pocos meses puede notarse años después. En Chile, universitarios voluntarios fueron tutores durante tres meses en un grupo de escuelas.",
   "url": "desafio/leer-comprender.html#hacer-2"
  },
  {
@@ -301,7 +301,7 @@ window.ACCIONES = [
   "n": 3,
   "donde": "Con tu trabajo, tu junta de vecinos o tu comunidad",
   "t": "Organizar con tu trabajo o tu comunidad un programa de tutores de lectura",
-  "r": "En Irlanda del Norte, voluntarios de empresas leían con niños una vez a la semana y no hubo cambios. Cuando fueron dos veces, los niños leyeron con más fluidez, aunque sin comprender mejor.",
+  "r": "Un programa de tutores resulta mejor cuando los encuentros son frecuentes y alguien lo coordina. En Irlanda del Norte, una sesión a la semana con voluntarios de empresas no cambió nada.",
   "url": "desafio/leer-comprender.html#hacer-3"
  },
  {
@@ -309,7 +309,7 @@ window.ACCIONES = [
   "n": 1,
   "donde": "Con un compañero de trabajo o un vecino",
   "t": "Animar a un compañero o un vecino a inscribirse en un programa para terminar el colegio, y acompañarlo en el trámite",
-  "r": "En Estados Unidos, ayudar a una familia a llenar el formulario de ayuda para estudiar hizo que más jóvenes llegaran a la educación superior. A quienes solo recibieron la información no les cambió nada.",
+  "r": "Acompañar a alguien en el trámite puede ayudar más que darle el dato. En Estados Unidos, más jóvenes llegaron a la educación superior cuando alguien ayudó a su familia a llenar el formulario de ayuda para estudiar.",
   "url": "desafio/nivelacion.html#hacer-1"
  },
  {
@@ -317,7 +317,7 @@ window.ACCIONES = [
   "n": 2,
   "donde": "En tu lugar de trabajo",
   "t": "Proponer en tu trabajo horarios flexibles para quienes estudian para terminar el colegio",
-  "r": "En Europa, cuatro de cada diez adultos que querían estudiar y no pudieron dijeron que no les calzaban los horarios. El tiempo tiene que ser suficiente. En Finlandia, los permisos largos para estudiar aumentaron el nivel de estudios.",
+  "r": "A muchos adultos los horarios no les permiten estudiar. En Europa, cuatro de cada diez adultos que querían estudiar y no pudieron dieron esa razón. El tiempo tiene que ser suficiente.",
   "url": "desafio/nivelacion.html#hacer-2"
  },
  {
@@ -333,7 +333,7 @@ window.ACCIONES = [
   "n": 2,
   "donde": "Unas horas, en línea o en tu trabajo",
   "t": "Hacer un curso de primeros auxilios en salud mental, que enseña a reconocer cuándo alguien lo está pasando mal y cómo ayudarlo a buscar apoyo",
-  "r": "El curso internacional de primeros auxilios en salud mental se ha probado en dieciocho ensayos, con casi seis mil personas. Quienes lo hacen saben más, se sienten más seguros y ayudan algo más que antes, hasta seis meses después.",
+  "r": "También se puede aprender a ayudar en una crisis de salud mental. Quienes toman el curso internacional de primeros auxilios en salud mental saben más, se sienten más seguros y ayudan algo más que antes.",
   "url": "desafio/estigma.html#hacer-2"
  },
  {
@@ -365,7 +365,7 @@ window.ACCIONES = [
   "n": 1,
   "donde": "En tu familia, durante algunas semanas",
   "t": "Aprender cómo acercar a un familiar a un tratamiento, con un método para familias como CRAFT",
-  "r": "En los estudios reunidos en 2010, cerca de dos tercios de quienes rechazaban tratarse aceptaron después de unas pocas sesiones con su familia. En los estudios de Europa aceptó cerca de un tercio de quienes no querían tratarse.",
+  "r": "Una persona que rechaza tratarse puede cambiar de opinión, y su familia puede ayudar a que ocurra. En estudios reunidos en 2010, cerca de dos tercios de esas personas aceptaron después de que un familiar tuvo unas pocas sesiones.",
   "url": "desafio/adicciones.html#hacer-1"
  },
  {
@@ -389,7 +389,7 @@ window.ACCIONES = [
   "n": 1,
   "donde": "En tu familia, una tarde tranquila",
   "t": "Conversar con un familiar mayor sobre lo que quiere para el final de su vida",
-  "r": "En un hospital de Australia, un equipo preparado ofreció esta conversación a personas de 80 años o más. Algunas murieron durante el estudio. Si habían tenido la conversación, sus deseos se respetaron en casi nueve de cada diez casos.",
+  "r": "Si una persona ya dijo lo que quiere, su familia puede cumplirlo sin tener que adivinar. En Australia se siguió a pacientes de 80 años o más.",
   "url": "desafio/duelo.html#hacer-1"
  },
  {
@@ -445,7 +445,7 @@ window.ACCIONES = [
   "n": 3,
   "donde": "Un par de horas a la semana, durante un año",
   "t": "Ser voluntario de acompañamiento y juego con niños hospitalizados",
-  "r": "En un ensayo con niños en cuidados intensivos, media hora de cuento bajó el dolor más que media hora de adivinanzas con la misma persona. El juego y los payasos de hospital también alivian el miedo.",
+  "r": "Un cuento puede aliviar el dolor de un niño hospitalizado. En cuidados intensivos, media hora de cuento bajó el dolor más que media hora de adivinanzas con la misma persona. El juego y los payasos de hospital también alivian el miedo.",
   "url": "desafio/ninos-hospitalizados.html#hacer-3"
  },
  {
@@ -461,7 +461,7 @@ window.ACCIONES = [
   "n": 2,
   "donde": "En tu trabajo, mientras dure el tratamiento",
   "t": "Hacer posible el tratamiento en tu trabajo",
-  "r": "En Nueva York, las mujeres con cáncer de mama que sentían que su empleador les facilitaba el tratamiento conservaron su trabajo más a menudo.",
+  "r": "Seguir trabajando durante un tratamiento es más fácil cuando la jefatura y los compañeros se adaptan. En Nueva York, las mujeres con cáncer de mama que sentían esa ayuda de su empleador conservaron su trabajo más a menudo.",
   "url": "desafio/enfermedades-graves.html#hacer-2"
  },
  {
@@ -477,7 +477,7 @@ window.ACCIONES = [
   "n": 1,
   "donde": "Una o dos veces a la semana, cerca de tu casa o de tu trabajo",
   "t": "Sumarte a un grupo de caminata en tu barrio o tu trabajo",
-  "r": "Al reunir 42 estudios, quienes entraron a un grupo de caminata terminaron con la presión más baja, menos síntomas de depresión y más resistencia. Y tu presencia les sirve a los demás, porque el grupo existe mientras alguien llegue.",
+  "r": "Caminar en grupo te hace bien a ti, y tu presencia ayuda a que el grupo siga. En 42 estudios, quienes se sumaron a uno terminaron con la presión más baja, menos síntomas de depresión y más resistencia.",
   "url": "desafio/alimentacion.html#hacer-1"
  },
  {
@@ -493,7 +493,7 @@ window.ACCIONES = [
   "n": 3,
   "donde": "Con el colegio más cercano, durante un año escolar y su verano",
   "t": "Proponer un huerto en el colegio del barrio",
-  "r": "En 16 escuelas de Texas, los niños que tuvieron huerto y clases de cocina durante un año comieron más verduras que los niños sin huerto. El aumento fue modesto, y su peso no cambió.",
+  "r": "Cuando los niños plantan verduras y aprenden a cocinarlas, comen un poco más de ellas. Así ocurrió en 16 escuelas de Texas que tuvieron huerto y clases de cocina durante un año. El peso de los niños no cambió.",
   "url": "desafio/alimentacion.html#hacer-3"
  },
  {
@@ -525,7 +525,7 @@ window.ACCIONES = [
   "n": 1,
   "donde": "En una fila, una tienda o una mesa donde estés",
   "t": "Intervenir con calma cuando tratan mal a alguien por cómo se ve o de dónde viene, y acercarse a esa persona",
-  "r": "Una revisión de estudios encontró que, cuando a alguien le hacen ver que actuó con prejuicio, después actúa con menos prejuicio. Intervenir también ayuda a la persona discriminada.",
+  "r": "Decir algo con calma puede cambiar a quien trató mal y aliviar a quien recibió el maltrato. Cuando a alguien le hacen ver que actuó con prejuicio, después actúa con menos prejuicio, según una revisión de estudios.",
   "url": "desafio/cohesion.html#hacer-1"
  },
  {
@@ -533,7 +533,7 @@ window.ACCIONES = [
   "n": 2,
   "donde": "Una vez a la semana, en un grupo que ya existe",
   "t": "Participar en una actividad con personas distintas a ti",
-  "r": "Una revisión de 515 estudios encontró que, cuando personas de grupos distintos se conocen, por lo general hay menos prejuicios. En India se repartió al azar a hombres de distintas castas en equipos de críquet.",
+  "r": "Cuesta más tener prejuicios sobre alguien a quien uno conoce. En 515 estudios se vio que los prejuicios suelen bajar cuando se conocen personas de grupos distintos.",
   "url": "desafio/cohesion.html#hacer-2"
  },
  {
@@ -565,7 +565,7 @@ window.ACCIONES = [
   "n": 3,
   "donde": "Con dos o tres vecinos, unas horas al mes",
   "t": "Recuperar y cuidar con tus vecinos un espacio común",
-  "r": "En Filadelfia limpiaron y plantaron sitios abandonados elegidos al azar, y quienes vivían cerca se sintieron más seguros. En Andacollo, dos vecinas transformaron un basural en una plaza con juegos y un mirador.",
+  "r": "Un sitio abandonado que se limpia y se planta cambia cómo se siente el barrio. En Filadelfia lo hicieron en lugares elegidos al azar, y quienes vivían cerca se sintieron más seguros.",
   "url": "desafio/convivencia.html#hacer-3"
  },
  {
@@ -573,7 +573,7 @@ window.ACCIONES = [
   "n": 1,
   "donde": "Un par de horas a la semana, durante unos tres meses",
   "t": "Enseñar español como voluntario a personas migrantes",
-  "r": "En un curso de inglés de Massachusetts había más interesados que cupos, y se hizo un sorteo. Quienes entraron aumentaron sus ingresos en 56% y participaron más en las elecciones. Era un programa formal.",
+  "r": "Aprender el idioma puede ayudar a conseguir un mejor trabajo y a participar. En Massachusetts se sortearon los cupos de un curso de inglés. Quienes entraron aumentaron sus ingresos en 56% y participaron más en las elecciones.",
   "url": "desafio/migrantes.html#hacer-1"
  },
  {
@@ -589,7 +589,7 @@ window.ACCIONES = [
   "n": 1,
   "donde": "En tu casa, diez minutos al día",
   "t": "Conocer más de su cultura: su historia, sus fiestas y algunas palabras de su lengua",
-  "r": "A personas mapuche del sur se les preguntó qué es lo más importante para mantener su cultura. Las dos respuestas más repetidas fueron conocer la historia de su pueblo y hablar la lengua.",
+  "r": "Interesarse por la historia y la lengua de un pueblo está al alcance de cualquiera. Son las dos cosas que más nombran las personas mapuche del sur cuando se les pregunta qué importa más para mantener su cultura.",
   "url": "desafio/indigenas.html#hacer-1"
  },
  {
@@ -613,7 +613,7 @@ window.ACCIONES = [
   "n": 1,
   "donde": "En tu tiempo libre, una vez a la semana o al mes",
   "t": "Participar en actividades inclusivas junto a personas con discapacidad",
-  "r": "Una revisión de doce estudios en colegios encontró que conocer en persona a alguien con discapacidad mejora la actitud de los niños. Verlo en un video no mostró cambios.",
+  "r": "Conocer en persona a alguien con discapacidad mejora la actitud de los niños. Verlo en un video no tuvo ese efecto, según doce estudios en colegios. Quienes tienen discapacidad también suelen estar mejor cuando participan.",
   "url": "desafio/discapacidad.html#hacer-1"
  },
  {
@@ -629,7 +629,7 @@ window.ACCIONES = [
   "n": 1,
   "donde": "En tu trabajo, desde esta semana",
   "t": "Hacer en tu trabajo los ajustes que necesita una persona neurodivergente",
-  "r": "Según una revisión de diez estudios, los ajustes se relacionan con mantenerse en el trabajo y estar más satisfecho en él. Esa relación se nota más cuando los ajustes se acuerdan con cada persona.",
+  "r": "Un ajuste acordado con la persona puede ayudarla a seguir en el trabajo y a estar más satisfecha. Una revisión de diez estudios encontró esa relación. Y muchos ajustes son gratis.",
   "url": "desafio/neurodivergencias.html#hacer-1"
  },
  {
@@ -637,7 +637,7 @@ window.ACCIONES = [
   "n": 2,
   "donde": "Con otros apoderados y el colegio, durante un semestre",
   "t": "Proponer en el colegio un programa en que los compañeros apoyan a estudiantes autistas",
-  "r": "En 30 colegios de Estados Unidos, un adulto preparó a tres compañeros de cada niño autista. Los compañeros aprendieron a invitar, conversar y jugar con quien se queda aparte.",
+  "r": "Un niño autista pasa menos recreos solo cuando sus compañeros saben cómo invitarlo. En 30 colegios de Estados Unidos, un adulto preparó a tres compañeros de cada niño para invitar, conversar y jugar.",
   "url": "desafio/neurodivergencias.html#hacer-2"
  },
  {
@@ -677,7 +677,7 @@ window.ACCIONES = [
   "n": 1,
   "donde": "Con alguien que conozcas, una vez a la semana",
   "t": "Acompañar a alguien que busca trabajo con tus contactos y tu apoyo",
-  "r": "En una encuesta de 2026, más de una de cada cuatro personas había conseguido su empleo por conexiones personales o recomendaciones.",
+  "r": "Muchos trabajos se consiguen porque alguien avisó o recomendó. Más de una de cada cuatro personas encontró así su empleo, según una encuesta de 2026. El ánimo también cuenta.",
   "url": "desafio/empleo.html#hacer-1"
  },
  {
@@ -685,7 +685,7 @@ window.ACCIONES = [
   "n": 2,
   "donde": "Algunas horas al mes, en un programa que ya funciona",
   "t": "Ser voluntario en un programa de capacitación para adultos",
-  "r": "Una evaluación de la Universidad Católica comparó a egresados de los cursos de oficio de Infocap con personas parecidas que no los habían hecho. Los egresados tenían trabajo y cotizaban con más frecuencia, con diferencias según el oficio.",
+  "r": "Un curso de oficio puede acercar a un adulto a un trabajo formal. Los egresados de Infocap tenían trabajo y cotizaban con más frecuencia que personas parecidas que no hicieron los cursos. La diferencia dependía del oficio.",
   "url": "desafio/empleo.html#hacer-2"
  },
  {
@@ -701,7 +701,7 @@ window.ACCIONES = [
   "n": 1,
   "donde": "Con tus vecinos, una vez al mes",
   "t": "Promover en tu barrio que los vecinos les compren a los emprendedores del sector",
-  "r": "En Ghana se repartieron pedidos por sorteo entre pequeños talleres de costura. Las dueñas produjeron más y ganaron más. A los dueños hombres no les cambió el resultado.",
+  "r": "A muchos negocios pequeños les faltan clientes, y un vecino puede ser uno. En Ghana se repartieron pedidos por sorteo entre pequeños talleres de costura. Las dueñas produjeron más y ganaron más.",
   "url": "desafio/emprendedores.html#hacer-1"
  },
  {
@@ -709,7 +709,7 @@ window.ACCIONES = [
   "n": 2,
   "donde": "Con una persona de tu barrio, lo que dure el curso",
   "t": "Acompañar a un emprendedor de tu barrio a inscribirse en un curso de gestión de negocios",
-  "r": "En India, dos días de asesoría aumentaron la actividad de los negocios solo entre las mujeres que asistieron con una amiga.",
+  "r": "Ir a un curso con alguien conocido ayuda a aprovecharlo. En India, dos días de asesoría aumentaron la actividad de los negocios solo entre las mujeres que asistieron con una amiga.",
   "url": "desafio/emprendedores.html#hacer-2"
  },
  {
@@ -725,7 +725,7 @@ window.ACCIONES = [
   "n": 1,
   "donde": "En tu trabajo, el mismo día en que lo veas",
   "t": "Apoyar a quien es maltratado en tu trabajo y no quedarte callado",
-  "r": "En los equipos donde más gente defendía al afectado, el acoso se asociaba menos con perder las ganas de trabajar. Donde más gente miraba sin hacer nada, esa relación era más fuerte.",
+  "r": "Cuando los compañeros defienden a alguien, el maltrato parece hacerle menos daño. En los equipos donde más gente lo hacía, el acoso se asociaba menos con perder las ganas de trabajar. Y defender no parece aumentar el riesgo propio.",
   "url": "desafio/buen-trato.html#hacer-1"
  },
  {
@@ -741,7 +741,7 @@ window.ACCIONES = [
   "n": 3,
   "donde": "Con tu equipo, durante unos seis meses",
   "t": "Proponer en tu trabajo un programa de buen trato para los equipos",
-  "r": "En servicios de salud de Canadá, ocho equipos acordaron cómo querían tratarse y lo trabajaron durante seis meses. Terminaron con más respeto entre compañeros y menos ausencias que otros 33 que no lo hicieron.",
+  "r": "El buen trato en un equipo se puede acordar y practicar. En servicios de salud de Canadá, ocho equipos lo hicieron durante seis meses. Terminaron con más respeto entre compañeros y menos ausencias que otros 33 que no lo hicieron.",
   "url": "desafio/buen-trato.html#hacer-3"
  },
  {
@@ -781,7 +781,7 @@ window.ACCIONES = [
   "n": 2,
   "donde": "Una vez a la semana o cada quince días, con un equipo",
   "t": "Ser voluntario en un programa que acompaña a personas en situación de calle en salud, trámites o vivienda",
-  "r": "Una revisión de 56 estudios encontró que las personas con un apoyo cercano y frecuente pasaron menos días en la calle. Ese apoyo lo daban equipos profesionales, y por eso lo mejor es sumarse a uno.",
+  "r": "A una persona que vive en la calle le sirve que la acompañen seguido. Con un apoyo cercano y frecuente, las personas pasaron menos días en la calle, según una revisión de 56 estudios.",
   "url": "desafio/calle-vivienda.html#hacer-2"
  },
  {
@@ -789,7 +789,7 @@ window.ACCIONES = [
   "n": 3,
   "donde": "En tu empresa, tu taller o tu negocio",
   "t": "Dar trabajo a quien está saliendo de la calle, a través de un programa que lo acompaña",
-  "r": "Un estudio de Canadá probó un apoyo para encontrar empleo. Participaron personas que recién tenían casa y vivían con un problema de salud mental. Un tercio de quienes recibieron el apoyo encontró trabajo.",
+  "r": "Quien acaba de conseguir una casa también necesita un ingreso, y buscar trabajo sin ayuda es difícil. En Canadá se probó un apoyo con personas que recién tenían casa y vivían con un problema de salud mental.",
   "url": "desafio/calle-vivienda.html#hacer-3"
  },
  {
@@ -805,7 +805,7 @@ window.ACCIONES = [
   "n": 2,
   "donde": "Unas horas a la semana, durante varios meses",
   "t": "Ser voluntario en una organización que acompaña a víctimas",
-  "r": "En Melbourne, unas madres sin formación profesional se prepararon cinco días y tuvieron el apoyo de un equipo. Acompañaron hasta por un año a otras madres que vivían violencia o estaban en riesgo.",
+  "r": "Con preparación y un equipo detrás, una persona voluntaria puede acompañar a alguien que vive violencia. En Melbourne, unas madres sin formación profesional se prepararon cinco días.",
   "url": "desafio/violencia.html#hacer-2"
  },
  {
@@ -829,7 +829,7 @@ window.ACCIONES = [
   "n": 3,
   "donde": "En tu empresa, tu local o tu taller",
   "t": "Dar trabajo a quien salió de la cárcel, a través de un programa que lo acompaña",
-  "r": "En un piloto chileno, un grupo de mujeres recibió capacitación, ayuda para trabajar y seguimiento al salir. A los dos años, el 13,1% de ellas tenía una nueva condena.",
+  "r": "Un trabajo con acompañamiento puede ayudar a que una persona no vuelva a ser condenada. En un piloto chileno, un grupo de mujeres recibió capacitación, ayuda para trabajar y seguimiento al salir.",
   "url": "desafio/reinsercion.html#hacer-3"
  },
  {
@@ -837,7 +837,7 @@ window.ACCIONES = [
   "n": 1,
   "donde": "En tu calle o tu edificio, desde esta semana",
   "t": "Hacer barrio: conocer a tus vecinos, invitarlos a tu casa e ir a las suyas",
-  "r": "Un experimento en tres países les pidió a miles de personas un gesto amable por semana con sus vecinos, durante un mes. En Estados Unidos y Australia, los participantes terminaron con más contactos en el barrio.",
+  "r": "Los gestos pequeños pueden acercar a los vecinos. En un experimento, miles de personas de tres países hicieron un gesto amable por semana en su barrio, durante un mes. En Estados Unidos y Australia terminaron con más contactos en el barrio.",
   "url": "desafio/seguridad-barrio.html#hacer-1"
  },
  {
@@ -845,7 +845,7 @@ window.ACCIONES = [
   "n": 2,
   "donde": "Con cinco o más casas cercanas, una reunión al mes",
   "t": "Organizarte con los vecinos de tu cuadra para cuidarse entre todos",
-  "r": "Una revisión internacional reunió 18 evaluaciones de grupos de vecinos organizados. En conjunto, esos grupos se asociaron con entre un 16% y un 26% menos de delitos.",
+  "r": "Donde los vecinos se organizan suele haber menos delitos. Una revisión internacional de 18 evaluaciones encontró entre un 16% y un 26% menos delitos con esos grupos. También ayuda conocerse.",
   "url": "desafio/seguridad-barrio.html#hacer-2"
  },
  {
@@ -861,7 +861,7 @@ window.ACCIONES = [
   "n": 2,
   "donde": "Con tus vecinos, cada año antes del verano",
   "t": "Formar con tus vecinos un comité de prevención de incendios y organizar una charla",
-  "r": "En Florida, donde hubo más charlas de prevención disminuyeron los incendios por quemas que se escapan, fogatas, cigarrillos y niños que juegan con fuego. Son descuidos que se pueden conversar entre vecinos.",
+  "r": "Muchos incendios parten por un descuido que se puede conversar entre vecinos. En Florida, donde hubo más charlas de prevención, bajaron los incendios por quemas que se escapan, fogatas, cigarrillos y niños que juegan con fuego.",
   "url": "desafio/incendios.html#hacer-2"
  },
  {
@@ -877,7 +877,7 @@ window.ACCIONES = [
   "n": 1,
   "donde": "Con tus vecinos, los días de más calor",
   "t": "Abrir un lugar fresco y pasar a buscar a quien no llega solo",
-  "r": "En un experimento, personas mayores salieron del calor y pasaron dos horas en una sala fresca. Su cuerpo quedó casi un grado más fresco que el de quienes siguieron al calor. Dos horas después de volver al calor, el alivio se había perdido.",
+  "r": "Un par de horas en un lugar fresco alivian el cuerpo de una persona mayor, pero el efecto dura poco. En un experimento, su cuerpo quedó casi un grado más fresco que el de quienes siguieron al calor.",
   "url": "desafio/clima-extremo.html#hacer-1"
  },
  {
