@@ -22,6 +22,27 @@ Antes de escribir, responder en una o dos frases: **¿qué está pasando aquí e
 
 Ejemplo (soledad en personas mayores): la soledad en la vejez se parece a quedarse sin un lugar. Hay gente cerca, pero nadie espera a esa persona, le pide algo o nota si no llegó. Se apoya en que los contactos casi no cambiaron mientras la soledad subía, y en que pesa más cómo se percibe el trato que el tamaño de la red.
 
+### El sentido: por qué importa
+La tesis explica qué pasa. El sentido explica por qué le importa a alguien. Una página puede tener buenos datos y una tesis clara, y dejar frío al lector. Antes de escribir se responden estas cinco preguntas, con fuentes:
+1. **¿Qué pierde una persona cuando vive esto?** Se busca más allá de lo evidente. Sin trabajo se pierde el ingreso, y también el horario, los compañeros y la sensación de hacer falta.
+2. **¿A quién le pesa más, y quién lo sufre a su lado?** Los hijos, la pareja o el barrio también lo viven.
+3. **¿Cómo es la vida cuando esto está bien?** Se muestra lo que se gana, no solo lo que falta: un trabajo donde a uno lo cuidan, lo valoran y le enseñan.
+4. **¿Qué cambia para todos cuando muchos están bien?** Se busca un lugar o un grupo donde ya pasó, y se cuenta qué cambió.
+5. **¿Dónde se reconoce el lector?** Se busca una experiencia que casi todos han tenido, aunque no vivan el problema.
+
+Cómo se usa:
+- **Va al comienzo.** La pérdida se siente en la bajada o en la apertura de «Lo que está pasando», y lo que se gana aparece antes de que termine la apertura. La quinta pregunta se responde en «Por qué también es asunto tuyo». Nada de esto queda solo dentro de un desplegable cerrado.
+- **No alarga la página ni agrega una sección.** Reemplaza datos que dicen cuánto y no dicen por qué importa.
+- **No se responde como lista.** Se eligen las dos o tres respuestas más fuertes del tema. Las demás pueden quedar fuera.
+- **El sentido se muestra, no se declara.** No: «El trabajo dignifica a las personas». No: «El desempleo es un drama humano».
+- **Lo bueno también necesita fuente.** No se promete un país transformado. Se cuenta qué cambió, para quiénes y dónde. Si no hay un estudio, se dice como interpretación o no va.
+- **Se muestra a una persona entera.** Quien sufre también sabe hacer cosas, decide y aporta. No se lo presenta para dar pena.
+
+Ejemplo (empleo), con dos estudios del mismo pueblo:
+- No: «El desempleo afecta a una de cada diez personas y se asocia a problemas de salud mental».
+- Sí: «En 1930 cerró la fábrica de Marienthal, un pueblo de Austria, y casi todos quedaron sin trabajo. De pronto tenían todo el día libre. Uno esperaría que leyeran más, pero los préstamos de la biblioteca bajaron a la mitad. «Desde que estoy sin trabajo casi no leo. Ya no dan ganas», contó un vecino. Noventa años después, en el mismo lugar, se ofreció un empleo a quienes llevaban mucho tiempo buscando. Quienes empezaron a trabajar recuperaron un horario, el contacto con otros y la sensación de aportar a algo en común».
+- Fuentes: Jahoda, Lazarsfeld y Zeisel, *Marienthal*, pp. 38-39 (los préstamos bajaron 49% entre 1929 y 1931); Kasy y Lehner, IZA DP 16088 (2023), 62 participantes.
+
 ## 2. Traducir los datos
 - **La idea va primero y el dato la sostiene.** Cada párrafo desarrolla una idea. Si se le sacan las cifras y no queda nada, falta la idea.
 - **Después de un dato importante, decir qué significa** para la vida de alguien.
@@ -149,7 +170,7 @@ Interpretar es parte del trabajo, y el lector tiene que poder distinguirlo de lo
 
 ## Al reescribir una página
 1. Leerla completa, con sus notas, y volver a abrir las fuentes que sostendrán la tesis.
-2. Escribir la tesis y mostrarla al contar los cambios, con sus fuentes.
+2. Escribir la tesis y las respuestas a las preguntas del sentido. Mostrarlas al contar los cambios, con sus fuentes.
 3. Decidir qué cifras quedan en el texto, cuáles van a notas o gráficos y cuáles salen.
 4. Reescribir. No se agregan cifras sin fuente ni se cambian las acciones.
 5. Pasar a la nota la cifra exacta que en el texto quedó en palabras, quitar las notas sin uso y renumerar.
@@ -167,3 +188,4 @@ Interpretar es parte del trabajo, y el lector tiene que poder distinguirlo de lo
 9. ¿Alguna oración pasa de 25 palabras o lleva dos ideas? ¿Alguna quedó como un pedazo suelto? Se corrige.
 10. ¿Hay alguna oración que tuve que leer dos veces, o que no se entiende si tapo la anterior? Se le devuelve su sujeto y su verbo.
 11. ¿Otra página habla de lo mismo con una cifra distinta? Se usa la misma o se explica la diferencia.
+12. Leídas solo la bajada, «Por qué también es asunto tuyo» y la apertura, ¿se entiende qué pierde una persona, qué gana cuando esto está bien y por qué me toca a mí? Si alguna respuesta falta o está solo en un desplegable, se corrige.
