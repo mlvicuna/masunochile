@@ -40,8 +40,8 @@ Cómo se usa:
 
 Ejemplo (empleo), con dos estudios del mismo pueblo:
 - No: «El desempleo afecta a una de cada diez personas y se asocia a problemas de salud mental».
-- Sí: «En 1930 cerró la fábrica de Marienthal, un pueblo de Austria, y tres de cada cuatro familias pasaron a vivir del seguro de desempleo. De pronto muchos tenían todo el día libre. Uno esperaría que leyeran más, pero los préstamos de la biblioteca bajaron a la mitad. «Desde que estoy sin trabajo casi no leo. Ya no dan ganas», contó un vecino. Noventa años después, en el mismo lugar, se ofreció un empleo a quienes llevaban mucho tiempo sin trabajo. Quienes empezaron a trabajar recuperaron un horario, el contacto con otros y la sensación de aportar a algo en común».
-- Fuentes: Jahoda, Lazarsfeld y Zeisel, *Marienthal*, pp. 38-39 (edición en inglés; los préstamos bajaron 49% entre 1929 y 1931); Kasy y Lehner, IZA DP 16088 (2023), 62 participantes.
+- Sí: «En 1930 cerró la fábrica de Marienthal, un pueblo de Austria, y tres de cada cuatro familias pasaron a vivir del seguro de desempleo. De pronto muchos tenían todo el día libre. Uno esperaría que leyeran más, pero los préstamos de la biblioteca bajaron a la mitad. «Desde que estoy sin trabajo casi no leo. Ya no dan ganas», contó un vecino. Noventa años después, en el mismo lugar, se ofreció un empleo a quienes llevaban mucho tiempo sin trabajo. A los pocos meses tenían mejor ánimo y se sentían más reconocidos que quienes aún esperaban su turno».
+- Fuentes: Jahoda, Lazarsfeld y Zeisel, *Marienthal*, pp. 38-39 (edición en inglés; los préstamos bajaron 49% entre 1929 y 1931); Kasy y Lehner, IZA DP 16088 (2023), 62 participantes. El resumen de ese estudio nombra más efectos, como el horario y el contacto con otros, pero en sus tablas no son claros. Por eso no se usan: se lee el estudio completo, no solo el resumen.
 
 ## 2. Traducir los datos
 - **La idea va primero y el dato la sostiene.** Cada párrafo desarrolla una idea. Si se le sacan las cifras y no queda nada, falta la idea.
